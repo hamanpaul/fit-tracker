@@ -14,6 +14,7 @@
 - 工具鏈基線（實機 build 校正）：JDK 17、Android SDK android-34/36 + build-tools、Gradle 8.11.1、AGP 8.9.1、Kotlin 2.0.20 + `kotlin.plugin.compose`、compileSdk 36（health-connect 當前版要求）。
 - 待裝置/手機驗證（device-side follow-up，未阻擋本 producer）：Health Connect / SMB / WorkManager 的 instrumented 與端到端 e2e。consumer 端 `health-bodycomp-ingest`（homeclaw-builder）為獨立 change。
 - M2 設計 spec：`docs/superpowers/specs/2026-06-14-m2-training-core-design.md`（MOHOT 重訓核心：free-exercise-db 離線動作庫 + session 組數記錄 + 休息計時 + 訓練量趨勢 + kg↔lb 換算；不依賴帳號/權限）。
+- M2 OpenSpec change `2026-06-14-add-training-core`：`training-core` capability proposal / tasks / spec delta（`openspec validate --strict` 通過）。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
