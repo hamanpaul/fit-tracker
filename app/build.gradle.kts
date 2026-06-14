@@ -12,6 +12,7 @@ android {
     defaultConfig {
         applicationId = "com.hamanpaul.healthintegrator"
         minSdk = 26
+        // compileSdk 36 為 health-connect 當前版要求；targetSdk 維持 34（compileSdk 與 targetSdk 可分離）。M3
         targetSdk = 34
         versionCode = 1
         versionName = "0.0.0"

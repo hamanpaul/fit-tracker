@@ -17,25 +17,28 @@ class BodyCompSyncWorker(
 
     override suspend fun doWork(): Result {
         val force = inputData.getBoolean(KEY_FORCE, false)
-        val settings = SettingsStore(applicationContext).load()
-            ?: return Result.failure() // 未設定 SMB
-        val zone = ZoneId.systemDefault()
-        val syncer = BodyCompSyncer(
-            reader = HealthConnectBodyCompReader(
-                HealthConnectClient.getOrCreate(applicationContext), zone,
-            ),
-            writer = SmbDropWriter(settings),
-            guard = SyncGuard(DataStoreLastSyncStore(applicationContext)),
-            clock = Clock.system(zone),
-            zone = zone,
-        )
         return try {
-            syncer.sync(force)
+            val settings = SettingsStore(applicationContext).load()
+            if (settings != null) {
+                val zone = ZoneId.systemDefault()
+                val syncer = BodyCompSyncer(
+                    reader = HealthConnectBodyCompReader(
+                        HealthConnectClient.getOrCreate(applicationContext), zone,
+                    ),
+                    writer = SmbDropWriter(settings),
+                    guard = SyncGuard(DataStoreLastSyncStore(applicationContext)),
+                    clock = Clock.system(zone),
+                    zone = zone,
+                )
+                syncer.sync(force)
+            }
+            // settings 為 null → 今日無 SMB 目標，視為 no-op；仍排下一個 21:30，避免每日鏈中斷（C2）。
+            if (!force) DailySyncScheduler(applicationContext).scheduleNext()
             Result.success()
         } catch (e: Exception) {
-            Result.retry() // 連不上 → 連線恢復/backoff 後重試（當天補送）
-        } finally {
-            if (!force) DailySyncScheduler(applicationContext).scheduleNext()
+            // 寫入/連線失敗：不標記已同步，且不在此重排——以 REPLACE 重排會取消這次 retry（C1）。
+            // 交給 CONNECTED constraint + backoff 重試，達成「連不上時當天稍後補送」（Requirement 4）。
+            Result.retry()
         }
     }
 
