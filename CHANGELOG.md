@@ -10,3 +10,6 @@
 - M1 設計 spec：`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`（Health Connect 體重體脂 → NAS notes via SMB drop；含 3 里程碑拆解與決策紀錄）。
 - OpenSpec change `2026-06-14-add-bodycomp-sync-app`：M1 producer 端（Android App body-comp sync）proposal / tasks / `bodycomp-sync` spec delta（`openspec validate --strict` 通過）。
 - M1 實作計畫：`docs/superpowers/plans/2026-06-14-bodycomp-sync-app.md`（13 tasks；Task 1–7 為純 JVM TDD 核心，Task 8–12 為 Health Connect / SMB / WorkManager / Compose 轉接層）。
+- M1 producer app 實作（Task 0–12）：Android scaffold（Kotlin/Compose）＋純核心 TDD（`health-bodycomp/v1` payload、`record_uid`、reading 映射、每日去重、21:30 排程計算、syncer 編排、原子 drop；16 unit tests 綠）＋轉接層（Health Connect reader、SMBJ atomic drop writer、EncryptedSharedPreferences SMB 設定、WorkManager 每日 21:30 worker/scheduler、Compose 授權/狀態/設定 UI）。`assembleDebug` 與 `testDebugUnitTest` 皆綠。
+- 工具鏈基線（實機 build 校正）：JDK 17、Android SDK android-34/36 + build-tools、Gradle 8.11.1、AGP 8.9.1、Kotlin 2.0.20 + `kotlin.plugin.compose`、compileSdk 36（health-connect 當前版要求）。
+- 待裝置/手機驗證（device-side follow-up，未阻擋本 producer）：Health Connect / SMB / WorkManager 的 instrumented 與端到端 e2e。consumer 端 `health-bodycomp-ingest`（homeclaw-builder）為獨立 change。
