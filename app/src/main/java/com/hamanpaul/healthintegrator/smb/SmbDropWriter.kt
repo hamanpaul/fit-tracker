@@ -26,6 +26,7 @@ class SmbDropWriter(private val settings: SmbSettings) : DropWriter {
                 val session = conn.authenticate(ac)
                 (session.connectShare(settings.share) as DiskShare).use { share ->
                     ensureDir(share, settings.dropDir)
+                    // payload 為 <1KB JSON，單次寫入 offset 0；非通用大檔 writer（I2）。
                     share.openFile(
                         tmpPath,
                         EnumSet.of(AccessMask.GENERIC_WRITE),
@@ -34,7 +35,9 @@ class SmbDropWriter(private val settings: SmbSettings) : DropWriter {
                         SMB2CreateDisposition.FILE_OVERWRITE_IF,
                         null,
                     ).use { f -> f.write(bytes, 0L) }
-                    if (share.fileExists(finalPath)) share.rm(finalPath)
+                    // 直接 rename(replaceIfExists=true)（伺服器端原子替換），不先 rm，
+                    // 以免 consumer 的 *.json glob 撞上「舊檔已刪、新檔未到」空窗（I1）。
+                    // 依賴 SMB FILE_RENAME_INFORMATION 的 ReplaceIfExists；待 Synology e2e 確認。
                     share.openFile(
                         tmpPath,
                         EnumSet.of(AccessMask.GENERIC_ALL),

@@ -29,6 +29,7 @@ import com.hamanpaul.healthintegrator.health.HealthPermissions
 import com.hamanpaul.healthintegrator.settings.SettingsStore
 import com.hamanpaul.healthintegrator.settings.SmbSettings
 import com.hamanpaul.healthintegrator.sync.DailySyncScheduler
+import com.hamanpaul.healthintegrator.sync.DataStoreLastSyncStore
 import kotlinx.coroutines.launch
 import java.time.ZoneId
 
@@ -86,6 +87,11 @@ private fun StatusScreen(
 ) {
     val context = LocalContext.current
     var latest by remember { mutableStateOf("—") }
+    var lastSync by remember { mutableStateOf("—") }
+
+    LaunchedEffect(Unit) {
+        lastSync = DataStoreLastSyncStore(context).lastSyncedDate()?.toString() ?: "（尚未同步）"
+    }
 
     LaunchedEffect(granted, client) {
         if (granted && client != null) {
@@ -102,6 +108,7 @@ private fun StatusScreen(
         Text("health-integrator")
         Text("Health Connect 權限：${if (granted) "已授權" else "未授權"}")
         Text("最近讀數：$latest")
+        Text("上次成功同步日期：$lastSync")
         if (!granted) {
             Button(onClick = onRequestPermissions, modifier = Modifier.fillMaxWidth()) {
                 Text("授權 Health Connect")

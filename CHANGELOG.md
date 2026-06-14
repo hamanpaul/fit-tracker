@@ -13,3 +13,6 @@
 - M1 producer app 實作（Task 0–12）：Android scaffold（Kotlin/Compose）＋純核心 TDD（`health-bodycomp/v1` payload、`record_uid`、reading 映射、每日去重、21:30 排程計算、syncer 編排、原子 drop；16 unit tests 綠）＋轉接層（Health Connect reader、SMBJ atomic drop writer、EncryptedSharedPreferences SMB 設定、WorkManager 每日 21:30 worker/scheduler、Compose 授權/狀態/設定 UI）。`assembleDebug` 與 `testDebugUnitTest` 皆綠。
 - 工具鏈基線（實機 build 校正）：JDK 17、Android SDK android-34/36 + build-tools、Gradle 8.11.1、AGP 8.9.1、Kotlin 2.0.20 + `kotlin.plugin.compose`、compileSdk 36（health-connect 當前版要求）。
 - 待裝置/手機驗證（device-side follow-up，未阻擋本 producer）：Health Connect / SMB / WorkManager 的 instrumented 與端到端 e2e。consumer 端 `health-bodycomp-ingest`（homeclaw-builder）為獨立 change。
+
+### Fixed
+- code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。

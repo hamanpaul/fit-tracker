@@ -29,6 +29,8 @@ class HealthConnectBodyCompReader(
             .records.maxByOrNull { it.time }
 
         if (weight == null && fat == null) return null
+        // capturedAt = weight/fat 兩者較新的時間（lean 不計）。注意：weight 與 fat 若來自不同次量測，
+        // 可能把較舊的 fat 以較新日期送出（符合 spec「各取最新」；裝置體脂計通常一次寫入兩者）。I4
         val capturedAt = listOfNotNull(weight?.time, fat?.time).max()
 
         return BodyCompReading(
