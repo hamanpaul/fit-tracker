@@ -15,6 +15,7 @@
 - 待裝置/手機驗證（device-side follow-up，未阻擋本 producer）：Health Connect / SMB / WorkManager 的 instrumented 與端到端 e2e。consumer 端 `health-bodycomp-ingest`（homeclaw-builder）為獨立 change。
 - M2 設計 spec：`docs/superpowers/specs/2026-06-14-m2-training-core-design.md`（MOHOT 重訓核心：free-exercise-db 離線動作庫 + session 組數記錄 + 休息計時 + 訓練量趨勢 + kg↔lb 換算；不依賴帳號/權限）。
 - M2 OpenSpec change `2026-06-14-add-training-core`：`training-core` capability proposal / tasks / spec delta（`openspec validate --strict` 通過）。
+- M2 實作計畫：`docs/superpowers/plans/2026-06-14-training-core.md`（16 tasks；純核心 TDD：單位換算/tonnage/Epley 1RM/PR/休息倒數/JSON 解析，Room 持久化 + 模擬器 instrumented，Compose UI）。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
