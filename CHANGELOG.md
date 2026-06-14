@@ -17,3 +17,4 @@
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
 - SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
+- 測試基建：加速模擬器（WSL + KVM，API 34）上的 WorkManager instrumented 測試 `SyncWorkerInstrumentedTest`（scheduler plumbing + C2 修正，3 綠）。總驗證涵蓋 **16 JVM 單元 + 1 SMB 整合（真實 Samba）+ 3 模擬器 instrumented**，全綠。Health Connect 讀取的真實授權/裝置資料 e2e 仍留手機 manual。
