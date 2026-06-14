@@ -16,9 +16,10 @@
 - M2 設計 spec：`docs/superpowers/specs/2026-06-14-m2-training-core-design.md`（MOHOT 重訓核心：free-exercise-db 離線動作庫 + session 組數記錄 + 休息計時 + 訓練量趨勢 + kg↔lb 換算；不依賴帳號/權限）。
 - M2 OpenSpec change `2026-06-14-add-training-core`：`training-core` capability proposal / tasks / spec delta（`openspec validate --strict` 通過）。
 - M2 實作計畫：`docs/superpowers/plans/2026-06-14-training-core.md`（16 tasks；純核心 TDD：單位換算/tonnage/Epley 1RM/PR/休息倒數/JSON 解析，Room 持久化 + 模擬器 instrumented，Compose UI）。
-- M2 實作（Task 0–15）：free-exercise-db 離線動作庫（873，首啟 seed Room）、訓練 session 組數記錄、kg↔lb 換算、tonnage / Epley est-1RM（reps==1 特例回該重量）/ PR、休息（手動輸入 + 自動倒數選項預設關）、Compose UI（動作庫/session/趨勢 + 體脂/重訓 section nav）。驗證：`assembleDebug` + **26 JVM unit**（含核心 TDD）+ **5 模擬器 instrumented**（Room seed 873 / DAO round-trip + M1 WorkManager）全綠。
+- M2 實作（Task 0–15）：free-exercise-db 離線動作庫（873，首啟 seed Room）、訓練 session 組數記錄、kg↔lb 換算、tonnage / Epley est-1RM（reps==1 特例回該重量）/ PR、休息（手動輸入 + 自動倒數選項預設關）、Compose UI（動作庫/session/趨勢 + 體脂/重訓 section nav）。驗證：`assembleDebug` + 全 app suite **26 JVM unit**（M1 17 + M2 9，含核心 TDD）+ **5 模擬器 instrumented**（M2 Room 2：seed 873 / DAO round-trip；M1 WorkManager 3）全綠。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
 - SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
 - 測試基建：加速模擬器（WSL + KVM，API 34）上的 WorkManager instrumented 測試 `SyncWorkerInstrumentedTest`（scheduler plumbing + C2 修正，3 綠）。總驗證涵蓋 **16 JVM 單元 + 1 SMB 整合（真實 Samba）+ 3 模擬器 instrumented**，全綠。Health Connect 讀取的真實授權/裝置資料 e2e 仍留手機 manual。
+- code review（M2）修正：把已測的計算/prefs 接進 UI — Trends 顯示各次 session tonnage 趨勢、開啟自動倒數時記完一組起前景倒數、加 kg↔lb 單位切換鈕（原本僅後端就緒、UI 未接線）。
