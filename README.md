@@ -34,3 +34,7 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 ## 相關 repo
 
 - `homeclaw-builder` — NAS OpenClaw 服務建置；M1 的 `health-bodycomp-ingest` ingester service 落點。
+
+## 資料來源
+
+- 動作庫：[free-exercise-db](https://github.com/yuhonas/free-exercise-db)（The Unlicense / public domain）。M2 內建其 metadata 快照於 `app/src/main/assets/exercises.json`（873 動作，不含示範圖）。
