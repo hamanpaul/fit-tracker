@@ -28,19 +28,24 @@ import com.hamanpaul.healthintegrator.data.ExerciseSeeder
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.training.calc.RestCountdown
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.time.Instant
+import java.time.ZoneId
 
 private enum class TrainingTab(val label: String) { Library("動作庫"), Session("訓練"), Trends("趨勢") }
 
 @Composable
 fun TrainingRoot() {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     val repo = remember {
         val db = DatabaseProvider.get(context)
         TrainingRepository(db.exerciseDao(), db.workoutDao())
@@ -49,29 +54,42 @@ fun TrainingRoot() {
 
     var tab by remember { mutableStateOf(TrainingTab.Library) }
     var unit by remember { mutableStateOf(WeightUnit.KG) }
+    var autoCountdown by remember { mutableStateOf(false) }
+    var defaultRest by remember { mutableStateOf(90) }
     var selected by remember { mutableStateOf<Exercise?>(null) }
 
     LaunchedEffect(Unit) {
-        withContext(Dispatchers.IO) { ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao()).seedIfEmpty() }
+        withContext(Dispatchers.IO) {
+            ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao()).seedIfEmpty()
+        }
         unit = prefs.weightUnit()
+        autoCountdown = prefs.autoRestCountdownEnabled()
+        defaultRest = prefs.defaultRestSeconds()
     }
 
     Scaffold(bottomBar = {
         NavigationBar {
             TrainingTab.entries.forEach { t ->
-                NavigationBarItem(
-                    selected = tab == t,
-                    onClick = { tab = t },
-                    icon = {},
-                    label = { Text(t.label) },
-                )
+                NavigationBarItem(selected = tab == t, onClick = { tab = t }, icon = {}, label = { Text(t.label) })
             }
         }
     }) { pad ->
-        Column(Modifier.fillMaxSize().padding(pad).padding(16.dp)) {
+        Column(Modifier.fillMaxSize().padding(pad).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            // 單位切換 + 自動倒數切換（#3 / #2 設定）
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                WeightUnit.entries.forEach { u ->
+                    Button(
+                        onClick = { scope.launch { prefs.setWeightUnit(u); unit = u } },
+                        enabled = unit != u,
+                    ) { Text(u.label) }
+                }
+                Button(onClick = {
+                    scope.launch { val v = !autoCountdown; prefs.setAutoRestCountdown(v); autoCountdown = v }
+                }) { Text(if (autoCountdown) "自動倒數:開" else "自動倒數:關") }
+            }
             when (tab) {
                 TrainingTab.Library -> LibraryTab(repo) { selected = it; tab = TrainingTab.Session }
-                TrainingTab.Session -> SessionTab(repo, prefs, unit, selected)
+                TrainingTab.Session -> SessionTab(repo, unit, autoCountdown, defaultRest, selected)
                 TrainingTab.Trends -> TrendsTab(repo, unit, selected)
             }
         }
@@ -90,12 +108,7 @@ private fun LibraryTab(repo: TrainingRepository, onPick: (Exercise) -> Unit) {
     LaunchedEffect(Unit) { runSearch() }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        OutlinedTextField(
-            value = query,
-            onValueChange = { query = it; runSearch() },
-            label = { Text("搜尋動作") },
-            modifier = Modifier.fillMaxWidth(),
-        )
+        OutlinedTextField(query, { query = it; runSearch() }, label = { Text("搜尋動作") }, modifier = Modifier.fillMaxWidth())
         LazyColumn(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             items(results) { ex ->
                 Button(onClick = { onPick(ex) }, modifier = Modifier.fillMaxWidth()) {
@@ -109,8 +122,9 @@ private fun LibraryTab(repo: TrainingRepository, onPick: (Exercise) -> Unit) {
 @Composable
 private fun SessionTab(
     repo: TrainingRepository,
-    prefs: TrainingPrefs,
     unit: WeightUnit,
+    autoCountdown: Boolean,
+    defaultRest: Int,
     selected: Exercise?,
 ) {
     val scope = rememberCoroutineScope()
@@ -120,10 +134,21 @@ private fun SessionTab(
     var weightText by remember { mutableStateOf("") }
     var repsText by remember { mutableStateOf("") }
     var restText by remember { mutableStateOf("") }
+    // 自動倒數狀態（#2）
+    var restStartAt by remember { mutableStateOf<Long?>(null) }
+    var restTotal by remember { mutableStateOf(0) }
+    var remaining by remember { mutableStateOf(0) }
 
-    fun refresh(id: Long) = scope.launch {
-        sets = withContext(Dispatchers.IO) { repo.setsFor(id) }
+    LaunchedEffect(restStartAt) {
+        val start = restStartAt ?: return@LaunchedEffect
+        while (true) {
+            remaining = RestCountdown.remainingSeconds(start, restTotal, System.currentTimeMillis())
+            if (remaining <= 0) break
+            delay(500)
+        }
     }
+
+    fun refresh(id: Long) = scope.launch { sets = withContext(Dispatchers.IO) { repo.setsFor(id) } }
 
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         val id = workoutId
@@ -136,8 +161,9 @@ private fun SessionTab(
                 }
             }, modifier = Modifier.fillMaxWidth()) { Text("開始 workout") }
         } else {
-            Text("進行中 workout #$id ·目前單位 ${unit.label}")
-            Text("選中動作:${selected?.name ?: "（去動作庫選一個）"}")
+            Text("進行中 workout #$id ·單位 ${unit.label}")
+            Text("選中動作：${selected?.name ?: "（去動作庫選一個）"}")
+            if (restStartAt != null && remaining > 0) Text("休息中：${remaining}s")
             OutlinedTextField(weightText, { weightText = it }, label = { Text("重量(${unit.label})") }, modifier = Modifier.fillMaxWidth())
             OutlinedTextField(repsText, { repsText = it }, label = { Text("次數") }, modifier = Modifier.fillMaxWidth())
             OutlinedTextField(restText, { restText = it }, label = { Text("休息秒數(可空)") }, modifier = Modifier.fillMaxWidth())
@@ -146,28 +172,33 @@ private fun SessionTab(
                     val ex = selected ?: return@Button
                     val w = weightText.toDoubleOrNull() ?: return@Button
                     val reps = repsText.toIntOrNull() ?: return@Button
+                    val rest = restText.toIntOrNull()
                     scope.launch {
                         val set = WorkoutSet(
                             exerciseId = ex.id,
                             setIndex = sets.count { it.exerciseId == ex.id } + 1,
                             weightKg = unit.toKg(w),
                             reps = reps,
-                            restSeconds = restText.toIntOrNull(),
+                            restSeconds = rest,
                             completedAt = System.currentTimeMillis(),
                         )
                         withContext(Dispatchers.IO) { repo.addSet(id, set) }
                         weightText = ""; repsText = ""; restText = ""
                         refresh(id)
+                        if (autoCountdown) { // #2：開啟時記完一組起倒數
+                            restTotal = rest ?: defaultRest
+                            restStartAt = System.currentTimeMillis()
+                        }
                     }
                 }) { Text("加組") }
                 Button(onClick = {
                     scope.launch {
                         withContext(Dispatchers.IO) { repo.finishWorkout(id, startedAt, System.currentTimeMillis()) }
-                        workoutId = null; sets = emptyList()
+                        workoutId = null; sets = emptyList(); restStartAt = null
                     }
                 }) { Text("結束") }
             }
-            Text("本次 tonnage:${Tonnage.session(sets)} kg")
+            Text("本次 tonnage：${Tonnage.session(sets)} kg")
             LazyColumn(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 items(sets) { s ->
                     Text("· ${s.exerciseId}  ${unit.displayFromKg(s.weightKg)}${unit.label} × ${s.reps}" + (s.restSeconds?.let { "  休息${it}s" } ?: ""))
@@ -179,17 +210,28 @@ private fun SessionTab(
 
 @Composable
 private fun TrendsTab(repo: TrainingRepository, unit: WeightUnit, selected: Exercise?) {
-    val scope = rememberCoroutineScope()
-    var summary by remember { mutableStateOf("選一個動作看 PR / 歷史") }
+    var sessions by remember { mutableStateOf<List<Pair<Long, Double>>>(emptyList()) }
+    var exerciseSummary by remember { mutableStateOf("（在動作庫選一個動作看 PR）") }
 
+    LaunchedEffect(Unit) {
+        sessions = withContext(Dispatchers.IO) { repo.recentSessionTonnages() }
+    }
     LaunchedEffect(selected) {
         val ex = selected ?: return@LaunchedEffect
-        val (pr, history) = withContext(Dispatchers.IO) {
-            repo.exercisePr(ex.id) to repo.exerciseHistory(ex.id)
-        }
-        summary = "${ex.name}\nPR 最大重量:${unit.displayFromKg(pr.maxWeightKg)}${unit.label}\n" +
-            "PR est-1RM:${unit.displayFromKg(pr.maxOneRmKg)}${unit.label}\n歷史組數:${history.size}"
+        val pr = withContext(Dispatchers.IO) { repo.exercisePr(ex.id) }
+        val n = withContext(Dispatchers.IO) { repo.exerciseHistory(ex.id).size }
+        exerciseSummary = "${ex.name}：PR 最大 ${unit.displayFromKg(pr.maxWeightKg)}${unit.label}" +
+            " / est-1RM ${unit.displayFromKg(pr.maxOneRmKg)}${unit.label}（歷史 $n 組）"
     }
 
-    Text(summary)
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text("各次訓練量（tonnage）：")
+        LazyColumn(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            items(sessions) { (startedAt, tonnage) ->
+                val date = Instant.ofEpochMilli(startedAt).atZone(ZoneId.systemDefault()).toLocalDate()
+                Text("· $date　${tonnage} kg")
+            }
+        }
+        Text(exerciseSummary)
+    }
 }
