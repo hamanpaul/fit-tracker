@@ -1,0 +1,162 @@
+package com.hamanpaul.healthintegrator.ui
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import androidx.health.connect.client.HealthConnectClient
+import androidx.health.connect.client.PermissionController
+import com.hamanpaul.healthintegrator.health.HealthConnectBodyCompReader
+import com.hamanpaul.healthintegrator.health.HealthPermissions
+import com.hamanpaul.healthintegrator.settings.SettingsStore
+import com.hamanpaul.healthintegrator.settings.SmbSettings
+import com.hamanpaul.healthintegrator.sync.DailySyncScheduler
+import kotlinx.coroutines.launch
+import java.time.ZoneId
+
+private enum class Screen { Status, Settings }
+
+@Composable
+fun AppRoot() {
+    val context = LocalContext.current
+    var screen by remember { mutableStateOf(Screen.Status) }
+    var granted by remember { mutableStateOf(false) }
+
+    val available = remember {
+        HealthConnectClient.getSdkStatus(context) == HealthConnectClient.SDK_AVAILABLE
+    }
+    val client = remember(available) {
+        if (available) HealthConnectClient.getOrCreate(context) else null
+    }
+
+    val permLauncher = rememberLauncherForActivityResult(
+        PermissionController.createRequestPermissionResultContract(),
+    ) { grantedSet -> granted = grantedSet.containsAll(HealthPermissions.READ) }
+
+    LaunchedEffect(client) {
+        granted = client?.permissionController?.getGrantedPermissions()
+            ?.containsAll(HealthPermissions.READ) ?: false
+        if (SettingsStore(context).load() != null) {
+            DailySyncScheduler(context).scheduleNext()
+        }
+    }
+
+    if (!available) {
+        Column(Modifier.fillMaxSize().padding(24.dp)) {
+            Text("此裝置未提供 Health Connect（請安裝或更新 Health Connect）。")
+        }
+        return
+    }
+
+    when (screen) {
+        Screen.Settings -> SettingsScreen(onDone = { screen = Screen.Status })
+        Screen.Status -> StatusScreen(
+            client = client,
+            granted = granted,
+            onRequestPermissions = { permLauncher.launch(HealthPermissions.READ) },
+            onOpenSettings = { screen = Screen.Settings },
+        )
+    }
+}
+
+@Composable
+private fun StatusScreen(
+    client: HealthConnectClient?,
+    granted: Boolean,
+    onRequestPermissions: () -> Unit,
+    onOpenSettings: () -> Unit,
+) {
+    val context = LocalContext.current
+    var latest by remember { mutableStateOf("—") }
+
+    LaunchedEffect(granted, client) {
+        if (granted && client != null) {
+            val r = HealthConnectBodyCompReader(client, ZoneId.systemDefault()).latest()
+            latest = if (r == null) "（無讀數）"
+            else "體重 ${r.weightKg ?: "—"} kg ・ 體脂 ${r.bodyFatPercent ?: "—"} % ・ @${r.localDate}"
+        }
+    }
+
+    Column(
+        Modifier.fillMaxSize().padding(24.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text("health-integrator")
+        Text("Health Connect 權限：${if (granted) "已授權" else "未授權"}")
+        Text("最近讀數：$latest")
+        if (!granted) {
+            Button(onClick = onRequestPermissions, modifier = Modifier.fillMaxWidth()) {
+                Text("授權 Health Connect")
+            }
+        }
+        Button(onClick = { DailySyncScheduler(context).syncNow() }, modifier = Modifier.fillMaxWidth()) {
+            Text("重新同步")
+        }
+        Button(onClick = onOpenSettings, modifier = Modifier.fillMaxWidth()) {
+            Text("SMB 設定")
+        }
+    }
+}
+
+@Composable
+private fun SettingsScreen(onDone: () -> Unit) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var host by remember { mutableStateOf("192.0.2.10") }
+    var share by remember { mutableStateOf("share") }
+    var dir by remember { mutableStateOf("drop/inbox/health-bodycomp") }
+    var user by remember { mutableStateOf("") }
+    var password by remember { mutableStateOf("") }
+
+    LaunchedEffect(Unit) {
+        SettingsStore(context).load()?.let {
+            host = it.host; share = it.share; dir = it.dropDir; user = it.user; password = it.password
+        }
+    }
+
+    Column(
+        Modifier.fillMaxSize().padding(24.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        OutlinedTextField(host, { host = it }, label = { Text("SMB host") }, modifier = Modifier.fillMaxWidth())
+        OutlinedTextField(share, { share = it }, label = { Text("Share") }, modifier = Modifier.fillMaxWidth())
+        OutlinedTextField(dir, { dir = it }, label = { Text("Drop dir") }, modifier = Modifier.fillMaxWidth())
+        OutlinedTextField(user, { user = it }, label = { Text("User") }, modifier = Modifier.fillMaxWidth())
+        OutlinedTextField(
+            password, { password = it }, label = { Text("Password") },
+            visualTransformation = PasswordVisualTransformation(), modifier = Modifier.fillMaxWidth(),
+        )
+        Spacer(Modifier.height(8.dp))
+        Button(
+            onClick = {
+                scope.launch {
+                    SettingsStore(context).save(
+                        SmbSettings(host = host, share = share, dropDir = dir, user = user, password = password),
+                    )
+                    DailySyncScheduler(context).scheduleNext()
+                    onDone()
+                }
+            },
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text("儲存") }
+        Button(onClick = onDone, modifier = Modifier.fillMaxWidth()) { Text("返回") }
+    }
+}
