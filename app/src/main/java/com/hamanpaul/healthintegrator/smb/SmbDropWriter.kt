@@ -37,10 +37,11 @@ class SmbDropWriter(private val settings: SmbSettings) : DropWriter {
                     ).use { f -> f.write(bytes, 0L) }
                     // 直接 rename(replaceIfExists=true)（伺服器端原子替換），不先 rm，
                     // 以免 consumer 的 *.json glob 撞上「舊檔已刪、新檔未到」空窗（I1）。
-                    // 依賴 SMB FILE_RENAME_INFORMATION 的 ReplaceIfExists；待 NAS e2e 確認。
+                    // rename 只需 DELETE（+讀屬性）權限：GENERIC_ALL 含 WRITE_DAC/WRITE_OWNER，
+                    // Samba 會回 STATUS_ACCESS_DENIED（已由本地 Samba e2e 驗證）。
                     share.openFile(
                         tmpPath,
-                        EnumSet.of(AccessMask.GENERIC_ALL),
+                        EnumSet.of(AccessMask.DELETE, AccessMask.FILE_READ_ATTRIBUTES),
                         null,
                         SMB2ShareAccess.ALL,
                         SMB2CreateDisposition.FILE_OPEN,
