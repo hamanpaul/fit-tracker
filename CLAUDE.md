@@ -54,3 +54,67 @@ policy_version: 1.0.0
 - `policy-exempt:cli-help` — R-16 CLI help 同步
 - `skip-changelog` — R-09 code 變動要求 CHANGELOG entry（特殊用途，需附理由）
 - `wip` — R-11 自動通過 PR body checkbox 未全勾（work in progress）
+
+---
+
+<!-- 以下為 health-integrator 專案進度追蹤；非 paulsha-conventions 政策內容（政策 checklist 見上、含 policy_version）。 -->
+
+# 專案追蹤 (Project Tracker)
+
+> 更新：2026-06-15。Android-first 健康整合 App，`health-tracker` 生態延伸。
+
+## 發想
+
+1. Google Health Connect 體重/體脂 → home-automation 的 canonical health notes。
+2. 復刻 MOHOT 重訓記錄核心（動作記錄、組數、休息計時、長期訓練量趨勢），加體重體脂自動校正（from Health Connect），重訓重量/組數對齊 Garmin Connect。
+
+→ 做成**單一 Android App**，拆 3 個里程碑（M1/M2/M3），各走一輪 brainstorm → spec → openspec → plan → TDD → review → merge → archive。
+
+## 架構
+
+- **App**：Android（Kotlin + Jetpack Compose），clean-core / adapter 分層。純 logic（payload / 計算 / 映射）獨立可 JVM 單元測試；Android 轉接層（Room / Health Connect / SMB / WorkManager / Compose）compile + instrumented / 真機驗。
+- **producer / consumer 分工**：App = **producer**，把結構化 JSON 經 **SMB drop** 寫到 NAS `/nas`；**consumer** = `home-server` 的 NAS service（跑在 home-automation container）讀 drop → 寫 canonical notes / 推 Garmin。現有 `garmin-sync-twice-daily`（GarminDB）把 Garmin 讀回 notes，形成閉環。
+- **傳輸**：SMB（SMBJ，atomic `tmp→rename`，通用 `SmbFileDropper`；憑證留 app 設定 / NAS，不入 repo）。
+- **跨 repo**：app 在 `health-integrator`；NAS consumer / Garmin 推送在 `home-server`（需 NAS Garmin 憑證）。
+
+## 開發環境（WSL，工具鏈不在 repo）
+
+- 一次性裝在 `~/android-dev`：JDK 17（apt）、Android SDK（android-34 + 36 / build-tools / platform-tools）、Gradle 8.11.1、emulator AVD `test34`（KVM 加速）、本地 Samba `[test]` share（SMB 整合測試用）。
+- 用法：`source ~/android-dev/env.sh` 後 `./gradlew :app:assembleDebug` / `:app:testDebugUnitTest` / `:app:connectedDebugAndroidTest`（模擬器）。
+- 版本基線：AGP 8.9.1 / Kotlin 2.0.20 / compileSdk 36（health-connect 當前版要求）。
+- 詳見 memory `health-integrator-android-build-env`。APK 安裝/測試流程：`~/notes/gym-app-install.md`。
+
+## 里程碑進度
+
+| 里程碑 | 狀態 | 內容 | 驗證 | PR |
+|---|---|---|---|---|
+| **M1** 體脂 sync | ✅ merged + archived | producer：HC 體重/體脂 → `health-bodycomp/v1` → SMB；每日 21:30 WorkManager + 去重 | 單元 + 真實 Samba SMB 整合 + 模擬器 WorkManager；e2e 抓到並修 SMB `ACCESS_DENIED` rename bug | #1, archive #3 |
+| **M2** 重訓核心 | ✅ merged + archived | free-exercise-db 873 動作庫（離線 seed Room）、session 組數記錄、kg↔lb、tonnage / Epley est-1RM / PR、休息（手動 + 自動倒數選項預設關） | 純核心 TDD（Epley reps==1 bug 由紅燈抓到）+ 模擬器 Room instrumented | #2, archive #3 |
+| **M3** Garmin 校正（producer） | ✅ merged + archived | producer：workout 結束自動匯出 `garmin-strength/v1` → SMB；抽出通用 `SmbFileDropper` | 純 payload/映射 TDD + Samba 回歸 | #4, archive #5 |
+
+- 累計測試：**28 JVM unit + 5 模擬器 instrumented**，全綠。
+- spec baseline：`openspec/specs/{bodycomp-sync, training-core, garmin-strength-export}/`。
+- `main` 為單一真實來源；0 active openspec changes、0 open PR。
+
+## 未完成 / 待完成 / Gating
+
+- ⛔ **NAS consumers 未做**（`home-server`，跑 NAS）：
+  - `health-bodycomp-ingest`：讀 `health-bodycomp/v1` drop → 寫 canonical notes。**← M1 端到端 gating。**
+  - `garmin-corrector`：讀 `garmin-strength/v1` drop → 配對 Garmin 既有 strength activity 改 set；HC 體脂 → `add_body_composition`。**← M3 端到端 gating。**
+- ⛔ **Garmin feasibility spike**（gating `garmin-corrector` 的重訓校正）：確認 `python-garminconnect` edit-exercise-sets 方法/參數 + 對**真實 Garmin 帳號**實測。未過則 garmin-corrector 先只做體脂推送。
+- ⛔ **動作映射表**（M3，free-exercise-db → Garmin `exercise_category`/`exercise_name`）：spike 後依 Garmin 實際名稱定案；必備清單見 `docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md` §6。
+- ⏳ **真機 device e2e**（需手機）：M1 Health Connect 讀取 + 權限同意 UX、M1/M3 的 SMB drop 是否正確落 NAS inbox、M2 互動 UI。
+- 🔗 **依賴**：consumer 需複用 `health-tracker` 的 `note_writer`/`report_builder`，那個 `port-health-tracker-skill` 是 `home-server` 的進行中工作。
+- 📌 **deferred（刻意不做）**：M2 動作示範圖；in-app 體脂顯示（M3 選了「推 Garmin」而非 app 內顯示）；lb 以外單位；雲端同步。
+
+## 契約 / drop schemas
+
+- `health-bodycomp/v1` → SMB `\\nas-host\share\drop\inbox\health-bodycomp\`（M1 producer）。
+- `garmin-strength/v1` → `…\inbox\garmin-strength\`（M3 producer）；`WorkoutSetEntity`（M2 Room）即其資料來源。
+- SMB：host `192.0.2.10`（`nas-host`）/ share `share` / `drop/inbox/…`。
+
+## 文件索引
+
+- 設計 spec：`docs/superpowers/specs/`（M1/M2/M3）。
+- 實作 plan：`docs/superpowers/plans/`。
+- spec baseline（已 archive）：`openspec/specs/`；封存 change：`openspec/changes/archive/`。

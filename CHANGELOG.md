@@ -22,6 +22,7 @@
 - M3 OpenSpec change `2026-06-15-add-garmin-strength-export`：health-integrator producer（workout 結束自動匯出 `garmin-strength/v1` → SMB drop）proposal / tasks / spec delta（`openspec validate --strict` 通過）；garmin-corrector 與實際 Garmin 推送為 home-server 另案（需 Garmin 憑證 + spike）。
 - M3 實作計畫：`docs/superpowers/plans/2026-06-15-garmin-strength-export.md`（producer：`garmin-strength/v1` payload + workout→payload 映射 + 抽出通用 `SmbFileDropper` + workout 結束自動匯出）。
 - M3 producer 實作（health-integrator）：workout 結束自動匯出 `garmin-strength/v1` → SMB drop（`drop/inbox/garmin-strength`，複用抽出的 `SmbFileDropper`，bodycomp 委派同一元件、Samba 整合回歸綠）；純 payload/映射 TDD。`assembleDebug` + **28 JVM unit** 全綠。下游 `garmin-corrector` 與 Garmin spike 為 home-server 另案（需 Garmin 憑證）。
+- `CLAUDE.md` 加入「專案追蹤 (Project Tracker)」段（發想 / 架構 / 開發環境 / 里程碑進度 / 未完成・gating / 契約 / 文件索引），作為 repo 內 project tracker；paulsha-conventions 政策 checklist 與 `policy_version` 保留於上方。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
