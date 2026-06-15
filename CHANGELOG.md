@@ -19,6 +19,7 @@
 - M2 實作（Task 0–15）：free-exercise-db 離線動作庫（873，首啟 seed Room）、訓練 session 組數記錄、kg↔lb 換算、tonnage / Epley est-1RM（reps==1 特例回該重量）/ PR、休息（手動輸入 + 自動倒數選項預設關）、Compose UI（動作庫/session/趨勢 + 體脂/重訓 section nav）。驗證：`assembleDebug` + 全 app suite **26 JVM unit**（M1 17 + M2 9，含核心 TDD）+ **5 模擬器 instrumented**（M2 Room 2：seed 873 / DAO round-trip；M1 WorkManager 3）全綠。
 - OpenSpec archive（M1+M2 merge 後）：`add-bodycomp-sync-app`、`add-training-core` 封存至 `openspec/changes/archive/`，spec delta 併入 `openspec/specs/{bodycomp-sync,training-core}/` baseline。
 - M3 設計 spec：`docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md`（推送校正 Garmin：重訓 set 修正既有 activity + HC 體脂推 Garmin 體組成；伺服器端 NAS 複用 M1 傳輸與憑證，feasibility spike 先行）。
+- M3 OpenSpec change `2026-06-15-add-garmin-strength-export`：health-integrator producer（workout 結束自動匯出 `garmin-strength/v1` → SMB drop）proposal / tasks / spec delta（`openspec validate --strict` 通過）；garmin-corrector 與實際 Garmin 推送為 home-server 另案（需 Garmin 憑證 + spike）。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
