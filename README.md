@@ -9,9 +9,9 @@ Android-first 健康整合 App，`health-tracker` 生態的延伸。
 
 ## 里程碑
 
-- **M1**（進行中）— 體重體脂 sync：見 [`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`](docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md)
-- **M2** — MOHOT 重訓核心
-- **M3** — Garmin + 體脂校正
+- **M1** ✅ — 體重體脂 sync（Health Connect → SMB → notes）：見 [`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`](docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md)
+- **M2** ✅ — MOHOT 重訓核心（動作庫 / session 記錄 / 趨勢）：見 [`docs/superpowers/specs/2026-06-14-m2-training-core-design.md`](docs/superpowers/specs/2026-06-14-m2-training-core-design.md)
+- **M3**（進行中）— Garmin 校正：見 [`docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md`](docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md)。app 端為 producer（workout 結束匯出 `garmin-strength` → SMB）；實際 Garmin activity set 校正與體脂推送由 `home-server` 的 `garmin-corrector` service（另案，需 Garmin 憑證 + feasibility spike）負責。
 
 ## Install
 
