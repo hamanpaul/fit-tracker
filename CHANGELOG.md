@@ -28,3 +28,4 @@
 - SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
 - 測試基建：加速模擬器（WSL + KVM，API 34）上的 WorkManager instrumented 測試 `SyncWorkerInstrumentedTest`（scheduler plumbing + C2 修正，3 綠）。總驗證涵蓋 **16 JVM 單元 + 1 SMB 整合（真實 Samba）+ 3 模擬器 instrumented**，全綠。Health Connect 讀取的真實授權/裝置資料 e2e 仍留手機 manual。
 - code review（M2）修正：把已測的計算/prefs 接進 UI — Trends 顯示各次 session tonnage 趨勢、開啟自動倒數時記完一組起前景倒數、加 kg↔lb 單位切換鈕（原本僅後端就緒、UI 未接線）。
+- code review（M3 producer）修正：開始 workout 時重置匯出狀態（避免殘留到下一 session）、新增「重新匯出待校正」鈕（實現 spec 的「SMB 不可達可重試」）、匯出失敗加 `Log.w`、結束 workout 不再等 SMB 即回首頁。
