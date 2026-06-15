@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.ui.training
 
+import android.content.Context
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -27,7 +28,12 @@ import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.data.ExerciseSeeder
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
+import com.hamanpaul.healthintegrator.settings.SettingsStore
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.smb.SmbFileDropper
+import com.hamanpaul.healthintegrator.training.export.GarminStrengthExport
+import com.hamanpaul.healthintegrator.training.export.GarminStrengthJson
+import com.hamanpaul.healthintegrator.training.export.GarminStrengthPayload
 import com.hamanpaul.healthintegrator.training.calc.RestCountdown
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.model.Exercise
@@ -41,6 +47,24 @@ import java.time.Instant
 import java.time.ZoneId
 
 private enum class TrainingTab(val label: String) { Library("動作庫"), Session("訓練"), Trends("趨勢") }
+
+/** 把 garmin-strength payload 經 SMB 落檔；成功回 true，未設定/連不上回 false（可重試）。 */
+private suspend fun exportGarminStrength(context: Context, payload: GarminStrengthPayload): Boolean = try {
+    val smb = SettingsStore(context).load()
+    if (smb == null) {
+        false
+    } else {
+        SmbFileDropper(smb).drop(
+            "clawed/inbox/garmin-strength",
+            "${payload.recordUid}.json",
+            GarminStrengthJson.bytes(payload),
+        )
+        true
+    }
+} catch (e: Exception) {
+    android.util.Log.w("TrainingUi", "garmin-strength export failed", e)
+    false
+}
 
 @Composable
 fun TrainingRoot() {
@@ -128,7 +152,10 @@ private fun SessionTab(
     selected: Exercise?,
 ) {
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
     var workoutId by remember { mutableStateOf<Long?>(null) }
+    var exportStatus by remember { mutableStateOf("") }
+    var pendingExport by remember { mutableStateOf<GarminStrengthPayload?>(null) }
     var startedAt by remember { mutableStateOf(0L) }
     var sets by remember { mutableStateOf<List<WorkoutSet>>(emptyList()) }
     var weightText by remember { mutableStateOf("") }
@@ -153,11 +180,21 @@ private fun SessionTab(
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         val id = workoutId
         if (id == null) {
+            if (exportStatus.isNotEmpty()) Text(exportStatus)
+            if (pendingExport != null) {
+                Button(onClick = {
+                    scope.launch {
+                        val ok = exportGarminStrength(context, pendingExport!!)
+                        exportStatus = if (ok) "已匯出待 Garmin 校正" else "待匯出（設定/連上 SMB 後可重新匯出）"
+                        if (ok) pendingExport = null
+                    }
+                }, modifier = Modifier.fillMaxWidth()) { Text("重新匯出待校正") }
+            }
             Button(onClick = {
                 scope.launch {
                     val now = System.currentTimeMillis()
                     val newId = withContext(Dispatchers.IO) { repo.startWorkout(now) }
-                    workoutId = newId; startedAt = now; sets = emptyList()
+                    workoutId = newId; startedAt = now; sets = emptyList(); exportStatus = ""
                 }
             }, modifier = Modifier.fillMaxWidth()) { Text("開始 workout") }
         } else {
@@ -193,8 +230,18 @@ private fun SessionTab(
                 }) { Text("加組") }
                 Button(onClick = {
                     scope.launch {
-                        withContext(Dispatchers.IO) { repo.finishWorkout(id, startedAt, System.currentTimeMillis()) }
-                        workoutId = null; sets = emptyList(); restStartAt = null
+                        val finishedAt = System.currentTimeMillis()
+                        withContext(Dispatchers.IO) { repo.finishWorkout(id, startedAt, finishedAt) }
+                        // M3：結束自動匯出 garmin-strength（供下游 garmin-corrector 校正 Garmin）
+                        val exportSets = withContext(Dispatchers.IO) { repo.setsFor(id) }
+                        val payload = if (exportSets.isNotEmpty())
+                            GarminStrengthExport.build(id, startedAt, finishedAt, exportSets) else null
+                        workoutId = null; sets = emptyList(); restStartAt = null // 立即回首頁，不等 SMB
+                        if (payload != null) {
+                            val ok = exportGarminStrength(context, payload)
+                            exportStatus = if (ok) "已匯出待 Garmin 校正" else "待匯出（設定/連上 SMB 後可重新匯出）"
+                            pendingExport = if (ok) null else payload
+                        }
                     }
                 }) { Text("結束") }
             }
