@@ -1,0 +1,17 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Kotlin + Jetpack Compose (Android-only), Gradle, JDK 17.
+  Integrations: Google Health Connect (read body composition); SMB via SMBJ (drop JSON to NAS \\nas-host\share\drop = /nas/share/drop); WorkManager (daily 21:30 sync).
+  Conventions: hamanpaul project policy v1.0.0, stage-driven profile; conventional commits; CHANGELOG [Unreleased] required for code changes; zh-TW for docs/specs.
+  Domain: 健康整合 App — health-tracker 生態延伸。M1 = Health Connect 體重體脂 → NAS canonical notes（經 home-server 的 health-bodycomp-ingest service）；M2 = MOHOT 重訓核心；M3 = Garmin + 體脂校正。
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours

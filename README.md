@@ -13,6 +13,24 @@ Android-first 健康整合 App，`health-tracker` 生態的延伸。
 - **M2** — MOHOT 重訓核心
 - **M3** — Garmin + 體脂校正
 
+## Install
+
+開發前置：Android Studio、JDK 17、Android SDK（`minSdk` 對齊 Health Connect 需求）。
+
+完整 build / 安裝說明於 M1 app scaffold 落地後補。
+
+## Usage
+
+M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀 Health Connect 體重/體脂，經 SMB 寫入 NAS `/nas`，由 `home-server` 的 `health-bodycomp-ingest` service 寫進 canonical notes。
+
+實際操作說明待 app 實作後補。
+
+## Version
+
+`VERSION` 為版號 single source of truth；profile：`stage-driven`（policy v1.0.0）。
+
+目前：`0.0.0`（骨架建立中）。
+
 ## 相關 repo
 
 - `home-server` — NAS home-automation 服務建置；M1 的 `health-bodycomp-ingest` ingester service 落點。

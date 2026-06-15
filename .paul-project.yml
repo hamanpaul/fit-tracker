@@ -1,0 +1,18 @@
+policy_profile: stage-driven
+policy_version: 1.0.0
+code_paths:
+  - ".paul-project.yml"
+  - "VERSION"
+  - "**/*.md"
+  - "**/*.kt"
+  - "**/*.kts"
+  - "**/*.gradle"
+  - "**/*.xml"
+  - "**/*.toml"
+  - "**/*.yml"
+  - "**/*.yaml"
+  - "**/*.pro"
+  - "app/**"
+  - "gradle/**"
+  - ".github/**"
+  - "docs/**"

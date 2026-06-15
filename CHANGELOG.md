@@ -1,0 +1,20 @@
+# Changelog
+
+本專案版號依 hamanpaul project policy v1.0.0 `stage-driven` profile 管理。
+格式採 `Keep a Changelog` 精神，結合本 repo policy。
+
+## [Unreleased]
+
+### Added
+- 初始化 `health-integrator` repo：README、Android `.gitignore`、paulsha-conventions policy 檔（`.paul-project.yml`、`VERSION`、4 份 agent convention 檔、`.github/pull_request_template.md`）、OpenSpec scaffold。
+- M1 設計 spec：`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`（Health Connect 體重體脂 → NAS notes via SMB drop；含 3 里程碑拆解與決策紀錄）。
+- OpenSpec change `2026-06-14-add-bodycomp-sync-app`：M1 producer 端（Android App body-comp sync）proposal / tasks / `bodycomp-sync` spec delta（`openspec validate --strict` 通過）。
+- M1 實作計畫：`docs/superpowers/plans/2026-06-14-bodycomp-sync-app.md`（13 tasks；Task 1–7 為純 JVM TDD 核心，Task 8–12 為 Health Connect / SMB / WorkManager / Compose 轉接層）。
+- M1 producer app 實作（Task 0–12）：Android scaffold（Kotlin/Compose）＋純核心 TDD（`health-bodycomp/v1` payload、`record_uid`、reading 映射、每日去重、21:30 排程計算、syncer 編排、原子 drop；16 unit tests 綠）＋轉接層（Health Connect reader、SMBJ atomic drop writer、EncryptedSharedPreferences SMB 設定、WorkManager 每日 21:30 worker/scheduler、Compose 授權/狀態/設定 UI）。`assembleDebug` 與 `testDebugUnitTest` 皆綠。
+- 工具鏈基線（實機 build 校正）：JDK 17、Android SDK android-34/36 + build-tools、Gradle 8.11.1、AGP 8.9.1、Kotlin 2.0.20 + `kotlin.plugin.compose`、compileSdk 36（health-connect 當前版要求）。
+- 待裝置/手機驗證（device-side follow-up，未阻擋本 producer）：Health Connect / SMB / WorkManager 的 instrumented 與端到端 e2e。consumer 端 `health-bodycomp-ingest`（home-server）為獨立 change。
+
+### Fixed
+- code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
+- SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
+- 測試基建：加速模擬器（WSL + KVM，API 34）上的 WorkManager instrumented 測試 `SyncWorkerInstrumentedTest`（scheduler plumbing + C2 修正，3 綠）。總驗證涵蓋 **16 JVM 單元 + 1 SMB 整合（真實 Samba）+ 3 模擬器 instrumented**，全綠。Health Connect 讀取的真實授權/裝置資料 e2e 仍留手機 manual。
