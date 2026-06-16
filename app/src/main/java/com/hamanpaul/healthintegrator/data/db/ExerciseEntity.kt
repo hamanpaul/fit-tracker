@@ -7,6 +7,8 @@ import androidx.room.PrimaryKey
 data class ExerciseEntity(
     @PrimaryKey val id: String,
     val name: String,
+    val nameZh: String,
+    val family: String,
     val category: String?,
     val primaryMuscles: List<String>,
     val secondaryMuscles: List<String>,

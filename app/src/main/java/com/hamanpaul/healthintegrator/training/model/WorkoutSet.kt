@@ -6,5 +6,6 @@ data class WorkoutSet(
     val weightKg: Double,
     val reps: Int,
     val restSeconds: Int? = null,
+    val fatigue: Fatigue? = null,
     val completedAt: Long = 0L,
 )

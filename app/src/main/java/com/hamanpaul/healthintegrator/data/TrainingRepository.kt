@@ -9,6 +9,8 @@ import com.hamanpaul.healthintegrator.training.calc.PersonalRecord
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.calc.personalRecordFromSets
 import com.hamanpaul.healthintegrator.training.model.Exercise
+import com.hamanpaul.healthintegrator.training.model.Fatigue
+import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 
 /** DAO ↔ domain 轉接 + calc 聚合（純轉接，無新邏輯）。 */
@@ -17,25 +19,36 @@ class TrainingRepository(
     private val workoutDao: WorkoutDao,
 ) {
     fun searchExercises(query: String): List<Exercise> =
-        exerciseDao.search(query).map { it.toDomain() }
+        exerciseDao.searchZh(query).map { it.toDomain() }
+
+    fun exercisesByFamily(family: String): List<Exercise> =
+        exerciseDao.byFamily(family).map { it.toDomain() }
 
     fun exercisesByMuscle(muscle: String): List<Exercise> =
         exerciseDao.byMuscle(muscle).map { it.toDomain() }
 
-    fun startWorkout(startedAt: Long): Long =
-        workoutDao.insertWorkout(WorkoutEntity(startedAt = startedAt, finishedAt = null, note = null))
+    fun startWorkout(startedAt: Long, name: String? = null): Long =
+        workoutDao.insertWorkout(WorkoutEntity(startedAt = startedAt, finishedAt = null, note = null, name = name))
 
     fun addSet(workoutId: Long, set: WorkoutSet): Long =
         workoutDao.insertSet(
             WorkoutSetEntity(
                 workoutId = workoutId, exerciseId = set.exerciseId, setIndex = set.setIndex,
                 weightKg = set.weightKg, reps = set.reps, restSeconds = set.restSeconds,
-                completedAt = set.completedAt,
+                fatigue = set.fatigue?.name, completedAt = set.completedAt,
             ),
         )
 
-    fun finishWorkout(workoutId: Long, startedAt: Long, finishedAt: Long, note: String? = null) =
-        workoutDao.updateWorkout(WorkoutEntity(workoutId, startedAt, finishedAt, note))
+    fun finishWorkout(workoutId: Long, startedAt: Long, finishedAt: Long, note: String? = null) {
+        val existing = workoutDao.workoutById(workoutId)
+        if (existing != null) {
+            workoutDao.updateWorkout(existing.copy(finishedAt = finishedAt, note = note ?: existing.note))
+        } else {
+            workoutDao.updateWorkout(
+                WorkoutEntity(id = workoutId, startedAt = startedAt, finishedAt = finishedAt, note = note),
+            )
+        }
+    }
 
     fun setsFor(workoutId: Long): List<WorkoutSet> = workoutDao.setsFor(workoutId).map { it.toDomain() }
 
@@ -50,13 +63,25 @@ class TrainingRepository(
     /** 最近 workouts 的 (startedAt, tonnage)，新到舊（供趨勢顯示）。 */
     fun recentSessionTonnages(): List<Pair<Long, Double>> =
         workoutDao.allWorkouts().map { it.startedAt to sessionTonnage(it.id) }
+
+    fun recentWorkouts(): List<Workout> = workoutDao.allWorkouts().map { it.toWorkoutDomain() }
+
+    fun workoutById(id: Long): Workout? = workoutDao.workoutById(id)?.toWorkoutDomain()
 }
 
 private fun ExerciseEntity.toDomain() = Exercise(
-    id, name, category, primaryMuscles, secondaryMuscles, equipment, mechanic, level, force, instructions,
+    id = id, name = name, nameZh = nameZh, family = family, category = category,
+    primaryMuscles = primaryMuscles, secondaryMuscles = secondaryMuscles,
+    equipment = equipment, mechanic = mechanic, level = level, force = force, instructions = instructions,
 )
 
 private fun WorkoutSetEntity.toDomain() = WorkoutSet(
     exerciseId = exerciseId, setIndex = setIndex, weightKg = weightKg, reps = reps,
-    restSeconds = restSeconds, completedAt = completedAt,
+    restSeconds = restSeconds,
+    fatigue = fatigue?.let { runCatching { Fatigue.valueOf(it) }.getOrNull() },
+    completedAt = completedAt,
+)
+
+private fun WorkoutEntity.toWorkoutDomain() = Workout(
+    id = id, name = name, startedAt = startedAt, finishedAt = finishedAt, note = note,
 )

@@ -25,5 +25,6 @@ data class WorkoutSetEntity(
     val weightKg: Double,
     val reps: Int,
     val restSeconds: Int?,
+    val fatigue: String? = null,
     val completedAt: Long,
 )
