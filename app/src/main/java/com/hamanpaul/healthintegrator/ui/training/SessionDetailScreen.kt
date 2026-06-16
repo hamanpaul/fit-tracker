@@ -73,6 +73,7 @@ fun SessionDetailScreen(
     var restStartAt by remember { mutableStateOf<Long?>(null) }
     var restTotal by remember { mutableStateOf(0) }
     var remaining by remember { mutableStateOf(0) }
+    var adding by remember { mutableStateOf(false) }
 
     fun reload() {
         scope.launch {
@@ -120,31 +121,38 @@ fun SessionDetailScreen(
                     onAddSet = {
                         val w = draftWeight[ex.id]?.toDoubleOrNull()
                         val reps = draftReps[ex.id]?.toIntOrNull()
-                        if (w != null && reps != null) {
+                        if (!adding && w != null && reps != null) {
                             val rest = draftRest[ex.id]?.toIntOrNull()
+                            adding = true
                             scope.launch {
-                                withContext(Dispatchers.IO) {
-                                    repo.addSet(
-                                        workoutId,
-                                        WorkoutSet(
-                                            exerciseId = ex.id,
-                                            setIndex = sets.size + 1,
-                                            weightKg = unit.toKg(w),
-                                            reps = reps,
-                                            restSeconds = rest,
-                                            fatigue = draftFatigue[ex.id],
-                                            completedAt = System.currentTimeMillis(),
-                                        ),
-                                    )
-                                }
-                                draftWeight = draftWeight - ex.id
-                                draftReps = draftReps - ex.id
-                                draftRest = draftRest - ex.id
-                                draftFatigue = draftFatigue - ex.id
-                                reload()
-                                if (autoCountdown) {
-                                    restTotal = rest ?: defaultRest
-                                    restStartAt = System.currentTimeMillis()
+                                try {
+                                    withContext(Dispatchers.IO) {
+                                        // 由新鮮 DB count 算 setIndex，避免雙擊race撞號
+                                        val nextIndex = repo.setsFor(workoutId).count { it.exerciseId == ex.id } + 1
+                                        repo.addSet(
+                                            workoutId,
+                                            WorkoutSet(
+                                                exerciseId = ex.id,
+                                                setIndex = nextIndex,
+                                                weightKg = unit.toKg(w),
+                                                reps = reps,
+                                                restSeconds = rest,
+                                                fatigue = draftFatigue[ex.id],
+                                                completedAt = System.currentTimeMillis(),
+                                            ),
+                                        )
+                                    }
+                                    draftWeight = draftWeight - ex.id
+                                    draftReps = draftReps - ex.id
+                                    draftRest = draftRest - ex.id
+                                    draftFatigue = draftFatigue - ex.id
+                                    reload()
+                                    if (autoCountdown) {
+                                        restTotal = rest ?: defaultRest
+                                        restStartAt = System.currentTimeMillis()
+                                    }
+                                } finally {
+                                    adding = false
                                 }
                             }
                         }
@@ -169,6 +177,7 @@ fun SessionDetailScreen(
                             rest = draftRest[ex.id] ?: "", onRest = { draftRest = draftRest + (ex.id to it) },
                             fatigue = draftFatigue[ex.id], onFatigue = { draftFatigue = draftFatigue + (ex.id to it) },
                             editable = true,
+                            weightLabel = unit.label,
                         )
                     }
                 }

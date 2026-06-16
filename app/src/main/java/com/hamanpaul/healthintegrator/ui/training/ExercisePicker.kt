@@ -36,6 +36,7 @@ fun ExercisePicker(repo: TrainingRepository, onPick: (Exercise) -> Unit) {
     }
     LaunchedEffect(expandedFamily) {
         val f = expandedFamily ?: return@LaunchedEffect
+        familyItems = emptyList() // 切系時先清空，避免閃到上一系的清單
         familyItems = withContext(Dispatchers.IO) { repo.exercisesByFamily(f) }
     }
 
