@@ -23,8 +23,19 @@
 - M3 實作計畫：`docs/superpowers/plans/2026-06-15-garmin-strength-export.md`（producer：`garmin-strength/v1` payload + workout→payload 映射 + 抽出通用 `SmbFileDropper` + workout 結束自動匯出）。
 - M3 producer 實作（health-integrator）：workout 結束自動匯出 `garmin-strength/v1` → SMB drop（`clawed/inbox/garmin-strength`，複用抽出的 `SmbFileDropper`，bodycomp 委派同一元件、Samba 整合回歸綠）；純 payload/映射 TDD。`assembleDebug` + **28 JVM unit** 全綠。下游 `garmin-corrector` 與 Garmin spike 為 homeclaw-builder 另案（需 Garmin 憑證）。
 - `CLAUDE.md` 加入「專案追蹤 (Project Tracker)」段（發想 / 架構 / 開發環境 / 里程碑進度 / 未完成・gating / 契約 / 文件索引），作為 repo 內 project tracker；paulsha-conventions 政策 checklist 與 `policy_version` 保留於上方。
+- 重訓 UX 重做設計 spec：`docs/superpowers/specs/2026-06-16-training-ux-mohot-redesign-design.md`（training-core v2，MOHOT 忠實復刻）。真機回饋驅動：動作庫保留 873 全翻 zh-tw 並歸 7 系（腿/胸/背/肩/臂/核心/其他）、session 明細卡片 + 可展開 set 表（reps/kg/休息/疲勞度）、疲勞度五級對應 RIR、`{地點}-{部位}-{日期}` 選擇式命名（地點可增改刪）、KCAL 由手填體重+MET 計。契約（`garmin-strength/v1`、`health-bodycomp/v1`）不變，疲勞度只存本地。`.gitignore` 加入 `docs/ref/`（MOHOT UI 參考截圖，不入 repo）。
+- OpenSpec change `2026-06-16-redesign-training-ux`：`training-core` 能力 v2 proposal / tasks / spec delta（MODIFIED 動作庫繁中化+7 系、session 名稱+每組疲勞度；ADDED 疲勞度↔RIR、選擇式命名、可增改刪地點、體重/MET 估 KCAL、單一動作參數回顧；`openspec validate --strict` 通過）。
+- 實作計畫：`docs/superpowers/plans/2026-06-16-training-ux-mohot-redesign.md`（18 tasks；Task 1–7 純核心 TDD：歸系/疲勞度↔RIR/KCAL/命名/地點/MOHOT 摘要字串/參數回顧聚合，Task 8–11 模型+繁中庫產生（glossary 翻譯器+§6 override）+Room v2+持久化，Task 12–17 Compose UI 重做+導覽，Task 18 全量驗證）。
+- 重訓 UX 重做實作（training-core v2，MOHOT 忠實復刻）：
+  - 純核心（JVM TDD）：`FamilyClassifier`（primaryMuscles→7 系，有序）、`Fatigue`（暖身/普通/保留次數/疲累/嫑嫑↔RIR 4..0）、`Calories`（MET×體重×時長）、`SessionNaming`（`{地點}-{部位}-{日期}`）、`Locations`（增改刪/去重）、`SetSummary`（`N sets/ X~Y kg/ A~B reps/r W~V sec`）、`ExerciseHistoryAgg`（參數回顧依日期聚合）。
+  - 動作庫：保留 free-exercise-db 873，build-time `tools/build_exercise_library.py`（glossary 規則翻譯 + §6 精修 override）為每筆加 `nameZh`；`family` 由 runtime `FamilyClassifier` 依 `primaryMuscles` 算（單一規則來源）。
+  - 資料層：`WorkoutSet.fatigue`、`Exercise.nameZh/family`、`Workout.name`；Room v1→v2（`fallbackToDestructiveMigration`，pre-release）；DAO `searchZh`/`byFamily`/`byIds`/`workoutById`；Repository 家族查詢/參數回顧/`finishWorkout` 保留 name；`TrainingPrefs` 持久化 體重/MET/地點清單。
+  - UI（Compose，取代舊 3 分頁 `TrainingUi`）：首頁 session 列表 → `{地點}-{部位}-{日期}` 選擇式命名（地點 chip + 「＋新增地點」）→ MOHOT session 明細（統計列 總動作數/總訓練量KG/總消耗量KCAL + 動作卡 + 可展開 set 表 `reps|kg|休息|疲勞度`（加組帶新鮮 setIndex、疲勞度 5 chip）+ 結束自動匯出 `garmin-strength/v1`）→ 按 7 系 + 搜尋的動作 picker → 參數回顧 → 手填設定（體重/MET/單位/自動倒數/地點 CRUD）；`sealed Screen` 導覽。
+  - 契約 `garmin-strength/v1`（`exercise_id` 仍為原 slug）、`health-bodycomp/v1` 不變；疲勞度只存本地、不進 payload。
+  - 驗證：**50 JVM 單元** + **9 模擬器 instrumented**（seed 873 全有 nameZh/family、fatigue/name round-trip、prefs round-trip、既有 M1/M2 回歸）全綠；`assembleDebug` 綠；`policy_check` 無 failure。
 
 ### Fixed
+- 重訓 UX 重做最終 review 修正：加組防雙擊 race 並由新鮮 DB count 算 `setIndex`（避免撞號）；LB 模式 set 表頭/輸入標籤改用 `unit.label`（不再固定顯示 kg）；Settings 返回時若有進行中 session 導回 session 明細（非首頁）；動作 picker 切系前先清空，避免閃到上一系清單。
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
 - SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
 - 測試基建：加速模擬器（WSL + KVM，API 34）上的 WorkManager instrumented 測試 `SyncWorkerInstrumentedTest`（scheduler plumbing + C2 修正，3 綠）。總驗證涵蓋 **16 JVM 單元 + 1 SMB 整合（真實 Samba）+ 3 模擬器 instrumented**，全綠。Health Connect 讀取的真實授權/裝置資料 e2e 仍留手機 manual。

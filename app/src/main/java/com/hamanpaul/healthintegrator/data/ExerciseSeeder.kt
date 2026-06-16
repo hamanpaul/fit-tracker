@@ -12,7 +12,8 @@ class ExerciseSeeder(private val context: Context, private val dao: ExerciseDao)
         val text = context.assets.open("exercises.json").bufferedReader().use { it.readText() }
         val entities = ExerciseJson.parse(text).map {
             ExerciseEntity(
-                id = it.id, name = it.name, category = it.category,
+                id = it.id, name = it.name, nameZh = it.nameZh, family = it.family,
+                category = it.category,
                 primaryMuscles = it.primaryMuscles, secondaryMuscles = it.secondaryMuscles,
                 equipment = it.equipment, mechanic = it.mechanic, level = it.level,
                 force = it.force, instructions = it.instructions,

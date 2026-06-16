@@ -9,4 +9,5 @@ data class WorkoutEntity(
     val startedAt: Long,
     val finishedAt: Long?,
     val note: String?,
+    val name: String? = null,
 )
