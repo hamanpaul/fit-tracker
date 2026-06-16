@@ -19,4 +19,7 @@ interface WorkoutDao {
 
     @Query("SELECT * FROM workouts ORDER BY startedAt DESC")
     fun allWorkouts(): List<WorkoutEntity>
+
+    @Query("SELECT * FROM workouts WHERE id = :id")
+    fun workoutById(id: Long): WorkoutEntity?
 }

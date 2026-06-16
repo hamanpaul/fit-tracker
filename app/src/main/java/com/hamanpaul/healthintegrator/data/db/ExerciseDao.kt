@@ -14,6 +14,15 @@ interface ExerciseDao {
     @Query("SELECT * FROM exercises WHERE name LIKE '%' || :q || '%' ORDER BY name LIMIT 200")
     fun search(q: String): List<ExerciseEntity>
 
+    @Query("SELECT * FROM exercises WHERE nameZh LIKE '%' || :q || '%' OR name LIKE '%' || :q || '%' ORDER BY nameZh LIMIT 200")
+    fun searchZh(q: String): List<ExerciseEntity>
+
+    @Query("SELECT * FROM exercises WHERE family = :family ORDER BY nameZh")
+    fun byFamily(family: String): List<ExerciseEntity>
+
     @Query("SELECT * FROM exercises WHERE primaryMuscles LIKE '%' || :muscle || '%' ORDER BY name")
     fun byMuscle(muscle: String): List<ExerciseEntity>
+
+    @Query("SELECT * FROM exercises WHERE id IN (:ids)")
+    fun byIds(ids: List<String>): List<ExerciseEntity>
 }
