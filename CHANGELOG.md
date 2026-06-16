@@ -25,6 +25,7 @@
 - `CLAUDE.md` 加入「專案追蹤 (Project Tracker)」段（發想 / 架構 / 開發環境 / 里程碑進度 / 未完成・gating / 契約 / 文件索引），作為 repo 內 project tracker；paulsha-conventions 政策 checklist 與 `policy_version` 保留於上方。
 - 重訓 UX 重做設計 spec：`docs/superpowers/specs/2026-06-16-training-ux-mohot-redesign-design.md`（training-core v2，MOHOT 忠實復刻）。真機回饋驅動：動作庫保留 873 全翻 zh-tw 並歸 7 系（腿/胸/背/肩/臂/核心/其他）、session 明細卡片 + 可展開 set 表（reps/kg/休息/疲勞度）、疲勞度五級對應 RIR、`{地點}-{部位}-{日期}` 選擇式命名（地點可增改刪）、KCAL 由手填體重+MET 計。契約（`garmin-strength/v1`、`health-bodycomp/v1`）不變，疲勞度只存本地。`.gitignore` 加入 `docs/ref/`（MOHOT UI 參考截圖，不入 repo）。
 - OpenSpec change `2026-06-16-redesign-training-ux`：`training-core` 能力 v2 proposal / tasks / spec delta（MODIFIED 動作庫繁中化+7 系、session 名稱+每組疲勞度；ADDED 疲勞度↔RIR、選擇式命名、可增改刪地點、體重/MET 估 KCAL、單一動作參數回顧；`openspec validate --strict` 通過）。
+- 實作計畫：`docs/superpowers/plans/2026-06-16-training-ux-mohot-redesign.md`（18 tasks；Task 1–7 純核心 TDD：歸系/疲勞度↔RIR/KCAL/命名/地點/MOHOT 摘要字串/參數回顧聚合，Task 8–11 模型+繁中庫產生（glossary 翻譯器+§6 override）+Room v2+持久化，Task 12–17 Compose UI 重做+導覽，Task 18 全量驗證）。
 
 ### Fixed
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
