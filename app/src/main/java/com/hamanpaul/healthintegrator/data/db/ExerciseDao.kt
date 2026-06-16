@@ -22,4 +22,7 @@ interface ExerciseDao {
 
     @Query("SELECT * FROM exercises WHERE primaryMuscles LIKE '%' || :muscle || '%' ORDER BY name")
     fun byMuscle(muscle: String): List<ExerciseEntity>
+
+    @Query("SELECT * FROM exercises WHERE id IN (:ids)")
+    fun byIds(ids: List<String>): List<ExerciseEntity>
 }

@@ -24,6 +24,9 @@ class TrainingRepository(
     fun exercisesByFamily(family: String): List<Exercise> =
         exerciseDao.byFamily(family).map { it.toDomain() }
 
+    fun exercisesByIds(ids: List<String>): List<Exercise> =
+        exerciseDao.byIds(ids).map { it.toDomain() }
+
     fun exercisesByMuscle(muscle: String): List<Exercise> =
         exerciseDao.byMuscle(muscle).map { it.toDomain() }
 
