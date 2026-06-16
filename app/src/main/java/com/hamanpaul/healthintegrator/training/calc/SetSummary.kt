@@ -17,11 +17,13 @@ object SetSummary {
         return sb.toString()
     }
     private fun rangeI(v: List<Int>): String {
-        val lo = v.min(); val hi = v.max()
+        val lo = v.min()
+        val hi = v.max()
         return if (lo == hi) "$lo" else "$lo ~ $hi"
     }
     private fun rangeD(v: List<Double>): String {
-        val lo = v.min(); val hi = v.max()
+        val lo = v.min()
+        val hi = v.max()
         return if (lo == hi) fmt(lo) else "${fmt(lo)} ~ ${fmt(hi)}"
     }
     private fun fmt(d: Double): String =
