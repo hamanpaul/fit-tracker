@@ -42,3 +42,4 @@
 - code review（M2）修正：把已測的計算/prefs 接進 UI — Trends 顯示各次 session tonnage 趨勢、開啟自動倒數時記完一組起前景倒數、加 kg↔lb 單位切換鈕（原本僅後端就緒、UI 未接線）。
 - code review（M3 producer）修正：開始 workout 時重置匯出狀態（避免殘留到下一 session）、新增「重新匯出待校正」鈕（實現 spec 的「SMB 不可達可重試」）、匯出失敗加 `Log.w`、結束 workout 不再等 SMB 即回首頁。
 - OpenSpec archive（M3 producer merge 後）：`add-garmin-strength-export` 封存至 `openspec/changes/archive/`，spec delta 併入 `openspec/specs/garmin-strength-export/` baseline。
+- OpenSpec archive（重訓 UX 重做 PR #7 merge 後）：`2026-06-16-redesign-training-ux` 封存至 `openspec/changes/archive/`，spec delta（MODIFIED 動作庫繁中化+7 系、session 名稱+每組疲勞度；ADDED 疲勞度↔RIR、選擇式命名、可增改刪地點、體重/MET 估 KCAL、單一動作參數回顧）併入 `openspec/specs/training-core/` baseline；`openspec validate --specs` 3 specs 全綠。
