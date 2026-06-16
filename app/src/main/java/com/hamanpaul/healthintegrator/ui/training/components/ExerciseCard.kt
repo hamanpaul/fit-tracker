@@ -1,0 +1,59 @@
+package com.hamanpaul.healthintegrator.ui.training.components
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Card
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import com.hamanpaul.healthintegrator.training.calc.SetSummary
+import com.hamanpaul.healthintegrator.training.model.Exercise
+import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+
+private val Orange = Color(0xFFFF9800)
+
+/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表。 */
+@Composable
+fun ExerciseCard(
+    exercise: Exercise,
+    sets: List<WorkoutSet>,
+    unit: WeightUnit,
+    expanded: Boolean,
+    onToggle: () -> Unit,
+    editable: Boolean,
+    onAddSet: () -> Unit,
+    onHistory: () -> Unit,
+    setRows: @Composable () -> Unit,
+) {
+    Card(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+        Column(Modifier.fillMaxWidth().clickable(onClick = onToggle).padding(12.dp)) {
+            Text(exercise.nameZh)
+            Text(exercise.name, color = Orange)
+            Text(SetSummary.line(sets, unit), color = Orange)
+        }
+        if (expanded) {
+            Column(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text("#", Modifier.weight(0.5f))
+                    Text("reps", Modifier.weight(1f))
+                    Text("kg", Modifier.weight(1f))
+                    Text("休息", Modifier.weight(1f))
+                    Text("疲勞度", Modifier.weight(1f))
+                }
+                setRows()
+                Row {
+                    if (editable) TextButton(onClick = onAddSet) { Text("＋ 加組") }
+                    TextButton(onClick = onHistory) { Text("參數回顧") }
+                }
+            }
+        }
+    }
+}
