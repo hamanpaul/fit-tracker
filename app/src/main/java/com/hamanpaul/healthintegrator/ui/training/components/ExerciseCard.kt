@@ -44,7 +44,7 @@ fun ExerciseCard(
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("#", Modifier.weight(0.5f))
                     Text("reps", Modifier.weight(1f))
-                    Text("kg", Modifier.weight(1f))
+                    Text(unit.label, Modifier.weight(1f))
                     Text("休息", Modifier.weight(1f))
                     Text("疲勞度", Modifier.weight(1f))
                 }

@@ -76,6 +76,7 @@ fun TrainingRoot() {
                     TextButton(onClick = {
                         screen = when (screen) {
                             is Screen.Picker, is Screen.History -> Screen.Detail
+                            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Home
                             else -> Screen.Home
                         }
                     }) { Text("←") }

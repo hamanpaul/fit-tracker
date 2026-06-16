@@ -21,12 +21,13 @@ fun SetTableRow(
     rest: String, onRest: (String) -> Unit,
     fatigue: Fatigue?, onFatigue: (Fatigue?) -> Unit,
     editable: Boolean,
+    weightLabel: String = "kg",
 ) {
     Column(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
         if (editable) {
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 OutlinedTextField(reps, onReps, label = { Text("reps") }, modifier = Modifier.weight(1f))
-                OutlinedTextField(weight, onWeight, label = { Text("kg") }, modifier = Modifier.weight(1f))
+                OutlinedTextField(weight, onWeight, label = { Text(weightLabel) }, modifier = Modifier.weight(1f))
                 OutlinedTextField(rest, onRest, label = { Text("休息") }, modifier = Modifier.weight(1f))
             }
             FatigueChips(fatigue, onFatigue)
