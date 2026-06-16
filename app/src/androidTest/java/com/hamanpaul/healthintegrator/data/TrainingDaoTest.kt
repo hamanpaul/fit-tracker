@@ -52,4 +52,21 @@ class TrainingDaoTest {
         assertEquals(60.0, sets[0].weightKg, 0.0)
         assertEquals(90, sets[0].restSeconds)
     }
+
+    @Test fun seed_has_zh_and_family_for_all() {
+        ExerciseSeeder(ctx, db.exerciseDao()).seedIfEmpty()
+        assertEquals(873, db.exerciseDao().count())
+        val leg = db.exerciseDao().byFamily("腿")
+        assertTrue("腿系應有動作", leg.isNotEmpty())
+        assertTrue("腿系動作應有中文名", leg.all { it.nameZh.isNotBlank() })
+    }
+
+    @Test fun set_round_trip_keeps_fatigue_and_name() {
+        val wDao = db.workoutDao()
+        val wid = wDao.insertWorkout(WorkoutEntity(name = "稻妻-腿-2026-06-16", startedAt = 1000, finishedAt = null, note = null))
+        wDao.insertSet(WorkoutSetEntity(workoutId = wid, exerciseId = "Barbell_Squat", setIndex = 1,
+            weightKg = 100.0, reps = 5, restSeconds = 120, fatigue = "SPENT", completedAt = 1100))
+        assertEquals("SPENT", wDao.setsFor(wid).single().fatigue)
+        assertEquals("稻妻-腿-2026-06-16", wDao.workoutById(wid)!!.name)
+    }
 }

@@ -23,4 +23,22 @@ class ExerciseJsonTest {
         assertEquals(2, b.instructions.size)
         assertEquals(null, list[1].equipment) // 缺欄位容錯
     }
+
+    @Test fun parses_nameZh_and_classifies_family() {
+        val json = """
+          [{"id":"Barbell_Squat","name":"Barbell Squat","nameZh":"槓鈴-深蹲",
+            "primaryMuscles":["quadriceps"]}]
+        """.trimIndent()
+        val ex = ExerciseJson.parse(json).single()
+        assertEquals("Barbell_Squat", ex.id)
+        assertEquals("槓鈴-深蹲", ex.nameZh)
+        assertEquals("腿", ex.family)
+    }
+
+    @Test fun missing_nameZh_falls_back_to_english_name() {
+        val json = """[{"id":"X","name":"Foo Bar","primaryMuscles":["chest"]}]"""
+        val ex = ExerciseJson.parse(json).single()
+        assertEquals("Foo Bar", ex.nameZh)
+        assertEquals("胸", ex.family)
+    }
 }

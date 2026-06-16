@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.training.data
 
+import com.hamanpaul.healthintegrator.training.library.FamilyClassifier
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer
@@ -9,6 +10,7 @@ import kotlinx.serialization.json.Json
 private data class ExerciseDto(
     val id: String,
     val name: String,
+    val nameZh: String? = null,
     val category: String? = null,
     val primaryMuscles: List<String> = emptyList(),
     val secondaryMuscles: List<String> = emptyList(),
@@ -28,6 +30,8 @@ object ExerciseJson {
                 Exercise(
                     id = it.id,
                     name = it.name,
+                    nameZh = it.nameZh?.takeIf { z -> z.isNotBlank() } ?: it.name,
+                    family = FamilyClassifier.classify(it.primaryMuscles),
                     category = it.category,
                     primaryMuscles = it.primaryMuscles,
                     secondaryMuscles = it.secondaryMuscles,
