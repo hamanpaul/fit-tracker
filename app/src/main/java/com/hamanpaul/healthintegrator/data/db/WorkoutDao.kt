@@ -22,4 +22,12 @@ interface WorkoutDao {
 
     @Query("SELECT * FROM workouts WHERE id = :id")
     fun workoutById(id: Long): WorkoutEntity?
+
+    @Insert fun insertWorkoutExercise(we: WorkoutExerciseEntity): Long
+
+    @Query("SELECT * FROM workout_exercises WHERE workoutId = :id ORDER BY actionIndex")
+    fun exercisesForWorkout(id: Long): List<WorkoutExerciseEntity>
+
+    @Query("SELECT * FROM workout_sets WHERE workoutExerciseId = :weId ORDER BY setIndex")
+    fun setsForWorkoutExercise(weId: Long): List<WorkoutSetEntity>
 }
