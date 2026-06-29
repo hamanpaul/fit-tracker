@@ -39,6 +39,12 @@
   - 契約 `garmin-strength/v1`（`exercise_id` 仍為原 slug）、`health-bodycomp/v1` 不變；疲勞度只存本地、不進 payload。
   - 驗證：**50 JVM 單元** + **9 模擬器 instrumented**（seed 873 全有 nameZh/family、fatigue/name round-trip、prefs round-trip、既有 M1/M2 回歸）全綠；`assembleDebug` 綠；`policy_check` 無 failure。
 
+### Changed
+- 重訓 training-core v3 P4.1 原子 index 指派 + @Relation 查詢重構（hardening）：`WorkoutDao.insertActionNext` 與 `insertSetNext` 改以 `@Transaction` + `SELECT MAX(...)+1` 原子指派 actionIndex / setIndex，消除多執行緒 race；`actionsForWorkout` N+1 查詢改以 `@Relation` 單次載入（`ActionWithSets` data class + `actionsWithSets` DAO 方法）。無 DB schema 或版本變更。
+
+### Removed
+- 重訓 training-core v3 P4.2 死碼清理：`Calories`（class + unit tests）、`RestCountdown`（class + tests）、`SessionNaming`（class + tests）、`TrainingRepository.startWorkout`、auto-countdown 設定端到端（`TrainingPrefs.autoRestCountdownEnabled`/`defaultRestSeconds` 存取器、`SettingsScreen` 倒數切換開關、`TrainingRoot` 相關狀態）全部移除；程式碼不再保留任何 calories 估算或 auto-countdown 基建。
+
 ### Fixed
 - 重訓 UI P4.3 UX 小修（P4 polish）：(1) 卡片展開狀態跨導覽持久化（`expandedAction` hoisted 至 `TrainingRoot`，返回 EditValue/Picker 時展開卡維持）；(2) `EditValue` null-rest 修正（`initialRest == null` 且未觸碰步進器時 `onConfirm` 傳回 `null` 而非 `0`）；(3) EditValue 重量顯示去除 trailing `.0`（`fmt` 函式，傳給 `onConfirm` 的 kg 值精度不變）；(4) `TrainingRoot Create` 雙重 `System.currentTimeMillis()` 改為計算一次；(5) 頂 bar 標題 Day/Create 畫面改顯示日期字串（`s.date.toString()`），取代舊 sessionName。
 

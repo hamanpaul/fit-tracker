@@ -61,7 +61,7 @@ policy_version: 1.0.0
 
 # 專案追蹤 (Project Tracker)
 
-> 更新：2026-06-15。Android-first 健康整合 App，`health-tracker` 生態延伸。
+> 更新：2026-06-30。Android-first 健康整合 App，`health-tracker` 生態延伸。
 
 ## 發想
 
@@ -91,10 +91,11 @@ policy_version: 1.0.0
 | **M1** 體脂 sync | ✅ merged + archived | producer：HC 體重/體脂 → `health-bodycomp/v1` → SMB；每日 21:30 WorkManager + 去重 | 單元 + 真實 Samba SMB 整合 + 模擬器 WorkManager；e2e 抓到並修 SMB `ACCESS_DENIED` rename bug | #1, archive #3 |
 | **M2** 重訓核心 | ✅ merged + archived | free-exercise-db 873 動作庫（離線 seed Room）、session 組數記錄、kg↔lb、tonnage / Epley est-1RM / PR、休息（手動 + 自動倒數選項預設關） | 純核心 TDD（Epley reps==1 bug 由紅燈抓到）+ 模擬器 Room instrumented | #2, archive #3 |
 | **M3** Garmin 校正（producer） | ✅ merged + archived | producer：workout 結束自動匯出 `garmin-strength/v1` → SMB；抽出通用 `SmbFileDropper` | 純 payload/映射 TDD + Samba 回歸 | #4, archive #5 |
+| **training-core v3** MoHot 重設計（P1–P4） | ⏳ P4 PR in progress | P1：三層 `Workout→WorkoutExercise(Action)→WorkoutSet` Room 模型 + `createWorkout`/`addAction`/`addSetToAction`（Room v2→v3）。P2：月曆首頁（Sunday-first 月格 + 彩色 workout 標記 + 月導覽）＋ `DayView`＋`CreateWorkout`（6 色 + subject + `scheduledDate`）。P3：6 段 RPE（MoHot）、`MovementPattern` 分類、multi-add picker（`+N`）、`EditValue` 步進器、`SessionDetail` 重接 Action 卡（統計列 動作數＋訓練量KG；KCAL + stopwatch 移除）。P4 polish：`@Transaction+MAX+1` 原子 index 指派、`@Relation` 取代 N+1 查詢、`Calories`/`RestCountdown`/`SessionNaming`/auto-countdown 設定全清、UX 小修（展開持久化、null-rest、重量格式、date title）。DB 無 schema 版本變更（P4）。 | P1 NewSetDefaultsTest+WorkoutExerciseDaoTest+TrainingRepositoryActionTest（JVM+instrumented）；P2 CalendarMonthTest+CalendarMappingTest+CreateWorkoutFieldsTest；P3 FatigueRpeTest+MovementPatternTest+UpdateSetTest；P4 全回歸（`assembleDebug` 綠） | #10 (P1), #11 (P2), #12 (P3), P4 this PR |
 
-- 累計測試：**28 JVM unit + 5 模擬器 instrumented**，全綠。
+- 累計測試：**28 JVM unit + 5 模擬器 instrumented**（M1–M3 core）+ training-core v3 P1–P3 追加；`assembleDebug` 全綠。
 - spec baseline：`openspec/specs/{bodycomp-sync, training-core, garmin-strength-export}/`。
-- `main` 為單一真實來源；0 active openspec changes、0 open PR。
+- active openspec change：`2026-06-30-training-list-polish`（P4 polish，待 PR merge 後 archive）。
 
 ## 未完成 / 待完成 / Gating
 
