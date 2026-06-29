@@ -53,7 +53,6 @@ fun TrainingRoot() {
     val prefs = remember { TrainingPrefs(context) }
 
     var unit by remember { mutableStateOf(WeightUnit.KG) }
-    var autoCountdown by remember { mutableStateOf(false) }
     var screen by remember { mutableStateOf<Screen>(Screen.Calendar) }
     var month by remember { mutableStateOf(YearMonth.now()) }
 
@@ -69,7 +68,6 @@ fun TrainingRoot() {
             ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao()).seedIfEmpty()
         }
         unit = prefs.weightUnit()
-        autoCountdown = prefs.autoRestCountdownEnabled()
     }
 
     fun openWorkout(id: Long) {
@@ -179,8 +177,6 @@ fun TrainingRoot() {
                     prefs = prefs,
                     unit = unit,
                     onUnit = { unit = it },
-                    autoCountdown = autoCountdown,
-                    onAutoCountdown = { autoCountdown = it },
                 )
                 Screen.Edit -> {
                     val es = editingSet

@@ -35,9 +35,6 @@ class TrainingRepository(
 
     fun allExercises(): List<Exercise> = exerciseDao.all().map { it.toDomain() }
 
-    fun startWorkout(startedAt: Long, name: String? = null): Long =
-        workoutDao.insertWorkout(WorkoutEntity(startedAt = startedAt, finishedAt = null, note = null, name = name))
-
     fun addSet(workoutId: Long, set: WorkoutSet): Long =
         workoutDao.insertSet(
             WorkoutSetEntity(

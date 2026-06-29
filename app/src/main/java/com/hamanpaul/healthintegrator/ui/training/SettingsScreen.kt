@@ -33,8 +33,6 @@ fun SettingsScreen(
     prefs: TrainingPrefs,
     unit: WeightUnit,
     onUnit: (WeightUnit) -> Unit,
-    autoCountdown: Boolean,
-    onAutoCountdown: (Boolean) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
     var bw by remember { mutableStateOf("") }
@@ -71,9 +69,6 @@ fun SettingsScreen(
                 }
             }
         }
-        Button(onClick = {
-            val v = !autoCountdown; scope.launch { prefs.setAutoRestCountdown(v) }; onAutoCountdown(v)
-        }) { Text(if (autoCountdown) "自動倒數:開" else "自動倒數:關") }
         Text("地點")
         locations.forEach { loc ->
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
