@@ -6,6 +6,7 @@
 ## [Unreleased]
 
 ### Added
+- Launcher app icon（修復桌面無圖示）：新增向量 adaptive launcher icon（minSdk 26，純 adaptive-icon、無 PNG/mipmap-密度資料夾）。`res/mipmap-anydpi-v26/ic_launcher.xml` + `ic_launcher_round.xml`（含 `monochrome`，支援 Android 13+ themed icon）；`res/drawable/ic_launcher_background.xml` 為 app 主題紫 `#6750A4`（Material3 預設 primary，即畫面按鈕的紫）純色背景；`res/drawable/ic_launcher_foreground.xml` 為白色置中啞鈴（108×108 viewport，圖形控制在中央安全區）。`AndroidManifest.xml` `<application>` 接上 `android:icon` / `android:roundIcon`。驗證：`assembleDebug` 綠、`aapt dump badging` 確認 `application-icon-*` 指向 `res/.../ic_launcher`、模擬器安裝後 launcher 顯示紫底白啞鈴圖示。
 - 初始化 `health-integrator` repo：README、Android `.gitignore`、paulsha-conventions policy 檔（`.paul-project.yml`、`VERSION`、4 份 agent convention 檔、`.github/pull_request_template.md`）、OpenSpec scaffold。
 - M1 設計 spec：`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`（Health Connect 體重體脂 → NAS notes via SMB drop；含 3 里程碑拆解與決策紀錄）。
 - OpenSpec change `2026-06-14-add-bodycomp-sync-app`：M1 producer 端（Android App body-comp sync）proposal / tasks / `bodycomp-sync` spec delta（`openspec validate --strict` 通過）。
