@@ -7,4 +7,7 @@ data class Workout(
     val finishedAt: Long? = null,
     val note: String? = null,
     val sets: List<WorkoutSet> = emptyList(),
+    val subject: String? = null,
+    val colorLabel: String? = null,
+    val scheduledDate: String? = null,
 )
