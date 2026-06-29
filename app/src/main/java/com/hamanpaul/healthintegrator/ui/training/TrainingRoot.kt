@@ -171,10 +171,17 @@ fun TrainingRoot() {
                         )
                     }
                 }
-                Screen.Picker -> ExercisePicker(repo) { ex ->
-                    if (sessionExercises.none { it.id == ex.id }) sessionExercises = sessionExercises + ex
-                    screen = Screen.Detail
-                }
+                Screen.Picker -> ExercisePicker(
+                    repo = repo,
+                    onAdd = { ex ->
+                        scope.launch {
+                            withContext(Dispatchers.IO) {
+                                workoutId?.let { repo.addAction(it, ex.id) }
+                            }
+                        }
+                    },
+                    onDone = { screen = Screen.Detail },
+                )
                 is Screen.History -> ExerciseHistoryScreen(repo, unit, s.exercise)
                 Screen.Settings -> SettingsScreen(
                     prefs = prefs,
