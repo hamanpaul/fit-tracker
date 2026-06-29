@@ -32,6 +32,8 @@ class TrainingRepository(
     fun exercisesByMuscle(muscle: String): List<Exercise> =
         exerciseDao.byMuscle(muscle).map { it.toDomain() }
 
+    fun allExercises(): List<Exercise> = exerciseDao.all().map { it.toDomain() }
+
     fun startWorkout(startedAt: Long, name: String? = null): Long =
         workoutDao.insertWorkout(WorkoutEntity(startedAt = startedAt, finishedAt = null, note = null, name = name))
 
@@ -100,6 +102,9 @@ class TrainingRepository(
         )
     }
 
+    fun updateSet(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: Fatigue?) =
+        workoutDao.updateSetValues(setId, reps, weightKg, restSeconds, fatigue?.name)
+
     fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
         workoutDao.exercisesForWorkout(workoutId).map { we ->
             WorkoutExercise(
@@ -116,7 +121,7 @@ private fun ExerciseEntity.toDomain() = Exercise(
 )
 
 private fun WorkoutSetEntity.toDomain() = WorkoutSet(
-    exerciseId = exerciseId, setIndex = setIndex, weightKg = weightKg, reps = reps,
+    id = id, exerciseId = exerciseId, setIndex = setIndex, weightKg = weightKg, reps = reps,
     restSeconds = restSeconds,
     fatigue = fatigue?.let { runCatching { Fatigue.valueOf(it) }.getOrNull() },
     completedAt = completedAt,

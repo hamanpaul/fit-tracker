@@ -23,6 +23,7 @@ import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -37,6 +38,7 @@ private sealed interface Screen {
     data object Picker : Screen
     data class History(val exercise: Exercise) : Screen
     data object Settings : Screen
+    data object Edit : Screen
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -52,7 +54,6 @@ fun TrainingRoot() {
 
     var unit by remember { mutableStateOf(WeightUnit.KG) }
     var autoCountdown by remember { mutableStateOf(false) }
-    var defaultRest by remember { mutableStateOf(90) }
     var screen by remember { mutableStateOf<Screen>(Screen.Calendar) }
     var month by remember { mutableStateOf(YearMonth.now()) }
 
@@ -60,8 +61,8 @@ fun TrainingRoot() {
     var startedAt by remember { mutableStateOf(0L) }
     var finishedAt by remember { mutableStateOf<Long?>(null) }
     var sessionName by remember { mutableStateOf("") }
-    var sessionExercises by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var editable by remember { mutableStateOf(true) }
+    var editingSet by remember { mutableStateOf<WorkoutSet?>(null) }
 
     LaunchedEffect(Unit) {
         withContext(Dispatchers.IO) {
@@ -69,21 +70,16 @@ fun TrainingRoot() {
         }
         unit = prefs.weightUnit()
         autoCountdown = prefs.autoRestCountdownEnabled()
-        defaultRest = prefs.defaultRestSeconds()
     }
 
     fun openWorkout(id: Long) {
         scope.launch {
             val w = withContext(Dispatchers.IO) { repo.workoutById(id) }
             if (w != null) {
-                val sets = withContext(Dispatchers.IO) { repo.setsFor(id) }
-                val ids = sets.map { it.exerciseId }.distinct()
-                val exs = withContext(Dispatchers.IO) { repo.exercisesByIds(ids) }
                 workoutId = id
                 startedAt = w.startedAt
                 finishedAt = w.finishedAt
                 sessionName = w.name ?: w.subject ?: "(未命名)"
-                sessionExercises = ids.mapNotNull { eid -> exs.find { it.id == eid } }
                 editable = w.finishedAt == null
                 screen = Screen.Detail
             }
@@ -104,7 +100,7 @@ fun TrainingRoot() {
                         screen = when (val s = screen) {
                             is Screen.Day -> Screen.Calendar
                             is Screen.Create -> Screen.Day(s.date)
-                            is Screen.Picker, is Screen.History -> Screen.Detail
+                            is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
                             is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
                             else -> Screen.Calendar
                         }
@@ -143,7 +139,6 @@ fun TrainingRoot() {
                         startedAt = System.currentTimeMillis()
                         finishedAt = null
                         sessionName = subject
-                        sessionExercises = emptyList()
                         editable = true
                         screen = Screen.Detail
                     }
@@ -155,26 +150,30 @@ fun TrainingRoot() {
                     } else {
                         SessionDetailScreen(
                             repo = repo,
-                            prefs = prefs,
                             unit = unit,
-                            autoCountdown = autoCountdown,
-                            defaultRest = defaultRest,
                             workoutId = id,
                             startedAt = startedAt,
                             finishedAt = finishedAt,
                             name = sessionName,
-                            exercises = sessionExercises,
                             editable = editable,
                             onPickExercise = { screen = Screen.Picker },
                             onHistory = { ex -> screen = Screen.History(ex) },
                             onFinish = { workoutId = null; screen = Screen.Calendar },
+                            onEditSet = { _, set -> editingSet = set; screen = Screen.Edit },
                         )
                     }
                 }
-                Screen.Picker -> ExercisePicker(repo) { ex ->
-                    if (sessionExercises.none { it.id == ex.id }) sessionExercises = sessionExercises + ex
-                    screen = Screen.Detail
-                }
+                Screen.Picker -> ExercisePicker(
+                    repo = repo,
+                    onAdd = { ex ->
+                        scope.launch {
+                            withContext(Dispatchers.IO) {
+                                workoutId?.let { repo.addAction(it, ex.id) }
+                            }
+                        }
+                    },
+                    onDone = { screen = Screen.Detail },
+                )
                 is Screen.History -> ExerciseHistoryScreen(repo, unit, s.exercise)
                 Screen.Settings -> SettingsScreen(
                     prefs = prefs,
@@ -183,6 +182,29 @@ fun TrainingRoot() {
                     autoCountdown = autoCountdown,
                     onAutoCountdown = { autoCountdown = it },
                 )
+                Screen.Edit -> {
+                    val es = editingSet
+                    if (es != null) {
+                        EditValue(
+                            initialReps = es.reps,
+                            initialWeightKg = es.weightKg,
+                            initialRest = es.restSeconds,
+                            initialFatigue = es.fatigue,
+                            unit = unit,
+                            onConfirm = { reps, w, rest, fat ->
+                                scope.launch {
+                                    withContext(Dispatchers.IO) {
+                                        repo.updateSet(es.id, reps, w, rest, fat)
+                                    }
+                                    screen = Screen.Detail
+                                }
+                            },
+                            onCancel = { screen = Screen.Detail },
+                        )
+                    } else {
+                        LaunchedEffect(Unit) { screen = Screen.Detail }
+                    }
+                }
             }
         }
     }

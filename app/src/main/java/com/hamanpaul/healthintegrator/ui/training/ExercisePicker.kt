@@ -2,33 +2,45 @@ package com.hamanpaul.healthintegrator.ui.training
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.library.FamilyClassifier
+import com.hamanpaul.healthintegrator.training.library.MovementPattern
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+private enum class BrowseMode { SEARCH, FAMILY, PATTERN }
+
 @Composable
-fun ExercisePicker(repo: TrainingRepository, onPick: (Exercise) -> Unit) {
+fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: () -> Unit) {
+    var browseMode by remember { mutableStateOf(BrowseMode.SEARCH) }
     var query by remember { mutableStateOf("") }
     var expandedFamily by remember { mutableStateOf<String?>(null) }
     var familyItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var searchItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
+    var allExercises by remember { mutableStateOf<List<Exercise>>(emptyList()) }
+    var selectedPattern by remember { mutableStateOf<MovementPattern?>(null) }
+    var addedCount by remember { mutableStateOf(mapOf<String, Int>()) }
 
     LaunchedEffect(query) {
         searchItems = if (query.isBlank()) emptyList()
@@ -39,35 +51,121 @@ fun ExercisePicker(repo: TrainingRepository, onPick: (Exercise) -> Unit) {
         familyItems = emptyList() // 切系時先清空，避免閃到上一系的清單
         familyItems = withContext(Dispatchers.IO) { repo.exercisesByFamily(f) }
     }
+    LaunchedEffect(Unit) {
+        allExercises = withContext(Dispatchers.IO) { repo.allExercises() }
+    }
 
     Column(Modifier.fillMaxWidth()) {
-        OutlinedTextField(query, { query = it }, label = { Text("搜尋動作") }, modifier = Modifier.fillMaxWidth())
+        // Top bar: mode chips + 完成 button
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            BrowseMode.entries.forEach { mode ->
+                val label = when (mode) {
+                    BrowseMode.SEARCH -> "搜尋"
+                    BrowseMode.FAMILY -> "系"
+                    BrowseMode.PATTERN -> "型態"
+                }
+                FilterChip(
+                    selected = browseMode == mode,
+                    onClick = { browseMode = mode },
+                    label = { Text(label) },
+                    modifier = Modifier.padding(end = 4.dp),
+                )
+            }
+            Spacer(Modifier.weight(1f))
+            TextButton(onClick = onDone) { Text("完成") }
+        }
+
+        // Search field (only in SEARCH mode)
+        if (browseMode == BrowseMode.SEARCH) {
+            OutlinedTextField(
+                query, { query = it },
+                label = { Text("搜尋動作") },
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp),
+            )
+        }
+
         LazyColumn {
-            if (query.isBlank()) {
-                FamilyClassifier.ALL.forEach { family ->
-                    item {
-                        Text(
-                            "$family 系",
-                            modifier = Modifier.fillMaxWidth()
-                                .clickable { expandedFamily = if (expandedFamily == family) null else family }
-                                .padding(12.dp),
-                        )
-                    }
-                    if (expandedFamily == family) {
-                        items(familyItems) { ex -> ExercisePickRow(ex) { onPick(ex) } }
+            when (browseMode) {
+                BrowseMode.SEARCH -> {
+                    items(searchItems) { ex ->
+                        ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
+                            onAdd(ex)
+                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                        }
                     }
                 }
-            } else {
-                items(searchItems) { ex -> ExercisePickRow(ex) { onPick(ex) } }
+
+                BrowseMode.FAMILY -> {
+                    FamilyClassifier.ALL.forEach { family ->
+                        item {
+                            Text(
+                                "$family 系",
+                                modifier = Modifier.fillMaxWidth()
+                                    .clickable {
+                                        expandedFamily = if (expandedFamily == family) null else family
+                                    }
+                                    .padding(12.dp),
+                            )
+                        }
+                        if (expandedFamily == family) {
+                            items(familyItems) { ex ->
+                                ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
+                                    onAdd(ex)
+                                    addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                                }
+                            }
+                        }
+                    }
+                }
+
+                BrowseMode.PATTERN -> {
+                    item {
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            MovementPattern.ALL.forEach { pattern ->
+                                FilterChip(
+                                    selected = selectedPattern == pattern,
+                                    onClick = {
+                                        selectedPattern = if (selectedPattern == pattern) null else pattern
+                                    },
+                                    label = { Text(pattern.label) },
+                                    modifier = Modifier.padding(end = 4.dp),
+                                )
+                            }
+                        }
+                    }
+                    val filtered = selectedPattern?.let { p ->
+                        allExercises.filter { MovementPattern.classify(it) == p }
+                    } ?: emptyList()
+                    items(filtered) { ex ->
+                        ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
+                            onAdd(ex)
+                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                        }
+                    }
+                }
             }
         }
     }
 }
 
 @Composable
-private fun ExercisePickRow(ex: Exercise, onClick: () -> Unit) {
-    Column(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(12.dp)) {
-        Text(ex.nameZh)
-        Text(ex.name, color = Color(0xFFFF9800))
+private fun ExercisePickRow(ex: Exercise, count: Int, onAdd: () -> Unit) {
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(ex.nameZh)
+            Text(ex.name, color = Color(0xFFFF9800))
+        }
+        TextButton(onClick = onAdd) {
+            Text(if (count == 0) "＋" else "+$count")
+        }
     }
 }

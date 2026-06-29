@@ -60,19 +60,11 @@ App SHALL 讓使用者記錄訓練 session：session 具 nullable 排程欄位�
 - **THEN** 新組帶入標準預設：10 reps / 0 kg / 30 sec / WARMUP 疲勞度（可改）
 
 ### Requirement: Manual rest entry with optional auto-countdown default off
-App SHALL 允許手動輸入每組休息秒數；自動倒數計時為設定且**預設關閉**。
+App SHALL 將每組休息秒數以 EditValue 步進器手動輸入並存於該組；移除 session 內的休息 stopwatch 與自動倒數觸發。
 
-#### Scenario: 手動輸入休息
-- **WHEN** 使用者於一組輸入休息秒數
-- **THEN** 該值存入該組 `restSeconds`
-
-#### Scenario: 自動倒數預設關閉
-- **WHEN** 自動倒數設定維持預設
-- **THEN** 記完一組不自動起算倒數
-
-#### Scenario: 開啟自動倒數
-- **WHEN** 使用者開啟自動倒數設定並記完一組
-- **THEN** App 以該組休息秒數或設定的預設秒數起算前景倒數
+#### Scenario: 無休息 stopwatch
+- **WHEN** 使用者記完一組
+- **THEN** 不觸發任何 stopwatch 或倒數；休息秒數僅作為該組記錄值
 
 ### Requirement: Training-volume trends
 App SHALL 由已記錄資料計算訓練量趨勢：session tonnage、每動作 est-1RM 與 PR。
@@ -94,19 +86,19 @@ App SHALL 支援 kg↔lb 的顯示與輸入換算，內部儲存與計算一律 
 - **AND** 趨勢與既有資料不因切換單位而改變底層 kg 值
 
 ### Requirement: Per-set fatigue rating mapped to RIR
-App SHALL 讓每組可選記疲勞度（MOHOT 五級），各級對應 RIR；疲勞度只存本地。
+App SHALL 讓每組可選記強度，採 MoHot 6 段 RPE 量表（取代原 RIR 五級）；強度只存本地，不影響 garmin payload。
 
-#### Scenario: 記錄疲勞度
-- **WHEN** 使用者於一組選擇疲勞度
-- **THEN** 以五級之一存入該組 `fatigue`：暖身(RIR 4)/普通(RIR 3)/保留次數(RIR 2)/疲累(RIR 1)/嫑嫑(RIR 0)
+#### Scenario: 記錄 RPE 段
+- **WHEN** 使用者於一組選擇強度
+- **THEN** 以 MoHot 6 段之一存入該組 `fatigue`：Warm-Up / 1–3 Easy / 4–6 Moderate / 7–8 Hard / 9 Very Hard / 10 Maximal
 
-#### Scenario: 疲勞度可不填
-- **WHEN** 使用者未選疲勞度
+#### Scenario: 強度可不填
+- **WHEN** 使用者未選強度
 - **THEN** 該組 `fatigue` 為空，不影響存檔
 
-#### Scenario: 疲勞度不外送
+#### Scenario: 強度不外送
 - **WHEN** session 結束匯出 `garmin-strength/v1`
-- **THEN** payload 不含疲勞度（僅 `exercise_id`/`set_index`/`weight_kg`/`reps`）
+- **THEN** payload 不含強度（僅 `exercise_id`/`set_index`/`weight_kg`/`reps`）
 
 ### Requirement: Session naming from location, body parts, and date
 App SHALL 以 `{地點}-{部位}-{日期}` 組成 session 名稱，全部用選的，組後可手改。
@@ -131,15 +123,11 @@ App SHALL 維護可增/改/刪的地點清單，持久化於本地，供 session
 - **THEN** 變更持久化，後續命名即時反映
 
 ### Requirement: Per-session estimated calories from bodyweight and MET
-App SHALL 由手填體重與 MET 估算每 session 消耗量 KCAL。
+App SHALL 不再於 SessionDetail 統計列顯示 KCAL；統計列僅顯示 動作數（WorkoutExercise 數量）與 訓練量KG（Σ weightKg × reps）。Calories 計算工具保留於程式碼，但不再呈現於 UI。
 
-#### Scenario: KCAL 估算
-- **WHEN** session 有開始/結束時間，且已設定體重與 MET
-- **THEN** KCAL = MET × 體重kg × 時長小時（時長由 started/finished 求得）
-
-#### Scenario: 體重來源
-- **WHEN** 設定體重
-- **THEN** 以手填為主；Health Connect 可用時可由 HC 撈（依賴 #4 修復）
+#### Scenario: 統計列顯示
+- **WHEN** 使用者在 SessionDetail 查看統計
+- **THEN** 僅顯示 動作數 與 訓練量KG；不顯示 KCAL
 
 ### Requirement: Per-exercise history review
 App SHALL 提供單一動作的歷史檢視（參數回顧）：按日期列出歷次該動作的組數摘要。
@@ -195,4 +183,45 @@ App SHALL 以 pure-JVM 邏輯建立 Sunday-first 月格（`CalendarMonth.weeks`�
 #### Scenario: workout 歸日規則
 - **WHEN** `CalendarMapping.toCalendarWorkouts` 轉換 workout 清單
 - **THEN** 有 `scheduledDate` 者歸 scheduledDate；無則 fallback 至 `startedAt` 日；`subject` 空時 fallback 至 `name`；`color` 由 `colorLabel` 映射至 `WorkoutColor`
+
+### Requirement: Multi-add exercise picker with movement-pattern browse
+App SHALL 提供多加動作 picker：可用 `+N` 計數器重複選同一動作（允許重複，停留清單），按「完成」才返回；並提供「動作型態」movement-pattern（推/拉/下肢/核心/其他）瀏覽分頁，與搜尋 + 系-family 並列。
+
+#### Scenario: 多加 +N 計數器
+- **WHEN** 使用者在 ExercisePicker 連續點同一動作
+- **THEN** 該動作 `+N` 計數器累加（N ≥ 1），picker 停留清單不自動返回
+
+#### Scenario: 完成才返回
+- **WHEN** 使用者按「完成」
+- **THEN** 所有選中動作（含重複數量）一次傳回呼叫方，picker 關閉
+
+#### Scenario: movement-pattern 瀏覽
+- **WHEN** 使用者切換至「動作型態」分頁
+- **THEN** 依 MovementPattern（推/拉/下肢/核心/其他）分組呈現動作清單，可搭配搜尋
+
+### Requirement: Per-set EditValue stepper editor
+App SHALL 提供 per-set 步進編輯畫面（EditValue）：reps / weight（kg↔lb）/ rest / RPE 各自可步進調整，結果存回 `repo.updateSet`。
+
+#### Scenario: 點組開 EditValue
+- **WHEN** 使用者在 SessionDetail 點某一組
+- **THEN** 開啟 EditValue 畫面，顯示該組的 reps/weight/rest/RPE 當前值
+
+#### Scenario: 步進編輯存回 DB
+- **WHEN** 使用者在 EditValue 調整值並確認
+- **THEN** 呼叫 `repo.updateSet`，更新 DB 中對應 WorkoutSet，SessionDetail 隨後反映最新值
+
+#### Scenario: 重量單位連動
+- **WHEN** 使用者目前單位設為 lb
+- **THEN** EditValue weight 步進器顯示 lb 換算值，儲存時轉回 kg
+
+### Requirement: Action-model session detail with duplicate cards
+App SHALL 在 SessionDetail 為每個 WorkoutExercise（Action）渲染獨立動作卡；同一 session 重複加入的相同動作產生多張獨立卡，依 actionIndex 排序。
+
+#### Scenario: 一 Action 一卡
+- **WHEN** session 有 N 個 WorkoutExercise
+- **THEN** SessionDetail 呈現 N 張動作卡，每卡顯示其 exerciseId 對應動作名稱與各組記錄
+
+#### Scenario: 重複動作獨立卡
+- **WHEN** session 中同一 exerciseId 被加入兩次
+- **THEN** 產生兩張獨立動作卡，各自記錄 sets，互不干擾，依 actionIndex 排序顯示
 
