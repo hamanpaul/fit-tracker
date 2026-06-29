@@ -5,8 +5,8 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 
 @Database(
-    entities = [ExerciseEntity::class, WorkoutEntity::class, WorkoutSetEntity::class],
-    version = 2,
+    entities = [ExerciseEntity::class, WorkoutEntity::class, WorkoutSetEntity::class, WorkoutExerciseEntity::class],
+    version = 3,
     exportSchema = false,
 )
 @TypeConverters(Converters::class)
