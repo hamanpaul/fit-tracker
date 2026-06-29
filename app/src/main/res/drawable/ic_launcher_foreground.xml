@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White centered dumbbell, kept inside the central 66dp safe zone of the 108x108 viewport. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- handle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,49 H65 A3,3 0 0 1 68,52 V56 A3,3 0 0 1 65,59 H43 A3,3 0 0 1 40,56 V52 A3,3 0 0 1 43,49 Z" />
+    <!-- left plate -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,38 H35 A5,5 0 0 1 40,43 V65 A5,5 0 0 1 35,70 H33 A5,5 0 0 1 28,65 V43 A5,5 0 0 1 33,38 Z" />
+    <!-- right plate -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,38 H75 A5,5 0 0 1 80,43 V65 A5,5 0 0 1 75,70 H73 A5,5 0 0 1 68,65 V43 A5,5 0 0 1 73,38 Z" />
+    <!-- left end cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,45 H25 A3,3 0 0 1 28,48 V60 A3,3 0 0 1 25,63 H25 A3,3 0 0 1 22,60 V48 A3,3 0 0 1 25,45 Z" />
+    <!-- right end cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M83,45 H83 A3,3 0 0 1 86,48 V60 A3,3 0 0 1 83,63 H83 A3,3 0 0 1 80,60 V48 A3,3 0 0 1 83,45 Z" />
+</vector>
