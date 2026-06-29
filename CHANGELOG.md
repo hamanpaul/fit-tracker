@@ -6,6 +6,7 @@
 ## [Unreleased]
 
 ### Added
+- MoHot 重訓 list 操作邏輯 分析 + 設計（training-core v3 brainstorm，docs-only）：`docs/superpowers/specs/2026-06-29-mohot-training-list-analysis.md`（真實 MoHot 實機探索 17 截圖 + 4 視角 workflow 分析、對截圖逐條對抗式核實、空日操作測試 §7 取得 RPE 量表/Kg Volume 第二資料點/KCAL per-set/carry-previous 等實測）與 `2026-06-29-mohot-training-list-redesign-design.md`（定案設計：月曆首頁 + 點日建立、三層 `Workout→WorkoutExercise(Action)→Set` 模型 + Room migration、加動作搜尋多加 +N + 動作型態分類瀏覽、EditValue 步進編輯、RPE 段強度、carry-previous 新組、移除 KCAL；計算 parity / 休息 stopwatch / 教練平台 / 範本 列 OUT；P1/P2/P3 里程碑切分）。
 - Launcher app icon（修復桌面無圖示）：新增向量 adaptive launcher icon（minSdk 26，純 adaptive-icon、無 PNG/mipmap-密度資料夾）。`res/mipmap-anydpi-v26/ic_launcher.xml` + `ic_launcher_round.xml`（含 `monochrome`，支援 Android 13+ themed icon）；`res/drawable/ic_launcher_background.xml` 為 app 主題紫 `#6750A4`（Material3 預設 primary，即畫面按鈕的紫）純色背景；`res/drawable/ic_launcher_foreground.xml` 為白色置中啞鈴（108×108 viewport，圖形控制在中央安全區）。`AndroidManifest.xml` `<application>` 接上 `android:icon` / `android:roundIcon`。驗證：`assembleDebug` 綠、`aapt dump badging` 確認 `application-icon-*` 指向 `res/.../ic_launcher`、模擬器安裝後 launcher 顯示紫底白啞鈴圖示。
 - 初始化 `health-integrator` repo：README、Android `.gitignore`、paulsha-conventions policy 檔（`.paul-project.yml`、`VERSION`、4 份 agent convention 檔、`.github/pull_request_template.md`）、OpenSpec scaffold。
 - M1 設計 spec：`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`（Health Connect 體重體脂 → NAS notes via SMB drop；含 3 里程碑拆解與決策紀錄）。
