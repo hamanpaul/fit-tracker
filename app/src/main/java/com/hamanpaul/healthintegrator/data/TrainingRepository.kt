@@ -124,4 +124,5 @@ private fun WorkoutSetEntity.toDomain() = WorkoutSet(
 
 private fun WorkoutEntity.toWorkoutDomain() = Workout(
     id = id, name = name, startedAt = startedAt, finishedAt = finishedAt, note = note,
+    subject = subject, colorLabel = colorLabel, scheduledDate = scheduledDate,
 )
