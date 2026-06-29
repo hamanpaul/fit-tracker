@@ -1,10 +1,8 @@
 package com.hamanpaul.healthintegrator.settings
 
 import android.content.Context
-import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.doublePreferencesKey
 import androidx.datastore.preferences.core.edit
-import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
@@ -16,11 +14,9 @@ import kotlinx.serialization.json.Json
 
 private val Context.trainingPrefs by preferencesDataStore(name = "training_prefs")
 
-/** 重訓設定:顯示單位(預設 KG)、自動倒數(預設關閉)、預設休息秒數。 */
+/** 重訓設定：顯示單位（預設 KG）、體重/MET、地點清單。 */
 class TrainingPrefs(private val context: Context) {
     private val kUnit = stringPreferencesKey("weight_unit")
-    private val kAuto = booleanPreferencesKey("auto_rest_countdown")
-    private val kDefaultRest = intPreferencesKey("default_rest_seconds")
     private val kBodyweight = doublePreferencesKey("bodyweight_kg")
     private val kMet = doublePreferencesKey("met")
     private val kLocations = stringPreferencesKey("locations")
@@ -33,21 +29,6 @@ class TrainingPrefs(private val context: Context) {
 
     suspend fun setWeightUnit(u: WeightUnit) {
         context.trainingPrefs.edit { it[kUnit] = u.name }
-    }
-
-    /** 自動倒數預設關閉。 */
-    suspend fun autoRestCountdownEnabled(): Boolean =
-        context.trainingPrefs.data.first()[kAuto] ?: false
-
-    suspend fun setAutoRestCountdown(enabled: Boolean) {
-        context.trainingPrefs.edit { it[kAuto] = enabled }
-    }
-
-    suspend fun defaultRestSeconds(): Int =
-        context.trainingPrefs.data.first()[kDefaultRest] ?: 90
-
-    suspend fun setDefaultRestSeconds(seconds: Int) {
-        context.trainingPrefs.edit { it[kDefaultRest] = seconds }
     }
 
     /** 體重(kg)。未設定回 0.0（手填為主；日後可由 Health Connect 撈）。 */
