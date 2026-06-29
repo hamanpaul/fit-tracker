@@ -25,4 +25,7 @@ interface ExerciseDao {
 
     @Query("SELECT * FROM exercises WHERE id IN (:ids)")
     fun byIds(ids: List<String>): List<ExerciseEntity>
+
+    @Query("SELECT * FROM exercises ORDER BY nameZh")
+    fun all(): List<ExerciseEntity>
 }
