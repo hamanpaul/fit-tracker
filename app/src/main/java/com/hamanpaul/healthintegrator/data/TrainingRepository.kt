@@ -100,6 +100,9 @@ class TrainingRepository(
         )
     }
 
+    fun updateSet(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: Fatigue?) =
+        workoutDao.updateSetValues(setId, reps, weightKg, restSeconds, fatigue?.name)
+
     fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
         workoutDao.exercisesForWorkout(workoutId).map { we ->
             WorkoutExercise(
