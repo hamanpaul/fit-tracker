@@ -8,4 +8,5 @@ data class WorkoutSet(
     val restSeconds: Int? = null,
     val fatigue: Fatigue? = null,
     val completedAt: Long = 0L,
+    val id: Long = 0L,
 )
