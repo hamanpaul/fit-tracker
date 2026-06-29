@@ -62,6 +62,7 @@ fun TrainingRoot() {
     var sessionName by remember { mutableStateOf("") }
     var editable by remember { mutableStateOf(true) }
     var editingSet by remember { mutableStateOf<WorkoutSet?>(null) }
+    var expandedAction by remember { mutableStateOf<Long?>(null) }
 
     LaunchedEffect(Unit) {
         withContext(Dispatchers.IO) {
@@ -88,8 +89,12 @@ fun TrainingRoot() {
         TopAppBar(
             title = {
                 Text(
-                    if (screen is Screen.Calendar) "重訓"
-                    else sessionName.ifEmpty { "重訓" }
+                    when (val s = screen) {
+                        is Screen.Calendar -> "重訓"
+                        is Screen.Day -> s.date.toString()
+                        is Screen.Create -> s.date.toString()
+                        else -> sessionName.ifEmpty { "重訓" }
+                    }
                 )
             },
             navigationIcon = {
@@ -125,16 +130,17 @@ fun TrainingRoot() {
                 )
                 is Screen.Create -> CreateWorkout(s.date) { subject, color, date ->
                     scope.launch {
+                        val now = System.currentTimeMillis()
                         val id = withContext(Dispatchers.IO) {
                             repo.createWorkout(
-                                startedAt = System.currentTimeMillis(),
+                                startedAt = now,
                                 scheduledDate = date.toString(),
                                 subject = subject,
                                 colorLabel = color.key,
                             )
                         }
                         workoutId = id
-                        startedAt = System.currentTimeMillis()
+                        startedAt = now
                         finishedAt = null
                         sessionName = subject
                         editable = true
@@ -154,6 +160,8 @@ fun TrainingRoot() {
                             finishedAt = finishedAt,
                             name = sessionName,
                             editable = editable,
+                            expanded = expandedAction,
+                            onToggle = { aid -> expandedAction = if (expandedAction == aid) null else aid },
                             onPickExercise = { screen = Screen.Picker },
                             onHistory = { ex -> screen = Screen.History(ex) },
                             onFinish = { workoutId = null; screen = Screen.Calendar },

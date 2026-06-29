@@ -24,6 +24,8 @@ import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.ui.training.components.FatigueChips
 
+private fun fmt(d: Double): String = if (d == d.toLong().toDouble()) d.toLong().toString() else d.toString()
+
 /**
  * Per-set stepper editor. Edits reps / weight (displayed in [unit]) / rest seconds / RPE ([Fatigue]).
  * Weight is edited in the display unit; [onConfirm] receives weight converted back to kg.
@@ -45,6 +47,7 @@ fun EditValue(
         mutableDoubleStateOf(unit.displayFromKg(initialWeightKg))
     }
     var rest by remember(initialRest) { mutableIntStateOf(initialRest ?: 0) }
+    var restTouched by remember(initialRest) { mutableStateOf(false) }
     var fatigue by remember(initialFatigue) { mutableStateOf(initialFatigue) }
 
     Column(
@@ -76,7 +79,7 @@ fun EditValue(
             Text("重量 (${unit.label})", modifier = Modifier.weight(1f))
             TextButton(onClick = { if (displayWeight > 0.0) displayWeight = (displayWeight - 1.0).coerceAtLeast(0.0) }) { Text("−") }
             Text(
-                text = displayWeight.toString(),
+                text = fmt(displayWeight),
                 modifier = Modifier.width(56.dp),
             )
             TextButton(onClick = { displayWeight += 1.0 }) { Text("＋") }
@@ -90,12 +93,12 @@ fun EditValue(
             modifier = Modifier.fillMaxWidth(),
         ) {
             Text("休息 (秒)", modifier = Modifier.weight(1f))
-            TextButton(onClick = { rest = (rest - 5).coerceAtLeast(0) }) { Text("−") }
+            TextButton(onClick = { rest = (rest - 5).coerceAtLeast(0); restTouched = true }) { Text("−") }
             Text(
                 text = rest.toString(),
                 modifier = Modifier.width(48.dp),
             )
-            TextButton(onClick = { rest += 5 }) { Text("＋") }
+            TextButton(onClick = { rest += 5; restTouched = true }) { Text("＋") }
         }
 
         Spacer(Modifier.height(8.dp))
@@ -107,7 +110,10 @@ fun EditValue(
 
         // ── Action buttons ────────────────────────────────────────────────────
         Button(
-            onClick = { onConfirm(reps, unit.toKg(displayWeight), rest, fatigue) },
+            onClick = {
+                val restOut = if (!restTouched && initialRest == null) null else rest
+                onConfirm(reps, unit.toKg(displayWeight), restOut, fatigue)
+            },
             modifier = Modifier.fillMaxWidth(),
         ) {
             Text("確定")

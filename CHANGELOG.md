@@ -40,6 +40,9 @@
   - 驗證：**50 JVM 單元** + **9 模擬器 instrumented**（seed 873 全有 nameZh/family、fatigue/name round-trip、prefs round-trip、既有 M1/M2 回歸）全綠；`assembleDebug` 綠；`policy_check` 無 failure。
 
 ### Fixed
+- 重訓 UI P4.3 UX 小修（P4 polish）：(1) 卡片展開狀態跨導覽持久化（`expandedAction` hoisted 至 `TrainingRoot`，返回 EditValue/Picker 時展開卡維持）；(2) `EditValue` null-rest 修正（`initialRest == null` 且未觸碰步進器時 `onConfirm` 傳回 `null` 而非 `0`）；(3) EditValue 重量顯示去除 trailing `.0`（`fmt` 函式，傳給 `onConfirm` 的 kg 值精度不變）；(4) `TrainingRoot Create` 雙重 `System.currentTimeMillis()` 改為計算一次；(5) 頂 bar 標題 Day/Create 畫面改顯示日期字串（`s.date.toString()`），取代舊 sessionName。
+
+
 - 重訓 UX 重做最終 review 修正：加組防雙擊 race 並由新鮮 DB count 算 `setIndex`（避免撞號）；LB 模式 set 表頭/輸入標籤改用 `unit.label`（不再固定顯示 kg）；Settings 返回時若有進行中 session 導回 session 明細（非首頁）；動作 picker 切系前先清空，避免閃到上一系清單。
 - code review 修正：(C1) 每日 sync worker 失敗時不再以 `finally` + `REPLACE` 取消自己的 retry，改為僅成功時排下一個 21:30，讓 CONNECTED + backoff 達成「連不上當天補送」；(C2) 缺 SMB 設定不再 `failure()` 中斷每日鏈，改 no-op success 並續排；(I1) SMB 改純 `rename(replaceIfExists)` 原子替換、移除前置 `rm` 的無檔空窗；(I5) 狀態頁顯示上次成功同步日期。
 - SMB e2e（對本地 Samba 實跑）抓到並修正：rename 開檔原用 `GENERIC_ALL` 被 Samba 回 `STATUS_ACCESS_DENIED`，改用 `DELETE` + `FILE_READ_ATTRIBUTES`（rename 真正需要的最小權限）。新增 `SmbDropWriterIntegrationTest`（連不上 Samba 自動 skip），實證原子 `tmp→rename` 落檔正確、無 `.tmp` 殘留、resend 不重複。
