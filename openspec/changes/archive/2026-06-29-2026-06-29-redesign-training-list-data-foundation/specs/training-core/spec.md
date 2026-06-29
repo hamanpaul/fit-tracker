@@ -14,7 +14,7 @@ App SHALL 讓使用者記錄訓練 session：session 具 nullable 排程欄位�
 
 #### Scenario: 動作卡排序
 - **WHEN** session 內有多個 Action 卡
-- **THEN** 依 actionIndex（0 起算）排序；actionIndex 由加入順序決定，穩定不重排
+- **THEN** 依 actionIndex（1 起算）排序；actionIndex 由加入順序決定，穩定不重排
 
 #### Scenario: Workout 排程欄位
 - **WHEN** Workout 建立或更新時帶有 subject、colorLabel 或 scheduledDate
