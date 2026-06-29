@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.data
 
+import com.hamanpaul.healthintegrator.data.db.ActionWithSets
 import com.hamanpaul.healthintegrator.data.db.ExerciseDao
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
@@ -83,33 +84,28 @@ class TrainingRepository(
             ),
         )
 
-    fun addAction(workoutId: Long, exerciseId: String): Long {
-        val index = workoutDao.exercisesForWorkout(workoutId).size + 1
-        return workoutDao.insertWorkoutExercise(
-            WorkoutExerciseEntity(workoutId = workoutId, exerciseId = exerciseId, actionIndex = index),
-        )
-    }
+    fun addAction(workoutId: Long, exerciseId: String): Long =
+        workoutDao.insertActionNext(workoutId, exerciseId)
 
-    fun addSetToAction(workoutExerciseId: Long, workoutId: Long, exerciseId: String, set: WorkoutSet): Long {
-        val nextIndex = workoutDao.setsForWorkoutExercise(workoutExerciseId).size + 1
-        return workoutDao.insertSet(
+    fun addSetToAction(workoutExerciseId: Long, workoutId: Long, exerciseId: String, set: WorkoutSet): Long =
+        workoutDao.insertSetNext(
             WorkoutSetEntity(
-                workoutId = workoutId, exerciseId = exerciseId, setIndex = nextIndex,
+                workoutId = workoutId, exerciseId = exerciseId, setIndex = 0,
                 weightKg = set.weightKg, reps = set.reps, restSeconds = set.restSeconds,
                 fatigue = set.fatigue?.name, completedAt = set.completedAt,
                 workoutExerciseId = workoutExerciseId,
             ),
         )
-    }
 
     fun updateSet(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: Fatigue?) =
         workoutDao.updateSetValues(setId, reps, weightKg, restSeconds, fatigue?.name)
 
     fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
-        workoutDao.exercisesForWorkout(workoutId).map { we ->
+        workoutDao.actionsWithSets(workoutId).map {
             WorkoutExercise(
-                id = we.id, workoutId = we.workoutId, exerciseId = we.exerciseId, actionIndex = we.actionIndex,
-                sets = workoutDao.setsForWorkoutExercise(we.id).map { it.toDomain() },
+                id = it.action.id, workoutId = it.action.workoutId,
+                exerciseId = it.action.exerciseId, actionIndex = it.action.actionIndex,
+                sets = it.sets.sortedBy { s -> s.setIndex }.map { s -> s.toDomain() },
             )
         }
 }
