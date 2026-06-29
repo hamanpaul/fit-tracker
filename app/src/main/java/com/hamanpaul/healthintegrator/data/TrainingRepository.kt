@@ -4,7 +4,9 @@ import com.hamanpaul.healthintegrator.data.db.ExerciseDao
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutEntity
+import com.hamanpaul.healthintegrator.data.db.WorkoutExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
+import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
 import com.hamanpaul.healthintegrator.training.calc.PersonalRecord
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.calc.personalRecordFromSets
@@ -70,6 +72,41 @@ class TrainingRepository(
     fun recentWorkouts(): List<Workout> = workoutDao.allWorkouts().map { it.toWorkoutDomain() }
 
     fun workoutById(id: Long): Workout? = workoutDao.workoutById(id)?.toWorkoutDomain()
+
+    fun createWorkout(startedAt: Long, scheduledDate: String, subject: String?, colorLabel: String? = null): Long =
+        workoutDao.insertWorkout(
+            WorkoutEntity(
+                startedAt = startedAt, finishedAt = null, note = null, name = subject,
+                subject = subject, colorLabel = colorLabel, scheduledDate = scheduledDate,
+            ),
+        )
+
+    fun addAction(workoutId: Long, exerciseId: String): Long {
+        val index = workoutDao.exercisesForWorkout(workoutId).size + 1
+        return workoutDao.insertWorkoutExercise(
+            WorkoutExerciseEntity(workoutId = workoutId, exerciseId = exerciseId, actionIndex = index),
+        )
+    }
+
+    fun addSetToAction(workoutExerciseId: Long, workoutId: Long, exerciseId: String, set: WorkoutSet): Long {
+        val nextIndex = workoutDao.setsForWorkoutExercise(workoutExerciseId).size + 1
+        return workoutDao.insertSet(
+            WorkoutSetEntity(
+                workoutId = workoutId, exerciseId = exerciseId, setIndex = nextIndex,
+                weightKg = set.weightKg, reps = set.reps, restSeconds = set.restSeconds,
+                fatigue = set.fatigue?.name, completedAt = set.completedAt,
+                workoutExerciseId = workoutExerciseId,
+            ),
+        )
+    }
+
+    fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
+        workoutDao.exercisesForWorkout(workoutId).map { we ->
+            WorkoutExercise(
+                id = we.id, workoutId = we.workoutId, exerciseId = we.exerciseId, actionIndex = we.actionIndex,
+                sets = workoutDao.setsForWorkoutExercise(we.id).map { it.toDomain() },
+            )
+        }
 }
 
 private fun ExerciseEntity.toDomain() = Exercise(
