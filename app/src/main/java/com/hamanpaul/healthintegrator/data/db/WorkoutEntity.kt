@@ -10,4 +10,7 @@ data class WorkoutEntity(
     val finishedAt: Long?,
     val note: String?,
     val name: String? = null,
+    val subject: String? = null,
+    val colorLabel: String? = null,
+    val scheduledDate: String? = null,
 )
