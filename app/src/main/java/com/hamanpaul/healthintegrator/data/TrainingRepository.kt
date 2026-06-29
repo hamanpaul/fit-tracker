@@ -121,7 +121,7 @@ private fun ExerciseEntity.toDomain() = Exercise(
 )
 
 private fun WorkoutSetEntity.toDomain() = WorkoutSet(
-    exerciseId = exerciseId, setIndex = setIndex, weightKg = weightKg, reps = reps,
+    id = id, exerciseId = exerciseId, setIndex = setIndex, weightKg = weightKg, reps = reps,
     restSeconds = restSeconds,
     fatigue = fatigue?.let { runCatching { Fatigue.valueOf(it) }.getOrNull() },
     completedAt = completedAt,

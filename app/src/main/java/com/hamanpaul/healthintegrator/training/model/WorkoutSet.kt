@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator.training.model
 
 data class WorkoutSet(
+    val id: Long = 0L,
     val exerciseId: String,
     val setIndex: Int,
     val weightKg: Double,
