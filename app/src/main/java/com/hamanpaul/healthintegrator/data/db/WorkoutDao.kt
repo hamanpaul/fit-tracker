@@ -30,4 +30,7 @@ interface WorkoutDao {
 
     @Query("SELECT * FROM workout_sets WHERE workoutExerciseId = :weId ORDER BY setIndex")
     fun setsForWorkoutExercise(weId: Long): List<WorkoutSetEntity>
+
+    @Query("UPDATE workout_sets SET reps = :reps, weightKg = :weightKg, restSeconds = :restSeconds, fatigue = :fatigue WHERE id = :setId")
+    fun updateSetValues(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: String?)
 }
