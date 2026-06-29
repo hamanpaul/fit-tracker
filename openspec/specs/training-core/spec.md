@@ -60,11 +60,11 @@ App SHALL 讓使用者記錄訓練 session：session 具 nullable 排程欄位�
 - **THEN** 新組帶入標準預設：10 reps / 0 kg / 30 sec / WARMUP 疲勞度（可改）
 
 ### Requirement: Manual rest entry with optional auto-countdown default off
-App SHALL 將每組休息秒數以 EditValue 步進器手動輸入並存於該組；移除 session 內的休息 stopwatch 與自動倒數觸發。
+App SHALL 讓每組休息秒數以 EditValue 步進器手動輸入並存於該組。auto-countdown 功能已從代碼中完全移除：`TrainingPrefs.autoRestCountdownEnabled` / `defaultRestSeconds` 存取器、`SettingsScreen` 倒數切換開關、`TrainingRoot` 相關狀態均已於 P4.2 刪除，不再提供任何倒數或自動觸發。
 
-#### Scenario: 無休息 stopwatch
-- **WHEN** 使用者記完一組
-- **THEN** 不觸發任何 stopwatch 或倒數；休息秒數僅作為該組記錄值
+#### Scenario: 手動輸入休息秒數
+- **WHEN** 使用者記完一組並欲記下休息時長
+- **THEN** 以 EditValue 步進器手動輸入秒數，存於該組記錄；不觸發任何倒數或 stopwatch
 
 ### Requirement: Training-volume trends
 App SHALL 由已記錄資料計算訓練量趨勢：session tonnage、每動作 est-1RM 與 PR。
@@ -121,13 +121,6 @@ App SHALL 維護可增/改/刪的地點清單，持久化於本地，供 session
 #### Scenario: 增改刪地點
 - **WHEN** 使用者新增/改名/刪除地點
 - **THEN** 變更持久化，後續命名即時反映
-
-### Requirement: Per-session estimated calories from bodyweight and MET
-App SHALL 不再於 SessionDetail 統計列顯示 KCAL；統計列僅顯示 動作數（WorkoutExercise 數量）與 訓練量KG（Σ weightKg × reps）。Calories 計算工具保留於程式碼，但不再呈現於 UI。
-
-#### Scenario: 統計列顯示
-- **WHEN** 使用者在 SessionDetail 查看統計
-- **THEN** 僅顯示 動作數 與 訓練量KG；不顯示 KCAL
 
 ### Requirement: Per-exercise history review
 App SHALL 提供單一動作的歷史檢視（參數回顧）：按日期列出歷次該動作的組數摘要。

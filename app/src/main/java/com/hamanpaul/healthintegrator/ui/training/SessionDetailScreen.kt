@@ -51,6 +51,8 @@ fun SessionDetailScreen(
     finishedAt: Long?,
     name: String,
     editable: Boolean,
+    expanded: Long?,
+    onToggle: (Long) -> Unit,
     onPickExercise: () -> Unit,
     onHistory: (Exercise) -> Unit,
     onFinish: () -> Unit,
@@ -60,7 +62,6 @@ fun SessionDetailScreen(
     val context = LocalContext.current
     var actions by remember { mutableStateOf<List<WorkoutExercise>>(emptyList()) }
     var exMeta by remember { mutableStateOf<Map<String, Exercise>>(emptyMap()) }
-    var expanded by remember { mutableStateOf<Long?>(null) }
     var adding by remember { mutableStateOf(false) }
 
     fun reload() {
@@ -109,7 +110,7 @@ fun SessionDetailScreen(
                     sets = action.sets,
                     unit = unit,
                     expanded = expanded == action.id,
-                    onToggle = { expanded = if (expanded == action.id) null else action.id },
+                    onToggle = { onToggle(action.id) },
                     editable = editable,
                     onAddSet = {
                         if (!adding) {

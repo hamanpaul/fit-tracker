@@ -3,6 +3,7 @@ package com.hamanpaul.healthintegrator.data.db
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.Query
+import androidx.room.Transaction
 import androidx.room.Update
 
 @Dao
@@ -33,4 +34,24 @@ interface WorkoutDao {
 
     @Query("UPDATE workout_sets SET reps = :reps, weightKg = :weightKg, restSeconds = :restSeconds, fatigue = :fatigue WHERE id = :setId")
     fun updateSetValues(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: String?)
+
+    @Query("SELECT COALESCE(MAX(actionIndex), 0) + 1 FROM workout_exercises WHERE workoutId = :workoutId")
+    fun nextActionIndex(workoutId: Long): Int
+
+    @Transaction
+    fun insertActionNext(workoutId: Long, exerciseId: String): Long =
+        insertWorkoutExercise(
+            WorkoutExerciseEntity(workoutId = workoutId, exerciseId = exerciseId, actionIndex = nextActionIndex(workoutId)),
+        )
+
+    @Query("SELECT COALESCE(MAX(setIndex), 0) + 1 FROM workout_sets WHERE workoutExerciseId = :weId")
+    fun nextSetIndex(weId: Long): Int
+
+    @Transaction
+    fun insertSetNext(s: WorkoutSetEntity): Long =
+        insertSet(s.copy(setIndex = nextSetIndex(s.workoutExerciseId!!)))
+
+    @Transaction
+    @Query("SELECT * FROM workout_exercises WHERE workoutId = :id ORDER BY actionIndex")
+    fun actionsWithSets(id: Long): List<ActionWithSets>
 }
