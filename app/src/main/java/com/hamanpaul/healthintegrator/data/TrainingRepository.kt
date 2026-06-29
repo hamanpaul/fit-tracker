@@ -5,7 +5,6 @@ import com.hamanpaul.healthintegrator.data.db.ExerciseDao
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutEntity
-import com.hamanpaul.healthintegrator.data.db.WorkoutExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
 import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
 import com.hamanpaul.healthintegrator.training.calc.PersonalRecord
