@@ -43,32 +43,31 @@ App SHALL 在 SessionDetail 為每個 WorkoutExercise（Action）渲染獨立動
 
 ## MODIFIED Requirements
 
-### Requirement: Per-set effort rating using MoHot RPE bands (replaces RIR scale)
-App SHALL 讓每組可選記疲勞度，採 MoHot 6 段 RPE 量表；疲勞度只存本地，不影響 garmin payload。
-
-**（此需求取代原「Per-set fatigue rating mapped to RIR」）**
+### Requirement: Per-set fatigue rating mapped to RIR
+App SHALL 讓每組可選記強度，採 MoHot 6 段 RPE 量表（取代原 RIR 五級）；強度只存本地，不影響 garmin payload。
 
 #### Scenario: 記錄 RPE 段
-- **WHEN** 使用者於一組選擇疲勞度
+- **WHEN** 使用者於一組選擇強度
 - **THEN** 以 MoHot 6 段之一存入該組 `fatigue`：Warm-Up / 1–3 Easy / 4–6 Moderate / 7–8 Hard / 9 Very Hard / 10 Maximal
 
-#### Scenario: 疲勞度可不填
-- **WHEN** 使用者未選疲勞度
+#### Scenario: 強度可不填
+- **WHEN** 使用者未選強度
 - **THEN** 該組 `fatigue` 為空，不影響存檔
 
-#### Scenario: 疲勞度不外送
+#### Scenario: 強度不外送
 - **WHEN** session 結束匯出 `garmin-strength/v1`
-- **THEN** payload 不含疲勞度（僅 `exercise_id`/`set_index`/`weight_kg`/`reps`）
+- **THEN** payload 不含強度（僅 `exercise_id`/`set_index`/`weight_kg`/`reps`）
 
-### Requirement: Session stats — action count and tonnage only (drop KCAL and rest stopwatch)
-App SHALL 在 SessionDetail 統計列僅顯示 動作數 + 訓練量KG；KCAL 欄位與休息 stopwatch 移除。
-
-**（此需求修改原「Per-session estimated calories from bodyweight and MET」及 stopwatch 相關 requirement）**
+### Requirement: Per-session estimated calories from bodyweight and MET
+App SHALL 不再於 SessionDetail 統計列顯示 KCAL；統計列僅顯示 動作數（WorkoutExercise 數量）與 訓練量KG（Σ weightKg × reps）。Calories 計算工具保留於程式碼，但不再呈現於 UI。
 
 #### Scenario: 統計列顯示
 - **WHEN** 使用者在 SessionDetail 查看統計
-- **THEN** 僅顯示 動作數（WorkoutExercise 數量）與 訓練量KG（Σ weightKg × reps）；不顯示 KCAL
+- **THEN** 僅顯示 動作數 與 訓練量KG；不顯示 KCAL
+
+### Requirement: Manual rest entry with optional auto-countdown default off
+App SHALL 將每組休息秒數以 EditValue 步進器手動輸入並存於該組；移除 session 內的休息 stopwatch 與自動倒數觸發。
 
 #### Scenario: 無休息 stopwatch
 - **WHEN** 使用者記完一組
-- **THEN** 不觸發任何 stopwatch 或倒數（不論自動倒數設定狀態）
+- **THEN** 不觸發任何 stopwatch 或倒數；休息秒數僅作為該組記錄值
