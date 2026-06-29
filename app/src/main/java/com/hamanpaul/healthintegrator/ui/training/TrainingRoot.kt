@@ -26,10 +26,13 @@ import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.time.LocalDate
+import java.time.YearMonth
 
 private sealed interface Screen {
-    data object Home : Screen
-    data object New : Screen
+    data object Calendar : Screen
+    data class Day(val date: LocalDate) : Screen
+    data class Create(val date: LocalDate) : Screen
     data object Detail : Screen
     data object Picker : Screen
     data class History(val exercise: Exercise) : Screen
@@ -50,7 +53,8 @@ fun TrainingRoot() {
     var unit by remember { mutableStateOf(WeightUnit.KG) }
     var autoCountdown by remember { mutableStateOf(false) }
     var defaultRest by remember { mutableStateOf(90) }
-    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    var screen by remember { mutableStateOf<Screen>(Screen.Calendar) }
+    var month by remember { mutableStateOf(YearMonth.now()) }
 
     var workoutId by remember { mutableStateOf<Long?>(null) }
     var startedAt by remember { mutableStateOf(0L) }
@@ -68,16 +72,41 @@ fun TrainingRoot() {
         defaultRest = prefs.defaultRestSeconds()
     }
 
+    fun openWorkout(id: Long) {
+        scope.launch {
+            val w = withContext(Dispatchers.IO) { repo.workoutById(id) }
+            if (w != null) {
+                val sets = withContext(Dispatchers.IO) { repo.setsFor(id) }
+                val ids = sets.map { it.exerciseId }.distinct()
+                val exs = withContext(Dispatchers.IO) { repo.exercisesByIds(ids) }
+                workoutId = id
+                startedAt = w.startedAt
+                finishedAt = w.finishedAt
+                sessionName = w.name ?: w.subject ?: "(未命名)"
+                sessionExercises = ids.mapNotNull { eid -> exs.find { it.id == eid } }
+                editable = w.finishedAt == null
+                screen = Screen.Detail
+            }
+        }
+    }
+
     Scaffold(topBar = {
         TopAppBar(
-            title = { Text(if (screen is Screen.Home) "重訓" else sessionName.ifEmpty { "重訓" }) },
+            title = {
+                Text(
+                    if (screen is Screen.Calendar) "重訓"
+                    else sessionName.ifEmpty { "重訓" }
+                )
+            },
             navigationIcon = {
-                if (screen !is Screen.Home) {
+                if (screen !is Screen.Calendar) {
                     TextButton(onClick = {
-                        screen = when (screen) {
+                        screen = when (val s = screen) {
+                            is Screen.Day -> Screen.Calendar
+                            is Screen.Create -> Screen.Day(s.date)
                             is Screen.Picker, is Screen.History -> Screen.Detail
-                            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Home
-                            else -> Screen.Home
+                            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
+                            else -> Screen.Calendar
                         }
                     }) { Text("←") }
                 }
@@ -87,36 +116,33 @@ fun TrainingRoot() {
     }) { pad ->
         Box(Modifier.fillMaxSize().padding(pad)) {
             when (val s = screen) {
-                Screen.Home -> HomeScreen(
+                Screen.Calendar -> CalendarHome(
                     repo = repo,
-                    unit = unit,
-                    onNew = { screen = Screen.New },
-                    onOpen = { id ->
-                        scope.launch {
-                            val w = withContext(Dispatchers.IO) { repo.workoutById(id) }
-                            if (w != null) {
-                                val sets = withContext(Dispatchers.IO) { repo.setsFor(id) }
-                                val ids = sets.map { it.exerciseId }.distinct()
-                                val exs = withContext(Dispatchers.IO) { repo.exercisesByIds(ids) }
-                                workoutId = id
-                                startedAt = w.startedAt
-                                finishedAt = w.finishedAt
-                                sessionName = w.name ?: "(未命名)"
-                                sessionExercises = ids.mapNotNull { eid -> exs.find { it.id == eid } }
-                                editable = w.finishedAt == null
-                                screen = Screen.Detail
-                            }
-                        }
-                    },
+                    month = month,
+                    onPrevMonth = { month = month.minusMonths(1) },
+                    onNextMonth = { month = month.plusMonths(1) },
+                    onDay = { d -> screen = Screen.Day(d) },
                 )
-                Screen.New -> NewSessionScreen(prefs) { nm ->
+                is Screen.Day -> DayView(
+                    repo = repo,
+                    date = s.date,
+                    onCreate = { d -> screen = Screen.Create(d) },
+                    onOpen = { id -> openWorkout(id) },
+                )
+                is Screen.Create -> CreateWorkout(s.date) { subject, color, date ->
                     scope.launch {
-                        val now = System.currentTimeMillis()
-                        val id = withContext(Dispatchers.IO) { repo.startWorkout(now, nm) }
+                        val id = withContext(Dispatchers.IO) {
+                            repo.createWorkout(
+                                startedAt = System.currentTimeMillis(),
+                                scheduledDate = date.toString(),
+                                subject = subject,
+                                colorLabel = color.key,
+                            )
+                        }
                         workoutId = id
-                        startedAt = now
+                        startedAt = System.currentTimeMillis()
                         finishedAt = null
-                        sessionName = nm
+                        sessionName = subject
                         sessionExercises = emptyList()
                         editable = true
                         screen = Screen.Detail
@@ -125,7 +151,7 @@ fun TrainingRoot() {
                 Screen.Detail -> {
                     val id = workoutId
                     if (id == null) {
-                        screen = Screen.Home
+                        screen = Screen.Calendar
                     } else {
                         SessionDetailScreen(
                             repo = repo,
@@ -141,7 +167,7 @@ fun TrainingRoot() {
                             editable = editable,
                             onPickExercise = { screen = Screen.Picker },
                             onHistory = { ex -> screen = Screen.History(ex) },
-                            onFinish = { workoutId = null; screen = Screen.Home },
+                            onFinish = { workoutId = null; screen = Screen.Calendar },
                         )
                     }
                 }
