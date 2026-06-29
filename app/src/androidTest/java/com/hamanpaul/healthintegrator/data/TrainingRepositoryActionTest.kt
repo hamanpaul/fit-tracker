@@ -1,0 +1,42 @@
+package com.hamanpaul.healthintegrator.data
+
+import android.content.Context
+import androidx.room.Room
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.hamanpaul.healthintegrator.data.db.AppDatabase
+import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class TrainingRepositoryActionTest {
+    private lateinit var db: AppDatabase
+    private lateinit var repo: TrainingRepository
+    private val ctx: Context get() = ApplicationProvider.getApplicationContext()
+
+    @Before fun setup() {
+        db = Room.inMemoryDatabaseBuilder(ctx, AppDatabase::class.java).allowMainThreadQueries().build()
+        repo = TrainingRepository(db.exerciseDao(), db.workoutDao())
+    }
+
+    @After fun close() = db.close()
+
+    @Test fun create_add_action_and_sets() {
+        val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-06-13", subject = "腿日")
+        val a1 = repo.addAction(wid, "squat")
+        val a2 = repo.addAction(wid, "lunge")
+        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 1, 60.0, 8, restSeconds = 90, completedAt = 1100))
+        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 0, 65.0, 6, restSeconds = 90, completedAt = 1200))
+        val actions = repo.actionsForWorkout(wid)
+        assertEquals(2, actions.size)
+        assertEquals("squat", actions[0].exerciseId)
+        assertEquals(1, actions[0].actionIndex)
+        assertEquals(2, actions[0].sets.size)
+        assertEquals(2, actions[0].sets[1].setIndex) // setIndex computed fresh per action
+        assertEquals(0, actions[1].sets.size)
+    }
+}
