@@ -9,7 +9,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -19,6 +21,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
@@ -39,17 +42,37 @@ fun SettingsScreen(
     var met by remember { mutableStateOf("") }
     var locations by remember { mutableStateOf(listOf<String>()) }
     var newLoc by remember { mutableStateOf("") }
+    var onlineImages by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         bw = prefs.bodyweightKg().let { if (it == 0.0) "" else fmt(it) }
         met = fmt(prefs.met())
         locations = prefs.locations()
+        onlineImages = prefs.onlineFullImages()
     }
 
     Column(
         Modifier.fillMaxSize().padding(16.dp).verticalScroll(rememberScrollState()),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text("線上高解析示範圖")
+                Text(
+                    "開啟後點開示範圖會連線 GitHub（free-exercise-db，動作 ID 隨請求送出）。預設關閉，僅用內建縮圖。",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
+            Switch(
+                checked = onlineImages,
+                onCheckedChange = { v -> onlineImages = v; scope.launch { prefs.setOnlineFullImages(v) } },
+            )
+        }
+
         Text("手填摘要（算 KCAL 用；日後可由 Health Connect 撈）")
         OutlinedTextField(
             bw,

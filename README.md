@@ -37,4 +37,4 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 
 ## 資料來源
 
-- 動作庫：[free-exercise-db](https://github.com/yuhonas/free-exercise-db)（The Unlicense / public domain）。M2 內建其 metadata 快照於 `app/src/main/assets/exercises.json`（873 動作，不含示範圖）。
+- 動作庫：[free-exercise-db](https://github.com/yuhonas/free-exercise-db)（The Unlicense / public domain）。M2 內建其 metadata 快照於 `app/src/main/assets/exercises.json`（873 動作）；示範圖打包 256px WebP 縮圖於 `app/src/main/assets/exercise_images/`（每動作 1 張、共 873 張約 4.4 MB，`tools/fetch_exercise_images.py` 產生），點開動作卡縮圖時以線上原圖（0.jpg 起始 / 1.jpg 結束姿勢）顯示全尺寸。
