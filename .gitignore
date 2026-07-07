@@ -24,3 +24,6 @@ Thumbs.db
 
 # 參考截圖（MOHOT UI 參考，不入 repo）
 docs/ref/
+
+# Agent SDD 工作筆記（session 過程紀錄，不入 repo）
+.superpowers/

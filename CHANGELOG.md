@@ -40,6 +40,7 @@
   - 驗證：**50 JVM 單元** + **9 模擬器 instrumented**（seed 873 全有 nameZh/family、fatigue/name round-trip、prefs round-trip、既有 M1/M2 回歸）全綠；`assembleDebug` 綠；`policy_check` 無 failure。
 
 ### Changed
+- docs：`CLAUDE.md` Project Tracker 同步——training-core v3 P4 標記 ✅ merged + archived（PR #13）、active openspec change 清空、記錄實機回饋 issues #14–#17 與 #8（CI gate）為當前待辦；`.gitignore` 新增 `.superpowers/`（agent SDD 工作筆記不入 repo）。
 - 重訓 training-core v3 P4.1 原子 index 指派 + @Relation 查詢重構（hardening）：`WorkoutDao.insertActionNext` 與 `insertSetNext` 改以 `@Transaction` + `SELECT MAX(...)+1` 原子指派 actionIndex / setIndex，消除多執行緒 race；`actionsForWorkout` N+1 查詢改以 `@Relation` 單次載入（`ActionWithSets` data class + `actionsWithSets` DAO 方法）。無 DB schema 或版本變更。
 
 ### Removed
