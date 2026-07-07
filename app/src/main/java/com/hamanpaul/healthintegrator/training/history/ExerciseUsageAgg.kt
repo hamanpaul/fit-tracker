@@ -39,4 +39,11 @@ object ExerciseUsageAgg {
 
     private fun toDate(epochMilli: Long, zone: ZoneId): LocalDate =
         Instant.ofEpochMilli(epochMilli).atZone(zone).toLocalDate()
+
+    /**
+     * picker「+N」顯示值：DB seed 與本地尚未回讀的點擊增量分開持有、顯示相加。
+     * 遲到的 seed 只會更新 seed 側，結構上不可能覆寫使用者的本地點擊（adversarial review 修正）。
+     */
+    fun mergedCounts(seed: Map<String, Int>, localAdds: Map<String, Int>): Map<String, Int> =
+        (seed.keys + localAdds.keys).associateWith { (seed[it] ?: 0) + (localAdds[it] ?: 0) }
 }
