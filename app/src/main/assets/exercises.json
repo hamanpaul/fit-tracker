@@ -22,7 +22,7 @@
    "3_4_Sit-Up/1.jpg"
   ],
   "id": "3_4_Sit-Up",
-  "nameZh": "徒手-34仰臥起坐"
+  "nameZh": "徒手-3/4仰臥起坐"
  },
  {
   "name": "90/90 Hamstring",
@@ -72,7 +72,7 @@
    "Ab_Crunch_Machine/1.jpg"
   ],
   "id": "Ab_Crunch_Machine",
-  "nameZh": "機械-腹捲腹"
+  "nameZh": "機械-捲腹"
  },
  {
   "name": "Ab Roller",
@@ -569,7 +569,7 @@
    "Ankle_On_The_Knee/1.jpg"
   ],
   "id": "Ankle_On_The_Knee",
-  "nameZh": "腳踝膝"
+  "nameZh": "腳踝置膝伸展"
  },
  {
   "name": "Anterior Tibialis-SMR",
@@ -873,7 +873,7 @@
    "Backward_Medicine_Ball_Throw/1.jpg"
   ],
   "id": "Backward_Medicine_Ball_Throw",
-  "nameZh": "藥球-後退拋擲"
+  "nameZh": "藥球-向後拋擲"
  },
  {
   "name": "Balance Board",
@@ -927,7 +927,7 @@
    "Ball_Leg_Curl/1.jpg"
   ],
   "id": "Ball_Leg_Curl",
-  "nameZh": "抗力球-球腿彎舉"
+  "nameZh": "抗力球-腿彎舉"
  },
  {
   "name": "Band Assisted Pull-Up",
@@ -1137,7 +1137,7 @@
    "Barbell_Ab_Rollout_-_On_Knees/1.jpg"
   ],
   "id": "Barbell_Ab_Rollout_-_On_Knees",
-  "nameZh": "槓鈴-腹肌滾輪膝"
+  "nameZh": "槓鈴-腹肌滾輪(跪姿)"
  },
  {
   "name": "Barbell Bench Press - Medium Grip",
@@ -1529,7 +1529,7 @@
    "Barbell_Rollout_from_Bench/1.jpg"
   ],
   "id": "Barbell_Rollout_from_Bench",
-  "nameZh": "槓鈴-滾輪凳"
+  "nameZh": "槓鈴-腹肌滾輪(凳上)"
  },
  {
   "name": "Barbell Seated Calf Raise",
@@ -1634,7 +1634,7 @@
    "Barbell_Shrug_Behind_The_Back/1.jpg"
   ],
   "id": "Barbell_Shrug_Behind_The_Back",
-  "nameZh": "槓鈴-聳肩背後"
+  "nameZh": "槓鈴-聳肩(背後)"
  },
  {
   "name": "Barbell Side Bend",
@@ -2197,7 +2197,7 @@
    "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/1.jpg"
   ],
   "id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",
-  "nameZh": "啞鈴-後三角上抬頭凳(俯身)"
+  "nameZh": "啞鈴-後三角平舉(俯身頭靠凳)"
  },
  {
   "name": "Bent Over Low-Pulley Side Lateral",
@@ -2226,7 +2226,7 @@
    "Bent_Over_Low-Pulley_Side_Lateral/1.jpg"
   ],
   "id": "Bent_Over_Low-Pulley_Side_Lateral",
-  "nameZh": "纜繩-側側向(俯身低滑輪)"
+  "nameZh": "纜繩-側平舉(俯身低滑輪)"
  },
  {
   "name": "Bent Over One-Arm Long Bar Row",
@@ -2341,7 +2341,7 @@
    "Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.jpg"
   ],
   "id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In",
-  "nameZh": "啞鈴-雙划船掌(俯身)"
+  "nameZh": "啞鈴-雙划船(俯身對握)"
  },
  {
   "name": "Bent Press",
@@ -2451,7 +2451,7 @@
    "Board_Press/1.jpg"
   ],
   "id": "Board_Press",
-  "nameZh": "槓鈴-板推舉"
+  "nameZh": "槓鈴-墊板臥推"
  },
  {
   "name": "Body-Up",
@@ -2667,7 +2667,7 @@
    "Bottoms-Up_Clean_From_The_Hang_Position/1.jpg"
   ],
   "id": "Bottoms-Up_Clean_From_The_Hang_Position",
-  "nameZh": "壺鈴-壺底朝上上膊懸垂姿勢"
+  "nameZh": "壺鈴-壺底朝上上膊(懸垂)"
  },
  {
   "name": "Bottoms Up",
@@ -2690,7 +2690,7 @@
    "Bottoms_Up/1.jpg"
   ],
   "id": "Bottoms_Up",
-  "nameZh": "徒手-壺底朝上"
+  "nameZh": "徒手-舉腿抬臀"
  },
  {
   "name": "Box Jump (Multiple Response)",
@@ -2943,7 +2943,7 @@
    "Butt_Lift_Bridge/1.jpg"
   ],
   "id": "Butt_Lift_Bridge",
-  "nameZh": "徒手-臀橋橋式"
+  "nameZh": "徒手-臀橋"
  },
  {
   "name": "Butterfly",
@@ -3622,7 +3622,7 @@
    "Calf-Machine_Shoulder_Shrug/1.jpg"
   ],
   "id": "Calf-Machine_Shoulder_Shrug",
-  "nameZh": "機械-小腿肩聳肩"
+  "nameZh": "機械-聳肩(提踵機)"
  },
  {
   "name": "Calf Press",
@@ -3671,7 +3671,7 @@
    "Calf_Press_On_The_Leg_Press_Machine/1.jpg"
   ],
   "id": "Calf_Press_On_The_Leg_Press_Machine",
-  "nameZh": "機械-腿推提踵腿推"
+  "nameZh": "機械-提踵(腿推機)"
  },
  {
   "name": "Calf Raise On A Dumbbell",
@@ -3744,7 +3744,7 @@
    "Calf_Stretch_Elbows_Against_Wall/1.jpg"
   ],
   "id": "Calf_Stretch_Elbows_Against_Wall",
-  "nameZh": "小腿伸展手肘(靠牆)"
+  "nameZh": "小腿伸展(手肘靠牆)"
  },
  {
   "name": "Calf Stretch Hands Against Wall",
@@ -3767,7 +3767,7 @@
    "Calf_Stretch_Hands_Against_Wall/1.jpg"
   ],
   "id": "Calf_Stretch_Hands_Against_Wall",
-  "nameZh": "小腿伸展手(靠牆)"
+  "nameZh": "小腿伸展(手扶牆)"
  },
  {
   "name": "Calves-SMR",
@@ -4083,7 +4083,7 @@
    "Chair_Upper_Body_Stretch/1.jpg"
   ],
   "id": "Chair_Upper_Body_Stretch",
-  "nameZh": "椅子上身體伸展"
+  "nameZh": "椅子上半身伸展"
  },
  {
   "name": "Chest And Front Of Shoulder Stretch",
@@ -4135,7 +4135,7 @@
    "Chest_Push_from_3_point_stance/1.jpg"
   ],
   "id": "Chest_Push_from_3_point_stance",
-  "nameZh": "藥球-胸推3點站距"
+  "nameZh": "藥球-胸推(三點站姿)"
  },
  {
   "name": "Chest Push (multiple response)",
@@ -4190,7 +4190,7 @@
    "Chest_Push_single_response/1.jpg"
   ],
   "id": "Chest_Push_single_response",
-  "nameZh": "藥球-胸推單邊反應"
+  "nameZh": "藥球-胸推(單次反應)"
  },
  {
   "name": "Chest Push with Run Release",
@@ -4572,7 +4572,7 @@
    "Clean_from_Blocks/1.jpg"
   ],
   "id": "Clean_from_Blocks",
-  "nameZh": "槓鈴-上膊架上"
+  "nameZh": "槓鈴-上膊(架上)"
  },
  {
   "name": "Clock Push-Up",
@@ -4797,7 +4797,7 @@
    "Close-Grip_Push-Up_off_of_a_Dumbbell/1.jpg"
   ],
   "id": "Close-Grip_Push-Up_off_of_a_Dumbbell",
-  "nameZh": "徒手-伏地挺身啞鈴(窄握)"
+  "nameZh": "徒手-伏地挺身(窄握啞鈴上)"
  },
  {
   "name": "Close-Grip Standing Barbell Curl",
@@ -4984,7 +4984,7 @@
    "Cross_Over_-_With_Bands/1.jpg"
   ],
   "id": "Cross_Over_-_With_Bands",
-  "nameZh": "彈力帶-交叉越過(彈力帶)"
+  "nameZh": "彈力帶-交叉夾胸(彈力帶)"
  },
  {
   "name": "Crossover Reverse Lunge",
@@ -5089,7 +5089,7 @@
    "Crunch_-_Legs_On_Exercise_Ball/1.jpg"
   ],
   "id": "Crunch_-_Legs_On_Exercise_Ball",
-  "nameZh": "徒手-捲腹腿(抗力球上)"
+  "nameZh": "徒手-捲腹(腿置抗力球)"
  },
  {
   "name": "Crunches",
@@ -5316,7 +5316,7 @@
    "Decline_Close-Grip_Bench_To_Skull_Crusher/1.jpg"
   ],
   "id": "Decline_Close-Grip_Bench_To_Skull_Crusher",
-  "nameZh": "槓鈴-凳三頭碎顱式(下斜窄握)"
+  "nameZh": "槓鈴-臥推接碎顱式(下斜窄握)"
  },
  {
   "name": "Decline Crunch",
@@ -5919,7 +5919,7 @@
    "Downward_Facing_Balance/1.jpg"
   ],
   "id": "Downward_Facing_Balance",
-  "nameZh": "抗力球-向下平衡(面向)"
+  "nameZh": "抗力球-面朝下平衡"
  },
  {
   "name": "Drag Curl",
@@ -5971,7 +5971,7 @@
    "Drop_Push/1.jpg"
   ],
   "id": "Drop_Push",
-  "nameZh": "下放推"
+  "nameZh": "落下爆發伏地挺身"
  },
  {
   "name": "Dumbbell Alternate Bicep Curl",
@@ -6728,7 +6728,7 @@
    "Dumbbell_Squat_To_A_Bench/1.jpg"
   ],
   "id": "Dumbbell_Squat_To_A_Bench",
-  "nameZh": "啞鈴-深蹲凳"
+  "nameZh": "啞鈴-深蹲(至凳)"
  },
  {
   "name": "Dumbbell Step Ups",
@@ -6925,7 +6925,7 @@
    "Elbow_to_Knee/1.jpg"
   ],
   "id": "Elbow_to_Knee",
-  "nameZh": "徒手-手肘膝"
+  "nameZh": "徒手-手肘碰膝"
  },
  {
   "name": "Elbows Back",
@@ -6950,7 +6950,7 @@
    "Elbows_Back/1.jpg"
   ],
   "id": "Elbows_Back",
-  "nameZh": "手肘背"
+  "nameZh": "手肘後拉"
  },
  {
   "name": "Elevated Back Lunge",
@@ -6977,7 +6977,7 @@
    "Elevated_Back_Lunge/1.jpg"
   ],
   "id": "Elevated_Back_Lunge",
-  "nameZh": "槓鈴-背弓步蹲(墊高)"
+  "nameZh": "槓鈴-後弓步蹲(墊高)"
  },
  {
   "name": "Elevated Cable Rows",
@@ -7108,7 +7108,7 @@
    "Extended_Range_One-Arm_Kettlebell_Floor_Press/1.jpg"
   ],
   "id": "Extended_Range_One-Arm_Kettlebell_Floor_Press",
-  "nameZh": "壺鈴-行程地板臥推(延伸單手)"
+  "nameZh": "壺鈴-地板臥推(單手延伸行程)"
  },
  {
   "name": "External Rotation",
@@ -7341,7 +7341,7 @@
    "Flat_Bench_Leg_Pull-In/1.jpg"
   ],
   "id": "Flat_Bench_Leg_Pull-In",
-  "nameZh": "徒手-腿收腿(平凳)"
+  "nameZh": "徒手-收腿(平凳)"
  },
  {
   "name": "Flat Bench Lying Leg Raise",
@@ -7721,7 +7721,7 @@
    "Front_Barbell_Squat_To_A_Bench/1.jpg"
   ],
   "id": "Front_Barbell_Squat_To_A_Bench",
-  "nameZh": "槓鈴-前深蹲凳"
+  "nameZh": "槓鈴-前深蹲(至凳)"
  },
  {
   "name": "Front Box Jump",
@@ -7807,7 +7807,7 @@
    "Front_Cone_Hops_or_hurdle_hops/1.jpg"
   ],
   "id": "Front_Cone_Hops_or_hurdle_hops",
-  "nameZh": "前角錐單腳跳跨欄單腳跳"
+  "nameZh": "前角錐單腳跳(或跨欄單腳跳)"
  },
  {
   "name": "Front Dumbbell Raise",
@@ -7959,7 +7959,7 @@
    "Front_Squat_Clean_Grip/1.jpg"
   ],
   "id": "Front_Squat_Clean_Grip",
-  "nameZh": "槓鈴-頸前蹲上膊"
+  "nameZh": "槓鈴-頸前深蹲(上膊握)"
  },
  {
   "name": "Front Squats With Two Kettlebells",
@@ -7985,7 +7985,7 @@
    "Front_Squats_With_Two_Kettlebells/1.jpg"
   ],
   "id": "Front_Squats_With_Two_Kettlebells",
-  "nameZh": "壺鈴-前深蹲雙"
+  "nameZh": "壺鈴-前深蹲(雙壺)"
  },
  {
   "name": "Front Two-Dumbbell Raise",
@@ -8035,7 +8035,7 @@
    "Full_Range-Of-Motion_Lat_Pulldown/1.jpg"
   ],
   "id": "Full_Range-Of-Motion_Lat_Pulldown",
-  "nameZh": "纜繩-全程行程動作高位下拉"
+  "nameZh": "纜繩-高位下拉(全行程)"
  },
  {
   "name": "Gironda Sternum Chins",
@@ -8197,7 +8197,7 @@
    "Good_Morning_off_Pins/1.jpg"
   ],
   "id": "Good_Morning_off_Pins",
-  "nameZh": "槓鈴-早安式保護槓"
+  "nameZh": "槓鈴-早安式(保護槓起始)"
  },
  {
   "name": "Gorilla Chin/Crunch",
@@ -8225,7 +8225,7 @@
    "Gorilla_Chin_Crunch/1.jpg"
   ],
   "id": "Gorilla_Chin_Crunch",
-  "nameZh": "徒手-大猩猩式下巴捲腹"
+  "nameZh": "徒手-大猩猩式引體捲腹"
  },
  {
   "name": "Groin and Back Stretch",
@@ -8929,7 +8929,7 @@
    "Hyperextensions_Back_Extensions/1.jpg"
   ],
   "id": "Hyperextensions_Back_Extensions",
-  "nameZh": "背屈伸背伸展"
+  "nameZh": "背屈伸(背伸展)"
  },
  {
   "name": "Hyperextensions With No Hyperextension Bench",
@@ -8979,7 +8979,7 @@
    "IT_Band_and_Glute_Stretch/1.jpg"
   ],
   "id": "IT_Band_and_Glute_Stretch",
-  "nameZh": "彈力帶臀伸展"
+  "nameZh": "髂脛束臀部伸展"
  },
  {
   "name": "Iliotibial Tract-SMR",
@@ -9085,7 +9085,7 @@
    "Incline_Bench_Pull/1.jpg"
   ],
   "id": "Incline_Bench_Pull",
-  "nameZh": "槓鈴-凳拉(上斜)"
+  "nameZh": "槓鈴-俯臥划船(上斜凳)"
  },
  {
   "name": "Incline Cable Chest Press",
@@ -9169,7 +9169,7 @@
    "Incline_Dumbbell_Bench_With_Palms_Facing_In/1.jpg"
   ],
   "id": "Incline_Dumbbell_Bench_With_Palms_Facing_In",
-  "nameZh": "啞鈴-凳掌(上斜面向)"
+  "nameZh": "啞鈴-臥推(上斜對握)"
  },
  {
   "name": "Incline Dumbbell Curl",
@@ -9618,7 +9618,7 @@
    "Inverted_Row_with_Straps/1.jpg"
   ],
   "id": "Inverted_Row_with_Straps",
-  "nameZh": "反向划船助握帶"
+  "nameZh": "反向划船(懸吊帶)"
  },
  {
   "name": "Iron Cross",
@@ -9720,7 +9720,7 @@
    "Isometric_Neck_Exercise_-_Front_And_Back/1.jpg"
   ],
   "id": "Isometric_Neck_Exercise_-_Front_And_Back",
-  "nameZh": "徒手-頸運動前背(等長)"
+  "nameZh": "徒手-頸運動前後(等長)"
  },
  {
   "name": "Isometric Neck Exercise - Sides",
@@ -9825,7 +9825,7 @@
    "Jackknife_Sit-Up/1.jpg"
   ],
   "id": "Jackknife_Sit-Up",
-  "nameZh": "徒手-折刀捲腹仰臥起坐"
+  "nameZh": "徒手-折刀式仰臥起坐"
  },
  {
   "name": "Janda Sit-Up",
@@ -9935,7 +9935,7 @@
    "Jerk_Dip_Squat/1.jpg"
   ],
   "id": "Jerk_Dip_Squat",
-  "nameZh": "槓鈴-上挺撐體深蹲"
+  "nameZh": "槓鈴-上挺預蹲"
  },
  {
   "name": "Jogging, Treadmill",
@@ -9960,7 +9960,7 @@
    "Jogging_Treadmill/1.jpg"
   ],
   "id": "Jogging_Treadmill",
-  "nameZh": "機械-慢跑跑步機"
+  "nameZh": "機械-跑步機慢跑"
  },
  {
   "name": "Keg Load",
@@ -10049,7 +10049,7 @@
    "Kettlebell_Dead_Clean/1.jpg"
   ],
   "id": "Kettlebell_Dead_Clean",
-  "nameZh": "壺鈴-直膝上膊"
+  "nameZh": "壺鈴-靜止上膊(地面起)"
  },
  {
   "name": "Kettlebell Figure 8",
@@ -10074,7 +10074,7 @@
    "Kettlebell_Figure_8/1.jpg"
   ],
   "id": "Kettlebell_Figure_8",
-  "nameZh": "壺鈴-字型8"
+  "nameZh": "壺鈴-8字繞環"
  },
  {
   "name": "Kettlebell Hang Clean",
@@ -10155,7 +10155,7 @@
    "Kettlebell_Pass_Between_The_Legs/1.jpg"
   ],
   "id": "Kettlebell_Pass_Between_The_Legs",
-  "nameZh": "壺鈴-傳球之間腿"
+  "nameZh": "壺鈴-胯下傳遞"
  },
  {
   "name": "Kettlebell Pirate Ships",
@@ -10458,7 +10458,7 @@
    "Knee_Across_The_Body/1.jpg"
   ],
   "id": "Knee_Across_The_Body",
-  "nameZh": "膝身體"
+  "nameZh": "膝跨身體伸展"
  },
  {
   "name": "Knee Circles",
@@ -10509,7 +10509,7 @@
    "Knee_Hip_Raise_On_Parallel_Bars/1.jpg"
   ],
   "id": "Knee_Hip_Raise_On_Parallel_Bars",
-  "nameZh": "膝抬臀平行槓"
+  "nameZh": "徒手-抬膝抬髖(平行槓)"
  },
  {
   "name": "Knee Tuck Jump",
@@ -10835,7 +10835,7 @@
    "Landmine_Linear_Jammer/1.jpg"
   ],
   "id": "Landmine_Linear_Jammer",
-  "nameZh": "槓鈴-地雷管直線推撐架"
+  "nameZh": "槓鈴-地雷管直線爆發推舉"
  },
  {
   "name": "Lateral Bound",
@@ -10999,7 +10999,7 @@
    "Leg-Over_Floor_Press/1.jpg"
   ],
   "id": "Leg-Over_Floor_Press",
-  "nameZh": "壺鈴-腿越過地板臥推"
+  "nameZh": "壺鈴-地板臥推(跨腿)"
  },
  {
   "name": "Leg-Up Hamstring Stretch",
@@ -11126,7 +11126,7 @@
    "Leg_Pull-In/1.jpg"
   ],
   "id": "Leg_Pull-In",
-  "nameZh": "徒手-腿收腿"
+  "nameZh": "徒手-收腿"
  },
  {
   "name": "Leverage Chest Press",
@@ -11581,7 +11581,7 @@
    "Low_Pulley_Row_To_Neck/1.jpg"
   ],
   "id": "Low_Pulley_Row_To_Neck",
-  "nameZh": "纜繩-划船頸(低滑輪)"
+  "nameZh": "纜繩-划船至頸(低滑輪)"
  },
  {
   "name": "Lower Back-SMR",
@@ -11654,7 +11654,7 @@
    "Lunge_Pass_Through/1.jpg"
   ],
   "id": "Lunge_Pass_Through",
-  "nameZh": "壺鈴-弓步傳球穿過"
+  "nameZh": "壺鈴-弓步胯下傳遞"
  },
  {
   "name": "Lunge Sprint",
@@ -12506,7 +12506,7 @@
    "Mixed_Grip_Chin/1.jpg"
   ],
   "id": "Mixed_Grip_Chin",
-  "nameZh": "混合下巴"
+  "nameZh": "引體向上(正反握)"
  },
  {
   "name": "Monster Walk",
@@ -12811,7 +12811,7 @@
    "Neck_Press/1.jpg"
   ],
   "id": "Neck_Press",
-  "nameZh": "槓鈴-頸推舉"
+  "nameZh": "槓鈴-頸前臥推(斷頭台)"
  },
  {
   "name": "Oblique Crunches",
@@ -12863,7 +12863,7 @@
    "Oblique_Crunches_-_On_The_Floor/1.jpg"
   ],
   "id": "Oblique_Crunches_-_On_The_Floor",
-  "nameZh": "徒手-腹斜肌捲腹地板"
+  "nameZh": "徒手-腹斜肌捲腹(地板)"
  },
  {
   "name": "Olympic Squat",
@@ -12914,7 +12914,7 @@
    "On-Your-Back_Quad_Stretch/1.jpg"
   ],
   "id": "On-Your-Back_Quad_Stretch",
-  "nameZh": "背股四頭肌伸展"
+  "nameZh": "股四頭肌伸展(仰臥)"
  },
  {
   "name": "On Your Side Quad Stretch",
@@ -12936,7 +12936,7 @@
    "On_Your_Side_Quad_Stretch/1.jpg"
   ],
   "id": "On_Your_Side_Quad_Stretch",
-  "nameZh": "側股四頭肌伸展"
+  "nameZh": "股四頭肌伸展(側臥)"
  },
  {
   "name": "One-Arm Dumbbell Row",
@@ -13179,7 +13179,7 @@
    "One-Arm_Kettlebell_Military_Press_To_The_Side/1.jpg"
   ],
   "id": "One-Arm_Kettlebell_Military_Press_To_The_Side",
-  "nameZh": "壺鈴-軍事推舉側(單手)"
+  "nameZh": "壺鈴-軍事推舉(單手側向)"
  },
  {
   "name": "One-Arm Kettlebell Para Press",
@@ -13451,7 +13451,7 @@
    "One-Arm_Open_Palm_Kettlebell_Clean/1.jpg"
   ],
   "id": "One-Arm_Open_Palm_Kettlebell_Clean",
-  "nameZh": "壺鈴-打開掌上膊(單手)"
+  "nameZh": "壺鈴-上膊(單手開掌)"
  },
  {
   "name": "One-Arm Overhead Kettlebell Squats",
@@ -13538,7 +13538,7 @@
    "One-Arm_Side_Laterals/1.jpg"
   ],
   "id": "One-Arm_Side_Laterals",
-  "nameZh": "啞鈴-側側平舉(單手)"
+  "nameZh": "啞鈴-側平舉(單手)"
  },
  {
   "name": "One-Legged Cable Kickback",
@@ -13588,7 +13588,7 @@
    "One_Arm_Against_Wall/1.jpg"
   ],
   "id": "One_Arm_Against_Wall",
-  "nameZh": "(單手靠牆)"
+  "nameZh": "單手靠牆背闊肌伸展"
  },
  {
   "name": "One Arm Chin-Up",
@@ -13812,7 +13812,7 @@
    "One_Half_Locust/1.jpg"
   ],
   "id": "One_Half_Locust",
-  "nameZh": "單半程蝗蟲式"
+  "nameZh": "半蝗蟲式(單腿)"
  },
  {
   "name": "One Handed Hang",
@@ -13862,7 +13862,7 @@
    "One_Knee_To_Chest/1.jpg"
   ],
   "id": "One_Knee_To_Chest",
-  "nameZh": "單膝胸"
+  "nameZh": "單膝抱胸伸展"
  },
  {
   "name": "One Leg Barbell Squat",
@@ -13921,7 +13921,7 @@
    "Open_Palm_Kettlebell_Clean/1.jpg"
   ],
   "id": "Open_Palm_Kettlebell_Clean",
-  "nameZh": "壺鈴-打開掌上膊"
+  "nameZh": "壺鈴-上膊(開掌)"
  },
  {
   "name": "Otis-Up",
@@ -14432,7 +14432,7 @@
    "Pin_Presses/1.jpg"
   ],
   "id": "Pin_Presses",
-  "nameZh": "槓鈴-保護槓推舉"
+  "nameZh": "槓鈴-架上臥推(保護槓)"
  },
  {
   "name": "Piriformis-SMR",
@@ -14659,7 +14659,7 @@
    "Posterior_Tibialis_Stretch/1.jpg"
   ],
   "id": "Posterior_Tibialis_Stretch",
-  "nameZh": "後側脛前肌伸展"
+  "nameZh": "脛後肌伸展"
  },
  {
   "name": "Power Clean",
@@ -15108,7 +15108,7 @@
    "Push-Up_Wide/1.jpg"
   ],
   "id": "Push-Up_Wide",
-  "nameZh": "徒手-伏地挺身寬"
+  "nameZh": "徒手-伏地挺身(寬距)"
  },
  {
   "name": "Push-Ups - Close Triceps Position",
@@ -15135,7 +15135,7 @@
    "Push-Ups_-_Close_Triceps_Position/1.jpg"
   ],
   "id": "Push-Ups_-_Close_Triceps_Position",
-  "nameZh": "徒手-伏地挺身閉合三頭姿勢"
+  "nameZh": "徒手-伏地挺身(窄距三頭)"
  },
  {
   "name": "Push-Ups With Feet Elevated",
@@ -15191,7 +15191,7 @@
    "Push-Ups_With_Feet_On_An_Exercise_Ball/1.jpg"
   ],
   "id": "Push-Ups_With_Feet_On_An_Exercise_Ball",
-  "nameZh": "抗力球-伏地挺身腳"
+  "nameZh": "抗力球-伏地挺身(腳置球上)"
  },
  {
   "name": "Push Press",
@@ -15269,7 +15269,7 @@
    "Push_Up_to_Side_Plank/1.jpg"
   ],
   "id": "Push_Up_to_Side_Plank",
-  "nameZh": "徒手-伏地挺身側棒式"
+  "nameZh": "徒手-伏地挺身接側棒式"
  },
  {
   "name": "Pushups",
@@ -16516,7 +16516,7 @@
    "Running_Treadmill/1.jpg"
   ],
   "id": "Running_Treadmill",
-  "nameZh": "機械-跑步跑步機"
+  "nameZh": "機械-跑步(跑步機)"
  },
  {
   "name": "Russian Twist",
@@ -16578,7 +16578,7 @@
    "Sandbag_Load/1.jpg"
   ],
   "id": "Sandbag_Load",
-  "nameZh": "沙袋上載"
+  "nameZh": "沙袋裝載"
  },
  {
   "name": "Scapular Pull-Up",
@@ -17128,7 +17128,7 @@
    "Seated_Flat_Bench_Leg_Pull-In/1.jpg"
   ],
   "id": "Seated_Flat_Bench_Leg_Pull-In",
-  "nameZh": "徒手-腿收腿(坐姿平凳)"
+  "nameZh": "徒手-收腿(坐姿平凳)"
  },
  {
   "name": "Seated Floor Hamstring Stretch",
@@ -17532,7 +17532,7 @@
    "Seated_Side_Lateral_Raise/1.jpg"
   ],
   "id": "Seated_Side_Lateral_Raise",
-  "nameZh": "啞鈴-側側平舉(坐姿)"
+  "nameZh": "啞鈴-側平舉(坐姿)"
  },
  {
   "name": "Seated Triceps Press",
@@ -17847,7 +17847,7 @@
    "Side_Lateral_Raise/1.jpg"
   ],
   "id": "Side_Lateral_Raise",
-  "nameZh": "啞鈴-側側平舉"
+  "nameZh": "啞鈴-側平舉"
  },
  {
   "name": "Side Laterals to Front Raise",
@@ -17875,7 +17875,7 @@
    "Side_Laterals_to_Front_Raise/1.jpg"
   ],
   "id": "Side_Laterals_to_Front_Raise",
-  "nameZh": "啞鈴-側側平舉前平舉"
+  "nameZh": "啞鈴-側平舉接前平舉"
  },
  {
   "name": "Side Leg Raises",
@@ -18004,7 +18004,7 @@
    "Side_To_Side_Chins/1.jpg"
   ],
   "id": "Side_To_Side_Chins",
-  "nameZh": "側側反握引體向上"
+  "nameZh": "徒手-反握引體向上(左右交替)"
  },
  {
   "name": "Side Wrist Pull",
@@ -18057,7 +18057,7 @@
    "Side_to_Side_Box_Shuffle/1.jpg"
   ],
   "id": "Side_to_Side_Box_Shuffle",
-  "nameZh": "側側跳箱滑步"
+  "nameZh": "跳箱左右滑步"
  },
  {
   "name": "Single-Arm Cable Crossover",
@@ -18109,7 +18109,7 @@
    "Single-Arm_Linear_Jammer/1.jpg"
   ],
   "id": "Single-Arm_Linear_Jammer",
-  "nameZh": "槓鈴-直線推撐架(單手)"
+  "nameZh": "槓鈴-地雷管爆發推舉(單手)"
  },
  {
   "name": "Single-Arm Push-Up",
@@ -18163,7 +18163,7 @@
    "Single-Cone_Sprint_Drill/1.jpg"
   ],
   "id": "Single-Cone_Sprint_Drill",
-  "nameZh": "單邊角錐衝刺訓練"
+  "nameZh": "單角錐衝刺訓練"
  },
  {
   "name": "Single-Leg High Box Squat",
@@ -18510,7 +18510,7 @@
    "Sled_Drag_-_Harness/1.jpg"
   ],
   "id": "Sled_Drag_-_Harness",
-  "nameZh": "雪橇拖行拖曳帶"
+  "nameZh": "雪橇拖行(拖曳帶)"
  },
  {
   "name": "Sled Overhead Backward Walk",
@@ -19388,7 +19388,7 @@
    "Snatch_from_Blocks/1.jpg"
   ],
   "id": "Snatch_from_Blocks",
-  "nameZh": "槓鈴-抓舉架上"
+  "nameZh": "槓鈴-架上抓舉"
  },
  {
   "name": "Speed Band Overhead Triceps",
@@ -20023,7 +20023,7 @@
    "Standing_Barbell_Press_Behind_Neck/1.jpg"
   ],
   "id": "Standing_Barbell_Press_Behind_Neck",
-  "nameZh": "槓鈴-推舉後方頸(站姿)"
+  "nameZh": "槓鈴-頸後推舉(站姿)"
  },
  {
   "name": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
@@ -20490,7 +20490,7 @@
    "Standing_Front_Barbell_Raise_Over_Head/1.jpg"
   ],
   "id": "Standing_Front_Barbell_Raise_Over_Head",
-  "nameZh": "槓鈴-前上抬越過頭(站姿)"
+  "nameZh": "槓鈴-前平舉過頭(站姿)"
  },
  {
   "name": "Standing Gastrocnemius Calf Stretch",
@@ -20800,7 +20800,7 @@
    "Standing_Olympic_Plate_Hand_Squeeze/1.jpg"
   ],
   "id": "Standing_Olympic_Plate_Hand_Squeeze",
-  "nameZh": "槓片手夾緊(站姿奧林匹克)"
+  "nameZh": "奧林匹克槓片捏握(站姿)"
  },
  {
   "name": "Standing One-Arm Cable Curl",
@@ -20852,7 +20852,7 @@
    "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/1.jpg"
   ],
   "id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
-  "nameZh": "啞鈴-彎舉越過凳(站姿單手上斜)"
+  "nameZh": "啞鈴-上斜凳彎舉(站姿單手)"
  },
  {
   "name": "Standing One-Arm Dumbbell Triceps Extension",
@@ -20937,7 +20937,7 @@
    "Standing_Palm-In_One-Arm_Dumbbell_Press/1.jpg"
   ],
   "id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
-  "nameZh": "啞鈴-掌推舉(站姿單手)"
+  "nameZh": "啞鈴-推舉(站姿單手掌心朝內)"
  },
  {
   "name": "Standing Palms-In Dumbbell Press",
@@ -20963,7 +20963,7 @@
    "Standing_Palms-In_Dumbbell_Press/1.jpg"
   ],
   "id": "Standing_Palms-In_Dumbbell_Press",
-  "nameZh": "啞鈴-掌推舉(站姿)"
+  "nameZh": "啞鈴-推舉(站姿掌心朝內)"
  },
  {
   "name": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
@@ -21431,7 +21431,7 @@
    "Straight_Raises_on_Incline_Bench/1.jpg"
   ],
   "id": "Straight_Raises_on_Incline_Bench",
-  "nameZh": "槓鈴-直上抬凳(上斜)"
+  "nameZh": "槓鈴-直臂前平舉(上斜凳)"
  },
  {
   "name": "Stride Jump Crossover",
@@ -21860,7 +21860,7 @@
    "T-Bar_Row_with_Handle/1.jpg"
   ],
   "id": "T-Bar_Row_with_Handle",
-  "nameZh": "槓鈴-T槓划船把手"
+  "nameZh": "槓鈴-T槓划船(附把手)"
  },
  {
   "name": "Tate Press",
@@ -22100,7 +22100,7 @@
    "Trap_Bar_Deadlift/1.jpg"
   ],
   "id": "Trap_Bar_Deadlift",
-  "nameZh": "斜方肌槓硬舉"
+  "nameZh": "六角槓-硬舉"
  },
  {
   "name": "Tricep Dumbbell Kickback",
@@ -22452,7 +22452,7 @@
    "Underhand_Cable_Pulldowns/1.jpg"
   ],
   "id": "Underhand_Cable_Pulldowns",
-  "nameZh": "纜繩-反握直臂下拉"
+  "nameZh": "纜繩-下拉(反握)"
  },
  {
   "name": "Upper Back-Leg Grab",
@@ -23133,7 +23133,7 @@
    "Wide-Grip_Rear_Pull-Up/1.jpg"
   ],
   "id": "Wide-Grip_Rear_Pull-Up",
-  "nameZh": "徒手-後引體向上(寬握)"
+  "nameZh": "徒手-頸後引體向上(寬握)"
  },
  {
   "name": "Wide-Grip Standing Barbell Curl",
@@ -23215,7 +23215,7 @@
    "Wide_Stance_Stiff_Legs/1.jpg"
   ],
   "id": "Wide_Stance_Stiff_Legs",
-  "nameZh": "槓鈴-僵直腿(寬站距)"
+  "nameZh": "槓鈴-直腿硬舉(寬站距)"
  },
  {
   "name": "Wind Sprints",
@@ -23366,7 +23366,7 @@
    "Wrist_Rotations_with_Straight_Bar/1.jpg"
   ],
   "id": "Wrist_Rotations_with_Straight_Bar",
-  "nameZh": "槓鈴-手腕旋轉直槓"
+  "nameZh": "槓鈴-手腕旋轉(直槓)"
  },
  {
   "name": "Yoke Walk",
