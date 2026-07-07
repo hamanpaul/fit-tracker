@@ -1,0 +1,25 @@
+name: policy
+
+# types 含 edited/labeled/unlabeled：PR title、body checkbox、豁免 label 修正後 gate 會自動重跑
+#（R-10/R-11/R-17 這類規則的輸入就是 title/body/labels）。
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+jobs:
+  policy:
+    # caller 釘 tag v1.0.12：reusable workflow 的 caller contract（三個 inputs）自 v1.0.8 起不變，
+    # 且 v1.0.10 起 workflow 內才有 R-22 所需的 universal-ctags 安裝 step，故 workflow 與 engine 分開釘。
+    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@v1.0.12
+    with:
+      policy_profile: stage-driven
+      # 必須等於 .paul-project.yml 的 policy_version（reusable workflow 的 run.sh 會驗、R-20 也會驗）。
+      policy_version: "1.0.0"
+      # policy engine 釘 v1.0.8（tag v1.0.8 的 commit）：最後一版 R-09 驗 CHANGELOG.md [Unreleased]
+      # bullet 的引擎。v1.0.9 起 R-09 改驗 changelog.d/<name>.md fragment——本 repo 採
+      # [Unreleased] 條目流程，釘 >= v1.0.9 會讓每個 code PR 都 fail R-09。
+      # 升級 engine >= v1.0.9 前，必須先把本 repo 遷移到 changelog.d/ fragment 流程。
+      policy_engine_ref: 8337bea081422302707a39d2b03fb4eded132dda
