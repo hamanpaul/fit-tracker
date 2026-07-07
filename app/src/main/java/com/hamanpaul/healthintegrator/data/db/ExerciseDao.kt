@@ -2,11 +2,16 @@ package com.hamanpaul.healthintegrator.data.db
 
 import androidx.room.Dao
 import androidx.room.Insert
+import androidx.room.OnConflictStrategy
 import androidx.room.Query
 
 @Dao
 interface ExerciseDao {
     @Insert fun insertAll(items: List<ExerciseEntity>)
+
+    /** 全量 upsert（INSERT OR REPLACE）：動作庫版本升級 re-seed 用。exercises 未被任何 FK 參照，REPLACE 安全。 */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsertAll(items: List<ExerciseEntity>)
 
     @Query("SELECT COUNT(*) FROM exercises")
     fun count(): Int
