@@ -5,6 +5,11 @@
 
 ## [Unreleased]
 
+### Changed
+- docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。
+
+## [0.0.1] - 2026-07-07
+
 ### Added
 - 動作示範圖（training-core，混合方案）：picker 列表（48dp）與動作卡展開區（96dp）顯示離線打包縮圖——free-exercise-db 每動作 `0.jpg` 縮 256px WebP q70，873 張約 4.4 MB 進 `assets/exercise_images/`，**APK 淨增 ~4.4 MB**；圖源 The Unlicense / public domain 真人照片示範圖（dataset 無火柴人素材，以照片替代）。點動作卡縮圖開全螢幕 dialog，以 Coil（新依賴 `io.coil-kt:coil-compose:2.7.0`）線上載入 `0.jpg`/`1.jpg` 全尺寸圖（placeholder 與離線 fallback = 打包縮圖），並顯示既有 `instructions` 步驟文字。純邏輯 `ExerciseImages`（assetPath/assetUri/remoteUrl 由動作 id 推導，JVM TDD；圖片路徑不進 Room schema）；`tools/fetch_exercise_images.py`（續傳 + 緩速重試 + 缺漏報告）產縮圖；`ExerciseImageAssetsTest` pin 873 張 asset 完整性 + instrumented WebP 解碼測試（issue #17）。OpenSpec change `2026-07-07-exercise-demo-images`（`openspec validate --strict` 通過，同 PR archive）。adversarial review 修正：線上全圖改 **opt-in**（設定「線上高解析示範圖」開關，預設關、附第三方連線揭露；關閉時 dialog 僅顯示內建縮圖、零對外連線），`remoteUrl` 釘選 dataset commit `b0eed06`（不再追上游 main，內容不可被上游變動悄悄替換）。
 - 重訓 picker 歷史瀏覽維度 + 已加動作 +N seed（issue #15）：(1) `ExercisePicker` 新增「歷史」瀏覽分頁——列出已完課（`finishedAt` 非 null）workout 中實際記過組的動作，每列第三行顯示「最近使用日 · 該日組數摘要」（重用 `SetSummary.line` MoHot 格式），依最近使用新到舊排序（tie-break exerciseId 決定性）；資料鏈 `WorkoutDao.setsFromFinishedWorkouts()`（join workouts、單一 SQL 無 N+1）→ `repo.finishedSets()` → pure-JVM `ExerciseUsageAgg.recentFirst`。(2) `+N` 計數器進場時以當前 workout 既有 action 卡數 seed（`repo.actionsForWorkout` → pure `ExerciseUsageAgg.actionCountsByExercise`），跨 picker 開關持久，忠實 MoHot「停留清單 +N」語意；`ExercisePicker` 新增 `workoutId`/`unit` 參數，`TrainingRoot` 於 `Screen.Picker` 分支傳入（null-guard 仿 Detail）。無 DB schema/版本變更；不做 Apply-historical 預填；HISTORY 分頁不加搜尋框。驗證：ExerciseUsageAggTest 5 案 + ActionCountsByExerciseTest 2 案（JVM）+ WorkoutDaoFinishedSetsTest 2 案（instrumented，模擬器執行由 review 跑）；`testDebugUnitTest` + `assembleDebug` + `assembleDebugAndroidTest` 綠。OpenSpec change `2026-07-07-picker-history-badge`（validate --strict 通過，實作完成後同 branch archive）。
