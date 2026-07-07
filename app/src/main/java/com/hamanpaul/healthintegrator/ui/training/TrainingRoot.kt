@@ -169,17 +169,24 @@ fun TrainingRoot() {
                         )
                     }
                 }
-                Screen.Picker -> ExercisePicker(
-                    repo = repo,
-                    onAdd = { ex ->
-                        scope.launch {
-                            withContext(Dispatchers.IO) {
-                                workoutId?.let { repo.addAction(it, ex.id) }
-                            }
-                        }
-                    },
-                    onDone = { screen = Screen.Detail },
-                )
+                Screen.Picker -> {
+                    val id = workoutId
+                    if (id == null) {
+                        screen = Screen.Calendar
+                    } else {
+                        ExercisePicker(
+                            repo = repo,
+                            workoutId = id,
+                            unit = unit,
+                            onAdd = { ex ->
+                                scope.launch {
+                                    withContext(Dispatchers.IO) { repo.addAction(id, ex.id) }
+                                }
+                            },
+                            onDone = { screen = Screen.Detail },
+                        )
+                    }
+                }
                 is Screen.History -> ExerciseHistoryScreen(repo, unit, s.exercise)
                 Screen.Settings -> SettingsScreen(
                     prefs = prefs,
