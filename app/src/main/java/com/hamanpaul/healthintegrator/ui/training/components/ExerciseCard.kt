@@ -10,6 +10,10 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
@@ -20,7 +24,7 @@ import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 
 private val Orange = Color(0xFFFF9800)
 
-/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表。 */
+/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表；展開區頂部縮圖，點開全圖 dialog。 */
 @Composable
 fun ExerciseCard(
     exercise: Exercise,
@@ -40,7 +44,13 @@ fun ExerciseCard(
             Text(SetSummary.line(sets, unit), color = Orange)
         }
         if (expanded) {
+            var showImages by remember { mutableStateOf(false) }
             Column(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp)) {
+                ExerciseThumb(
+                    exerciseId = exercise.id,
+                    size = 96.dp,
+                    modifier = Modifier.clickable { showImages = true },
+                )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("#", Modifier.weight(0.5f))
                     Text("reps", Modifier.weight(1f))
@@ -53,6 +63,9 @@ fun ExerciseCard(
                     if (editable) TextButton(onClick = onAddSet) { Text("＋ 加組") }
                     TextButton(onClick = onHistory) { Text("參數回顧") }
                 }
+            }
+            if (showImages) {
+                ExerciseImageDialog(exercise = exercise, onDismiss = { showImages = false })
             }
         }
     }
