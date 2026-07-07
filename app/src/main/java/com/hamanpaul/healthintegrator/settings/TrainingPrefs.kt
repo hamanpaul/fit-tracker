@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator.settings
 
 import android.content.Context
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.doublePreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -48,4 +49,10 @@ class TrainingPrefs(private val context: Context) {
     suspend fun setLocations(list: List<String>) {
         context.trainingPrefs.edit { it[kLocations] = locJson.encodeToString(locSer, list) }
     }
+
+    private val kOnlineImages = booleanPreferencesKey("online_full_images")
+
+    /** 線上載入高解析示範圖（GitHub free-exercise-db）。預設關閉：不預設對第三方連線。 */
+    suspend fun onlineFullImages(): Boolean = context.trainingPrefs.data.first()[kOnlineImages] ?: false
+    suspend fun setOnlineFullImages(v: Boolean) { context.trainingPrefs.edit { it[kOnlineImages] = v } }
 }

@@ -235,12 +235,17 @@ App SHALL 為動作庫每一動作提供示範圖：離線可用的打包縮圖�
 - **WHEN** 使用者在 session 明細展開動作卡
 - **THEN** set 表上方顯示該動作的打包縮圖（96dp）
 
-#### Scenario: 點縮圖看全尺寸圖與動作說明
+#### Scenario: 點縮圖看示範圖與動作說明（線上載入為 opt-in）
 - **WHEN** 使用者點動作卡展開區的縮圖
-- **THEN** 開啟全螢幕 dialog，以線上 URL 載入 0.jpg 與 1.jpg 全尺寸示範圖（載入中 placeholder 與離線 error fallback 均為打包縮圖）
-- **AND** dialog 內顯示該動作 `instructions` 步驟文字
+- **THEN** 開啟全螢幕 dialog 並顯示該動作 `instructions` 步驟文字
+- **AND** 「線上高解析示範圖」設定（預設**關閉**）關閉時，dialog 僅顯示打包縮圖，不發出任何對外連線
+- **AND** 該設定開啟時，以釘選 dataset commit 的線上 URL 載入 0.jpg 與 1.jpg 全尺寸示範圖（載入中 placeholder 與離線 error fallback 均為打包縮圖）
+
+#### Scenario: 線上載入的第三方連線揭露
+- **WHEN** 使用者在設定檢視「線上高解析示範圖」開關
+- **THEN** 開關說明文字揭露：開啟後點開示範圖會連線 GitHub（free-exercise-db），動作 id 隨請求送出；預設關閉
 
 #### Scenario: 路徑由 id 推導
 - **WHEN** 需要任一動作的縮圖 asset 路徑或線上全圖 URL
-- **THEN** 由純邏輯 `ExerciseImages` 以動作 id 推導（`exercise_images/<id>.webp`；`https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/<id>/<index>.jpg`），無資料庫欄位、無 schema 變更
+- **THEN** 由純邏輯 `ExerciseImages` 以動作 id 推導（`exercise_images/<id>.webp`；`https://raw.githubusercontent.com/yuhonas/free-exercise-db/<DATASET_REV>/exercises/<id>/<index>.jpg`，`DATASET_REV` 為釘選的 40 字元 dataset commit SHA，不得為 branch ref），無資料庫欄位、無 schema 變更
 

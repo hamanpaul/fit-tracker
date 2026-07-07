@@ -17,8 +17,11 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
@@ -29,6 +32,7 @@ import androidx.compose.ui.window.DialogProperties
 import coil.compose.AsyncImage
 import coil.compose.SubcomposeAsyncImage
 import coil.compose.rememberAsyncImagePainter
+import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.data.ExerciseImages
 import com.hamanpaul.healthintegrator.training.model.Exercise
 
@@ -52,11 +56,15 @@ fun ExerciseThumb(exerciseId: String, size: Dp, modifier: Modifier = Modifier) {
 }
 
 /**
- * 全螢幕示範圖 dialog：Coil 線上載全尺寸 0.jpg（起始）/ 1.jpg（結束），
- * placeholder 與離線 error fallback 皆為打包縮圖；下方列 instructions 步驟。
+ * 全螢幕示範圖 dialog。預設（線上示範圖關閉）只顯示打包縮圖，不對外連線；
+ * 使用者於設定開啟「線上高解析示範圖」後，才以 Coil 載全尺寸 0.jpg / 1.jpg
+ * （URL 釘選 ExerciseImages.DATASET_REV，placeholder / 離線 error fallback 皆為打包縮圖）。
+ * 下方列 instructions 步驟。
  */
 @Composable
 fun ExerciseImageDialog(exercise: Exercise, onDismiss: () -> Unit) {
+    val ctx = LocalContext.current
+    val online by produceState(initialValue = false, ctx) { value = TrainingPrefs(ctx).onlineFullImages() }
     Dialog(
         onDismissRequest = onDismiss,
         properties = DialogProperties(usePlatformDefaultWidth = false),
@@ -70,15 +78,28 @@ fun ExerciseImageDialog(exercise: Exercise, onDismiss: () -> Unit) {
             ) {
                 Text(exercise.nameZh, style = MaterialTheme.typography.titleLarge)
                 Text(exercise.name, color = Orange)
-                listOf(0, 1).forEach { idx ->
-                    val thumb = rememberAsyncImagePainter(ExerciseImages.assetUri(exercise.id))
+                if (online) {
+                    listOf(0, 1).forEach { idx ->
+                        val thumb = rememberAsyncImagePainter(ExerciseImages.assetUri(exercise.id))
+                        AsyncImage(
+                            model = ExerciseImages.remoteUrl(exercise.id, idx),
+                            contentDescription = "示範圖 ${idx + 1}",
+                            contentScale = ContentScale.Fit,
+                            placeholder = thumb,
+                            error = thumb, // 離線時 fallback 打包縮圖
+                            modifier = Modifier.fillMaxWidth().height(240.dp).padding(vertical = 4.dp),
+                        )
+                    }
+                } else {
                     AsyncImage(
-                        model = ExerciseImages.remoteUrl(exercise.id, idx),
-                        contentDescription = "示範圖 ${idx + 1}",
+                        model = ExerciseImages.assetUri(exercise.id),
+                        contentDescription = "示範圖（內建縮圖）",
                         contentScale = ContentScale.Fit,
-                        placeholder = thumb,
-                        error = thumb, // 離線時 fallback 打包縮圖
                         modifier = Modifier.fillMaxWidth().height(240.dp).padding(vertical = 4.dp),
+                    )
+                    Text(
+                        "目前僅顯示內建縮圖。要看高解析示範圖（將連線 GitHub 載入），請至設定開啟「線上高解析示範圖」。",
+                        style = MaterialTheme.typography.bodySmall,
                     )
                 }
                 exercise.instructions.forEachIndexed { i, line ->
