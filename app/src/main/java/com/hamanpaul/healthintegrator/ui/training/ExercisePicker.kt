@@ -26,6 +26,7 @@ import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.library.FamilyClassifier
 import com.hamanpaul.healthintegrator.training.library.MovementPattern
 import com.hamanpaul.healthintegrator.training.model.Exercise
+import com.hamanpaul.healthintegrator.ui.training.components.ExerciseThumb
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -160,7 +161,8 @@ private fun ExercisePickRow(ex: Exercise, count: Int, onAdd: () -> Unit) {
         modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(Modifier.weight(1f)) {
+        ExerciseThumb(ex.id, 48.dp)
+        Column(Modifier.weight(1f).padding(start = 8.dp)) {
             Text(ex.nameZh)
             Text(ex.name, color = Color(0xFFFF9800))
         }

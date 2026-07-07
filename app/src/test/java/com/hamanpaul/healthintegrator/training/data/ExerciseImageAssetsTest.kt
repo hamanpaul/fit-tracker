@@ -7,7 +7,7 @@ import java.io.File
 
 class ExerciseImageAssetsTest {
     // Gradle JVM unit test 的 workingDir 通常是 app/ module 目錄；防禦性處理 repo-root 情況。
-    private val moduleDir: File = File(System.getProperty("user.dir")).let {
+    private val moduleDir: File = File(requireNotNull(System.getProperty("user.dir"))).let {
         if (File(it, "src/main/assets/exercises.json").exists()) it else File(it, "app")
     }
     private val assetsDir = File(moduleDir, "src/main/assets")
