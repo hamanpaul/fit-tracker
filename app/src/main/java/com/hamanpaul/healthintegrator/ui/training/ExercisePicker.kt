@@ -23,17 +23,27 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.data.TrainingRepository
+import com.hamanpaul.healthintegrator.training.history.ExerciseUsageAgg
+import com.hamanpaul.healthintegrator.training.history.UsedExercise
 import com.hamanpaul.healthintegrator.training.library.FamilyClassifier
 import com.hamanpaul.healthintegrator.training.library.MovementPattern
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.ui.training.components.ExerciseThumb
+import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.time.ZoneId
 
-private enum class BrowseMode { SEARCH, FAMILY, PATTERN }
+private enum class BrowseMode { SEARCH, FAMILY, PATTERN, HISTORY }
 
 @Composable
-fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: () -> Unit) {
+fun ExercisePicker(
+    repo: TrainingRepository,
+    workoutId: Long,
+    unit: WeightUnit,
+    onAdd: (Exercise) -> Unit,
+    onDone: () -> Unit,
+) {
     var browseMode by remember { mutableStateOf(BrowseMode.SEARCH) }
     var query by remember { mutableStateOf("") }
     var expandedFamily by remember { mutableStateOf<String?>(null) }
@@ -41,23 +51,36 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
     var searchItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var allExercises by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var selectedPattern by remember { mutableStateOf<MovementPattern?>(null) }
-    var addedCount by remember { mutableStateOf(mapOf<String, Int>()) }
+    var seedCounts by remember { mutableStateOf(mapOf<String, Int>()) }
+    var localAdds by remember { mutableStateOf(mapOf<String, Int>()) }
+    // 顯示值 = seed + 本地增量；兩者分開存，遲到的 seed 不會覆寫使用者點擊。
+    val addedCount = ExerciseUsageAgg.mergedCounts(seedCounts, localAdds)
+    var usedItems by remember { mutableStateOf<List<Pair<UsedExercise, Exercise>>>(emptyList()) }
 
     LaunchedEffect(query) {
         searchItems = if (query.isBlank()) emptyList()
-            else withContext(Dispatchers.IO) { repo.searchExercises(query) }
+        else withContext(Dispatchers.IO) { repo.searchExercises(query) }
     }
     LaunchedEffect(expandedFamily) {
         val f = expandedFamily ?: return@LaunchedEffect
-        familyItems = emptyList() // 切系時先清空，避免閃到上一系的清單
+        familyItems = emptyList()
         familyItems = withContext(Dispatchers.IO) { repo.exercisesByFamily(f) }
     }
     LaunchedEffect(Unit) {
         allExercises = withContext(Dispatchers.IO) { repo.allExercises() }
     }
+    LaunchedEffect(workoutId) {
+        seedCounts = withContext(Dispatchers.IO) {
+            ExerciseUsageAgg.actionCountsByExercise(repo.actionsForWorkout(workoutId))
+        }
+        usedItems = withContext(Dispatchers.IO) {
+            val usages = ExerciseUsageAgg.recentFirst(repo.finishedSets(), unit, ZoneId.systemDefault())
+            val byId = repo.exercisesByIds(usages.map { it.exerciseId }).associateBy { it.id }
+            usages.mapNotNull { u -> byId[u.exerciseId]?.let { ex -> u to ex } }
+        }
+    }
 
     Column(Modifier.fillMaxWidth()) {
-        // Top bar: mode chips + 完成 button
         Row(
             modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -67,6 +90,7 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
                     BrowseMode.SEARCH -> "搜尋"
                     BrowseMode.FAMILY -> "系"
                     BrowseMode.PATTERN -> "型態"
+                    BrowseMode.HISTORY -> "歷史"
                 }
                 FilterChip(
                     selected = browseMode == mode,
@@ -79,7 +103,6 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
             TextButton(onClick = onDone) { Text("完成") }
         }
 
-        // Search field (only in SEARCH mode)
         if (browseMode == BrowseMode.SEARCH) {
             OutlinedTextField(
                 query, { query = it },
@@ -94,7 +117,7 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
                     items(searchItems) { ex ->
                         ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                             onAdd(ex)
-                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                         }
                     }
                 }
@@ -115,7 +138,7 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
                             items(familyItems) { ex ->
                                 ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                                     onAdd(ex)
-                                    addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                                    localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                                 }
                             }
                         }
@@ -146,7 +169,20 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
                     items(filtered) { ex ->
                         ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                             onAdd(ex)
-                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
+                        }
+                    }
+                }
+
+                BrowseMode.HISTORY -> {
+                    items(usedItems, key = { it.first.exerciseId }) { (usage, ex) ->
+                        ExercisePickRow(
+                            ex,
+                            addedCount[ex.id] ?: 0,
+                            subtitle = "${usage.lastUsedDate} · ${usage.lastSummary}",
+                        ) {
+                            onAdd(ex)
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                         }
                     }
                 }
@@ -156,7 +192,7 @@ fun ExercisePicker(repo: TrainingRepository, onAdd: (Exercise) -> Unit, onDone: 
 }
 
 @Composable
-private fun ExercisePickRow(ex: Exercise, count: Int, onAdd: () -> Unit) {
+private fun ExercisePickRow(ex: Exercise, count: Int, subtitle: String? = null, onAdd: () -> Unit) {
     Row(
         modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -165,6 +201,7 @@ private fun ExercisePickRow(ex: Exercise, count: Int, onAdd: () -> Unit) {
         Column(Modifier.weight(1f).padding(start = 8.dp)) {
             Text(ex.nameZh)
             Text(ex.name, color = Color(0xFFFF9800))
+            if (subtitle != null) Text(subtitle, color = Color(0xFFFF9800))
         }
         TextButton(onClick = onAdd) {
             Text(if (count == 0) "＋" else "+$count")

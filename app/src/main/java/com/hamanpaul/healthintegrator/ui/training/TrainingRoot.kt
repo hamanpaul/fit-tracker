@@ -21,6 +21,7 @@ import com.hamanpaul.healthintegrator.data.ExerciseSeeder
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.training.library.ExerciseLibrary
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
@@ -65,9 +66,13 @@ fun TrainingRoot() {
     var expandedAction by remember { mutableStateOf<Long?>(null) }
 
     LaunchedEffect(Unit) {
+        val stored = prefs.exerciseLibraryVersion()
+        val reseed = ExerciseLibrary.shouldReseed(current = ExerciseLibrary.VERSION, stored = stored)
         withContext(Dispatchers.IO) {
-            ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao()).seedIfEmpty()
+            val seeder = ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao())
+            if (reseed) seeder.upsertAll() else seeder.seedIfEmpty()
         }
+        if (reseed) prefs.setExerciseLibraryVersion(ExerciseLibrary.VERSION)
         unit = prefs.weightUnit()
     }
 
@@ -169,17 +174,24 @@ fun TrainingRoot() {
                         )
                     }
                 }
-                Screen.Picker -> ExercisePicker(
-                    repo = repo,
-                    onAdd = { ex ->
-                        scope.launch {
-                            withContext(Dispatchers.IO) {
-                                workoutId?.let { repo.addAction(it, ex.id) }
-                            }
-                        }
-                    },
-                    onDone = { screen = Screen.Detail },
-                )
+                Screen.Picker -> {
+                    val id = workoutId
+                    if (id == null) {
+                        screen = Screen.Calendar
+                    } else {
+                        ExercisePicker(
+                            repo = repo,
+                            workoutId = id,
+                            unit = unit,
+                            onAdd = { ex ->
+                                scope.launch {
+                                    withContext(Dispatchers.IO) { repo.addAction(id, ex.id) }
+                                }
+                            },
+                            onDone = { screen = Screen.Detail },
+                        )
+                    }
+                }
                 is Screen.History -> ExerciseHistoryScreen(repo, unit, s.exercise)
                 Screen.Settings -> SettingsScreen(
                     prefs = prefs,

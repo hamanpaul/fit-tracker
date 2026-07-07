@@ -24,4 +24,9 @@ class TrainingPrefsTest {
         prefs.setLocations(Locations.add(prefs.locations(), "公園"))
         assertTrue(prefs.locations().contains("公園"))
     }
+
+    @Test fun exercise_library_version_round_trip() = runBlocking {
+        prefs.setExerciseLibraryVersion(2)
+        assertEquals(2, prefs.exerciseLibraryVersion())
+    }
 }

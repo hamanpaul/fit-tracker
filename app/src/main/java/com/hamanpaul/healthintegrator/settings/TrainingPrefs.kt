@@ -3,6 +3,7 @@ package com.hamanpaul.healthintegrator.settings
 import android.content.Context
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.doublePreferencesKey
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
@@ -21,6 +22,7 @@ class TrainingPrefs(private val context: Context) {
     private val kBodyweight = doublePreferencesKey("bodyweight_kg")
     private val kMet = doublePreferencesKey("met")
     private val kLocations = stringPreferencesKey("locations")
+    private val kLibraryVersion = intPreferencesKey("exercise_library_version")
     private val locJson = Json
     private val locSer = ListSerializer(String.serializer())
 
@@ -55,4 +57,11 @@ class TrainingPrefs(private val context: Context) {
     /** 線上載入高解析示範圖（GitHub free-exercise-db）。預設關閉：不預設對第三方連線。 */
     suspend fun onlineFullImages(): Boolean = context.trainingPrefs.data.first()[kOnlineImages] ?: false
     suspend fun setOnlineFullImages(v: Boolean) { context.trainingPrefs.edit { it[kOnlineImages] = v } }
+    /** 已 seed 進 Room 的動作庫版本；未設定回 0（首次安裝或升級自無此機制的舊版）。 */
+    suspend fun exerciseLibraryVersion(): Int =
+        context.trainingPrefs.data.first()[kLibraryVersion] ?: 0
+
+    suspend fun setExerciseLibraryVersion(v: Int) {
+        context.trainingPrefs.edit { it[kLibraryVersion] = v }
+    }
 }
