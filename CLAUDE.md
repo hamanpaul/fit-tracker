@@ -61,7 +61,7 @@ policy_version: 1.0.0
 
 # 專案追蹤 (Project Tracker)
 
-> 更新：2026-06-30。Android-first 健康整合 App，`health-tracker` 生態延伸。
+> 更新：2026-07-07。Android-first 健康整合 App，`health-tracker` 生態延伸。
 
 ## 發想
 
@@ -91,11 +91,11 @@ policy_version: 1.0.0
 | **M1** 體脂 sync | ✅ merged + archived | producer：HC 體重/體脂 → `health-bodycomp/v1` → SMB；每日 21:30 WorkManager + 去重 | 單元 + 真實 Samba SMB 整合 + 模擬器 WorkManager；e2e 抓到並修 SMB `ACCESS_DENIED` rename bug | #1, archive #3 |
 | **M2** 重訓核心 | ✅ merged + archived | free-exercise-db 873 動作庫（離線 seed Room）、session 組數記錄、kg↔lb、tonnage / Epley est-1RM / PR、休息（手動 + 自動倒數選項預設關） | 純核心 TDD（Epley reps==1 bug 由紅燈抓到）+ 模擬器 Room instrumented | #2, archive #3 |
 | **M3** Garmin 校正（producer） | ✅ merged + archived | producer：workout 結束自動匯出 `garmin-strength/v1` → SMB；抽出通用 `SmbFileDropper` | 純 payload/映射 TDD + Samba 回歸 | #4, archive #5 |
-| **training-core v3** MoHot 重設計（P1–P4） | ⏳ P4 PR in progress | P1：三層 `Workout→WorkoutExercise(Action)→WorkoutSet` Room 模型 + `createWorkout`/`addAction`/`addSetToAction`（Room v2→v3）。P2：月曆首頁（Sunday-first 月格 + 彩色 workout 標記 + 月導覽）＋ `DayView`＋`CreateWorkout`（6 色 + subject + `scheduledDate`）。P3：6 段 RPE（MoHot）、`MovementPattern` 分類、multi-add picker（`+N`）、`EditValue` 步進器、`SessionDetail` 重接 Action 卡（統計列 動作數＋訓練量KG；KCAL + stopwatch 移除）。P4 polish：`@Transaction+MAX+1` 原子 index 指派、`@Relation` 取代 N+1 查詢、`Calories`/`RestCountdown`/`SessionNaming`/auto-countdown 設定全清、UX 小修（展開持久化、null-rest、重量格式、date title）。DB 無 schema 版本變更（P4）。 | P1 NewSetDefaultsTest+WorkoutExerciseDaoTest+TrainingRepositoryActionTest（JVM+instrumented）；P2 CalendarMonthTest+CalendarMappingTest+CreateWorkoutFieldsTest；P3 FatigueRpeTest+MovementPatternTest+UpdateSetTest；P4 全回歸（`assembleDebug` 綠） | #10 (P1), #11 (P2), #12 (P3), P4 this PR |
+| **training-core v3** MoHot 重設計（P1–P4） | ✅ merged + archived | P1：三層 `Workout→WorkoutExercise(Action)→WorkoutSet` Room 模型 + `createWorkout`/`addAction`/`addSetToAction`（Room v2→v3）。P2：月曆首頁（Sunday-first 月格 + 彩色 workout 標記 + 月導覽）＋ `DayView`＋`CreateWorkout`（6 色 + subject + `scheduledDate`）。P3：6 段 RPE（MoHot）、`MovementPattern` 分類、multi-add picker（`+N`）、`EditValue` 步進器、`SessionDetail` 重接 Action 卡（統計列 動作數＋訓練量KG；KCAL + stopwatch 移除）。P4 polish：`@Transaction+MAX+1` 原子 index 指派、`@Relation` 取代 N+1 查詢、`Calories`/`RestCountdown`/`SessionNaming`/auto-countdown 設定全清、UX 小修（展開持久化、null-rest、重量格式、date title）。DB 無 schema 版本變更（P4）。 | P1 NewSetDefaultsTest+WorkoutExerciseDaoTest+TrainingRepositoryActionTest（JVM+instrumented）；P2 CalendarMonthTest+CalendarMappingTest+CreateWorkoutFieldsTest；P3 FatigueRpeTest+MovementPatternTest+UpdateSetTest；P4 全回歸（`assembleDebug` 綠） | #10 (P1), #11 (P2), #12 (P3), #13 (P4 + archive) |
 
 - 累計測試：**28 JVM unit + 5 模擬器 instrumented**（M1–M3 core）+ training-core v3 P1–P3 追加；`assembleDebug` 全綠。
 - spec baseline：`openspec/specs/{bodycomp-sync, training-core, garmin-strength-export}/`。
-- active openspec change：`2026-06-30-training-list-polish`（P4 polish，待 PR merge 後 archive）。
+- active openspec change：無（P4 `training-list-polish` 已隨 #13 archive）。
 
 ## 未完成 / 待完成 / Gating
 
@@ -104,9 +104,10 @@ policy_version: 1.0.0
   - `garmin-corrector`：讀 `garmin-strength/v1` drop → 配對 Garmin 既有 strength activity 改 set；HC 體脂 → `add_body_composition`。**← M3 端到端 gating。**
 - ⛔ **Garmin feasibility spike**（gating `garmin-corrector` 的重訓校正）：確認 `python-garminconnect` edit-exercise-sets 方法/參數 + 對**真實 Garmin 帳號**實測。未過則 garmin-corrector 先只做體脂推送。
 - ⛔ **動作映射表**（M3，free-exercise-db → Garmin `exercise_category`/`exercise_name`）：spike 後依 Garmin 實際名稱定案；必備清單見 `docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md` §6。
-- ⏳ **真機 device e2e**（需手機）：M1 Health Connect 讀取 + 權限同意 UX、M1/M3 的 SMB drop 是否正確落 NAS inbox、M2 互動 UI。
+- ⏳ **真機 device e2e**（需手機）：M1 Health Connect 讀取 + 權限同意 UX、M1/M3 的 SMB drop 是否正確落 NAS inbox。重訓 UI 實機使用已開始，回饋見下列 issues。
+- 🐞 **實機回饋 issues（2026-07-07 開）**：#14 新組數未帶上一組數值（疑 regression）、#15 picker 缺歷史記錄/已完課標記、#16 動作名殘留英文、#17 動作示範圖；另有 #8 policy check 未接 CI gate（2026-06-16）。
 - 🔗 **依賴**：consumer 需複用 `health-tracker` 的 `note_writer`/`report_builder`，那個 `port-health-tracker-skill` 是 `homeclaw-builder` 的進行中工作。
-- 📌 **deferred（刻意不做）**：M2 動作示範圖；in-app 體脂顯示（M3 選了「推 Garmin」而非 app 內顯示）；lb 以外單位；雲端同步。
+- 📌 **deferred（刻意不做）**：M2 動作示範圖（#17 重新開案評估中）；in-app 體脂顯示（M3 選了「推 Garmin」而非 app 內顯示）；lb 以外單位；雲端同步。
 
 ## 契約 / drop schemas
 
