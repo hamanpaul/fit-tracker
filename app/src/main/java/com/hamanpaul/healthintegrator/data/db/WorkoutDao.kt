@@ -18,6 +18,10 @@ interface WorkoutDao {
     @Query("SELECT * FROM workout_sets WHERE exerciseId = :exId ORDER BY completedAt")
     fun historyFor(exId: String): List<WorkoutSetEntity>
 
+    /** 已完課（finishedAt 非 null）workout 的全部 sets，completedAt 新到舊——picker「歷史」維度資料源；單一 SQL 無 N+1。 */
+    @Query("SELECT ws.* FROM workout_sets ws INNER JOIN workouts w ON w.id = ws.workoutId WHERE w.finishedAt IS NOT NULL ORDER BY ws.completedAt DESC")
+    fun setsFromFinishedWorkouts(): List<WorkoutSetEntity>
+
     @Query("SELECT * FROM workout_sets WHERE exerciseId = :exId AND workoutId != :excludeWorkoutId ORDER BY completedAt")
     fun historyForExcludingWorkout(exId: String, excludeWorkoutId: Long): List<WorkoutSetEntity>
 
