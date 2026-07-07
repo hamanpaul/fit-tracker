@@ -120,7 +120,7 @@ class TrainingRepository(
                 actions
                     .filter { it.id != actionId && it.exerciseId == exerciseId }
                     .flatMap { it.sets }
-                    .ifEmpty { exerciseHistory(exerciseId) }
+                    .ifEmpty { workoutDao.historyForExcludingWorkout(exerciseId, workoutId).map { it.toDomain() } }
             }
             NewSetDefaults.forNextSet(existing, fallback)
         }

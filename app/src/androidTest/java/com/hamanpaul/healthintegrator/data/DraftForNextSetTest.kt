@@ -5,6 +5,7 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.hamanpaul.healthintegrator.data.db.AppDatabase
+import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import kotlinx.coroutines.runBlocking
@@ -59,6 +60,31 @@ class DraftForNextSetTest {
         val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-07-07", subject = "推日")
         val a = repo.addAction(wid, "bench-press")
         val d = repo.draftForNextSet(a, wid, "bench-press")
+        assertEquals(10, d.reps)
+        assertEquals(0.0, d.weightKg, 0.0)
+        assertEquals(30, d.restSeconds)
+        assertEquals(Fatigue.WARM_UP, d.fatigue)
+    }
+
+    @Test fun history_fallback_excludes_current_workout_orphan_sets() = runBlocking {
+        val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-07-07", subject = "腿日")
+        // 當前 workout 內存在不掛 action 的 orphan set（raw insertSet 路徑）：
+        // 跨 workout 歷史 tier 不得撿到它，空卡首組應回固定預設。
+        db.workoutDao().insertSet(
+            WorkoutSetEntity(
+                workoutId = wid,
+                exerciseId = "squat",
+                setIndex = 0,
+                weightKg = 99.0,
+                reps = 99,
+                restSeconds = 99,
+                fatigue = "HARD",
+                completedAt = 1100,
+                workoutExerciseId = null,
+            )
+        )
+        val a = repo.addAction(wid, "squat")
+        val d = repo.draftForNextSet(a, wid, "squat")
         assertEquals(10, d.reps)
         assertEquals(0.0, d.weightKg, 0.0)
         assertEquals(30, d.restSeconds)
