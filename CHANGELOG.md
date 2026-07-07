@@ -48,6 +48,7 @@
 - 重訓 training-core v3 P4.2 死碼清理：`Calories`（class + unit tests）、`RestCountdown`（class + tests）、`SessionNaming`（class + tests）、`TrainingRepository.startWorkout`、auto-countdown 設定端到端（`TrainingPrefs.autoRestCountdownEnabled`/`defaultRestSeconds` 存取器、`SettingsScreen` 倒數切換開關、`TrainingRoot` 相關狀態）全部移除；程式碼不再保留任何 calories 估算或 auto-countdown 基建。
 
 ### Fixed
+- 動作庫 nameZh 補翻完成（issue #16）：`tools/build_exercise_library.py` 的 translate() 重寫為 token/片語級組合翻譯（器材字吞掉避免與前綴重複、修飾詞集中 `(…)` 後綴、片語→單字 glossary 由長到短貪婪比對、填充字丟棄、未命中 token 不再整串照抄英文），glossary 自 42 條擴充至約 400 條、OVERRIDE 精修 25→97 筆；重生 `app/src/main/assets/exercises.json`，873 筆 nameZh 全中文化（僅允許 EZ/TRX/BOSU/RDL/JM 白名單縮寫殘留，共 14 筆），修復原先 130 筆全英照抄 + 319 筆半翻中英混雜。工具加 fail-on-untranslated 硬閘（殘留非白名單英文 token 即 exit 1 並列出清單）；新增 JVM `ExerciseNameZhTest` 直接驗 assets 產物防回歸。已安裝裝置更新：新增動作庫版本機制（`ExerciseLibrary.VERSION = 2` + `TrainingPrefs.exerciseLibraryVersion`，`shouldReseed` 純邏輯可單測），版本落後時 `ExerciseSeeder.upsertAll()`（Room `INSERT OR REPLACE`）全量刷新 873 筆並升版 prefs；`workout_sets` 以 exerciseId 字串參照、`exercises` 表無被 FK 參照，既有訓練記錄不受影響（`ExerciseReseedTest` instrumented 驗證）。無 DB schema/版本變更。
 - 重訓 UI P4.3 UX 小修（P4 polish）：(1) 卡片展開狀態跨導覽持久化（`expandedAction` hoisted 至 `TrainingRoot`，返回 EditValue/Picker 時展開卡維持）；(2) `EditValue` null-rest 修正（`initialRest == null` 且未觸碰步進器時 `onConfirm` 傳回 `null` 而非 `0`）；(3) EditValue 重量顯示去除 trailing `.0`（`fmt` 函式，傳給 `onConfirm` 的 kg 值精度不變）；(4) `TrainingRoot Create` 雙重 `System.currentTimeMillis()` 改為計算一次；(5) 頂 bar 標題 Day/Create 畫面改顯示日期字串（`s.date.toString()`），取代舊 sessionName。
 
 
