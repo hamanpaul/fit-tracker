@@ -26,7 +26,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.data.TrainingRepository
-import com.hamanpaul.healthintegrator.training.calc.NewSetDefaults
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.export.GarminStrengthExport
 import com.hamanpaul.healthintegrator.training.model.Exercise
@@ -117,7 +116,7 @@ fun SessionDetailScreen(
                             adding = true
                             scope.launch {
                                 try {
-                                    val draft = NewSetDefaults.forNextSet(action.sets)
+                                    val draft = repo.draftForNextSet(action.id, workoutId, action.exerciseId)
                                     withContext(Dispatchers.IO) {
                                         repo.addSetToAction(
                                             action.id,
