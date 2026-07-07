@@ -18,6 +18,9 @@ interface WorkoutDao {
     @Query("SELECT * FROM workout_sets WHERE exerciseId = :exId ORDER BY completedAt")
     fun historyFor(exId: String): List<WorkoutSetEntity>
 
+    @Query("SELECT * FROM workout_sets WHERE exerciseId = :exId AND workoutId != :excludeWorkoutId ORDER BY completedAt")
+    fun historyForExcludingWorkout(exId: String, excludeWorkoutId: Long): List<WorkoutSetEntity>
+
     @Query("SELECT * FROM workouts ORDER BY startedAt DESC")
     fun allWorkouts(): List<WorkoutEntity>
 
