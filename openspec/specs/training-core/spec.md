@@ -55,8 +55,13 @@ App SHALL 讓使用者記錄訓練 session：session 具 nullable 排程欄位�
 - **WHEN** 使用者於同一動作卡按「加組」，且該卡已有至少一組
 - **THEN** 新組預設帶入該卡最後一組的 weightKg/reps/restSeconds/fatigue（可改）
 
-#### Scenario: 新動作卡第一組預設
-- **WHEN** 使用者為新加入（尚無任何 set）的 Action 卡按「加組」
+#### Scenario: 空卡首組 fallback carry（同 workout 同動作前卡 → 跨 workout 歷史）
+- **WHEN** 使用者為尚無任何 set 的 Action 卡按「加組」
+- **THEN** 新組預設依序 fallback：(a) 同 workout 內其他同 exerciseId 卡的全部 sets 中 `completedAt` 最大的一組（tie-break：`setIndex` 較大者）；(b) 若 (a) 為空，該 exerciseId 跨 workout 歷史 sets 中 `completedAt` 最大的一組
+- **AND** 帶入欄位為 weightKg/reps/restSeconds/fatigue（可改）
+
+#### Scenario: 全新動作無任何歷史時的標準預設
+- **WHEN** 使用者為尚無任何 set 的 Action 卡按「加組」，且同 workout 無其他同 exerciseId 的 sets、該 exerciseId 亦無任何跨 workout 歷史 sets
 - **THEN** 新組帶入標準預設：10 reps / 0 kg / 30 sec / WARMUP 疲勞度（可改）
 
 ### Requirement: Manual rest entry with optional auto-countdown default off
