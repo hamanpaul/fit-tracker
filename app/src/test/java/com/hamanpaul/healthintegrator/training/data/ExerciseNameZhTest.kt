@@ -41,4 +41,24 @@ class ExerciseNameZhTest {
         }
         assertTrue("白名單縮寫筆數異常增加: ${wlEntries.size}", wlEntries.size <= 20)
     }
+
+    /** 2026-07-07 全量品質複審後 pin 住的代表性譯名（曾為語序錯亂/意義錯誤的案例，防止 glossary 重構時回退）。 */
+    @Test fun quality_regrade_spot_checks() {
+        val byId = load().associateBy { it.id }
+        val pinned = mapOf(
+            "3_4_Sit-Up" to "徒手-3/4仰臥起坐",
+            "Kettlebell_Figure_8" to "壺鈴-8字繞環",
+            "Kettlebell_Pass_Between_The_Legs" to "壺鈴-胯下傳遞",
+            "Mixed_Grip_Chin" to "引體向上(正反握)",
+            "IT_Band_and_Glute_Stretch" to "髂脛束臀部伸展",
+            "Trap_Bar_Deadlift" to "六角槓-硬舉",
+            "Side_Lateral_Raise" to "啞鈴-側平舉",
+            "Calf_Press_On_The_Leg_Press_Machine" to "機械-提踵(腿推機)",
+            "Bottoms_Up" to "徒手-舉腿抬臀",
+            "Board_Press" to "槓鈴-墊板臥推",
+        )
+        pinned.forEach { (id, expected) ->
+            assertEquals("id=$id", expected, byId.getValue(id).nameZh)
+        }
+    }
 }
