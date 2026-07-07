@@ -68,6 +68,9 @@ class TrainingRepository(
     fun exercisePr(exerciseId: String): PersonalRecord =
         personalRecordFromSets(exerciseHistory(exerciseId))
 
+    /** 已完課 workout 的全部 sets（picker「歷史」維度），completedAt 新到舊。 */
+    fun finishedSets(): List<WorkoutSet> = workoutDao.setsFromFinishedWorkouts().map { it.toDomain() }
+
     /** 最近 workouts 的 (startedAt, tonnage)，新到舊（供趨勢顯示）。 */
     fun recentSessionTonnages(): List<Pair<Long, Double>> =
         workoutDao.allWorkouts().map { it.startedAt to sessionTonnage(it.id) }
