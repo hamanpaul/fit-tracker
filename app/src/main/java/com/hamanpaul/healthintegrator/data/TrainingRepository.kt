@@ -6,14 +6,18 @@ import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
+import com.hamanpaul.healthintegrator.training.calc.NewSetDefaults
 import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
 import com.hamanpaul.healthintegrator.training.calc.PersonalRecord
+import com.hamanpaul.healthintegrator.training.calc.SetDraft
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.calc.personalRecordFromSets
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /** DAO ↔ domain 轉接 + calc 聚合（純轉接，無新邏輯）。 */
 class TrainingRepository(
@@ -103,6 +107,22 @@ class TrainingRepository(
                 exerciseId = it.action.exerciseId, actionIndex = it.action.actionIndex,
                 sets = it.sets.sortedBy { s -> s.setIndex }.map { s -> s.toDomain() },
             )
+        }
+
+    /** 空卡首組的 carry fallback：本卡 sets → 同 workout 其他同動作卡 sets → 跨 workout 歷史 → 固定預設。 */
+    suspend fun draftForNextSet(actionId: Long, workoutId: Long, exerciseId: String): SetDraft =
+        withContext(Dispatchers.IO) {
+            val actions = actionsForWorkout(workoutId)
+            val existing = actions.firstOrNull { it.id == actionId }?.sets ?: emptyList()
+            val fallback = if (existing.isNotEmpty()) {
+                emptyList()
+            } else {
+                actions
+                    .filter { it.id != actionId && it.exerciseId == exerciseId }
+                    .flatMap { it.sets }
+                    .ifEmpty { exerciseHistory(exerciseId) }
+            }
+            NewSetDefaults.forNextSet(existing, fallback)
         }
 }
 
