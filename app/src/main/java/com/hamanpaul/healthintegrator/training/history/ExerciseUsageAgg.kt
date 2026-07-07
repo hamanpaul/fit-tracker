@@ -2,6 +2,7 @@ package com.hamanpaul.healthintegrator.training.history
 
 import com.hamanpaul.healthintegrator.training.calc.SetSummary
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import java.time.Instant
 import java.time.LocalDate
@@ -29,6 +30,10 @@ object ExerciseUsageAgg {
             }
             .sortedWith(compareByDescending<Entry> { it.lastAt }.thenBy { it.used.exerciseId })
             .map { it.used }
+
+    /** 當前 workout 既有 action 卡 → exerciseId → 卡數（picker +N badge seed）。 */
+    fun actionCountsByExercise(actions: List<WorkoutExercise>): Map<String, Int> =
+        actions.groupingBy { it.exerciseId }.eachCount()
 
     private data class Entry(val used: UsedExercise, val lastAt: Long)
 
