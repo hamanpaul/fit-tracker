@@ -1,0 +1,46 @@
+name: policy
+
+# types 含 edited/labeled/unlabeled：PR title、body checkbox、豁免 label 修正後 gate 會自動重跑
+#（R-10/R-11/R-17 這類規則的輸入就是 title/body/labels）。
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+jobs:
+  policy:
+    # caller 釘 tag v1.0.12：reusable workflow 的 caller contract（三個 inputs）自 v1.0.8 起不變，
+    # 且 v1.0.10 起 workflow 內才有 R-22 所需的 universal-ctags 安裝 step，故 workflow 與 engine 分開釘。
+    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@v1.0.12
+    with:
+      policy_profile: stage-driven
+      # 必須等於 .paul-project.yml 的 policy_version（reusable workflow 的 run.sh 會驗、R-20 也會驗）。
+      policy_version: "1.0.0"
+      # policy engine 釘 v1.0.8（tag v1.0.8 的 commit）：最後一版 R-09 驗 CHANGELOG.md [Unreleased]
+      # bullet 的引擎。v1.0.9 起 R-09 改驗 changelog.d/<name>.md fragment——本 repo 採
+      # [Unreleased] 條目流程，釘 >= v1.0.9 會讓每個 code PR 都 fail R-09。
+      # 升級 engine >= v1.0.9 前，必須先把本 repo 遷移到 changelog.d/ fragment 流程。
+      policy_engine_ref: 8337bea081422302707a39d2b03fb4eded132dda
+
+  # v1.0.8 engine 的 R-09 只驗 CHANGELOG.md [Unreleased] 是否有任何 bullet（不驗本 PR 的 diff
+  # 是否有動 CHANGELOG）——本 repo [Unreleased] 常態非空，等於 R-09 對「忘記寫 entry」的 PR
+  # 永遠 pass。此 job 補上真正的 per-PR 強制：PR 必須修改 CHANGELOG.md，除非掛 skip-changelog
+  # label（.paul-project.yml 的 code_paths globs 實務上涵蓋所有檔案，故簡化為對每個 PR 強制）。
+  changelog-guard:
+    if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-changelog') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Require CHANGELOG.md [Unreleased] update
+        run: |
+          git fetch origin "${{ github.base_ref }}"
+          if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qx 'CHANGELOG.md'; then
+            echo "CHANGELOG.md modified in this PR — OK"
+          else
+            echo "::error::此 PR 未修改 CHANGELOG.md。code 變動需在 [Unreleased] 加 entry，或掛 skip-changelog label 並附理由。"
+            exit 1
+          fi
