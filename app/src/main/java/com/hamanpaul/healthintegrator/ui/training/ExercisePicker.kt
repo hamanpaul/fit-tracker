@@ -50,7 +50,10 @@ fun ExercisePicker(
     var searchItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var allExercises by remember { mutableStateOf<List<Exercise>>(emptyList()) }
     var selectedPattern by remember { mutableStateOf<MovementPattern?>(null) }
-    var addedCount by remember { mutableStateOf(mapOf<String, Int>()) }
+    var seedCounts by remember { mutableStateOf(mapOf<String, Int>()) }
+    var localAdds by remember { mutableStateOf(mapOf<String, Int>()) }
+    // 顯示值 = seed + 本地增量；兩者分開存，遲到的 seed 不會覆寫使用者點擊。
+    val addedCount = ExerciseUsageAgg.mergedCounts(seedCounts, localAdds)
     var usedItems by remember { mutableStateOf<List<Pair<UsedExercise, Exercise>>>(emptyList()) }
 
     LaunchedEffect(query) {
@@ -66,7 +69,7 @@ fun ExercisePicker(
         allExercises = withContext(Dispatchers.IO) { repo.allExercises() }
     }
     LaunchedEffect(workoutId) {
-        addedCount = withContext(Dispatchers.IO) {
+        seedCounts = withContext(Dispatchers.IO) {
             ExerciseUsageAgg.actionCountsByExercise(repo.actionsForWorkout(workoutId))
         }
         usedItems = withContext(Dispatchers.IO) {
@@ -113,7 +116,7 @@ fun ExercisePicker(
                     items(searchItems) { ex ->
                         ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                             onAdd(ex)
-                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                         }
                     }
                 }
@@ -134,7 +137,7 @@ fun ExercisePicker(
                             items(familyItems) { ex ->
                                 ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                                     onAdd(ex)
-                                    addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                                    localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                                 }
                             }
                         }
@@ -165,7 +168,7 @@ fun ExercisePicker(
                     items(filtered) { ex ->
                         ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
                             onAdd(ex)
-                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                         }
                     }
                 }
@@ -178,7 +181,7 @@ fun ExercisePicker(
                             subtitle = "${usage.lastUsedDate} · ${usage.lastSummary}",
                         ) {
                             onAdd(ex)
-                            addedCount = addedCount + (ex.id to ((addedCount[ex.id] ?: 0) + 1))
+                            localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
                         }
                     }
                 }

@@ -56,4 +56,19 @@ class ExerciseUsageAggTest {
         assertEquals(LocalDate.of(2026, 7, 1), outUtc[0].lastUsedDate)
         assertEquals(LocalDate.of(2026, 7, 2), outTpe[0].lastUsedDate)
     }
+
+    @Test fun mergedCounts_sums_seed_and_local_adds_without_overwrite() {
+        // 使用者先點了 2 下（seed 尚未回來）
+        val local = mapOf("squat" to 2)
+        // 遲到的 seed 回來（DB 裡本來就有 1 張 squat 卡、1 張 bench 卡）
+        val seed = mapOf("squat" to 1, "bench" to 1)
+        val merged = ExerciseUsageAgg.mergedCounts(seed, local)
+        assertEquals(3, merged["squat"])   // 2 本地 + 1 seed，本地點擊不被覆寫
+        assertEquals(1, merged["bench"])
+        assertEquals(null, merged["deadlift"])
+    }
+
+    @Test fun mergedCounts_empty_inputs() {
+        assertEquals(emptyMap<String, Int>(), ExerciseUsageAgg.mergedCounts(emptyMap(), emptyMap()))
+    }
 }
