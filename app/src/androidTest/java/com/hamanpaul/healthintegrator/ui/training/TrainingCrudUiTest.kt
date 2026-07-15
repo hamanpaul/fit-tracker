@@ -13,6 +13,7 @@ import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextReplacement
 import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
@@ -390,7 +391,11 @@ class TrainingCrudUiTest {
                 editableText("training-settings-bodyweight") == "81.5"
             }
 
-            compose.onNodeWithTag("training-prefs-reset").performClick()
+            compose.onNodeWithTag("training-prefs-reset").performScrollTo().performClick()
+            compose.waitUntil(5_000) {
+                compose.onAllNodesWithTag("training-prefs-reset-confirm")
+                    .fetchSemanticsNodes().isNotEmpty()
+            }
             compose.onNodeWithTag("training-prefs-reset-confirm").performClick()
             compose.waitUntil(5_000) { currentUnit.value == WeightUnit.KG }
 
@@ -425,7 +430,7 @@ class TrainingCrudUiTest {
             }
         }
 
-        compose.onNodeWithTag("training-prefs-reset").performClick()
+        compose.onNodeWithTag("training-prefs-reset").performScrollTo().performClick()
         compose.waitUntil(5_000) {
             compose.onAllNodesWithTag("training-prefs-reset-confirm")
                 .fetchSemanticsNodes().isNotEmpty()
