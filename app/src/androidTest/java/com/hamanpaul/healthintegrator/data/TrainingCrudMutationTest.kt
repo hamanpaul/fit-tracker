@@ -11,6 +11,7 @@ import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import kotlinx.coroutines.CancellationException
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -308,6 +309,21 @@ class TrainingCrudMutationTest {
 
         assertTrue(result is TrainingMutationResult.Failed)
         assertEquals(failure, (result as TrainingMutationResult.Failed).cause)
+    }
+
+    @Test(expected = CancellationException::class)
+    fun repository_propagates_cancellation_exception() {
+        val cancellation = CancellationException("synthetic cancellation")
+        val throwingDao = Proxy.newProxyInstance(
+            WorkoutDao::class.java.classLoader,
+            arrayOf(WorkoutDao::class.java),
+        ) { _, method, _ ->
+            if (method.name == "deleteWorkoutGuarded") throw cancellation
+            error("Unexpected method ${method.name}")
+        } as WorkoutDao
+        val throwingRepo = TrainingRepository(db.exerciseDao(), throwingDao)
+
+        throwingRepo.deleteWorkout(123)
     }
 
     private fun createWorkout(subject: String): Long =

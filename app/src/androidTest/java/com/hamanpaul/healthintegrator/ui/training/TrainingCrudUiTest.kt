@@ -9,6 +9,7 @@ import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsEnabled
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -425,6 +426,10 @@ class TrainingCrudUiTest {
         }
 
         compose.onNodeWithTag("training-prefs-reset").performClick()
+        compose.waitUntil(5_000) {
+            compose.onAllNodesWithTag("training-prefs-reset-confirm")
+                .fetchSemanticsNodes().isNotEmpty()
+        }
         compose.onNodeWithTag("training-prefs-reset-confirm").performClick()
         compose.onNodeWithText("重設失敗，請稍後再試。").assertExists()
         compose.onNodeWithText("secret reset failure").assertDoesNotExist()
