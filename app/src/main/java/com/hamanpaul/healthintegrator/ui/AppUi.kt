@@ -8,9 +8,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -28,8 +30,10 @@ import com.hamanpaul.healthintegrator.health.HealthConnectBodyCompReader
 import com.hamanpaul.healthintegrator.health.HealthPermissions
 import com.hamanpaul.healthintegrator.settings.SettingsStore
 import com.hamanpaul.healthintegrator.settings.SmbSettings
+import com.hamanpaul.healthintegrator.settings.isComplete
 import com.hamanpaul.healthintegrator.sync.DailySyncScheduler
 import com.hamanpaul.healthintegrator.sync.DataStoreLastSyncStore
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import java.time.ZoneId
 
@@ -127,14 +131,19 @@ private fun StatusScreen(
 private fun SettingsScreen(onDone: () -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    val store = remember(context) { SettingsStore(context) }
+    val scheduler = remember(context) { DailySyncScheduler(context) }
     var host by remember { mutableStateOf("192.168.10.10") }
     var share by remember { mutableStateOf("1T-CLAW") }
     var dir by remember { mutableStateOf("clawed/inbox/health-bodycomp") }
     var user by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
+    var showResetConfirmation by remember { mutableStateOf(false) }
+    var resetting by remember { mutableStateOf(false) }
+    var feedback by remember { mutableStateOf<String?>(null) }
 
     LaunchedEffect(Unit) {
-        SettingsStore(context).load()?.let {
+        store.load()?.let {
             host = it.host; share = it.share; dir = it.dropDir; user = it.user; password = it.password
         }
     }
@@ -155,15 +164,78 @@ private fun SettingsScreen(onDone: () -> Unit) {
         Button(
             onClick = {
                 scope.launch {
-                    SettingsStore(context).save(
-                        SmbSettings(host = host, share = share, dropDir = dir, user = user, password = password),
-                    )
-                    DailySyncScheduler(context).scheduleNext()
-                    onDone()
+                    try {
+                        val settings = SmbSettings(
+                            host = host,
+                            share = share,
+                            dropDir = dir,
+                            user = user,
+                            password = password,
+                        )
+                        if (!settings.isComplete()) {
+                            feedback = "儲存失敗，請稍後再試"
+                            return@launch
+                        }
+                        store.save(settings)
+                        scheduler.scheduleNext()
+                        onDone()
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (_: Exception) {
+                        feedback = "儲存失敗，請稍後再試"
+                    }
                 }
             },
             modifier = Modifier.fillMaxWidth(),
         ) { Text("儲存") }
+        Button(
+            onClick = { showResetConfirmation = true },
+            modifier = Modifier.fillMaxWidth(),
+        ) { Text("重設 SMB") }
+        feedback?.let { Text(it) }
         Button(onClick = onDone, modifier = Modifier.fillMaxWidth()) { Text("返回") }
+    }
+
+    if (showResetConfirmation) {
+        AlertDialog(
+            onDismissRequest = { if (!resetting) showResetConfirmation = false },
+            title = { Text("重設 SMB 設定？") },
+            text = { Text("這會清除本機 SMB 設定並取消後續同步；已開始的遠端寫入不會被召回。") },
+            confirmButton = {
+                TextButton(
+                    enabled = !resetting,
+                    onClick = {
+                        if (!resetting) {
+                            resetting = true
+                            scope.launch {
+                                try {
+                                    store.clear()
+                                    scheduler.cancelAll()
+                                    host = ""
+                                    share = ""
+                                    dir = ""
+                                    user = ""
+                                    password = ""
+                                    feedback = "SMB 設定已重設"
+                                    showResetConfirmation = false
+                                } catch (e: CancellationException) {
+                                    throw e
+                                } catch (_: Exception) {
+                                    feedback = "重設失敗，請稍後再試"
+                                } finally {
+                                    resetting = false
+                                }
+                            }
+                        }
+                    },
+                ) { Text("確認重設") }
+            },
+            dismissButton = {
+                TextButton(
+                    enabled = !resetting,
+                    onClick = { showResetConfirmation = false },
+                ) { Text("取消") }
+            },
+        )
     }
 }
