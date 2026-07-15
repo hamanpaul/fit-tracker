@@ -228,6 +228,15 @@ Data與Settings可並行；UI 必須在兩者 public contract commit 都整合�
 
 額外 destructive matrix：每一種 Workout/Action/Set delete都各測 dialog cancel與confirm；wrong/stale IDs以 instrumented test驗 `NotFound`，UI以 generic failure feedback驗不消 row。
 
+### 2026-07-15 integration evidence
+
+- 自動驗證：JVM `96/96`、clean emulator `test34` / `emulator-5554` instrumented `75/75`，`assembleDebug` 與 `assembleDebugAndroidTest` 全綠；Data focused CRUD `11/11`、UI focused Compose `19/19`。
+- 使用者 smoke：clean app data 建立 `2026-07-15` workout，metadata subject/color更新後 Calendar/Day/Detail 同步；Action 與 Set create/read/update/delete皆在畫面立即反映，三種刪除 cancel均保留、confirm均移除。force-stop/relaunch後 subject、Set `12 reps / 1 kg / 30 sec / 7–8 Hard` 仍存在。
+- lifecycle：workout結束後 child add/edit/delete controls消失並顯示「訓練已結束」；finished workout整筆刪除仍可用，且 dialog固定顯示本機限定與既有 SMB/Garmin export不召回警告。
+- settings：Location add/read/rename/delete、training prefs LB/online flag → confirmed reset → KG/defaults/custom location cleared，及 SMB完整 save/reopen read、reset cancel保留、confirm後五欄清空與 success feedback皆通過。
+- scope：`AppDatabase`、Room entities、`VERSION`、`ExercisePicker`、Health Connect與 export payload diff皆為空；exercise catalog與Health Connect data lifecycle維持 intentionally N/A。
+- migration limitation：升級前已建立且沒有 unique name/tag的 forced SMB work無法在不誤取消無關工作的前提下精準定位；本版本建立的 daily/forced requests皆帶 `SMB_SYNC_TAG` 並受 awaited reset cancellation保護。
+
 ## Task 8：Integration、scope diff、full gates
 
 1. 依 Data → Settings → UI cherry-pick/merge；每個 worker commit先看 `git show --stat` 與 ownership表，跨界檔案退回 worker重新切分，不在 integration偷偷擴 scope。
