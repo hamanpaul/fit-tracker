@@ -15,6 +15,7 @@ import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -190,6 +191,8 @@ class TrainingRepository(
         block: () -> TrainingMutationResult<T>,
     ): TrainingMutationResult<T> = try {
         block()
+    } catch (e: CancellationException) {
+        throw e
     } catch (e: Exception) {
         TrainingMutationResult.Failed(e)
     }
