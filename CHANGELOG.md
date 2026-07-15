@@ -5,6 +5,9 @@
 
 ## [Unreleased]
 
+### Added
+- CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
+
 ### Changed
 - docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。
 
