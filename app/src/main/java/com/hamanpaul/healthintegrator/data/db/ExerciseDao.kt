@@ -19,7 +19,7 @@ interface ExerciseDao {
     @Query("SELECT * FROM exercises WHERE name LIKE '%' || :q || '%' ORDER BY name LIMIT 200")
     fun search(q: String): List<ExerciseEntity>
 
-    @Query("SELECT * FROM exercises WHERE nameZh LIKE '%' || :q || '%' OR name LIKE '%' || :q || '%' ORDER BY nameZh LIMIT 200")
+    @Query("SELECT * FROM exercises WHERE nameZh LIKE '%' || TRIM(:q) || '%' OR name LIKE '%' || TRIM(:q) || '%' ORDER BY nameZh LIMIT 200")
     fun searchZh(q: String): List<ExerciseEntity>
 
     @Query("SELECT * FROM exercises WHERE family = :family ORDER BY nameZh")
