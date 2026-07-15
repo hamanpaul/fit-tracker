@@ -39,12 +39,13 @@ import java.time.ZoneId
 fun CalendarHome(
     repo: TrainingRepository,
     month: YearMonth,
+    refreshRevision: Int,
     onPrevMonth: () -> Unit,
     onNextMonth: () -> Unit,
     onDay: (LocalDate) -> Unit,
 ) {
     var entries by remember { mutableStateOf<Map<LocalDate, List<CalendarWorkout>>>(emptyMap()) }
-    LaunchedEffect(month) {
+    LaunchedEffect(month, refreshRevision) {
         val cw = withContext(Dispatchers.IO) {
             CalendarMapping.toCalendarWorkouts(repo.recentWorkouts(), ZoneId.systemDefault())
         }
