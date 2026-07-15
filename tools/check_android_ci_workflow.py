@@ -11,8 +11,8 @@ from pathlib import Path
 WORKFLOW = Path(__file__).resolve().parents[1] / ".github/workflows/android-ci.yml"
 
 
-def main() -> int:
-    text = WORKFLOW.read_text(encoding="utf-8")
+def main(workflow: Path = WORKFLOW) -> int:
+    text = workflow.read_text(encoding="utf-8")
     unit_job_match = re.search(
         r"(?ms)^  unit-tests:\s*\n(?P<body>.*?)(?=^  [A-Za-z0-9_-]+:\s*$|\Z)",
         text,
@@ -64,8 +64,16 @@ def main() -> int:
     )
 
     failures: list[str] = []
-    if "run: python3 tools/check_android_ci_workflow.py" not in unit_body:
+    contract_command = "run: python3 tools/check_android_ci_workflow.py"
+    contract_position = unit_body.find(contract_command)
+    if contract_position == -1:
         failures.append("unit-tests job must execute the workflow contract check")
+    else:
+        first_gradle_position = unit_body.find("./gradlew")
+        if first_gradle_position != -1 and contract_position > first_gradle_position:
+            failures.append(
+                "unit-tests must execute the workflow contract check before ./gradlew"
+            )
     for label, needle in required:
         if label == "independent job":
             if needle in body:
@@ -83,4 +91,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    if len(sys.argv) > 2:
+        print(f"usage: {Path(sys.argv[0]).name} [workflow]", file=sys.stderr)
+        raise SystemExit(2)
+    selected_workflow = Path(sys.argv[1]) if len(sys.argv) == 2 else WORKFLOW
+    raise SystemExit(main(selected_workflow))
