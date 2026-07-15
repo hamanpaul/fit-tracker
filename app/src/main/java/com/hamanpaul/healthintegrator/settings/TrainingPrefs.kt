@@ -57,6 +57,18 @@ class TrainingPrefs(private val context: Context) {
     /** 線上載入高解析示範圖（GitHub free-exercise-db）。預設關閉：不預設對第三方連線。 */
     suspend fun onlineFullImages(): Boolean = context.trainingPrefs.data.first()[kOnlineImages] ?: false
     suspend fun setOnlineFullImages(v: Boolean) { context.trainingPrefs.edit { it[kOnlineImages] = v } }
+
+    /** 重設使用者可調整的訓練設定，但保留動作庫版本，避免非預期 re-seed。 */
+    suspend fun resetUserPreferences() {
+        context.trainingPrefs.edit {
+            it.remove(kUnit)
+            it.remove(kBodyweight)
+            it.remove(kMet)
+            it.remove(kLocations)
+            it.remove(kOnlineImages)
+        }
+    }
+
     /** 已 seed 進 Room 的動作庫版本；未設定回 0（首次安裝或升級自無此機制的舊版）。 */
     suspend fun exerciseLibraryVersion(): Int =
         context.trainingPrefs.data.first()[kLibraryVersion] ?: 0

@@ -10,7 +10,8 @@ object Locations {
     }
     fun rename(list: List<String>, old: String, new: String): List<String> {
         val n = new.trim()
-        return if (n.isEmpty() || n in list) list else list.map { if (it == old) n else it }
+        if (old !in list || n.isEmpty() || n in list) return list
+        return list.map { if (it == old) n else it }
     }
     fun remove(list: List<String>, name: String): List<String> = list.filterNot { it == name }
 }
