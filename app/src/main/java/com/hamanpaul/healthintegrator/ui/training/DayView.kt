@@ -38,11 +38,12 @@ import java.time.ZoneId
 fun DayView(
     repo: TrainingRepository,
     date: LocalDate,
+    refreshRevision: Int,
     onCreate: (LocalDate) -> Unit,
     onOpen: (Long) -> Unit,
 ) {
     var workouts by remember { mutableStateOf<List<CalendarWorkout>>(emptyList()) }
-    LaunchedEffect(date) {
+    LaunchedEffect(date, refreshRevision) {
         workouts = withContext(Dispatchers.IO) {
             CalendarMapping.toCalendarWorkouts(repo.recentWorkouts(), ZoneId.systemDefault())
                 .filter { it.date == date }
