@@ -30,11 +30,11 @@ class DraftForNextSetTest {
 
     @Test fun second_empty_card_carries_from_sibling_card() = runBlocking {
         val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-07-07", subject = "腿日")
-        val a1 = repo.addAction(wid, "squat")
-        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 0, 2.0, 12, restSeconds = 30, fatigue = Fatigue.WARM_UP, completedAt = 1100))
-        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 0, 2.5, 10, restSeconds = 30, fatigue = Fatigue.MODERATE, completedAt = 1200))
-        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 0, 3.0, 8, restSeconds = 35, fatigue = Fatigue.HARD, completedAt = 1300))
-        val a2 = repo.addAction(wid, "squat")
+        val a1 = repo.addAction(wid, "squat").requireApplied()
+        repo.addSetToAction(wid, a1, WorkoutSet("squat", 0, 2.0, 12, restSeconds = 30, fatigue = Fatigue.WARM_UP, completedAt = 1100)).requireApplied()
+        repo.addSetToAction(wid, a1, WorkoutSet("squat", 0, 2.5, 10, restSeconds = 30, fatigue = Fatigue.MODERATE, completedAt = 1200)).requireApplied()
+        repo.addSetToAction(wid, a1, WorkoutSet("squat", 0, 3.0, 8, restSeconds = 35, fatigue = Fatigue.HARD, completedAt = 1300)).requireApplied()
+        val a2 = repo.addAction(wid, "squat").requireApplied()
         val d = repo.draftForNextSet(a2, wid, "squat")
         assertEquals(8, d.reps)
         assertEquals(3.0, d.weightKg, 0.0)
@@ -44,11 +44,11 @@ class DraftForNextSetTest {
 
     @Test fun empty_card_falls_back_to_cross_workout_history() = runBlocking {
         val w1 = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-07-01", subject = "腿日")
-        val h1 = repo.addAction(w1, "squat")
-        repo.addSetToAction(h1, w1, "squat", WorkoutSet("squat", 0, 5.0, 6, restSeconds = 90, fatigue = Fatigue.VERY_HARD, completedAt = 2000))
-        repo.finishWorkout(w1, startedAt = 1000, finishedAt = 3000)
+        val h1 = repo.addAction(w1, "squat").requireApplied()
+        repo.addSetToAction(w1, h1, WorkoutSet("squat", 0, 5.0, 6, restSeconds = 90, fatigue = Fatigue.VERY_HARD, completedAt = 2000)).requireApplied()
+        repo.finishWorkout(w1, finishedAt = 3000).requireApplied()
         val w2 = repo.createWorkout(startedAt = 5000, scheduledDate = "2026-07-07", subject = "腿日")
-        val a = repo.addAction(w2, "squat")
+        val a = repo.addAction(w2, "squat").requireApplied()
         val d = repo.draftForNextSet(a, w2, "squat")
         assertEquals(6, d.reps)
         assertEquals(5.0, d.weightKg, 0.0)
@@ -58,7 +58,7 @@ class DraftForNextSetTest {
 
     @Test fun brand_new_exercise_without_history_uses_fixed_defaults() = runBlocking {
         val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-07-07", subject = "推日")
-        val a = repo.addAction(wid, "bench-press")
+        val a = repo.addAction(wid, "bench-press").requireApplied()
         val d = repo.draftForNextSet(a, wid, "bench-press")
         assertEquals(10, d.reps)
         assertEquals(0.0, d.weightKg, 0.0)
@@ -83,7 +83,7 @@ class DraftForNextSetTest {
                 workoutExerciseId = null,
             )
         )
-        val a = repo.addAction(wid, "squat")
+        val a = repo.addAction(wid, "squat").requireApplied()
         val d = repo.draftForNextSet(a, wid, "squat")
         assertEquals(10, d.reps)
         assertEquals(0.0, d.weightKg, 0.0)

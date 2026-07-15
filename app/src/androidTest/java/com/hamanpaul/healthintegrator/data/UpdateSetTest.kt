@@ -27,32 +27,31 @@ class UpdateSetTest {
     @After fun close() = db.close()
     @Test fun update_set_changes_values() {
         val wid = repo.createWorkout(1000, "2026-06-13", "腿")
-        val aid = repo.addAction(wid, "squat")
-        val sid = repo.addSetToAction(aid, wid, "squat", WorkoutSet("squat", 1, 0.0, 10, restSeconds = 30, completedAt = 1))
-        repo.updateSet(sid, reps = 8, weightKg = 60.0, restSeconds = 90, fatigue = Fatigue.HARD)
+        val aid = repo.addAction(wid, "squat").requireApplied()
+        val sid = repo.addSetToAction(wid, aid, WorkoutSet("squat", 1, 0.0, 10, restSeconds = 30, completedAt = 1)).requireApplied()
+        repo.updateSet(wid, aid, sid, reps = 8, weightKg = 60.0, restSeconds = 90, fatigue = Fatigue.HARD).requireApplied()
         val s = repo.actionsForWorkout(wid).single().sets.single()
         assertEquals(8, s.reps); assertEquals(60.0, s.weightKg, 0.0); assertEquals(90, s.restSeconds); assertEquals(Fatigue.HARD, s.fatigue)
     }
 
     @Test fun direct_input_persists_lb_once_and_distinguishes_null_from_zero_rest() {
         val wid = repo.createWorkout(1000, "2026-07-15", "推")
-        val aid = repo.addAction(wid, "bench")
+        val aid = repo.addAction(wid, "bench").requireApplied()
         val sid = repo.addSetToAction(
-            aid,
             wid,
-            "bench",
+            aid,
             WorkoutSet("bench", 1, 0.0, 10, restSeconds = 30, completedAt = 1),
-        )
+        ).requireApplied()
 
         val clearedRest = SetValueDraft("12", "100", "").confirmed(WeightUnit.LB)!!
-        repo.updateSet(sid, clearedRest.reps, clearedRest.weightKg, clearedRest.restSeconds, Fatigue.MODERATE)
+        repo.updateSet(wid, aid, sid, clearedRest.reps, clearedRest.weightKg, clearedRest.restSeconds, Fatigue.MODERATE).requireApplied()
         var stored = repo.actionsForWorkout(wid).single().sets.single()
         assertEquals(12, stored.reps)
         assertEquals(45.359237, stored.weightKg, 0.000001)
         assertEquals(null, stored.restSeconds)
 
         val zeroRest = SetValueDraft("12", "100", "0").confirmed(WeightUnit.LB)!!
-        repo.updateSet(sid, zeroRest.reps, zeroRest.weightKg, zeroRest.restSeconds, Fatigue.MODERATE)
+        repo.updateSet(wid, aid, sid, zeroRest.reps, zeroRest.weightKg, zeroRest.restSeconds, Fatigue.MODERATE).requireApplied()
         stored = repo.actionsForWorkout(wid).single().sets.single()
         assertEquals(0, stored.restSeconds)
     }
