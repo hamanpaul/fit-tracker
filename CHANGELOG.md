@@ -9,6 +9,7 @@
 - CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
 
 ### Changed
+- 重訓動作 picker 探索改善（issues #28/#29）：搜尋框改為固定顯示，任何 family/pattern/history mode 輸入中英文 query 都切換至全庫結果，清空後恢復原 mode 與展開狀態；空 query 預設 7 大系，展開後依「最近 5 個 distinct → M3 §6 建議動作 → 槓鈴 → 啞鈴 → cable → 器械 → 徒手 → 其他」first-match 去重分段，873 筆 bundled 動作皆可達。無 DB schema、assets dataset 或 VERSION 變更；新增 pure catalog/curated-ID tests、Room whitespace search test 與 Compose mode-restore tests。OpenSpec change `2026-07-15-improve-exercise-picker-discovery` 已封存。
 - docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。
 
 ## [0.0.1] - 2026-07-07

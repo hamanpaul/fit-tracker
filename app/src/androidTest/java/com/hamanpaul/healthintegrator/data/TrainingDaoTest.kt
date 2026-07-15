@@ -61,6 +61,14 @@ class TrainingDaoTest {
         assertTrue("腿系動作應有中文名", leg.all { it.nameZh.isNotBlank() })
     }
 
+    @Test fun search_zh_and_english_ignores_surrounding_whitespace() {
+        ExerciseSeeder(ctx, db.exerciseDao()).seedIfEmpty()
+        val dao = db.exerciseDao()
+
+        assertTrue(dao.searchZh(" 深蹲 ").any { it.id == "Barbell_Squat" })
+        assertTrue(dao.searchZh(" Bench Press ").any { it.id == "Barbell_Bench_Press_-_Medium_Grip" })
+    }
+
     @Test fun set_round_trip_keeps_fatigue_and_name() {
         val wDao = db.workoutDao()
         val wid = wDao.insertWorkout(WorkoutEntity(name = "稻妻-腿-2026-06-16", startedAt = 1000, finishedAt = null, note = null))
