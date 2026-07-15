@@ -1,6 +1,5 @@
 package com.hamanpaul.healthintegrator.data
 
-import com.hamanpaul.healthintegrator.data.db.ActionWithSets
 import com.hamanpaul.healthintegrator.data.db.ExerciseDao
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
@@ -16,6 +15,7 @@ import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -38,25 +38,33 @@ class TrainingRepository(
 
     fun allExercises(): List<Exercise> = exerciseDao.all().map { it.toDomain() }
 
-    fun addSet(workoutId: Long, set: WorkoutSet): Long =
-        workoutDao.insertSet(
-            WorkoutSetEntity(
-                workoutId = workoutId, exerciseId = set.exerciseId, setIndex = set.setIndex,
-                weightKg = set.weightKg, reps = set.reps, restSeconds = set.restSeconds,
-                fatigue = set.fatigue?.name, completedAt = set.completedAt,
-            ),
-        )
-
-    fun finishWorkout(workoutId: Long, startedAt: Long, finishedAt: Long, note: String? = null) {
-        val existing = workoutDao.workoutById(workoutId)
-        if (existing != null) {
-            workoutDao.updateWorkout(existing.copy(finishedAt = finishedAt, note = note ?: existing.note))
-        } else {
-            workoutDao.updateWorkout(
-                WorkoutEntity(id = workoutId, startedAt = startedAt, finishedAt = finishedAt, note = note),
-            )
-        }
+    fun updateWorkoutMetadata(
+        workoutId: Long,
+        update: WorkoutMetadataUpdate,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.updateWorkoutMetadataGuarded(workoutId, update)
     }
+
+    fun deleteWorkout(workoutId: Long): TrainingMutationResult<Unit> = mutation {
+        workoutDao.deleteWorkoutGuarded(workoutId)
+    }
+
+    fun finishWorkout(
+        workoutId: Long,
+        finishedAt: Long,
+        note: String? = null,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.finishWorkoutGuarded(workoutId, finishedAt, note)
+    }
+
+    @Deprecated("Use finishWorkout(workoutId, finishedAt, note)")
+    @Suppress("UNUSED_PARAMETER")
+    fun finishWorkout(
+        workoutId: Long,
+        startedAt: Long,
+        finishedAt: Long,
+        note: String? = null,
+    ): TrainingMutationResult<Unit> = finishWorkout(workoutId, finishedAt, note)
 
     fun setsFor(workoutId: Long): List<WorkoutSet> = workoutDao.setsFor(workoutId).map { it.toDomain() }
 
@@ -87,21 +95,72 @@ class TrainingRepository(
             ),
         )
 
-    fun addAction(workoutId: Long, exerciseId: String): Long =
-        workoutDao.insertActionNext(workoutId, exerciseId)
+    fun addAction(workoutId: Long, exerciseId: String): TrainingMutationResult<Long> = mutation {
+        workoutDao.insertActionGuarded(workoutId, exerciseId)
+    }
 
-    fun addSetToAction(workoutExerciseId: Long, workoutId: Long, exerciseId: String, set: WorkoutSet): Long =
-        workoutDao.insertSetNext(
+    fun addSetToAction(
+        workoutId: Long,
+        actionId: Long,
+        set: WorkoutSet,
+    ): TrainingMutationResult<Long> = mutation {
+        workoutDao.insertSetGuarded(
+            workoutId = workoutId,
+            actionId = actionId,
             WorkoutSetEntity(
-                workoutId = workoutId, exerciseId = exerciseId, setIndex = 0,
+                workoutId = workoutId, exerciseId = set.exerciseId, setIndex = 0,
                 weightKg = set.weightKg, reps = set.reps, restSeconds = set.restSeconds,
                 fatigue = set.fatigue?.name, completedAt = set.completedAt,
-                workoutExerciseId = workoutExerciseId,
+                workoutExerciseId = actionId,
             ),
         )
+    }
 
-    fun updateSet(setId: Long, reps: Int, weightKg: Double, restSeconds: Int?, fatigue: Fatigue?) =
-        workoutDao.updateSetValues(setId, reps, weightKg, restSeconds, fatigue?.name)
+    @Deprecated("Use addSetToAction(workoutId, actionId, set)")
+    @Suppress("UNUSED_PARAMETER")
+    fun addSetToAction(
+        actionId: Long,
+        workoutId: Long,
+        exerciseId: String,
+        set: WorkoutSet,
+    ): TrainingMutationResult<Long> = addSetToAction(workoutId, actionId, set)
+
+    fun updateSet(
+        workoutId: Long,
+        actionId: Long,
+        setId: Long,
+        reps: Int,
+        weightKg: Double,
+        restSeconds: Int?,
+        fatigue: Fatigue?,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.updateSetGuarded(
+            workoutId, actionId, setId, reps, weightKg, restSeconds, fatigue?.name,
+        )
+    }
+
+    @Deprecated("Use updateSet(workoutId, actionId, setId, ...)")
+    fun updateSet(
+        setId: Long,
+        reps: Int,
+        weightKg: Double,
+        restSeconds: Int?,
+        fatigue: Fatigue?,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.updateSetGuardedById(setId, reps, weightKg, restSeconds, fatigue?.name)
+    }
+
+    fun deleteAction(workoutId: Long, actionId: Long): TrainingMutationResult<Unit> = mutation {
+        workoutDao.deleteActionGuarded(workoutId, actionId)
+    }
+
+    fun deleteSet(
+        workoutId: Long,
+        actionId: Long,
+        setId: Long,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.deleteSetGuarded(workoutId, actionId, setId)
+    }
 
     fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
         workoutDao.actionsWithSets(workoutId).map {
@@ -127,6 +186,16 @@ class TrainingRepository(
             }
             NewSetDefaults.forNextSet(existing, fallback)
         }
+
+    private inline fun <T> mutation(
+        block: () -> TrainingMutationResult<T>,
+    ): TrainingMutationResult<T> = try {
+        block()
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        TrainingMutationResult.Failed(e)
+    }
 }
 
 private fun ExerciseEntity.toDomain() = Exercise(

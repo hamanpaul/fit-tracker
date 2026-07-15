@@ -23,10 +23,12 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.session.Locations
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
 private fun fmt(d: Double): String = if (d == d.toLong().toDouble()) d.toLong().toString() else d.toString()
@@ -36,6 +38,7 @@ fun SettingsScreen(
     prefs: TrainingPrefs,
     unit: WeightUnit,
     onUnit: (WeightUnit) -> Unit,
+    resetPreferences: suspend () -> Unit = { prefs.resetUserPreferences() },
 ) {
     val scope = rememberCoroutineScope()
     var bw by remember { mutableStateOf("") }
@@ -43,12 +46,19 @@ fun SettingsScreen(
     var locations by remember { mutableStateOf(listOf<String>()) }
     var newLoc by remember { mutableStateOf("") }
     var onlineImages by remember { mutableStateOf(false) }
+    var renamingLocation by remember { mutableStateOf<String?>(null) }
+    var showReset by remember { mutableStateOf(false) }
+    var feedback by remember { mutableStateOf<String?>(null) }
 
-    LaunchedEffect(Unit) {
+    suspend fun reloadPreferences() {
         bw = prefs.bodyweightKg().let { if (it == 0.0) "" else fmt(it) }
         met = fmt(prefs.met())
         locations = prefs.locations()
         onlineImages = prefs.onlineFullImages()
+    }
+
+    LaunchedEffect(Unit) {
+        reloadPreferences()
     }
 
     Column(
@@ -78,11 +88,13 @@ fun SettingsScreen(
             bw,
             { bw = it; it.toDoubleOrNull()?.let { v -> scope.launch { prefs.setBodyweightKg(v) } } },
             label = { Text("體重(kg)") },
+            modifier = Modifier.testTag("training-settings-bodyweight"),
         )
         OutlinedTextField(
             met,
             { met = it; it.toDoubleOrNull()?.let { v -> scope.launch { prefs.setMet(v) } } },
             label = { Text("MET") },
+            modifier = Modifier.testTag("training-settings-met"),
         )
         Text("單位")
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -96,16 +108,70 @@ fun SettingsScreen(
         locations.forEach { loc ->
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                 Text(loc)
-                TextButton(onClick = {
-                    val u = Locations.remove(locations, loc); locations = u; scope.launch { prefs.setLocations(u) }
-                }) { Text("刪除") }
+                Row {
+                    TextButton(onClick = { renamingLocation = loc }) { Text("改名") }
+                    TextButton(onClick = {
+                        val updated = Locations.remove(locations, loc)
+                        if (updated != locations) {
+                            locations = updated
+                            scope.launch { prefs.setLocations(updated) }
+                        }
+                    }) { Text("刪除") }
+                }
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedTextField(newLoc, { newLoc = it }, label = { Text("新增地點") }, modifier = Modifier.weight(1f))
             Button(onClick = {
-                val u = Locations.add(locations, newLoc); locations = u; newLoc = ""; scope.launch { prefs.setLocations(u) }
+                val updated = Locations.add(locations, newLoc)
+                if (updated != locations) {
+                    locations = updated
+                    newLoc = ""
+                    scope.launch { prefs.setLocations(updated) }
+                }
             }) { Text("加") }
         }
+        TextButton(
+            onClick = { showReset = true },
+            modifier = Modifier.testTag("training-prefs-reset"),
+        ) { Text("重設訓練偏好") }
+        feedback?.let {
+            Text(it, modifier = Modifier.testTag("training-settings-feedback"))
+        }
+    }
+
+    renamingLocation?.let { location ->
+        LocationRenameDialog(
+            locations = locations,
+            location = location,
+            onDismiss = { renamingLocation = null },
+            onConfirm = { updated ->
+                renamingLocation = null
+                locations = updated
+                scope.launch { prefs.setLocations(updated) }
+            },
+        )
+    }
+
+    if (showReset) {
+        TrainingPreferencesResetDialog(
+            onDismiss = { showReset = false },
+            onConfirm = {
+                scope.launch {
+                    try {
+                        resetPreferences()
+                        reloadPreferences()
+                        onUnit(WeightUnit.KG)
+                        feedback = null
+                        showReset = false
+                    } catch (cause: CancellationException) {
+                        throw cause
+                    } catch (_: Exception) {
+                        feedback = "重設失敗，請稍後再試。"
+                        showReset = false
+                    }
+                }
+            },
+        )
     }
 }

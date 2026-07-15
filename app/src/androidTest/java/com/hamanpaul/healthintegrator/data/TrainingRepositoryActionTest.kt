@@ -27,10 +27,10 @@ class TrainingRepositoryActionTest {
 
     @Test fun create_add_action_and_sets() {
         val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-06-13", subject = "腿日")
-        val a1 = repo.addAction(wid, "squat")
-        val a2 = repo.addAction(wid, "lunge")
-        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 1, 60.0, 8, restSeconds = 90, completedAt = 1100))
-        repo.addSetToAction(a1, wid, "squat", WorkoutSet("squat", 0, 65.0, 6, restSeconds = 90, completedAt = 1200))
+        val a1 = repo.addAction(wid, "squat").requireApplied()
+        val a2 = repo.addAction(wid, "lunge").requireApplied()
+        repo.addSetToAction(wid, a1, WorkoutSet("squat", 1, 60.0, 8, restSeconds = 90, completedAt = 1100)).requireApplied()
+        repo.addSetToAction(wid, a1, WorkoutSet("squat", 0, 65.0, 6, restSeconds = 90, completedAt = 1200)).requireApplied()
         val actions = repo.actionsForWorkout(wid)
         assertEquals(2, actions.size)
         assertEquals("squat", actions[0].exerciseId)
