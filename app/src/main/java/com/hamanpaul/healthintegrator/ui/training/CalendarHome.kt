@@ -23,6 +23,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.boundsInWindow
@@ -59,6 +60,7 @@ fun CalendarHome(
     val dateCoordinates = remember { mutableMapOf<LocalDate, LayoutCoordinates>() }
     var draggingWorkout by remember { mutableStateOf<CalendarWorkout?>(null) }
     var dragOffset by remember { mutableStateOf(Offset.Zero) }
+    var dragEnabled by remember { mutableStateOf(false) }
 
     LaunchedEffect(month, refreshRevision) {
         val cw = withContext(Dispatchers.IO) {
@@ -66,7 +68,16 @@ fun CalendarHome(
         }
         entries = CalendarMonth.entriesByDate(cw)
     }
-    Column(Modifier.fillMaxWidth().padding(12.dp)) {
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .let {
+                if (dragEnabled) {
+                    it.background(Color(0xFFE8F5E9), RoundedCornerShape(8.dp)).padding(4.dp)
+                } else it.padding(12.dp)
+            }
+    ) {
         // Month nav row
         Row(
             Modifier.fillMaxWidth(),
@@ -79,6 +90,9 @@ fun CalendarHome(
                 style = MaterialTheme.typography.titleLarge,
                 textAlign = TextAlign.Center,
             )
+            TextButton(onClick = { dragEnabled = !dragEnabled }) {
+                Text(if (dragEnabled) "🔓 拖曳開" else "🔒 鎖定中")
+            }
             TextButton(onClick = onNextMonth) { Text(">") }
         }
         // Weekday header: Sunday-first
@@ -130,9 +144,11 @@ fun CalendarHome(
                                 entries[date].orEmpty().take(3).forEach { entry ->
                                     var textCoords: LayoutCoordinates? = null
                                     val isDragging = draggingWorkout?.id == entry.id
+                                    val bgColor = WorkoutColorUi.color(entry.color)
+                                    val fgColor = if (bgColor.luminance() > 0.5f) Color.Black else Color.White
                                     Text(
                                         text = entry.subject,
-                                        color = Color.White,
+                                        color = fgColor,
                                         style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp),
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis,
@@ -150,43 +166,47 @@ fun CalendarHome(
                                                 } else it
                                             }
                                             .background(
-                                                WorkoutColorUi.color(entry.color),
+                                                bgColor,
                                                 RoundedCornerShape(2.dp),
                                             )
                                             .onGloballyPositioned { coords ->
                                                 textCoords = coords
                                             }
-                                            .pointerInput(entry) {
-                                                detectDragGesturesAfterLongPress(
-                                                    onDragStart = {
-                                                        draggingWorkout = entry
-                                                        dragOffset = Offset.Zero
-                                                    },
-                                                    onDrag = { change, dragAmount ->
-                                                        change.consume()
-                                                        dragOffset += dragAmount
-                                                    },
-                                                    onDragEnd = {
-                                                        val currentCoords = textCoords
-                                                        if (currentCoords != null && currentCoords.isAttached) {
-                                                            val touchPoint = currentCoords.localToWindow(dragOffset)
-                                                            var targetDate: LocalDate? = null
-                                                            for ((d, coords) in dateCoordinates) {
-                                                                if (coords.isAttached && coords.boundsInWindow().contains(touchPoint)) {
-                                                                    targetDate = d
-                                                                    break
+                                            .let {
+                                                if (dragEnabled) {
+                                                    it.pointerInput(entry) {
+                                                        detectDragGesturesAfterLongPress(
+                                                            onDragStart = {
+                                                                draggingWorkout = entry
+                                                                dragOffset = Offset.Zero
+                                                            },
+                                                            onDrag = { change, dragAmount ->
+                                                                change.consume()
+                                                                dragOffset += dragAmount
+                                                            },
+                                                            onDragEnd = {
+                                                                val currentCoords = textCoords
+                                                                if (currentCoords != null && currentCoords.isAttached) {
+                                                                    val touchPoint = currentCoords.localToWindow(dragOffset)
+                                                                    var targetDate: LocalDate? = null
+                                                                    for ((d, coords) in dateCoordinates) {
+                                                                        if (coords.isAttached && coords.boundsInWindow().contains(touchPoint)) {
+                                                                            targetDate = d
+                                                                            break
+                                                                        }
+                                                                    }
+                                                                    if (targetDate != null && targetDate != entry.date) {
+                                                                        onMoveWorkout(entry.id, targetDate)
+                                                                    }
                                                                 }
+                                                                draggingWorkout = null
+                                                            },
+                                                            onDragCancel = {
+                                                                draggingWorkout = null
                                                             }
-                                                            if (targetDate != null && targetDate != entry.date) {
-                                                                onMoveWorkout(entry.id, targetDate)
-                                                            }
-                                                        }
-                                                        draggingWorkout = null
-                                                    },
-                                                    onDragCancel = {
-                                                        draggingWorkout = null
+                                                        )
                                                     }
-                                                )
+                                                } else it
                                             }
                                             .padding(horizontal = 2.dp, vertical = 1.dp),
                                         textAlign = TextAlign.Center,
