@@ -5,6 +5,14 @@
 
 ## [Unreleased]
 
+### Fixed
+- 月曆與 UI 導航體驗優化（issues #35/#36/#37/#38/#39）：
+  - 星期六與星期日於月曆中分別以藍色與紅色高亮顯示（issue #35）。
+  - 月曆訓練色塊替換為顯示訓練科目名稱的 Text 標籤，便於直接查看當日項目（issue #36）。
+  - 移除訓練記錄組數卡片展開時的動作縮圖（ExerciseThumb），使其僅在挑選動作畫面顯示（issue #37）。
+  - 體脂同步（AppRoot）與重訓（TrainingRoot）模組導入 BackHandler 攔截系統返回鍵，解決子畫面返回退回桌面的問題（issue #38）。
+  - AndroidManifest.xml 加入 queries 區塊，賦予 Health Connect 套件（com.google.android.apps.healthdata）可見性，解決授權沒反應問題（issue #39）。
+
 ### Added
 - CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
 

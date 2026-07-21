@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.ui.training
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -92,6 +93,16 @@ fun TrainingRoot() {
     var showWorkoutDelete by remember { mutableStateOf(false) }
     var pendingActionDelete by remember { mutableStateOf<Long?>(null) }
     var pendingSetDelete by remember { mutableStateOf<SetOwner?>(null) }
+
+    BackHandler(enabled = screen !is Screen.Calendar) {
+        screen = when (val current = screen) {
+            is Screen.Day -> Screen.Calendar
+            is Screen.Create -> Screen.Day(current.date)
+            is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
+            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
+            else -> Screen.Calendar
+        }
+    }
 
     LaunchedEffect(Unit) {
         val stored = prefs.exerciseLibraryVersion()
