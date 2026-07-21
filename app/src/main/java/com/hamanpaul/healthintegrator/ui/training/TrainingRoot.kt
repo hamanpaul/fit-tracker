@@ -211,6 +211,26 @@ fun TrainingRoot() {
                     onPrevMonth = { month = month.minusMonths(1) },
                     onNextMonth = { month = month.plusMonths(1) },
                     onDay = { date -> screen = Screen.Day(date) },
+                    onMoveWorkout = { workoutIdToMove, targetDate ->
+                        scope.launch {
+                            val result = withContext(Dispatchers.IO) {
+                                val workout = repo.workoutById(workoutIdToMove)
+                                if (workout != null) {
+                                    repo.updateWorkoutMetadata(
+                                        workoutId = workoutIdToMove,
+                                        update = WorkoutMetadataUpdate(
+                                            subject = workout.subject ?: workout.name ?: "",
+                                            colorLabel = workout.colorLabel ?: "",
+                                            scheduledDate = targetDate.toString(),
+                                        )
+                                    )
+                                } else {
+                                    TrainingMutationResult.NotFound
+                                }
+                            }
+                            consumeMutationResult(result)
+                        }
+                    },
                 )
                 is Screen.Day -> DayView(
                     repo = repo,
