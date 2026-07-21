@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -43,6 +44,10 @@ private enum class Screen { Status, Settings }
 fun AppRoot() {
     val context = LocalContext.current
     var screen by remember { mutableStateOf(Screen.Status) }
+
+    BackHandler(enabled = screen == Screen.Settings) {
+        screen = Screen.Status
+    }
     var granted by remember { mutableStateOf(false) }
 
     val available = remember {

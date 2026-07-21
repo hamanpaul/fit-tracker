@@ -23,7 +23,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMapping
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMonth
@@ -31,6 +33,7 @@ import com.hamanpaul.healthintegrator.training.calendar.CalendarWorkout
 import com.hamanpaul.healthintegrator.ui.training.components.WorkoutColorUi
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
@@ -68,12 +71,17 @@ fun CalendarHome(
         }
         // Weekday header: Sunday-first
         Row(Modifier.fillMaxWidth()) {
-            listOf("日", "一", "二", "三", "四", "五", "六").forEach { label ->
+            listOf("日", "一", "二", "三", "四", "五", "六").forEachIndexed { index, label ->
+                val color = when (index) {
+                    0 -> Color(0xFFD32F2F) // Sunday: Red
+                    6 -> Color(0xFF1976D2) // Saturday: Blue
+                    else -> Color.Gray
+                }
                 Text(
                     label,
                     modifier = Modifier.weight(1f),
                     textAlign = TextAlign.Center,
-                    color = Color.Gray,
+                    color = color,
                 )
             }
         }
@@ -90,20 +98,32 @@ fun CalendarHome(
                     ) {
                         if (date != null) {
                             Column {
+                                val textColor = when (date.dayOfWeek) {
+                                    DayOfWeek.SUNDAY -> Color(0xFFD32F2F)
+                                    DayOfWeek.SATURDAY -> Color(0xFF1976D2)
+                                    else -> Color.Unspecified
+                                }
                                 Text(
                                     "${date.dayOfMonth}",
                                     style = MaterialTheme.typography.labelSmall,
+                                    color = textColor,
                                 )
                                 entries[date].orEmpty().take(3).forEach { entry ->
-                                    Box(
-                                        Modifier
+                                    Text(
+                                        text = entry.subject,
+                                        color = Color.White,
+                                        style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp),
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis,
+                                        modifier = Modifier
                                             .fillMaxWidth()
-                                            .height(5.dp)
                                             .padding(top = 2.dp)
                                             .background(
                                                 WorkoutColorUi.color(entry.color),
                                                 RoundedCornerShape(2.dp),
-                                            ),
+                                            )
+                                            .padding(horizontal = 2.dp, vertical = 1.dp),
+                                        textAlign = TextAlign.Center,
                                     )
                                 }
                             }
