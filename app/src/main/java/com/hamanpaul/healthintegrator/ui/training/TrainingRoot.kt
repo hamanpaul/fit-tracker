@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.ui.training
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -93,6 +94,20 @@ fun TrainingRoot() {
     var pendingActionDelete by remember { mutableStateOf<Long?>(null) }
     var pendingSetDelete by remember { mutableStateOf<SetOwner?>(null) }
 
+    val navigateBack = {
+        screen = when (val current = screen) {
+            is Screen.Day -> Screen.Calendar
+            is Screen.Create -> Screen.Day(current.date)
+            is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
+            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
+            else -> Screen.Calendar
+        }
+    }
+
+    BackHandler(enabled = screen !is Screen.Calendar) {
+        navigateBack()
+    }
+
     LaunchedEffect(Unit) {
         val stored = prefs.exerciseLibraryVersion()
         val reseed = ExerciseLibrary.shouldReseed(current = ExerciseLibrary.VERSION, stored = stored)
@@ -176,15 +191,7 @@ fun TrainingRoot() {
                 },
                 navigationIcon = {
                     if (screen !is Screen.Calendar) {
-                        TextButton(onClick = {
-                            screen = when (val current = screen) {
-                                is Screen.Day -> Screen.Calendar
-                                is Screen.Create -> Screen.Day(current.date)
-                                is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
-                                is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
-                                else -> Screen.Calendar
-                            }
-                        }) { Text("←") }
+                        TextButton(onClick = navigateBack) { Text("←") }
                     }
                 },
                 actions = { TextButton(onClick = { screen = Screen.Settings }) { Text("⚙") } },
@@ -200,6 +207,26 @@ fun TrainingRoot() {
                     onPrevMonth = { month = month.minusMonths(1) },
                     onNextMonth = { month = month.plusMonths(1) },
                     onDay = { date -> screen = Screen.Day(date) },
+                    onMoveWorkout = { workoutIdToMove, targetDate ->
+                        scope.launch {
+                            val result = withContext(Dispatchers.IO) {
+                                val workout = repo.workoutById(workoutIdToMove)
+                                if (workout != null) {
+                                    repo.updateWorkoutMetadata(
+                                        workoutId = workoutIdToMove,
+                                        update = WorkoutMetadataUpdate(
+                                            subject = workout.subject ?: workout.name ?: "",
+                                            colorLabel = workout.colorLabel ?: "",
+                                            scheduledDate = targetDate.toString(),
+                                        )
+                                    )
+                                } else {
+                                    TrainingMutationResult.NotFound
+                                }
+                            }
+                            consumeMutationResult(result)
+                        }
+                    },
                 )
                 is Screen.Day -> DayView(
                     repo = repo,

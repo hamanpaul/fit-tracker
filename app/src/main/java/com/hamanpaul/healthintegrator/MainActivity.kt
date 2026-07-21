@@ -2,6 +2,7 @@ package com.hamanpaul.healthintegrator
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -32,6 +33,9 @@ class MainActivity : ComponentActivity() {
             MaterialTheme {
                 Surface(Modifier.fillMaxSize()) {
                     var section by remember { mutableStateOf(Section.BodyComp) }
+                    BackHandler(enabled = section != Section.BodyComp) {
+                        section = Section.BodyComp
+                    }
                     Column(Modifier.fillMaxSize()) {
                         Row(
                             Modifier.fillMaxWidth().padding(8.dp),
