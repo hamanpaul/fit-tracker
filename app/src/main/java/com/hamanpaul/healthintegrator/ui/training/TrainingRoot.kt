@@ -94,7 +94,7 @@ fun TrainingRoot() {
     var pendingActionDelete by remember { mutableStateOf<Long?>(null) }
     var pendingSetDelete by remember { mutableStateOf<SetOwner?>(null) }
 
-    BackHandler(enabled = screen !is Screen.Calendar) {
+    val navigateBack = {
         screen = when (val current = screen) {
             is Screen.Day -> Screen.Calendar
             is Screen.Create -> Screen.Day(current.date)
@@ -102,6 +102,10 @@ fun TrainingRoot() {
             is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
             else -> Screen.Calendar
         }
+    }
+
+    BackHandler(enabled = screen !is Screen.Calendar) {
+        navigateBack()
     }
 
     LaunchedEffect(Unit) {
@@ -187,15 +191,7 @@ fun TrainingRoot() {
                 },
                 navigationIcon = {
                     if (screen !is Screen.Calendar) {
-                        TextButton(onClick = {
-                            screen = when (val current = screen) {
-                                is Screen.Day -> Screen.Calendar
-                                is Screen.Create -> Screen.Day(current.date)
-                                is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
-                                is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
-                                else -> Screen.Calendar
-                            }
-                        }) { Text("←") }
+                        TextButton(onClick = navigateBack) { Text("←") }
                     }
                 },
                 actions = { TextButton(onClick = { screen = Screen.Settings }) { Text("⚙") } },

@@ -10,10 +10,6 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
@@ -25,7 +21,7 @@ import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 
 private val Orange = Color(0xFFFF9800)
 
-/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表；展開區頂部縮圖，點開全圖 dialog。 */
+/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表。 */
 @Composable
 fun ExerciseCard(
     exercise: Exercise,
