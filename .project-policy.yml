@@ -1,0 +1,32 @@
+policy_profile: stage-driven
+policy_version: 1.0.14
+code_paths:
+  - ".project-policy.yml"
+  - "VERSION"
+  - "**/*.md"
+  - "**/*.kt"
+  - "**/*.kts"
+  - "**/*.gradle"
+  - "**/*.xml"
+  - "**/*.toml"
+  - "**/*.yml"
+  - "**/*.yaml"
+  - "**/*.pro"
+  - "app/**"
+  - "gradle/**"
+  - "tools/**"
+  - ".github/**"
+  - "docs/**"
+preflight:
+  steps:
+    - name: openspec
+      kind: validation
+      argv: ["openspec", "validate", "--all", "--strict"]
+      when_path_exists: "openspec"
+      timeout_seconds: 300
+    - name: tests
+      kind: tests
+      argv: ["./tools/android-gradle", ":app:testDebugUnitTest", ":app:assembleDebug"]
+      timeout_seconds: 3600
+conventions_engine:
+  repo: hamanpaul/paulsha-conventions

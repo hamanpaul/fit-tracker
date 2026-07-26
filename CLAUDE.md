@@ -1,15 +1,15 @@
-<!-- managed-by: hamanpaul/paulsha-conventions@v1.0.0 -->
+<!-- managed-by: hamanpaul/paulsha-conventions@v1.0.14 -->
 <!-- 若修改此檔，同步更新 CLAUDE.md / AGENTS.md / GEMINI.md / .github/copilot-instructions.md 四份 -->
-policy_version: 1.0.0
+policy_version: 1.0.14
 
 # Agent Policy Checklist
 
-本 repo 受 hamanpaul project policy v1.0.0 管轄。
+本 repo 受 hamanpaul project policy v1.0.14 管轄。
 所有 agent 進入 session 時，必須依下列 checklist 行動。
 
 ## 本 repo 的 profile
-- policy_profile: `stage-driven` （見 `.paul-project.yml`）
-- policy_version: `1.0.0`
+- policy_profile: `stage-driven` （見 `.project-policy.yml`）
+- policy_version: `1.0.14`
 
 ## 動工前
 - [ ] 確認當前分支不是 `main`
