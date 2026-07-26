@@ -25,7 +25,7 @@ preflight:
       timeout_seconds: 300
     - name: tests
       kind: tests
-      argv: ["./gradlew", ":app:testDebugUnitTest", ":app:assembleDebug"]
+      argv: ["./tools/android-gradle", ":app:testDebugUnitTest", ":app:assembleDebug"]
       timeout_seconds: 3600
 conventions_engine:
   repo: hamanpaul/paulsha-conventions
