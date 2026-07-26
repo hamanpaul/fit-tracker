@@ -34,6 +34,6 @@ jobs:
           if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qx 'CHANGELOG.md'; then
             echo "CHANGELOG.md modified in this PR — OK"
           else
-            echo "::error::此 PR 未修改 CHANGELOG.md。code 變動需在 [Unreleased] 加 entry，或掛 skip-changelog label 並附理由。"
+            echo "::error::此 PR 未修改 CHANGELOG.md。code 變動需在 [Unreleased] 加 entry 並新增 changelog.d fragment，或掛 skip-changelog label 並附理由。"
             exit 1
           fi
