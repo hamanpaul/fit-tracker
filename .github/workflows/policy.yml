@@ -11,23 +11,16 @@ permissions:
 
 jobs:
   policy:
-    # caller 釘 tag v1.0.12：reusable workflow 的 caller contract（三個 inputs）自 v1.0.8 起不變，
-    # 且 v1.0.10 起 workflow 內才有 R-22 所需的 universal-ctags 安裝 step，故 workflow 與 engine 分開釘。
-    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@v1.0.12
+    # workflow 與 engine 皆釘 v1.0.14 release commit，避免 caller/runtime identity 漂移。
+    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@451c2680fb3a1f977fcbc8007baaa7dbe415cf03 # v1.0.14
     with:
       policy_profile: stage-driven
-      # 必須等於 .paul-project.yml 的 policy_version（reusable workflow 的 run.sh 會驗、R-20 也會驗）。
-      policy_version: "1.0.0"
-      # policy engine 釘 v1.0.8（tag v1.0.8 的 commit）：最後一版 R-09 驗 CHANGELOG.md [Unreleased]
-      # bullet 的引擎。v1.0.9 起 R-09 改驗 changelog.d/<name>.md fragment——本 repo 採
-      # [Unreleased] 條目流程，釘 >= v1.0.9 會讓每個 code PR 都 fail R-09。
-      # 升級 engine >= v1.0.9 前，必須先把本 repo 遷移到 changelog.d/ fragment 流程。
-      policy_engine_ref: 8337bea081422302707a39d2b03fb4eded132dda
+      # 必須等於 .project-policy.yml 的 policy_version（reusable workflow 與 R-20 皆會驗）。
+      policy_version: "1.0.14"
+      policy_engine_ref: 451c2680fb3a1f977fcbc8007baaa7dbe415cf03
 
-  # v1.0.8 engine 的 R-09 只驗 CHANGELOG.md [Unreleased] 是否有任何 bullet（不驗本 PR 的 diff
-  # 是否有動 CHANGELOG）——本 repo [Unreleased] 常態非空，等於 R-09 對「忘記寫 entry」的 PR
-  # 永遠 pass。此 job 補上真正的 per-PR 強制：PR 必須修改 CHANGELOG.md，除非掛 skip-changelog
-  # label（.paul-project.yml 的 code_paths globs 實務上涵蓋所有檔案，故簡化為對每個 PR 強制）。
+  # 保留 repo-owned CHANGELOG guard；v1.0.14 R-09 另要求 code PR 新增 changelog.d fragment。
+  # label（.project-policy.yml 的 code_paths globs 實務上涵蓋所有檔案，故簡化為對每個 PR 強制）。
   changelog-guard:
     if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-changelog') }}
     runs-on: ubuntu-latest

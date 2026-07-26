@@ -3,7 +3,7 @@ schema: spec-driven
 context: |
   Tech stack: Kotlin + Jetpack Compose (Android-only), Gradle, JDK 17.
   Integrations: Google Health Connect (read body composition); SMB via SMBJ (drop JSON to NAS \\PaulPrivate\1T-CLAW\clawed = /volume4/1T-CLAW/clawed); WorkManager (daily 21:30 sync).
-  Conventions: hamanpaul project policy v1.0.0, stage-driven profile; conventional commits; CHANGELOG [Unreleased] required for code changes; zh-TW for docs/specs.
+  Conventions: hamanpaul project policy v1.0.14, stage-driven profile; conventional commits; changelog.d fragment and CHANGELOG [Unreleased] required for code changes; zh-TW for docs/specs.
   Domain: 健康整合 App — health-tracker 生態延伸。M1 = Health Connect 體重體脂 → NAS canonical notes（經 homeclaw-builder 的 health-bodycomp-ingest service）；M2 = MOHOT 重訓核心；M3 = Garmin + 體脂校正。
 
 # Per-artifact rules (optional)
