@@ -29,7 +29,7 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 
 `VERSION` 為版號 single source of truth；profile：`stage-driven`（policy v1.0.14）。
 
-目前：`0.0.0`（骨架建立中）。
+目前：`0.0.1`（骨架建立中）。
 
 ## 相關 repo
 
