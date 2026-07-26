@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(cd -P "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+if [[ -d "${ANDROID_HOME:-}" ]]; then
+  android_sdk="$ANDROID_HOME"
+elif [[ -d "${ANDROID_SDK_ROOT:-}" ]]; then
+  android_sdk="$ANDROID_SDK_ROOT"
+else
+  android_sdk=""
+  for candidate in "$HOME/android-dev" "$HOME/Android/Sdk" "$HOME/Library/Android/sdk"; do
+    if [[ -d "$candidate" ]]; then
+      android_sdk="$candidate"
+      break
+    fi
+  done
+fi
+
+if [[ -n "$android_sdk" ]]; then
+  export ANDROID_HOME="$android_sdk"
+  export ANDROID_SDK_ROOT="$android_sdk"
+elif [[ ! -f "$repo_root/local.properties" ]]; then
+  echo "ERROR: Android SDK not found; set ANDROID_HOME or ANDROID_SDK_ROOT" >&2
+  exit 2
+fi
+
+exec "$repo_root/gradlew" "$@"
