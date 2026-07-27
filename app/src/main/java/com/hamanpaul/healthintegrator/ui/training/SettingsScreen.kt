@@ -25,6 +25,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
+import com.hamanpaul.healthintegrator.health.HealthPermissions
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.session.Locations
@@ -83,7 +84,7 @@ fun SettingsScreen(
             )
         }
 
-        Text("手填摘要（算 KCAL 用；日後可由 Health Connect 撈）")
+        Text(HealthPermissions.getBodyweightSummaryDescription())
         OutlinedTextField(
             bw,
             { bw = it; it.toDoubleOrNull()?.let { v -> scope.launch { prefs.setBodyweightKg(v) } } },
