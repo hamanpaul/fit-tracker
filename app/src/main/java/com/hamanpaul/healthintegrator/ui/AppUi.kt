@@ -71,7 +71,7 @@ fun AppRoot() {
 
     if (!available) {
         Column(Modifier.fillMaxSize().padding(24.dp)) {
-            Text("此裝置未提供 Health Connect（請安裝或更新 Health Connect）。")
+            Text(HealthPermissions.getUnavailableText())
         }
         return
     }
@@ -115,12 +115,12 @@ private fun StatusScreen(
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Text("health-integrator")
-        Text("Health Connect 權限：${if (granted) "已授權" else "未授權"}")
+        Text(HealthPermissions.getPermissionStatusText(granted))
         Text("最近讀數：$latest")
         Text("上次成功同步日期：$lastSync")
         if (!granted) {
             Button(onClick = onRequestPermissions, modifier = Modifier.fillMaxWidth()) {
-                Text("授權 Health Connect")
+                Text(HealthPermissions.getGrantButtonText())
             }
         }
         Button(onClick = { DailySyncScheduler(context).syncNow() }, modifier = Modifier.fillMaxWidth()) {
