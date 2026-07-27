@@ -1,7 +1,16 @@
 package com.hamanpaul.healthintegrator.training.model
 
 enum class WorkoutColor(val key: String) {
-    YELLOW("YELLOW"), PINK("PINK"), RED("RED"), GREEN("GREEN"), TEAL("TEAL"), INDIGO("INDIGO");
+    RED("RED"),
+    ORANGE("ORANGE"),
+    AMBER("AMBER"),
+    YELLOW("YELLOW"),
+    GREEN("GREEN"),
+    TEAL("TEAL"),
+    BLUE("BLUE"),
+    INDIGO("INDIGO"),
+    PURPLE("PURPLE"),
+    PINK("PINK");
 
     companion object {
         val DEFAULT = YELLOW
