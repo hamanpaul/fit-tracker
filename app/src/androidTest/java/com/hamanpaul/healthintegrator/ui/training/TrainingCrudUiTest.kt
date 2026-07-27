@@ -19,11 +19,13 @@ import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutColor
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import com.hamanpaul.healthintegrator.training.session.Locations
 import com.hamanpaul.healthintegrator.ui.training.components.ExerciseActionControls
+import com.hamanpaul.healthintegrator.ui.training.components.ExerciseCard
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -192,6 +194,78 @@ class TrainingCrudUiTest {
         compose.onNodeWithTag("training-action-add-set").assertDoesNotExist()
         compose.onNodeWithTag("training-action-delete").assertDoesNotExist()
         compose.onNodeWithText("參數回顧").assertExists()
+    }
+
+    @Test
+    fun exercise_card_header_exposes_delete_control_when_editable_and_collapsed() {
+        var deleteCalls = 0
+        compose.setContent {
+            MaterialTheme {
+                ExerciseCard(
+                    exercise = Exercise(
+                        id = "bench_press",
+                        name = "Bench Press",
+                        nameZh = "臥推",
+                        family = "Chest",
+                        category = null,
+                        primaryMuscles = emptyList(),
+                        secondaryMuscles = emptyList(),
+                        equipment = null,
+                        mechanic = null,
+                        level = null,
+                        force = null,
+                        instructions = emptyList(),
+                    ),
+                    sets = emptyList(),
+                    unit = WeightUnit.KG,
+                    expanded = false,
+                    onToggle = {},
+                    editable = true,
+                    onAddSet = {},
+                    onDeleteAction = { deleteCalls += 1 },
+                    onHistory = {},
+                    setRows = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("action-delete-header").performClick()
+        assertEquals(1, deleteCalls)
+    }
+
+    @Test
+    fun exercise_card_header_hides_delete_control_when_not_editable() {
+        compose.setContent {
+            MaterialTheme {
+                ExerciseCard(
+                    exercise = Exercise(
+                        id = "bench_press",
+                        name = "Bench Press",
+                        nameZh = "臥推",
+                        family = "Chest",
+                        category = null,
+                        primaryMuscles = emptyList(),
+                        secondaryMuscles = emptyList(),
+                        equipment = null,
+                        mechanic = null,
+                        level = null,
+                        force = null,
+                        instructions = emptyList(),
+                    ),
+                    sets = emptyList(),
+                    unit = WeightUnit.KG,
+                    expanded = false,
+                    onToggle = {},
+                    editable = false,
+                    onAddSet = {},
+                    onDeleteAction = { error("non-editable card must not delete") },
+                    onHistory = {},
+                    setRows = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("action-delete-header").assertDoesNotExist()
     }
 
     @Test
