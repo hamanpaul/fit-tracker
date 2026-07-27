@@ -43,6 +43,7 @@ policy_version: 1.0.14
 - 建立不符合命名規則的分支（必須 `feature/<slug>` 或 `wt/<feature>/<subtask>`）
 - 發明新 `policy-exempt:*` label（**只能用 policy 列舉的白名單**）
 - 修改本檔而不同步其他三份 agent convention 檔
+- 測試 APK 嚴禁建立 GitHub Releases；必須放至 `test-apks` 分支（命名為 `health-integrator-debug-YYYY-MM-DD.apk`）
 
 ## Exemption Labels 白名單
 僅允許使用以下 labels 豁免對應規則（其他一律視同未豁免）：
