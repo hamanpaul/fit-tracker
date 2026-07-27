@@ -11,6 +11,7 @@
 - CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
 
 ### Fixed
+- 單刪動作增強與 UI 可用性修正（issue #43）：於 `ExerciseCard` 標題列右側新增直接觸發動作刪除的按鈕（testTag `"action-delete-header"`），使使用者在動作卡片未展開狀態下亦能直接進行單刪動作，並新增 Compose UI 自動化測試驗證刪除流與權限控制。
 - 月曆與 UI 導航體驗優化（issues #35/#36/#37/#38/#39/#41）：
   - 星期六與星期日於月曆中分別以藍色與紅色高亮顯示（issue #35）。
   - 月曆訓練色塊替換為顯示訓練科目名稱的 Text 標籤，便於直接查看當日項目（issue #36）。

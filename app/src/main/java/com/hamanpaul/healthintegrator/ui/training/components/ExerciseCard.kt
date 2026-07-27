@@ -10,6 +10,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
@@ -36,10 +37,27 @@ fun ExerciseCard(
     setRows: @Composable () -> Unit,
 ) {
     Card(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-        Column(Modifier.fillMaxWidth().clickable(onClick = onToggle).padding(12.dp)) {
-            Text(exercise.nameZh)
-            Text(exercise.name, color = Orange)
-            Text(SetSummary.line(sets, unit), color = Orange)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onToggle)
+                .padding(12.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(exercise.nameZh)
+                Text(exercise.name, color = Orange)
+                Text(SetSummary.line(sets, unit), color = Orange)
+            }
+            if (editable) {
+                TextButton(
+                    onClick = onDeleteAction,
+                    modifier = Modifier.testTag("action-delete-header"),
+                ) {
+                    Text("刪除")
+                }
+            }
         }
         if (expanded) {
             Column(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp)) {
