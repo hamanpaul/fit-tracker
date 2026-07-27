@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator.ui.training.components
 
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -22,7 +23,8 @@ import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 
 private val Orange = Color(0xFFFF9800)
 
-/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表。 */
+/** MOHOT 動作卡：中文名 + 英文副標 + 摘要，可展開顯示 set 表與順序調整。 */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun ExerciseCard(
     exercise: Exercise,
@@ -34,13 +36,22 @@ fun ExerciseCard(
     onAddSet: () -> Unit,
     onDeleteAction: () -> Unit,
     onHistory: () -> Unit,
+    actionId: Long = 0L,
+    onMoveUp: (() -> Unit)? = null,
+    onMoveDown: (() -> Unit)? = null,
+    onLongPress: (() -> Unit)? = null,
     setRows: @Composable () -> Unit,
 ) {
     Card(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .clickable(onClick = onToggle)
+                .combinedClickable(
+                    onClick = onToggle,
+                    onLongClick = if (editable) {
+                        { onLongPress?.invoke() ?: onMoveDown?.invoke() ?: onMoveUp?.invoke() }
+                    } else null,
+                )
                 .padding(12.dp),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically,
@@ -51,11 +62,27 @@ fun ExerciseCard(
                 Text(SetSummary.line(sets, unit), color = Orange)
             }
             if (editable) {
-                TextButton(
-                    onClick = onDeleteAction,
-                    modifier = Modifier.testTag("action-delete-header"),
-                ) {
-                    Text("刪除")
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TextButton(
+                        onClick = { onMoveUp?.invoke() },
+                        enabled = onMoveUp != null,
+                        modifier = Modifier.testTag("action-move-up-$actionId"),
+                    ) {
+                        Text("▲")
+                    }
+                    TextButton(
+                        onClick = { onMoveDown?.invoke() },
+                        enabled = onMoveDown != null,
+                        modifier = Modifier.testTag("action-move-down-$actionId"),
+                    ) {
+                        Text("▼")
+                    }
+                    TextButton(
+                        onClick = onDeleteAction,
+                        modifier = Modifier.testTag("action-delete-header"),
+                    ) {
+                        Text("刪除")
+                    }
                 }
             }
         }

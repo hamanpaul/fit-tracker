@@ -162,6 +162,13 @@ class TrainingRepository(
         workoutDao.deleteSetGuarded(workoutId, actionId, setId)
     }
 
+    fun reorderActions(
+        workoutId: Long,
+        orderedActionIds: List<Long>,
+    ): TrainingMutationResult<Unit> = mutation {
+        workoutDao.reorderActionsGuarded(workoutId, orderedActionIds)
+    }
+
     fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
         workoutDao.actionsWithSets(workoutId).map {
             WorkoutExercise(

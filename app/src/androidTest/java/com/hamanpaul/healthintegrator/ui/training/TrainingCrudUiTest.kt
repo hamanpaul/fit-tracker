@@ -269,6 +269,86 @@ class TrainingCrudUiTest {
     }
 
     @Test
+    fun exercise_card_header_exposes_move_controls_when_editable() {
+        var upCalls = 0
+        var downCalls = 0
+        compose.setContent {
+            MaterialTheme {
+                ExerciseCard(
+                    exercise = Exercise(
+                        id = "bench_press",
+                        name = "Bench Press",
+                        nameZh = "臥推",
+                        family = "Chest",
+                        category = null,
+                        primaryMuscles = emptyList(),
+                        secondaryMuscles = emptyList(),
+                        equipment = null,
+                        mechanic = null,
+                        level = null,
+                        force = null,
+                        instructions = emptyList(),
+                    ),
+                    sets = emptyList(),
+                    unit = WeightUnit.KG,
+                    expanded = false,
+                    onToggle = {},
+                    editable = true,
+                    onAddSet = {},
+                    onDeleteAction = {},
+                    onHistory = {},
+                    actionId = 101L,
+                    onMoveUp = { upCalls += 1 },
+                    onMoveDown = { downCalls += 1 },
+                    setRows = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("action-move-up-101").performClick()
+        compose.onNodeWithTag("action-move-down-101").performClick()
+        assertEquals(1, upCalls)
+        assertEquals(1, downCalls)
+    }
+
+    @Test
+    fun exercise_card_header_disables_or_hides_move_controls_when_not_editable() {
+        compose.setContent {
+            MaterialTheme {
+                ExerciseCard(
+                    exercise = Exercise(
+                        id = "bench_press",
+                        name = "Bench Press",
+                        nameZh = "臥推",
+                        family = "Chest",
+                        category = null,
+                        primaryMuscles = emptyList(),
+                        secondaryMuscles = emptyList(),
+                        equipment = null,
+                        mechanic = null,
+                        level = null,
+                        force = null,
+                        instructions = emptyList(),
+                    ),
+                    sets = emptyList(),
+                    unit = WeightUnit.KG,
+                    expanded = false,
+                    onToggle = {},
+                    editable = false,
+                    onAddSet = {},
+                    onDeleteAction = {},
+                    onHistory = {},
+                    actionId = 101L,
+                    setRows = {},
+                )
+            }
+        }
+
+        compose.onNodeWithTag("action-move-up-101").assertDoesNotExist()
+        compose.onNodeWithTag("action-move-down-101").assertDoesNotExist()
+    }
+
+    @Test
     fun only_applied_result_advances_refresh_and_failures_use_generic_feedback() {
         var refreshes = 0
         val feedback = mutableListOf<String>()

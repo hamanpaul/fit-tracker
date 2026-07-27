@@ -236,6 +236,25 @@ interface WorkoutDao {
         return appliedUnit()
     }
 
+    @Transaction
+    fun reorderActionsGuarded(
+        workoutId: Long,
+        orderedActionIds: List<Long>,
+    ): TrainingMutationResult<Unit> {
+        val workout = workoutById(workoutId) ?: return TrainingMutationResult.NotFound
+        if (workout.finishedAt != null) return TrainingMutationResult.FinishedWorkout
+        orderedActionIds.forEachIndexed { index, actionId ->
+            if (actionOwnedBy(workoutId, actionId) == null) return TrainingMutationResult.NotFound
+            updateActionIndexRow(actionId, index)
+        }
+        return appliedUnit()
+    }
+
+    fun reorderActions(
+        workoutId: Long,
+        orderedActionIds: List<Long>,
+    ): TrainingMutationResult<Unit> = reorderActionsGuarded(workoutId, orderedActionIds)
+
     private fun appliedUnit(): TrainingMutationResult<Unit> =
         TrainingMutationResult.Applied(Unit)
 }
