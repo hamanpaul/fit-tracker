@@ -39,4 +39,22 @@ class TrainingRepositoryActionTest {
         assertEquals(2, actions[0].sets[1].setIndex) // setIndex computed fresh per action
         assertEquals(0, actions[1].sets.size)
     }
+
+    @Test fun reorder_actions_updates_sortOrder() {
+        val wid = repo.createWorkout(startedAt = 1000, scheduledDate = "2026-06-13", subject = "腿日")
+        val a1 = repo.addAction(wid, "squat").requireApplied()
+        val a2 = repo.addAction(wid, "lunge").requireApplied()
+        val a3 = repo.addAction(wid, "deadlift").requireApplied()
+
+        val initialActions = repo.actionsForWorkout(wid)
+        assertEquals(listOf(a1, a2, a3), initialActions.map { it.id })
+
+        repo.reorderActions(wid, listOf(a3, a1, a2)).requireApplied()
+
+        val reorderedActions = repo.actionsForWorkout(wid)
+        assertEquals(listOf(a3, a1, a2), reorderedActions.map { it.id })
+        assertEquals(0, reorderedActions[0].actionIndex)
+        assertEquals(1, reorderedActions[1].actionIndex)
+        assertEquals(2, reorderedActions[2].actionIndex)
+    }
 }

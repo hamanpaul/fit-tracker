@@ -42,6 +42,8 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
+import androidx.compose.foundation.lazy.itemsIndexed
+
 private val Orange = Color(0xFFFF9800)
 private fun fmt(d: Double): String = if (d == d.toLong().toDouble()) d.toLong().toString() else d.toString()
 
@@ -82,6 +84,23 @@ fun SessionDetailScreen(
         actions = newActions
     }
 
+    fun moveAction(fromIndex: Int, toIndex: Int) {
+        if (fromIndex < 0 || fromIndex >= actions.size || toIndex < 0 || toIndex >= actions.size || fromIndex == toIndex) return
+        val list = actions.toMutableList()
+        val moved = list.removeAt(fromIndex)
+        list.add(toIndex, moved)
+        actions = list
+        val orderedActionIds = list.map { it.id }
+        scope.launch {
+            val result = withContext(Dispatchers.IO) {
+                repo.reorderActions(workoutId, orderedActionIds)
+            }
+            if (onMutationResult(result)) {
+                reload()
+            }
+        }
+    }
+
     LaunchedEffect(workoutId, refreshRevision) {
         reload()
     }
@@ -112,7 +131,7 @@ fun SessionDetailScreen(
             StatCol("訓練量KG", fmt(Tonnage.session(allSets)))
         }
         LazyColumn(Modifier.weight(1f)) {
-            items(actions, key = { it.id }) { action ->
+            itemsIndexed(actions, key = { _, action -> action.id }) { index, action ->
                 val exercise = exMeta[action.exerciseId] ?: Exercise(
                     id = action.exerciseId,
                     name = action.exerciseId,
@@ -172,6 +191,25 @@ fun SessionDetailScreen(
                     },
                     onDeleteAction = { onDeleteAction(action.id) },
                     onHistory = { onHistory(exercise) },
+                    actionId = action.id,
+                    onMoveUp = if (editable && actions.size > 1) {
+                        {
+                            val target = if (index > 0) index - 1 else actions.size - 1
+                            moveAction(index, target)
+                        }
+                    } else null,
+                    onMoveDown = if (editable && actions.size > 1) {
+                        {
+                            val target = if (index < actions.size - 1) index + 1 else 0
+                            moveAction(index, target)
+                        }
+                    } else null,
+                    onLongPress = if (editable && actions.size > 1) {
+                        {
+                            val target = if (index < actions.size - 1) index + 1 else 0
+                            moveAction(index, target)
+                        }
+                    } else null,
                 ) {
                     action.sets.forEach { set ->
                         TrainingSetRow(
