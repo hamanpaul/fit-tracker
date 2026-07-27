@@ -6,6 +6,7 @@
 ## [Unreleased]
 
 ### Added
+- 擴充訓練課表顏色（issue #45）：`WorkoutColor` 擴充至 10 種高對比辨識度顏色（RED, ORANGE, AMBER, YELLOW, GREEN, TEAL, BLUE, INDIGO, PURPLE, PINK），並更新 `WorkoutColorUi` 的 Compose Color 映射與單元測試。
 - 月曆訓練排程手勢編輯（issue #41）：支援在月曆層長按並拖動訓練課表至其他日期以直接修改其排程日期（scheduledDate），拖動時支援 graphicsLayer 平移與半透明化平滑視覺反饋。
 - CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
 
