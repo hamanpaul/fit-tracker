@@ -11,15 +11,15 @@ permissions:
 
 jobs:
   policy:
-    # workflow 與 engine 皆釘 v1.0.14 release commit，避免 caller/runtime identity 漂移。
-    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@451c2680fb3a1f977fcbc8007baaa7dbe415cf03 # v1.0.14
+    # workflow 與 engine 皆釘 v1.0.15 release commit，避免 caller/runtime identity 漂移。
+    uses: hamanpaul/paulsha-conventions/.github/workflows/reusable-policy-check.yml@a764806046c410eb4f254ac0b6a8aec8b7559dab # v1.0.15
     with:
       policy_profile: stage-driven
       # 必須等於 .project-policy.yml 的 policy_version（reusable workflow 與 R-20 皆會驗）。
-      policy_version: "1.0.14"
-      policy_engine_ref: 451c2680fb3a1f977fcbc8007baaa7dbe415cf03
+      policy_version: "1.0.15"
+      policy_engine_ref: a764806046c410eb4f254ac0b6a8aec8b7559dab
 
-  # 保留 repo-owned CHANGELOG guard；v1.0.14 R-09 另要求 code PR 新增 changelog.d fragment。
+  # 保留 repo-owned CHANGELOG guard；v1.0.15 R-09 另要求 code PR 新增 changelog.d fragment。
   # label（.project-policy.yml 的 code_paths globs 實務上涵蓋所有檔案，故簡化為對每個 PR 強制）。
   changelog-guard:
     if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-changelog') }}
