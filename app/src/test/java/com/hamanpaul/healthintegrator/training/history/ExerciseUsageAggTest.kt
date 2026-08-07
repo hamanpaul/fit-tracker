@@ -3,6 +3,7 @@ package com.hamanpaul.healthintegrator.training.history
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Test
 import java.time.LocalDate
 import java.time.ZoneId
@@ -12,8 +13,8 @@ class ExerciseUsageAggTest {
     private val jul1 = LocalDate.of(2026, 7, 1).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli()
     private val jul2 = LocalDate.of(2026, 7, 2).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli()
 
-    private fun set(ex: String, w: Double, reps: Int, at: Long) =
-        WorkoutSet(ex, 1, w, reps, restSeconds = 90, completedAt = at)
+    private fun set(ex: String, w: Double, reps: Int, at: Long, setIndex: Int = 1) =
+        WorkoutSet(ex, setIndex, w, reps, restSeconds = 90, completedAt = at)
 
     @Test fun empty_in_empty_out() {
         assertEquals(
@@ -58,17 +59,31 @@ class ExerciseUsageAggTest {
     }
 
     @Test fun mergedCounts_sums_seed_and_local_adds_without_overwrite() {
-        // 使用者先點了 2 下（seed 尚未回來）
         val local = mapOf("squat" to 2)
-        // 遲到的 seed 回來（DB 裡本來就有 1 張 squat 卡、1 張 bench 卡）
         val seed = mapOf("squat" to 1, "bench" to 1)
         val merged = ExerciseUsageAgg.mergedCounts(seed, local)
-        assertEquals(3, merged["squat"])   // 2 本地 + 1 seed，本地點擊不被覆寫
+        assertEquals(3, merged["squat"])
         assertEquals(1, merged["bench"])
         assertEquals(null, merged["deadlift"])
     }
 
     @Test fun mergedCounts_empty_inputs() {
         assertEquals(emptyMap<String, Int>(), ExerciseUsageAgg.mergedCounts(emptyMap(), emptyMap()))
+    }
+
+    @Test fun lastSet_picks_latest_completedAt_and_setIndex() {
+        val sets = listOf(
+            set("squat", 120.0, 1, jul1, setIndex = 1),
+            set("squat", 100.0, 8, jul2, setIndex = 1),
+            set("squat", 80.0, 10, jul2, setIndex = 2),
+        )
+        val last = ExerciseUsageAgg.lastSet(sets)
+        assertEquals(80.0, last?.weightKg ?: 0.0, 0.0)
+        assertEquals(10, last?.reps)
+        assertEquals(2, last?.setIndex)
+    }
+
+    @Test fun lastSet_empty_returns_null() {
+        assertNull(ExerciseUsageAgg.lastSet(emptyList()))
     }
 }

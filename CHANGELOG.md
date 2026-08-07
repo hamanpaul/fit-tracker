@@ -25,6 +25,7 @@
   - AndroidManifest.xml 加入 queries 區塊，賦予 Health Connect 套件（com.google.android.apps.healthdata）可見性，並宣告 ViewPermissionUsageActivity 的 activity-alias 註冊，解決 Android 14+ 實機點擊授權沒反應的問題（issue #39）。
 
 ### Changed
+- 調整動作組數歷史回顧與建議預設值（issue #56）：歷史組數回顧與建議預設值（NewSetDefaults、ExerciseHistoryAgg、ExerciseUsageAgg）統一依據「上次同動作最後一組」（completedAt / setIndex 最大者）的重量與組數，取代歷史最大值 (max/PR)；並擴充相關單元測試。
 - Google Health (Health Connect) 整合 replan 與 UI/設定文案同步（issue #42）：於 `docs/google_health_plan.md` 建立並補齊完整的 Google Health 整合架構與 API/SDK 遷移規劃文件；檢視並更新 `HealthPermissions`、`AppUi`、`SettingsScreen` 等 UI 介面與設定文案為「Google Health (Health Connect)」；新增 `HealthPermissionsTest` 單元測試驗證文案與權限輔助訊息符合規範。
 - Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.14，並啟用 `changelog.d` fragment gate。
 - 重訓 CRUD 與設定重置完整化（issues #26/#30）：新增 Workout metadata更新與整筆刪除、Action/Set交易式刪除與 owner/lifecycle檢查、刪後 index壓縮、明確 mutation results，並保持 coroutine cancellation 向上傳播；Compose UI加入 confirmed delete、finished child唯讀、success-only `refreshRevision`、Calendar/Day/Detail即時 reload、地點改名與訓練偏好 reset。SMB reset以 checked encrypted-password clear、metadata clear、tagged/awaited WorkManager cancellation及 worker re-arm鎖完成本機停用，並固定揭露已開始或既有遠端 export不會被召回。無 Room schema、`VERSION`、ExercisePicker、Health Connect或 export payload變更；OpenSpec change `complete-training-crud` 已封存。

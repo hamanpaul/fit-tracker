@@ -21,7 +21,7 @@ object NewSetDefaults {
     fun forNextSet(existing: List<WorkoutSet>): SetDraft = forNextSet(existing, emptyList())
 
     fun forNextSet(existing: List<WorkoutSet>, fallback: List<WorkoutSet>): SetDraft {
-        val last = existing.maxByOrNull { it.setIndex }
+        val last = existing.maxWithOrNull(compareBy({ it.completedAt }, { it.setIndex }))
             ?: fallback.maxWithOrNull(compareBy({ it.completedAt }, { it.setIndex }))
         return if (last == null) {
             SetDraft(reps = 10, weightKg = 0.0, restSeconds = 30, fatigue = Fatigue.WARM_UP)
