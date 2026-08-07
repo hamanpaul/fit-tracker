@@ -6,6 +6,8 @@
 ## [Unreleased]
 
 ### Added
+- 首頁問題回報按鈕（issue #54）：於 StatusScreen 新增「問題回報」按鈕，點擊時匯集系統版本號、SMB 設定狀態、上次同步時間及 Health Connect 權限狀態，並開啟 GitHub Issue 開立頁面。
+- 月曆今日日期高亮顯示（issue #55）：於 `CalendarHome` 渲染月曆時判斷當前日期，並以淡黃色背景 (`#FFF9C4`) 高亮當日格子，方便使用者快速定位當天日期。
 - TestPilot 模擬器 PR 驗證工具（issue #57）：新增 `scripts/testpilot.sh` 工具腳本與 Gradle `testpilot` task，支援自動檢索已合併 PR/Commit、模擬器 (AVD) 啟動與偵測、執行 Android connected 測試或實機驗證，並附帶 `scripts/test_testpilot.sh` 測試與 `docs/testpilot.md` 文件。
 - 測試 APK 交付規範：明確禁止將測試 APK 發布至 GitHub Releases；測試 APK 必須上傳至 `test-apks` 分支（命名為 `health-integrator-debug-YYYY-MM-DD.apk`）。
 - 長按與按鈕調整動作順序（issue #44）：於 `WorkoutDao` 及 `TrainingRepository` 新增 `reorderActions(workoutId, orderedActionIds)` 批次更新 `actionIndex` 排序，並編寫單元測試驗證排序正確性；於 `SessionDetailScreen` 與 `ExerciseCard` 加入順序調整機制（Header 提供上移 `action-move-up-${action.id}` / 下移 `action-move-down-${action.id}` 按鈕及長按手勢），連動觸發 `reorderActions` 寫回資料庫。
@@ -24,6 +26,7 @@
   - AndroidManifest.xml 加入 queries 區塊，賦予 Health Connect 套件（com.google.android.apps.healthdata）可見性，並宣告 ViewPermissionUsageActivity 的 activity-alias 註冊，解決 Android 14+ 實機點擊授權沒反應的問題（issue #39）。
 
 ### Changed
+- 調整動作組數歷史回顧與建議預設值（issue #56）：歷史組數回顧與建議預設值（NewSetDefaults、ExerciseHistoryAgg、ExerciseUsageAgg）統一依據「上次同動作最後一組」（completedAt / setIndex 最大者）的重量與組數，取代歷史最大值 (max/PR)；並擴充相關單元測試。
 - Google Health (Health Connect) 整合 replan 與 UI/設定文案同步（issue #42）：於 `docs/google_health_plan.md` 建立並補齊完整的 Google Health 整合架構與 API/SDK 遷移規劃文件；檢視並更新 `HealthPermissions`、`AppUi`、`SettingsScreen` 等 UI 介面與設定文案為「Google Health (Health Connect)」；新增 `HealthPermissionsTest` 單元測試驗證文案與權限輔助訊息符合規範。
 - Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.14，並啟用 `changelog.d` fragment gate。
 - 重訓 CRUD 與設定重置完整化（issues #26/#30）：新增 Workout metadata更新與整筆刪除、Action/Set交易式刪除與 owner/lifecycle檢查、刪後 index壓縮、明確 mutation results，並保持 coroutine cancellation 向上傳播；Compose UI加入 confirmed delete、finished child唯讀、success-only `refreshRevision`、Calendar/Day/Detail即時 reload、地點改名與訓練偏好 reset。SMB reset以 checked encrypted-password clear、metadata clear、tagged/awaited WorkManager cancellation及 worker re-arm鎖完成本機停用，並固定揭露已開始或既有遠端 export不會被召回。無 Room schema、`VERSION`、ExercisePicker、Health Connect或 export payload變更；OpenSpec change `complete-training-crud` 已封存。

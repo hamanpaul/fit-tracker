@@ -115,12 +115,18 @@ fun CalendarHome(
         CalendarMonth.weeks(month).forEach { week ->
             Row(Modifier.fillMaxWidth()) {
                 week.forEach { date ->
+                    val isToday = date == LocalDate.now()
                     Box(
                         modifier = Modifier
                             .weight(1f)
                             .aspectRatio(0.85f)
                             .clickable(enabled = date != null) { date?.let(onDay) }
                             .padding(2.dp)
+                            .let {
+                                if (isToday) {
+                                    it.background(Color(0xFFFFF9C4), RoundedCornerShape(4.dp))
+                                } else it
+                            }
                             .let {
                                 if (date != null) {
                                     it.onGloballyPositioned { coords ->
