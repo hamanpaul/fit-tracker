@@ -69,4 +69,17 @@ class NewSetDefaultsTest {
         assertEquals(8, d.reps)
         assertEquals(3.0, d.weightKg, 0.0)
     }
+
+    @Test fun last_set_is_used_instead_of_max_pr_weight() {
+        // 歷史曾有 PR 120kg x 1 reps，但最後一組為 80kg x 10 reps（completedAt 較大）
+        val fallback = listOf(
+            WorkoutSet("squat", 1, 120.0, 1, restSeconds = 180, fatigue = Fatigue.MAXIMAL, completedAt = 1000),
+            WorkoutSet("squat", 2, 80.0, 10, restSeconds = 90, fatigue = Fatigue.MODERATE, completedAt = 2000),
+        )
+        val d = NewSetDefaults.forNextSet(emptyList(), fallback)
+        assertEquals(10, d.reps)
+        assertEquals(80.0, d.weightKg, 0.0)
+        assertEquals(90, d.restSeconds)
+        assertEquals(Fatigue.MODERATE, d.fatigue)
+    }
 }
