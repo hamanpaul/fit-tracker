@@ -6,6 +6,7 @@
 ## [Unreleased]
 
 ### Added
+- 首頁問題回報按鈕（issue #54）：於 StatusScreen 新增「問題回報」按鈕，點擊時匯集系統版本號、SMB 設定狀態、上次同步時間及 Health Connect 權限狀態，並開啟 GitHub Issue 開立頁面。
 - 月曆今日日期高亮顯示（issue #55）：於 `CalendarHome` 渲染月曆時判斷當前日期，並以淡黃色背景 (`#FFF9C4`) 高亮當日格子，方便使用者快速定位當天日期。
 - 測試 APK 交付規範：明確禁止將測試 APK 發布至 GitHub Releases；測試 APK 必須上傳至 `test-apks` 分支（命名為 `health-integrator-debug-YYYY-MM-DD.apk`）。
 - 長按與按鈕調整動作順序（issue #44）：於 `WorkoutDao` 及 `TrainingRepository` 新增 `reorderActions(workoutId, orderedActionIds)` 批次更新 `actionIndex` 排序，並編寫單元測試驗證排序正確性；於 `SessionDetailScreen` 與 `ExerciseCard` 加入順序調整機制（Header 提供上移 `action-move-up-${action.id}` / 下移 `action-move-down-${action.id}` 按鈕及長按手勢），連動觸發 `reorderActions` 寫回資料庫。
