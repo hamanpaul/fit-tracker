@@ -1,5 +1,7 @@
 package com.hamanpaul.healthintegrator.ui
 
+import android.content.Intent
+import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -96,6 +98,7 @@ private fun StatusScreen(
     granted: Boolean,
     onRequestPermissions: () -> Unit,
     onOpenSettings: () -> Unit,
+    onReportBug: (() -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -143,6 +146,35 @@ private fun StatusScreen(
         }
         Button(onClick = onOpenSettings, modifier = Modifier.fillMaxWidth()) {
             Text("SMB 設定")
+        }
+        Button(
+            onClick = {
+                if (onReportBug != null) {
+                    onReportBug()
+                } else {
+                    scope.launch {
+                        val smbSettings = SettingsStore(context).load()
+                        val info = BugReportInfo(
+                            version = APP_VERSION,
+                            smbStatus = formatSmbStatus(smbSettings),
+                            lastSync = lastSync,
+                            permissionStatus = formatPermissionStatus(granted),
+                        )
+                        val url = buildGitHubIssueUrl(info = info)
+                        try {
+                            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+                                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            }
+                            context.startActivity(intent)
+                        } catch (_: Exception) {
+                            Toast.makeText(context, "無法開啟 GitHub Issue 頁面", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            },
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Text("問題回報")
         }
     }
 }
