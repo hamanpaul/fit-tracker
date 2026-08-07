@@ -1,5 +1,6 @@
 package com.hamanpaul.healthintegrator.ui
 
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.compose.foundation.layout.Arrangement
@@ -34,6 +35,8 @@ import com.hamanpaul.healthintegrator.settings.SmbSettings
 import com.hamanpaul.healthintegrator.settings.isComplete
 import com.hamanpaul.healthintegrator.sync.DailySyncScheduler
 import com.hamanpaul.healthintegrator.sync.DataStoreLastSyncStore
+import com.hamanpaul.healthintegrator.sync.evaluateSyncTrigger
+import com.hamanpaul.healthintegrator.sync.getToastMessage
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 import java.time.ZoneId
@@ -95,6 +98,7 @@ private fun StatusScreen(
     onOpenSettings: () -> Unit,
 ) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
     var latest by remember { mutableStateOf("—") }
     var lastSync by remember { mutableStateOf("—") }
 
@@ -123,7 +127,18 @@ private fun StatusScreen(
                 Text(HealthPermissions.getGrantButtonText())
             }
         }
-        Button(onClick = { DailySyncScheduler(context).syncNow() }, modifier = Modifier.fillMaxWidth()) {
+        Button(
+            onClick = {
+                scope.launch {
+                    val res = evaluateSyncTrigger(
+                        loadSettings = { SettingsStore(context).load() },
+                        onSyncNow = { DailySyncScheduler(context).syncNow() },
+                    )
+                    Toast.makeText(context, res.getToastMessage(), Toast.LENGTH_SHORT).show()
+                }
+            },
+            modifier = Modifier.fillMaxWidth(),
+        ) {
             Text("重新同步")
         }
         Button(onClick = onOpenSettings, modifier = Modifier.fillMaxWidth()) {
