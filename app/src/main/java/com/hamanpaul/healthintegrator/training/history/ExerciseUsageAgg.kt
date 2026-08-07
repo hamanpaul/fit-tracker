@@ -16,17 +16,21 @@ data class UsedExercise(
 )
 
 object ExerciseUsageAgg {
+    /** 取得同動作最後一組（completedAt / setIndex 最大者）。 */
+    fun lastSet(sets: List<WorkoutSet>): WorkoutSet? =
+        sets.maxWithOrNull(compareBy({ it.completedAt }, { it.setIndex }))
+
     /**
      * 已完課 sets → 每動作一列（最近使用日 + 該日 SetSummary.line 摘要），新到舊。
-     * 排序：max completedAt DESC，tie-break exerciseId ASC（決定性）。
+     * 排序：lastSet completedAt DESC，tie-break exerciseId ASC（決定性）。
      */
     fun recentFirst(sets: List<WorkoutSet>, unit: WeightUnit, zone: ZoneId): List<UsedExercise> =
         sets.groupBy { it.exerciseId }
-            .map { (exerciseId, exSets) ->
-                val lastAt = exSets.maxOf { it.completedAt }
-                val lastDate = toDate(lastAt, zone)
+            .mapNotNull { (exerciseId, exSets) ->
+                val last = lastSet(exSets) ?: return@mapNotNull null
+                val lastDate = toDate(last.completedAt, zone)
                 val lastDaySets = exSets.filter { toDate(it.completedAt, zone) == lastDate }
-                Entry(UsedExercise(exerciseId, lastDate, SetSummary.line(lastDaySets, unit)), lastAt)
+                Entry(UsedExercise(exerciseId, lastDate, SetSummary.line(lastDaySets, unit)), last.completedAt)
             }
             .sortedWith(compareByDescending<Entry> { it.lastAt }.thenBy { it.used.exerciseId })
             .map { it.used }
