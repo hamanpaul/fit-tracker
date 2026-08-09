@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-zottman-preacher-curl",
+  "source_exercise_id": "Zottman_Preacher_Curl",
+  "slug": "zottman-preacher-curl",
+  "display_name_zh": "啞鈴-佐特曼牧師椅彎舉",
+  "exercise_en": "Zottman preacher curl",
+  "variant_en": "preacher-bench Zottman curl during the pronated eccentric",
+  "phase_en": "early controlled lowering after the supinated top curl, with both palms turned down, both dumbbells descending over the preacher pad, and both upper arms supported",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the sloped preacher pad, seated athlete, both upper arms contacting the pad, separate dumbbells, and the palms-down lowering path",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits or stands behind the preacher bench with both upper arms resting along the sloped pad",
+    "both elbows stay anchored near the low edge while the forearms lower the dumbbells from the contracted position",
+    "both wrists are rotated palms down after the supinated curl and both dumbbells remain separate"
+  ],
+  "equipment_cues_en": [
+    "one sloped preacher pad supports both upper arms and has a visible bench base beneath it",
+    "one distinct dumbbell is held in each hand beyond the low edge of the pad",
+    "both hands stay connected to the dumbbells while the pad supports the arms without a barbell or cable"
+  ],
+  "load_path_en": "Each dumbbell loads a hand and forearm, the anchored upper arm controls the elbow over the preacher pad, and the bench supports both arms while the feet support the body.",
+  "must_show_en": [
+    "a sloped preacher pad with both upper arms visibly supported",
+    "two separate dumbbells lowering beyond the pad with palms rotated down",
+    "both elbows anchored near the pad edge and a controlled two-arm curl posture"
+  ],
+  "must_not_show_en": [
+    "a standing curl without a preacher pad, a barbell, a cable, or one-arm-only support",
+    "dumbbells held overhead, elbows floating off the pad, or palms remaining supinated through the lowering phase",
+    "a bench press, lateral raise, missing dumbbell, or merged hands"
+  ],
+  "confusion_set_en": [
+    "a standard preacher curl",
+    "a standing Zottman curl",
+    "a reverse preacher curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The preacher pad must dominate the identity: both upper arms contact its slope, both elbows stay anchored, and the separate dumbbells descend palms-down after the supinated curl rotation."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wrist-rotations-with-straight-bar",
+  "source_exercise_id": "Wrist_Rotations_with_Straight_Bar",
+  "slug": "wrist-rotations-with-straight-bar",
+  "display_name_zh": "槓鈴-手腕旋轉(直槓)",
+  "exercise_en": "wrist rotations with straight bar",
+  "variant_en": "standing alternating wrist rotations with an unloaded straight bar",
+  "phase_en": "the standing front hold with both palms down on a straight bar while the wrists alternate between extension and flexion and the elbows stay still",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright body, both hands on one plain straight bar held in front of the waist, and subtly opposing wrist angles",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted and the upper arms resting close to the torso",
+    "both hands hold the straight bar at about shoulder width with palms facing down",
+    "the forearms and bar stay in place while the wrists rotate alternately rather than the elbows curling"
+  ],
+  "equipment_cues_en": [
+    "one unloaded straight bar spans both hands with both ends visible and no plate stacks",
+    "both hands visibly contact the same bar in front of the waist or lower abdomen",
+    "the bar remains horizontal and independent of any rack, cable, bench, or floor support"
+  ],
+  "load_path_en": "Both feet support the standing body while each hand applies alternating wrist torque to the unloaded straight bar; the elbows and shoulders remain quiet.",
+  "must_show_en": [
+    "a plain straight bar with both hands in a palms-down shoulder-width grip",
+    "both elbows held close while the wrists show opposite rotation positions",
+    "an upright stationary body with both feet planted and the bar held at waist height"
+  ],
+  "must_not_show_en": [
+    "plate stacks, a barbell curl, upright row, front raise, or bar held at the shoulders",
+    "bent elbows moving the bar, a cable, wrist roller spool, or one-handed hold",
+    "floating feet, a bench, arrows, text, or decorative rotation symbols"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "a wrist roller",
+    "an upright barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a plain unloaded straight bar at waist height and show isolated alternating wrist rotation; keep both elbows close and do not add plates or turn the pose into a curl."
+}

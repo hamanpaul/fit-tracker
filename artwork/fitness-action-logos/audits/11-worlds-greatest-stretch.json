@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-worlds-greatest-stretch.png",
+  "image_sha256": "447ed9e032073eee79a709e972a3aff897f5de9541b4694d632017804f813c6b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At original and 128px, the figure holds a deep low lunge with a flat front foot, rear toes extended, both hands down, and an elbow beside the front knee."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms and hands, a bent front leg, an extended rear leg, and both feet are separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee bends over the planted foot, the rear hip extends behind, and the same-side elbow folds beside the inner knee without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both hands and the rear toes visibly contact the same floor plane around the front foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The floor-level three-quarter view aligns the lunge body, front foot, rear toes, both hands, and elbow contact."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands, the flat front foot, and rear toes support the low lunge while the hip and hamstring stretch through the braced torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two hands, inner elbow, front knee, rear leg, and both feet readable at original and thumbnail sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded black pictogram geometry, featureless head, sparse white cuts, and plain white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view preserves the long low-lunge line, floor hands, rear toes, front foot, and bent front knee."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size has text, color, gradient, shadow, watermark, malformed equipment, or duplicated limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The elbow-inside-front-foot and both-hands-braced phase distinguishes this from a runner's lunge, hip-flexor stretch, or mountain climber."
+    }
+  }
+}

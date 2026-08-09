@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wrist-rotations-with-straight-bar.png",
+  "image_sha256": "632fdc22d65caabf9079fe27f06ad01f13ea3bd9c16ac4f69e5b08a516611482",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both sizes, the upright athlete holds one plain straight bar at waist height with both hands and isolated wrist rotation cues."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two visible hands, two legs, and both planted feet remain complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows stay near the torso and the forearms remain nearly still while the white wrist cuts imply alternating flexion and extension."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One unloaded straight bar runs continuously through both hand contacts with both ends visible and no plates, cable, or support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front three-quarter body, waist-level bar, hands, feet, and bar ends align in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the body while each hand applies wrist torque to the same bar and the elbows remain quiet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the two hands, bar shaft, low elbows, legs, and feet at original and 128px scales."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded monochrome silhouette, featureless head, restrained white separation, and clean background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail retains the waist-height unloaded bar, two hand contacts, upright stance, and stationary elbows."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size contains text, color, gradient, shadow, watermark, plate artifacts, or duplicate anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low unloaded bar and fixed elbows distinguish this from a standing barbell curl, wrist roller, and upright row."
+    }
+  }
+}

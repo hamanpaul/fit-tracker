@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-zercher-squats",
+  "source_exercise_id": "Zercher_Squats",
+  "slug": "zercher-squats",
+  "display_name_zh": "槓鈴-澤奇深蹲",
+  "exercise_en": "Zercher squats",
+  "variant_en": "barbell Zercher squat with the bar cradled in the elbows",
+  "phase_en": "bottom squat below parallel with the bar held across the inner elbows and forearms, hands clasped in front, and the torso upright",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the front-loaded bar in both elbow crooks, clasped hands, medium planted stance, deep knees, and both plate ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete squats below parallel with both feet planted about shoulder width and the chest held upright",
+    "both forearms run beneath the bar with the shaft cradled in the inner elbow creases and both hands clasped at the center",
+    "both knees and hips flex together while the bar stays in front of the abdomen rather than on the shoulders"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell rests across both inner elbows and forearms with matching plate ends visible",
+    "both hands contact or clasp the bar near the center while the shaft remains horizontal across the front body",
+    "the bar is carried free of a rack and does not pass through the abdomen, neck, or knee joints"
+  ],
+  "load_path_en": "The plates load the bar into both forearm and elbow crooks, the clasped hands stabilize it, and the braced torso transfers the front load through both bent legs to the floor.",
+  "must_show_en": [
+    "a front-loaded bar cradled in both elbow creases with both hands clasped",
+    "a deep symmetrical squat with both feet planted and the torso upright",
+    "both matching plate ends on the bar and the shaft clearly below the chest"
+  ],
+  "must_not_show_en": [
+    "a back squat, front-rack squat, overhead squat, or bar held only in the hands",
+    "the bar resting on the shoulders, passing through the abdomen, or supported by a rack",
+    "a split stance, missing elbow contact, one missing foot, or a deadlift hinge"
+  ],
+  "confusion_set_en": [
+    "a front squat",
+    "a barbell back squat",
+    "a bear-hug squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the Zercher signature clearly: a straight loaded bar sits in both elbow crooks across the front of the forearms, with clasped hands and no shoulder rack position."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wrist-circles.png",
+  "image_sha256": "8766d29822b97c37620a6371f9b140fdfc6776854f468dcd968fe2c417919e0d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both sizes, the centered figure holds a clean shoulder-height T with two isolated rotated hand shapes and a stationary stance."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, torso, two straight arms, two hands, two legs, and both planted feet are complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows hold a level straight-arm line while the small hand rotations remain at the wrists rather than the shoulders."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment, support, cable, weight, motion symbol, or object is present; the feet alone contact the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front projection keeps the symmetrical T arms, upright torso, separate hands, and planted feet on one consistent axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the stationary body while the shoulder-to-arm chains stay level and only the wrists imply the small circle motion."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White hand and wrist cuts keep both endpoints readable without adding external marks, in the original and 128px image."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected redraw uses bold rounded black silhouette forms, featureless head, minimal white cuts, and a blank white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail preserves the front T, two separated hand endpoints, upright torso, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes are free of text, arcs, arrows, rings, color, gradient, shadow, watermark, and malformed marks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The empty-handed stationary T with wrist-only hand shapes distinguishes this from a lateral raise, large arm circle, or jumping jack."
+    }
+  }
+}

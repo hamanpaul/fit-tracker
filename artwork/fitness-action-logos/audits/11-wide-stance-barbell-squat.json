@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-stance-barbell-squat.png",
+  "image_sha256": "fd4c4984772b35974faa73470a9f9637064235b10328479b2fff4bd5485a4db8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the loaded upper-back bar accompanies a deep squat with an unusually wide planted stance and turned-out knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms and hands, two bent legs, and two separate planted feet are visible without fusion."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex deeply below parallel while the knees track outward toward the turned-out feet and the torso stays braced."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A straight bar rests across the upper back, both hands contact it outside the shoulders, and both matching plate ends align on the shaft."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, wide stance, horizontal bar, plate ends, and hand contacts share one coherent front three-quarter view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bar load reaches the upper back through both hands and transfers through the hips, knees, ankles, and both feet to the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both forearms, bar, knees, lower legs, feet, and plate edges readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the rounded black pictogram treatment, featureless head, white cuts, and empty white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail preserves the wide feet, deep squat, upper-back bar, both hands, and two loaded ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither scale shows text, color, gradient, shadow, watermark, malformed bar geometry, or duplicate anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The deep knee bend and wide turned-out stance distinguish this from wide-stance stiff-leg deadlift, sumo deadlift, and a narrow squat."
+    }
+  }
+}

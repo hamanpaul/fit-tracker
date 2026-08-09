@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wrist-roller",
+  "source_exercise_id": "Wrist_Roller",
+  "slug": "wrist-roller",
+  "display_name_zh": "手腕滾輪",
+  "exercise_en": "wrist roller",
+  "variant_en": "standing wrist roller with a hanging weight",
+  "phase_en": "arms extended forward at shoulder height while the central roller spool winds a taut rope upward toward the bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright body, both hands on one horizontal roller, the central spool, the vertical rope, and the small hanging weight",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted shoulder width apart and the torso held still",
+    "both arms extend straight forward at shoulder height with both hands gripping the roller bar",
+    "the wrists are the active joints, with one hand slightly rotated to show the alternating winding action"
+  ],
+  "equipment_cues_en": [
+    "one horizontal wrist-roller bar spans both hands with a distinct central spool",
+    "one taut rope descends from the center spool to a single compact weight below the hands",
+    "the rope, spool, bar, and hanging weight remain connected in open space with no cable machine or bench"
+  ],
+  "load_path_en": "Both hands apply wrist torque to the roller bar and central spool, the taut rope transmits that torque to the hanging weight, and both feet support the stationary body on the floor.",
+  "must_show_en": [
+    "a horizontal roller bar with both hand contacts and a central spool",
+    "one continuous vertical rope from the spool to a hanging weight",
+    "an upright free-standing figure with both arms extended and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a barbell curl, dumbbell front raise, wrist circles without a roller, or a cable-stack machine",
+    "a disconnected rope, a weight floating beside the body, or elbows bent into a curl",
+    "one missing hand, a bench support, text, arrows, or decorative motion marks"
+  ],
+  "confusion_set_en": [
+    "a barbell front raise",
+    "wrist circles",
+    "a cable front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the central spool and single taut rope-to-weight path unmistakable; the hands must hold the same roller bar at shoulder height while only the wrists wind the weight."
+}

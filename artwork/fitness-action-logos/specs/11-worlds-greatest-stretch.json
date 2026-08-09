@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-worlds-greatest-stretch",
+  "source_exercise_id": "Worlds_Greatest_Stretch",
+  "slug": "worlds-greatest-stretch",
+  "display_name_zh": "世界最佳伸展",
+  "exercise_en": "world's greatest stretch",
+  "variant_en": "low-lunge world's greatest stretch with both hands braced",
+  "phase_en": "the low-lunge middle phase with the front foot flat, the rear toes planted, the same-side elbow beside the front foot, and both hands supporting the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view that shows the long front leg position, rear toe support, both hands beside the front foot, and the same-side elbow close to the inside knee",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete holds a deep forward lunge with the front foot flat and the rear leg extended back on the toes",
+    "the torso folds forward and the same-side elbow reaches down beside the inside of the front foot",
+    "both hands contact the floor for support while the front knee stays bent over the planted foot"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present and the floor provides both hand and rear-toe support",
+    "both palms are visibly placed beside the front foot rather than floating or gripping a handle",
+    "the front foot, rear toes, hands, and elbow share one uninterrupted floor-level body position"
+  ],
+  "load_path_en": "The floor supports both hands, the front foot, and the rear toes while the lunge distributes the stretch through the hip, hamstring, and torso toward the braced elbow.",
+  "must_show_en": [
+    "a deep lunge with one flat front foot and one rear leg extended on the toes",
+    "both hands on the floor beside the front foot",
+    "the same-side elbow visibly tucked next to the inside of the front knee"
+  ],
+  "must_not_show_en": [
+    "a standing lunge, a seated split, a full plank, or a straight-legged forward fold",
+    "a dumbbell, bench, yoga block, cable, or raised hand replacing the floor brace",
+    "the front heel lifted, the rear leg folded under the torso, or missing hand contact"
+  ],
+  "confusion_set_en": [
+    "a runner's lunge",
+    "a kneeling hip-flexor stretch",
+    "a mountain climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low-lunge floor phase unmistakable: front foot flat, rear toes extended, both palms beside the foot, and the same-side elbow close to the inner knee; do not add weights or a raised twist."
+}
