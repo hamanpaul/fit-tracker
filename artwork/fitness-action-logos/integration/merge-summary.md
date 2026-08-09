@@ -36,3 +36,7 @@ Validation after each integration wave includes prefix/source coverage,
 deterministic prompt rebuild, image/audit SHA identity, original skill package
 integrity, and `git diff --check`. Final validation adds all Android, OpenSpec,
 policy, preflight, APK, and remote checksum gates.
+
+The pilot final state from `b8c1358` was root-reviewed at original resolution,
+re-stamped as `Codex root`, and passed the unmodified gate with image SHA-256
+`6f7a14c1265e4fcb2eb8c970dbbf065bf90ea886d17fc16d6590d68087c723f3`.

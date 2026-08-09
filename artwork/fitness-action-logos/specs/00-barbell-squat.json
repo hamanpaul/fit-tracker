@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "00-barbell-squat",
+  "source_exercise_id": "Barbell_Squat",
+  "slug": "barbell-squat",
+  "display_name_zh": "槓鈴-深蹲",
+  "exercise_en": "barbell squat",
+  "variant_en": "standard back-rack barbell squat",
+  "phase_en": "bottom position with the thighs below parallel and the knee angle slightly less than 90 degrees",
+  "view_family": "front",
+  "view_description_en": "a centered front view that keeps both hands, both legs, both feet, and both barbell ends readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hips and knees are deeply flexed into the bottom squat position",
+    "both feet are planted in a medium shoulder-width stance with the toes slightly turned outward",
+    "the torso stays braced with a straight back and the head held upright"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell rests across the back of the shoulders slightly below the neck",
+    "both arms reach outward and both hands grip the same bar at each side outside the shoulders",
+    "matching weight-plate stacks remain aligned on both ends of the transverse bar axis"
+  ],
+  "load_path_en": "The bar contacts the back of both shoulders slightly below the neck, both hands stabilize it, and the load transfers through the braced torso, flexed hips and knees, and both planted feet into the floor.",
+  "must_show_en": [
+    "the bar resting across the upper back behind the neck with a clear head and neck separation",
+    "both hands visibly gripping the same bar outside the shoulders",
+    "both flexed legs and both planted feet in a stable medium stance with toes slightly outward"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the head or neck",
+    "a front-rack or overhead bar position, or any lat-pulldown cable geometry behind the neck",
+    "a missing leg, missing foot, floating foot, or one-legged squat appearance"
+  ],
+  "confusion_set_en": [
+    "a bodyweight squat",
+    "a front squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the seven supplied exercise references only for style: bold rounded black silhouette, white separation cuts, centered spacing, and generous margins. Do not copy any reference pose or equipment layout. Place the bar behind the neck only as a back-squat bar resting on the upper back; never depict a cable, pulley, seat, or behind-neck lat-pulldown geometry. Keep the bar clear of the head and neck with a visible white separation gap, and keep both plate stacks balanced in the same frontal perspective."
+}

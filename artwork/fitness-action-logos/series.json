@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "series_id": "fitness-action-logos-pilot",
+  "style_reference": "style-references/07-back-squat.png",
+  "style_reference_role": "style-only",
+  "style_reference_manifest": "style-references/manifest.json",
+  "canvas": {
+    "aspect_ratio": 1.0,
+    "aspect_tolerance": 0.015,
+    "min_side": 1024,
+    "min_foreground_ratio": 0.035,
+    "max_foreground_ratio": 0.72,
+    "min_margin_ratio": 0.018,
+    "max_centroid_offset_ratio": 0.18,
+    "max_colorfulness_ratio": 0.01,
+    "min_dark_foreground_ratio": 0.35,
+    "background": "white-or-transparent"
+  },
+  "items": [
+    {
+      "id": "00-barbell-squat",
+      "source_exercise_id": "Barbell_Squat",
+      "spec": "specs/00-barbell-squat.json",
+      "prompt": "prompts/00-barbell-squat.txt",
+      "image": "images/00-barbell-squat.png",
+      "audit": "audits/00-barbell-squat.json"
+    }
+  ]
+}
