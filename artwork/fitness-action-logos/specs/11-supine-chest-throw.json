@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-supine-chest-throw",
+  "source_exercise_id": "Supine_Chest_Throw",
+  "slug": "supine-chest-throw",
+  "display_name_zh": "藥球-胸拋擲(仰臥)",
+  "exercise_en": "supine chest throw",
+  "variant_en": "supine medicine-ball chest throw",
+  "phase_en": "release above the chest with both arms extended and the ball just leaving both hands",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing the supine torso, bent knees, both hands, and the vertical ball path over the chest",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, back, and pelvis lie on the floor while both knees are bent",
+    "both arms drive straight upward from the chest with the elbows extending",
+    "both feet stay planted and the torso remains supine during the throw"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is centered above the mid-chest between both hands",
+    "both palms release the same ball along a short vertical path",
+    "the floor supports the upper back, pelvis, and both planted feet with no bench"
+  ],
+  "load_path_en": "Grounded feet and the supine back stabilize the torso while both hands transfer force through extending arms to the medicine ball along a vertical path above the chest.",
+  "must_show_en": [
+    "both hands contacting or just releasing one ball above the chest",
+    "the supine body with both knees bent and feet grounded",
+    "a clear vertical path directly over the mid-chest"
+  ],
+  "must_not_show_en": [
+    "one hand throwing the ball or a ball behind the head",
+    "a seated or standing torso position",
+    "a barbell, bench, or ball resting on the chest instead of being thrown"
+  ],
+  "confusion_set_en": [
+    "a supine two-arm overhead throw",
+    "a barbell bench press",
+    "a supine medicine-ball pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the ball directly over the chest and just above both hands at release; the bent-knee supine base must remain visible so this is not an overhead-behind-head throw."
+}

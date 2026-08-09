@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-spinal-stretch.png",
+  "image_sha256": "0d2f0f41c888894489c2010957cad3643ba95f971439233d943307bc62d1383e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels clearly show a seated person on a chair, both hands behind the head, both feet flat, and the torso folded and rotated so one elbow reaches inside a knee; the spinal stretch reads immediately."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two arms converging behind the head, two thighs and shins, and two distinct flat feet; the seated pelvis is visibly supported by the chair."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are flexed in the seated base, the torso rotates and folds without lifting the pelvis, and both elbows remain open around the head with continuous limb chains."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One simple chair has a coherent seat, back, legs, and floor contacts supporting the pelvis; no external weight or disconnected apparatus is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, chair back, seat, four visible chair legs/contacts, and both feet use one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis visibly contacts the chair seat, both feet brace the floor, and the interlaced hands guide the head without carrying an external load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the rotated torso from both thighs, preserve both feet and chair supports, and keep the inside-knee elbow path visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black silhouette, featureless head, restrained white separation, plain white background, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the chair, seated pelvis, hands behind head, folded rotated torso, inside-knee elbow, and two flat feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome chair and body shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or external weights."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unmistakable chair support and one elbow reaching inside the knee distinguish this seated spinal stretch from a generic torso twist, toe touch, or seated good morning."
+    }
+  }
+}

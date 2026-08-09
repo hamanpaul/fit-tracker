@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-split-clean",
+  "source_exercise_id": "Split_Clean",
+  "slug": "split-clean",
+  "display_name_zh": "槓鈴-分腿上膊",
+  "exercise_en": "barbell split clean",
+  "variant_en": "front-rack catch in a split stance",
+  "phase_en": "bottom receiving phase with the bar racked on the front shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the front-rack bar, high elbows, both plate stacks, and the asymmetric feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "one foot is forward and the other is back with both knees partially bent",
+    "the torso stays upright over the split base",
+    "both elbows point forward and high beneath the bar",
+    "both feet are planted and separated clearly along the front-to-back direction"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the front shoulders in a clean front rack",
+    "both hands lightly contact the shaft near the shoulders while the elbows stay high",
+    "matching plate stacks align on one transverse bar axis clear of the throat"
+  ],
+  "load_path_en": "The bar rests on both front shoulders and is stabilized by both hands and high elbows; the upright torso transfers the load through the split hips and knees to both planted feet.",
+  "must_show_en": [
+    "the front-rack bar across the shoulders",
+    "both high elbows and both hand contacts",
+    "one foot clearly forward and the other clearly back",
+    "both planted feet, bent knees, and both plate stacks"
+  ],
+  "must_not_show_en": [
+    "the bar locked overhead",
+    "a wide snatch grip or deep overhead catch",
+    "feet parallel in a normal squat stance",
+    "the bar pressing into the throat or a missing foot"
+  ],
+  "confusion_set_en": [
+    "a split jerk",
+    "a power clean",
+    "a split snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar visibly racked on the front shoulders with elbows high and the split stance asymmetric; do not lock the bar overhead."
+}

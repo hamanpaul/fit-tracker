@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a superman, specifically the prone bodyweight back-extension hold.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top hold with the chest, both arms, and both legs lifted from the floor from a low three-quarter front view of a prone body with all four limbs separated and the floor contact visible under the center. The body must be anatomically coherent and mechanically believable. Body mechanics: the face-down body is lengthened with both arms reaching forward, the chest and both thighs lift into a gentle extension while the pelvis stays near the mat, and both elbows and knees remain straight with both feet clearly off the floor. Equipment geometry: a plain floor or exercise mat supports the central abdomen and pelvis, no external apparatus or weight is present around the body, and the floor contact remains separate from the lifted hands and feet. Load and contact path: The mat supports the central torso while the back and hip extensors lift the chest, arms, and legs; no external load or hanging support is used.
+
+Identity cues that must remain visible: a prone body with both arms reaching forward, both legs lifted behind the body with straight knees, and a gentle whole-body arch over a visible floor or mat. The icon must be recognizable as a superman within three seconds and must not be confused with a prone back extension, a bird-dog, and a cobra stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a plank or push-up with hands bearing the body, one-arm or one-leg bird-dog asymmetry, and deeply bent knees or an extreme upright cobra stretch; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep all four limbs extended and lifted together in one readable flying silhouette, with the abdomen or pelvis as the only clear floor contact.

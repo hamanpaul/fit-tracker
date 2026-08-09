@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-sumo-deadlift-with-bands",
+  "source_exercise_id": "Sumo_Deadlift_with_Bands",
+  "slug": "sumo-deadlift-with-bands",
+  "display_name_zh": "槓鈴-相撲硬舉(彈力帶)",
+  "exercise_en": "sumo deadlift with bands",
+  "variant_en": "band-resisted barbell sumo deadlift",
+  "phase_en": "wide-stance floor setup before the first pull, with short bands anchored under both feet",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the grounded bar, wide sumo stance, and two bands running from the bar to the feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are very wide and turned out while both knees track outward",
+    "the hips are lowered with a lifted chest and neutral back",
+    "both hands grip inside the knees with the arms straight beneath the shoulders"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell rests across the mid-feet on the floor",
+    "short loop bands attach around the bar and descend to the rear half of both feet",
+    "both hands hold the bar inside the knees and the plate stacks stay coaxial"
+  ],
+  "load_path_en": "The bar load travels through both hands and the body to the floor, while taut bands stretch from the bar down under each planted foot and add upward resistance.",
+  "must_show_en": [
+    "two distinct bands visibly connecting the bar to both feet",
+    "the wide turned-out sumo stance with hands inside the knees",
+    "the loaded bar grounded across the feet"
+  ],
+  "must_not_show_en": [
+    "missing, slack, or disconnected band segments",
+    "bands wrapped around the knees instead of under the feet",
+    "chains, a narrow stance, or a conventional outside-knee grip"
+  ],
+  "confusion_set_en": [
+    "a standard sumo deadlift",
+    "a chain-loaded sumo deadlift",
+    "a banded squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both short resistance bands legible from bar to the rear halves of the feet; retain the grounded bar and inside-knee sumo setup so the bands are the only variant cue."
+}
