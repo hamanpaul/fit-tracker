@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-lying-floor-stretch",
+  "slug": "side-lying-floor-stretch",
+  "source_exercise_id": "Side-Lying_Floor_Stretch",
+  "source_index": 24,
+  "batch": 9,
+  "display_name_zh": "側地板伸展(臥姿)",
+  "exercise_en": "side-lying floor stretch",
+  "variant_en": "left-side-lying right-side body stretch",
+  "phase_en": "held right-side overhead stretch while lying on the left side",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows the left side lying on the floor, the left knee bent forward, the right leg straight behind, and the right arm reaching overhead",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject lies on the left side with the left knee bent forward to stabilize the torso",
+    "the right leg stays straight and the right foot rests on the floor behind the left leg",
+    "the right arm reaches long overhead to lengthen the right side of the body",
+    "the left hand lightly draws the right wrist overhead while the pelvis remains on the floor"
+  ],
+  "equipment_cues_en": [
+    "a plain floor or thin mat supports the left side, bent knee, pelvis, and grounded right foot with no external equipment"
+  ],
+  "load_path_en": "The floor supports the left side and bent knee while the left hand gently pulls the right wrist overhead, creating a continuous stretch from the right hand through the right flank to the straight right leg and foot.",
+  "must_show_en": [
+    "left-side floor contact with the pelvis and bent left knee in front",
+    "the straight right leg and right foot resting behind the left leg",
+    "the right arm extended overhead with a visible left-hand-to-right-wrist contact",
+    "the body stretched in one long side-lying line"
+  ],
+  "must_not_show_en": [
+    "a supine or prone body position",
+    "both knees straight or both legs stacked without the bent front knee",
+    "an overhead arm unsupported by any readable wrist contact",
+    "a seated side bend or standing lat stretch"
+  ],
+  "confusion_set_en": [
+    "a side-lying groin stretch",
+    "a seated overhead side bend",
+    "a prone floor lat stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the side silhouette to make the left-side contact, bent front knee, straight right leg behind, and right arm overhead unmistakable; retain the small left-hand-to-right-wrist grip as the stretch driver."
+}

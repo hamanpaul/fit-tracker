@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-triceps-pushdown-v-bar-attachment.png",
+  "image_sha256": "e96de28be17fee64dd31981fe89f754cffa41de2e0bb77f3e8ec4149bf638514",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the front athlete drives a rigid V-bar down to the thighs with both elbows close to lockout."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both sizes show one head and torso, two arms and hands on the V-bar, two legs, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper arms track beside the ribs, both elbows extend downward, and the hands align on the two V-bar grips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous high-pulley cable descends through an attachment ring to one rigid V-bar with two connected handles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front body, pulley, cable, ring, V-bar, and floor contacts remain in one coherent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The high pulley tensions the cable into the attachment and V-bar, both hands grip its handles, and both shoes brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two V-bar arms, hands, cable, and both forearms so the attachment remains legible in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, restrained white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the cable, compact V-shaped attachment, two hand contacts, and low lockout position."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, broken cable, extra handle, or malformed glyph is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single rigid V-bar distinguishes this from the straight-bar pushdown, split rope pushdown, and overhead extension."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Box_Squat_with_Bands",
+  "id": "02-box-squat-with-bands",
+  "slug": "box-squat-with-bands",
+  "display_name_zh": "槓鈴-箱式深蹲(彈力帶)",
+  "exercise_en": "box squat with bands",
+  "variant_en": "barbell box squat with resistance bands",
+  "phase_en": "seated pause on the box at the chosen squat depth",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the back-loaded bar, box contact, and both band paths",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips sit back onto the box with both knees flexed",
+    "the shins are nearly vertical and both feet remain planted",
+    "the torso stays braced with the chest and head facing forward",
+    "the knees and feet track outward in a stable squat stance"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the upper back behind the neck with both hands gripping it",
+    "a sturdy box supports the hips at the chosen squat depth",
+    "one taut resistance band runs from each bar sleeve down to a floor or rack anchor",
+    "matching plate stacks and both band anchors remain connected and aligned"
+  ],
+  "load_path_en": "The bar and taut bands load the upper back and both hands, the hips pause on the box, and the combined resistance transfers through both flexed knees and planted feet into the floor anchors.",
+  "must_show_en": [
+    "the upper-back bar contact and both hands",
+    "the hips visibly contacting the box in a paused squat",
+    "both resistance bands visibly connected from the bar sleeves to stable anchors"
+  ],
+  "must_not_show_en": [
+    "chains, dangling chain links, or bands floating without anchors",
+    "a bar passing through the neck or a front-rack bar position",
+    "a missing box, leg, foot, band, or anchor connection",
+    "a free back squat with no box contact"
+  ],
+  "confusion_set_en": [
+    "a box squat without bands",
+    "a banded barbell back squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show two taut bands, each connected from a bar sleeve to a grounded anchor, while the hips remain paused on the box; do not replace the bands with chains or omit the box contact."
+}

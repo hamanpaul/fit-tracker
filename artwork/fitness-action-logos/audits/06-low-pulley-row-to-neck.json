@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-low-pulley-row-to-neck.png",
+  "image_sha256": "899f2f22bee1038a516b7586055e005c52aea5198f0aa4528877aa8cff553eca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示坐姿直立、雙肘高且外張、雙 rope ends 拉到頸側、低滑輪和腳踏板在前方，三秒內可辨低滑輪划船至頸；128px 仍可辨高肘與 cable path。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、雙臂雙肘、雙手、雙腿和雙腳，雙手各握 rope end，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹接近垂直坐姿、髖膝屈曲、雙上臂近水平向外、肘屈曲且手位於頸側，符合 top contraction。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "低滑輪在身體前下方，張緊纜線連至分叉 rope、雙手；座椅與腳踏板分離但連續支撐，沒有 overhead pulley。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、座椅、低滑輪、纜線與腳踏板採一致略 3/4 正面投影，纜線在軀幹前方可追蹤。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手將 rope 拉向頸側，力經雙肘肩背回到低滑輪與配重；臀部坐椅、雙腳腳踏板形成反向支撐。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "高位雙肘、頸側雙手與兩條 rope strands 由白色切線分開，雙腳和 footplate 清楚；128px 仍能讀高肘。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角剪影、白底、rope 紋理與簡化座椅/腳踏，和既有 seated cable 系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨低滑輪、坐姿、兩手到頸側、外張高肘與腳踏板。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；纜線連續、無穿頸或破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "低滑輪、分叉 rope 到頸側與高外張肘區別 lower-rib seated row、face pull 和 upright row；沒有高位 pulley 或直桿。"
+    }
+  }
+}

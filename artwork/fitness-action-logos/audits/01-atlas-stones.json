@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-atlas-stones.png",
+  "image_sha256": "2a60c23369d4d1d63c3eff2648240587b3ed5ea8c6f5ccb5281eaf01dbdf4c0f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one large unmistakably spherical stone held high on the thighs in a deep squat-like lap position with both arms wrapped around it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso are connected, both arms and hands encircle the sphere, and both bent legs end in planted feet with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips sit back, both knees are deeply flexed, the feet remain planted, and the stone is supported against the thighs without impossible joint geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single continuous round stone occupies the lap and is distinct from the human silhouette, with no bar, handle, or trainer hardware."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, spherical stone, arm wraps, thighs, feet, and floor contacts share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The feet and thighs carry the deep lap position while both arms pull the spherical stone tightly into the chest and thighs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contour lines separate the sphere from the chest and reveal both arm wraps and the knee contacts around the load."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the bold rounded black silhouette, restrained white separation, plain white square background, and generous margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the circular stone, deep squat, two arm wraps, and planted feet remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, pipe hardware, or duplicated stone."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single spherical stone high on the thighs distinguishes this from the pipe trainer, sandbag clean, and front squat."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Atlas stone trainer, specifically the loaded bar-end or pipe trainer in the lap position.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the lap position after the loaded trainer clears the knees, with the implement resting on the thighs and hugged to the chest from a three-quarter front view with a strong side angle showing the wide squat stance, loaded trainer implement, and lap contact. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are deeply flexed as the person sits back into a stable lap position, the torso leans slightly back while both arms wrap tightly around the implement, and both feet remain planted wide enough to support the loaded lift. Equipment geometry: a thick horizontal bar-end or heavy-pipe trainer implement with compact loads is centered between the feet, the implement rests across the thighs in front of the abdomen rather than floating, and both ends and the central pipe remain aligned on one transverse axis without becoming a spherical stone. Load and contact path: The trainer implement is supported by both thighs in the lap while the wrapped arms hold it close and the planted feet stabilize the hip-and-knee drive.
+
+Identity cues that must remain visible: a loaded pipe or bar-end trainer, not a round stone, the implement visibly resting on the thighs in a lap, and both arms wrapped around the implement with both feet planted. The icon must be recognizable as a Atlas stone trainer within three seconds and must not be confused with an Atlas stone lift, a sandbag bear hug, and a barbell deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a spherical Atlas stone replacing the trainer, the implement floating in front of the body without thigh contact, and a conventional barbell deadlift or a fully overhead lift; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The loaded pipe or bar-end geometry is the identity cue: keep it visibly different from a spherical stone and visibly supported on the thighs.

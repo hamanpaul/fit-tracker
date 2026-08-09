@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-bridge",
+  "slug": "side-bridge",
+  "source_exercise_id": "Side_Bridge",
+  "source_index": 25,
+  "batch": 9,
+  "display_name_zh": "徒手-側橋式",
+  "exercise_en": "side bridge",
+  "variant_en": "one-forearm side plank bridge",
+  "phase_en": "top side-bridge hold with the hips elevated and the body in one straight diagonal",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows one forearm planted under the shoulder, stacked legs, elevated hips, and the free hand resting on the top hip",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject supports the side of the body on one forearm with the elbow directly beneath the shoulder",
+    "both legs extend together with the outer edges of the feet stacked on the floor",
+    "the pelvis lifts into a straight line from the planted forearm through the shoulders and ankles",
+    "the free hand rests on the upper hip while the head and torso remain aligned"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; one forearm and the stacked outer foot contact the floor as the support points"
+  ],
+  "load_path_en": "Bodyweight travels from the shoulders and elevated pelvis through the straight trunk and stacked legs into the planted forearm/elbow and outer foot.",
+  "must_show_en": [
+    "one forearm planted under one shoulder",
+    "both legs extended and stacked with the outer foot on the floor",
+    "hips visibly elevated off the floor in a straight diagonal",
+    "the free hand on the upper hip"
+  ],
+  "must_not_show_en": [
+    "a prone two-hand plank or push-up position",
+    "knees resting on the floor or hips sagging to the floor",
+    "a seated or supine side-lying stretch",
+    "a dumbbell, bench, or other external support"
+  ],
+  "confusion_set_en": [
+    "a standard forearm plank",
+    "a side-lying floor stretch",
+    "a side jackknife"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single forearm-to-floor and stacked outer-foot contacts explicit, with the hips lifted into one straight diagonal and the free hand on the hip; do not depict a resting side-lying pose."
+}

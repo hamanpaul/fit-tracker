@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-log-lift",
+  "slug": "log-lift",
+  "source_exercise_id": "Log_Lift",
+  "display_name_zh": "圓木上舉",
+  "exercise_en": "strongman log lift",
+  "variant_en": "standing log press to overhead lockout",
+  "phase_en": "top press with the log held overhead and both elbows extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the thick transverse log, both hand openings, both arms, and the upright athlete below it",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted and the torso braced under the overhead load",
+    "both hands use the log's neutral handles while both elbows extend overhead",
+    "the head stays clear below and between the log handles without the log touching the neck"
+  ],
+  "equipment_cues_en": [
+    "a thick cylindrical strongman log spans horizontally with two distinct neutral-grip hand openings",
+    "both hands contact the separate openings and the two rounded log ends share one transverse axis",
+    "the log is held overhead as one rigid object rather than a thin barbell"
+  ],
+  "load_path_en": "Both hands push through the two log handles into the rigid log, while the braced torso and both planted feet transfer the overhead load to the ground.",
+  "must_show_en": [
+    "the thick cylindrical log with two distinct hand openings",
+    "both hands and both extended arms under the overhead log",
+    "both planted feet and a clear head-to-log separation"
+  ],
+  "must_not_show_en": [
+    "a thin barbell or dumbbell replacing the log",
+    "the log resting at the chest in a clean or front squat",
+    "a one-handed lift or a split support stance",
+    "the log passing through the head, neck, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell overhead press",
+    "a log clean",
+    "a front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the log visibly thick and cylindrical with two neutral hand openings and rounded ends; keep the head clear below it and avoid a thin-bar overhead press silhouette."
+}

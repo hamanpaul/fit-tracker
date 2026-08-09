@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-cable-lift",
+  "source_exercise_id": "Standing_Cable_Lift",
+  "slug": "standing-cable-lift",
+  "display_name_zh": "纜繩-上舉(站姿)",
+  "exercise_en": "standing cable lift",
+  "variant_en": "low-to-high diagonal two-hand lift",
+  "phase_en": "top diagonal lift with both hands above one shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the low pulley at one side, the single cable rising diagonally to both overhead hands, and the pivoted rear foot",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright and rotated toward the overhead side with hips and knees extended",
+    "both arms are straight above one shoulder with the hands together on the handle",
+    "the rear foot pivots while the front foot remains planted and both feet stay shoulder-width",
+    "the head follows the diagonal lift without leaning away from the cable"
+  ],
+  "equipment_cues_en": [
+    "one cable runs continuously from a low pulley at one side to a single handle held by both hands",
+    "the handle finishes above the opposite shoulder with both hand contacts visible",
+    "the low pulley and its tower remain visible behind the lower side of the body"
+  ],
+  "load_path_en": "The low pulley pulls diagonally through one cable and the two-handed handle into the shoulders and rotating trunk, while the planted and pivoting feet transfer force to the floor.",
+  "must_show_en": [
+    "one low pulley and one continuous diagonal cable",
+    "both hands sharing one handle above one shoulder",
+    "a rotated upright body with one rear foot visibly pivoted",
+    "both feet, both straight arms, and the cable's low-to-high direction"
+  ],
+  "must_not_show_en": [
+    "a high-to-low chop direction",
+    "two cables, a dumbbell, or a barbell",
+    "a cable crossing the neck or a disconnected handle",
+    "a side raise with the arms horizontal or a seated posture"
+  ],
+  "confusion_set_en": [
+    "a standing cable wood chop",
+    "a standing cable lateral raise",
+    "a two-dumbbell overhead raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the complete low-to-high path: one low pulley on one side, one taut cable, and both hands on one handle finishing above the opposite shoulder. Keep the torso rotated upright with a planted lead foot and a pivoted rear foot; do not reverse the chop direction."
+}

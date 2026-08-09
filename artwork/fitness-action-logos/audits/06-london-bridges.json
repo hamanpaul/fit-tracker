@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-london-bridges.png",
+  "image_sha256": "8c510f18280028d95e71f03d2c2301e37e68279b93c410ee2cd521e6ab441881",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示身體保持直線斜靠、雙手分處同一高位繩索、雙腳站在固定低橫桿，三秒內可辨 London Bridges rope drill；128px 仍保留高錨點、斜身與低腳踏。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、上下兩條手臂與繩索接觸、雙腿和雙腳，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "肩到髖到腳形成直線斜橋，雙肘因分層握繩略屈，雙踝站在低支撐上，符合控制下降而非懸垂。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "繩索由上方橫向錨點連續下降，穿過兩個可分辨的手部接觸並延伸於身體外；下方固定橫桿承托雙腳。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、上方錨桿、繩索與低腳踏採同一側向略 3/4 投影，繩路沒有在軀幹內消失或與支撐方向矛盾。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手把身體重量傳至張緊繩索與高錨點，雙腳壓在鎖定低橫桿控制下降；兩類接觸點均在原尺寸可追溯。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色輪廓分開上、下兩條手臂與繩索，雙腳在低橫桿上清楚落地；128px 仍保留斜身和腳踏關係。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角人體、簡化繩索與白底，設備細節控制在必要的錨點/腳踏，與徒手器材系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨高繩錨、斜直身體、低支撐與 rope-assisted descent。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或場景雜物；繩索紋理連續，未見斷裂或多餘肢體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙腳仍站在固定低支撐且身體保持斜直，區別雙腳離地的 rope climb、pull-up 與沒有繩索的 incline plank。"
+    }
+  }
+}

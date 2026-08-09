@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a trap bar deadlift, specifically the hex-bar deadlift floor setup.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom setup with the hips lowered inside the hexagonal bar and both neutral handles gripped from a three-quarter front view showing the hexagonal frame surrounding the athlete, both neutral handles, plate stacks, and the floor contact. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are planted inside the hex frame with hips and knees flexed, the chest stays lifted and the back remains neutral while both hands grip the side handles, and both arms hang straight beside the torso with the head looking forward. Equipment geometry: a rigid hexagonal or diamond-shaped trap bar surrounds the body on the floor, two raised neutral handles sit at the athlete's sides and connect to the frame, and matching plates load the transverse sleeves outside the frame. Load and contact path: Both hands pull the neutral handles, the handles transfer force through the hex bar and plates, and both planted feet drive the load into the floor through the hips and knees.
+
+Identity cues that must remain visible: the athlete visibly standing inside a hexagonal trap-bar frame, both side handles, straight arms, and matching plate stacks, and a lowered deadlift setup with both feet on the floor. The icon must be recognizable as a trap bar deadlift within three seconds and must not be confused with a conventional barbell deadlift, a barbell squat, and a farmer carry.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a straight barbell in front of the shins without a surrounding frame, a squat with the bar across the shoulders or a farmer carry lockout, and floating plates, missing handles, or a frame passing through the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the hex frame surround the body and expose both neutral side handles; the athlete must clearly stand inside the trap bar rather than behind a straight bar.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bottoms-up.png",
+  "image_sha256": "8d4d835252fc0b29d955ed33ab1325ddff625b20a2b337207b48f145f29af8ae",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supine hip-lift phase with the pelvis curled upward and both legs raised together, clearly reading as the bodyweight bottoms-up movement."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, trunk, two straight raised legs with two feet, and both arms/hands on the floor are represented without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The legs are long and together, the hips are visibly flexed into the lift, and shoulders, elbows, wrists, and ankles remain plausible for a floor-supported pose."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the silhouette contains only the athlete and the required floor contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body is drawn in one coherent side-to-three-quarter floor perspective with no mixed-view equipment or impossible depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The shoulders/upper back and both hands visibly contact the floor while the pelvis is lifted and the raised legs extend from the hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white split line keeps the two raised legs distinct and the arms extend separately on the floor, making the hip curl readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the same bold black silhouette, rounded head, restrained white separations, white background, and square safe crop as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the two vertical together legs, lifted pelvis, head, and floor-supported arms remain visible as a hip lift."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, equipment, color, shadow, malformed glyph, or disconnected body segment is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visibly curled pelvis with legs together and hands on the floor separates this from a flat leg raise, crunch, or bench-supported movement."
+    }
+  }
+}

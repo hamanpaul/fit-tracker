@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a axle deadlift, specifically the thick-axle barbell deadlift.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the controlled ascent with the thick axle just below the knees and the hips driving forward from a three-quarter front view with a strong side angle that keeps the thick axle, shins, hips, and both plate stacks in one perspective. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips hinge back with both knees slightly bent and both shins close to vertical, the torso stays braced with a neutral back as the hips extend, and both arms hang straight with both hands gripping the axle at shoulder width. Equipment geometry: a visibly thick straight axle bar runs across the front of both shins, matching plate stacks are mounted on both ends of the axle and aligned to its transverse axis, and the bar remains close to the legs and never rests on the knees. Load and contact path: Both hands lift the thick axle from the floor while the load travels through the straight arms, braced torso, hips, knees, and planted feet.
+
+Identity cues that must remain visible: a thick axle bar close to both shins, both hands gripping the same bar with straight arms, and both feet planted and both matching plate stacks aligned in perspective. The icon must be recognizable as a axle deadlift within three seconds and must not be confused with a conventional barbell deadlift, a Romanian deadlift, and a rack pull.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a deep squat with the hips below the knees, a thin unloaded bar or a bar floating far in front of the legs, and a rounded spine, bent rowing elbows, or a rack-supported pull; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Emphasize the oversized axle thickness without changing the deadlift load path; keep both plates and the bar close to the shins in one three-quarter perspective.

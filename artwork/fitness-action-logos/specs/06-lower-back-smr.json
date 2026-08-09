@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lower-back-smr",
+  "slug": "lower-back-smr",
+  "source_exercise_id": "Lower_Back-SMR",
+  "display_name_zh": "滾筒-下背肌筋膜放鬆",
+  "exercise_en": "lower back foam roll self-myofascial release",
+  "variant_en": "seated hip-lift lumbar foam-roll release",
+  "phase_en": "hips lifted with the foam roller under one side of the lower back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view that clearly shows the roller under the lumbar area, bent knees, planted feet, and crossed arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete reclines with both knees bent and both feet planted on the floor",
+    "the hips lift while the torso weight rests on one side of the lower back rather than directly on the spine",
+    "both arms cross in front of the chest and the head stays aligned with the torso"
+  ],
+  "equipment_cues_en": [
+    "one short cylindrical foam roller contacts the lower back below the ribcage",
+    "the floor supports both feet while the roller remains separate from the neck and upper back"
+  ],
+  "load_path_en": "Body weight transfers from the lumbar muscles into the foam roller, while both planted feet stabilize the lifted hips and the floor receives the remaining support.",
+  "must_show_en": [
+    "the foam roller directly under the lower back",
+    "both hips lifted with bent knees and both feet grounded",
+    "both arms crossed over the chest"
+  ],
+  "must_not_show_en": [
+    "the roller under the armpit or latissimus area",
+    "a flat resting supine pose with hips on the floor",
+    "the roller under the neck or head",
+    "hands pushing on the floor"
+  ],
+  "confusion_set_en": [
+    "a latissimus dorsi foam roll",
+    "a glute bridge",
+    "a supine crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Place the roller under the lumbar region only, keep the hips visibly elevated and the arms crossed, and avoid any roller contact with the upper back or neck."
+}

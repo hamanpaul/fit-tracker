@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-triceps-overhead-extension-with-rope",
+  "source_exercise_id": "Triceps_Overhead_Extension_with_Rope",
+  "slug": "triceps-overhead-extension-with-rope",
+  "display_name_zh": "纜繩-三頭過頭伸展(繩索)",
+  "exercise_en": "triceps overhead extension with rope",
+  "variant_en": "standing low-pulley rope overhead triceps extension",
+  "phase_en": "top lockout with both hands and the rope above the head while facing away from the low pulley",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the low pulley behind the athlete, the cable rising to a split rope, and both elbows extending overhead",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso faces away from the low pulley with a small stable lean and one foot slightly staggered",
+    "both upper arms remain near the ears while the elbows extend overhead",
+    "both hands hold separate rope ends above the head with the shoulders controlled"
+  ],
+  "equipment_cues_en": [
+    "a low pulley behind the athlete sends one cable upward to a rope attachment",
+    "the rope splits into two ends held by the hands above the head",
+    "the cable remains continuous from the pulley through the rope junction without crossing the body"
+  ],
+  "load_path_en": "The low pulley tensions the cable and rope into both hands, and both triceps extend the elbows overhead while the staggered feet stabilize the backward-facing stance.",
+  "must_show_en": [
+    "both arms locked overhead with the rope ends separated above the head",
+    "a continuous low-pulley-to-cable-to-rope path behind the athlete",
+    "a stable staggered standing stance facing away from the machine"
+  ],
+  "must_not_show_en": [
+    "a high-pulley pushdown or a disconnected rope",
+    "the rope passing through the head, neck, or torso",
+    "bent elbows at the top, a bar attachment, or a seated posture"
+  ],
+  "confusion_set_en": [
+    "a cable triceps pushdown",
+    "a dumbbell overhead extension",
+    "a cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low pulley behind the athlete and show one continuous cable into two rope ends above the head; the rear-facing overhead lockout is mandatory."
+}

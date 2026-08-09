@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a low pulley row to neck, specifically the seated rope row to neck from a low pulley.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both rope ends beside the neck and both elbows held high from a three-quarter front view that shows the upright seated torso, low pulley in front, rope, foot brace, and both high elbows. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays nearly vertical with the hips seated and both knees slightly bent, both elbows lift outward at shoulder height while both upper arms remain nearly parallel to the floor, and both hands pull the separate rope ends toward the sides of the neck with the wrists below the elbows. Equipment geometry: a low pulley directly in front of the seat connects continuously to one rope with two visible ends, both feet brace against a footplate below the cable path, and the seat and footplate support the upright body without a sliding rowing seat. Load and contact path: Both hands pull the rope from the low pulley toward the neck, both elbows transmit force through the shoulders and back, and the seat and footplate counter the cable load.
+
+Identity cues that must remain visible: both rope ends beside the neck and both elbows high and wide, the continuous low-pulley-to-rope path in front of the body, and the upright seated torso with both feet braced. The icon must be recognizable as a low pulley row to neck within three seconds and must not be confused with a seated cable row, a face pull, and an upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the handle pulled to the lower ribs with tucked elbows, a cable or pulley mounted overhead, a straight bar replacing the rope, and the rope passing through the neck or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the high elbows and rope ends beside the neck unmistakable; keep the pulley low and in front with both feet braced on the footplate.

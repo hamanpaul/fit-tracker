@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-balance-board",
+  "source_exercise_id": "Balance_Board",
+  "slug": "balance-board",
+  "display_name_zh": "平衡板",
+  "exercise_en": "balance board",
+  "variant_en": "standing bilateral balance-board hold",
+  "phase_en": "the stable centered hold with both feet on the wobble board and the knees slightly flexed",
+  "view_family": "front",
+  "view_description_en": "a straight front view that clearly shows both feet on the board, the curved base, and the balancing arm position",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright over both feet with a small controlled knee bend",
+    "both feet are planted on the top surface of the board at a stable width",
+    "both arms extend slightly to the sides for balance without touching the floor"
+  ],
+  "equipment_cues_en": [
+    "a single balance board sits directly under both feet",
+    "the board has a simple curved or rounded underside that visibly rocks on the floor",
+    "both feet remain in contact with the top platform and the board is not a flat step"
+  ],
+  "load_path_en": "Body weight passes through both planted feet into the top platform and curved base while the arms counterbalance the board on the floor.",
+  "must_show_en": [
+    "both feet contacting one balance board",
+    "a curved rocking base beneath the board",
+    "an upright centered body with arms used for balance"
+  ],
+  "must_not_show_en": [
+    "one foot floating or a single-leg balance",
+    "a flat step, bench, or BOSU-style ball replacing the board",
+    "the person holding a rack or using a wall for support"
+  ],
+  "confusion_set_en": [
+    "a single-leg balance",
+    "a step-up",
+    "a wobble-board squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one simple bold board with a visibly curved underside; keep both feet centered and the arm balance quiet so the equipment carries the identity."
+}

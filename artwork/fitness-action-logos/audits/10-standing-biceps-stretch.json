@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-biceps-stretch.png",
+  "image_sha256": "383204c11c506ce1f4d0a898ab593e8f9400fecc62555ba0de457f329f9ddfc8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static three-quarter-rear standing biceps stretch with both hands clasped high behind the waist and both arms forming a clearly lifted joined diagonal; the identity remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two separated straight arms, clasped hands, two legs, and two grounded feet are visible without extra limbs or missing endpoints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly straight and locked, both arms angle backward away from the vertical hips/legs, the torso stays upright, and hips, knees, ankles, and feet form a stable standing stretch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present, matching the no-equipment contract; the only deliberate contact is the two hands clasped behind the back and both feet on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, arm silhouettes, hand position, and bilateral floor contacts share one consistent projection with no mixed-view implement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers through both grounded feet while the self-contact of the clasped hands supports shoulder extension; there is no ungrounded load or external path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Clear white negative-space wedges separate both straight arms and the clasped hand cluster from the torso; the elevated hands are visible above the pelvis and are not hidden or separated."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px render matches the owner series with a bold rounded black pictogram, featureless head, restrained white cuts, plain white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright stance, two diagonal straight rear arms, elevated clasped hands, and planted feet remain recognizable as a static stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, equipment, color, gradient, shadow, border, stray marks, malformed limbs, or floating feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear clasped hands and straight arms distinguish this from a front chest stretch, overhead triceps stretch, or any loaded movement; no seat, knee contact, fold, or external implement is present."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-biceps-cable-curl.png",
+  "image_sha256": "1203841063890d69fd891d4690fa72fbce85e4c2f97f819f84aff739a8433654",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a bilateral standing cable curl: both hands hold a curl bar at shoulder height while one taut cable descends to a low pulley; the same bar, pulley, and endpoint remain legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two upper arms, two forearms, both hand contacts, both legs, and two grounded feet are present without extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay near the torso with elbows flexed and forearms raised to the bar; shoulders, hips, knees, and ankles form coherent upright mechanics."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight curl bar spans both hand contacts, has visible end sleeves, and connects at its center to one continuous cable terminating at the visible low pulley."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, horizontal bar, center cable attachment, low pulley, and floor contacts share a consistent centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar, the center line is taut to the pulley, and both feet brace on the floor under the cable-curl load path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both forearms, hands, bar shaft, center cable, pulley, and feet distinct; no cable or implement disappears at a joint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px render uses the owner series language: bold rounded black silhouette, featureless round head, restrained white separations, white background, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shoulder-height bar, two bent arms, single downward cable, low pulley, and two-foot stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, stray marks, malformed glyphs, floating equipment, or disconnected cable."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low-pulley cable path and bar at the top of the curl distinguish this from a free barbell curl, while the flexed elbows and absence of overhead or pushdown geometry avoid triceps and lat-pulldown confusions."
+    }
+  }
+}

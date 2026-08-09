@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-lying-floor-stretch.png",
+  "image_sha256": "9c9a803c5a3c5b7266b53bd48c69df91877dde4e8e271f18e5a76cc9de934b3a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side-lying body with a bent front knee, a straight rear leg and foot on the floor, and an overhead arm held by the opposite hand at the wrist."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with an overhead wrist grip, two legs with one bent knee and one straight line, and both feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left-side body remains on the floor, the front knee is flexed, the rear right knee is straight, and the overhead shoulder/elbow/wrist chain is extended."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single floor/mat line supports the side body and foot; no external equipment or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side body, floor line, bent knee, straight leg, and overhead arm share one consistent profile projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left side and bent knee contact the floor while the opposite hand pulls the overhead wrist, creating a continuous side-body stretch into the straight rear leg and foot."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head, overhead hand/wrist contact, torso, bent front knee, straight rear leg, and floor at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner reference's bold rounded monochrome silhouette, featureless head, sparse white cuts, white background, and centered layout."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the long side-lying line, bent front knee, straight rear foot, and overhead wrist hold remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The render contains clean black-and-white geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-lying left-side anchor, bent front knee, straight rear leg, and assisted overhead wrist stretch distinguish this from a groin stretch, seated side bend, and prone lat stretch."
+    }
+  }
+}

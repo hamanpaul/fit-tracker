@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-laterals-to-front-raise",
+  "slug": "side-laterals-to-front-raise",
+  "source_exercise_id": "Side_Laterals_to_Front_Raise",
+  "source_index": 29,
+  "batch": 9,
+  "display_name_zh": "啞鈴-側平舉接前平舉",
+  "exercise_en": "side laterals to front raise",
+  "variant_en": "alternating standing dumbbell lateral-to-front raise",
+  "phase_en": "transition apex with the left dumbbell forward at shoulder height and the right dumbbell lateral at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a strong three-quarter front view that exposes the composite transition: the left arm projects forward toward the viewer with its dumbbell in front of the sternum while the opposite right arm reaches laterally at shoulder height, with both standing feet visible",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands with a straight, stationary torso and both feet planted",
+    "the left elbow stays slightly bent as the left dumbbell is held forward at shoulder height",
+    "the right elbow stays slightly bent as the right dumbbell is held laterally at shoulder height",
+    "both hands remain controlled with no swing while the two arm vectors form the alternating transition"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand as two independent loads with no bench, cable, or bar connecting them",
+    "the left forward load and right lateral load remain clearly separated in the three-quarter projection"
+  ],
+  "load_path_en": "Each dumbbell loads its own hand and shoulder through a slightly bent arm; the forward and lateral paths meet the braced torso and both planted feet without a swing.",
+  "must_show_en": [
+    "two separate dumbbells and both hands",
+    "one shoulder-height forward arm and one shoulder-height lateral arm",
+    "slightly bent elbows and a stationary standing torso",
+    "both planted feet and the asymmetric transition pose"
+  ],
+  "must_not_show_en": [
+    "both dumbbells held in the same forward direction",
+    "both dumbbells held in the same lateral direction",
+    "a shoulder press, torso swing, or seated posture",
+    "one missing dumbbell or a merged pair of arms"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell front raise",
+    "a standing dumbbell lateral raise",
+    "an alternating dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a strong three-quarter-front perspective and freeze the asymmetric transition: the left arm must project forward toward the viewer with the left dumbbell visibly in front of the sternum on a foreshortened path, while the right arm remains lateral at shoulder height; keep the two dumbbells off one horizontal line, both elbows slightly bent, and the standing base stationary. Do not collapse the two vectors into a generic front or lateral raise."
+}

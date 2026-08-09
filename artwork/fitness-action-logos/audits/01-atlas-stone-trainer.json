@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-atlas-stone-trainer.png",
+  "image_sha256": "c82d0a925a2dd5de6f092cae9f8e7ec12290d0c59aa93693377f79b3de32d353",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide squat-like stance with a loaded long pipe or bar-end trainer resting across the thighs in a lap and both arms wrapped around it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the torso, both arms and hands wrap the implement, and both bent legs terminate in planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are deeply flexed, the torso leans into the lap load, and both feet support the squat without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The implement is a continuous straight pipe with symmetric cylindrical bar-end loads extending left and right across the thighs, not a spherical stone."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, lap contact, pipe axis, bar ends, legs, and floor contacts share one strong three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet and thighs support the loaded trainer while the wrapped arms hold it against the chest and lap through the controlled position."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the pipe in front of the torso, both wrapped forearms, and the separate bar-end cylinders against the thighs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black pictogram, restrained white separation, white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide squat, long loaded pipe across the lap, and wrapped arms remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, spherical substitution, or duplicated equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The cylindrical pipe resting across the lap distinguishes this from an Atlas stone lift, sandbag bear hug, or barbell deadlift."
+    }
+  }
+}

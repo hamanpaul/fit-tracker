@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-biceps-stretch",
+  "source_exercise_id": "Standing_Biceps_Stretch",
+  "slug": "standing-biceps-stretch",
+  "display_name_zh": "二頭伸展(站姿)",
+  "exercise_en": "standing biceps stretch",
+  "variant_en": "hands-clasped rear arm raise",
+  "phase_en": "top hold with clasped hands lifted straight behind the back",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing both straight arms behind the torso, the clasped hands, both feet, and the upright stance",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the chest open and both feet planted evenly",
+    "both elbows stay straight as both shoulders extend behind the pelvis",
+    "the clasped hands rise behind the body while the arms remain close together",
+    "the neck stays neutral and the hips remain stacked over the feet"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "both hands are clasped together behind the back with the palms rotated down",
+    "the only contact points are the interlaced hands and both feet on the floor"
+  ],
+  "load_path_en": "Body weight transfers through the upright pelvis and both feet while the clasped hands create a self-assisted shoulder-extension stretch through both straight arms.",
+  "must_show_en": [
+    "both hands visibly clasped behind the back",
+    "both arms straight and lifted away from the hips",
+    "both feet grounded and the torso standing tall",
+    "a static end-range stretch rather than a weighted lift"
+  ],
+  "must_not_show_en": [
+    "dumbbells, bands, a barbell, or any external load",
+    "bent elbows, hands overhead, or a front-arm raise",
+    "a seated, kneeling, or forward-folded posture",
+    "one missing hand or unclasped hands"
+  ],
+  "confusion_set_en": [
+    "a standing chest stretch",
+    "a standing shoulder extension stretch",
+    "a standing triceps stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the rear three-quarter view to make the stretch legible: both hands must be clasped behind the back and lifted with both elbows straight, while both feet stay planted and the torso stays upright. No equipment or overhead arms."
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bottoms_Up",
+  "id": "02-bottoms-up",
+  "slug": "bottoms-up",
+  "display_name_zh": "徒手-舉腿抬臀",
+  "exercise_en": "bottoms up",
+  "variant_en": "supine legs-up hip lift",
+  "phase_en": "top position with straight legs vertical and the pelvis lifted from the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a supine body with both legs raised and the hips curled upward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person lies on the back with both shoulders and upper back on the floor",
+    "both legs are straight and together, pointing vertically upward",
+    "the pelvis curls off the floor toward the ribcage",
+    "both arms rest beside the torso with the hands on the floor"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the upper back, shoulders, and both hands",
+    "no external equipment is present",
+    "both feet remain together above the pelvis without a support"
+  ],
+  "load_path_en": "Bodyweight is supported by the upper back, shoulders, and both hands on the floor while the abdominal curl lifts the pelvis and keeps both legs vertical.",
+  "must_show_en": [
+    "both straight legs together above the body",
+    "the pelvis visibly lifted in a reverse-crunch curl",
+    "the supine upper-back and hand contacts with no external equipment"
+  ],
+  "must_not_show_en": [
+    "a seated leg raise or a standing movement",
+    "bent legs that never extend vertically",
+    "a flat pelvis resting on the floor without a hip lift",
+    "a bench, bar, or hanging apparatus"
+  ],
+  "confusion_set_en": [
+    "a reverse crunch",
+    "a lying leg raise",
+    "a glute bridge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both legs straight and vertical while the pelvis clearly curls off the floor; preserve the supine shoulders and hand contacts so the action reads as a bottoms-up hip lift."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-triceps-pushdown-rope-attachment",
+  "source_exercise_id": "Triceps_Pushdown_-_Rope_Attachment",
+  "slug": "triceps-pushdown-rope-attachment",
+  "display_name_zh": "纜繩-三頭下壓(繩索)",
+  "exercise_en": "triceps pushdown rope attachment",
+  "variant_en": "standing high-pulley rope triceps pushdown",
+  "phase_en": "bottom lockout with the two rope ends separated beside the thighs and the elbows fully extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates both rope ends, hands, elbows, and the high-pulley cable path",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with a small forward inclination and both feet stay planted",
+    "both upper arms remain close to the sides and nearly vertical",
+    "both elbows reach full extension while the shoulders stay low and the torso stays still"
+  ],
+  "equipment_cues_en": [
+    "a high pulley connects by one continuous cable to a single rope attachment",
+    "both hands use a neutral grip on the rope with one hand on each side",
+    "the rope ends flare apart beside the thighs without any straight bar or V-bar"
+  ],
+  "load_path_en": "High-pulley tension travels through the cable and rope into the two hands and extending elbows; the feet and fixed torso counter the downward load.",
+  "must_show_en": [
+    "two distinct rope ends held beside the thighs",
+    "close stationary upper arms with both elbows extended",
+    "one continuous rope-to-cable path leading to the high pulley"
+  ],
+  "must_not_show_en": [
+    "a rigid straight bar or V-shaped handle",
+    "both rope ends joined into one horizontal bar at the thighs",
+    "a row, curl, or cable path crossing through the torso"
+  ],
+  "confusion_set_en": [
+    "a straight-bar triceps pushdown",
+    "a V-bar triceps pushdown",
+    "a straight-arm cable pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a visibly braided single rope with two separated ends; leave a small white gap between the ends and keep the cable attachment continuous above."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-shoulder-press-with-bands.png",
+  "image_sha256": "6e368f41290616078ebada94706eb872902f2d263a81ee41e7f4c8f5b8de70d4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing subject pressing two handles overhead with both elbows straight while a resistance band is visibly pinned under both feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two straight arms with hands, two legs, and two planted feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows align on vertical overhead paths, both wrists hold the handles, and the torso stays upright with no lateral arm raise."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two continuous thin band strands run from the floor under the feet to the two overhead handles, with a visible band segment spanning the foot contacts and no dumbbell/barbell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, feet, handles, and parallel band strands share one coherent perspective without a broken attachment."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Band tension visibly travels from under both feet through each strand and handle into both palms, arms, shoulders, and the braced torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands/handles, arms, band strands, feet, and torso separate at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's monochrome rounded silhouette, featureless head, white separations, plain background, and centered composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the overhead handles, two band lines, standing body, and foot pinning remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black-and-white exercise geometry with no text, watermark, color, gradient, shadow, or malformed band artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two taut strands visibly anchored under the feet and two separate overhead handles distinguish this from a dumbbell press, band front raise, and band lateral raise."
+    }
+  }
+}

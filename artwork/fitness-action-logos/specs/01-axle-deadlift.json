@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-axle-deadlift",
+  "source_exercise_id": "Axle_Deadlift",
+  "slug": "axle-deadlift",
+  "display_name_zh": "軸槓硬舉",
+  "exercise_en": "axle deadlift",
+  "variant_en": "thick-axle barbell deadlift",
+  "phase_en": "the controlled ascent with the thick axle just below the knees and the hips driving forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle that keeps the thick axle, shins, hips, and both plate stacks in one perspective",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips hinge back with both knees slightly bent and both shins close to vertical",
+    "the torso stays braced with a neutral back as the hips extend",
+    "both arms hang straight with both hands gripping the axle at shoulder width"
+  ],
+  "equipment_cues_en": [
+    "a visibly thick straight axle bar runs across the front of both shins",
+    "matching plate stacks are mounted on both ends of the axle and aligned to its transverse axis",
+    "the bar remains close to the legs and never rests on the knees"
+  ],
+  "load_path_en": "Both hands lift the thick axle from the floor while the load travels through the straight arms, braced torso, hips, knees, and planted feet.",
+  "must_show_en": [
+    "a thick axle bar close to both shins",
+    "both hands gripping the same bar with straight arms",
+    "both feet planted and both matching plate stacks aligned in perspective"
+  ],
+  "must_not_show_en": [
+    "a deep squat with the hips below the knees",
+    "a thin unloaded bar or a bar floating far in front of the legs",
+    "a rounded spine, bent rowing elbows, or a rack-supported pull"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a Romanian deadlift",
+    "a rack pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the oversized axle thickness without changing the deadlift load path; keep both plates and the bar close to the shins in one three-quarter perspective."
+}

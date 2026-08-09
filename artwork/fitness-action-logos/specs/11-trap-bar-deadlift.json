@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-trap-bar-deadlift",
+  "source_exercise_id": "Trap_Bar_Deadlift",
+  "slug": "trap-bar-deadlift",
+  "display_name_zh": "六角槓-硬舉",
+  "exercise_en": "trap bar deadlift",
+  "variant_en": "hex-bar deadlift floor setup",
+  "phase_en": "bottom setup with the hips lowered inside the hexagonal bar and both neutral handles gripped",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the hexagonal frame surrounding the athlete, both neutral handles, plate stacks, and the floor contact",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are planted inside the hex frame with hips and knees flexed",
+    "the chest stays lifted and the back remains neutral while both hands grip the side handles",
+    "both arms hang straight beside the torso with the head looking forward"
+  ],
+  "equipment_cues_en": [
+    "a rigid hexagonal or diamond-shaped trap bar surrounds the body on the floor",
+    "two raised neutral handles sit at the athlete's sides and connect to the frame",
+    "matching plates load the transverse sleeves outside the frame"
+  ],
+  "load_path_en": "Both hands pull the neutral handles, the handles transfer force through the hex bar and plates, and both planted feet drive the load into the floor through the hips and knees.",
+  "must_show_en": [
+    "the athlete visibly standing inside a hexagonal trap-bar frame",
+    "both side handles, straight arms, and matching plate stacks",
+    "a lowered deadlift setup with both feet on the floor"
+  ],
+  "must_not_show_en": [
+    "a straight barbell in front of the shins without a surrounding frame",
+    "a squat with the bar across the shoulders or a farmer carry lockout",
+    "floating plates, missing handles, or a frame passing through the body"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a barbell squat",
+    "a farmer carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the hex frame surround the body and expose both neutral side handles; the athlete must clearly stand inside the trap bar rather than behind a straight bar."
+}

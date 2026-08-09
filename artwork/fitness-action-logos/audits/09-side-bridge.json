@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-bridge.png",
+  "image_sha256": "66e98dc66d20eafd0213b73ffcc7ad7c71f2f782d2ec4fdf8179b4490f23eb02",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side bridge with one forearm planted beneath the shoulder, both legs extended and stacked, hips elevated, and the free hand on the upper hip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two extended legs, and two feet are complete and separated by white cuts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The supporting elbow is under the shoulder, the trunk forms a straight diagonal to the stacked ankles, and the free elbow bends to the hip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; one forearm and the outer stacked foot are the visible floor contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side body, floor contacts, elevated pelvis, and stacked legs share one coherent profile projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight travels through the straight trunk and stacked legs into the planted forearm/elbow and outer foot, with the hips visibly off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the supporting forearm, free hand, torso, two stacked legs, feet, and head readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the diagonal body, single forearm support, elevated hips, stacked legs, and hand-on-hip cue remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome exercise geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single forearm support, stacked outer foot, straight elevated body, and free hand on the hip distinguish this from a standard plank, side-lying stretch, and side jackknife."
+    }
+  }
+}

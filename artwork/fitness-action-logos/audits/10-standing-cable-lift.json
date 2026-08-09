@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-cable-lift.png",
+  "image_sha256": "a4fa17a3fac2a195ec73bccd2223a58c8dc26b85168df7d47dff7e178a9a2a5c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a low-to-high standing cable lift: both hands share one handle above one shoulder, the torso rotates upright, and one diagonal pulley-to-handle cable plus the pivoted rear foot remain readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two straight raised arms, both hand contacts, two legs, and two feet are complete without extra limbs or merged hands."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms finish overhead with coherent shoulder lines, the trunk rotates toward the raised side, the lead leg is planted, and the rear heel is visibly lifted for a foot pivot."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley and tower feed one continuous diagonal cable to one handle held by both hands; no second cable, barbell, or dumbbell is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, diagonal cable, low pulley, raised handle, rotated trunk, and staggered floor contacts share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The visible cable runs from the low pulley to the two-hand handle, both hands contact that handle, and the planted lead foot plus pivoting rear foot transfer force to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable remains visually traceable from pulley to the hand-held endpoint, white separations keep both raised arms and the handle distinct, and the cable does not pass through the head or neck."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px icon uses the owner series language: bold rounded silhouette, restrained white anatomy cuts, plain white background, monochrome equipment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low pulley, single diagonal cable, shared overhead handle, rotated stance, and lifted rear heel remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The final pixels contain no arrow, motion mark, text, color, gradient, shadow, border, stray symbol, malformed handle, floating foot, or disconnected equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low-to-high single-cable direction, one two-hand handle, and pivoted rear foot distinguish this from a high-to-low wood chop, a horizontal cable lateral raise, and a two-dumbbell overhead raise."
+    }
+  }
+}

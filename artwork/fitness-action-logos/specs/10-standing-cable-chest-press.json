@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-cable-chest-press",
+  "source_exercise_id": "Standing_Cable_Chest_Press",
+  "slug": "standing-cable-chest-press",
+  "display_name_zh": "纜繩-胸推(站姿)",
+  "exercise_en": "standing cable chest press",
+  "variant_en": "dual-cable converging chest press",
+  "phase_en": "top press with both cable handles meeting in front of the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both handles in front of the chest, both taut cables leading to separate pulleys behind, and both feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with a small staggered stance and both feet grounded",
+    "both elbows extend forward from shoulder height as the handles converge",
+    "both shoulders remain level and the ribs stay stacked over the pelvis",
+    "both hands keep equal forward pressure without twisting the hips"
+  ],
+  "equipment_cues_en": [
+    "one handle is held in each hand and the handles meet in front of the chest",
+    "two separate cables remain taut from the handles back to two chest-height pulleys",
+    "the pulleys and their frame stay behind the body and both cable paths remain continuous"
+  ],
+  "load_path_en": "Each pulley pulls through its cable into one hand and handle, across the extended arm and chest while the staggered feet and braced trunk counter the backward cable force.",
+  "must_show_en": [
+    "two distinct hands and handles meeting in front of the chest",
+    "two continuous taut cables leading to separate pulleys behind",
+    "both feet, both arms, and the upright staggered stance",
+    "a press endpoint with elbows extended, not a wide fly"
+  ],
+  "must_not_show_en": [
+    "a single cable, barbell, or dumbbell pair",
+    "a seated chest press or machine pad",
+    "arms opening wide in a fly or elbows pulling behind the torso",
+    "crossed cables around the neck or disconnected handles"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell chest press",
+    "a standing cable chest fly",
+    "a standing cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make this a dual-cable press: two separate taut lines must run from two pulleys behind the body to two handles that meet in front of the chest. Show the compact top press with both elbows extended and feet grounded; do not create a fly, row, or single cable."
+}

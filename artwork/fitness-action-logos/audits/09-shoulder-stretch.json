@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-shoulder-stretch.png",
+  "image_sha256": "93a27298592037147e3563c1bc248f82fbf52219fe88173e101948b25fb5ffd4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a straight left arm crossing horizontally in front of the chest while the right hand contacts and holds the left wrist/forearm."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with a visible hand-to-wrist contact, two legs, and two feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left elbow stays straight across the chest, the right arm bends at the contact point, and the shoulders/head remain level without a neck tilt."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the right hand-to-left wrist/forearm contact is the only load interface."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body and cross-body arms use one projection with no limb or object passing through the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right hand pulls the straight left wrist inward across the chest while the torso and both feet provide a stable base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the horizontal left arm, right hand contact, torso, legs, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's black rounded silhouette, featureless head, restrained white cuts, plain background, and centered square frame."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the cross-body arm, assisting hand, upright torso, and two feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white exercise geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight left arm crossing the chest and explicit right-hand wrist contact distinguish this from a side wrist pull, triceps stretch, and side-neck stretch."
+    }
+  }
+}
