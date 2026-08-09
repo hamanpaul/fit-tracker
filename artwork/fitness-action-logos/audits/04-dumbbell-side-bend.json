@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-side-bend.png",
+  "image_sha256": "5f23323e847ff6751bf4c8a14f475540c839a527f70bb2808d6478ed448fe069",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing athlete laterally flexed at the waist, one dumbbell hanging on the loaded side, and the opposite hand bracing the waist."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, bent torso, two arms with separate hands, two straight legs, and two planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The bend is isolated to the waist with the head following the trunk, both knees softly extended, and no implausible forward hinge or twist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One complete dumbbell has aligned plates and a handle connected to the lowered hand; the bracing hand is empty and remains on the waist."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, dumbbell, hips, feet, and ground contacts share one projection without a mismatched side-view weight."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell is connected to the lowered hand and creates a visible lateral load on that straight arm while both feet carry the floor reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the bracing hand at the waist, the loaded arm, the dumbbell, both legs, and both feet against the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the owner-reference black rounded silhouette, circular head, white separation, monochrome palette, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the lateral trunk angle, one low dumbbell, waist hand, and planted stance remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black and white shapes only; no text, watermark, color, gradient, shadow, malformed glyph, or scenery appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-sided low dumbbell, opposite hand on the waist, and isolated lateral bend distinguish this from a row, suitcase deadlift, overhead side bend, or side plank."
+    }
+  }
+}

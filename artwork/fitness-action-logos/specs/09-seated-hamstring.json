@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-hamstring",
+  "slug": "seated-hamstring",
+  "source_exercise_id": "Seated_Hamstring",
+  "source_index": 4,
+  "batch": 9,
+  "display_name_zh": "腿後肌(坐姿)",
+  "exercise_en": "seated hamstring stretch",
+  "variant_en": "bilateral seated straight-leg forward-fold stretch",
+  "phase_en": "the held forward-fold stretch with both legs extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing two parallel extended legs, both heels, both reaching arms, and the seated pelvis",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both legs extend straight forward with separate planted heels",
+    "both knees remain straight and the feet stay side by side",
+    "the torso hinges forward from the hips with a long controlled back",
+    "both arms reach toward the ankles while remaining visibly separate"
+  ],
+  "equipment_cues_en": [
+    "the floor or a thin mat supports the seated pelvis and both heels",
+    "no strap, barbell, dumbbell, cable, bench, or machine is used"
+  ],
+  "load_path_en": "Bodyweight transfers through the seated pelvis and both extended heels into the floor or mat, while the reaching hands extend toward the ankles to maintain the bilateral hamstring stretch.",
+  "must_show_en": [
+    "two straight legs with two distinct heels",
+    "a bilateral forward hip hinge",
+    "both hands reaching toward the ankles",
+    "a seated pelvis rather than a standing or lying body"
+  ],
+  "must_not_show_en": [
+    "one knee bent or one ankle crossed over the opposite knee",
+    "a belt or rope looped around a foot",
+    "a rounded collapsed spine with no hip hinge",
+    "a standing toe-touch"
+  ],
+  "confusion_set_en": [
+    "a unilateral seated floor hamstring stretch",
+    "a seated hamstring and calf stretch with a belt",
+    "a standing toe-touch stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve a clear gap between the two extended legs and between both reaching arms so the bilateral seated stretch remains readable at icon size."
+}

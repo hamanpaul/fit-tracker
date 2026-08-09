@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-straight-raises-on-incline-bench.png",
+  "image_sha256": "2bd365dc63caef3936656f81afefe4f826c02ac8201890ccc53eaad2cd1f1fd6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a prone athlete on a sloped incline bench with straight arms raising a loaded bar clear in front of the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, both long arms and hands, and both lower limbs are visible without extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows stay straight, shoulders elevate the bar, and the prone trunk follows the incline pad without a dislocated joint."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded straight bar has both plate stacks, both hands contact the shaft, and the incline bench supports the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The sloped bench, prone body, transverse bar, and plate stacks share one three-quarter-rear projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Hands suspend the bar while the chest and hips contact the incline pad and the lower body rests along the support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps around the head and between both arms and legs preserve limb readability."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference monochrome silhouette, rounded geometry, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the incline silhouette, straight raised arms, and barbell ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The prone incline support and locked straight-arm raise separate it from a pullover or incline press."
+    }
+  }
+}

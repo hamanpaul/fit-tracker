@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch-shrug",
+  "source_exercise_id": "Snatch_Shrug",
+  "slug": "snatch-shrug",
+  "display_name_zh": "槓鈴-抓舉聳肩",
+  "exercise_en": "barbell snatch shrug",
+  "variant_en": "wide-grip mid-thigh shrug",
+  "phase_en": "top of the shrug with the bar hanging at mid-thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps both hands, the raised shoulders, the hanging bar, and both plate stacks distinct",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet are planted with the torso straight and inclined slightly forward",
+    "both shoulders are visibly elevated toward the ears",
+    "both arms hang straight from the shoulders with the elbows locked",
+    "the hips and knees remain only slightly flexed rather than dropping into a squat"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell hangs in front of the mid-thigh with a wide overhand or hook grip",
+    "both hands contact the same shaft outside the hips",
+    "matching plate stacks remain aligned on one transverse bar axis"
+  ],
+  "load_path_en": "The hanging bar loads both hands and straight arms, the elevated shoulders and upper back carry the shrug, and both planted feet transfer the body force into the ground.",
+  "must_show_en": [
+    "the bar hanging at mid-thigh",
+    "both shoulders visibly raised toward the ears",
+    "both straight arms and the wide grip",
+    "both feet and both plate stacks"
+  ],
+  "must_not_show_en": [
+    "bent elbows or elbows pulled high like a high pull",
+    "a deep squat or a full snatch catch",
+    "the bar overhead or behind the back",
+    "a disconnected bar or missing hand"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell shrug",
+    "a snatch pull",
+    "a barbell high pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize shoulder elevation only: keep both elbows straight, the bar at mid-thigh, and the torso in a slight forward Olympic-lifting setup rather than a jump or pull."
+}

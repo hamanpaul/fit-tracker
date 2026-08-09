@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a prowler sprint, specifically the loaded prowler sled sprint.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-drive with one foot pushing against the ground and the opposite leg recovering from a low three-quarter rear view that separates both hands on the sled handles, both feet, and the sled runners. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso leans forward in a strong straight line from head through hips, both arms stay extended into the handles while the shoulders drive forward, and one leg pushes long against the ground and the other knee lifts for a short recovering step. Equipment geometry: a compact loaded prowler sled has two upright handles and low runners on the floor, both hands contact separate handles at the same height, and the sled remains directly in front of the athlete and aligned with the forward travel path. Load and contact path: The planted foot drives into the ground, the straight arms transfer that force through both hands into the handles, and the handles move the loaded sled through its runners across the floor.
+
+Identity cues that must remain visible: both hands gripping the two sled handles, a forward-driving lean with one clear pushing foot and one recovering foot, and the sled runners contacting the floor in front of the athlete. The icon must be recognizable as a prowler sprint within three seconds and must not be confused with a free sprint, a backward sled drag, and a farmer carry.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an upright free sprint with no sled contact, a disconnected handle or a sled floating above the floor, and a backward sled drag or a seated sled position; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the sled clearly in front of the athlete and make the diagonal drive line from the rear foot through the hands unmistakable.

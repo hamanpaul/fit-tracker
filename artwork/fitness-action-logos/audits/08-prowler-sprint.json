@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-prowler-sprint.png",
+  "image_sha256": "e87b468b80d962d40ae55ea916c52ab7354b400b01b128b98274b5b6cb80867c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an athlete leaning forward behind a compact loaded prowler, gripping both upright handles while one foot drives and the other recovers."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette has one round head, one torso, two arm branches ending at separate handles, and two distinct legs and feet with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees form a believable drive stance, both elbows remain extended toward the handles, and no joint crosses or reverses unnaturally."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both handles visibly join the sled frame, the loaded plate stack sits on the sled, and the sled runners remain one connected floor-contact assembly."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, handles, plate stack, frame, and runners share the same three-quarter rear projection with coherent depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands touch the handles, the driving foot touches the floor, and the sled runners touch the floor in front of the athlete."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two hand contacts, driving leg, recovering leg, and sled boundary remain separately readable despite the rear three-quarter overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels are a centered black rounded silhouette on white with a featureless round head, restrained white separation, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The high-contrast diagonal athlete, two handles, loaded sled, and two-foot drive silhouette remain identifiable when visually reduced."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The inspected PNG has no text, caption, border, color, gradient, shadow, or malformed glyph-like artifact; corners are clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-hand push into a loaded sled with runners and a recovering step distinguishes this from a free sprint, backward drag, or farmer carry."
+    }
+  }
+}

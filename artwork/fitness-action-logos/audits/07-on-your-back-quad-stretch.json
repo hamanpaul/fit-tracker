@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-on-your-back-quad-stretch.png",
+  "image_sha256": "099627669de9a676b8ba70a5924030125be8745384af85634d03fff1f11c2ce1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a supine body supported on a flat bench, one leg extended on the bench, the other hanging with a bent knee, and a hand holding the hanging foot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette shows one head, torso, two distinct arm contours, one straight supported leg, and one bent hanging leg with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hanging knee is flexed toward the hand-held foot, the supported leg remains straight, and the shoulder-to-elbow-to-hand path is continuous without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench has one continuous top, two coherent supports, and no frame intersects the body or the hanging limb."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench, supine body, legs, and hand-to-foot contact share one consistent slight side projection with no incompatible equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and supported leg contact the bench, the hanging hand contacts the top of the bent foot, and the bench supports the pose through both legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the far arm along the bench, the near arm reaching down, the two legs, and the hanging foot from the bench edge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered square black pictogram, featureless round head, smooth rounded geometry, restrained white separation, and the owner-reference monochrome treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, supine body, hanging bent leg, and hand-to-foot stretch contact remain readable as one held quadriceps stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, label, gradient, shadow, color, watermark, malformed glyph, disconnected bench part, or stray object appears in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat bench support, supine orientation, one leg hanging over the edge, and hand-held foot distinguish this from a standing, prone, or side-lying quadriceps stretch."
+    }
+  }
+}

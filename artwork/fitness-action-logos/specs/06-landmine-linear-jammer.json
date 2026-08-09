@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-landmine-linear-jammer",
+  "slug": "landmine-linear-jammer",
+  "source_exercise_id": "Landmine_Linear_Jammer",
+  "display_name_zh": "槓鈴-地雷管直線爆發推舉",
+  "exercise_en": "landmine linear jammer",
+  "variant_en": "explosive two-hand landmine squat-to-press",
+  "phase_en": "full extension after the drive, with the handle pushed away from the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the floor pivot, the diagonal bar, and the full body in one projection",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the hips, knees, and ankles are extended from an athletic stance",
+    "the torso is braced and upright after driving out of the squat",
+    "both elbows are extended along the same line as the rising bar"
+  ],
+  "equipment_cues_en": [
+    "one weighted bar is anchored to a visible floor landmine pivot",
+    "both hands hold a common handle attachment at the free end",
+    "the continuous bar rises diagonally from the pivot toward the extended arms with plates aligned to it"
+  ],
+  "load_path_en": "Force travels from both feet through the extended legs and torso into both hands, then through the handle and bar to the fixed landmine pivot.",
+  "must_show_en": [
+    "the floor pivot and one continuous rising bar",
+    "both hands joined on the handle attachment",
+    "the full-body extension from feet through hips to straight arms"
+  ],
+  "must_not_show_en": [
+    "a deep squat frozen without the explosive press",
+    "a detached bar or floating handle",
+    "the bar passing through the head, neck, or torso",
+    "two independent dumbbells instead of one anchored bar"
+  ],
+  "confusion_set_en": [
+    "a landmine 180 rotation",
+    "a barbell push press",
+    "a clean and jerk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the single diagonal bar mechanically connected to the floor pivot and place the handle in front of the body so the explosive lower-body drive is unmistakable."
+}

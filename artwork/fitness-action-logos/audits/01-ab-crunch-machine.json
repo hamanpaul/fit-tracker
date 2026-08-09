@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-ab-crunch-machine.png",
+  "image_sha256": "1c7ce149483f71a18c1a9a3dff6e9f90aacdcd24beb3e9583147025f300d3f21",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated body curling forward on a compact abdominal machine, with upper arm pads and lower foot pads visible."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, two bent arms and elbows, and two legs and feet are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows bend onto the upper pads, hips and knees flex toward the lower pads, and the spine folds forward without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat, back support, upper arm pads, lower foot pads, and frame linkages are visibly connected; no machine component floats."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The person, seat, pads, and frame share one consistent three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis sits on the seat, elbows and feet contact the dedicated pads, and the forward trunk curl has a clear transfer path into the machine."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate forearms from the upper pads and legs from the foot pads while retaining the seat and frame topology."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the bold rounded black pictogram, featureless head, white background, and restrained detail of the canonical series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction retains the seated person, forward curl, seat, and pad arrangement."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white machine pictogram; no text, glyphs, scenery, watermark, or stray artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seat, connected frame, arm pads, foot pads, and forward trunk curl distinguish this movement from a floor crunch or leg raise."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-adductor.png",
+  "image_sha256": "116a9f761d1c5770719f52ec5fe8591c4817094fcb49f4029ffef38cab2af36b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a prone body on forearms with one leg opened and its inner thigh supported on a cylindrical roller."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both forearms, and both legs and feet are distinguishable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The supporting leg extends behind the body while the working hip opens and the knee bends toward the roller with safe continuous joint geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A cylindrical roller visibly contacts the inner thigh and rests on the floor; it is grounded and not floating beside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The prone body, roller, and floor share one consistent three-quarter floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The forearms and opposite leg support the body while the opened leg transfers weight through its inner-thigh contact into the grounded roller."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes both forearms, the pelvis, the opened leg, and the roller while preserving the thigh-to-roller contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the same bold rounded black silhouette, featureless head, white background, and generous margins as the canonical series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the prone body, opened leg, and roller relationship."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white pictogram; no text, glyphs, scenery, watermark, or visible generation artifact is present."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inner-thigh roller contact and prone opened-leg posture distinguish this movement from calf rolling or an outer-thigh roll."
+    }
+  }
+}

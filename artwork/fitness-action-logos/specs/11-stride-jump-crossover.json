@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-stride-jump-crossover",
+  "source_exercise_id": "Stride_Jump_Crossover",
+  "slug": "stride-jump-crossover",
+  "display_name_zh": "跨步跳交叉",
+  "exercise_en": "stride jump crossover",
+  "variant_en": "lateral box stride-jump crossover",
+  "phase_en": "takeoff with one foot pressing on the box and the opposite knee driving across the box",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view exposing the box top, one planted takeoff foot, and the lateral crossover path",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the inside foot is planted near the edge of the box top while the opposite knee lifts across the body",
+    "the hips and torso rise from a single-leg drive with both arms swinging upward",
+    "the trailing foot leaves the floor and remains clearly separated from the box"
+  ],
+  "equipment_cues_en": [
+    "a sturdy rectangular plyometric box has a readable top surface and near side",
+    "one shoe contacts the top surface close to its lateral edge",
+    "an open floor gap on the opposite side shows the intended crossover travel"
+  ],
+  "load_path_en": "The planted foot drives into the box top to launch the body laterally; the free leg and both arms counterbalance while the box supports only the takeoff foot.",
+  "must_show_en": [
+    "the box with one foot planted on its top",
+    "the opposite knee driving upward and across the box",
+    "a clear airborne or takeoff gap between the trailing foot and floor"
+  ],
+  "must_not_show_en": [
+    "both feet planted on the floor in a static stance",
+    "a simple step-up with no crossover knee drive",
+    "a foot passing through the box or a box hidden behind the body"
+  ],
+  "confusion_set_en": [
+    "a lateral box step-up",
+    "a skater jump",
+    "a split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one crisp takeoff frame: one foot presses the box, the opposite knee crosses upward, and the open side of the box makes the lateral jump direction obvious."
+}

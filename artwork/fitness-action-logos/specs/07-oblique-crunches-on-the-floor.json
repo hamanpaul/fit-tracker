@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-oblique-crunches-on-the-floor",
+  "slug": "oblique-crunches-on-the-floor",
+  "source_exercise_id": "Oblique_Crunches_-_On_The_Floor",
+  "display_name_zh": "徒手-腹斜肌捲腹(地板)",
+  "exercise_en": "oblique crunch",
+  "variant_en": "side-lying floor oblique crunch",
+  "phase_en": "top contraction with the left elbow lifted toward the left side",
+  "view_family": "side",
+  "view_description_en": "a clean side view of the right-side-lying body with the knees slightly bent",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body lies on the right side with both legs stacked",
+    "both knees remain slightly bent and the hips stay on the floor",
+    "the left shoulder and rib cage curl upward toward the left hip while the lower torso stays supported"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used",
+    "the right side of the torso and the stacked legs contact the floor"
+  ],
+  "load_path_en": "The abdominal contraction lifts the left shoulder and elbow toward the left hip while the right side of the torso and the stacked legs remain supported by the floor.",
+  "must_show_en": [
+    "a side-lying body with both legs visibly stacked",
+    "the left hand behind the head and the left elbow raised",
+    "a clear lateral curl toward the left hip"
+  ],
+  "must_not_show_en": [
+    "a supine straight-ahead crunch",
+    "a seated or standing side bend",
+    "a second person, extra limbs, or equipment"
+  ],
+  "confusion_set_en": [
+    "a standard supine crunch",
+    "a side plank",
+    "a standing cable side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the right-side-lying setup as one representative side only; keep the left hand behind the head and make the elbow-to-hip curl the dominant silhouette cue."
+}

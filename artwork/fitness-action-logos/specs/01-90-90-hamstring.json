@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "01-90-90-hamstring",
+  "source_exercise_id": "90_90_Hamstring",
+  "slug": "90-90-hamstring",
+  "display_name_zh": "徒手-90/90腿後肌伸展",
+  "exercise_en": "90/90 hamstring stretch",
+  "variant_en": "supine single-leg 90/90 hamstring stretch at top extension",
+  "phase_en": "the top repetition position after extending the previously bent leg straight upward while the other leg stays extended along the floor",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a supine person with one straight raised leg and one straight floor leg",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the round head is joined to the upper torso by a solid visible neck bridge, and the head, neck, back, and pelvis remain visibly connected and supported on the floor",
+    "one hip remains flexed to roughly 90 degrees while that knee is fully extended and the leg reaches straight upward",
+    "the opposite leg stays straight along the floor with the ankle relaxed and both arms resting beside the torso"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports the back, pelvis, and the extended leg"
+  ],
+  "load_path_en": "The floor supports the supine pelvis while the raised leg is held in a controlled hamstring stretch and the opposite heel remains grounded.",
+  "must_show_en": [
+    "one straight leg raised upward from a roughly 90-degree hip flexion with the knee visibly extended",
+    "the other leg extended straight on the floor",
+    "a solid black head-to-neck-to-shoulder connection with the head, back, and pelvis resting on the floor"
+  ],
+  "must_not_show_en": [
+    "both legs raised symmetrically",
+    "a standing toe-touch or seated forward fold",
+    "the raised leg remaining bent in the 90/90 starting position",
+    "a floating or disconnected head and neck",
+    "a deeply bent floor leg that hides the single-leg setup"
+  ],
+  "confusion_set_en": [
+    "a double-leg hamstring stretch",
+    "a supine leg raise",
+    "a bicycle crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the static top-extension identity pose from the source instructions: the previously bent leg is now straight at the knee and reaches upward, while the other leg stays straight on the floor. Render the round head at the left end of the body with a thick solid black neck bridge touching both the head and upper torso or shoulder; the head must be one connected body component with no white gap, floating circle, or detached neck. Do not depict the detached-head failure, the 90/90 starting position, the repetition transition, or a side switch."
+}

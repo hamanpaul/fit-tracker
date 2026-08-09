@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated glute stretch, specifically the seated figure-four forward-lean stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held forward-lean stretch with one ankle crossed over the opposite knee from a three-quarter front view that exposes the crossed ankle, open knee, seated pelvis, and both lower legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject sits on the floor with both knees bent and the support foot planted, the right ankle rests across the left knee with the right knee opened outward, the torso leans forward from the hips over the crossed right leg, and both arms remain visibly separate alongside the torso without hiding the crossed-leg outline. Equipment geometry: a thin mat supports the seated pelvis and the planted support foot, and no external weight, bench, cable, or machine is present. Load and contact path: Bodyweight is supported by the seated pelvis and planted left foot through the mat, while the crossed right ankle and open knee create the glute stretch and the source's partner would brace the shoulders.
+
+Identity cues that must remain visible: the right ankle visibly crossed over the left knee, the open right knee and planted left support foot, a forward hip hinge over the crossed leg, and a single seated subject with both arms readable. The icon must be recognizable as a seated glute stretch within three seconds and must not be confused with a seated floor hamstring stretch, a seated hamstring stretch with both legs extended, and a seated hip adductor stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet flat with symmetrical knees like an ordinary seated pose, legs crossed only at the shins or ankles without the ankle-over-knee figure-four, a standing or lying glute stretch, and a second full person or extra arms for the partner; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the ankle-over-opposite-knee figure-four silhouette unmistakable; represent the source's partner brace only by the subject's held forward posture, with no second person or extra hands.

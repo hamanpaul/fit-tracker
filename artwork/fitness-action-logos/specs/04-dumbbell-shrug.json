@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-shrug",
+  "slug": "dumbbell-shrug",
+  "display_name_zh": "啞鈴-聳肩",
+  "exercise_en": "dumbbell shrug",
+  "variant_en": "standing bilateral dumbbell shrug",
+  "phase_en": "top contraction with the shoulders elevated",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that clearly separates both straight arms, both dumbbells at the sides, both shoulders, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright and braced with the head centered over the spine",
+    "both shoulders are visibly elevated toward the ears while the arms remain straight and relaxed",
+    "both elbows and wrists stay extended with the hands hanging directly below the shoulders",
+    "both feet are planted at a stable hip-width stance"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell hangs from each hand beside the outer thighs",
+    "both dumbbell handles remain vertical with the weight bodies below the hands and clear of the legs"
+  ],
+  "load_path_en": "Each dumbbell loads a relaxed hand and straight arm, the force lifts through the shoulder girdle and upper trapezius while the torso stays upright, and both feet transfer the body reaction into the floor.",
+  "must_show_en": [
+    "both shoulders raised while both arms remain straight",
+    "two dumbbells hanging beside the thighs with both hands visibly connected",
+    "both feet planted and the torso upright"
+  ],
+  "must_not_show_en": [
+    "bent elbows, curling forearms, or dumbbells lifted in front of the body",
+    "a walking stride, a shrug with a barbell, or a missing dumbbell",
+    "a lateral tilt, torso swing, or shoulders rotating into an upright row"
+  ],
+  "confusion_set_en": [
+    "a dumbbell farmer walk",
+    "a dumbbell upright row",
+    "a dumbbell lateral raise",
+    "a standing dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The identity cue is shoulder elevation with straight arms. Keep both dumbbells beside the thighs and do not raise the hands, bend the elbows, or add a walking step.",
+  "source_exercise_id": "Dumbbell_Shrug"
+}

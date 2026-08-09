@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-kneeling-squat.png",
+  "image_sha256": "01a6afb000bdaa3c7f326fb340174053147ced850625d38bcc8a193d32ff6317",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素可見槓鈴置於上背、髖部坐向腳跟且雙膝在地，三秒內可辨識跪姿槓鈴深蹲。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右兩臂與握槓手、左右折疊腿與雙腳均可分辨，未見多肢或缺肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘屈曲朝向槓鈴，髖膝深屈並保持跪姿；肩、肘、髖、膝輪廓沒有不可能的扭轉。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "槓身連續穿過左右配重片，左右手均接觸槓身；配重片沒有漂浮或斷接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "槓身與兩端配重採一致的三分之四後視透視，人體、槓軸與地面支撐方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素顯示槓身接觸上背、雙手穩定槓身，雙膝與小腿/腳在地面承接支撐。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "前臂、軀幹、兩側折腿與雙腳由白色分隔切線分開，遮擋後仍能讀出左右肢體。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心剪影、白底、無陰影且留白比例與 owner style reference 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小觀察仍保留槓鈴、上背接觸、跪姿輪廓與雙端配重等主要識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素為乾淨黑白圖，無文字、假字、邊框、漸層、彩色雜訊或異常碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "上背槓位與雙膝落地清楚，未讀成前蹲、站姿背蹲或俯身早安式動作。"
+    }
+  }
+}

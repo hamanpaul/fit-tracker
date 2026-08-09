@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a quadriceps stretch, specifically the supine bench-edge quadriceps stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held stretch with one knee bent and the top of that foot held by the same-side hand from a clean side view of a supine body supported on a flat bench with one limb hanging beyond the edge. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso and one leg lie supported on a flat bench or step, the hanging knee is bent while the lower back stays neutral rather than arched, and the same-side hand reaches down to hold the top of the hanging foot. Equipment geometry: a simple flat bench or step supports the torso and the straight leg, and the bent hanging foot and the same-side hand maintain a clear stretch contact. Load and contact path: The bench supports the back and one leg, while the hand holds the hanging foot and the bent knee creates the quadriceps stretch without lifting the lower back from the support.
+
+Identity cues that must remain visible: a flat bench edge beneath the supine torso, one leg hanging past the edge with its knee bent, and the hand-to-top-of-foot hold and a neutral lower-back line. The icon must be recognizable as a quadriceps stretch within three seconds and must not be confused with a prone quadriceps stretch, a side-lying quadriceps stretch, and a seated hamstring stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing quad stretch, both legs fully supported on top of the bench, and a strongly arched lower back or a knee forced straight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one representative hanging side only; keep the bench edge, bent knee, and hand-to-foot contact readable as a held stretch rather than a dynamic leg raise.

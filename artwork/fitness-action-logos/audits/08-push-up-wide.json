@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-up-wide.png",
+  "image_sha256": "27c70b0b1efcd4efc0234a34362a153fb4a7d47b0ed8409750114d5f30e6299a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one low push-up with chest close to the floor, palms far wider than the shoulders, elbows bent outward, and toes grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final redraw has one round head, two arms ending in two separate wide palms, and two rear legs ending in two distinct toe contacts with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders, elbows, hips, knees, and ankles form a plausible straight-plank push-up chain with flexed elbows and level hips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; both palms and both toes contact the same floor plane and no object intersects the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter floor view keeps the head, torso, hands, feet, and floor on one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both wide palms and both toes visibly support the body while the chest remains just above the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two wide hands, both elbows, the straight torso, and two distinct rear feet remain separate despite the low overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses a bold black rounded silhouette, featureless round head, white background, and restrained white separation consistent with the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The wide-palm stance, low chest, plank body, and two-foot rear support remain recognizable at reduced icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, scene, or malformed detached glyph appears; the background is clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visibly wide hand spacing and floor-only straight-plank posture distinguish this from standard, close-grip, and equipment-supported push-ups."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch-from-blocks.png",
+  "image_sha256": "3cb473eeb9e34a4a15ae7c73fb8b9b2a1680ce386d280c17b4e115fb6ccf43b7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Two equal blocks directly under the bar ends and a visible lift-off gap make the block-start snatch unmistakable; the wide-grip hinged setup is readable immediately."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms end at distinct bar contacts, both legs and feet are visible below the torso, and the single head and torso contain no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed in a controlled first-pull setup, the elbows stay straight, and both legs connect continuously to grounded feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight shaft connects both hands and both plate stacks; each plate stack sits over its own equal block with a readable gap and no disconnected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, bar, paired plates, and both blocks share a consistent near-three-quarter projection; the supports are aligned under the bar ends."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly lift the shaft while the feet contact the floor; the bar-to-block gaps show the bar is leaving the supports rather than floating independently."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and both thighs from the shins; both blocks and both feet remain visually distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the owner reference's bold rounded black silhouette, round head, white separation treatment, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the bar, two plate stacks, two rectangular blocks, hinged body, and two feet remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, lettering, border, gradient, shadow, stray scenery, or malformed glyph appears; the corners remain clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two equal lifting blocks and lift-off gap distinguish this from a floor snatch, hang snatch, and overhead catch; no block is missing or unequal."
+    }
+  }
+}

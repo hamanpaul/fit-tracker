@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-over-one-arm-long-bar-row.png",
+  "image_sha256": "38fefd4cacc25070da60933095359a9d48e5be3f581b52e3909302a08d665f3f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The final redraw clearly shows a hip-hinged athlete, one hand pulling the loaded bar end to the lower chest, and the other hand braced on the knee."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two separated arms and hands, a round head, torso, two legs, and two planted feet; the first one-hand-only render was discarded."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hinge, slightly flexed knees, close working elbow, and braced free arm form a mechanically coherent row position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar runs from the loaded free end at the lower chest to a visibly fixed floor stop; plates are confined to the free end and no cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The anchored bar is foreshortened toward the three-quarter view and remains aligned with the athlete's hand, plates, and floor stop."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working hand contacts the bar behind the plate stack, the free hand contacts the knee, the plates meet the lower-chest area, and the bar contacts its floor anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The redraw's white cuts separate both forearms/hands, the bar, plate stack, knee brace, and both feet; no limb is hidden enough to change the one-arm identity."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels match the owner style reference in bold rounded black silhouette, round head, white cuts, white background, and square whitespace."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The anchored bar diagonal, single working hand, knee brace, plate stack, hinge, and two-foot stance remain distinct at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, duplicate limb, malformed glyph, or disconnected plate artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One hand on the bar, the opposite hand on the knee, one anchored bar end, and one loaded free end distinguish this from a two-arm row, dumbbell row, or RDL."
+    }
+  }
+}

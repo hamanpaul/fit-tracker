@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-straight-arm-pulldown.png",
+  "image_sha256": "c3c0a910dfeeb0b53931a3cdba44de23d71b0ea626636ec1263869424516ba72",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a forward hip hinge, long arms holding the bar beside both thighs, and a high-pulley cable; the icon reads as a straight-arm pulldown."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two separated arms with both hands, and two legs with separate planted feet are visible; no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are hinged, knees softly flexed, elbows remain nearly straight, and the spine follows a coherent braced hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar is held by both hands, a continuous cable rises from its center through the upper pulley, and the machine frame reaches the weight stack."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, straight bar, cable, pulley, frame, and stack share one centered three-quarter pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar, both feet contact the floor, and the cable connects the bar to the pulley and stack."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both forearms, hands, thighs, shins, and feet readable despite overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference black silhouette, round head, rounded geometry, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail still preserves the hinged body, bar at thighs, cable, and weight-stack silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar-at-thighs straight-arm pose and overhead cable distinguish it from a lat pulldown, cable row, or dumbbell pullover."
+    }
+  }
+}

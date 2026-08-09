@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-seated-box-jump.png",
+  "image_sha256": "86783ad0a3df88e62b0d9312f814f61b9caae1e5fdab5a7d2b69eb002e0e0ba4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the athlete leaving the bench with both feet airborne, a chest-held dumbbell, and a solid target box ahead; the seated box-jump identity is immediate."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two bent arms, two distinct bent legs, and two separate feet are visible without extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed for takeoff, ankles point toward the box, and both elbows remain plausibly bent around the chest-held weight."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench is behind the athlete, the box is ahead on the same floor plane, and the single dumbbell has a continuous visible relationship to both hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body, bench, box, and floor edges share one coherent depth direction; no front-view equipment is pasted onto the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell is held against the chest by both hands, while the bench marks the starting support and both feet are clearly airborne during the forward takeoff."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts preserve both arm and leg contours, and the bench and box remain separate from the athlete silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference monochrome filled silhouette, round head, rounded equipment geometry, white separation, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the supplied 1254px square and reduced visual read, the airborne feet, bench, box, and chest weight remain distinct identity anchors."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a clean white background with black shapes only; no text, watermark, gradient, shadow, glyph fragments, or decorative scene marks appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bench behind the airborne two-foot takeoff and box ahead distinguish this from a standing box jump, step-up, goblet squat, or unboxed vertical jump."
+    }
+  }
+}

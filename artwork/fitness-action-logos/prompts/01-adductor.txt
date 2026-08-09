@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a adductor foam roll, specifically the prone single-leg inner-thigh foam rolling.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the supported rolling position with one inner thigh resting on the foam roller from a low three-quarter front view of a prone person with one hip opened and the foam roller under the inner thigh. The body must be anatomically coherent and mechanically believable. Body mechanics: the person lies face down with the forearms or hands supporting the upper body, one hip is opened outward so the bent leg exposes its inner thigh, and the opposite leg stays extended on the floor for balance. Equipment geometry: one short cylindrical foam roller lies across the floor under the inner thigh, the inner thigh bears weight on the roller rather than the knee or shin, and the roller remains separate from the torso and aligned under the working thigh. Load and contact path: Body weight transfers from the supported torso and opposite leg through the opened hip into the inner thigh resting on the foam roller.
+
+Identity cues that must remain visible: a prone body with one leg opened to expose the inner thigh, the foam roller visibly contacting the inner thigh, and the opposite leg and the upper-body support remaining on the floor. The icon must be recognizable as a adductor foam roll within three seconds and must not be confused with a quadriceps foam roll, an outer-thigh foam roll, and a side lunge stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the roller under the spine, knee, or outer thigh, a standing adductor stretch, and a seated leg press or a loose roller not touching the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a clear inner-thigh contact patch and an opened-leg silhouette; keep the foam roller simple and cylindrical with no fitness-room scene.

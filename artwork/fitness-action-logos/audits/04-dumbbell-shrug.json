@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-shrug.png",
+  "image_sha256": "8e73e15bbedef9ae4215151c73b91724e6646faf76a8d7ab43fdd15c71646598",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing athlete with both shoulders elevated, both arms straight, and one dumbbell hanging at each side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two elevated shoulders, two straight arms, two hands, two legs, and two feet are distinct and complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and wrists remain extended, shoulders elevate toward the ears, hips and knees stay upright, and both ankles meet the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand connects to a complete vertical dumbbell with a handle and two aligned weight bodies; neither weight floats or merges with the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered three-quarter front body and paired dumbbells use matching symmetry and depth, with both weights beside the outer thighs."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly support the dumbbell handles, the straight arms descend from elevated shoulders, and both feet provide the floor reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep each dumbbell handle, weight plates, hand, arm, thigh, and foot readable against the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the owner-reference monochrome filled pictogram, rounded head and weight geometry, white cuts, and restrained margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the shoulder elevation and two side-hanging dumbbells remain clear identity cues."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white with no text, watermark, color, gradient, shadow, malformed lettering, or decorative objects."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight arms and weights beside the thighs with elevated shoulders distinguish this from a farmer walk, upright row, lateral raise, or curl."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-pull-through.png",
+  "image_sha256": "3ee78de16af6ae7bfe61fc8b7f73b59a27f1e87e0d113d271e9a39a345259a39",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep hip hinge with straight arms holding a rope between the legs and a low pulley behind the athlete."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, torso, two arm paths converging at the rope, and two separate planted legs are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips move behind the heels, knees stay moderately flexed, elbows remain straight, and the spine follows a controlled hinge line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The low pulley connects to a continuous cable, the cable reaches the rope attachment, and both hands visibly hold the rope between the thighs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, low pulley, cable, rope, floor, and contact points use one side-biased three-quarter rear perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the rope, the cable runs from the pulley to the handle, and both feet contact the floor in the wide stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts preserve the torso-to-arm boundary, both feet, the rope grip, and the cable line through the leg overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the same centered black rounded pictogram treatment, white background, featureless head, and restrained white cuts as the batch style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The bent-hip silhouette, between-leg rope, low pulley, and planted feet remain distinguishable at reduced icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, frame clutter, or malformed glyph artifacts are visible; the background is clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low rear pulley and rope routed between the legs make the icon read as a cable pull-through rather than a kettlebell swing, RDL, or row."
+    }
+  }
+}

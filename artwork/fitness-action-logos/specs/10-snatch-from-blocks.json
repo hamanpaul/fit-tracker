@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch-from-blocks",
+  "source_exercise_id": "Snatch_from_Blocks",
+  "slug": "snatch-from-blocks",
+  "display_name_zh": "槓鈴-架上抓舉",
+  "exercise_en": "barbell snatch from blocks",
+  "variant_en": "mid-thigh block start",
+  "phase_en": "initial pull as the bar rises from mid-thigh blocks",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that makes the two equal blocks, bar ends, and the lifter's wide setup all readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are flexed with the torso inclined and the chest lifted",
+    "the shoulders stay slightly ahead of the bar while both arms remain straight",
+    "both feet are planted under the hips with the toes turned out slightly",
+    "the head and neck remain clear of the bar path"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell starts at mid-thigh height on two equal lifting blocks",
+    "both hands take a wide snatch grip while the bar stays close to the thighs",
+    "the bar is shown just above the blocks with matching plate stacks on one axis"
+  ],
+  "load_path_en": "Both hands lift the bar from its block-supported starting height; force travels through the straight arms, braced torso, hips, knees, and both feet while the two blocks remain beneath the bar ends.",
+  "must_show_en": [
+    "two equal blocks directly beneath the bar ends",
+    "a small lift-off gap between the bar and blocks",
+    "the wide grip with both arms straight",
+    "both planted feet and the bar's matching plate stacks"
+  ],
+  "must_not_show_en": [
+    "a barbell starting on the floor",
+    "an overhead catch or front-rack finish",
+    "unequal, missing, or disconnected blocks",
+    "the bar far in front of the legs or bent elbows"
+  ],
+  "confusion_set_en": [
+    "a full snatch",
+    "a hang snatch",
+    "a snatch pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two blocks unmistakable and equal in height, place the bar at mid-thigh height, and show a small lift-off gap rather than a floor start or overhead catch."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell shrug, specifically the standing bilateral dumbbell shrug.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the shoulders elevated from a three-quarter front standing view that clearly separates both straight arms, both dumbbells at the sides, both shoulders, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright and braced with the head centered over the spine, both shoulders are visibly elevated toward the ears while the arms remain straight and relaxed, both elbows and wrists stay extended with the hands hanging directly below the shoulders, and both feet are planted at a stable hip-width stance. Equipment geometry: one dumbbell hangs from each hand beside the outer thighs, and both dumbbell handles remain vertical with the weight bodies below the hands and clear of the legs. Load and contact path: Each dumbbell loads a relaxed hand and straight arm, the force lifts through the shoulder girdle and upper trapezius while the torso stays upright, and both feet transfer the body reaction into the floor.
+
+Identity cues that must remain visible: both shoulders raised while both arms remain straight, two dumbbells hanging beside the thighs with both hands visibly connected, and both feet planted and the torso upright. The icon must be recognizable as a dumbbell shrug within three seconds and must not be confused with a dumbbell farmer walk, a dumbbell upright row, a dumbbell lateral raise, and a standing dumbbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows, curling forearms, or dumbbells lifted in front of the body, a walking stride, a shrug with a barbell, or a missing dumbbell, and a lateral tilt, torso swing, or shoulders rotating into an upright row; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The identity cue is shoulder elevation with straight arms. Keep both dumbbells beside the thighs and do not raise the hands, bend the elbows, or add a walking step.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch",
+  "source_exercise_id": "Snatch",
+  "slug": "snatch",
+  "display_name_zh": "槓鈴-抓舉",
+  "exercise_en": "barbell snatch",
+  "variant_en": "full snatch from the floor",
+  "phase_en": "bottom receiving phase immediately after the pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view that shows the wide bar and both plate stacks while keeping both feet readable in depth",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips are below the knees in a deep receiving squat",
+    "both knees track over the planted feet with the feet turned slightly out",
+    "the torso stays upright under the bar",
+    "both elbows are locked with both arms extended overhead"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell is held overhead with a very wide snatch grip",
+    "both hands contact the shaft symmetrically outside the head",
+    "matching plate stacks sit on the same transverse bar axis"
+  ],
+  "load_path_en": "The bar presses into both hands, force travels through the locked shoulders and braced torso to the hips and knees, and both planted feet transfer the load into the ground.",
+  "must_show_en": [
+    "the bar clearly caught overhead above the head",
+    "the very wide grip with both hands on the shaft",
+    "the deep squat with both legs and both feet visible",
+    "both matching plate stacks"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the head or neck",
+    "a front-rack bar position",
+    "a hip-hinge pull or a standing overhead press",
+    "a missing foot or a one-legged catch"
+  ],
+  "confusion_set_en": [
+    "an overhead squat",
+    "a snatch balance",
+    "a squat jerk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar visibly caught overhead after a pull from the floor, with a deep receiving squat and a very wide grip; do not depict a standing overhead press."
+}

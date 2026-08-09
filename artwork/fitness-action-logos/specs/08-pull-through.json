@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-pull-through",
+  "source_exercise_id": "Pull_Through",
+  "slug": "pull-through",
+  "display_name_zh": "纜繩-臀後拉",
+  "exercise_en": "cable pull-through",
+  "variant_en": "standing low-pulley rope pull-through",
+  "phase_en": "bottom of the hip hinge with the rope passing between the legs",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a side-biased three-quarter rear view that exposes the hip hinge, rope between the legs, low pulley, and both planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips travel far back while the knees remain slightly bent",
+    "the torso hinges forward with a long neutral spine and the arms stay straight",
+    "both feet hold a stable wide stance while the hands reach between the thighs"
+  ],
+  "equipment_cues_en": [
+    "a low pulley behind the athlete feeds one continuous cable forward",
+    "the cable terminates in a rope handle held with both hands between the legs",
+    "the rope and cable stay below the pelvis without crossing through the torso"
+  ],
+  "load_path_en": "The low pulley tensions the continuous cable and rope into both hands, the straight arms transmit resistance to the hips, and both planted feet counter the load against the floor.",
+  "must_show_en": [
+    "a pronounced hip hinge with hips behind the heels",
+    "both hands holding the rope between the thighs with straight elbows",
+    "a visible cable path from the low pulley behind the athlete to the rope"
+  ],
+  "must_not_show_en": [
+    "bent elbows pulling the rope like a row",
+    "a deep squat with the hips between the knees",
+    "a floating or disconnected cable and handle"
+  ],
+  "confusion_set_en": [
+    "a kettlebell swing",
+    "a Romanian deadlift",
+    "a seated cable pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rope visibly threaded between the legs and keep the low pulley behind the athlete so the hip-driven pull-through is not mistaken for a swing."
+}

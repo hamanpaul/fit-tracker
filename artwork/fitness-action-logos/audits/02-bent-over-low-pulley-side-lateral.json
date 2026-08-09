@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-over-low-pulley-side-lateral.png",
+  "image_sha256": "8a998f4cde3122e0cefa8dccd01c1ee37287648d8d9ad19d7d5393d68f3350e4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a nearly hinged torso, left hand braced on the thigh, and the right arm raised laterally to shoulder height while pulling one low-pulley handle."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rendered silhouette has one round head, one torso, two arms with distinct hand contacts, two legs, and two readable planted feet; no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pixels show a coherent hip hinge, slight knee flexion, a straight working arm with a small elbow bend, and a natural bracing arm."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The low pulley wheel and base are visible at floor level; one continuous cable runs from the pulley to the right-hand handle without an equipment intersection."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, handle, cable, and pulley share the same three-quarter depth direction; no incompatible front-view bar or machine geometry appears."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The handle visibly contacts the raised hand, the opposite hand contacts the thigh, and both feet contact the floor while the cable remains taut to the pulley."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts preserve the head/neck gap, bracing hand, working hand, both knees, and both feet despite the filled silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner reference's bold rounded black silhouette, featureless round head, restrained white cuts, white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The high-contrast silhouette retains the unilateral raised-arm, bent-over torso, cable, and two-foot stance cues at icon-scale reduction."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, glyphs, watermark, color, gradient, shadow, duplicate person, malformed lettering, or stray generation artifact is visible in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low-pulley connection, bracing hand, and lateral right-arm raise make the icon read as a bent-over cable side lateral rather than a standing raise, reverse fly, or cable row."
+    }
+  }
+}

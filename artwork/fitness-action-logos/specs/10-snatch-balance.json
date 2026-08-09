@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch-balance",
+  "source_exercise_id": "Snatch_Balance",
+  "slug": "snatch-balance",
+  "display_name_zh": "槓鈴-抓舉平衡",
+  "exercise_en": "barbell snatch balance",
+  "variant_en": "behind-neck snatch-grip dip and early drive",
+  "phase_en": "behind-neck back-rack dip with the lifter preparing to drive",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the bar resting across the upper back behind the neck, both plate stacks, both hands, both knees, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests across the upper back behind the neck while the torso stays upright",
+    "both knees are only slightly flexed in a short dip without sending the hips back",
+    "both feet are planted under the hips in a stable stance",
+    "both arms reach wide to the bar with the elbows angled down and out"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back behind the neck in a very wide snatch grip",
+    "both hands hold the same shaft outside the shoulders while the bar stays behind the head",
+    "matching plate stacks align on one transverse bar axis at shoulder height"
+  ],
+  "load_path_en": "The bar contacts the upper back and both hands stabilize it; the short dip loads both knees and hips, and both feet brace against the ground before the upward drive.",
+  "must_show_en": [
+    "the bar visibly resting across the upper back behind the neck",
+    "both hands at a very wide snatch grip with the shaft behind the head",
+    "both knees shallowly flexed with both feet planted",
+    "the upright torso and clear head-to-bar separation"
+  ],
+  "must_not_show_en": [
+    "a deep barbell back squat or a normal back-squat track",
+    "a behind-neck barbell press or any overhead lockout",
+    "a deep receiving squat, full snatch catch, or split stance",
+    "the bar floating away from the upper back or passing through the head"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a behind-neck barbell press",
+    "a full snatch catch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show only the short behind-neck back-rack dip before the drive: the bar must remain on the upper back, both knees slightly flex, hips stay under the torso, and no overhead lockout, deep squat, back squat, or behind-neck press appears."
+}

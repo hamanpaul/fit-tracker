@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-90-90-hamstring.png",
+  "image_sha256": "b08fb5ceda1b23251e1c76d0d08670987e2ff7e4fc87d5c74f86622088923367",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine side profile in the source-valid top extension: one leg is straight and raised upward from the hip while the other leg is straight along the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is visibly joined through a solid neck bridge to the torso, both leg silhouettes are present and separated, and the resting arm contour is readable without extra or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The raised hip is flexed while its knee and ankle form one continuous straight leg, the floor leg remains extended, and the head-neck-shoulder chain has no disconnected joint."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the back, pelvis, and straight floor leg share the implied floor support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, torso, raised leg, floor leg, and floor support all use one clean side projection with no mixed equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and pelvis remain grounded, the opposite heel stays on the floor, and the raised leg follows a controlled single-leg stretch path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white separation cut distinguishes the raised leg from the pelvis and the floor leg from the lower resting contour while preserving the head-to-torso bridge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, featureless round head, white background, restrained separation, and generous margins consistent with the accepted series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the connected head, vertical straight raised leg, and straight floor leg, so the top-extension stretch remains identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white pictogram with no text, glyphs, scenery, watermark, stray white break at the neck, or generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single straight raised leg plus the opposite straight floor leg distinguishes the top-extension 90/90 hamstring stretch from a double-leg stretch, supine leg raise, or bicycle crunch."
+    }
+  }
+}

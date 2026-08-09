@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-up-hamstring-stretch",
+  "slug": "leg-up-hamstring-stretch",
+  "source_exercise_id": "Leg-Up_Hamstring_Stretch",
+  "display_name_zh": "腿向上腿後肌伸展",
+  "exercise_en": "supine single-leg hamstring stretch",
+  "variant_en": "one-leg-up hamstring stretch",
+  "phase_en": "end-range stretch with one leg lifted toward vertical and the other knee bent with its foot planted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view that keeps the lifted leg, planted leg, hands, and supine torso separate",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain flat on the floor",
+    "the lifted leg is nearly straight with its sole facing the ceiling",
+    "the opposite knee is bent and its foot is planted while both hands hold behind the lifted thigh or calf"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the floor supports the back and planted foot",
+    "both hands contact the lifted leg behind the thigh or calf to guide the stretch"
+  ],
+  "load_path_en": "The floor supports the pelvis, back, and planted foot while both hands gently guide the raised leg without an external load.",
+  "must_show_en": [
+    "one distinct raised leg with the sole facing upward",
+    "the opposite bent leg with its foot planted on the floor",
+    "both hands holding the raised leg while the torso stays supine"
+  ],
+  "must_not_show_en": [
+    "both legs lifted vertically together",
+    "a bent raised leg pulled like a crunch",
+    "the shoulders or pelvis lifting from the floor",
+    "a resistance band or inversion pose"
+  ],
+  "confusion_set_en": [
+    "a straight-leg raise",
+    "a lying leg curl",
+    "a shoulder stand"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one leg clearly vertical and the other clearly planted, with both hands behind the raised leg and no lift of the head, shoulders, or pelvis."
+}

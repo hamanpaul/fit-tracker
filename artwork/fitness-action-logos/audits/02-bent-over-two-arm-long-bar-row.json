@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-over-two-arm-long-bar-row.png",
+  "image_sha256": "6a1f47ffe79174c2ce2d58dab8295ff4e69c11e86a2667c6eec73ae46e6ad972",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep hip hinge, two hands pulling one loaded long bar to the lower chest, both elbows back, and a far-end floor anchor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final redraw visibly separates both hands and forearms with a white gap, and shows one head, torso, two legs, and two feet with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex toward the ribs, the torso remains hinged, knees are slightly bent, and the feet support the body without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands connect to the same straight bar, plates occupy the free end, and the opposite shaft visibly terminates at a grounded anchor; no cable or floating plate appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The plate stack, bar shaft, hand grips, floor anchor, body hinge, and feet share one coherent three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar behind the plates, the plates sit at the lower-chest region, the far bar end contacts the stop, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts make both hands, both forearms, the plate edge, both knees, and both feet readable despite the compact bent-over silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner style reference's filled rounded black treatment, featureless round head, restrained white cuts, plain white square canvas, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the two-hand bar grip, lower-chest plate stack, diagonal anchored shaft, bent torso, and two-foot stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, color, gradient, shadow, duplicate person, stray glyph, or malformed equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two separated hands, two elbow-back paths, anchored long bar, and one loaded end distinguish the icon from a one-arm row, free barbell row, or RDL."
+    }
+  }
+}
