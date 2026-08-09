@@ -25,6 +25,16 @@ python3 tools/build_fitness_logo_series.py --write
 python3 tools/build_fitness_logo_series.py --check
 ```
 
+`fitness_logo_gate.py` 是本次生成使用的 `fitness-action-logo-pipeline` gate
+位元組完全相同快照（SHA-256
+`cc4e8eb138f385ba26c6df86bcf587dac9232d93a51e21e6ae1a77334fcdd969`）。
+`run_fitness_logo_gate.py` 先驗證該固定 hash，再執行完整 package、PNG、audit 與
+near-duplicate gate；乾淨 checkout 不依賴 user home 另裝 skill。
+
+```bash
+python3 tools/run_fitness_logo_gate.py --project artwork/fitness-action-logos
+```
+
 `build_exercise_logo_assets.py`：只接受 `fitness-action-logo-pipeline` gate 通過的
 873 張 PNG，驗證 movement spec／prompt／actual-pixel audit 與 SHA 後，轉成
 256×256 lossless WebP，原子替換 `app/src/main/assets/exercise_images/` 並建立

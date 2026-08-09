@@ -27,7 +27,7 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 
 ## Version
 
-`VERSION` 為版號 single source of truth；profile：`stage-driven`（policy v1.0.14）。
+`VERSION` 為版號 single source of truth；profile：`stage-driven`（policy v1.0.15）。
 
 目前：`0.0.1`（骨架建立中）。
 
@@ -37,5 +37,5 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 
 ## 資料來源
 
-- 動作 metadata：[free-exercise-db](https://github.com/yuhonas/free-exercise-db) revision `b0eed061e1c832b3ed815fbaa4b45b3cdc14df49` 的 `dist/exercises.json`（The Unlicense），內建 873 筆於 `app/src/main/assets/exercises.json`。來源 bytes、revision、license 與 checksum 詳見 [`docs/exercise-asset-provenance.md`](docs/exercise-asset-provenance.md)；metadata 的 `images` 欄位不會觸發下載或顯示上游照片。
-- 動作圖示：每個動作各一張專案生成的黑白火柴人／pictogram，僅離線打包為 256×256 lossless WebP；不包含或載入 free-exercise-db 照片。movement contracts、英文 prompts、actual-pixel audits、來源 PNG 與 APK assets 由 `exercise_logo_manifest.json` 以 SHA-256 綁定。
+- 動作 metadata：[free-exercise-db](https://github.com/yuhonas/free-exercise-db) revision `b0eed061e1c832b3ed815fbaa4b45b3cdc14df49` 的 [dist/exercises.json](https://github.com/yuhonas/free-exercise-db/blob/b0eed061e1c832b3ed815fbaa4b45b3cdc14df49/dist/exercises.json)（The Unlicense），內建 873 筆於 `app/src/main/assets/exercises.json`。來源 bytes、revision、license 與 checksum 詳見 [`docs/exercise-asset-provenance.md`](docs/exercise-asset-provenance.md)；metadata 的 `images` 欄位不會觸發下載或顯示上游照片。
+- 動作圖示：每個動作各一張專案生成的黑白火柴人／pictogram，僅離線打包為 256×256 lossless WebP；不包含或載入 free-exercise-db 照片。movement contracts、英文 prompts、actual-pixel audits、來源 PNG 與 APK assets 由 [`app/src/main/assets/exercise_logo_manifest.json`](app/src/main/assets/exercise_logo_manifest.json) 以 SHA-256 綁定。

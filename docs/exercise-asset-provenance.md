@@ -7,10 +7,10 @@ license is not used as evidence for any exercise image.
 
 - Upstream: `yuhonas/free-exercise-db`
 - Immutable revision: `b0eed061e1c832b3ed815fbaa4b45b3cdc14df49`
-- Upstream path: `dist/exercises.json`
+- Upstream path: [dist/exercises.json](https://github.com/yuhonas/free-exercise-db/blob/b0eed061e1c832b3ed815fbaa4b45b3cdc14df49/dist/exercises.json)
 - Local source: `tools/exercises.src.json`
 - SHA-256: `d68a817484964095e6af0be2cdcbcc2c2504168d1d190c7d5c725ce52f3ae1f4`
-- License basis: `LICENSE.md` at the same revision declares The Unlicense
+- License basis: [LICENSE.md](https://github.com/yuhonas/free-exercise-db/blob/b0eed061e1c832b3ed815fbaa4b45b3cdc14df49/LICENSE.md) at the same revision declares The Unlicense
 - License SHA-256: `6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e`
 
 The local source bytes match the upstream file at that exact revision. The
