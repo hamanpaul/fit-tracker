@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a suspended split squat, specifically the rear-foot-elevated suspension split squat.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the front knee and hip flexed and the rear foot suspended behind from a three-quarter front view showing the planted front leg, rear foot in one handle, and the strap rising to an anchor behind. The body must be anatomically coherent and mechanically believable. Body mechanics: one front foot is planted with the front knee flexed over the foot, the rear leg bends down and back while its foot stays elevated behind the hips, and the torso remains upright and the pelvis stays square over the split stance. Equipment geometry: the rear foot rests inside one suspension handle rather than on the floor, one taut strap runs from that handle to an overhead anchor behind the athlete, and the front foot has full sole contact with the floor and carries the main support. Load and contact path: The planted front foot transfers the body's load to the floor while the rear foot is supported only through the handle and strap to the overhead anchor as the front hip and knee flex.
+
+Identity cues that must remain visible: one front foot planted and one rear foot visibly inside a suspension handle, the front knee bent in a split stance with the rear knee dropping back, and a continuous rear-foot strap path to the anchor. The icon must be recognizable as a suspended split squat within three seconds and must not be confused with a Bulgarian split squat without suspension, a forward lunge, and a suspended hamstring curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet on the floor or the strap around the knee, a side lunge, forward lunge, or deeply folded torso, and a disconnected handle or a rear foot floating without support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the front sole grounded and the rear foot fully seated in one handle; the upright split-squat silhouette must remain readable beside the single taut strap.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-flat-bench-dumbbell-flye.png",
+  "image_sha256": "eb83d625ddc711f6c5c11f7d0d0c75a052c517b3024ccc2767df2e443a945505",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a supine body on a flat bench, one loaded arm opened beside the chest with a single dumbbell, and a separate support hand braced on the bench; it reads as a one-arm flat-bench dumbbell flye."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, a continuous torso, two separated arms, and two separated legs with visible feet and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded shoulder leads a wide arc with a softly bent elbow, while the supported hips, knees, and ankles form plausible planted-leg geometry without an impossible crossing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell is connected to the loaded hand through its handle, and the flat bench is a continuous support under the head, back, and hips; no second dumbbell or detached equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, single dumbbell, bench, and feet use one consistent three-quarter bench perspective with no incompatible front or side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path is visible from the dumbbell through the loaded hand, softly bent arm, and shoulder, while the back and hips contact the bench and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the torso from the bench and keep the loaded arm, support arm, and both legs readable despite the supine overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered black rounded pictogram, featureless circular head, restrained white cuts, plain white field, and generous margins matching the owner style reference."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain the flat bench, supine body, single dumbbell at the side, and one-arm wide-arc cue."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed detached artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low wide single-arm arc beside the chest, flat bench support, and braced free hand distinguish the icon from a dumbbell press, pullover, standing lateral raise, and cable crossover."
+    }
+  }
+}

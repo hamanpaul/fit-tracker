@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clean-from-blocks",
+  "source_exercise_id": "Clean_from_Blocks",
+  "slug": "clean-from-blocks",
+  "display_name_zh": "槓鈴-上膊(架上)",
+  "exercise_en": "barbell clean from blocks",
+  "variant_en": "barbell clean caught in a front squat after a raised-block start",
+  "phase_en": "the front-squat receiving catch after the bar has been pulled from raised blocks",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the front-rack catch, high elbows, both feet, and the low blocks beneath the former bar path",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are flexed into the front-squat receiving position",
+    "the torso is upright with both elbows high under the caught bar",
+    "both feet are planted while the body absorbs the catch"
+  ],
+  "equipment_cues_en": [
+    "the barbell is racked across the front shoulders rather than behind the neck",
+    "two low lifting blocks sit beneath the bar's original start position and remain separate from the caught bar",
+    "both hands contact the bar and matching plate stacks follow one axis"
+  ],
+  "load_path_en": "The caught bar loads both front shoulders and hands, then the upright torso and flexed legs transfer the force to both feet; the blocks identify the raised starting height rather than supporting the catch.",
+  "must_show_en": [
+    "a clear front-rack clean catch with high elbows",
+    "two low blocks visible below the former bar start path",
+    "both hands, both feet, and a deep receiving squat"
+  ],
+  "must_not_show_en": [
+    "the bar still resting on the blocks with straight arms",
+    "a floor-start clean or a bar behind the neck",
+    "blocks intersecting the body, bar, or feet"
+  ],
+  "confusion_set_en": [
+    "a clean from the floor",
+    "a front squat",
+    "a block pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the blocks low and visibly separate beneath the former bar path while making the front-rack catch dominant; do not let the blocks look like a machine platform."
+}

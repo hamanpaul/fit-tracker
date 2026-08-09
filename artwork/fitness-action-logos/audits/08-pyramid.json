@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-pyramid.png",
+  "image_sha256": "34411b5f1076c18990b74c87cf81570fb602d140c58c0a8d21f235f93dcee4e8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a static exercise-ball pyramid: the hips are the highest point, the torso folds over one ball, and all four limbs brace on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The icon has one connected head-neck-torso, two separate arms and hands, two distinct legs, and two separate feet with coherent joints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips form the apex, both shoulders and elbows extend toward the floor, and both legs extend back to planted feet without kneeling or broken joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round exercise ball visibly supports the pelvis/lower abdomen, while two distinct palms and two distinct feet remain separate floor contacts around it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slightly front-biased side projection keeps the ball under the pelvis, the two hands forward, the two feet behind, and all contacts on one coherent floor plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The ball carries the pelvis/lower abdomen while both palms and both feet visibly brace the floor, forming a stable four-point pyramid support path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both forearms and palms are separately visible in front of the ball, both legs and feet are separately visible behind it, and no limb is hidden or fused through the ball."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white separation lines, plain white square background, and simplified ball geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the round ball, elevated hip apex, two forward palms, and two rear feet remain recognizable as an exercise-ball pyramid stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, dangling limbs, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball is visibly under the pelvis with four floor contacts and hips higher than shoulders, distinguishing this from a pike push-up, ball plank, and ball-free downward dog."
+    }
+  }
+}

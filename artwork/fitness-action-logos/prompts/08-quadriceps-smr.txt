@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a quadriceps self-myofascial release, specifically the prone foam-roller quadriceps release.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static pressure with one quadriceps resting on the foam roll and the foot lifted from a low three-quarter front view that shows the forearm support, one thigh on the roller, the lifted foot, and the second leg offset behind. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is prone with both forearms or hands supporting the upper body, one leg is relaxed with its quadriceps resting on the roller and its foot lifted, and the other leg remains offset enough to show a second distinct lower limb. Equipment geometry: one short cylindrical foam roller contacts the underside of the selected thigh between hip and knee, the roller rests on the floor perpendicular to the selected leg, and both forearms or hands and the roller form stable floor contact points. Load and contact path: The forearms and the opposite leg brace on the floor while controlled body weight presses the selected quadriceps into the foam roller.
+
+Identity cues that must remain visible: a foam roll directly under one quadriceps with clear thigh contact, both forearms or hands supporting the prone torso, and the selected foot lifted off the floor and the other leg still readable. The icon must be recognizable as a quadriceps self-myofascial release within three seconds and must not be confused with a prone hamstring foam-roll release, a forearm plank, and a quadruped leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the roller under the hamstrings or calf instead of the quadriceps, a push-up plank with no roller contact, and a missing second leg or a roller floating without floor support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the roller a single compact cylinder under the front thigh and keep the lifted foot visibly clear of the floor so the targeted quadriceps contact is unmistakable.

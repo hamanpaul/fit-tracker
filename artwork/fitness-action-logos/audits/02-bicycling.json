@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bicycling.png",
+  "image_sha256": "d74a890e9232a0fc2c8cca660bb4000ca1c12f40182558a22875c18a06d34c3c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright seated rider on a conventional bicycle, with the hands on the handlebar and both feet engaged with the crank pedals."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rider has one head, torso, two separated arms and hands, two legs, and two distinct feet; no extra person or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are supported by the saddle, elbows are slightly bent toward the handlebar, one knee is forward over the crank, and the opposite leg extends to the other pedal."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two complete free wheels, one frame, saddle, handlebar, fork, crank, and two pedals form a continuous conventional bicycle topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rider and bicycle are rendered in one coherent side view; both wheel circles, frame bars, crank, and contact points share the same projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the handlebar, the pelvis rests on the saddle, and each foot meets a pedal connected to the crank and frame."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arms, both legs, crank, and frame intersections sufficiently to read the rider's contacts without fused hands or feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, restrained white separation, plain white square background, and simplified equipment geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the two wheels, seated rider, handlebar reach, and pedal-driven bicycle identity remain the dominant readable shapes."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, numbers, watermark, color, gradient, shadow, malformed glyph, duplicate wheel, stray object, or photographic detail is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two free wheels and open bicycle frame distinguish this icon from a stationary exercise bike, motorcycle ride, and elliptical trainer."
+    }
+  }
+}

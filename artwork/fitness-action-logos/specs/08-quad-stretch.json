@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-quad-stretch",
+  "source_exercise_id": "Quad_Stretch",
+  "slug": "quad-stretch",
+  "display_name_zh": "股四頭肌伸展",
+  "exercise_en": "quadriceps stretch",
+  "variant_en": "side-lying quadriceps stretch assisted by a strap",
+  "phase_en": "held end range with the top knee bent and the top hip extended behind the body",
+  "view_family": "side",
+  "view_description_en": "a side view that separates the side-lying torso, bent top knee, foot behind the hip, and strap running to both hands",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lower side of the body rests on the floor for balance",
+    "the top knee bends deeply while the top hip extends so the foot approaches the glutes",
+    "the spine stays long and the pelvis remains stacked instead of rolling backward"
+  ],
+  "equipment_cues_en": [
+    "a strap or belt loops around the top foot",
+    "both hands hold the strap as it passes over or beside the shoulder",
+    "the strap stays taut between the foot and hands without crossing the torso"
+  ],
+  "load_path_en": "The floor supports the side-lying torso while strap tension from both hands draws the top foot toward the glutes and creates the quadriceps stretch.",
+  "must_show_en": [
+    "one side-lying body with the top knee bent behind the hip",
+    "the top foot visibly captured by a strap held in both hands",
+    "the lower leg and lower-side contact stabilizing the pose"
+  ],
+  "must_not_show_en": [
+    "a standing quad stretch with no floor support",
+    "a straight knee and foot reaching toward the head like a hamstring stretch",
+    "a loose strap, unsupported foot, or twisted pelvis"
+  ],
+  "confusion_set_en": [
+    "a standing quadriceps stretch",
+    "a side-lying hamstring stretch",
+    "a prone leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the strap line visibly connected from both hands to the top foot and preserve a compact side-lying silhouette with the foot behind the hip."
+}

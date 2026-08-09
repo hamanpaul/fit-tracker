@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-svend-press.png",
+  "image_sha256": "7dc8585ffe6703b24e01c56d60360990eb62ccbc98ec2f043102529582963677",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing athlete with both arms reaching forward to a paired plate squeeze at chest height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two extended arms and hands, two legs, and two planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are nearly extended in a level forward reach while the shoulders stay down and the torso remains upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two thin plate faces sit together between the two palms with a visible white seam and no bar, handle, or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, forward arm axis, paired plates, and bilateral floor feet share one centered projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms visibly compress the paired plates forward of the sternum while both feet stabilize the standing body on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, palms, the two plate faces, legs, and feet from the black body silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white separation cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the upright body, extended forward arms, paired plate seam, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, extra plates, gradient, shadow, motion marks, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two face-to-face plates squeezed by both palms distinguish Svend press from a plate raise, cable fly, or standing chest press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hyperextensions-with-no-hyperextension-bench.png",
+  "image_sha256": "94007b8a023a22e96989f3e542cd68d5d56160e9cddff74d82b86280366e239d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view pixels show thighs supported on a plain flat bench while the hips overhang its edge and the straight torso hangs below."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, hanging torso, crossed arms, two straight leg paths, and ankle restraint hands are visible without a duplicated full figure."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips form the hinge at the bench edge, the spine remains long and neutral, and both legs extend straight along the bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single plain horizontal flat bench supports the thighs only to the hip edge; no angled thigh pad or built-in footplate assembly is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The flat bench, bench leg, supported thighs, hanging torso, and ankle restraints share one consistent side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The thighs visibly contact the flat bench, both ankles are held by the stabilizing hands at the far edge, and the torso hangs freely below the support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation at the hip edge and around both restrained ankles keeps the hanging torso, bench support, and straight legs distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded silhouette on white with no shading; foreground ratio is 0.1134 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the flat bench edge, overhanging torso, straight supported legs, and ankle restraint."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no lettering, no color, no watermark, and no malformed support geometry; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The plain flat bench edge and hanging torso distinguish this from a Roman-chair back extension, Romanian deadlift, or reverse plank."
+    }
+  }
+}

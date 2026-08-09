@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-pushups.png",
+  "image_sha256": "ed4851def359914be7bb7bb69a02871d6dc367bb0f058b06cdba381f3f2326b8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standard bodyweight push-up at the bottom position, with the chest close to the floor, both palms moderately spaced, and the body in a straight plank."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The icon contains one connected head-neck-torso, two separate arms and hands, two legs with readable lower limbs, and two distinct grounded feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beneath the shoulders, the hips stay aligned with the shoulders, and both knees remain extended without a sag or kneeling support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both palms and both toes contact one unobstructed floor plane as the only support topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front body, hands, elbows, toes, and floor contacts share one consistent projection with no conflicting object axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms visibly press into the floor under the shoulders while both toes stabilize the rear of the straight plank and the chest remains just above the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both moderate-width hands, elbows, legs, and feet remain readable through restrained white separation lines without merged or duplicated limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white joint cuts, plain white square background, and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the moderate hand spacing, low chest position, flexed elbows, straight body, and grounded toes remain recognizable as a standard push-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, external equipment, or stray limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clear moderate hand spacing distinguishes this from the close and wide variants, while the aligned straight body and floor contacts distinguish it from a static plank."
+    }
+  }
+}

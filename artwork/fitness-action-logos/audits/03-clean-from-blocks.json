@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-from-blocks.png",
+  "image_sha256": "ef7ba4006319962d1cabf1310d29d69c2dd67281881928abb7833a7f315a1f95",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a deep front-rack catch with high elbows, both feet planted, and two low blocks below the former bar path; the blocks make the movement distinct from a floor-start clean."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso, two bent arms with hand silhouettes, two folded legs, and two feet are separately readable; no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are deeply flexed in the receiving squat, both elbows rotate high under the bar, and both ankles and feet support the stance without an impossible twist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight bar passes through matching plate stacks and both hands; two separate rectangular blocks sit below the former start path without intersecting the body, feet, or caught bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, transverse shaft, plate faces, and two block tops use one consistent three-quarter-front projection; neither block nor plate is drawn in a conflicting depth system."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly contacts the front shoulders and hands, the flexed torso and legs carry the catch, and both feet contact the floor; the blocks identify the start height rather than carrying the catch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both forearms, both thighs and both lower legs readable beneath the front-rack bar, while the two blocks remain visually separate from the feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rendered pixels use the approved rounded black silhouette, restrained white cuts, plain white background, and generous margins; the block geometry is simplified to the same pictogram language."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the front-rack bar, deep squat, both plate stacks, and two low blocks remain recognizable as the primary identity shapes."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual image contains no text, labels, border, color, gradient, shadow, or malformed glyph; edges are clean black and white with no stray fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The front-rack catch plus the two low blocks separates this icon from a floor clean, a front squat, and a block pull, which lack this combined catch-and-start-height cue."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-t-bar-row-with-handle.png",
+  "image_sha256": "dee331c05a7701746e71d4f7372a4d790e904816cfa2c938324845057cbbbba1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide hip hinge with both elbows behind the torso, a Double-D handle at the upper abdomen, and an angled landmine bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two hinged legs, and two planted feet are complete without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips push back, knees stay slightly flexed, the head remains neutral, and both elbows pull behind the torso in a coherent row."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The Double-D handle sits on the loaded bar, plates share its axis behind the handle, and the far end remains connected to a floor pivot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Hinged body, foreshortened bar, loaded sleeve, handle, and landmine pivot share one three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the handle, the handle transfers force into the loaded shaft, the shaft rotates at the floor pivot, and both feet are planted."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands, elbows, handle frame, plate rims, feet, and pivot connection distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the hip hinge, upper-abdomen handle, loaded sleeve, long angled bar, and floor pivot."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, floating plates, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor pivot and Double-D handle distinguish this landmine row from a free barbell row, seated cable row, or landmine press."
+    }
+  }
+}

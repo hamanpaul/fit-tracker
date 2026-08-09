@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-hang-clean.png",
+  "image_sha256": "4f231ccb05b1178f22861edfd3e1073f10cc53d31e6655336e3f3fcc8911d6a6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing shallow hip hinge with one kettlebell caught at the shoulder and the opposite kettlebell hanging beside the thigh from a straight arm."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The featureless head is joined to the torso, both arms and hands are visible, and both slightly bent legs terminate in planted feet with no duplicated body parts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The rack-side elbow is flexed under the caught bell, the opposite shoulder and elbow extend toward the hanging bell, and the knees and hips show a compact hang-clean hinge rather than a deep squat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate kettlebell bodies have readable handles connected to the hands: one sits at shoulder height and the other hangs below the opposite hand beside the thigh."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, torso, hip hinge, both arms, both kettlebell handles, legs, and floor contacts use one consistent three-quarter standing projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both planted feet and the hinged hips stabilize the body while the rack arm receives one upward clean load and the straight opposite arm controls the hanging load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the rack handle, shoulder bell, hanging handle, and forearms keeps both loads readable against the torso and thigh."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same rounded black featureless silhouette, restrained white contour breaks, white background, and centered square composition as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shoulder-level bell and the lower thigh-level bell remain visibly separate, while the shallow hinge and planted stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, scene elements, malformed glyphs, duplicated bells, or disconnected head and equipment artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single shoulder rack plus opposite hanging bell distinguishes this from a simultaneous double clean, a swing, and an alternating overhead press."
+    }
+  }
+}

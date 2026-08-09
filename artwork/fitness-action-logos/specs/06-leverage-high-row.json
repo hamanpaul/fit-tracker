@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-high-row",
+  "slug": "leverage-high-row",
+  "source_exercise_id": "Leverage_High_Row",
+  "display_name_zh": "機械-槓桿式高划船",
+  "exercise_en": "plate-loaded leverage high row",
+  "variant_en": "seated bilateral leverage high row with knee restraint",
+  "phase_en": "top contraction with both handles near the upper ribs and both elbows pulled down and back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated torso, knee restraint, upper pivots, and both handle paths",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits nearly upright with both thighs held by a knee pad",
+    "both elbows flex down and back toward the upper ribs",
+    "both feet stay on the floor or foot support while the torso remains braced"
+  ],
+  "equipment_cues_en": [
+    "two independent overhead handles connect continuously to pivoting lever arms",
+    "the lever arms carry visible plates behind or beside the seat",
+    "a seat and knee restraint hold the pelvis down while both handles move toward the torso"
+  ],
+  "load_path_en": "Both hands pull the independent handles through the lever pivots into the plates and frame, while the seat, knee pad, and feet stabilize the body.",
+  "must_show_en": [
+    "both handles near the upper ribs with elbows down and back",
+    "the knee restraint and seated support",
+    "two independent upper lever arms with visible plates"
+  ],
+  "must_not_show_en": [
+    "a straight cable or pulley path",
+    "a bar pulled behind the neck",
+    "a standing row or an unsupported hanging body",
+    "handles held overhead at the contracted position"
+  ],
+  "confusion_set_en": [
+    "a lat pulldown",
+    "a seated cable row",
+    "a leverage iso-lateral row",
+    "a machine shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the upper pivots continuing down to two separate loaded levers, with the handles finishing beside the upper ribs and the knee pad visibly anchoring the seated pelvis."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-clean-and-jerk.png",
+  "image_sha256": "7a5625a432cecac5d055737d22a61c455c2ec86d74afc9ad8926c81a10d9e62b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one kettlebell locked overhead in one straight arm, a shallow receiving knee dip, upright torso, and planted feet; it reads as the overhead receiving phase of a one-arm kettlebell clean and jerk."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, continuous torso, two separate arms, two bent legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm is extended in a coherent vertical line, the free arm hangs separately, and both knees flex into a shallow receiving dip without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round kettlebell body is connected to a clearly open handle, hand, forearm, and shoulder in a continuous overhead load line; no second weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, overhead kettlebell, arm, head clearance, and planted feet share one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The weight is visibly supported by the one locked-out hand and arm overhead, while the shallow dip transfers force through both planted feet and the upright torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white opening in the kettlebell handle, head-to-forearm clearance, and separated free arm keep the overhead load and both sides of the body readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered black rounded pictogram, featureless circular head, simple kettlebell geometry, restrained white cuts, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain the overhead kettlebell and handle, straight loaded arm, shallow knee dip, clear head, and planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed detached weight artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single overhead kettlebell, shallow receiving dip, non-split planted stance, open handle, and separate free arm distinguish this from a rack clean, jerk, push press, snatch, and military press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-the-straddle.png",
+  "image_sha256": "af4b5ab31882b218614f59856c7de2094d5bb6fe8c2c00431a5475b5de22ee36",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated forward fold between two straight legs opened into a wide V, with both hands reaching the floor ahead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, folded torso, two arms and hands, two straight legs, and two feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis stays seated, both hips open wide, both knees remain straight, and the torso hinges forward with a long back."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external apparatus is present; the plain floor supports the seated pelvis, both hands, and the extended leg contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Seated pelvis, forward torso, wide V legs, hands, and floor contact share one centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The seated pelvis and extended legs remain grounded while both palms visibly brace the forward fold on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms and hands, the two inner thighs, knees, ankles, and feet from the torso and floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the seated forward fold, wide V legs, both hands on the floor, and two feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, bench, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated pelvis, wide straight-leg V, and forward hands distinguish the straddle from a middle split, butterfly, or seated pike."
+    }
+  }
+}

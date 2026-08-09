@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-elbows-back.png",
+  "image_sha256": "ef618609cdff1b0c77adf684adf442c25837fa62bc34302ef24ea0d54d3d9018",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rear standing end position: both hands rest low on the lower back, both elbows are bent and drawn backward toward one another, and the body stays upright."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rear head, neck, torso, two upper arms, two forearms, two hands, two legs, and two feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex and flare outward while the forearms angle inward to the lower back, the spine remains vertical, and both knees and ankles stay softly extended."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; both hands on the lower back provide the only intentional contact landmarks in the rear silhouette."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct rear view keeps the shoulder line, elbows, hands, spine, legs, and feet in one consistent frontal-rear projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the upright body on the floor while the shoulder blades and upper-back muscles hold the backward elbow draw; the hands remain lightly supported on the lower back."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms from the torso and outline each lower-back hand, while the elbows and two planted feet remain unobscured."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the owner-reference filled black silhouette, featureless round head, rounded limb geometry, restrained white cuts, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the rear orientation, lower-back hands, inward elbow squeeze, upright trunk, and planted stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or decorative scenery."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear hands-on-lower-back landmark and inward elbow squeeze distinguish this from a reverse fly, behind-neck stretch, face pull, or standing chest fly."
+    }
+  }
+}

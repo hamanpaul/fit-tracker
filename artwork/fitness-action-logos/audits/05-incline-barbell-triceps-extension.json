@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-barbell-triceps-extension.png",
+  "image_sha256": "0d6cf086354a6247aebc2da62163a28912a9e38a717dab5e9a4dd92492da170e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show an athlete lying on an inclined bench with both arms bent and a barbell lowered behind the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, supported torso, two close arm paths, two bent legs, and two separate floor feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay near the head and torso while the elbows flex and the forearms carry the bar behind the head; hips and knees remain supported/stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell with a visible foreshortened plate end is held by the hands behind the head, and the inclined bench is one connected support frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, hands, head, inclined bench, torso, legs, and floor feet share one three-quarter side projection with the bar kept behind the neck."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the same bar, the bar stays behind the head, the bench supports the back and hips, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the bar, both forearms, head, bench edge, and two feet keeps the skull-crusher path distinct from a press."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded pictogram on white with restrained white separation; foreground ratio is 0.1076 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the inclined bench, bar behind the head, bent arm silhouette, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no colored pixels, no watermark, and no malformed bar or bench artifacts; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inclined bench, fixed close upper arms, and bar behind the head distinguish this from a flat skull crusher, overhead extension, or incline bench press."
+    }
+  }
+}

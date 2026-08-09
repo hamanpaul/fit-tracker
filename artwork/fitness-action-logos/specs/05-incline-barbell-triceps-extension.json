@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-barbell-triceps-extension",
+  "source_exercise_id": "Incline_Barbell_Triceps_Extension",
+  "slug": "incline-barbell-triceps-extension",
+  "display_name_zh": "槓鈴-三頭伸展(上斜)",
+  "exercise_en": "incline barbell triceps extension",
+  "variant_en": "incline-bench lying barbell skull crusher",
+  "phase_en": "bottom extension position with the bar lowered in an arc behind the head and the upper arms kept close to the torso",
+  "view_family": "side",
+  "view_description_en": "a side view of the inclined bench and body with the bar foreshortened above and behind the head, keeping both hands and elbow flexion readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the back and hips rest on a bench inclined roughly forty-five to seventy-five degrees",
+    "both upper arms remain close to the head and aligned with the torso",
+    "both elbows flex while only the forearms move the bar behind the head"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one straight barbell with a close overhand grip",
+    "the bar follows a semicircular path behind the head",
+    "the incline bench supports the back while both feet contact the floor"
+  ],
+  "load_path_en": "Both hands transmit the bar load through the forearms and fixed elbows to the triceps while the inclined bench supports the back and both feet stabilize the body.",
+  "must_show_en": [
+    "both hands on the same barbell behind the head",
+    "upper arms nearly fixed along the torso with bent elbows",
+    "a clearly inclined bench under the back"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the face or neck",
+    "wide flared elbows or a flat bench position",
+    "a chest press with the bar over the sternum or a missing hand"
+  ],
+  "confusion_set_en": [
+    "a flat-bench skull crusher",
+    "an overhead triceps extension",
+    "an incline bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a foreshortened side-view bar so both ends do not falsely appear frontal; preserve the bar behind the head and the upper arms fixed close to the torso."
+}

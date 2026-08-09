@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-quad-stretch.png",
+  "image_sha256": "38e837117deea8efa5ed51ba23b381f140935d6e3aeebf659a03d609f232f8b1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side-lying quadriceps stretch held at end range, with the top knee deeply bent, the foot behind the hip, and the lower side resting on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette has a connected head-neck-torso, two separate arms and hands, a straight lower leg, a bent upper leg with readable knee and foot, and coherent lower-side contact."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The top knee is deeply flexed behind the hip, the top hip is extended, the spine remains long, and the pelvis stays stacked over the side-lying body."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous thin strap is held by both hands and forms a clear U-shaped loop around the top foot; no other equipment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-lying torso, bent top limb, strap line, lower leg, and floor contact share one consistent sagittal projection without a crossed body path."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The lower side supports the body on the floor while both hands tension the strap and draw the looped top foot toward the glutes."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands and forearms are distinct, the strap remains visible from hands to foot, and the top knee, foot, lower leg, and side contact are not fused."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white joint cuts, plain white square background, and simplified strap treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the side-lying body, rear-bent top knee, looped foot strap, and long lower leg remain recognizable as a quadriceps stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, loose strap segment, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-supported side-lying posture and deeply bent top knee behind the hip distinguish this from a standing quadriceps stretch, a straight-knee hamstring stretch, and a prone leg curl."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-svend-press",
+  "source_exercise_id": "Svend_Press",
+  "slug": "svend-press",
+  "display_name_zh": "斯文德推舉",
+  "exercise_en": "Svend press",
+  "variant_en": "standing two-plate squeeze press",
+  "phase_en": "top reach with two plates squeezed together at chest height and the arms extended forward",
+  "view_family": "front",
+  "view_description_en": "a centered front view clearly separating both hands around the squeezed plates and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted in a stable stance",
+    "both elbows extend forward at chest height while the shoulders remain down",
+    "both arms stay centered in front of the sternum without overhead or lateral movement"
+  ],
+  "equipment_cues_en": [
+    "two thin weight plates are pressed face-to-face between both palms",
+    "the paired plates stay centered in the sagittal plane directly in front of the chest",
+    "no bar, dumbbell handle, or cable connects to the plates"
+  ],
+  "load_path_en": "Both palms compress the two plates together while the shoulders hold them forward; the upright torso transfers the isometric press through both planted feet to the floor.",
+  "must_show_en": [
+    "two distinct plates squeezed together between both hands",
+    "both arms extended forward at chest height",
+    "an upright body with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell, or cable handle",
+    "plates separated, rotated overhead, or held at the sides",
+    "a chest fly with open arms or a one-handed plate hold"
+  ],
+  "confusion_set_en": [
+    "a plate front raise",
+    "a cable chest fly",
+    "a standing chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a restrained white separation seam to make the two face-to-face plates and both squeezing palms readable; keep the pair directly in front of the sternum."
+}

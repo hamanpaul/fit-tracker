@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-kettlebell-press.png",
+  "image_sha256": "63e05c719dfc67dfe0ad84e886e8d686725d665e947437bf35e5d23d3d2a1b1e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing figure with one kettlebell fully locked overhead and the other visibly held at the opposite shoulder rack."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the torso, both arms terminate in readable hands at their separate bells, and both planted legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pressing elbow and wrist form a straight overhead lockout, the opposite elbow remains flexed beneath the rack bell, and the upright hips, knees, and ankles are mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct kettlebells are attached to separate handles and hands, with one vertically stacked over its shoulder and the other resting beside the opposite shoulder clear of the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing torso, overhead arm, rack arm, kettlebell axes, legs, and floor contacts remain in one consistent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the upright torso while one arm transfers force through the locked shoulder line and the opposite hand supports its shoulder-racked load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contour cuts separate the overhead handle and bell from the hand and the rack handle and bell from the shoulder and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the series treatment with a bold rounded black pictogram, white separation accents, plain white background, and centered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel image retains the tall one-arm overhead silhouette and the smaller opposite shoulder-racked bell as separate loads."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, labels, watermark, scenery, malformed weight shapes, duplicated limbs, or equipment crossing through the head."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-overhead/one-racked asymmetry distinguishes this from a simultaneous double press, an alternating dumbbell press, and the hang-clean pose with a thigh-level bell."
+    }
+  }
+}

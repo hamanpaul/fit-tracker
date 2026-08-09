@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elevated-back-lunge",
+  "slug": "elevated-back-lunge",
+  "display_name_zh": "槓鈴-後弓步蹲(墊高)",
+  "exercise_en": "elevated back lunge",
+  "variant_en": "barbell rear lunge from a low raised front platform",
+  "phase_en": "bottom position with the rear knee near the floor",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that keeps the bar across the upper back, both hands, the front foot on the raised platform, the rear knee and foot on the floor, and both barbell ends readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the right lead hip and knee are flexed over the raised platform while the right foot stays fully planted",
+    "the left leg steps backward from the platform with the left knee lowered close to the floor and the left toes contacting the floor",
+    "the torso remains braced and upright with both shoulders level and the head clear of the bar",
+    "both hands grip the bar outside the shoulders while both elbows point down and back"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell rests across the upper back behind the neck with matching plate stacks on both ends",
+    "both hands grip the same transverse bar outside the shoulders and keep it level",
+    "a short raised platform supports the right lead foot, while the left rear foot remains on the lower floor behind it"
+  ],
+  "load_path_en": "The bar contacts the upper back and is stabilized by both hands, the load transfers through the braced torso and right lead leg into the raised platform, while the left toes and near-floor knee provide the rear-leg balance contact.",
+  "must_show_en": [
+    "the bar behind the neck on the upper back with both hands gripping it",
+    "the right front foot fully planted on the raised platform",
+    "the left rear knee close to the floor with the left toes on the lower floor"
+  ],
+  "must_not_show_en": [
+    "a bar passing through the head or neck or a front-rack position",
+    "both feet on the platform, both feet on one floor plane, or a rear foot floating without a lunge",
+    "a Bulgarian split squat with the rear foot supported on the platform"
+  ],
+  "confusion_set_en": [
+    "a standard barbell reverse lunge",
+    "a Bulgarian split squat",
+    "a barbell back squat",
+    "a front-foot elevated split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the right front foot on the short raised platform and the left rear knee near the lower floor; do not place the rear foot on the platform. Show both barbell ends in the same three-quarter rear perspective with a clear neck gap.",
+  "source_exercise_id": "Elevated_Back_Lunge"
+}

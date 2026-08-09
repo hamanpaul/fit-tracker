@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-high-pulley-cable-side-bends",
+  "slug": "one-arm-high-pulley-cable-side-bends",
+  "source_exercise_id": "One-Arm_High-Pulley_Cable_Side_Bends",
+  "display_name_zh": "纜繩-側彎身(單手高滑輪)",
+  "exercise_en": "cable side bend",
+  "variant_en": "one-arm high-pulley cable side bend",
+  "phase_en": "contracted side-bend position with the handle beside the loaded shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with the cable tower beside the loaded side and the trunk visibly curved laterally",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted at hip width while the torso bends toward the loaded side",
+    "the loaded elbow stays close to the same-side ribs and the shoulder remains below the handle",
+    "the free hand rests on the opposite hip and the pelvis stays stable"
+  ],
+  "equipment_cues_en": [
+    "a cable tower stands beside the loaded side with a top pulley",
+    "the cable runs continuously from the top pulley to a single handle",
+    "the loaded hand grips the handle with an underhand grip beside the shoulder",
+    "the tower frame remains outside the body with no intersection through the torso"
+  ],
+  "load_path_en": "The cable runs from the high pulley through the handle into the loaded hand, elbow, and shoulder, then into the lateral trunk before support returns through both planted feet; the free hand rests on the hip.",
+  "must_show_en": [
+    "the top pulley, continuous cable, handle, and loaded hand",
+    "one elbow close to the side with the handle by the shoulder",
+    "a visible lateral trunk bend, hip-width stance, and free hand on the hip"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable or a handle floating in space",
+    "a two-arm cable exercise or a straight upright torso",
+    "the cable crossing the head, neck, or torso"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell side bend",
+    "a cable crunch",
+    "a cable lateral raise",
+    "a seated torso rotation"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the cable path explicit from the high pulley to the single handle and use one contracted representative side; the free hand stays on the hip and the cable tower never intersects the body."
+}

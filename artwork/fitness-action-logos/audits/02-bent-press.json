@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-press.png",
+  "image_sha256": "956135f68c07a43f9d32e8a87ec0c9eb3acb7bae0166753c74c2b7fa271ca992",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one kettlebell locked overhead on a straight arm, a pronounced lateral torso bend, and the opposite arm reaching to a separate floor-contact palm in a wide stance."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, one torso, two separate arms, two legs, two ankles, and two planted feet; the floor-supporting arm is separated from both thighs and shins and no duplicate limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The overhead shoulder and elbow form a straight lockout, the trunk and hips make a coherent side bend, both knees are flexed in the stance, and the free wrist ends in a plausible flat palm contact."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One connected kettlebell handle and bell are visibly held above the working hand; no second kettlebell, barbell, or disconnected equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, kettlebell, floor palm, and both feet share one readable three-quarter silhouette projection with no incompatible bar or machine geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell visibly contacts the overhead hand through its handle, the straight arm meets the shoulder and side-bent trunk, while the free palm and both feet contact the floor for support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the head clear of the bell, split the free arm from the legs, and preserve both knees, ankles, and feet in the filled silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, featureless round head, restrained white cuts, plain white square canvas, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The overhead kettlebell, lateral bend, grounded free palm, and two-foot stance remain distinct as the dominant icon cues when visually reduced."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, glyphs, watermark, color, gradient, shadow, duplicate person, malformed lettering, stray background object, or disconnected equipment is visible in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded free palm plus one overhead kettlebell and strong lateral bend distinguish the icon from an upright one-arm press, a kettlebell windmill, and a standing side bend."
+    }
+  }
+}

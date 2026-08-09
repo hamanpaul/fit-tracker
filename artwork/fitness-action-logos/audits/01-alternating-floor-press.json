@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-floor-press.png",
+  "image_sha256": "14d3f1d44ce7fe3b896b77ae2e5021c4c5433dd62fe6dbba9f59604750cd8e9b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine floor-supported figure with bent planted knees, one kettlebell vertically locked over the chest, and the opposite kettlebell lowered to the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head meets the torso through a visible neck junction, both arms and hands are present, and both bent legs end in planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One elbow is extended along the overhead press line while the opposite elbow is flexed near the floor; the hips, knees, and ankles form believable bent-leg floor-press geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct kettlebell bodies each connect to a visible hand and handle, with one above the sternum and one at the opposite chest; neither crosses the face or abdomen."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, both press arms, kettlebell axes, knees, and floor contacts share one three-quarter floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upper back and pelvis are supported by the floor while one hand carries a locked chest-press load and the other controls the lowered bell at the floor-limited elbow."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both handles, bells, forearms, chest, and the near knee distinguishable despite the overlapping supine silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black human silhouette, white separation accents, plain white square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the horizontal supine body, two bent legs, one overhead kettlebell, and one chest-level kettlebell."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white pictogram with no text, watermark, scenery, malformed glyphs, duplicated limbs, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric overhead-versus-chest kettlebell positions and floor-supported bent knees distinguish this from a simultaneous floor press, barbell bench press, or kettlebell pullover."
+    }
+  }
+}

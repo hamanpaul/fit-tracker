@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Board_Press",
+  "id": "02-board-press",
+  "slug": "board-press",
+  "display_name_zh": "槓鈴-墊板臥推",
+  "exercise_en": "board press",
+  "variant_en": "barbell board press on a flat bench",
+  "phase_en": "bottom position with the bar resting on the board stack over the mid-chest",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the lifter, flat bench, rack, board stack, and foreshortened bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the upper back and head rest on a flat bench",
+    "the shoulder blades are retracted with a small back arch",
+    "both elbows stay tucked under the bar and both feet are braced",
+    "both hands maintain a close or shoulder-width bench grip"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held by both hands above the chest",
+    "a short stack of boards sits between the bar and the mid-chest",
+    "the flat bench supports the upper back, head, and shoulders",
+    "rack uprights and hooks remain coherently near the head end"
+  ],
+  "load_path_en": "The bar load passes through both hands and tucked elbows into the board stack on the mid-chest, while the bench supports the upper back and the braced feet drive into the floor.",
+  "must_show_en": [
+    "the bar visibly contacting a board stack over the mid-chest",
+    "both hands gripping the same bar with tucked elbows",
+    "the flat bench, supported head and upper back, and both braced feet"
+  ],
+  "must_not_show_en": [
+    "a normal bench press with the bar hovering away from the chest",
+    "the board stack on the throat, face, or abdomen",
+    "a floor press or an overhead press",
+    "a missing hand, bench, rack, or board-to-bar contact"
+  ],
+  "confusion_set_en": [
+    "a standard barbell bench press",
+    "a barbell floor press",
+    "a close-grip bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Stop the bar on a clearly visible board stack centered over the mid-chest, keep the rack behind the bar path near the head, and preserve the side-view bench and foot contacts."
+}

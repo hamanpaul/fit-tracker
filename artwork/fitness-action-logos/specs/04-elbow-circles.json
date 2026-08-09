@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elbow-circles",
+  "slug": "elbow-circles",
+  "display_name_zh": "手肘繞環",
+  "exercise_en": "elbow circles",
+  "variant_en": "standing bilateral shoulder mobility circle with hands on shoulders",
+  "phase_en": "mid-circle with the elbows held high and wide",
+  "view_family": "front",
+  "view_description_en": "a direct front view that makes both hands on the shoulders, both elbows pointing outward, the upper-arm bend, and both planted feet immediately readable",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright and still with the head centered over the spine",
+    "both hands rest on the opposite shoulders while both elbows are flexed and held wide at shoulder height",
+    "the elbows occupy a circular shoulder-mobility path with one elbow slightly higher to show a single mid-circle phase",
+    "both legs remain relaxed with both feet planted slightly apart"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; both hands contact the shoulders and both elbows define the circular movement"
+  ],
+  "load_path_en": "Both feet support the still body on the floor while the shoulder joints move the bent upper limbs through a controlled circular path; the hands remain in contact with the shoulders throughout.",
+  "must_show_en": [
+    "both hands visibly resting on the shoulders",
+    "both bent elbows held outward at shoulder level with a clear circular arrangement",
+    "an upright trunk and both feet planted"
+  ],
+  "must_not_show_en": [
+    "hands clasped, arms straight overhead, or a dumbbell or band",
+    "one elbow missing, merged hands, or elbows pointing down beside the ribs",
+    "a shoulder press, push-up, torso circle, or added motion arrows"
+  ],
+  "confusion_set_en": [
+    "a standing arm circle",
+    "a dumbbell shoulder press",
+    "a lateral raise",
+    "a chest stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Depict one mid-circle phase only. Keep both hands fixed on the shoulders and both elbows wide, with one elbow subtly higher to suggest the circular path without using arrows or multiple silhouettes.",
+  "source_exercise_id": "Elbow_Circles"
+}

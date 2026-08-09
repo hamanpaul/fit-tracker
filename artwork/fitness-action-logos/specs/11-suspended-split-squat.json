@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-suspended-split-squat",
+  "source_exercise_id": "Suspended_Split_Squat",
+  "slug": "suspended-split-squat",
+  "display_name_zh": "分腿蹲(懸吊)",
+  "exercise_en": "suspended split squat",
+  "variant_en": "rear-foot-elevated suspension split squat",
+  "phase_en": "bottom position with the front knee and hip flexed and the rear foot suspended behind",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the planted front leg, rear foot in one handle, and the strap rising to an anchor behind",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one front foot is planted with the front knee flexed over the foot",
+    "the rear leg bends down and back while its foot stays elevated behind the hips",
+    "the torso remains upright and the pelvis stays square over the split stance"
+  ],
+  "equipment_cues_en": [
+    "the rear foot rests inside one suspension handle rather than on the floor",
+    "one taut strap runs from that handle to an overhead anchor behind the athlete",
+    "the front foot has full sole contact with the floor and carries the main support"
+  ],
+  "load_path_en": "The planted front foot transfers the body's load to the floor while the rear foot is supported only through the handle and strap to the overhead anchor as the front hip and knee flex.",
+  "must_show_en": [
+    "one front foot planted and one rear foot visibly inside a suspension handle",
+    "the front knee bent in a split stance with the rear knee dropping back",
+    "a continuous rear-foot strap path to the anchor"
+  ],
+  "must_not_show_en": [
+    "both feet on the floor or the strap around the knee",
+    "a side lunge, forward lunge, or deeply folded torso",
+    "a disconnected handle or a rear foot floating without support"
+  ],
+  "confusion_set_en": [
+    "a Bulgarian split squat without suspension",
+    "a forward lunge",
+    "a suspended hamstring curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the front sole grounded and the rear foot fully seated in one handle; the upright split-squat silhouette must remain readable beside the single taut strap."
+}

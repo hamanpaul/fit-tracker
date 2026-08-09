@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-decline-chest-press.png",
+  "image_sha256": "78073d9da672d8fe589948d589b06873397bc03679a6208909c1c0944ddc4b57",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素清楚顯示頭部位於臀髖較低的一端、靠墊向髖和腳端上升，雙手在下胸握兩個把手並由左右配重槓桿驅動，三秒內可辨識下斜槓桿胸推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右推舉臂與雙手、雙腿及兩隻腳均完整可讀，兩個把手接觸點由白色間隔分開，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹沿下斜靠墊支撐，雙肘向前伸展、雙膝屈曲且雙腳在高端腳踏支撐；頭低於髖的身體方向一致。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右下胸把手各自連到獨立槓桿、樞軸和外側圓片，兩條設備路徑不共用橫槓且沒有穿過肋骨或頸部。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "下斜靠墊、座椅、腳踏、雙槓桿與配重採同一三分之四側偏正面透視，頭低髖高的斜面方向沒有視角衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手將力量傳入下胸把手、獨立槓桿和外側配重，背臀接觸下斜靠墊，雙腳在高端腳踏承托身體。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出頭、胸臂、雙腿和下斜靠墊，兩手與兩個把手及兩側槓桿均可追蹤，沒有關鍵接觸點被遮住。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器械、白底、無陰影和寬留白符合 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍能讀出頭低髖高的斜躺方向、雙側配重槓桿、雙腳高端支撐和胸推姿勢。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素無文字、共享槓鈴、彩色像素、漸層、影子或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "頭低於髖的靠墊斜度與下胸把手區別平面槓桿胸推和上斜胸推；沒有胸前橫槓，不像槓鈴臥推。"
+    }
+  }
+}

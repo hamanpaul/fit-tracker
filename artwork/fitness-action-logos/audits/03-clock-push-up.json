@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clock-push-up.png",
+  "image_sha256": "1ee2a614b8eb4bc4886827705afa0b5dda4c48296e6e463ecb57b6d514f4149b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a low rigid plank with the chest close to the floor, two palm supports, and one outside shoe shifted laterally away from the other shoe as the clock-transition cue."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head and torso, exactly two continuous arms ending in two smooth palm blocks, and exactly two separate legs ending in two distinct rounded shoe/toe caps; no finger-like spikes, knee support, or extra appendage appears."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly flexed beneath the low chest, the torso and legs stay in a long rigid plank, knees remain off the floor, and the two ankle-foot paths diverge without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor is the only support surface and the actual pixels contain no bar, block, arrow, or machine part."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, both palm supports, the two separated feet, and their floor contacts are shown in one side-biased three-quarter floor projection rather than mixed views."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both smooth palms and both shoe/toe caps visibly meet the same floor baseline, carrying the rigid plank before the lateral push-off; neither foot is airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish both arms from the torso and separate the offset outside leg and shoe from the other leg and shoe despite the low profile."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the approved bold rounded black pictogram, restrained white cuts, plain background, and monochrome treatment while using no equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the low plank, two palm supports, and asymmetric two-shoe silhouette remain visible, with no text or direction mark needed."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no clock numerals, arrows, labels, border, color, gradient, shadow, finger lines, or malformed fragments; the black silhouette is clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low two-palm/two-toe-supported plank and one visibly laterally offset outside shoe distinguish the icon from a symmetric standard push-up, an airborne plyometric push-up, and a standing burpee."
+    }
+  }
+}

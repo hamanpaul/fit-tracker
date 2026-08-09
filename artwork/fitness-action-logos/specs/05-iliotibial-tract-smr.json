@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-iliotibial-tract-smr",
+  "source_exercise_id": "Iliotibial_Tract-SMR",
+  "slug": "iliotibial-tract-smr",
+  "display_name_zh": "滾筒-髂脛束肌筋膜放鬆",
+  "exercise_en": "iliotibial tract self-myofascial release",
+  "variant_en": "side-lying foam-roller release of the iliotibial tract",
+  "phase_en": "supported side-lying hold with the roller under the lateral thigh between the hip and knee",
+  "view_family": "side",
+  "view_description_en": "a side view that exposes the bottom lateral thigh on the roller, the top leg crossed in front, and the supporting forearm",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body lies on one side with the lower leg extended over the roller",
+    "the top leg crosses in front with its foot on the floor for control",
+    "the lower forearm supports the torso while the bottom hip stays lifted off the floor"
+  ],
+  "equipment_cues_en": [
+    "one cylindrical foam roller contacts the lateral thigh between the hip and knee",
+    "the roller runs lengthwise under the bottom leg",
+    "the top foot contacts the floor in front of the roller for balance"
+  ],
+  "load_path_en": "The lower forearm and crossed top foot stabilize the side-lying body while body weight is deliberately transferred through the lateral bottom thigh into the foam roller.",
+  "must_show_en": [
+    "the foam roller directly under the lateral bottom thigh",
+    "the top leg crossed in front with its foot planted",
+    "a side-supported body with the bottom hip above the floor"
+  ],
+  "must_not_show_en": [
+    "the roller under the spine, hamstrings, or upper back",
+    "both legs stacked without the crossed-foot support",
+    "a seated roll, standing stretch, or a roller disconnected from the thigh"
+  ],
+  "confusion_set_en": [
+    "a side plank",
+    "an adductor foam-roll release",
+    "a side-lying leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the roller under the outer thigh between hip and knee and cross the top leg in front; do not put the cylinder under the spine or hamstrings."
+}

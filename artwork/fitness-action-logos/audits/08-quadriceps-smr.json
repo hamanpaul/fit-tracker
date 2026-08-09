@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-quadriceps-smr.png",
+  "image_sha256": "10fc0505038ec80f03df48801425b6b50b160a3e9c5412376d1ec84abb84ebb6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a prone quadriceps self-myofascial-release position with one thigh pressing into a roller, the selected foot lifted, and the other leg extended on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The icon has one connected head-neck-torso, two distinct forearms and hands, two separate legs, a clearly bent lifted-leg knee and foot, and a readable opposite foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The selected thigh extends from the pelvis to a bent knee while the lower leg rises with the foot lifted; the opposite leg remains straight and all joints are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One compact cylindrical foam roller sits under the selected quadriceps between hip and knee, with its visible axis perpendicular to the thigh and its base contacting the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front prone body, two forearms, selected thigh, perpendicular roller, lifted foot, and opposite leg share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forearms and the opposite leg brace the floor while body weight presses the selected quadriceps onto the roller, which has a stable floor contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both forearms/hands, both legs, the selected thigh-to-roller contact, the lifted foot, and the roller end remain distinct without hidden or fused limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white separation lines, plain white square background, and simplified roller geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the prone forearm support, one lifted foot, front-thigh roller contact, and second floor leg remain recognizable as quadriceps SMR."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, extra rollers, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The roller is directly under the front quadriceps with the selected foot lifted, distinguishing this from a hamstring/calf roll, a forearm plank, and a quadruped leg raise."
+    }
+  }
+}

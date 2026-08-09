@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Press",
+  "id": "02-bent-press",
+  "slug": "bent-press",
+  "display_name_zh": "壺鈴-屈體推舉",
+  "exercise_en": "bent press",
+  "variant_en": "single-arm kettlebell bent press",
+  "phase_en": "bottom position of the side-bent press with the kettlebell locked overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the lateral torso bend and the grounded free hand",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans laterally away from the kettlebell",
+    "the working arm is straight and vertical with the shoulder under the kettlebell",
+    "the free hand touches the floor on the opposite side",
+    "both feet remain planted with the hips folded under the leaning torso"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held overhead in the working hand",
+    "the kettlebell handle is gripped above the straight supporting arm",
+    "the overhead kettlebell stays clear of the head and neck",
+    "no second kettlebell or barbell is present"
+  ],
+  "load_path_en": "The overhead kettlebell loads the straight working arm and shoulder into the laterally braced torso, while the free hand and both planted feet transfer support to the floor.",
+  "must_show_en": [
+    "one kettlebell locked overhead on the straight arm",
+    "the torso bent away from the kettlebell",
+    "the free hand touching the floor and both feet planted"
+  ],
+  "must_not_show_en": [
+    "an upright one-arm shoulder press",
+    "a barbell or two kettlebells",
+    "the kettlebell passing through the head or shoulder",
+    "a free hand floating instead of touching the floor"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell press",
+    "a kettlebell windmill",
+    "a standing side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The side bend and grounded free hand must be unmistakable while the single kettlebell remains directly above the working shoulder; do not turn this into a windmill or an upright press."
+}

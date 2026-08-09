@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hyperextensions-back-extensions.png",
+  "image_sha256": "dcf78aadc9b80586c89e3d19ed19b1f22bba4dbca3ec9e31bfdbb0ffb157b3d0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a side-view athlete folded forward from the hips on a Roman-chair style hyperextension bench with a long flat back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso, crossed arms, supported thighs, and two ankle/foot silhouettes are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso hinges at the hip while the back remains long, the thighs stay supported on the pad, and both ankles remain tucked at the lower support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One connected angled bench has a broad upper-thigh pad and a distinct lower footpad assembly securing the ankles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, angled pad, lower foot support, frame triangle, and floor base share one clean side projection with no floating bench pieces."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upper thighs contact the broad pad, both ankles contact the lower foot support, and the hinge is visibly controlled beyond the pad."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the torso, pad, crossed arms, ankles, and foot support keeps the supported hinge readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded pictogram on white with no shading; foreground ratio is 0.1188 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the angled Roman-chair frame, thigh pad, folded flat-back torso, and ankle support."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no color, no watermark, and no malformed bench geometry; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The explicit thigh pad and ankle foot support distinguish this from a free-standing good morning, Romanian deadlift, or reverse hyperextension."
+    }
+  }
+}
