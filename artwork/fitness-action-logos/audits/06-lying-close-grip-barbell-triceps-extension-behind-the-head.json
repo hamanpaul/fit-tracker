@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-close-grip-barbell-triceps-extension-behind-the-head.png",
+  "image_sha256": "c9de58e9e1dd18fd941d7c4dcf3f9a37b135ad960bf7995b2e37e23f82a03631",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥 flat bench、窄握 barbell 位於頭後、雙肘屈曲與雙腳落地；128px 仍保留 head-to-bar separation 與 bench。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙上臂/前臂、雙手、雙腿與雙腳可辨，未見多肢或手部融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂近垂直且肘內收，前臂向頭後彎曲；背肩貼 bench、雙膝屈曲腳接地，肘肩腕鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一支窄握 transverse barbell 由兩手連續至 plate/shaft，槓在頭後且不穿過 bench、臉或頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、bench、barbell 與 plates 在同一三分之四側前投影；近端 plate 與遠端 shaft 的深度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手控制 barbell 經固定上臂與肘三頭肌，bench 與雙腳穩定身體，槓負荷留在同一軸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手、雙肘、頭與槓的 gap 可分辨，bench 沒吞掉上臂或肩部。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色粗圓角剪影、白色分隔線、簡化 flat bench/barbell 與系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨頭後窄槓、仰臥 bench 與雙腳。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色或陰影；槓、plate、bench legs 與輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "窄握、肘內收、槓在頭後而非額前，區別 high-pulley bar curl、forehead skullcrusher 與 pullover。"
+    }
+  }
+}

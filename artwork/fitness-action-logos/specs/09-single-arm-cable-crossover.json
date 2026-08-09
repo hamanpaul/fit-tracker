@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-arm-cable-crossover",
+  "slug": "single-arm-cable-crossover",
+  "source_exercise_id": "Single-Arm_Cable_Crossover",
+  "source_index": 37,
+  "batch": 9,
+  "display_name_zh": "纜繩-交叉(單手)",
+  "exercise_en": "single-arm cable crossover",
+  "variant_en": "alternating right-arm high-cable crossover",
+  "phase_en": "right-arm open position with the left handle held at the midline and the right handle extended laterally at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing two high pulleys, two taut cables, a staggered stance, the left handle at the chest midline, and the right arm opened to the side",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject leans slightly forward with the head and chest up and the feet staggered",
+    "the left arm stays extended toward the front midline while the left hand holds its handle near the sternum",
+    "the right arm opens to shoulder level with a slight elbow bend and the right hand moves away from the midline",
+    "the torso remains braced without twisting as the two arm paths oppose each other"
+  ],
+  "equipment_cues_en": [
+    "two high pulleys stand behind the subject with one handle and one taut cable in each hand",
+    "the left cable terminates at the midline handle and the right cable runs to the laterally opened hand",
+    "the two cables stay clear of the head, torso, arms, and staggered feet"
+  ],
+  "load_path_en": "Each high pulley tensions its own cable into a hand; the left handle resists at the chest midline while the right cable pulls the opened arm inward through the right hand, elbow, shoulder, and braced chest.",
+  "must_show_en": [
+    "two distinct high-pulley-to-handle cable paths",
+    "the left handle held at the midline and the right handle extended to the side",
+    "two hands, slightly bent elbows, and a staggered standing base",
+    "a forward-braced chest without a cable crossing the torso"
+  ],
+  "must_not_show_en": [
+    "a single cable or a free dumbbell crossover",
+    "both arms symmetrically closed or both arms symmetrically open",
+    "a seated fly, bench press, or cable path through the body",
+    "a low pulley or a cable attached to the feet"
+  ],
+  "confusion_set_en": [
+    "a bilateral cable crossover",
+    "a standing dumbbell fly",
+    "a one-arm cable chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the alternating asymmetry: left handle at the sternum midline while the right arm is open at shoulder height, with both high-pulley cables taut and separately traceable; no cable may cross the torso."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell split squat, specifically the one-leg barbell squat with rear-foot bench support.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the front working knee flexed and the rear toe resting on a flat bench from a three-quarter rear view of a barbell across the upper back, one front leg squatting, and the other toe supported on a bench behind. The body must be anatomically coherent and mechanically believable. Body mechanics: the front working leg bears the body with the knee flexed over the planted foot, the rear leg extends back with only the toe resting on a flat bench, and the torso stays tall with the head up and both hands grip the bar outside the shoulders. Equipment geometry: a straight barbell rests across the base of the neck and upper back behind the head, both hands hold the same bar and matching plate stacks align on its transverse axis, and a flat bench supports only the rear toe behind the working leg. Load and contact path: The barbell load contacts the upper back and both hands, then transfers through the torso, front hip, knee, ankle, and planted foot while the rear toe receives light bench support.
+
+Identity cues that must remain visible: one barbell across the upper back with both hands gripping it, one clearly flexed front working leg and one rear toe on the bench, and both plate ends, the flat bench, and a tall torso. The icon must be recognizable as a barbell split squat within three seconds and must not be confused with a barbell back squat, a Bulgarian split squat without a barbell, a pistol squat, and a barbell reverse lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a two-leg back squat with both feet on the floor, a pistol squat, front squat, lunge without bench support, or bar in front rack, and the bar passing through the neck or a rear foot fully planted beside the front foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the one-leg topology explicit: bar behind the neck, one front foot fully planted and squatting, and only the rear toe touching a flat bench behind; keep both plate stacks on one coherent bar axis.

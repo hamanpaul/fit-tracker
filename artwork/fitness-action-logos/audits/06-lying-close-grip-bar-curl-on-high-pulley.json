@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-close-grip-bar-curl-on-high-pulley.png",
+  "image_sha256": "c77d44bbef546418987b16bbcf5d50d6724fae860297a68d8624e2fe402e7a76",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥 flat bench、頭越過 bench end、高位滑輪與纜線連窄直槓、雙肘固定的 top curl；128px 仍保留高滑輪到槓的路徑。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂、雙腿與雙腳完整，兩手握同一窄槓且未見多餘肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "背部與骨盆由 bench 支撐，雙腿屈膝腳接地；雙上臂近垂直、肘固定，前臂向下朝下巴彎曲。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "高位 pulley、長直立機架、連續 taut cable、窄槓與雙手接觸連成完整路徑，纜線不穿過頭頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "bench、機架、pulley、纜線與人體均採同一三分之四側前投影，高滑輪位於頭側而非腳側。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手透過固定上臂與前臂彎舉槓，纜線把負荷傳回高位滑輪與配重，bench/feet 穩定身體。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "窄槓、雙手、雙臂與頭部有白色間隔，槓與臉保持清楚 gap。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色扁平剪影、簡化高滑輪機架、白底與既有 cable series 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨高位機架、躺姿 bench、窄槓與 cable path。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層或陰影；pulley/cable/槓連續無裂線。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "高 pulley 在頭後方、窄槓靠下巴且上臂垂直，區別 lying triceps extension、low-pulley curl 與 free barbell curl。"
+    }
+  }
+}

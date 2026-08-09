@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-split-snatch.png",
+  "image_sha256": "852ee0f96d85db88c7113fd013c9e16ecdbdbf6eb9af9518de9e764bc66460f6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-arm kettlebell split-snatch catch: one kettlebell is already locked overhead while the athlete receives it in a clear front-to-back split."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two separate planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm is straight, torso tall, both receiving knees are bent, and the front and rear legs are visibly separated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell and loop handle are continuously connected to the overhead hand and remain clear of the head; the free hand is separate."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front overhead axis, head gap, split foot contacts, and upright catch share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The visual load path runs through the one hand, wrist, locked elbow, shoulder, torso, split hips, and both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the overhead arm, head, free arm, bent knees, rear foot, and front foot."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simple kettlebell, restrained white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead kettlebell, straight arm, front/rear split, bent knees, and separate free arm remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, shoulder-rack pause, second weight, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The split catch with the kettlebell already overhead and no shoulder-rack position distinguishes this from a split jerk, non-split snatch, clean-and-jerk, and overhead lunge."
+    }
+  }
+}

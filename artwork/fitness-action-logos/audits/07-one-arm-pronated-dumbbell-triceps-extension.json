@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-pronated-dumbbell-triceps-extension.png",
+  "image_sha256": "7ef3262edefe507ffcd6ad105ad9c9c6a59d586a477f67f966757a109d9ed735",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a one-arm lying dumbbell triceps extension: one vertical upper arm, a flexed elbow, and one dumbbell near the forehead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded upper arm stays vertical, forearm flexes toward the forehead, the free hand rests on the loaded bicep, and the back remains supported."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One contiguous dumbbell with handle and two end plates is gripped by the loaded hand; the flat bench supports the head and upper back."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view bench, vertical upper arm, dumbbell path, free-hand bicep contact, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the hand, wrist, flexed elbow, fixed upper arm, shoulder, and supported torso into the bench and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the dumbbell, loaded arm, free hand, bicep, head, bench, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, dumbbell, flat bench, white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single dumbbell, vertical upper arm, free-hand contact, flat bench, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, second weight, broken dumbbell, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forehead-level bottom extension with a pronated hand path distinguishes this from a supinated extension, bench press, flye, and standing overhead extension."
+    }
+  }
+}

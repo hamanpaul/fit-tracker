@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-reverse-curl.png",
+  "image_sha256": "7546c889695bea5bc3c693964a239672d6d11e2f371e65e5acf38a410f5e9cb7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a standing reverse curl: two dumbbells are at shoulder height with both elbows flexed and the hands pronated; the paired top position remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, upright torso, both arms, both hand contacts, two legs, and both planted feet; the thumbnail preserves the complete anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay near the ribs while both elbows flex and forearms rise; the shoulders and wrists are symmetric enough to read the top contraction at both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One separate dumbbell is held in each hand with matching plate stacks; no barbell, cable, single-weight, or overhead implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, two side dumbbells, forearms, torso, and feet share a consistent projection with matching implement scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell handle visibly meets one pronated hand, passes through a fixed elbow to the shoulder, and the upright body transfers force through both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both dumbbell handles, hands, forearms, elbows, head, and feet distinct; no plate crosses the head or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The inspected original and thumbnail match the bold monochrome silhouette language, restrained white anatomy lines, white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the paired shoulder-level dumbbells, flexed elbows, upright stance, and symmetric two-arm curl remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size has text, color, gradient, shadow, stray glyphs, extra limbs, malformed weight stacks, or floating feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two weights at the shoulders with elbows close and palms-down contract distinguish this from a regular supinated curl, hammer curl, or barbell reverse curl."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-floor-press.png",
+  "image_sha256": "25857648919203a1d2439811f67439e0690a8fd8a5107a91289e9410cffee980",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the one-arm barbell floor press: a supine body on the floor, one hand pressing a transverse barbell, and one loaded elbow grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two bent legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm rises from a grounded near-floor elbow to the bar center, while the hips, knees, and feet remain supported on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell with matching plate stacks at both ends is connected through the center grip to one hand; the free hand is separate and no bench appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front supine body, transverse shaft, both plates, grounded elbow, and floor contacts share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the body, elbow, hips, knees, and feet while the bar load travels through the single grip, wrist, arm, shoulder, and torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both plate stacks, shaft, grip, loaded arm, free hand, torso, and bent legs distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, barbell geometry, white separation, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the transverse bar, both plates, one grip, supine body, grounded elbow, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, bench, floating bar, detached plate, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-hand center grip plus grounded elbow and floor support distinguish this from a bench press, dumbbell floor press, flye, and pullover."
+    }
+  }
+}

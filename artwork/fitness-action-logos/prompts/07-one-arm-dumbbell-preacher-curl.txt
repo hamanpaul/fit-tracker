@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell preacher curl, specifically the one-arm dumbbell preacher curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with one dumbbell curled to shoulder height and the upper arm fixed on the preacher pad from a three-quarter front view of one upper arm resting along an angled preacher pad while the forearm curls a dumbbell upward. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete is seated or standing behind the preacher bench with the loaded upper arm fully supported, the loaded elbow stays on the angled pad while the forearm flexes toward the shoulder, and the free arm remains separate and does not hold a second dumbbell. Equipment geometry: one dumbbell is held in the loaded hand at the top of the curl, the loaded upper arm lies flush along the preacher pad from shoulder to elbow, and the preacher pad and its support frame form one continuous angled support beneath the arm. Load and contact path: The dumbbell load travels through the loaded hand and forearm into the fixed elbow and upper arm while the preacher pad supports the arm and the athlete's feet support the body.
+
+Identity cues that must remain visible: one dumbbell near shoulder height in a flexed curling arm, the upper arm and elbow visibly resting on the angled preacher pad, and a separate free arm and a stable seated or standing support. The icon must be recognizable as a dumbbell preacher curl within three seconds and must not be confused with a one-arm concentration curl, an incline dumbbell curl, a hammer curl, and a one-arm triceps extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the elbow floating behind the pad or the shoulder swinging forward, two dumbbells, an unsupported concentration curl, or an incline curl, and a shoulder press, triceps extension, or disconnected bench pad; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make preacher support the identity: keep one upper arm and elbow pressed along the angled pad, curl one dumbbell to shoulder height, and leave the free arm empty and separate.

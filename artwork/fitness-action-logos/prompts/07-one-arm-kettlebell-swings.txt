@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell swing, specifically the one-arm kettlebell swing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the forward swing at chest height with the hips extended and the loaded arm reaching forward from a three-quarter front view showing a single kettlebell in front of the chest, a tall hip extension, and both feet planted. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips are extended after a hinge while the knees remain softly unlocked, the torso is tall and braced with both feet planted at a stable stance, and the loaded arm reaches forward with a relaxed elbow while the free arm stays separate. Equipment geometry: one kettlebell is gripped by one hand in front of the chest, the kettlebell follows a forward pendulum path from between the legs to chest height, and the handle, hand, and shoulder remain connected without an overhead lockout. Load and contact path: The kettlebell swings from the backswing between the legs through the loaded hand and shoulder as hip extension transfers force from both planted feet; the weight floats forward at chest height without an arm press.
+
+Identity cues that must remain visible: one kettlebell in a forward chest-height swing, hip extension with a tall torso and both planted feet, and one reaching loaded arm and a clearly separate free arm. The icon must be recognizable as a kettlebell swing within three seconds and must not be confused with a one-arm kettlebell clean, a one-arm kettlebell snatch, a one-arm kettlebell row, and a dumbbell front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an overhead snatch or a shoulder-rack clean, a deep squat, a static front raise, or a two-handed kettlebell, and a kettlebell disconnected from the hand or a rounded collapsed torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Because the source record provides no exercise instructions, use the conventional one-arm swing contract: one chest-height forward pendulum, hip-driven extension, both feet planted, and no rack or overhead phase.

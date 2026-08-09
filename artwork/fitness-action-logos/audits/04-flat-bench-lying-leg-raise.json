@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-flat-bench-lying-leg-raise.png",
+  "image_sha256": "00385c06eb07e23ca5e37e8bc22b65f24c60a6f13bd0a09ed9221912f85859fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine flat-bench lying leg raise at the top position: the torso and pelvis remain on the bench while two nearly straight legs rise together to near vertical with both feet airborne."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two bracing arms and hands, two separated straight legs, two ankles, and two distinct feet are visible without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees stay nearly straight, both hips are flexed at the bench end, and the paired legs rise as one controlled line without the deep knee fold of a pull-in."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single flat bench supports the head, back, and pelvis; both hands contact its front edge and there is no additional weight, bar, cable, or machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side projection keeps the bench deck, support legs, torso, hand braces, and vertical leg pair aligned in one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench and both hand braces stabilize the torso and pelvis while the hip-flexor path lifts both unsupported legs from the bench end; both feet remain off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A continuous white gap separates the two straight leg contours and feet, and white cuts separate both hand contacts from the bench edge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black silhouette language, featureless head, restrained white cuts, monochrome palette, and square white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, paired near-vertical straight legs, separate feet, and braced hands remain readable as a lying leg raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels show a clean black-and-white icon with no lettering, watermark, color, gradient, shadow, arrows, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The nearly straight separated legs and supported bench body distinguish this from the bent-knee pull-in, hanging raise, V-up, hip bridge, or reverse crunch."
+    }
+  }
+}

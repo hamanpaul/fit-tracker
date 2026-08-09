@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-row.png",
+  "image_sha256": "e1ad9c2546f20001f968a66cdf6403475462df10512457a2f211b79b171c8b67",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a freestanding one-arm kettlebell row at top contraction: a stable hip hinge, one kettlebell close to the stomach, and the loaded elbow behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One featureless head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are pushed back, knees softly bent, back straight, and loaded shoulder, elbow, and wrist form a believable pull behind the torso."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell body and handle remain connected to the loaded hand below the abdomen; the free arm is separate and no bench appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front hinge, stomach-level load, elbow path, and planted feet share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path is visible from the kettlebell through the gripping hand, flexed elbow, shoulder, braced torso, hips, and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the kettlebell handle, hand, elbow, free arm, torso, knees, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simplified kettlebell, white cuts, plain white background, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hinge, close kettlebell, rearward elbow, free arm, and two-foot stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, detached load, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The freestanding hinge, single close kettlebell, and elbow-behind-torso path distinguish this from a bench row, swing, deadlift, and upright row."
+    }
+  }
+}

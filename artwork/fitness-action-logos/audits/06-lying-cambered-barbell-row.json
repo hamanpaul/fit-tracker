@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-cambered-barbell-row.png",
+  "image_sha256": "c27cc76512a6cf90eaeb2a2e9a6c8d4938cc87474134337de0cdfc3b4687ef50",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現胸腹支撐於平板、雙手拉動 bench 下方的下彎 cambered bar、雙肘向後；128px 仍可辨胸墊與弧形槓。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、胸腹、雙臂、雙腿與雙腳完整可分辨，雙手各接觸弧形槓，未見多肢或斷裂。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "胸腹與骨盆貼 bench，雙肩下方雙肘屈曲向後、前臂落向槓，雙腿延伸且踝足支撐合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "平板下方的弧形槓、兩側連續槓軸與左右配重片可見；槓不穿過 bench、腿或軀幹。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "bench、胸腹、弧形槓與兩端 plates 採同一三分之四前視角，弧形 drop 與兩端方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手拉槓經肘與背部向胸側，槓兩端承載 plates；胸腹由 bench 支撐、雙腳穩定下肢。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手、雙前臂、弧形槓與兩側 plates 由白色間隔分開，沒有把槓吞入 bench。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角剪影、簡化 bench/plates、白底與 batch-06 barbell 圖示一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨俯臥 bench、弧形下垂槓與左右 plates。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色或陰影；弧形槓、plate rings、bench edges 連續無雜訊。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "胸腹支撐、槓在 bench 下方且弧形清楚，區別 barbell bench press、unsupported bent-over row 與 prone dumbbell row。"
+    }
+  }
+}

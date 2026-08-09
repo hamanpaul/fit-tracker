@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-handed-hang",
+  "slug": "one-handed-hang",
+  "source_exercise_id": "One_Handed_Hang",
+  "display_name_zh": "單手懸垂",
+  "exercise_en": "supported one-arm hang",
+  "variant_en": "one-handed hang with feet supported",
+  "phase_en": "static partial hang with one pronated hand overhead on the bar and both feet lightly supported on a step",
+  "view_family": "front",
+  "view_description_en": "a clear front view of an elongated athlete holding a chin-up bar with one overhead hand while both feet rest lightly on a low step",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the body lengthens below the bar with one shoulder elevated toward the gripping hand",
+    "the free arm hangs separately and does not touch the bar",
+    "both feet remain on a floor step to provide the source-described partial assistance"
+  ],
+  "equipment_cues_en": [
+    "one hand grips a horizontal chin-up bar with a pronated palm",
+    "the bar spans two supports above the head and remains clear of the neck",
+    "a low step or floor contact supports both feet beneath the hanging body"
+  ],
+  "load_path_en": "Most body weight transfers from the bar through one pronated hand, wrist, elbow, and shoulder into the torso while the step and both feet provide the remaining assisted support.",
+  "must_show_en": [
+    "one overhead pronated hand gripping the bar",
+    "an elongated body with a distinct free arm and both feet lightly on a step",
+    "the complete horizontal bar above the head and the assisted contact below"
+  ],
+  "must_not_show_en": [
+    "two hands on the bar, a towel-assisted chin-up, or a fully unsupported flying body",
+    "an overhand row, seated pulldown, or bar passing through the head",
+    "a missing step or one foot floating without source-supported contact"
+  ],
+  "confusion_set_en": [
+    "a one-arm chin-up",
+    "a standard pull-up",
+    "a dead hang with both hands",
+    "a one-arm lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep this as the source-described assisted hang: one pronated hand bears most of the load, the free arm is separate, and both feet visibly rest on a low step rather than floating."
+}

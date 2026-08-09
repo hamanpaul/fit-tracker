@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-leg-barbell-squat",
+  "slug": "one-leg-barbell-squat",
+  "source_exercise_id": "One_Leg_Barbell_Squat",
+  "display_name_zh": "槓鈴-深蹲(單腿)",
+  "exercise_en": "barbell split squat",
+  "variant_en": "one-leg barbell squat with rear-foot bench support",
+  "phase_en": "bottom position with the front working knee flexed and the rear toe resting on a flat bench",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view of a barbell across the upper back, one front leg squatting, and the other toe supported on a bench behind",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the front working leg bears the body with the knee flexed over the planted foot",
+    "the rear leg extends back with only the toe resting on a flat bench",
+    "the torso stays tall with the head up and both hands grip the bar outside the shoulders"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the base of the neck and upper back behind the head",
+    "both hands hold the same bar and matching plate stacks align on its transverse axis",
+    "a flat bench supports only the rear toe behind the working leg"
+  ],
+  "load_path_en": "The barbell load contacts the upper back and both hands, then transfers through the torso, front hip, knee, ankle, and planted foot while the rear toe receives light bench support.",
+  "must_show_en": [
+    "one barbell across the upper back with both hands gripping it",
+    "one clearly flexed front working leg and one rear toe on the bench",
+    "both plate ends, the flat bench, and a tall torso"
+  ],
+  "must_not_show_en": [
+    "a two-leg back squat with both feet on the floor",
+    "a pistol squat, front squat, lunge without bench support, or bar in front rack",
+    "the bar passing through the neck or a rear foot fully planted beside the front foot"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a Bulgarian split squat without a barbell",
+    "a pistol squat",
+    "a barbell reverse lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the one-leg topology explicit: bar behind the neck, one front foot fully planted and squatting, and only the rear toe touching a flat bench behind; keep both plate stacks on one coherent bar axis."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing dumbbell calf raise, specifically the double-dumbbell calf raise on a toe block.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top heel-raised contraction with both dumbbells at the sides from three-quarter front view showing both dumbbells, both forefeet on a small board, both elevated heels, and the upright body. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both shoulders level and both knees softly unlocked, both balls of the feet stay on the board while both heels rise together, both feet remain parallel or slightly turned out and the ankles extend evenly, and both arms hang straight at the sides with the shoulders relaxed. Equipment geometry: one dumbbell hangs from each hand at the sides of the body, a small two- to three-inch board supports the forefeet and leaves both heels beyond its edge, and both dumbbells, both hand contacts, and the board are clearly separate objects. Load and contact path: The two dumbbells load both hands and shoulders while the upright trunk transfers force through both legs into the forefeet and the extending ankles.
+
+Identity cues that must remain visible: two distinct dumbbells held at the sides, both forefeet contacting one small board, both heels visibly elevated above the floor, and both hands, both feet, and the upright standing calf-raise posture. The icon must be recognizable as a standing dumbbell calf raise within three seconds and must not be confused with a standing barbell calf raise, a standing machine calf raise, and a dumbbell squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell, shoulder-pad machine, or leg-press sled, a deep squat, lunge, or jumping pose, heels flat on the floor or only one heel raised, and one missing dumbbell or a board mistaken for a squat box; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the simple dumbbell setup exactly: one dumbbell in each lowered hand, both forefeet on a small toe board, and both heels high beyond the edge. Keep knees nearly still and the torso upright; do not add a barbell or machine pads.

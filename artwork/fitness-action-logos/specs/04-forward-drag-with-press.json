@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-forward-drag-with-press",
+  "slug": "forward-drag-with-press",
+  "display_name_zh": "前進拖行推舉",
+  "exercise_en": "forward drag with press",
+  "variant_en": "forward sled drag with dual handles pressed ahead",
+  "phase_en": "mid-step with both handles pressed forward while the sled trails behind",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view from behind the athlete that shows the sled trailing behind, the dual rope or chain path, both forward-pressed hands, one lead foot, one trailing foot, and the forward-leaning torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly forward from the ankles while the spine stays braced and the head follows the trunk",
+    "the right foot takes a short forward step while the left foot trails behind with both feet on the floor",
+    "both arms extend forward from the shoulders with both elbows straight as the handles are pressed ahead",
+    "both hands remain separated at shoulder width and both knees flex softly to drive the sled"
+  ],
+  "equipment_cues_en": [
+    "a low sled trails directly behind the athlete on the same floor plane",
+    "two separate chain or rope lines run continuously from the sled to the two hand handles",
+    "both handles are held in the hands ahead of the shoulders while the drag lines remain behind the torso",
+    "the sled base contacts the floor and the dual lines do not pass through the body or limbs"
+  ],
+  "load_path_en": "The sled resistance travels from the floor-contacting sled through two continuous chains or ropes into both handles and hands, through the extended elbows and shoulders into the forward-leaning trunk, while both feet drive against the floor.",
+  "must_show_en": [
+    "the sled-to-two-lines-to-two-handles connection trailing behind the athlete",
+    "both arms extended forward in the press phase with both hands on separate handles",
+    "one forward foot, one trailing foot, and a braced forward lean"
+  ],
+  "must_not_show_en": [
+    "the athlete facing and pushing the sled like a prowler push",
+    "a disconnected rope, line through the torso, missing handle, or floating sled",
+    "a seated cable press, barbell, one-arm drag, or both feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a sled push",
+    "a backward sled drag",
+    "a cable chest press",
+    "a farmer's walk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the athlete facing away from the trailing sled, taking one forward step while both handles are pressed straight ahead. Keep both continuous drag lines behind the torso and never let them cross the body.",
+  "source_exercise_id": "Forward_Drag_with_Press"
+}

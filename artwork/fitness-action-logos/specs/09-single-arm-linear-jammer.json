@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-arm-linear-jammer",
+  "slug": "single-arm-linear-jammer",
+  "source_exercise_id": "Single-Arm_Linear_Jammer",
+  "source_index": 38,
+  "batch": 9,
+  "display_name_zh": "槓鈴-地雷管爆發推舉(單手)",
+  "exercise_en": "single-arm linear jammer",
+  "variant_en": "right-arm explosive landmine bar press",
+  "phase_en": "top single-arm diagonal landmine press with the right elbow extended and the hips and knees driving",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the anchored bar end at the floor, the diagonal bar path, the right hand pressing the free end upward, the wide stance, and the left arm free",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the subject stands in a wide stance with both feet planted and the hips and knees extending",
+    "the right hand drives the bar's free end diagonally upward from the right shoulder line until the right elbow straightens",
+    "the left arm remains free and separate rather than assisting the bar",
+    "the torso stays braced as the lower body transfers explosive force into the diagonal press"
+  ],
+  "equipment_cues_en": [
+    "one barbell has its rear end secured in a landmine or floor corner and its free end travels diagonally upward",
+    "the right hand grips the single free end with a visible sleeve/plate mass and no second hand on the bar",
+    "the anchored bar end and the athlete's right-hand contact remain in one continuous perspective"
+  ],
+  "load_path_en": "Force travels from both planted feet through hip and knee extension into the braced torso, right shoulder, elbow, and hand, which drives the anchored bar's free end along the diagonal landmine path.",
+  "must_show_en": [
+    "one bar with a clearly anchored floor end and one rising free end",
+    "the right hand and fully extended right arm pressing alone",
+    "the left arm visibly free from the bar",
+    "a wide planted stance with hips and knees extended into the press"
+  ],
+  "must_not_show_en": [
+    "a freestanding barbell overhead press with no anchor",
+    "both hands gripping the bar or a symmetric shoulder press",
+    "a cable, dumbbell, or machine replacing the landmine bar",
+    "a seated posture or a bar passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a two-arm landmine press",
+    "a standing barbell shoulder press",
+    "a single-arm dumbbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Trace one continuous landmine bar from its floor/corner anchor to the right hand and free end; show only the right hand pressing while the left arm stays free, with the wide stance and hip/knee drive visible."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-to-side-box-shuffle.png",
+  "image_sha256": "adb4ec5badfb1abe0c2b60946c9acbbdf2c78ed07a2e1f62f0a4777e52826880",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a lateral crossing with the right foot planted on one low box, the left foot on the floor, bent knees, and swinging arms."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two swinging arms, two bent legs, and both feet are visible without duplicated limbs or a missing floor foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed in an athletic landing stance; the right ankle meets the box top and the left ankle meets the floor with plausible joint chains."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low box has a distinct top plane and two side faces; the right foot contacts its top while the left foot remains on the floor and neither hand grips it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The box top, side faces, floor contacts, and three-quarter body share a consistent perspective with no mismatched apparatus."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right-foot-to-box-top and left-foot-to-floor contacts visibly receive the crossing load while the arms counterbalance the lateral transfer."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, both knees, the right shoe on the box, the left floor foot, and the box edges readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series rounded black silhouette, featureless head, white separation, monochrome background, and centered framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the single box, one foot on its top, one foot on the floor, and lateral athletic stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean monochrome geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-foot-on-box crossing stance distinguishes this from a box jump, lateral step-up, or floor-only side hop."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-deadlift-with-bands.png",
+  "image_sha256": "3539365bb46ac745f49672c968f82400b93a21d5b1223551e5ffa74ae34ac7b5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The hinged lifter pulls one straight barbell with both hands while two taut band loops descend from the bar and run beneath both feet, making the banded deadlift unmistakable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands on the bar, two legs and two planted feet, with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is braced in a hip hinge, both knees are flexed under the bar, the back line is coherent, and both ankles meet the shoes and floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One barbell spans both hands and both plates; a separate continuous band loop is attached near each sleeve, descends beside its leg, passes under the corresponding foot, and returns upward."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, straight bar, plates, and two band loops share one low three-quarter projection with consistent horizontal bar depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands meet the bar, the bar stays close to the shins, and each band visibly enters beneath a planted shoe so bar and band loads reach the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands, shins, shoes, bar sleeves, plates, and the two vertical band paths separate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series black rounded pictogram language, white separation, featureless head, white background, square canvas, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hinged body, barbell, two plates, two band loops, both hands, and both shoes remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected band or plate."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two visible foot-anchored bands distinguish this from a conventional deadlift, rack pull, or banded good morning."
+    }
+  }
+}

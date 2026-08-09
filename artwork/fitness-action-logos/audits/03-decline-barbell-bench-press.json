@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-barbell-bench-press.png",
+  "image_sha256": "20bf705c6c048e2ae60140a9207e2293402864af862eda0a4fa971786f16cfe1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The lifter presses one straight barbell from the lower chest while lying on a visibly head-low decline bench with the feet secured at the raised end."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two legs with both feet held, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend symmetrically under the bar, the forearms stay near vertical, the torso follows the bench, and the lower legs remain anchored."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell connects both hands to both plate-loaded ends; the declined bench, back pad, and foot-end leg roller form one connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, body, bench, plates, and elevated foot end share one consistent three-quarter elevated projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar meets both hands and lower chest, the back meets the bench, and both legs visibly contact the foot-end restraint to oppose sliding."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, forearms, bar ends, head, bench pad, roller, and both secured feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series rounded black silhouette, featureless head, restrained white separation, plain background, square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-low bench angle, straight bar, two ends, lower-chest press, and secured feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG shows no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected bar or bench part."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The decline angle and head-below-feet topology distinguish this from a flat press, incline press, or decline dumbbell press."
+    }
+  }
+}

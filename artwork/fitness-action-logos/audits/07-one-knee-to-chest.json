@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-knee-to-chest.png",
+  "image_sha256": "7ed3fb03822527111b2cbd895a0a179ae3111eda8f9ca0ea42d9452ea506d80d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-knee-to-chest stretch in side view: one knee is held close to the chest by both hands while the opposite leg stays straight on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and pelvis are grounded, the bent hip and knee draw inward, both hands support under the knee joint, and the opposite ankle stays relaxed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment appears; the two hand contacts under one bent knee and the floor under the back and straight leg form the complete support topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view supine body, bent knee, two-hand hold, extended leg, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The stretch path runs from the grounded pelvis through the flexed hip and knee into the two supporting hands, opposed by the long floor leg."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, bent knee, torso, straight leg, feet, and floor silhouette readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, plain field, restrained white cuts, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single bent knee, two-hand hold, long opposite leg, grounded back, and floor support remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, equipment, second bent knee, floating pelvis, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single knee-to-chest hold and one long floor leg distinguish this from a double-knee hug, seated hug, figure-four, crunch, and straight-leg raise."
+    }
+  }
+}

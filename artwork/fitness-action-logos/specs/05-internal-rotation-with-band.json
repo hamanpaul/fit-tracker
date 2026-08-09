@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-internal-rotation-with-band",
+  "source_exercise_id": "Internal_Rotation_with_Band",
+  "slug": "internal-rotation-with-band",
+  "display_name_zh": "彈力帶-內旋(彈力帶)",
+  "exercise_en": "internal rotation with band",
+  "variant_en": "standing single-arm shoulder internal rotation with an anchored band",
+  "phase_en": "end internal-rotation position with the working hand drawn across the abdomen while the elbow stays fixed at the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the band side that shows the anchor, continuous band, fixed elbow, and forearm crossing toward the abdomen",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands side-on to the anchor with both feet planted and the torso upright",
+    "the working upper arm stays against the ribs with the elbow flexed at roughly ninety degrees",
+    "the forearm rotates inward across the front of the abdomen without the shoulder or elbow drifting"
+  ],
+  "equipment_cues_en": [
+    "the elastic band is anchored to a stable post at the same height as the elbow",
+    "one continuous band path runs from the post to the working hand",
+    "the hand grips the band while the elbow remains pressed to the side, with no second cable or weight"
+  ],
+  "load_path_en": "Band tension runs from the post through the working hand and forearm into the fixed ninety-degree elbow as the shoulder internally rotates, while both feet stabilize the standing torso.",
+  "must_show_en": [
+    "the post anchor and one continuous band-to-hand path",
+    "the working elbow fixed against the side at ninety degrees",
+    "the forearm and hand drawn inward across the abdomen with both feet planted"
+  ],
+  "must_not_show_en": [
+    "the forearm rotating away from the abdomen in external rotation",
+    "an elbow drifting from the torso, a biceps curl, or a front raise",
+    "a disconnected band, two-arm pose, or loose unsupported shoulder"
+  ],
+  "confusion_set_en": [
+    "external rotation with a band",
+    "a standing biceps curl",
+    "a band front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one elbow pinned to the ribs at ninety degrees and show the band from post to hand as a continuous path; the forearm must finish across the abdomen in internal rotation."
+}

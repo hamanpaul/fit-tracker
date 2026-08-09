@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing dumbbell upright row, specifically the top two-dumbbell elbows-high row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both dumbbells near the chin and the elbows higher than the forearms from three-quarter front view showing the upright torso, two dumbbells close to the body near the chin, high elbows, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and torso remain upright and stationary with the feet shoulder-width apart, both elbows drive upward and stay higher than the forearms, both forearms angle inward toward the dumbbells near the chin, and the hips, knees, and ankles remain extended without a shrug or swing. Equipment geometry: one dumbbell hangs from each hand and both hand contacts are visible, the two dumbbells travel close to the torso and finish near chin height, and the pair remains separate with no bar, cable, or overhead lockout. Load and contact path: The two dumbbells pull through both hands and forearms into the elbows driving upward and the lateral shoulders, while the stationary trunk and feet brace the row.
+
+Identity cues that must remain visible: two dumbbells close to the body near the chin, both elbows visibly higher than both forearms, an upright stationary torso with both hands on separate weights, and both grounded feet and no leg drive. The icon must be recognizable as a standing dumbbell upright row within three seconds and must not be confused with a standing dumbbell press, a standing dumbbell lateral raise, and a standing dumbbell shrug.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells held overhead in a shoulder press, arms opening sideways in a lateral raise, a barbell or one missing dumbbell, and a bent-over row, shrug-only pose, or torso swing; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the upright-row mechanics dominant: both elbows lead high above forearms, both dumbbells stay close near the chin, and the torso remains upright and still. Do not draw a press or lateral raise.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-calf-raises",
+  "source_exercise_id": "Standing_Calf_Raises",
+  "slug": "standing-calf-raises",
+  "display_name_zh": "機械-提踵(站姿)",
+  "exercise_en": "standing machine calf raise",
+  "variant_en": "shoulder-pad calf raise on a calf block",
+  "phase_en": "top machine calf-raise contraction with both heels elevated",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both shoulders beneath machine pads, both forefeet on the calf block, elevated heels, and the connected lever frame",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright beneath the shoulder pads with the head forward",
+    "both balls of the feet contact the calf block while both heels lift high",
+    "both knees stay nearly straight and stationary during the ankle extension",
+    "both hands hold the machine handles or frame while both feet remain aligned"
+  ],
+  "equipment_cues_en": [
+    "two shoulder pads sit directly on the shoulders and connect to one raised lever frame",
+    "a dedicated calf block supports both forefeet and leaves both heels beyond its edge",
+    "the machine frame, handles, pads, and block form one continuous apparatus"
+  ],
+  "load_path_en": "The machine lever loads both shoulders and transfers through the upright trunk and straight legs into the forefeet, while both ankle joints raise the heels against the block.",
+  "must_show_en": [
+    "both shoulders under the connected pads",
+    "both forefeet on one calf block with both heels elevated",
+    "both hands, both legs, and the stationary-knee posture",
+    "the machine lever, frame, and block visibly connected"
+  ],
+  "must_not_show_en": [
+    "a free barbell or dumbbells on the sides",
+    "a leg-press sled, seated calf machine, or squat box",
+    "heels flat on the floor or only one heel raised",
+    "shoulder pads floating away from the machine frame"
+  ],
+  "confusion_set_en": [
+    "a standing barbell calf raise",
+    "a standing dumbbell calf raise",
+    "a leg press calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The shoulder-pad machine must be unmistakable: connect both pads to one lever frame, place both forefeet on a narrow calf block, and raise both heels high with knees nearly still. Do not substitute a barbell or turn the block into a squat box."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-flat-bench-leg-pull-in.png",
+  "image_sha256": "d3bd9dac80ef44fa6f0bfabad75e2255048d54969653e03884f1597d3c06b525",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the supine top contraction of a flat-bench leg pull-in: the torso and pelvis rest on the bench while two bent knees fold toward the chest and both feet stay airborne beyond the bench end."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two separately readable bracing arms and hands, two bent thighs, two folded shins, and two airborne feet are present with no duplicate or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are visibly flexed, both shins fold back toward the chest, and the two ankle/foot silhouettes remain separated rather than forming a straight-leg raise."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the head, upper back, and pelvis; both hands visibly grip the bench edge and no bar, cable, pad, or second support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side three-quarter projection keeps the bench deck, bench legs, torso, hands, and paired legs in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bench contact and both hand grips stabilize the upper body while the abdominal and hip-flexor line draws both free legs into the top tuck; neither foot contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines distinguish the two tucked leg contours, the two feet, and both hand/forearm contacts from the bench and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and square white composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the bench, two-knee tuck, paired airborne feet, and hand support remain identifiable as a bent-knee pull-in."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels contain only clean black and white silhouettes with no text, watermark, color, gradient, shadow, arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent knees near the chest, two hand grips, and feet beyond the bench separate this from a straight-leg bench raise, floor crunch, hanging knee raise, or ball pull-in."
+    }
+  }
+}

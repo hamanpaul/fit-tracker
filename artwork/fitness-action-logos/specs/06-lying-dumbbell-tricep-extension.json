@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-dumbbell-tricep-extension",
+  "slug": "lying-dumbbell-tricep-extension",
+  "source_exercise_id": "Lying_Dumbbell_Tricep_Extension",
+  "display_name_zh": "啞鈴-三頭伸展(臥姿)",
+  "exercise_en": "lying dumbbell triceps extension",
+  "variant_en": "supine two-dumbbell triceps extension with both elbows tucked",
+  "phase_en": "bottom position with both dumbbells beside the ears, elbows flexed, and upper arms stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front bench view that shows both separate dumbbells beside the head, both tucked elbows, the flat bench, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine on a flat bench with the head, back, and both feet supported or planted",
+    "both upper arms stay nearly vertical and close to the torso while both elbows point upward and remain tucked",
+    "both forearms flex symmetrically so the dumbbells descend beside the ears without touching the head"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held one in each hand with neutral palms and independent vertical paths",
+    "both dumbbell heads remain outside the head and hands visibly connect to the handles",
+    "the flat bench supports the torso and the feet provide a stable base"
+  ],
+  "load_path_en": "Each hand controls one dumbbell through a stationary upper arm and flexed elbow, while the bench and feet stabilize the athlete against the downward load",
+  "must_show_en": [
+    "two distinct dumbbells beside the ears with both hands on their handles",
+    "both tucked elbows and two vertical upper arms",
+    "the flat bench, complete legs, and stable foot contacts"
+  ],
+  "must_not_show_en": [
+    "a barbell connecting the two weights",
+    "a dumbbell chest press with elbows flared wide",
+    "one missing arm or a single merged dumbbell",
+    "the weights touching or passing through the head"
+  ],
+  "confusion_set_en": [
+    "a barbell skullcrusher",
+    "a dumbbell chest press",
+    "a lying dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the dumbbells independent and beside the ears, show both hands and tucked elbows clearly, and never join the weights into a barbell."
+}

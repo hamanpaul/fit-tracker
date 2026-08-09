@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-close-grip-bench-to-skull-crusher",
+  "source_exercise_id": "Decline_Close-Grip_Bench_To_Skull_Crusher",
+  "slug": "decline-close-grip-bench-to-skull-crusher",
+  "display_name_zh": "槓鈴-臥推接碎顱式(下斜窄握)",
+  "exercise_en": "decline close-grip bench to skull crusher",
+  "variant_en": "decline close-grip barbell press transitioning directly into a tucked-elbow skull crusher",
+  "phase_en": "the skull-crusher portion immediately after the close-grip press, with the bar descending toward the forehead and the upper arms vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front elevated view that shows the declined bench, secured legs, narrow grip, vertical upper arms, and the bar folding toward the forehead",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head stays lower than the secured feet on the decline bench",
+    "both upper arms remain vertical and close while the elbows point forward and the forearms fold toward the forehead",
+    "the lower body stays anchored by the bench roller throughout the combined press-to-extension movement"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one straight barbell with a grip slightly narrower than shoulder width",
+    "the bar is near the forehead in the skull-crusher phase while remaining on one transverse axis with both ends visible",
+    "the decline bench and foot-end leg anchor are visibly connected to the athlete"
+  ],
+  "load_path_en": "The narrow bar grip loads the hands and triceps as the forearms extend; the fixed upper arms and shoulders transfer force into the declined bench while the anchored legs prevent sliding.",
+  "must_show_en": [
+    "a decline bench with the head below the secured feet",
+    "a close grip on one barbell and the bar folding toward the forehead",
+    "both tucked elbows, vertical upper arms, both bar ends, and the leg anchor"
+  ],
+  "must_not_show_en": [
+    "a wide-grip bench press or a bar touching the chest in a plain press-only pose",
+    "elbows flared sideways, a bar floating through the skull, or an unanchored decline body",
+    "a dumbbell, an overhead standing extension, or a flat bench"
+  ],
+  "confusion_set_en": [
+    "a flat-bench skull crusher",
+    "a decline close-grip bench press",
+    "a decline EZ-bar triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the combined identity in the tucked-elbow skull-crusher phase: narrow straight-bar grip, forearms folding toward the forehead, declined head-low bench, and secured feet all visible."
+}

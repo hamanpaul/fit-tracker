@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell clean, specifically the open-palm kettlebell clean.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the open-palm catch with the kettlebell ball supported by both open palms at chest height after the handle release from a three-quarter front standing catch with one kettlebell ball balanced across two open palms in front of the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are extended after the clean while both feet remain planted, the torso is upright with both forearms held in front of the chest, and both hands stay open beneath the ball and the elbows remain separate. Equipment geometry: one kettlebell ball rests on both open palms rather than inside a closed handle grip, the handle is visible above or forward of the ball as part of the same kettlebell, and both wrists, palms, and forearms form a continuous two-hand catch path. Load and contact path: The flipped kettlebell ball settles into both open palms, transferring force through the wrists, forearms, and shoulders into the upright torso and both planted feet.
+
+Identity cues that must remain visible: one kettlebell ball supported across two clearly open palms, the handle released above or forward of the ball at chest height, and an upright torso, both feet planted, and both forearms visibly separate. The icon must be recognizable as a kettlebell clean within three seconds and must not be confused with a conventional two-hand kettlebell clean, a one-arm open-palm kettlebell clean, a kettlebell front raise, and a two-hand kettlebell swing.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a closed handle grip, a one-arm catch, or a shoulder-racked clean, an overhead snatch, a two-handed swing, or a medicine ball, and the kettlebell floating away from both palms or a deep squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the open-palm catch: show one kettlebell ball resting across two open palms at chest height with the handle released above it; do not close either hand around the handle or move the weight overhead.

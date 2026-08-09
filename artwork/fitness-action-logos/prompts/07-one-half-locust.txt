@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a half locust pose, specifically the one-half locust.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the lifted half-locust hold with the chest raised, one knee bent, and the bent foot held behind the body from a clean side view of a prone athlete lifting the shoulders while one bent leg and the same-side hand form a visible foot-hold chain. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies facedown with the shoulders and chest lifted from the floor, one knee bends so the same-side hand can hold the raised foot behind the body, and the opposite leg remains extended on the floor and the other hand supports beneath the hip. Equipment geometry: no external equipment is used and the floor provides the prone support, the same-side hand, bent ankle, and raised foot form one visible self-contact chain, and the opposite hand is tucked under the hip as a pad rather than gripping equipment. Load and contact path: The stretch and extension travel from the prone floor support through the lifted chest, hip flexor, bent knee, and same-side hand holding the raised foot while the extended leg remains grounded.
+
+Identity cues that must remain visible: a prone torso and shoulders lifted from the floor, one bent knee with the same-side hand holding the raised foot behind the body, and one extended leg on the floor and the opposite hand under the hip. The icon must be recognizable as a half locust pose within three seconds and must not be confused with a prone quadriceps stretch, a full locust pose, a superman, and a cobra pose.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a full two-leg locust, a standing quad stretch, or a cobra with both legs straight, a missing hand-to-foot contact or a floating extended leg, and gym equipment, a seated posture, or an extra limb; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one half-locust side profile only: chest lifted, one foot held behind by its same-side hand, the other leg long on the floor, and the opposite hand tucked under the hip.

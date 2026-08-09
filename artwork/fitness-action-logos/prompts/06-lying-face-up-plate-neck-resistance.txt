@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lying face-up plate neck resistance, specifically the supine plate neck flexion and extension on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom neck-extension position with the head beyond the bench end and the plate secured on the forehead from a three-quarter front-side view that shows the supine torso on a flat bench, the head beyond the end, the plate on the forehead, and both legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face up with the back and legs straight on a flat bench and both arms alongside the torso, the shoulders sit slightly above the bench end so the traps, neck, and head extend freely beyond the support, and the head lowers in a small neck-extension arc while the torso stays flat and the legs remain supported. Equipment geometry: one round weight plate rests securely on the forehead in front of the head, the plate moves with the head through the neck-resistance contact while staying clear of the bench and torso, and the flat bench supports the back, pelvis, and legs without a cable or machine. Load and contact path: The plate loads the forehead through the neck while the neck controls the small extension arc, and the bench carries the stable supine body.
+
+Identity cues that must remain visible: a supine body straight on a flat bench with the head clearly beyond the bench end, one distinct round plate on the forehead, and a visible neck hinge with the back and legs remaining supported. The icon must be recognizable as a lying face-up plate neck resistance within three seconds and must not be confused with lying face-down plate neck resistance, a supine crunch, and a barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the plate behind the skull on a prone body, a sit-up, crunch, or bench press, the whole torso lifting off the bench, and a barbell, cable, or plate crossing through the face or neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the athlete unmistakably supine, place the single plate on the forehead rather than behind the head, and keep only the head and neck beyond the bench end.

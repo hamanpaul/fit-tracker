@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-flat-bench-lying-leg-raise",
+  "slug": "flat-bench-lying-leg-raise",
+  "display_name_zh": "徒手-抬腿(平凳臥姿)",
+  "exercise_en": "flat bench lying leg raise",
+  "variant_en": "supine straight-leg raise from the end of a flat bench",
+  "phase_en": "top position with both straight legs raised to approximately 90 degrees",
+  "view_family": "side",
+  "view_description_en": "a side view that keeps the flat bench under the back, both hands gripping the bench, both straight legs rising beyond the bench end, both feet, and the hip hinge line readable",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain supported by the flat bench while the legs extend beyond its end",
+    "both hips flex with both knees nearly straight as both legs rise together toward vertical",
+    "both hands grip the bench edges or brace under the glutes to keep the pelvis stable",
+    "both ankles and feet remain together but visibly separate at the toes and do not touch the floor"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the head, back, and pelvis with its end aligned beneath the hips",
+    "both hands visibly contact the bench or the support beneath the glutes while no other equipment is present"
+  ],
+  "load_path_en": "The bench and both hands stabilize the pelvis and torso, while the hip flexors lift the nearly straight legs from the bench end toward vertical with both feet unsupported.",
+  "must_show_en": [
+    "both legs nearly straight and raised together toward a right angle with the floor",
+    "both hands bracing the bench and both feet visibly off the floor",
+    "the flat bench supporting the back and pelvis with the legs beyond its end"
+  ],
+  "must_not_show_en": [
+    "bent knees drawn to the chest like a leg pull-in",
+    "a hanging leg raise, V-up, sit-up, or a bench under the lower legs",
+    "feet touching the floor, a missing hand brace, or a hip bridge"
+  ],
+  "confusion_set_en": [
+    "a flat bench leg pull-in",
+    "a hanging straight-leg raise",
+    "a V-up",
+    "a reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the straight-leg identity explicit in one top phase: both legs rise together from the bench end with knees almost straight and feet off the floor. Keep both hands braced and do not bend the knees toward the chest.",
+  "source_exercise_id": "Flat_Bench_Lying_Leg_Raise"
+}

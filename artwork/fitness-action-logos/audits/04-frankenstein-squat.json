@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-frankenstein-squat.png",
+  "image_sha256": "54124d212acbc738c050dcc36ca961b4d75c4e6ada391b54dc956e95ce42ec08",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a Frankenstein squat: the athlete is below parallel with a straight bar balanced across the front shoulders and both arms extended forward with open hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two straight arms with separate open hands, two bent legs, and two planted feet are present with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are deeply flexed below parallel, the torso stays upright, the bar sits below the chin with a neck gap, and both arms extend straight forward without gripping."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar rests on the front shoulder shelf and has matching plate stacks at both ends; the two open hands float forward rather than attach to the bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front view keeps the bar, matching plates, shoulder shelf, open hands, squat joints, and feet in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load rests through both front shoulders into the torso and hips while both feet contact the floor and both arms counterbalance forward without gripping."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the neck from the bar, both straight arms from the torso, the two open hands from the bar, and both legs from the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and square white margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the below-parallel squat, front-shoulder bar, two plate ends, straight open hands, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, or malformed bar/plate geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The neck-clear front bar, open non-gripping hands, deep squat, and matching plates distinguish this from a front-rack squat, overhead press, or conventional back squat."
+    }
+  }
+}

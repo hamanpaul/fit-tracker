@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-upright-row.png",
+  "image_sha256": "dfd4657046205d786a494e28df9019f9f524c94f66652c7fc6bffb86c7d1b10d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a standing two-dumbbell upright row: both separate weights are close to the chin while both elbows drive high above the forearms; the identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, upright torso, both arms and hand contacts, two legs, and both grounded feet; all major body parts remain readable in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly higher than the forearms, shoulders elevate without a shrug-only pose, torso stays upright, and hips, knees, and ankles remain extended in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell hangs from each hand, both remain separate near the torso, and no barbell, cable, or overhead implement is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, high elbows, inward forearms, two dumbbells, head, and feet share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both dumbbell handles meet the hands, weights track close to the torso, elbows drive upward into the shoulders, and both feet brace the stationary trunk."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, forearms, weight stacks, elbows, head, torso, and feet; no weight merges with the neck or shoulder."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The inspected original and thumbnail use the approved bold rounded silhouette, restrained white separations, monochrome dumbbells, white background, and safe square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two weights near the chin and the high-elbow/low-forearm relationship remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show no text, color, gradient, shadow, stray symbols, extra limbs, malformed weights, or floating feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Weights close to the chin with elbows higher than forearms distinguish this from a dumbbell press, lateral raise, shrug-only pose, or bent-over row."
+    }
+  }
+}

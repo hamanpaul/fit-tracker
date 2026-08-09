@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-concentration-curl",
+  "source_exercise_id": "Standing_Concentration_Curl",
+  "slug": "standing-concentration-curl",
+  "display_name_zh": "啞鈴-集中彎舉(站姿)",
+  "exercise_en": "standing concentration dumbbell curl",
+  "variant_en": "one-arm bent-over concentration curl",
+  "phase_en": "top contraction with the working elbow fixed outward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the forward-leaning torso, both feet, one dumbbell curled near the shoulder, and the working elbow pointing outward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans forward from the hips with the back long and both knees softly bent",
+    "the working arm hangs from the shoulder with its elbow pointed outward and held still",
+    "the working forearm curls the dumbbell toward the shoulder without rotating the torso",
+    "both feet stay planted and the free hand visibly supports the thigh or hip without a weight"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is held in the working hand near the shoulder at the top",
+    "the working elbow stays outside the knee line rather than pulling behind the torso",
+    "the free hand is empty and the single dumbbell remains clearly distinct"
+  ],
+  "load_path_en": "The single dumbbell loads the working hand and forearm through the fixed elbow while the bent-over trunk and both planted feet stabilize the isolated curl.",
+  "must_show_en": [
+    "one dumbbell only with a clear working-hand contact",
+    "a standing bent-over torso and both grounded feet",
+    "the working elbow fixed outward and the forearm curled high",
+    "the free hand visible without a second weight"
+  ],
+  "must_not_show_en": [
+    "a seated preacher or seated concentration curl",
+    "a two-dumbbell curl or a second hidden weight",
+    "a row with the elbow driving backward",
+    "a triceps kickback or an upright swinging curl"
+  ],
+  "confusion_set_en": [
+    "a standing one-arm dumbbell curl",
+    "a bent-over one-arm dumbbell triceps extension",
+    "a one-arm bent-over dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the standing concentration geometry clear: torso hinged forward, one working elbow pointed outward and fixed, and exactly one dumbbell curled toward that shoulder. Show the empty support hand on the thigh or hip and both feet grounded; do not make it seated or a row."
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-half-locust",
+  "slug": "one-half-locust",
+  "source_exercise_id": "One_Half_Locust",
+  "display_name_zh": "半蝗蟲式(單腿)",
+  "exercise_en": "half locust pose",
+  "variant_en": "one-half locust",
+  "phase_en": "lifted half-locust hold with the chest raised, one knee bent, and the bent foot held behind the body",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a prone athlete lifting the shoulders while one bent leg and the same-side hand form a visible foot-hold chain",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies facedown with the shoulders and chest lifted from the floor",
+    "one knee bends so the same-side hand can hold the raised foot behind the body",
+    "the opposite leg remains extended on the floor and the other hand supports beneath the hip"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor provides the prone support",
+    "the same-side hand, bent ankle, and raised foot form one visible self-contact chain",
+    "the opposite hand is tucked under the hip as a pad rather than gripping equipment"
+  ],
+  "load_path_en": "The stretch and extension travel from the prone floor support through the lifted chest, hip flexor, bent knee, and same-side hand holding the raised foot while the extended leg remains grounded.",
+  "must_show_en": [
+    "a prone torso and shoulders lifted from the floor",
+    "one bent knee with the same-side hand holding the raised foot behind the body",
+    "one extended leg on the floor and the opposite hand under the hip"
+  ],
+  "must_not_show_en": [
+    "a full two-leg locust, a standing quad stretch, or a cobra with both legs straight",
+    "a missing hand-to-foot contact or a floating extended leg",
+    "gym equipment, a seated posture, or an extra limb"
+  ],
+  "confusion_set_en": [
+    "a prone quadriceps stretch",
+    "a full locust pose",
+    "a superman",
+    "a cobra pose"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one half-locust side profile only: chest lifted, one foot held behind by its same-side hand, the other leg long on the floor, and the opposite hand tucked under the hip."
+}

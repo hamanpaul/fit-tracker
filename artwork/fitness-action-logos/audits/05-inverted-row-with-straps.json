@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-inverted-row-with-straps.png",
+  "image_sha256": "b0369eddae16dacf1f58f43636a736f9d02e83010ddcc84156fdb86ca4fe70d8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows the top of a suspension-strap row with chest pulled toward two handles, straight body, and grounded feet; the 128px review retains that identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet are present, with limb separation preserved at small size."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed behind the torso, shoulders are drawn toward the handles, trunk and legs are straight, and the feet remain extended to the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate taut straps run continuously from one overhead anchor through their adjusters to two distinct hand handles; no fixed bar or slack segment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, two strap axes, handles, body line, and floor contacts share one coherent diagonal three-quarter perspective in both reviews."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly grips a distinct handle, both straps carry tension to the single anchor, and both feet contact the floor along the body load path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps and strap adjuster details distinguish the two paths, hands, forearms, torso, and legs without merging at original or 128px size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the accepted monochrome silhouette language with round head, smooth bold shapes, white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead anchor, two independent straps, handles, pulled chest, straight body, and floor feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, malformed glyph, or unrelated equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two suspended paths and separate handles distinguish this from the fixed-bar inverted row, pull-up, cable pulldown, and one-strap row."
+    }
+  }
+}

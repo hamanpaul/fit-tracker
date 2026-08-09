@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-arm-push-up.png",
+  "image_sha256": "7069ed4db471226815665607686551028164e64015eccabb5ee630f40af09289",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rigid horizontal body supported by one straight right arm and both feet, with the left arm tucked behind the lower back, clearly reading as a single-arm push-up top support."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two legs with separate feet, the planted right arm, and the bent left arm behind the back are visible without a second floor hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right palm sits under the shoulder with a straight elbow, the head-to-heel line remains rigid, and the left elbow bends behind the torso without an impossible angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support appears; the right palm and both toes are the only floor contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter body, floor plane, one palm, and two toe contacts share one consistent horizontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight visibly travels through the straight right palm under the shoulder into the rigid trunk and both planted toes; the left hand is behind the back rather than supporting the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the planted forearm and hand, tucked left arm, rigid torso, two legs, and both feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded silhouette, featureless head, white cuts, plain background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the one-hand floor support, horizontal body line, tucked arm, and wide two-foot base remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome anatomy with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single planted palm and visibly tucked opposite hand distinguish this from a standard push-up, side plank, or single-arm plank hold."
+    }
+  }
+}

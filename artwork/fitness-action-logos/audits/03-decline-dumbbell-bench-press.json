@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-dumbbell-bench-press.png",
+  "image_sha256": "2b0eab2e987e2c5b0b083666d52dd2cd96d35fe5391bc4c9040f21cf31974954",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are held beside the lower chest with both elbows bent while the body lies head-low on a decline bench, clearly reading as a decline dumbbell press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two distinct dumbbells, two legs and secured feet, with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend symmetrically, the forearms stay near vertical, the torso follows the decline pad, and the hips, knees, and ankles remain supported."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand grips one complete dumbbell with both heads connected; the decline bench and foot-end restraint support the body beneath them."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The dumbbell pair, body, bench, roller, and frame share one consistent three-quarter elevated projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell meets a hand and shoulder, the back meets the bench, and both legs visibly contact the elevated restraint."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both dumbbells, handles, hands, elbows, head, bench pad, and both secured feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series black rounded silhouette, featureless head, restrained white separation, plain background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two dumbbells, bent press arms, decline angle, bench, and secured foot end remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected dumbbell or bench part."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two separate lower-chest dumbbells and head-low bench distinguish this from a flat press, dumbbell fly, or incline press."
+    }
+  }
+}

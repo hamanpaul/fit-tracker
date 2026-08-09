@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-bent-leg-groin",
+  "slug": "lying-bent-leg-groin",
+  "source_exercise_id": "Lying_Bent_Leg_Groin",
+  "display_name_zh": "臥姿屈膝鼠蹊伸展",
+  "exercise_en": "partner-assisted lying bent-leg groin stretch",
+  "variant_en": "supine butterfly groin isometric with partner knee resistance",
+  "phase_en": "isometric hold with both soles together and simplified partner hands holding the outer knees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view centered on the supine athlete's bent open knees, joined soles, and two external knee support contacts",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the back and pelvis resting on the floor",
+    "both knees bend outward while both soles press together at the midline",
+    "the athlete's own arms rest beside the torso while two simplified partner hands contact the outer knees"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the athlete's back and pelvis",
+    "the partner's two hands provide external resistance at the outer knees without straps or a machine"
+  ],
+  "load_path_en": "The athlete presses both knees inward against the partner's two hand contacts, while the joined soles and the floor stabilize the supine position.",
+  "must_show_en": [
+    "both bent knees opened outward with both soles touching",
+    "both of the athlete's arms resting beside the torso",
+    "two distinct partner hand contacts at the outer knees"
+  ],
+  "must_not_show_en": [
+    "straight legs or feet separated from each other",
+    "a partner pulling the ankles or a second full body",
+    "extra arms or hands beyond the two support contacts",
+    "a seated butterfly stretch or a prone groin stretch"
+  ],
+  "confusion_set_en": [
+    "a butterfly stretch",
+    "a lying hip adduction",
+    "a frog stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one main supine athlete plus only two minimal helper hands at the outer knees; preserve the main athlete's two arms and make the sole-to-sole contact unmistakable."
+}

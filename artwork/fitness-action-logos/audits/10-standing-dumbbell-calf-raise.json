@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-calf-raise.png",
+  "image_sha256": "6c76734538366fc4af280dee2069bcd55b661d8a47222e5daf076bfe27b68878",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a top standing dumbbell calf raise: two dumbbells hang at the sides while both forefeet contact one small board and both heels are raised; the identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, upright torso, both arms and hands, two legs, both forefeet, and both elevated heels; all major contacts remain visible in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both ankles are extended evenly, knees remain softly unlocked, the torso is upright, and both arms hang straight; the original and 128px view preserve these relations."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One separate dumbbell is held in each hand and both forefeet rest on one small two-to-three-inch board; no machine, barbell, or sled is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, two side dumbbells, single board, feet, and floor use one coherent projection with consistent spacing."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact separate dumbbell handles, both forefeet contact the board top, both heels rise beyond its edge, and the board contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both hands, both dumbbells, the board edges, both feet, and both heel gaps; no dumbbell merges into the torso or leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and thumbnail match the approved heavy black silhouette style, restrained white anatomy lines, monochrome equipment, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px two side dumbbells, one elevated board, forefoot contact, and both lifted heels remain recognizable as the standing dumbbell variation."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The inspected sizes show no text, color, gradient, shadow, stray symbols, duplicate limbs, floating weights, or broken board geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two dumbbells at the sides and one small forefoot board distinguish this from a barbell or shoulder-pad calf raise, squat, lunge, or leg-press calf raise."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-push-up-wide",
+  "source_exercise_id": "Incline_Push-Up_Wide",
+  "slug": "incline-push-up-wide",
+  "display_name_zh": "徒手-伏地挺身寬(上斜)",
+  "exercise_en": "incline wide push-up",
+  "variant_en": "wide-grip incline push-up against an elevated bar or platform",
+  "phase_en": "bottom position with the straight body lowered toward the elevated support and both hands placed markedly wider than the shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view that shows the elevated support, wide hand spacing, flared elbows, straight body, and both floor feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands press on one elevated bar or platform edge well outside shoulder width",
+    "the head, torso, hips, knees, and heels remain aligned in one straight incline",
+    "both elbows bend outward as the chest approaches the elevated support while both feet stay planted"
+  ],
+  "equipment_cues_en": [
+    "a single connected elevated edge receives the two widely separated hand contacts",
+    "the support is higher than the floor under both feet and leaves the body in an incline",
+    "no weights, cable, or machine frame enters the push-up path"
+  ],
+  "load_path_en": "The widely spaced hands load the elevated edge through the chest and outward-bending elbows, with the straight body transferring force back to both planted feet.",
+  "must_show_en": [
+    "both hands clearly outside shoulder width on the elevated support",
+    "both elbows flared and the straight body lowered at the bottom",
+    "the elevated edge and both floor feet behind it"
+  ],
+  "must_not_show_en": [
+    "hands at shoulder width or next to each other",
+    "kneeling, sagging hips, or feet on the elevated support",
+    "a floor push-up, bench press, or one-handed balance"
+  ],
+  "confusion_set_en": [
+    "an incline push-up",
+    "an incline medium-grip push-up",
+    "an incline close-grip push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the wide grip unmistakable: keep both hands well outside the shoulders on the elevated edge, flare both elbows at the bottom, and preserve a straight body with planted floor feet."
+}

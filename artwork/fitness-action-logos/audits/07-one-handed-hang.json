@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-handed-hang.png",
+  "image_sha256": "05d0fda2a70216b686a74cfa87fde8abdbafcb20a254672e99b4eae22f2c513c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supported one-arm hang: one overhead hand grips the bar, the body lengthens below it, and both feet rest on a low step."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The gripping shoulder is elevated, the free arm hangs separately, the torso is elongated, and both feet provide the declared partial support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The horizontal bar spans two posts above the head and one hand grips it; the low step visibly supports both feet with no towel or second hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front view, complete bar, two posts, vertical body, free arm, and step share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar carries most of the body load through the single hand and shoulder while the step supplies the remaining support through both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the bar, gripping hand, free arm, torso, legs, feet, step, and posts readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, bar/post geometry, white cuts, plain field, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead grip, free arm, complete bar, two feet, and low step remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, second hand, towel, floating step, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single direct grip plus supported feet distinguish this from a one-arm chin-up, standard pull-up, two-hand dead hang, and lat pulldown."
+    }
+  }
+}

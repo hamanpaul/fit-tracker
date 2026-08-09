@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-open-palm-kettlebell-clean",
+  "slug": "open-palm-kettlebell-clean",
+  "source_exercise_id": "Open_Palm_Kettlebell_Clean",
+  "display_name_zh": "壺鈴-上膊(開掌)",
+  "exercise_en": "kettlebell clean",
+  "variant_en": "open-palm kettlebell clean",
+  "phase_en": "open-palm catch with the kettlebell ball supported by both open palms at chest height after the handle release",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing catch with one kettlebell ball balanced across two open palms in front of the chest",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are extended after the clean while both feet remain planted",
+    "the torso is upright with both forearms held in front of the chest",
+    "both hands stay open beneath the ball and the elbows remain separate"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell ball rests on both open palms rather than inside a closed handle grip",
+    "the handle is visible above or forward of the ball as part of the same kettlebell",
+    "both wrists, palms, and forearms form a continuous two-hand catch path"
+  ],
+  "load_path_en": "The flipped kettlebell ball settles into both open palms, transferring force through the wrists, forearms, and shoulders into the upright torso and both planted feet.",
+  "must_show_en": [
+    "one kettlebell ball supported across two clearly open palms",
+    "the handle released above or forward of the ball at chest height",
+    "an upright torso, both feet planted, and both forearms visibly separate"
+  ],
+  "must_not_show_en": [
+    "a closed handle grip, a one-arm catch, or a shoulder-racked clean",
+    "an overhead snatch, a two-handed swing, or a medicine ball",
+    "the kettlebell floating away from both palms or a deep squat"
+  ],
+  "confusion_set_en": [
+    "a conventional two-hand kettlebell clean",
+    "a one-arm open-palm kettlebell clean",
+    "a kettlebell front raise",
+    "a two-hand kettlebell swing"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the open-palm catch: show one kettlebell ball resting across two open palms at chest height with the handle released above it; do not close either hand around the handle or move the weight overhead."
+}

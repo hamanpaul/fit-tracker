@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dead-bug.png",
+  "image_sha256": "a23532ab36ba98a90842f4dc8ffe270c53421808237d4c3c756f8e756f12f4a5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The supine figure has both arms reaching upward, one leg extended low above the floor, and the opposite leg held tabletop, giving the dead-bug pattern a clear asymmetric read."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one round head, two connected arms, two legs with two feet, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The tabletop hip and knee are flexed near ninety degrees, the other hip and knee extend along one low line, the pelvis stays grounded, and the ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the back and pelvis form one continuous floor-supported body silhouette with no detached limb or object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter floor view keeps the head, torso, upward arms, asymmetric legs, and floor plane in one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The entire back and pelvis visibly meet the floor while the extended foot hovers and the tabletop leg remains controlled; no false equipment load is present."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both upward arms, both legs, the knees, feet, head, and torso distinct despite the compact supine overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series solid rounded black silhouette, featureless head, restrained white cuts, plain white background, square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two upward arms, one low straight leg, one tabletop leg, head, and floor-based posture remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected body artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric tabletop-plus-low-leg topology separates this from a bird-dog, hollow-body hold, or reverse crunch."
+    }
+  }
+}

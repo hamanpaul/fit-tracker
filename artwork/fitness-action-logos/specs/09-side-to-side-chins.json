@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-to-side-chins",
+  "slug": "side-to-side-chins",
+  "source_exercise_id": "Side_To_Side_Chins",
+  "source_index": 35,
+  "batch": 9,
+  "display_name_zh": "徒手-反握引體向上(左右交替)",
+  "exercise_en": "side to side chins",
+  "variant_en": "left-side top contraction of an alternating wide-grip chin-up",
+  "phase_en": "left-side top contraction with the torso leaned about thirty degrees left and the bar near the upper chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps both ends of the wide pull-up bar, both hands, the leftward torso lean, the bent elbows, and the airborne legs visible",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the subject hangs from a wide overhand grip with both feet off the floor",
+    "the torso leans about thirty degrees toward the left hand while the chest approaches the bar",
+    "both shoulders draw down and back with the left elbow tracking lower and behind the body",
+    "the upper torso stays controlled without swinging while both forearms mainly hold the bar"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar spans both hands with both ends and support points visible",
+    "both hands use a wide palms-forward grip and no bench, cable, or second handle is present"
+  ],
+  "load_path_en": "Bodyweight hangs from both hands into the wide bar while the shoulders and elbows pull the chest upward and leftward; the bar and both hands carry the full suspended load.",
+  "must_show_en": [
+    "one wide horizontal pull-up bar with both ends visible",
+    "both hands gripping far apart and both feet airborne",
+    "the leftward torso lean with the upper chest near the bar",
+    "both elbows flexed down/back, with the left side visibly leading"
+  ],
+  "must_not_show_en": [
+    "a narrow chin-up grip or a neutral parallel handle",
+    "a seated row, lat pulldown, or feet-supported pull",
+    "a symmetric center pull with no left/right lean",
+    "a bar passing through the head or a swinging kip"
+  ],
+  "confusion_set_en": [
+    "a standard wide-grip chin-up",
+    "a lat pulldown",
+    "a single-arm pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a three-quarter-front bar view with both bar ends and both wide hands readable; freeze the left-side contraction with the chest near the bar and the torso clearly leaned left, while the legs remain airborne."
+}

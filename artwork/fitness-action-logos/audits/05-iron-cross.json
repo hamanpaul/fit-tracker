@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-iron-cross.png",
+  "image_sha256": "6eedeb7e7ed9676434b375274fbcbd7a871d579780b05fc1666edd5fb2e2eaf8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-facing 1254px figure stands upright with straight arms horizontal at shoulder height and one dumbbell at each hand, forming a literal cross; the cross geometry survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, both straight arms, hands, both legs, and both planted feet are complete and symmetric in both pixel reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders and elbows form a level horizontal arm line, wrists stay aligned with the dumbbells, torso is vertical, and legs are straight without impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell is attached to each hand, with level handles and symmetric plate geometry; no cable, barbell, or extra weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Front view keeps torso axis, horizontal arm axis, and both dumbbell axes aligned consistently at original and 128px sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand directly contacts its dumbbell handle and both feet are planted beneath the upright body; no weight floats away from a hand."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep both dumbbell handles and plates distinct from the arm ends; the two legs remain separate at small size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black pictogram, round head, minimal white separators, symmetric spacing, and plain white square background match the batch series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright stance, literal horizontal cross, and two dumbbell silhouettes remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, malformed glyph, or stray object is visible in either pixel review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The arms are held straight and exactly level with dumbbells at their ends, separating the icon from overhead press, front raise, flye, and barbell variants."
+    }
+  }
+}

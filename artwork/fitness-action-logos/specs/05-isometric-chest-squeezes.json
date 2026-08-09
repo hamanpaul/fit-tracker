@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-isometric-chest-squeezes",
+  "source_exercise_id": "Isometric_Chest_Squeezes",
+  "slug": "isometric-chest-squeezes",
+  "display_name_zh": "徒手-胸夾緊(等長)",
+  "exercise_en": "isometric chest squeezes",
+  "variant_en": "standing palms-together isometric chest squeeze",
+  "phase_en": "held contraction with open palms pressed together in front of the upper chest, elbows bent at ninety degrees",
+  "view_family": "front",
+  "view_description_en": "a front view that clearly shows the two open palms touching in front of the upper chest, bent elbows, upright torso, and planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted and the shoulders relaxed",
+    "both elbows bend at roughly ninety degrees and point outward from the ribs",
+    "the open palms press flat against each other in front of the upper chest with fingers pointing forward"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present and the only resistance is palm-to-palm contact",
+    "both hands meet at the centerline with the fingers and palm shapes readable",
+    "the floor supports both feet while the torso remains vertical"
+  ],
+  "load_path_en": "Each palm pushes against the other at the upper-chest centerline, creating equal isometric force through both arms while the upright torso and planted feet stabilize the squeeze.",
+  "must_show_en": [
+    "two open palms visibly pressed together in front of the upper chest",
+    "both elbows bent near ninety degrees and held out from the ribs",
+    "an upright body with both feet planted and no external equipment"
+  ],
+  "must_not_show_en": [
+    "clasped fingers, a prayer stretch with relaxed hands, or a cable flye",
+    "a push-up, dumbbell press, or one-handed contact",
+    "shoulders shrugged, elbows straight, or palms separated"
+  ],
+  "confusion_set_en": [
+    "a prayer stretch",
+    "a cable chest flye",
+    "an incline dumbbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show open palms pressed flat together at the upper-chest centerline with fingers pointing forward and elbows at ninety degrees; the static palm-to-palm contact must be unmistakable."
+}

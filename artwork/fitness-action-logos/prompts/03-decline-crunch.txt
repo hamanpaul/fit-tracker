@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a decline crunch, specifically the short-range abdominal crunch on a declined bench with legs secured.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the shoulder blades lifted only a few inches from the declined bench from a low three-quarter front view from the foot end that shows the declined bench angle, secured legs, hands beside the head, and the compact upper-body curl. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains supported by the declined bench with the lower back pressed into its surface, both shoulders lift a short distance while the pelvis and hips remain anchored, and both knees stay bent and the legs are held by the foot-end restraint rather than pushing from the floor. Equipment geometry: one declined bench slopes head-down toward the secured feet, the foot-end roller or brace visibly holds both lower legs, and both hands rest lightly beside the head with elbows kept in and no other equipment. Load and contact path: The decline bench and leg restraint support the body while the abdominal contraction lifts the shoulders; the lower back stays in contact and the legs do not drive the motion.
+
+Identity cues that must remain visible: a visibly declined bench with both legs secured at the lower end, a small crunch with hands beside the head and the lower back on the bench, and both bent knees and both feet or ankles in the restraint. The icon must be recognizable as a decline crunch within three seconds and must not be confused with a standard floor crunch, a full decline sit-up, and a decline barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat bench or a standing floor crunch, a full sit-up with the torso upright, a raised pelvis, or feet pushing on the floor, and a bench press bar, dumbbells, or hands pulling the neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the declined bench and foot restraint as the identity cues; keep the movement compact with only the shoulder blades lifting and both hands light beside the head.
