@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "06-neck-smr",
+  "slug": "neck-smr",
+  "source_exercise_id": "Neck-SMR",
+  "display_name_zh": "頸肌筋膜放鬆",
+  "exercise_en": "neck self-myofascial release",
+  "variant_en": "supine neck SMR with a short muscle roller behind the neck",
+  "phase_en": "static release hold with the roller contacting the lateral posterior neck while the head stays slightly elevated",
+  "view_family": "front",
+  "view_description_en": "a front floor view of one supine athlete with both knees bent, both feet visible, head and neck supported by one short roller behind the cervical muscles, and both arms resting symmetrically on the floor",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the back and pelvis on the floor, both knees bent, and both feet planted",
+    "the head remains slightly elevated in neutral while the short roller presses the muscles behind and to one side of the neck",
+    "both arms rest beside the torso with the shoulders and upper back relaxed rather than bridging"
+  ],
+  "equipment_cues_en": [
+    "one short cylindrical muscle roller lies transverse under the neck muscles, with the floor supporting the torso and feet"
+  ],
+  "load_path_en": "The floor supports the back, pelvis, and feet while the single roller applies localized pressure to the lateral posterior neck without loading the skull or cervical spine directly",
+  "must_show_en": [
+    "one distinct roller contacting the back or side of the neck behind the head",
+    "a supine body with both knees bent, both feet on the floor, and both arms visible beside the torso",
+    "a clear gap between the roller and the skull and a localized neck contact rather than a whole-back roll"
+  ],
+  "must_not_show_en": [
+    "the roller directly under the skull or centered on the spine",
+    "a neck bridge, wrestler bridge, or active cervical extension",
+    "a foam-roll upper-back or thoracic release with the roller under the shoulders"
+  ],
+  "confusion_set_en": [
+    "a neck bridge",
+    "supine cervical extension",
+    "upper-back foam rolling"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one front-view athlete only; expose one short transverse roller behind the neck with the skull clear, keep the spine unloaded, and show both bent legs, both feet, and both arms symmetrically separated on the floor."
+}
