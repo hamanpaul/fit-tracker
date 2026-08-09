@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-squat-to-a-bench",
+  "slug": "dumbbell-squat-to-a-bench",
+  "display_name_zh": "啞鈴-深蹲(至凳)",
+  "exercise_en": "dumbbell squat to a bench",
+  "variant_en": "standing bilateral dumbbell squat with a light touch on a bench behind the hips",
+  "phase_en": "bottom touch position with the glutes contacting the bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with the bench offset behind the hips so both side-hanging dumbbells, both knees, both feet, and the bench contact are visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are flexed into a controlled squat and the pelvis lightly touches the bench",
+    "both feet remain fully planted in a shoulder-width stance with the toes slightly outward",
+    "the torso stays braced and upright enough to keep the head over the feet",
+    "both elbows remain extended while both arms hang beside the thighs"
+  ],
+  "equipment_cues_en": [
+    "a flat bench is directly behind the pelvis with its seat aligned to the squat depth",
+    "one dumbbell hangs from each hand outside the thighs without contacting the bench",
+    "the bench has visible legs or supports that meet the same floor plane as both feet"
+  ],
+  "load_path_en": "The dumbbells load both hands and shoulders, the body lowers through flexed hips and knees until the glutes lightly contact the bench, and both planted feet support the controlled squat against the floor.",
+  "must_show_en": [
+    "the glutes visibly touching the bench seat at the bottom depth",
+    "both dumbbells hanging at the sides with both hands connected",
+    "both knees, both feet, and the bench supports in one consistent depth relationship"
+  ],
+  "must_not_show_en": [
+    "sitting fully on the bench with relaxed posture or standing with the bench far away",
+    "a barbell, goblet-held dumbbell, or dumbbell row",
+    "a missing foot, floating bench, unsupported rear contact, or a single-leg squat"
+  ],
+  "confusion_set_en": [
+    "a standard dumbbell squat",
+    "a sit-to-stand exercise",
+    "a dumbbell step-up",
+    "a box squat with a barbell"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bench contact a light touch at the bottom, not a seated rest. Keep both dumbbells at the sides and both feet on the floor; the bench must be behind the pelvis rather than under the feet.",
+  "source_exercise_id": "Dumbbell_Squat_To_A_Bench"
+}

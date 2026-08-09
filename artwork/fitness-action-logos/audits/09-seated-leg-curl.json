@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-leg-curl.png",
+  "image_sha256": "35474a01e3c40c3895605120fc1428d71bde7ed65fb13195201f0c22ad5b1057",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated machine-curl subject braced against the backrest and lap pad, with both knees flexed and both lower legs curling backward toward the seat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with hands on separate handles, two thighs, two flexed lower legs, and two feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees form seated flexion chains, both lower legs bend backward under the thighs, and the ankle/foot endpoints contact the common padded lever."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The rear-side machine has one continuous backrest/seat, lap pad above both thighs, one shared padded lever behind both lower legs, handles, pivot, and grounded base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, backrest, lap pad, rearward lever, handles, pivot, and base share one coherent machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands brace on the handles, pelvis and back contact the seat/backrest, the lap pad contacts both thighs, and both lower legs contact the moving padded lever."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the lap pad above the knees, both knee bends, both lower legs, both hands, the lever, and the pivot readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, and plain centered background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the backrest, lap pad, seated body, bent knees, rearward lever, and machine base remain legible as a curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome machine and body shapes with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear-side padded lever behind flexed lower legs and lap pad above the thighs distinguish this from a front lever leg extension, lying curl, and standing curl."
+    }
+  }
+}

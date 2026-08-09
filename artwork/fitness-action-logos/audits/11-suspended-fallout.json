@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-suspended-fallout.png",
+  "image_sha256": "a8f28736911a59ae6271e9c22a835f3336d41ac2ba196bea4e13a560030524a3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rigid diagonal standing lean with straight arms reaching overhead beyond the head, two handles, and both feet grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two legs, and two planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head-to-ankle body line stays rigid, both elbows remain straight, and the shoulder extension reaches overhead without a sagging hip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high rack anchor feeds two continuous taut straps, each ending at a separate handle held by one hand beyond the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, parallel straps, handles, diagonal body, and floor feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the handles, both straps carry force to the anchor, and both feet visibly contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, hands, straps, hips, lower legs, and feet from the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white separation cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains one overhead anchor, two straps, two handles, the diagonal rigid body, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, extra people, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight overhead arms with both feet grounded and one high anchor distinguish fallout from suspended push-up, ab-wheel rollout, or incline push-up."
+    }
+  }
+}

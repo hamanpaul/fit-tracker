@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-press",
+  "source_exercise_id": "Push_Press",
+  "slug": "push-press",
+  "display_name_zh": "槓鈴-借力推舉",
+  "exercise_en": "barbell push press",
+  "variant_en": "front-racked barbell push press",
+  "phase_en": "mid-drive as a shallow knee dip reverses and the bar rises past the forehead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the front rack, shallow leg drive, both hands, and both ends of the rising bar",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the knees and hips re-extend from a small dip while the heels remain grounded",
+    "the torso stays braced and nearly upright as the legs initiate the press",
+    "both elbows drive upward with the hands following a vertical bar path"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell starts across the front shoulders with both hands gripping it",
+    "matching plate stacks share the bar axis and rise together",
+    "the bar travels in front of the face with clear head and neck clearance"
+  ],
+  "load_path_en": "Both feet push into the floor, the leg drive travels through the braced torso and both hands, and the hands accelerate the front-racked barbell upward along a vertical path.",
+  "must_show_en": [
+    "a visible shallow knee dip feeding the overhead press",
+    "both hands on one front-racked bar with matching plate stacks",
+    "the bar rising in front of the face without touching the head or neck"
+  ],
+  "must_not_show_en": [
+    "a motionless strict press with straight legs",
+    "a bar passing through the face, throat, or skull",
+    "a front squat or a bar floating without hand contact"
+  ],
+  "confusion_set_en": [
+    "a strict overhead press",
+    "a push jerk",
+    "a front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the small coordinated knee-and-hip dip visible while preserving a single vertical bar path in front of the face; do not depict a split jerk."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a behind-the-neck barbell push press, specifically the behind-the-neck push press from the upper-trap rack.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-drive as the bar rises vertically from the upper-trap rack behind the head from a three-quarter rear view that shows the bar behind the head, both hands, the shallow leg drive, and a visible clearance gap around the skull. The body must be anatomically coherent and mechanically believable. Body mechanics: the knees and hips extend from a small dip with the feet planted under the hips, the torso remains upright and braced while both arms press upward, and the shoulders and elbows guide the bar straight up without leaning the body back. Equipment geometry: one straight barbell begins across the upper traps behind the neck with both hands gripping it, matching plate stacks remain on one coherent transverse bar axis, and the bar travels behind the head with a clear gap and never intersects the skull or neck. Load and contact path: Both feet drive against the floor, the leg impulse passes through the torso and shoulders, and both hands raise the barbell from the upper-trap rack along a vertical path behind the head.
+
+Identity cues that must remain visible: the bar clearly positioned behind the neck on the upper traps, both hands and both ends of the bar following the same vertical rise, and a shallow dip and re-extension that distinguish the push press from a static hold. The icon must be recognizable as a behind-the-neck barbell push press within three seconds and must not be confused with a standard front-racked push press, a strict overhead press, and a barbell back squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar passing through the skull, neck, or shoulders, a front-racked bar in front of the face, and a deep squat or a split-stance jerk; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a clear rear three-quarter silhouette with generous empty space around the skull; the behind-neck bar placement must be readable without any bar-through-neck artifact.

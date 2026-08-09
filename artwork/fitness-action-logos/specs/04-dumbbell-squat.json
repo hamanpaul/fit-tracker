@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-squat",
+  "slug": "dumbbell-squat",
+  "display_name_zh": "啞鈴-深蹲",
+  "exercise_en": "dumbbell squat",
+  "variant_en": "standing bilateral dumbbell squat with weights at the sides",
+  "phase_en": "bottom position with the thighs near parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps both side-hanging dumbbells, both knees, both feet, and the forward-facing torso in one coherent perspective",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are flexed deeply with the knees tracking over the toes",
+    "both feet are planted in a medium shoulder-width stance with the toes slightly turned outward",
+    "the torso is braced and inclined only slightly forward while the head remains upright",
+    "both arms hang straight down from the shoulders with the elbows extended"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell hangs from each hand outside the corresponding thigh",
+    "both palms face the sides of the legs and the dumbbell bodies remain clear of the knees"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and straight arm, the external load is carried through both shoulders, the braced torso, flexed hips and knees, and both planted feet into the floor.",
+  "must_show_en": [
+    "two separate dumbbells hanging at the outer sides of both thighs",
+    "both hips and knees flexed in a stable squat with both feet planted",
+    "the upright head, braced torso, and full left and right limb chains"
+  ],
+  "must_not_show_en": [
+    "a dumbbell held at the chest like a goblet squat",
+    "a forward hip hinge with nearly straight knees like a deadlift",
+    "a missing dumbbell, missing leg, floating heel, or one-sided stance"
+  ],
+  "confusion_set_en": [
+    "a bodyweight squat",
+    "a goblet squat",
+    "a dumbbell suitcase deadlift",
+    "a front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two dumbbells low at the sides throughout the single bottom phase. The knees and hips must clearly flex like a squat while both heels stay on the same floor plane.",
+  "source_exercise_id": "Dumbbell_Squat"
+}

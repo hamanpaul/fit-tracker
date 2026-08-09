@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-extensions",
+  "slug": "leg-extensions",
+  "source_exercise_id": "Leg_Extensions",
+  "display_name_zh": "機械-腿屈伸",
+  "exercise_en": "machine leg extension",
+  "variant_en": "seated bilateral knee extension on a leg-extension machine",
+  "phase_en": "top contraction with both knees extended and the shin pad lifted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seat, side handles, shared shin pad, and both extended lower legs",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and back stay supported against the seat and backrest",
+    "both knees extend forward with both feet pointing in the same direction",
+    "both hands grip the side handles while the torso remains stationary"
+  ],
+  "equipment_cues_en": [
+    "a padded roller rests across both lower shins just above the ankles",
+    "the shin roller is attached to a visible pivoting lever on the machine frame",
+    "a seat, backrest, and two side handles hold the athlete in the same seated position"
+  ],
+  "load_path_en": "Machine resistance acts through the pivoting shin pad; force travels from both feet and shins through knee extension while the seat, backrest, and handles stabilize the torso.",
+  "must_show_en": [
+    "the shared padded roller across both lower shins",
+    "the seated backrest and both side handles",
+    "both feet and lower legs extended together at the top"
+  ],
+  "must_not_show_en": [
+    "the pad across the feet, knees, or thighs",
+    "a prone leg curl or a lying body position",
+    "a large sled footplate instead of the shin roller",
+    "floating legs without a seat or machine linkage"
+  ],
+  "confusion_set_en": [
+    "a seated leg curl",
+    "a machine leg press",
+    "a bodyweight knee extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single shin roller visibly contact both lower shins above the ankles and keep the backrest, side handles, and lever pivot outside the legs."
+}

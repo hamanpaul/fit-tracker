@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-chest-press.png",
+  "image_sha256": "c01f77a6b09e9ad8952d3d0a98c1761bf16738b552b42c49979cff22ef51ad5b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示人體坐在靠背上，雙臂從胸口向前推兩個獨立握把，左右機械臂外側各有配重片，三秒內可辨識槓桿式胸推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右肩臂與握手、左右腿和雙腳均完整可見；雙手分別握持兩把手，未見缺臂、融合手或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹直立貼靠背，雙肘向前接近伸直，雙腕位於胸口高度把手處；髖膝屈曲、雙腳落地，關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右握把各自連到獨立水平槓桿與後方樞軸，樞軸再連到外側圓片和機架；兩側沒有共用橫槓或纜線穿胸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "座椅靠背、雙握把、兩套槓桿、樞軸、配重與人體採一致三分之四正面投影，左右外側設備深度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素可追蹤雙手至握把、握把至獨立槓桿樞軸、樞軸至外側配重和機架的兩條負重路徑；靠背與雙腳提供人體支撐。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開頭肩、雙臂、胸前兩個握把和座椅，兩側配重與槓臂不穿過軀幹，關鍵接觸點清楚。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與機械、白底、無陰影和寬留白符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍能辨識坐姿靠背、雙手前推、左右獨立槓臂與外側配重等核心識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、共享槓鈴、胸前纜線、陰影、漸層、彩色雜訊或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "兩套外側配重與分離握把明確區別槓鈴臥推；握把向前而非向兩側張開或向上，未讀成蝴蝶機夾胸或肩推。"
+    }
+  }
+}

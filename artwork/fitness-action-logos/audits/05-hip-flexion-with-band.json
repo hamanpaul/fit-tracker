@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hip-flexion-with-band.png",
+  "image_sha256": "9e434e4e8931604bee994c028e92b622ce467ad7eededb03e3cbf93ff290cbfc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show an upright athlete holding one knee forward at hip height with the ankle banded to a low post behind the planted stance foot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, coherent torso, complete arm masses, one planted leg and foot, and one raised bent leg and foot are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The stance leg is extended into the floor, the raised hip is flexed, and the raised knee and ankle form an approximately right-angle knee position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low post anchor sits behind the athlete and one continuous narrow band runs from its base line to the raised ankle cuff."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, rear post, floor bases, band, and both feet share one three-quarter front-side projection with no floating anchor or crossing band."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The stance foot visibly contacts the floor, the band visibly contacts the raised ankle, and tension travels rearward to the post while the thigh lifts forward."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the raised thigh, stance leg, ankle cuff, and band keeps the forward knee action and rear resistance path readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered rounded black pictogram on white with no tonal shading; foreground ratio is 0.1369 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the upright body, high forward knee, rear low post, taut diagonal band, and planted stance foot."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no colored pixels, no watermark, and no malformed disconnected foreground; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward raised knee and band trailing to an anchor behind the athlete distinguish hip flexion from a standing knee raise, hip extension, or rear kickback."
+    }
+  }
+}

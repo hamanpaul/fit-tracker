@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-suspended-push-up.png",
+  "image_sha256": "de9b95b32b8e8f3a70fa4bb1ab05d968f1b3f8dc73ba7a1ff4f64f48a9799fa6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a lowered chest in a rigid diagonal plank, elbows flexed near ninety degrees, separate handles, and feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two bent arms and hands, two legs, and two floor-contact feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex backward while the head, hips, and heels stay on one coherent diagonal plank line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate handles are held beside the chest, with two continuous straps rising to one overhead rack anchor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, diverging straps, handles, body diagonal, and floor feet use one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands load separate handles, the straps carry force to the anchor, and both feet transfer the push into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both elbows, hands, handles, knees, shins, and feet readable against the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the anchor, two strap paths, lowered chest, bent elbows, and both planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, speed marks, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-level handles and flexed elbows distinguish suspended push-up from the straight-arm fallout, standard push-up, or suspension row."
+    }
+  }
+}

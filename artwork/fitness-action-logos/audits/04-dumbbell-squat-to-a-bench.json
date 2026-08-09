@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-squat-to-a-bench.png",
+  "image_sha256": "04d6a818afe09fdf9151cece4dfe78eeab671573bb5d7a68bd047cdf1078f099",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bilateral dumbbell squat at bottom depth: hips and knees are flexed, both feet stay on the floor, and the glute edge makes a light touch on the bench behind the pelvis rather than a relaxed seated rest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms, two hands, both bent legs, and both feet are distinct; no limb is missing, duplicated, or detached."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are visibly flexed, both ankles remain under planted feet, the torso stays braced over the stance, and both elbows remain extended beside the thighs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bench has a continuous flat seat and two supports reaching the floor; a complete dumbbell with handle and aligned end weights is connected to each hand outside the thighs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, offset bench, two dumbbells, knees, feet, and bench supports share one coherent depth projection without a crossing bar or floating platform."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the side-hanging dumbbells, the glute contact is visibly at the rear bench edge, and both planted feet provide the floor support for the controlled squat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the arms, hands, dumbbells, knees, shins, feet, bench seat, and supports readable despite the near thigh and rear bench overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, rounded equipment geometry, restrained white cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the bottom squat, rear bench touch, paired side dumbbells, and two floor contacts remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, malformed glyph, or decorative scenery."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear bench touch plus two low side dumbbells and both feet on the floor distinguish this from a standard dumbbell squat, sit-to-stand, step-up, or barbell box squat."
+    }
+  }
+}

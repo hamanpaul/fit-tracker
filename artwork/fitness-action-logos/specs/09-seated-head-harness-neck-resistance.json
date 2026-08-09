@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-head-harness-neck-resistance",
+  "slug": "seated-head-harness-neck-resistance",
+  "source_exercise_id": "Seated_Head_Harness_Neck_Resistance",
+  "source_index": 6,
+  "batch": 9,
+  "display_name_zh": "坐姿頭帶頸部訓練",
+  "exercise_en": "seated headband-assisted neck flexion",
+  "variant_en": "seated sports headband cervical flexion drill",
+  "phase_en": "controlled seated chin-tuck contraction with the loose headband drawing the crown slightly forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the bench end that shows the headband, seated edge, wide feet, hands on knees, and floor weights",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits at the end of a flat bench with both feet planted wider than the shoulders and toes turned out",
+    "the torso and head tilt slightly forward while the pelvis remains supported on the bench",
+    "the chin flexes down toward the upper chest while a loose padded headband stays centered on the crown and forehead",
+    "both hands rest on the knees and do not lift the resistance during the contraction"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the seated pelvis at its end",
+    "a loose padded sports headband rests around the crown and forehead without touching the face or throat",
+    "a thin training cord runs from the headband toward selected weights resting on the floor in front",
+    "the weights remain grounded on the floor rather than floating or being held"
+  ],
+  "load_path_en": "The loose headband provides light controlled forward resistance at the crown; its training cord leads to weights resting on the floor, while the bench, pelvis, and wide planted feet provide the support path.",
+  "must_show_en": [
+    "the loose padded headband around the crown with a clear training cord toward floor weights",
+    "the chin moving down toward the upper chest",
+    "both hands resting on the knees",
+    "the bench edge, wide planted stance, and grounded weights"
+  ],
+  "must_not_show_en": [
+    "a strap crossing through the neck, face, or torso",
+    "hands lifting the weights or a weight hanging in mid-air",
+    "a standing or unsupported headband exercise",
+    "a back extension or seated good-morning body hinge"
+  ],
+  "confusion_set_en": [
+    "a seated neck stretch without a training band",
+    "a headband-assisted neck extension",
+    "a seated good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a normal safe sports exercise: the loose padded headband rests on the crown and forehead only, never around or across the throat, and its training-cord-to-grounded-weight path is a simple continuous line with no pulley. Keep the head slightly forward and the hands on the knees so the icon reads as controlled neck flexion, not a weighted lift."
+}

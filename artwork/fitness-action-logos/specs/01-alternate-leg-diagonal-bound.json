@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternate-leg-diagonal-bound",
+  "source_exercise_id": "Alternate_Leg_Diagonal_Bound",
+  "slug": "alternate-leg-diagonal-bound",
+  "display_name_zh": "腿對角跨跳(交替)",
+  "exercise_en": "alternating leg diagonal bound",
+  "variant_en": "single-leg diagonal lateral bound",
+  "phase_en": "the airborne transition after one leg pushes off, with the opposite knee driving high toward the landing direction",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a dynamic three-quarter front view with a strong side angle, one leg extended behind in takeoff, and the opposite knee lifted diagonally forward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body is airborne with the trunk leaning slightly toward the diagonal travel direction",
+    "one leg trails extended from the push-off while the opposite knee drives high",
+    "both arms counterbalance the lateral jump without touching the ground",
+    "the featureless head is joined to the upper torso by a solid visible neck bridge"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the ground is visible only as the landing plane below the airborne body"
+  ],
+  "load_path_en": "The planted takeoff leg has just driven force into the ground and the airborne body carries that force diagonally toward the opposite landing foot.",
+  "must_show_en": [
+    "one knee lifted high and the opposite leg extended behind",
+    "an unmistakable diagonal airborne travel direction",
+    "both arms separated for balance and both feet off the ground",
+    "a continuous head-to-neck-to-torso connection without a floating head"
+  ],
+  "must_not_show_en": [
+    "a two-foot vertical jump",
+    "a stationary lunge with both feet planted",
+    "a straight sprint stride facing directly forward",
+    "a floating head or a white gap separating the head from the torso",
+    "a filled oval shadow or decorative ground mark beneath the airborne body"
+  ],
+  "confusion_set_en": [
+    "a forward lunge",
+    "a skater jump",
+    "a high-knee run"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one diagonal bound rather than a sequence; use an offset airborne silhouette with the driving knee high and the trailing leg long. Keep the round head visibly joined to the torso by a thick solid black neck bridge touching both head and shoulder, with no white gap or floating head. If a landing plane is needed, show only a thin simple baseline; do not add a filled oval shadow, ground blob, or decorative mark."
+}
