@@ -85,3 +85,18 @@ Each pair has visibly different body orientation, joint geometry, equipment, or
 contact/load path at both inspected sizes. The canonical preflight reruns the
 unmodified complete-series gate after the Arnold correction; an advisory does
 not override a documented original-pixel semantic adjudication.
+
+## Delivery evidence
+
+- Canonical PR-context preflight passed from feature commit
+  `fdf7a7104e4ced79363b7bb88559acaab37b3ee3`: policy, OpenSpec strict,
+  deterministic series, the pinned full logo gate (1,332.25 seconds), installed
+  asset gate, JVM tests, and debug APK assembly all returned success.
+- The resulting 36,315,655-byte debug APK contains exactly 873
+  `assets/exercise_images/*.webp` entries, and its packaged manifest SHA equals
+  the source manifest SHA.
+- `health-integrator-debug-2026-08-10.apk` was published only to `test-apks`.
+  A fresh partial clone fetched remote blob
+  `082dea129eea8afcec67b0c1ed9a64457a677d58`; remote and local branch HEAD both
+  resolved to `5720be28e9c5a749a381e68d9edd97b8ce27702f`, and both APK byte streams hashed
+  to `78e1195493c87a4034df5a1eb500e0a757f11935b58874e71bdb922da28cc5af`.
