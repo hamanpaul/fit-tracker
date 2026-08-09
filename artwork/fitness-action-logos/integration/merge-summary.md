@@ -40,3 +40,48 @@ policy, preflight, APK, and remote checksum gates.
 The pilot final state from `0480e68` was root-reviewed at original resolution,
 re-stamped as `Codex root`, and passed the unmodified gate with image SHA-256
 `6f7a14c1265e4fcb2eb8c970dbbf065bf90ea886d17fc16d6590d68087c723f3`.
+
+## Final integration evidence
+
+- The final package contains 873 unique specs, deterministic English prompts,
+  PNGs, and SHA-bound audits. Root inspected every accepted PNG at original
+  resolution and at true 128px, rejected defects for targeted redraw, and
+  stamped every final audit as `Codex root`.
+- `build_fitness_logo_series.py --check` proves an exact, deterministic mapping
+  between the 873 logo IDs and 873 historical exercise IDs.
+- `build_exercise_logo_assets.py --build --replace` atomically replaced the old
+  thumbnail directory with exactly 873 reviewed 256x256 lossless WebPs and a
+  provenance manifest. A separate post-install `--check` passed all file-set,
+  source-hash, asset-hash, monochrome, foreground, contrast, and clean-corner
+  invariants.
+- The JVM asset test independently binds the same 873 app IDs, series entries,
+  manifest rows, source quartet hashes, and installed WebP hashes. The Android
+  instrumented test decodes the packaged WebPs and repeats the pixel contract.
+
+## Near-duplicate adjudication
+
+The complete-series dHash scan on the initially integrated source raised ten
+advisory pairs and no hard or major finding. Root inspected both original-size
+and true-128px contact sheets. One pair was a real semantic collision:
+`05-kettlebell-arnold-press` used the same overhead lockout as
+`07-one-arm-kettlebell-military-press-to-the-side`. That Arnold render was
+rejected and replaced with a shoulder-height, bent-elbow rotation-stage render
+(`e97f51ccb2cf8ce1c6c0afeee11f71afe2acfb7a76f9031032436b05b5861d11`),
+which passed root review and its exact one-item gate.
+
+The other nine initial advisories were bounded algorithmic false positives:
+
+- `01-ab-roller` / `02-body-up`
+- `01-advanced-kettlebell-windmill` / `02-bodyweight-mid-row`
+- `01-arm-circles` / `06-lying-hamstring`
+- `02-cable-wrist-curl` / `08-quick-leap`
+- `04-dynamic-back-stretch` / `05-kettlebell-arnold-press` (the rejected old render)
+- `04-dynamic-back-stretch` / `10-standing-dumbbell-reverse-curl`
+- `04-dynamic-chest-stretch` / `10-speed-band-overhead-triceps`
+- `07-one-handed-hang` / `10-standing-dumbbell-reverse-curl`
+- `10-standing-dumbbell-calf-raise` / `10-standing-dumbbell-reverse-curl`
+
+Each pair has visibly different body orientation, joint geometry, equipment, or
+contact/load path at both inspected sizes. The canonical preflight reruns the
+unmodified complete-series gate after the Arnold correction; an advisory does
+not override a documented original-pixel semantic adjudication.
