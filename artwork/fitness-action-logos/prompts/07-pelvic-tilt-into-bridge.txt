@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a pelvic tilt into bridge, specifically the supine full-spine bridge after a pelvic tilt.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top bridge position with the hips lifted while the neck and shoulders remain on the floor from a three-quarter side view of a supine subject bridging upward from bent knees with the shoulders and neck grounded. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are flat on the floor with the heels directly beneath the bent knees, the pelvis and full spine lift upward while the neck and shoulders remain grounded, and the torso forms a continuous diagonal bridge from shoulders to knees without the head lifting. Equipment geometry: there is no external equipment; the floor supports the shoulders, neck, and both feet. Load and contact path: The bridge load transfers from the elevated pelvis through both hips and feet to the floor, while the shoulders and neck remain supported on the floor.
+
+Identity cues that must remain visible: both feet planted under bent knees and both shoulders grounded, the pelvis visibly elevated above the floor in a full bridge, and the neck remaining neutral with the head resting rather than curling forward. The icon must be recognizable as a pelvic tilt into bridge within three seconds and must not be confused with a floor glute bridge, a barbell hip thrust, a stability-ball bridge, and a wheel pose.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated crunch, a standing hinge, or a wheel pose with the hands supporting, a bench, exercise ball, barbell, or other external support, and feet lifting, knees collapsing together, or the neck bearing the bridge load; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the pelvic-tilt-into-bridge identity readable: both feet are flat under bent knees, both shoulders and the neck stay on the floor, and the entire spine except the neck lifts into one continuous bridge.

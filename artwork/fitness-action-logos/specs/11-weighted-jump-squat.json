@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-jump-squat",
+  "source_exercise_id": "Weighted_Jump_Squat",
+  "slug": "weighted-jump-squat",
+  "display_name_zh": "槓鈴-負重深蹲跳",
+  "exercise_en": "weighted jump squat",
+  "variant_en": "barbell back-loaded jump squat",
+  "phase_en": "airborne takeoff with the barbell across the upper back, hips knees and ankles extended, and both feet briefly off the ground",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the bar across the upper back, both hands, loaded ends, extended body, and the clear gap beneath both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete is caught just after takeoff with hips, knees, and ankles extending from a partial squat",
+    "the torso stays tall with both feet visibly airborne and both legs separated enough to read",
+    "both hands hold the bar behind the neck across the upper back and shoulders"
+  ],
+  "equipment_cues_en": [
+    "one lightly loaded barbell rests across the upper back behind the neck with both compact plate ends aligned",
+    "both hands contact the same bar outside the shoulders and the bar remains independent of the head",
+    "no foot, bench, rack, or cable supports the airborne body during the jump"
+  ],
+  "load_path_en": "The bar loads the upper back through both hands and shoulder contact while hip-knee-ankle extension propels the body and both feet leave the ground.",
+  "must_show_en": [
+    "one barbell across the upper back with both hands and both ends visible",
+    "a partial-squat jump phase with extended hips knees and ankles",
+    "both feet clearly separated from the ground beneath the airborne figure"
+  ],
+  "must_not_show_en": [
+    "a bar in front-rack or overhead position, a deep static squat, or a conventional deadlift",
+    "one foot grounded, a missing plate end, a bar through the neck, or a rack supporting the bar",
+    "a split jump, lunge, or bodyweight jump with no weight"
+  ],
+  "confusion_set_en": [
+    "a weighted squat",
+    "a bodyweight jump squat",
+    "a barbell back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bar sit across the upper back and show a small clear gap under both feet; the airborne extension must read as a weighted jump squat, not a static squat."
+}

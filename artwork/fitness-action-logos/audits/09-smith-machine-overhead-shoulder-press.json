@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-overhead-shoulder-press.png",
+  "image_sha256": "6748e3d4e7ea9f584da7f5007d8e77dac667f0a11b0010fee508fa747678fd13",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show a seated upright subject against a back pad with both hands holding a guided bar at chin height and both elbows flexed below it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, supported torso, both upper arms, elbows, forearms, hands, thighs, lower legs, and both planted feet are represented without a missing elbow or hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly bent beneath the chin-level bar, shoulders are below the hands, and the seated hips/knees form a stable supported press position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded transverse bar with both ends travels inside two vertical Smith rails; a flat seat and clear vertical back support sit directly behind the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front view keeps the rail pair, bar ends, seat/back-pad plane, torso, and both planted feet in one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact one bar in front of the face, with the guided load passing through the flexed elbows and shoulders while the back pad and feet stabilize the seated base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation makes both hands, both bent elbows, the chin-level bar, vertical back pad, seat, and rail intersections readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected asset retains the established bold rounded black silhouette, featureless head, white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated base, vertical back support, bar in front of the chin, two hands, and bent elbows remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white equipment and body geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated back-supported chin-level bar and bent elbows distinguish this from a standing press, incline bench press, shoulder raise, upright row, or behind-neck press."
+    }
+  }
+}

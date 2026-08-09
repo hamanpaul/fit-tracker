@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-sit-ups-with-bands.png",
+  "image_sha256": "534354e49e2a0db6b9936fbfc6a9b7cac24457e1d80796c5a0d41cb87bc46f2b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete sits upright on a declined bench with feet secured and two resisted handles held near the collarbones."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The seated silhouette has one head, connected torso, two arms with separate handles, two legs, and both feet secured at the bench end."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are flexed on the decline, knees are bent into the foot brace, and the raised torso forms a coherent sit-up contraction."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The decline bench supports the back and feet while two separate bands run from the bench base to the two hand-held handles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench slope, foot brace, bands, handles, and body are aligned in one stable side three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the brace, the back and hips contact the bench, and each band has a continuous base-to-handle resistance path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps retain both bands, both hands, foot restraint, bench incline, and torso separation at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same black rounded pictogram, featureless head, white cut lines, and uncluttered white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view still shows the decline bench, secured feet, upright torso, and paired band lines."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, malformed equipment, or duplicate limbs are visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The decline bench plus two base-anchored bands and collarbone handles distinguish this from an unweighted sit-up, crunch, or band row."
+    }
+  }
+}

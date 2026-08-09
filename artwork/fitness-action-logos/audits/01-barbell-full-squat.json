@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep back-squat bottom position from the rear: hips are well below the knees, hamstrings approach the calves, and the loaded bar rests across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and neck, torso, both arms and hand contacts, both thighs and lower legs, and both flat feet are complete with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed, knees track over the feet, both feet remain planted, and the braced torso stays upright under the upper-back bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded barbell is continuous behind the shoulders through both hand contacts and has two matching visible plate ends with aligned sleeves."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, bar, plates, hands, legs, and feet share one consistent rear-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly contacts the upper-back shoulder shelf, both hands steady it, and both planted feet support the deep squat without a floating bar."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the arms from the torso, reveal both knees and feet, and keep the bar shaft and plate ends distinct from the head and shoulders."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses bold rounded black silhouette geometry, sparse white limb separations, plain white background, and centered square composition consistent with the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the deep hip and knee bend, upper-back bar, planted feet, and plate ends remain clearly readable as a full squat."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken bar, malformed plates, extra limbs, floating feet, or bar through the neck is visible in the original or 128px image."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The below-parallel depth and bar across the upper back distinguish this from a half squat, front squat, or deadlift setup."
+    }
+  },
+  "image": "01-barbell-full-squat.png",
+  "image_sha256": "2b76d037a28569e429cb60e16041d2ae45f07e74d9cab4dc4e6f89e8a15226b2",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

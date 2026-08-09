@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-overhead-barbell-triceps-extension.png",
+  "image_sha256": "ea2d7eb42e3c161b313d839014ffdf33b53e6733857ae119ce3252ed6a1912f6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The regenerated original shows a close-grip barbell top lockout with both straight arms beside the head; the 128px view retains the head-between-arms identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms, both hands, both legs, and both feet are complete and readable in the original and compact view."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The regenerated pixels show both elbows fully extended with upper arms vertical and close to the head, upright hips, knees, and ankles in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One barbell has one shaft and symmetric plate stacks with two close hand contacts; no rack, cable, or second implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body and transverse overhead barbell use a consistent perspective with the head clear below the shaft at both resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the same shaft, straight arms stack beneath it, and both feet contact the floor in original and 128px pixels."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps preserve both close forearms, hands, head, shaft, plate stacks, and feet; these cues remain at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels match the approved black silhouette, white background, rounded head, and restrained white separation style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single loaded barbell, close bilateral grip, straight arms, and head-between-arms phase remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes contain no text, color, scene, malformed glyphs, or stray equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Close grip, straight elbows, and head between the arms distinguish the extension from military press, dumbbell extension, and behind-neck press."
+    }
+  }
+}

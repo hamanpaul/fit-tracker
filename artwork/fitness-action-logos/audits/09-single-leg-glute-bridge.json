@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-glute-bridge.png",
+  "image_sha256": "062cbffdc8a70f380263258429e3ca4e1defda1a9ec5083dd00a6ed4a9a7ab0a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the shoulders and upper back on the floor, the pelvis elevated, one left foot planted, and the opposite knee drawn upward in a single-leg glute bridge."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two legs, two feet, and floor contact points are visible with the raised right leg distinct from the planted left leg."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted left knee is bent under the elevated hip, the right knee is flexed toward the chest, and the shoulder-to-pelvis bridge line is mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the floor supports the upper back and the single planted left foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side body, raised pelvis, floor back contact, and planted foot use one consistent sagittal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upper back and left heel visibly support the body while the left hip lifts the pelvis and the right foot stays off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the raised hip, right knee, left planted foot, upper-back floor contact, and both legs readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series bold rounded silhouette, featureless head, white background, and minimal white cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the elevated pelvis, one planted foot, raised opposite knee, and floor shoulder contact remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one planted heel and opposite knee-to-chest position distinguish this from a bilateral glute bridge, bench hip thrust, or dead bug."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-grip-pulldown-behind-the-neck",
+  "source_exercise_id": "Wide-Grip_Pulldown_Behind_The_Neck",
+  "slug": "wide-grip-pulldown-behind-the-neck",
+  "display_name_zh": "纜繩-下拉(寬握頸後)",
+  "exercise_en": "wide-grip pulldown behind the neck",
+  "variant_en": "seated wide-overhand behind-neck lat pulldown",
+  "phase_en": "top contraction with the wide straight bar behind the neck near the upper shoulders, elbows down and back, and the head and torso inclined forward",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the high pulley, continuous cable, wide bar behind the neck with safe clearance, thigh pad, and forward-inclined head",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits with both thighs secured under the pad and the head and upper torso inclined slightly forward",
+    "both hands use a wide overhand grip while both elbows pull down and back beside the ribs",
+    "the bar rests behind the neck near the upper shoulders with a visible clearance gap from the neck and head"
+  ],
+  "equipment_cues_en": [
+    "a high pulley sends one continuous cable down to the center of one wide straight bar with both ends visible",
+    "both hands grip the same bar behind the head and both thighs contact one machine pad",
+    "the bar remains behind the neck without passing through the head or neck and the cable stays connected to the pulley"
+  ],
+  "load_path_en": "The high pulley tensions the cable into the wide bar and both hands, elbows draw the bar behind the neck, and the seat and thigh pad resist the upward load.",
+  "must_show_en": [
+    "a high pulley-to-cable-to-wide-bar path with both hands in a grip wider than the shoulders",
+    "the bar visibly behind the neck near the upper shoulders with the head inclined forward",
+    "a seated machine body with both thighs secured under the pad"
+  ],
+  "must_not_show_en": [
+    "the bar in front of the face at the upper chest, a V-handle, underhand grip, or pull-up bar",
+    "the bar crossing through the head or neck, a disconnected cable, or a standing body",
+    "a cable row, pushdown, overhead press, or a narrow-grip pulldown"
+  ],
+  "confusion_set_en": [
+    "a wide-grip front lat pulldown",
+    "a V-bar pulldown",
+    "a pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rear three-quarter view, wide overhand bar behind the neck with clear neck gap, forward-inclined head, high pulley, cable, and thigh pad unmistakable."
+}

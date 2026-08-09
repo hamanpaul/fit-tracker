@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-low-pulley-deltoid-raise.png",
+  "image_sha256": "5c29e600859f14490412502a555e9c5ec423966b750ba0fe58872c8e9ff2a55c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a top standing low-pulley deltoid raise: one taut cable runs from a low pulley across the body to a single handle in the raised working hand, while the free hand holds the tower; all cues remain readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, torso, both arms with distinct working and support hand contacts, two legs, and both planted feet; the thumbnail preserves the complete figure."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working shoulder abducts the nearly straight arm to shoulder height, the support elbow bends naturally at the tower, the torso remains upright without rotation, and hips, knees, and ankles stay grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley and weight stack connect through one continuous cable to one handle; the free hand contacts the grounded tower and no second cable or weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, tower, low pulley, diagonal cable, handle, raised arm, and floor contacts share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cable visibly connects the low pulley to the handle, the working hand grips that handle, the free hand grips the tower, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable remains traceable across the torso with a clean white separation, while both hands, the raised arm, tower, pulley, and feet stay distinct at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px original and 128px reduction match the approved bold black silhouette, restrained white cable/anatomy lines, monochrome machine, white background, and square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low tower, single diagonal cable, one raised arm, support hand, and two-foot stance remain immediately identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show no text, color, gradient, shadow, disconnected cable, extra handle, stray glyph, extra limb, or floating machine."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One low pulley, one taut cross-body cable, one shoulder-height working arm, and support hand on the tower distinguish this from dumbbell lateral raise, cable chest fly, or wood chop."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-band-hamstring-curl.png",
+  "image_sha256": "4add791d67d017a9e62a72b2188424473904473fec322bd407af36df45570322",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "4add791d67d017a9e62a72b2188424473904473fec322bd407af36df45570322",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete sits on a flat bench with both knees curled, both feet strapped by one continuous low band, and the band leading back to a low anchor."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "bba02f1a785ad9d7a4f54c83db400108b5fe1293185c4895cd0f464fb505bd9b",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: bench, seated body, paired curled knees, ankle band, low anchor, and two planted feet remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the seated band hamstring-curl finish with both heels drawn toward the bench and the knees flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected seated head and torso have two arms, two bent legs, both feet, and stable bench contact without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex toward the seat, hips stay seated, ankles align with the band, and the arms stabilize on the bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low anchor connects to one continuous elastic band that runs behind both ankles; the bench and its legs remain separate from the band path."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, low anchor, band, seated athlete, and foot contacts share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Band tension is visibly transferred through both ankle contacts while the bench supports the pelvis and both feet remain grounded through the curl."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The band stays behind the ankles and below the bench seat, with no crossing through the knees, torso, hands, or bench frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold monochrome athlete/machine silhouette, restrained white separators, plain square background, and centered spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, low anchor, continuous band, bilateral knee curl, and paired feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, broken band, extra limb, malformed bench, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated bench, low elastic band behind both ankles, and heel pull distinguish this from a seated leg extension, prone curl, or cable row."
+    }
+  }
+}

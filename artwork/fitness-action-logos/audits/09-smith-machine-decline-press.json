@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-decline-press.png",
+  "image_sha256": "0cdf59a1c8fe82a27ad9949b508cd435aedc66ccdc2a0310a4290ce5b641280e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a supported decline bench with the head lower than the braced feet and one guided bar lowered to the lower chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms and hands, both legs, and both feet are visible and connected without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed toward the floor, the torso follows the decline pad, knees brace the elevated foot end, and all joint chains are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded bar with both plates is constrained by two vertical Smith rails above a connected decline bench and foot brace."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The foot-side three-quarter body, declining bench, bar, plates, foot brace, and rails share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the lower-chest bar, both elbows carry the load, the back contacts the decline pad, and both feet brace the raised end."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, hands, torso, decline pad, feet, bar, and rails readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The bold rounded black silhouette, featureless head, restrained white cuts, square framing, and white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-low decline angle, raised foot end, lower-chest bar, flexed elbows, and Smith rails remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels contain no text, watermark, color, gradient, shadow, malformed limb, or disconnected equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The head-lower-than-feet bench, lower-chest bar, foot brace, and rails distinguish this from Smith flat, incline, dumbbell decline, and shoulder press variants."
+    }
+  }
+}

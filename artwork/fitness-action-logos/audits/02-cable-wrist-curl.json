@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-wrist-curl.png",
+  "image_sha256": "2ddf7b5eb42849c5ada9e5de8efb9b849541828fd83706f54abff8efe05c6c5b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Seated cable wrist curl is shown with both forearms on the thighs and the wrists extending past the knees onto one low-cable bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, and both feet are visible with continuous anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows stay supported near the thighs, forearms stay horizontal, and the small upward wrist bend is readable at the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench, one straight bar, its central connector, taut cable, and one low pulley form a clear chain."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter-side body, bench, bar, cable, and pulley align in a consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the same bar, the bar connector meets the cable and pulley, and forearms, thighs, hips, feet, and bench provide support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators distinguish both forearms, hands, bar, knees, and thigh support without hiding the wrist endpoint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the black silhouette, white separation, plain white background, and square crop of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the seated bench, thigh-supported forearms, bar, low cable, and pulley remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, missing hands, disconnected cable, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Fixed forearms and the short wrist-only range distinguish this from a cable biceps curl or reverse wrist curl."
+    }
+  }
+}

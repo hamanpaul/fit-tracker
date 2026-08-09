@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-leg-curls.png",
+  "image_sha256": "fb41d0c3de9632917600b27433dc6dae3f30b2ba8aa3f70a269509618ac31864",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示俯臥在機械凳上、雙膝彎曲把後側滾筒拉向臀部；128px 仍能辨識 prone lying leg curl machine。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、平躺軀幹、雙臂握兩側把手、雙腿與雙腳均完整，左右小腿分開接觸同一滾筒，沒有多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙髖留在凳面、雙膝屈曲、兩條小腿向後抬起；肩肘腕到側把手與髖膝踝角度連續且沒有反折。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "機械凳、兩側把手、共享腿墊、右側連桿與上下樞軸及底架形成一條完整外部拓撲，腿墊沒有穿過身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、凳面、共享滾筒、連桿樞軸和底座採一致三分之四後側投影，前後支架的深度關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙小腿接觸共享後側滾筒，滾筒連到右側槓桿樞軸與機架；雙手握把固定軀幹，凳面承托胸腹。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開雙膝、雙小腿與滾筒，雙手/把手、樞軸和底架沒有被凳面或軀幹遮蔽。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角機械與人物、純白背景、簡化的樞軸細節和安全留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留俯臥、雙膝屈曲、後方腿墊、把手與機械連桿等辨識線索。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸和 128px 無文字、標籤、彩色像素、陰影、漸層、錯置輪子或破碎連桿。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "俯臥雙腿共同拉動後滾筒及外露樞軸，清楚區別 seated leg extension、glute-ham raise 與 standing leg curl。"
+    }
+  }
+}

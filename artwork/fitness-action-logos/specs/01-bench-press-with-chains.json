@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bench-press-with-chains",
+  "source_exercise_id": "Bench_Press_with_Chains",
+  "slug": "bench-press-with-chains",
+  "display_name_zh": "槓鈴-臥推(附鐵鏈)",
+  "exercise_en": "barbell bench press with chains",
+  "variant_en": "competition-style flat barbell bench press with chains hanging from both sleeves",
+  "phase_en": "the paused bottom with the bar at the lower chest and both chain loops partly resting on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the flat bench, arched torso, planted feet, loaded bar at the lower chest, and two chain loops dropping from both bar sleeves",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and upper back lie on a flat bench while the shoulders retract and the lower back forms a controlled arch",
+    "both feet stay tucked and planted on the floor with the legs braced",
+    "both elbows flex under the bar with the wrists and forearms aligned to the lower-chest touch point"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell is held with both hands above the lower chest and both plate stacks stay outside the body",
+    "a leader chain and hanging chain loop are visibly attached to each bar sleeve",
+    "both chains descend continuously from the sleeves and partly pool on the floor beside the bench"
+  ],
+  "load_path_en": "The bar load passes through both hands and forearms to the lower chest while each sleeve carries a continuous chain whose lower links transfer load to the floor as the bar descends.",
+  "must_show_en": [
+    "two distinct chains connected to the two bar sleeves",
+    "the bar and both hands at a lower-chest paused bench-press position",
+    "a flat bench, planted feet, and coherent rack with both plate ends"
+  ],
+  "must_not_show_en": [
+    "bands instead of chains, chains attached to the hands or torso, or a chain with no sleeve connection",
+    "the bar at the throat, above the face, or passing through the head or neck",
+    "an incline bench, overhead press, missing feet, or a single chain only"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press with resistance bands",
+    "a standard barbell bench press",
+    "a barbell guillotine bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make two complete chain paths the primary equipment cue: each chain must start at its own bar sleeve, hang in visible links, and partly pool on the floor; keep the bar at the lower chest, below the head."
+}

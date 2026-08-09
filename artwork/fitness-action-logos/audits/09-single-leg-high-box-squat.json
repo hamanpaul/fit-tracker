@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-high-box-squat.png",
+  "image_sha256": "ecff4f9063ace1dad7a708c49e46fce12e3b2ba4cc31010172cc034e466508c9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a single left foot on a high box inside a rack, the right foot unsupported, and the left hand holding an overhead elastic band for a controlled single-leg top position."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with one band contact, two legs, and both feet are visible; the right foot is clearly separated from the box and floor."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left hip and knee stack over the box foot, the free right leg hangs naturally, and the raised left arm reaches the overhead band without an impossible shoulder angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two rack uprights, one crossbar, one high box with top plane, and one continuous overhead elastic band are visibly connected; only the left hand contacts the band."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rack, box, band, floor, and body use one coherent projection with consistent box top and side faces."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left foot visibly loads the box top while the left hand takes balance support from the band and the right leg remains unloaded and off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the rack, band, hand, box top, planted left shoe, free right leg, and feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rendered machine-and-body pictogram matches the series rounded silhouette, featureless head, monochrome treatment, and square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the high box, rack, one planted foot, unsupported opposite foot, and overhead balance contact remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white body, rack, box, and band geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high box, single-foot top contact, unsupported leg, and overhead balance band distinguish this from a two-foot box step-up or an unassisted single-leg squat."
+    }
+  }
+}

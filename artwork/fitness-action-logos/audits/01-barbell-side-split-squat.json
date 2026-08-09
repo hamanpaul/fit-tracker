@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bottom lateral split squat with a very wide side-to-side stance, one deeply flexed lead knee and hip, and the opposite leg long with the bar across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, both knees, and both feet are complete with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead knee and hip flex deeply over the angled lead foot, the opposite knee remains only slightly bent with its heel planted, and the braced torso stays untwisted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded barbell rests across the upper back through both stabilizing hand contacts and has matching plate-and-sleeve ends visible at both sides."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, wide lateral stance, upper-back bar, plate ends, hands, and feet share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper-back shoulder shelf and both hands steady it while the lead foot and long opposite leg provide the wide lateral base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep the wide legs, deeply flexed lead knee, straight opposite leg, upper-back bar, both hands, and plate ends distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses bold rounded black silhouettes, restrained white limb separation, plain white background, square framing, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide lateral stance, one bent lead leg, one long opposite leg, and upper-back bar remain clearly readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, forward lunge, bilateral squat, missing plate, extra limb, floating foot, or bar through the neck appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-to-side asymmetry and nearly straight opposite leg distinguish this from a forward lunge, bilateral squat, or narrow split stance."
+    }
+  },
+  "image": "01-barbell-side-split-squat.png",
+  "image_sha256": "5935d9183d52d3585eb5806b2479e4fece2993d1c151d890cb5bd8bef12b1476",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-raise-and-pullover",
+  "slug": "front-raise-and-pullover",
+  "display_name_zh": "槓鈴-前平舉仰臥拉舉",
+  "exercise_en": "front raise and pullover",
+  "variant_en": "supine flat-bench barbell front raise and pullover",
+  "phase_en": "overhead end range with the straight bar just beyond the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the supine body on a flat bench, both hands on one straight bar with both ends visible, nearly straight arms reaching behind the head, and both feet planted",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, upper back, pelvis, and both feet are supported or planted while the body stays supine",
+    "both shoulders flex through a long arc so the nearly straight arms reach behind the head at the end range",
+    "both elbows remain softly unlocked and both hands keep a narrow palms-down grip on the bar",
+    "the knees are bent with both feet planted beyond the bench and the lower back remains controlled"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the entire torso and one continuous straight bar connects both hands with matching end geometry",
+    "the bar is visible just beyond the head without crossing the face, throat, bench, or floor"
+  ],
+  "load_path_en": "The bar load travels through both hands, wrists, nearly straight elbows, and shoulders through the pullover arc while the bench supports the torso and both feet stabilize the lower body.",
+  "must_show_en": [
+    "the flat bench contact and supine body with both feet planted",
+    "one straight bar with both ends continuously connected to both hands",
+    "the arms nearly straight and the bar positioned behind the head at the overhead end range"
+  ],
+  "must_not_show_en": [
+    "the bar touching the face or throat, a bench press with bent elbows, or a dumbbell",
+    "a standing front raise, a bar disconnected from one hand, or a cable crossing the body",
+    "a floating pelvis, missing plate end, or feet off the floor"
+  ],
+  "confusion_set_en": [
+    "a barbell pullover",
+    "a flat-bench barbell press",
+    "a standing front raise",
+    "a skullcrusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the overhead end range only: both hands hold one straight bar with both ends visible, the nearly straight arms extend behind the head without touching the face, the body stays on the flat bench, and both feet stay planted. Do not draw a barbell press.",
+  "source_exercise_id": "Front_Raise_And_Pullover"
+}

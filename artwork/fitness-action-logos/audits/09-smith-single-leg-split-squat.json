@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-single-leg-split-squat.png",
+  "image_sha256": "129eec361ab3e96fcd0404b03e01ea9ee7220ae7ece3aa6e535891435b2314ca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show a bottom split squat: one front foot is planted under a deeply flexed knee while the rear leg extends back with its top foot on a bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands on the bar, front leg and foot, rear leg, and rear foot on the bench are all visible without a missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front hip and knee are deeply flexed over a grounded heel, while the rear knee extends back and the rear ankle rests dorsum-down on the flat bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar with both ends rests across the upper back between two Smith rails, and the rear foot has visible top-surface contact with a separate flat bench behind the subject."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front view keeps the front floor contact, rear bench, upper-back bar, rails, and bar ends in one coherent spatial arrangement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front planted foot carries the split-squat load through the flexed leg, the rear foot is visibly supported by the bench, and both hands stabilize the upper-back Smith bar."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the front heel, rear foot/bench contact, bent front knee, both hands, bar, and rail paths at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the bold rounded black silhouette, featureless head, white background, centered square layout, and consistent Smith equipment treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the front planted leg, rear foot on the bench, split stance, upper-back bar, and twin rails remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black-and-white body, bench, and Smith geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear top-of-foot-on-bench contact distinguishes this from a pistol squat, forward lunge, bilateral Smith squat, or step-up."
+    }
+  }
+}

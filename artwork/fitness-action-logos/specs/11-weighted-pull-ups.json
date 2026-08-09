@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-pull-ups",
+  "source_exercise_id": "Weighted_Pull_Ups",
+  "slug": "weighted-pull-ups",
+  "display_name_zh": "負重引體向上",
+  "exercise_en": "weighted pull-ups",
+  "variant_en": "overhand pull-up with a dip-belt weight",
+  "phase_en": "top pull with the head above the bar, elbows down and back, feet suspended, and one plate hanging from the waist belt",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the overhead pull-up bar, both overhand hands, raised torso, dip belt chain, hanging plate, and airborne feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the body hangs with both feet off the ground and the torso slightly reclined with the chest lifted",
+    "both hands use a shoulder-width overhand grip while both elbows pull down and back toward the ribs",
+    "the head rises above the bar and a compact weight hangs below the waist"
+  ],
+  "equipment_cues_en": [
+    "one overhead pull-up bar connects to both hands and remains clear of the head and neck",
+    "a dip belt wraps the waist and a short chain suspends one weight plate below the pelvis",
+    "the plate hangs freely below the body without touching the floor, bar, or legs"
+  ],
+  "load_path_en": "The bar carries the body through both hands and shoulders while the waist belt transfers the hanging plate load into the suspended torso and legs.",
+  "must_show_en": [
+    "both overhand hands on one overhead bar with the head above it",
+    "a visible belt and chain from the waist to one hanging plate",
+    "both feet airborne with no seat, pad, or floor support"
+  ],
+  "must_not_show_en": [
+    "an unweighted pull-up, chin-up palms-up grip, lat pulldown, or hanging leg raise",
+    "the weight plate on the floor, held in a hand, or fused to a foot",
+    "the bar passing through the head, disconnected hands, or one missing arm"
+  ],
+  "confusion_set_en": [
+    "an unweighted pull-up",
+    "a weighted chin-up",
+    "a weighted lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the dip belt, short chain, and single hanging plate readable below the waist while preserving the strict overhand top pull and airborne feet."
+}

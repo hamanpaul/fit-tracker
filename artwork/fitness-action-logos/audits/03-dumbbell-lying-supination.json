@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side-lying body on a flat bench, a head supported by the free hand, and one working forearm rotated vertically upward with one dumbbell."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms with a distinct head-supporting arm and loaded arm, two legs, and two feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working upper arm stays beside the torso, the elbow is bent near ninety degrees, and the forearm rises vertically without an elbow extension."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench supports the side-lying body and exactly one dumbbell is connected to the raised working hand; no second weight, bar, or cable appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, flat bench, vertical forearm, single dumbbell, legs, and floor supports share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench carries the torso and head-supporting hand while the fixed upper arm and elbow transmit the rotation through the forearm to the dumbbell above the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours preserve the free-hand head support, loaded elbow, vertical hand-to-dumbbell contact, bench edges, and feet at both review sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same rounded black pictogram, featureless head, restrained white separation, plain white background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side-lying bench line, head support, vertical loaded arm, and single dumbbell remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or floating dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The vertical final forearm distinguishes this from the horizontal-forward pronation finish, while the side-lying bench and single weight exclude a standing shoulder press or curl."
+    }
+  },
+  "image": "03-dumbbell-lying-supination.png",
+  "image_sha256": "64cc91c892cebc614b944736daf16fd491f086047f8d8615894d215c9b9f1773",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

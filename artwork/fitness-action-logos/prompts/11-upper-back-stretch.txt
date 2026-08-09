@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a upper back stretch, specifically the standing clasped-hand shoulder-rounding stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static hold with the fingers clasped, thumbs pointing down, both arms reaching forward, and the shoulders rounded away from the hands from a centered front view that separates the clasped hands, forward-reaching forearms, rounded shoulders, upright torso, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stands upright with both feet planted and the upper back gently rounded, both arms extend forward from the shoulders with the elbows softly straight and the hands clasped together, and the shoulders protract away from the clasped hands while the head stays aligned over the torso. Equipment geometry: there is no external equipment or support, the only hand contact is between the clasped fingers and the only ground contacts are both feet, and the forward-reaching hands remain unsupported in the air. Load and contact path: The upright feet stabilize the static stance while the clasped hands reach forward and the shoulder blades spread to create a controlled upper-back stretch.
+
+Identity cues that must remain visible: two hands visibly clasped together in front of the chest, both arms reaching forward with rounded shoulders and an upright torso, and both feet planted in an equipment-free standing posture. The icon must be recognizable as a upper back stretch within three seconds and must not be confused with a triceps side stretch, a standing chest stretch, and a cable face pull.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands held overhead, behind the back, or in a cable handle, a cross-body elbow hold, a bent-over row, or a chest press, and weights, a wall, a bench, or an unstable one-foot stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the interlocked fingers and thumbs-down orientation readable in front of the chest; emphasize shoulder rounding and forward reach rather than an overhead or cross-body pose.

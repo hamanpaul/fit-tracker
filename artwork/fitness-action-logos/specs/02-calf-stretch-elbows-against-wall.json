@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Stretch_Elbows_Against_Wall",
+  "id": "02-calf-stretch-elbows-against-wall",
+  "slug": "calf-stretch-elbows-against-wall",
+  "display_name_zh": "小腿伸展(手肘靠牆)",
+  "exercise_en": "calf stretch elbows against wall",
+  "variant_en": "standing staggered calf stretch with forearms and elbows on a wall",
+  "phase_en": "static stretch with the rear heel grounded, rear knee straight, and forearms pressing into the wall",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the staggered stance, wall, forearm contact, and long rear-leg calf line",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces a wall from a short distance with one foot staggered behind",
+    "both forearms and elbows contact the wall while the torso leans forward",
+    "the rear leg stays straight with the rear heel grounded",
+    "the front knee bends slightly and the head, hips, and rear heel align in the stretch"
+  ],
+  "equipment_cues_en": [
+    "one plain vertical wall is the only external support",
+    "both forearms and elbows visibly press into the wall",
+    "both feet remain on the floor with the rear heel grounded",
+    "no cable, bar, or machine is present"
+  ],
+  "load_path_en": "The forward body weight transfers through both forearms and elbows into the wall, while the grounded rear heel and straight rear leg create the calf stretch.",
+  "must_show_en": [
+    "a vertical wall with both forearms and elbows contacting it",
+    "a staggered stance with one straight rear leg and rear heel on the floor",
+    "the torso leaning toward the wall and the front knee softly bent"
+  ],
+  "must_not_show_en": [
+    "hands on the wall replacing the forearms and elbows",
+    "a push-up, plank, or lunge with the rear heel lifted",
+    "a cable or machine, floating wall contact, or both legs parallel"
+  ],
+  "confusion_set_en": [
+    "a calf stretch with hands against a wall",
+    "a wall push-up",
+    "a forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use forearms and elbows—not hands—as the visible wall contact; preserve a staggered stance, straight rear knee, and grounded rear heel in the static calf stretch."
+}

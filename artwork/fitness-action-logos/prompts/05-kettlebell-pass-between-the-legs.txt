@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell pass between the legs, specifically the mid-repetition bent-over hand-to-hand under-leg pass.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-pass with the kettlebell centered under the pelvis as the receiving hand reaches through the legs in a W-shaped exchange from a three-quarter front hinge view that shows the comfortable stance, flat back, central kettlebell, and both hands at the under-leg exchange. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet remain in a comfortable stable stance with both soles grounded, the hips hinge back and the back stays flat while the torso inclines over the legs, and one hand passes the bell forward and the other hand reaches behind through the legs to receive it. Equipment geometry: one kettlebell is held at the central under-leg handoff point, the bell is close to the floor but clearly supported by the receiving hand rather than resting, and no second bell, barbell, or circular path marker is visible. Load and contact path: The stable feet and flat hip hinge support a controlled hand-to-hand transfer of one kettlebell through the gap between the legs.
+
+Identity cues that must remain visible: a flat-back bent-over stance with both feet planted, one kettlebell at the central under-leg exchange, and a forward hand and a rear receiving hand in the same pass. The icon must be recognizable as a kettlebell pass between the legs within three seconds and must not be confused with a kettlebell figure eight, a kettlebell swing, and a kettlebell snatch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an upright swing, snatch, or overhead position, a figure-eight loop with a second phase or two kettlebells, and a rounded spine, narrow stance, or bell resting on the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show a single central under-leg handoff with both feet fixed and a flat back; do not depict the looping figure-eight path used by the related exercise.

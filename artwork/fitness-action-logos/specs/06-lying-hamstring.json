@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-hamstring",
+  "slug": "lying-hamstring",
+  "source_exercise_id": "Lying_Hamstring",
+  "display_name_zh": "腿後肌(臥姿)",
+  "exercise_en": "partner-assisted lying hamstring stretch",
+  "variant_en": "supine single-leg hamstring isometric with a helper holding the raised ankle",
+  "phase_en": "isometric hold with one leg raised toward the ceiling and the helper controlling its ankle",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front floor view that shows the supine athlete, one vertical raised leg, the straight supporting leg, and a clear helper ankle contact",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the back and pelvis on the floor, one leg extended along the floor, and both arms resting beside the torso",
+    "the other hip flexes so one leg rises toward the ceiling with the knee nearly straight and the ankle above the pelvis",
+    "one simplified helper hand grips the raised ankle while a small second helper contact may brace the calf without showing a second full body"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the athlete's back, pelvis, and straight leg",
+    "the helper's hand contacts the raised ankle to provide the stretch and no machine, strap, or weight is present"
+  ],
+  "load_path_en": "The helper supports the raised ankle while the athlete contracts the hamstring isometrically, and the floor stabilizes the pelvis and opposite leg",
+  "must_show_en": [
+    "both of the athlete's legs, with one straight on the floor and one raised toward the ceiling",
+    "both athlete arms resting beside the body",
+    "a distinct helper hand at the raised ankle and a nearly straight raised knee"
+  ],
+  "must_not_show_en": [
+    "a second full person or extra legs",
+    "both legs raised or a seated hamstring stretch",
+    "a bent-knee glute stretch or a standing leg lift",
+    "a cable, strap, or weight attached to the ankle"
+  ],
+  "confusion_set_en": [
+    "a leg-up hamstring stretch",
+    "a lying glute stretch",
+    "a straight-leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one leg planted on the floor and one leg raised nearly straight toward the ceiling; use one unmistakable helper hand at the raised ankle and only a minimal optional calf brace."
+}

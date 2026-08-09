@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-bent-over-two-arm-dumbbell-triceps-extension.png",
+  "image_sha256": "4577eac62603d569cd091dd33d6a73f4f68e00eea0cad61cb292d8f3f2e37810",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "4577eac62603d569cd091dd33d6a73f4f68e00eea0cad61cb292d8f3f2e37810",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete hinges over a flat bench with both elbows tucked and both forearms extending backward in parallel, each hand holding one separate compact dumbbell, with both feet planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "5bceb3d925a55557e74a694eb05d1d61af9797c0fb32144b939e085d23ebe326",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: bench hinge, two parallel back-extended arms, two dumbbell contacts, and grounded feet remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bilateral seated bent-over triceps-extension finish with both upper arms fixed and both forearms straight behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two arms, two hands, two legs, and two feet; both working elbows and wrists remain identifiable without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay tucked beside the torso, both forearms extend parallel, the back hinges coherently, and knees/ankles form a stable base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two compact dumbbells are attached one-to-one to the two hands; no loose weights or extra equipment appear, and the bench is separate."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Three-quarter front body, bench, parallel arms, dumbbells, and feet share one consistent perspective with the far arm still readable."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both dumbbell loads travel through the hands into fixed upper arms while the bench and planted feet stabilize the hinged torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two arms and two dumbbells remain separated enough to identify both contacts, with no weight or limb crossing the head, torso, bench, or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold monochrome silhouette, restrained white separators, simplified dumbbells, plain square canvas, and centered spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bilateral back extension, two weights, bench, torso hinge, and paired feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra dumbbell, broken weight, missing limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two parallel tucked-arm extensions and exactly two weights distinguish this from one-arm extension, rear-delt raise, or dumbbell kickback."
+    }
+  }
+}

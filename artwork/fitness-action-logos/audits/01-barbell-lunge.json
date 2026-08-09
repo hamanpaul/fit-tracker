@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a barbell forward lunge: one front foot is planted ahead with a deeply flexed knee, the rear knee is near the floor, and the bar rests across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and neck, torso, both arms and hands, both legs, both knees, and both feet are complete with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee and hip are flexed over the planted front foot, the rear knee is close to the floor with its heel raised, and the torso remains upright under the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded barbell crosses both upper-back hand contacts and has matching plate-and-sleeve ends visible at both sides."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, split stance, upper-back bar, plates, hands, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper-back shoulder shelf and is steadied by both hands while the front foot and near-floor rear knee show the lunge base of support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate both arms and hands from the bar, expose the rear knee and front shin, and keep both feet and plate ends readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the bold rounded black silhouette, restrained white separation lines, plain white background, square framing, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward split stance, rear knee near the floor, upright torso, upper-back bar, and plate ends remain clearly legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken bar, malformed plates, duplicated limb, floating foot, or bar through the neck or torso is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric forward split stance and near-floor rear knee distinguish this from a bilateral squat, while the upper-back bar distinguishes it from a bodyweight lunge."
+    }
+  },
+  "image": "01-barbell-lunge.png",
+  "image_sha256": "7d9079229b517f52feb73a3bd3e50ffa0d1c03c887cfcb76f08c2c6f55e8fd60",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

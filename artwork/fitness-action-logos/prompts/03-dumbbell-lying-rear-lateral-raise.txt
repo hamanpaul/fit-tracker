@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell lying rear lateral raise, specifically the a chest-down incline-bench rear lateral raise with two dumbbells.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top raise with the chest supported on a shallow incline, both arms lifted sideways to shoulder height, and both elbows slightly bent from a three-quarter front view showing the chest-down incline bench, two dumbbells held wide, and both arms lifted symmetrically beside the torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest and abdomen rest on a shallow incline bench while the head follows the pad, both shoulders abduct the arms away from the torso with elbows softly bent and forearms level, and the torso stays supported and still while both arms reach the same shoulder-height line. Equipment geometry: one shallow incline bench supports the face-down body, two separate dumbbells connect to both hands and sit wide outside the shoulders, and the weights have no cable or bar connection and remain level with the raised elbows. Load and contact path: The incline pad carries the torso while both shoulder joints lift the two dumbbells laterally through softly bent arms.
+
+Identity cues that must remain visible: a chest-down body on a shallow incline bench, two dumbbells held wide at shoulder height, and both raised arms with slight elbow bend and both hand contacts. The icon must be recognizable as a dumbbell lying rear lateral raise within three seconds and must not be confused with a one-arm dumbbell lying rear lateral raise, a dumbbell incline row, and a reverse fly machine.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one-arm-only lifting or a chest-supported row, a supine bench press, standing lateral raise, or missing bench, and straight locked elbows pulling the weights overhead; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show both dumbbells and both arms raised symmetrically wide from the chest-down incline bench; keep the elbows softly bent and the torso supported.

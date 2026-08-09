@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a double leg butt kick, specifically the an airborne two-leg butt kick with both heels tucked toward the glutes.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the apex of the jump with both knees flexed and both heels pulled toward the buttocks from a three-quarter front view showing the airborne body, both bent knees, both heels near the glutes, and the arms balancing the jump. The body must be anatomically coherent and mechanically believable. Body mechanics: the body is airborne after a short squat and the torso remains upright with the hips beneath the shoulders, both knees flex at the same time so both heels visibly travel toward the buttocks, and both arms balance beside the torso while neither foot contacts the floor. Equipment geometry: no equipment or floor support touches the airborne body, both legs are separated enough to show two knees and two heels tucked behind, and the landing floor is below the body without a box, bench, or machine. Load and contact path: The jump begins from both feet and the legs absorb the landing; during the airborne phase no external object carries the body.
+
+Identity cues that must remain visible: two airborne legs with both heels near the buttocks, both knees bent simultaneously, and an upright airborne torso and both arms visible. The icon must be recognizable as a double leg butt kick within three seconds and must not be confused with a tuck jump, high knees, and a jump squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a single-leg butt kick or running stride, a tuck jump with both knees pulled toward the chest, and a seated or machine leg curl, a split jump, or one foot on the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both heels behind the body near the glutes rather than in front toward the chest; separate the two bent legs so the double-leg cue survives at 128px.

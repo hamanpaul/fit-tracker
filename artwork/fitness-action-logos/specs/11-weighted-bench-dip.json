@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-bench-dip",
+  "source_exercise_id": "Weighted_Bench_Dip",
+  "slug": "weighted-bench-dip",
+  "display_name_zh": "負重凳撐體",
+  "exercise_en": "weighted bench dip",
+  "variant_en": "between-benches weighted triceps dip",
+  "phase_en": "bottom dip with the torso vertical, elbows flexed behind the hips, straight legs supported on the front bench, and one weight on the lap",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that separates the rear hand-support bench, front leg-support bench, bent elbows, straight legs, and lap weight",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains nearly vertical between two benches while both elbows bend behind the hips",
+    "both hands grip the near edge of the rear bench close to the body and both legs extend forward",
+    "both heels rest on the top of the front bench while one weighted object stays centered on the lap"
+  ],
+  "equipment_cues_en": [
+    "one rear bench supports both hands behind the hips and a second perpendicular bench supports both extended legs",
+    "one dumbbell or compact weight rests on the lap and moves with the pelvis rather than floating beside a hand",
+    "the two benches remain separate, parallel to the body axis, and visibly support the required contacts"
+  ],
+  "load_path_en": "The rear bench receives the hand force, the front bench supports both heels, and the lap weight increases the body load while the elbows flex and extend the dip.",
+  "must_show_en": [
+    "both hands on the rear bench edge with elbows bent behind the torso",
+    "both legs straight forward with both heels on a separate front bench",
+    "one compact weight clearly resting on the lap"
+  ],
+  "must_not_show_en": [
+    "parallel dip bars, a cable pushdown, a bench press, or a floor-supported seated triceps exercise",
+    "feet on the floor, a missing front leg-support bench, or a weight held in one hand",
+    "a bench passing through the torso or disconnected hand contact"
+  ],
+  "confusion_set_en": [
+    "an unweighted bench dip",
+    "a parallel-bar dip",
+    "a cable triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both separate benches and all four support contacts readable; keep the lap weight centered and the elbows flexed behind the hips."
+}

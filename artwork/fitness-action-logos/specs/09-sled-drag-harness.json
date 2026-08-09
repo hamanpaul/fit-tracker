@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-drag-harness",
+  "slug": "sled-drag-harness",
+  "source_exercise_id": "Sled_Drag_-_Harness",
+  "source_index": 53,
+  "batch": 9,
+  "display_name_zh": "雪橇拖行(拖曳帶)",
+  "exercise_en": "sled drag - harness",
+  "variant_en": "forward walking harness sled drag",
+  "phase_en": "mid-stride forward drag with the hips and knees extending against a taut harness strap",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the subject moving away from a loaded sled, a broad harness around the torso or hips, one taut strap running from the harness back to the sled, a forward lean, and a staggered walking stride with both feet readable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject leans forward in the direction of travel while keeping the torso braced",
+    "one leg drives behind the body through hip and knee extension while the other foot is placed forward",
+    "both arms hang free or swing naturally because the harness, not the hands, pulls the sled",
+    "the pelvis and shoulders stay aligned with the taut strap rather than sitting upright"
+  ],
+  "equipment_cues_en": [
+    "a low loaded sled with two visible runners or a compact base trails behind the subject",
+    "a broad harness belt wraps around the torso or hips and remains visibly centered on the body",
+    "one continuous taut strap or rope runs from the harness rear attachment to the sled front without crossing the body"
+  ],
+  "load_path_en": "Ground force travels through both feet and extending hips and knees into the harness; tension then runs through the centered strap to the sled runners and loaded sled base.",
+  "must_show_en": [
+    "one loaded sled clearly trailing behind the subject",
+    "a broad harness around the torso or hips connected to one taut rear strap",
+    "a forward lean and staggered walking stride with both feet on the floor",
+    "arms free from any hand-held handle or cable"
+  ],
+  "must_not_show_en": [
+    "hands gripping sled handles or a rope instead of a harness",
+    "the subject pushing the sled from its front handles",
+    "a slack, disconnected, or body-crossing strap",
+    "a seated sled, weight belt alone, barbell, dumbbell, or second person"
+  ],
+  "confusion_set_en": [
+    "a sled push",
+    "a hand-held sled drag",
+    "a farmer carry",
+    "a standing cable belt pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the harness topology decisive: show the loaded sled behind the forward-leaning subject, a broad torso or hip harness, and exactly one taut strap centered from the harness rear to the sled. Keep both hands free and the legs in a walking drive so this cannot read as a sled push or hand-held drag."
+}

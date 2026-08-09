@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-push.png",
+  "image_sha256": "a70e23a6cb08bb9421e88fb23a7f3995aad462e31061d3315aebe9314224ef5e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a low forward-leaning subject driving a loaded sled directly through two upright handles."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with hands on separate handles, two legs, and both feet are complete and distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended, the torso forms a forward athletic line, one knee advances, and the rear leg drives from the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two upright handles are visibly connected to one sled base with runners and a centered loaded plate stack; no line or handle floats."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front-side body, two handles, sled base, plate stack, and floor contacts share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands press the handles, both feet contact the floor, and the rear leg extension forms a continuous direct push path into the loaded sled."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hand-to-handle contacts, both legs, the torso lean, and sled runners legible at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded human silhouette and simplified black sled with clean white background and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded sled, two upright handles, low body line, straight arms, and driving legs remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, watermark, color, gradient, shadow, malformed glyph, or disconnected handle geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Direct two-hand contact and the low forward push distinguish this from a rope or harness drag, incline push-up, cable press, or sled row."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-good-morning-pull-through",
+  "source_exercise_id": "Band_Good_Morning_Pull_Through",
+  "slug": "band-good-morning-pull-through",
+  "display_name_zh": "彈力帶-早安式臀後拉",
+  "exercise_en": "band good morning pull-through",
+  "variant_en": "anchored-behind band-resisted hip hinge around the neck",
+  "phase_en": "the bottom hinge near a right-angle torso with the hips pushed back and the band pulling from behind",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the low rear anchor, the band passing between the legs, and the hinged torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet remain planted in front of the anchor with the knees only slightly bent",
+    "the hips move back and the torso inclines forward to about a right angle",
+    "the spine stays flat while the neck and torso resist the rearward band pull"
+  ],
+  "equipment_cues_en": [
+    "a resistance band is anchored to a low solid post behind the person",
+    "the band runs forward between the legs and loops around the neck or upper shoulders",
+    "the anchor-to-band-to-neck path remains continuous and never crosses through the torso",
+    "the band is not looped under the feet; the feet stand free in front of the anchor"
+  ],
+  "load_path_en": "The rear anchor pulls the band through the gap between the legs into the neck or shoulders while the planted feet and hinged hips oppose that force.",
+  "must_show_en": [
+    "a low rear anchor and a taut band running between the legs",
+    "the band visibly looping around the neck or upper shoulders without touching the throat",
+    "a deep but neutral hip hinge with both feet free of the band"
+  ],
+  "must_not_show_en": [
+    "the band under the feet like a standard band good morning",
+    "a disconnected band or an anchor in front of the body",
+    "a rounded spine, squat, or cable row"
+  ],
+  "confusion_set_en": [
+    "a band good morning",
+    "a cable pull-through",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The rear anchor and between-the-legs band path must remain visible; keep the band outside the neck and never let it cross the face or throat."
+}

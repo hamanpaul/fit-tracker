@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-machine-shoulder-military-press.png",
+  "image_sha256": "78daed64654aca77ccec49666a3087a2712b01ad489706a2c64b8b1356253a6c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸三秒內可辨識坐姿機械肩推：背靠椅墊，雙手把兩個獨立握把推至頭頂上方。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見單一頭部、軀幹、左右兩臂、雙手、雙腿與雙腳；左右肢體分離，沒有多餘人物。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩抬臂、雙肘接近伸直、腕部各自位於頭側握把，髖膝彎曲坐姿與背靠支撐一致。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右獨立握把各連一支長槓臂與樞軸，兩側圓片／負重件和底座框架均可追蹤，沒有合併成一根自由槓。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "正面略三分之四透視下，人體、靠背、左右槓臂、樞軸與配重件同向排列，頭部位於兩把手路徑之間。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手分別握持頭側把手，力量沿兩支獨立槓臂下傳至樞軸／負重件；背部、臀部與雙腳提供穩定。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條手臂和兩個握把在頭部兩側完全分離，槓臂未遮住肘腕關節，雙腳也清楚落地。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "粗黑單色、白色分隔線、圓角槓臂與簡潔留白符合 batch-06 機械動作系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留坐姿靠背、雙臂頭頂伸直、兩側獨立槓臂與負重輪廓。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸及 128px 無文字、假字、色彩、漸層、陰影、破碎配重或穿頭機械線。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙握把在頭側向上、靠背與兩支獨立負重槓臂清楚區隔機械胸推、槓桿肩推及站姿槓鈴軍事推舉。"
+    }
+  }
+}

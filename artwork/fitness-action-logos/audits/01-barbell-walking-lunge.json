@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a long forward split stride with the lead foot flat, rear knee hovering low, and a bar across the upper back; the same lunge silhouette remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, connected torso, both arms and hands, both thighs, both lower legs, and both feet are separately present without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead knee flexes over the planted foot, the trailing hip and knee flex toward the floor, and the rear ankle remains plantar-flexed with no impossible bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact one continuous bar across the upper back, and both plate stacks are attached to the shaft outside the shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plates, shoulders, hips, feet, and floor share one three-quarter-front projection; the two plate ends are consistent with the view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar bears on the upper back, both hands stabilize it, the lead heel and rear forefoot support the split stance, and the rear knee is near but not planted on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bent front and rear legs, both hands remain visible at the bar, and the rear knee/heel cue is retained at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the series bold rounded black silhouette, restrained white separation, plain white square field, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar-on-back line, forward lead leg, low rear knee, and two plate ends still read as a barbell walking lunge."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, shadow, malformed plate, broken bar, duplicated limb, or stray decorative object is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward lead foot and low trailing knee distinguish this from a reverse lunge, static split squat, or front squat with the bar in front."
+    }
+  },
+  "image": "01-barbell-walking-lunge.png",
+  "image_sha256": "5d55e1f31dae7058aa2cd7d3c2d581ae6a5698c9c96272a922effc73d1a6426d",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-two-dumbbell-raise",
+  "slug": "front-two-dumbbell-raise",
+  "display_name_zh": "啞鈴-前雙上抬",
+  "exercise_en": "front two-dumbbell raise",
+  "variant_en": "standing bilateral dumbbell front raise",
+  "phase_en": "top contraction with both dumbbells raised slightly above shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both arms raised straight forward at matching height, two dumbbells, a stationary torso, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains tall and still with the head centered above the hips and no backward lean",
+    "both shoulders flex forward symmetrically with both elbows slightly soft and both palms facing down",
+    "both arms reach in front at the same height with a clear gap between the forearms and the chest",
+    "both feet are planted shoulder-width apart with the hips level"
+  ],
+  "equipment_cues_en": [
+    "one compact dumbbell connects continuously to each hand with two separate handles and matching weight blocks",
+    "both dumbbells remain in front of the shoulders at matching height and no cable, plate, or bar is present"
+  ],
+  "load_path_en": "The two dumbbell loads travel through both hands, wrists, slightly bent elbows, and shoulders while the stationary torso and both planted feet resist sway.",
+  "must_show_en": [
+    "both dumbbells raised together to the same slightly-above-shoulder height",
+    "two separate straight-forward arms with palms down",
+    "a non-swinging upright torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "one dumbbell down in an alternating phase or both arms at the sides",
+    "a barbell, cable, kettlebell, lateral raise, or shoulder press",
+    "bent torso, merged weights, missing hand, or floating foot"
+  ],
+  "confusion_set_en": [
+    "an alternating front dumbbell raise",
+    "a front plate raise",
+    "a lateral dumbbell raise",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bilateral top phase: both separate dumbbells are at matching height slightly above the shoulders, both arms point forward with palms down, and the torso and both feet stay stable. Do not alternate the arms.",
+  "source_exercise_id": "Front_Two-Dumbbell_Raise"
+}

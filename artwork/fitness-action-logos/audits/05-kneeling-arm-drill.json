@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-arm-drill.png",
+  "image_sha256": "463496685e95ce158bcf80c52a2ce6caf7b49716d65b1523cedda0b7cdb5506e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one forward planted foot, the opposite knee grounded, a tall trunk, and opposing bent arm positions; those cues remain readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms, both hands, both legs, the forward foot, and rear lower leg are present as separate silhouette regions with no extra limbs in the original or 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The split-kneeling hip and knee angles are coherent, the front ankle is planted, and both running elbows bend naturally without impossible joint crossings at either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No bar, cable, handle, support, or other equipment is present in the original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter split-kneeling body and its ground contacts share one consistent flat pictogram projection with no contradictory object view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front foot and opposite knee visibly form the only stabilizing contacts; both hands are empty and airborne, matching an arm drill rather than floor support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the rear knee and front leg, while the two bent arms swing in opposite directions and remain distinguishable in original and 128px views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels match the series filled black silhouette, round head, rounded limbs, white separation, white background, and safe-margin treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the one-knee/one-foot base and forward-versus-back arm swing remain visible without relying on fine detail."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original contains no text, labels, scenery, gradients, shadows, stray marks, or malformed glyphs; the 128px image remains clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The opposing empty-hand arm swing plus split-kneeling base separates the icon from a half-kneeling hip-flexor stretch, forward lunge, and sprinter start at both sizes."
+    }
+  }
+}

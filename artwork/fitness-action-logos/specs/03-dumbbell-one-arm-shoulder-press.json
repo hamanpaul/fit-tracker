@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-one-arm-shoulder-press",
+  "source_exercise_id": "Dumbbell_One-Arm_Shoulder_Press",
+  "slug": "dumbbell-one-arm-shoulder-press",
+  "display_name_zh": "啞鈴-單手肩推",
+  "exercise_en": "dumbbell one-arm shoulder press",
+  "variant_en": "a standing single-arm shoulder press with one dumbbell locked overhead",
+  "phase_en": "the overhead lockout with one palm facing forward, one arm fully extended, and the opposite hand resting near the waist",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing one dumbbell directly above one shoulder, the free hand at the waist, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the ribs controlled and both feet grounded under the hips",
+    "one shoulder and elbow extend the loaded arm vertically until the palm faces forward above the head",
+    "the opposite arm remains free at the side or waist rather than holding a second weight"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell connects to the overhead hand above one shoulder",
+    "the free hand is visibly empty and does not touch another dumbbell or bar",
+    "the dumbbell remains vertically aligned over the locked elbow with no bench or machine"
+  ],
+  "load_path_en": "Both feet stabilize the standing body while one hand drives one dumbbell from the shoulder through the locked elbow to the overhead position.",
+  "must_show_en": [
+    "one dumbbell overhead with one clear hand contact",
+    "a fully extended loaded arm and palm facing forward",
+    "an empty opposite hand and both feet on the floor"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, or a seated bench-supported body",
+    "a bent loaded elbow with the dumbbell at the shoulder",
+    "the dumbbell behind the head or a triceps-extension elbow position"
+  ],
+  "confusion_set_en": [
+    "a two-arm dumbbell shoulder press",
+    "a one-arm dumbbell triceps extension",
+    "a dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep exactly one dumbbell and one arm overhead while the other hand is empty at the waist; make the vertical lockout distinguish the shoulder press from a triceps extension."
+}

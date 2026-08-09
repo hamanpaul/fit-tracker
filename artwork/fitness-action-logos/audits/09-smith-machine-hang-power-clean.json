@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-hang-power-clean.png",
+  "image_sha256": "30cbe4afd6f5dc4806bc50ae8a28d496a5e27003252ccdc78c05c37b5d53a7e7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show the receiving catch: one Smith bar is racked across the front shoulders while hips and knees are rebent under it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with distinct hands on the bar, two rebent legs, and both planted feet are present without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows rotate forward and high, hips and knees rebend into a compact catch, and the torso and ankles remain mechanically plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse loaded bar with both plates is constrained between two vertical Smith rails and rests across the front shoulders with both hands attached."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front catch, bar, plates, and two vertical rails use one coherent perspective with no crossing neck."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar, the bar contacts the front shoulders, and both feet contact the floor to absorb the compact catch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both forward elbows, hands, bar, torso, rebent knees, and both feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established black rounded silhouette, featureless head, restrained white cuts, square composition, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the front-rack bar, forward elbows, compact rebent hips and knees, planted feet, and Smith rails remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels are clean monochrome shapes with no text, watermark, gradient, shadow, malformed limb, or disconnected bar."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The caught front-rack bar, forward elbows, and rebent receiving stance distinguish this from front squat, upright row, deadlift, high pull, or overhead catch."
+    }
+  }
+}

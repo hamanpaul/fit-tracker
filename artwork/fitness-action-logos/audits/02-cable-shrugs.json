@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-shrugs.png",
+  "image_sha256": "da12cdb17fb3c0f8d001dc2c7c98dcc4e6ab5e2c3625855651077378545b19c0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "A standing low-pulley straight-bar shrug is clear from the bar held at the front and both shoulders visibly elevated toward the ears."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two legs, and two feet are visible and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms remain straight while the shoulders rise, with an upright torso and stable knees and hips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar is held by both hands and one continuous cable runs from its center to a low pulley."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The near-profile body, front bar, cable line, and pulley use one consistent three-quarter-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar, the bar center connects to the taut cable and pulley, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The raised shoulder contours remain distinct from the head and the cable stays visible outside the legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the approved bold monochrome silhouette and restrained white separation style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the elevated shoulders, straight bar, low cable, pulley, and standing stance remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scene background, extra limbs, disconnected bar, or malformed glyph artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight elbows and elevated shoulders distinguish the movement from a barbell shrug, upright row, or biceps curl."
+    }
+  }
+}

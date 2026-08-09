@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-round-the-world-shoulder-stretch.png",
+  "image_sha256": "c68eef930bce084a438d955351cb004de503b472b769c3bd6f00ac5f47db3d80",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c68eef930bce084a438d955351cb004de503b472b769c3bd6f00ac5f47db3d80",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a side-profile athlete stands with feet planted and both arms extended straight behind at shoulder level while an unweighted bar passes behind the shoulders/upper back; the head and face remain fully visible in front of the bar."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "6977c69adaa6affafea9199509cc1d2f40fd284c948a52854524c8934b8f4ccf",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: side-profile head, straight backward arms, horizontal bar behind the shoulders, and planted stance remain legible as a shoulder pass-through stretch."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the round-the-world shoulder stretch phase with a wide grip and the unweighted bar traveling behind the upper back while the arms remain straight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The side-profile head remains connected to the torso, both straight arms reach to separate bar contacts, and both legs end in planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders are extended, elbows and wrists stay straight along the bar, hips/knees are stable, and the ankles form a balanced standing base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One unweighted straight bar spans behind the shoulders and is held at both ends by the wide hands; no plates or extra machine parts appear."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-profile body, horizontal bar, paired hand contacts, and floor stance share one consistent plane and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar is supported by both hands behind the upper back; head and neck stay clear in front of it and the feet provide the only ground support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar sits behind the shoulders and upper back with the head fully visible in front; it does not pass through the skull, throat, torso, or hands."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Black silhouette, restrained white anatomical separation, unadorned bar, plain square canvas, and centered composition match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side-profile head, long straight arm line, bar behind the shoulders, and two-foot stance remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, bar plates, duplicated arms, broken bar, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight wide arms and unweighted bar behind the upper back distinguish this from an overhead press, behind-neck pulldown, or barbell dislocation."
+    }
+  }
+}

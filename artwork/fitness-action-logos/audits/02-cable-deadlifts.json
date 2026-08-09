@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-deadlifts.png",
+  "image_sha256": "25c6a72ce632e6ceaeeb5ab8f9d6ea8db3022c1ae29403d8d0aa99bab519b253",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a tall standing athlete between two towers with both handles beside the hips and both low cable paths taut, identifying the finished double-cable deadlift."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, neutral torso, two straight arms/hands, two legs, and two planted feet are visible with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are fully extended, arms hang straight, chest and head are lifted, and both ankles form a stable standing base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct towers each contain a bottom low pulley; one continuous taut cable runs from each pulley to the same-side handle in the hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, towers, low pulleys, cable diagonals, handles, and floor bases share one coherent front/three-quarter perspective outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands hold handles at the hips, both cables stay taut to their low pulleys, and both heels/feet contact the floor between the towers."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The towers frame rather than hide the athlete; both handles, cables, pulleys, arms, legs, and feet remain clearly separated."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the approved monochrome rounded silhouette, white background, restrained separation lines, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the tall body, paired towers, low pulleys, two diagonal cables, and handles at the hips remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No barbell, dumbbell, color, shadow, arrow, floating handle, disconnected cable, or malformed tower appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two low towers and handles at the hips distinguish this from barbell deadlift, cable squat, and farmer carry."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing soleus and Achilles stretch, specifically the bent-knee staggered calf-and-Achilles stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static bent-knee stretch with one foot slightly forward and the rear heel staying on the floor from three-quarter front view showing the short staggered stance, both bent knees, the rear heel pressed down, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: one foot sits slightly ahead of the other with both knees bent, the rear heel remains firmly on the floor while the rear knee tracks forward, the torso stays upright or inclines only slightly without a deep hip hinge, and both feet and ankles remain grounded as the lower calf and Achilles lengthen. Equipment geometry: no external equipment or support is used, and both feet are the only visible contacts with the floor. Load and contact path: Body weight transfers through both planted feet while the bent rear ankle and knee load the soleus and Achilles without lifting the rear heel.
+
+Identity cues that must remain visible: a short staggered stance with both knees bent, the rear heel visibly pressed to the floor, both feet and both lower-leg contact points, and a static no-equipment calf-and-Achilles stretch. The icon must be recognizable as a standing soleus and Achilles stretch within three seconds and must not be confused with a standing gastrocnemius calf stretch, a standing hip-flexor stretch, and a standing forward lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a straight-knee gastrocnemius stretch, a heel lifted hip-flexor stretch or a step-assisted stretch, a lunge, jump, seated pose, or external support, and one foot floating or both knees locked; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the soleus/Achilles identity visible with both knees bent and the rear heel firmly down. Keep the short staggered stance and no step, strap, wall, or external equipment.

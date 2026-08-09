@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-cable-curl",
+  "slug": "overhead-cable-curl",
+  "source_exercise_id": "Overhead_Cable_Curl",
+  "display_name_zh": "纜繩-過頭彎舉",
+  "exercise_en": "overhead cable curl",
+  "variant_en": "bilateral high-pulley overhead cable curl",
+  "phase_en": "the top curl contraction with both forearms drawn inward toward the upper arms",
+  "view_family": "front",
+  "view_description_en": "a straight front view of a standing subject centered between two high cable pulleys",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted shoulder-width apart and the torso remains upright and still",
+    "both upper arms stay extended horizontally at shoulder height with the elbows fixed",
+    "both elbows are flexed so the forearms and biceps draw inward toward one another"
+  ],
+  "equipment_cues_en": [
+    "two separate handles are held with an underhand grip at the ends of two cables",
+    "each cable runs continuously from a hand out to a high pulley above the corresponding shoulder",
+    "the left and right pulley paths remain separate and do not cross the torso"
+  ],
+  "load_path_en": "Each cable runs from a high pulley to its handle, through one underhand grip and fixed elbow, and into the corresponding shoulder while both feet ground the stationary body.",
+  "must_show_en": [
+    "two high pulley anchors with two continuous cables and two hand contacts",
+    "both upper arms horizontal with elbows fixed at shoulder height",
+    "both forearms curled inward at the contraction without the torso moving"
+  ],
+  "must_not_show_en": [
+    "a standing curl with elbows hanging beside the ribs",
+    "a cable chest fly, front raise, or a single cable crossing the body",
+    "disconnected cables, handles floating near the hands, or arms locked straight"
+  ],
+  "confusion_set_en": [
+    "a cable chest fly",
+    "a double-biceps pose",
+    "a standing dumbbell curl",
+    "a cable front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both elbows fixed at shoulder height and show two distinct high-pulley cables ending in underhand handles. The identity cue is the bilateral forearm curl inward while the upper arms stay horizontal; do not turn it into a chest fly."
+}

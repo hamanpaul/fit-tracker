@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-two-arm-kettlebell-row",
+  "source_exercise_id": "Two-Arm_Kettlebell_Row",
+  "slug": "two-arm-kettlebell-row",
+  "display_name_zh": "壺鈴-划船(雙手)",
+  "exercise_en": "two-arm kettlebell row",
+  "variant_en": "bent-over double-kettlebell row",
+  "phase_en": "top hip-hinge row with both kettlebells pulled to the stomach, elbows behind the ribs, and the back held neutral",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the hinged back, both independent kettlebells at the stomach, and elbows traveling behind the torso",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is hinged forward with a long neutral back and both knees slightly bent",
+    "both upper arms pull back close to the ribs while the elbows travel behind the torso",
+    "both feet remain planted and the hips stay back without standing upright or twisting"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells are held in both hands with visible handles and rounded bells",
+    "both bells are lifted near the stomach rather than linked by a bar",
+    "the kettlebells hang in front of the shins only in the lower path, with no bench or cable"
+  ],
+  "load_path_en": "The planted feet and hinged hips brace the torso while both hands pull the independent kettlebells from in front of the shins to the stomach through elbow flexion and shoulder retraction.",
+  "must_show_en": [
+    "a clear hip hinge with a neutral back",
+    "two distinct kettlebells touching or near the stomach with both elbows behind",
+    "both feet planted and the bells held independently"
+  ],
+  "must_not_show_en": [
+    "a straight-legged deadlift with bells near the floor",
+    "a barbell row, high pull, or upright row with elbows flared high",
+    "a bench-supported one-arm row or a cable line through the body"
+  ],
+  "confusion_set_en": [
+    "a barbell bent-over row",
+    "a kettlebell Romanian deadlift",
+    "a double-kettlebell high pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two independent kettlebells pulled to the stomach with both elbows behind the ribs; keep the back neutral and the hips visibly hinged."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a platform hamstring slides, specifically the single-leg supine heel slide on a floor slider.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top knee-flexion position with one heel sliding toward the pelvis from a side view of a supine subject with one knee bent over a heel slider and the other leg extended. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject lies supine with the pelvis and back resting on the floor, one knee flexes as its heel travels toward the pelvis while the other leg stays straight, and both legs remain aligned with the hips and the working knee does not lift off the floor plane. Equipment geometry: one thin towel or sliding platform sits under the working heel on the floor, the heel remains in contact with the slider as it moves along the floor, and there is no bench, cable, roller, or machine leg-curl pad. Load and contact path: The working heel presses into the slider while the hamstring flexes the knee, and the pelvis, back, and straight opposite leg stabilize against the floor.
+
+Identity cues that must remain visible: a supine grounded body with one knee bent and one leg straight, the working heel visibly resting on a small floor slider, and the pelvis remaining on the floor rather than lifting into a bridge. The icon must be recognizable as a platform hamstring slides within three seconds and must not be confused with a glute bridge, a lying leg curl machine, a hamstring walkout, and a double-leg heel slide.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both knees bending together or a hip bridge, a seated leg curl, machine pad, or suspended foot, and a roller or a slider detached from the working heel; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the sliding contact rather than a bridge: one heel must stay on a small towel or platform against the floor while the knee bends toward the grounded pelvis, with the other leg straight.

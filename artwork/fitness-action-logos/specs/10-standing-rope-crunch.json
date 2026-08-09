@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-rope-crunch",
+  "source_exercise_id": "Standing_Rope_Crunch",
+  "slug": "standing-rope-crunch",
+  "display_name_zh": "纜繩-捲腹(站姿繩索)",
+  "exercise_en": "standing rope crunch",
+  "variant_en": "high-pulley standing rope crunch from behind",
+  "phase_en": "top spinal-flexion contraction with the rope held over the shoulders and upper chest",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the high pulley behind the body, one rope descending to both hands over the shoulders, the curled spine, and both planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet remain planted with the knees softly bent and the hips stable",
+    "the spine flexes forward from the upper trunk while the rope stays close to the shoulders",
+    "both elbows bend toward the floor as both hands hold the rope ends near the upper chest",
+    "the pelvis and lower legs stay grounded without a squat or hip hinge substitution"
+  ],
+  "equipment_cues_en": [
+    "one high pulley sends one continuous cable to one rope attachment",
+    "both rope ends are held by both hands over the shoulders and upper chest",
+    "the pulley, cable, rope, hands, and grounded tower remain visibly connected"
+  ],
+  "load_path_en": "The high pulley loads the single rope through both hand contacts over the shoulders into spinal-flexion force at the trunk, while both feet brace the body on the floor.",
+  "must_show_en": [
+    "one high pulley, one cable, and one rope attachment",
+    "both hands holding the rope over the shoulders",
+    "a rounded forward spinal-crunch posture with both feet planted",
+    "the cable and rope path clear of the head and neck"
+  ],
+  "must_not_show_en": [
+    "a cable lift, wood chop, or standing cable curl",
+    "a barbell, dumbbell, second cable, or disconnected rope",
+    "a kneeling crunch, seated crunch, or hip-dominant deadlift hinge",
+    "the cable crossing through the head, neck, or torso"
+  ],
+  "confusion_set_en": [
+    "a standing cable wood chop",
+    "a standing cable lift",
+    "a kneeling rope crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the high pulley behind the body and one rope over both shoulders, with both hands at the upper chest and the spine visibly flexed forward. Keep both feet planted and the cable clear of the head."
+}

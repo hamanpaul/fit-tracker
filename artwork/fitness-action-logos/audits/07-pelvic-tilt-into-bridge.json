@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-pelvic-tilt-into-bridge.png",
+  "image_sha256": "073a9643239ef97509e6d18267f5e5a1f7fb6ff7d5d9e37060c74ca603cbb86c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine full bridge with the pelvis and spine elevated, two bent knees and flat feet planted, and the head and shoulders grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, separated near and far legs, two knees, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex over the feet, the hips extend into a continuous bridge line, and the neck remains aligned at the grounded head and shoulders."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only contacts are the grounded head and shoulders and both flat feet on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side three-quarter body, paired knees and feet, elevated pelvis, and floor contact points use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bridge load is carried through both hips and feet while the head, neck, and shoulders remain visibly supported by the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes both bent legs and feet from the raised torso, preserving the bridge arc and grounded upper body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established black rounded silhouette, circular featureless head, restrained white anatomy cuts, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the elevated pelvis, two bent legs, two planted feet, and grounded head remain legible as a bridge."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, equipment, border, detached body part, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The equipment-free supine bridge with both feet planted and shoulders grounded distinguishes this from hip thrust, ball bridge, wheel pose, and seated crunch."
+    }
+  }
+}

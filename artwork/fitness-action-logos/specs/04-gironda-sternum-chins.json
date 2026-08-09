@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-gironda-sternum-chins",
+  "slug": "gironda-sternum-chins",
+  "display_name_zh": "吉隆達胸骨反握引體向上",
+  "exercise_en": "Gironda sternum chins",
+  "variant_en": "top underhand sternum chin-up with the torso leaned back",
+  "phase_en": "top contraction with the lower chest touching the pull-up bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows both underhand hands on a horizontal pull-up bar with both ends visible, the chest contacting the bar, elbows pulled down and back, the head behind the bar, and both airborne legs angled about 45 degrees",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso leans back with the spine arched and the sternum approaches or touches the bar rather than the chin alone",
+    "both elbows flex down and behind the ribcage while both underhand hands keep a shoulder-width grip",
+    "the head is leaned back away from the bar with the neck clear of the shaft",
+    "both hips and knees remain airborne with the legs angled forward about 45 degrees and the feet together"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar connects continuously to both underhand hands and both bar ends remain visible",
+    "the bar is elevated above the athlete with no floor, bench, band, or machine seat supporting the body"
+  ],
+  "load_path_en": "The body weight hangs from both hands through the wrists, flexed elbows, shoulders, and back while the sternum contacts the bar and the angled legs counterbalance the rearward lean.",
+  "must_show_en": [
+    "the lower chest or sternum at the bar with the head leaned behind it",
+    "both underhand grips, both elbows pulled down and back, and both bar ends",
+    "airborne legs angled forward with no foot support"
+  ],
+  "must_not_show_en": [
+    "an overhand pull-up, chin merely above the bar, or a straight torso under the bar",
+    "feet on the floor, a bench, resistance band, or a lat-pulldown seat",
+    "the bar through the neck, a missing hand, or a disconnected grip"
+  ],
+  "confusion_set_en": [
+    "a conventional chin-up",
+    "a pull-up",
+    "a sternum row",
+    "a lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the top Gironda position: both underhand hands grip the bar, the lower chest touches the shaft, the head leans back away from it, elbows pull behind, and both legs float forward at about 45 degrees. Keep the bar clear of the neck.",
+  "source_exercise_id": "Gironda_Sternum_Chins"
+}

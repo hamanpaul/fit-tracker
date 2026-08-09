@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-incline-shoulder-raise",
+  "source_exercise_id": "Barbell_Incline_Shoulder_Raise",
+  "slug": "barbell-incline-shoulder-raise",
+  "display_name_zh": "槓鈴-肩上抬(上斜)",
+  "exercise_en": "barbell incline shoulder raise",
+  "variant_en": "incline-bench barbell shoulder raise with straight elbows and scapular protraction",
+  "phase_en": "the top shrug-like elevation with straight arms and the bar slightly lifted above the chest by the shoulder blades",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the incline bench, straight elbows, bar above the chest, and shoulders protracted off the pad",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the back and head remain on an incline bench while the shoulders glide forward and upward",
+    "both elbows stay fully extended and both arms remain straight throughout the small raise",
+    "the torso stays supported while only the shoulder blades create the lift"
+  ],
+  "equipment_cues_en": [
+    "a straight loaded barbell rests in both hands at a medium width above the chest",
+    "both plate ends remain visible and the bar moves only a short distance upward",
+    "the bar stays aligned with the incline bench and does not become a press path"
+  ],
+  "load_path_en": "The bar load travels through straight arms into the protracting shoulder blades while the incline bench supports the back and head.",
+  "must_show_en": [
+    "a clearly inclined bench with head and back supported",
+    "both arms fully straight with shoulders elevated or protracted beneath the bar",
+    "a small barbell lift above the chest with elbows locked"
+  ],
+  "must_not_show_en": [
+    "bent elbows, a full bench press, or a barbell curl",
+    "a flat bench, standing raise, or dumbbells replacing the bar",
+    "the bar passing through the head, neck, chest, or hands"
+  ],
+  "confusion_set_en": [
+    "a barbell incline bench press",
+    "a barbell shrug",
+    "a straight-arm pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the small straight-arm scapular raise unmistakable: incline bench, head supported, elbows locked, shoulders protracted upward, and bar only slightly above the chest; do not bend the elbows into a press."
+}

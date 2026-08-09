@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-running-treadmill.png",
+  "image_sha256": "44185d2c633d784d9f973d17df562ab5f0b2e16cf84ca3bc21d1b966ac03e645",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "44185d2c633d784d9f973d17df562ab5f0b2e16cf84ca3bc21d1b966ac03e645",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a runner is mid-stride on a connected treadmill belt/deck with side rails and a front console; one foot is planted on the belt, the other trails lifted, and the arms swing without touching the rails."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "a367caa1f5ed98a25ec92147c26c9611a16cf039ac089b0a50ca0325defb09e3",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: treadmill deck/belt, side rails, front console, planted foot, lifted trailing foot, and bent arm swing remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show running on a treadmill in a clear mid-stride phase, with one foot on the belt and the opposite foot lifted behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two swinging arms, two legs, and two distinct feet with one belt contact and one airborne trailing foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and knees bend in opposing running rhythm, the planted ankle supports the body, and the trailing hip/knee/ankle extend coherently."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The belt is contained by the deck, side rails rise to the connected front console, and no rail is incorrectly attached to the athlete's hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Runner, belt/deck, rails, console, and floor share one consistent side/three-quarter treadmill perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted foot visibly transfers force into the belt/deck while the trailing foot is clear; arms swing freely and do not support the body on the rails."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both legs and arms remain distinct from the rails and console, with no body part passing through the deck or rail geometry."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black athlete and simplified treadmill, restrained white separators, plain square canvas, and centered framing match the logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the treadmill belt/deck, front console, running stride, planted foot, and lifted trailing foot remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra runner, broken belt, malformed rail, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The connected belt, side rails, front console, and airborne trailing foot distinguish this from outdoor running, an elliptical, or a stair climber."
+    }
+  }
+}

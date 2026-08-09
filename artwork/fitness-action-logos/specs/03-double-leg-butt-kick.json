@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-leg-butt-kick",
+  "source_exercise_id": "Double_Leg_Butt_Kick",
+  "slug": "double-leg-butt-kick",
+  "display_name_zh": "徒手-臀踢(雙腿)",
+  "exercise_en": "double leg butt kick",
+  "variant_en": "an airborne two-leg butt kick with both heels tucked toward the glutes",
+  "phase_en": "the apex of the jump with both knees flexed and both heels pulled toward the buttocks",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the airborne body, both bent knees, both heels near the glutes, and the arms balancing the jump",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body is airborne after a short squat and the torso remains upright with the hips beneath the shoulders",
+    "both knees flex at the same time so both heels visibly travel toward the buttocks",
+    "both arms balance beside the torso while neither foot contacts the floor"
+  ],
+  "equipment_cues_en": [
+    "no equipment or floor support touches the airborne body",
+    "both legs are separated enough to show two knees and two heels tucked behind",
+    "the landing floor is below the body without a box, bench, or machine"
+  ],
+  "load_path_en": "The jump begins from both feet and the legs absorb the landing; during the airborne phase no external object carries the body.",
+  "must_show_en": [
+    "two airborne legs with both heels near the buttocks",
+    "both knees bent simultaneously",
+    "an upright airborne torso and both arms visible"
+  ],
+  "must_not_show_en": [
+    "a single-leg butt kick or running stride",
+    "a tuck jump with both knees pulled toward the chest",
+    "a seated or machine leg curl, a split jump, or one foot on the floor"
+  ],
+  "confusion_set_en": [
+    "a tuck jump",
+    "high knees",
+    "a jump squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both heels behind the body near the glutes rather than in front toward the chest; separate the two bent legs so the double-leg cue survives at 128px."
+}

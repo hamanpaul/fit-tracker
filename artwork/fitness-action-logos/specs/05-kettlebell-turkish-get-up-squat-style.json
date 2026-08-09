@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-turkish-get-up-squat-style",
+  "source_exercise_id": "Kettlebell_Turkish_Get-Up_Squat_style",
+  "slug": "kettlebell-turkish-get-up-squat-style",
+  "display_name_zh": "壺鈴-土耳其起立(深蹲式)",
+  "exercise_en": "kettlebell Turkish get-up squat style",
+  "variant_en": "single-kettlebell Turkish get-up at the deep squat transition",
+  "phase_en": "deep squat transition with one kettlebell locked overhead, both feet planted, and the free hand lifted from the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front low squat view that shows both planted feet, the upright trunk, one overhead kettlebell, and the free hand clear of the ground",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted in a deep squat with the knees bent and separated",
+    "the torso rises upright from the squat while the free hand is not supporting the body",
+    "one working arm remains straight with the shoulder stacked under the overhead load"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held overhead in the working hand with a clear handle-to-hand contact",
+    "the rounded bell body stays directly above the working shoulder",
+    "no second weight, barbell, bench, or cable is present"
+  ],
+  "load_path_en": "Both planted feet and the deep squat support the rising pelvis while the locked working arm carries one kettlebell vertically above the shoulder.",
+  "must_show_en": [
+    "a deep two-foot squat base with both knees bent",
+    "one kettlebell locked overhead with a straight arm",
+    "a free hand lifted from the floor and an upright transition torso"
+  ],
+  "must_not_show_en": [
+    "one knee down in a split lunge, a standing press, or both knees on the floor",
+    "a bent overhead elbow, a shoulder carry, or a second kettlebell",
+    "a seated bench pose or a free hand still bearing bodyweight"
+  ],
+  "confusion_set_en": [
+    "a kettlebell Turkish get-up lunge style",
+    "an overhead kettlebell squat",
+    "a standing kettlebell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the squat-style transition distinct from the lunge variant: both feet and both bent knees must be visible in one deep squat beneath a single straight overhead arm, with no knee-down split."
+}

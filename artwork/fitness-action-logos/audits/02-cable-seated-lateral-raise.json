@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-seated-lateral-raise.png",
+  "image_sha256": "97da5de7fe669a4b78764b501a04f251620c94cbde6ddda1325222267dfe5bb3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The bent-forward seated lateral raise is readable from the bench posture, horizontal arms, and two crossed low cables."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, and both feet are visible without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso folds over the thighs, upper arms reach shoulder height, and both elbows remain slightly bent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bench, two opposing low pulleys, two handles, and crossed cable routes under the knees are explicit."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, bench, feet, crossed cable plane, and opposing pulleys share a consistent three-quarter-front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand holds a handle, each taut cable reaches a low pulley on the opposite side, and the hips and feet contact the bench/floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Cable crossings under the knees are visible without cutting through the torso, and the raised arms remain separated from the head."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the black silhouette, white separation lines, white background, and square framing of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the bent seated posture, horizontal arms, two low pulleys, and crossed cable topology remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, decorative scene, malformed hands, missing feet, or stray glyph-like marks appear in the original pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated forward fold and crossed low-pulley routing distinguish this from a standing raise, dumbbell raise, or rear-delt fly."
+    }
+  }
+}

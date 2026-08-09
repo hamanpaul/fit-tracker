@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hammer-curls.png",
+  "image_sha256": "b5718ce7809a3d90ed0d19ecb9936be4aca9edee9530219ee0f7237c3d1089ab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a standing bilateral hammer curl with two dumbbells raised near the shoulders in neutral grips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay near the ribs while both forearms flex upward, with an upright trunk and planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells each connect to one hand through a short handle and compact end weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete and two dumbbells share coherent bilateral placement, scale, and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands grip separate dumbbell handles, elbows remain pinned, and both feet carry the standing load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both neutral grips, forearms, elbows, two dumbbell heads, legs, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette language with rounded dumbbells and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two dumbbells, neutral hands, flexed forearms, upright body, and feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show crisp black and white shapes with no text, watermark, color, gradient, or malformed weights."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two neutral-grip dumbbells and pinned elbows distinguish this from a barbell curl, fly, lateral raise, or single-arm curl."
+    }
+  }
+}

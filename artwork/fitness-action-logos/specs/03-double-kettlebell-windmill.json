@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-kettlebell-windmill",
+  "source_exercise_id": "Double_Kettlebell_Windmill",
+  "slug": "double-kettlebell-windmill",
+  "display_name_zh": "壺鈴-雙風車",
+  "exercise_en": "double kettlebell windmill",
+  "variant_en": "a two-kettlebell windmill with one bell locked overhead and the other held near the floor",
+  "phase_en": "the bottom side-hinge position with the overhead kettlebell locked out while the opposite hand reaches the second kettlebell on the floor",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing the side-bent torso, feet turned about 45 degrees, one kettlebell overhead, and the other kettlebell at the floor ahead of the front foot",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips shift toward the overhead side while the torso hinges sideways with a long spine and mostly straight legs",
+    "one arm stays vertical with the shoulder locked while the opposite arm reaches down toward the floor",
+    "both feet turn about 45 degrees toward the overhead arm and the head follows the locked-out kettlebell"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is firmly held overhead and a second kettlebell is held or contacted near the floor ahead of the opposite foot",
+    "both kettlebell handles connect visibly to the corresponding hands",
+    "the floor bell sits forward of the front foot rather than floating beside the torso"
+  ],
+  "load_path_en": "The overhead hand and shoulder stabilize one kettlebell while the opposite hand reaches the floor bell; both feet and the lateral hip hinge support the two-sided load path.",
+  "must_show_en": [
+    "two kettlebells at distinct overhead and floor positions",
+    "a side hinge with feet turned and the overhead arm locked",
+    "both hands connected to the respective kettlebell handles"
+  ],
+  "must_not_show_en": [
+    "a single-kettlebell windmill with no second bell",
+    "a side plank, a standing side bend, or a Turkish get-up",
+    "both bells at the shoulders, a barbell, or a floor bell detached from the reaching hand"
+  ],
+  "confusion_set_en": [
+    "a single kettlebell windmill",
+    "a Turkish get-up",
+    "a dumbbell side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the overhead kettlebell vertical and the second kettlebell clearly on the floor ahead of the opposite foot; preserve the lateral hinge rather than a forward deadlift."
+}

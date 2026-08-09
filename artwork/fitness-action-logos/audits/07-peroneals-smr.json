@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-peroneals-smr.png",
+  "image_sha256": "2708c3c6ca4344464602ed63565a286ef326abd87c636d443186f6317332ff2c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side-lying subject supported on a forearm with hips lifted and the outer lower leg rolling over one foam cylinder."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, supporting arm, rolling lower leg, and separate bent upper leg are readable without fused or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The side-lying shoulder and elbow support a lifted torso, the lower leg is extended over the roller, and the upper leg bends separately above it."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One cylindrical foam roller is visibly separate from the torso and positioned under the outside of the lower-leg segment on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side view keeps body axis, supporting forearm, lower-leg contact, roller cylinder, and floor in a consistent depth arrangement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The outer lower leg presses down onto the roller, which contacts the floor, while the forearm supports the lifted hips and torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the upper leg distinct from the rolling leg and leaves the roller and support forearm visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the series bold rounded black silhouette, circular head, restrained white cuts, and plain white square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the side-lying body, lifted hips, lower-leg roller, bent upper leg, and forearm support remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, border, floating roller, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The roller under the outer lower leg plus lifted side support distinguishes this from a no-roller side plank, IT-band thigh roll, calf stretch, and side-lying leg raise."
+    }
+  }
+}

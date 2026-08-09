@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-knee-hip-raise-on-parallel-bars",
+  "source_exercise_id": "Knee_Hip_Raise_On_Parallel_Bars",
+  "slug": "knee-hip-raise-on-parallel-bars",
+  "display_name_zh": "平行槓抬膝抬髖",
+  "exercise_en": "knee hip raise on parallel bars",
+  "variant_en": "captain's-chair parallel-bar straight-leg hip raise",
+  "phase_en": "top raise with straight legs near horizontal while the forearms support the body on parallel-bar pads",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front captain's-chair view that shows both forearms on pads, both hands on handles, the back against the pad, and legs raised forward",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is supported upright with both forearms resting on separate pads and both feet airborne",
+    "both legs stay extended together and lift forward until they are nearly parallel to the floor",
+    "the pelvis curls slightly under the supported torso without swinging"
+  ],
+  "equipment_cues_en": [
+    "a vertical leg-raise station has two forearm pads and two parallel handles with continuous support posts",
+    "both forearms contact the pads and both hands contact the handles",
+    "no hanging bar, bench seat, cable, or free-standing floor support is present"
+  ],
+  "load_path_en": "The pads and handles support the forearms and hands while the station frame carries the body and the abdominal-driven hip flexion raises both legs forward.",
+  "must_show_en": [
+    "two forearm pads with two hand grips",
+    "both straight legs lifted forward and feet off the floor",
+    "a supported torso against the captain's-chair back pad"
+  ],
+  "must_not_show_en": [
+    "a hanging leg raise, parallel-bar dip, or seated machine leg extension",
+    "bent knees, feet on the floor, a single support arm, or a swinging body",
+    "disconnected handles, a bench seat, or a cable attachment"
+  ],
+  "confusion_set_en": [
+    "a hanging leg raise",
+    "a parallel-bar dip",
+    "a seated leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the captain's-chair topology clearly: two pad-to-forearm and handle-to-hand contacts, torso supported against the back pad, and both straight legs raised together."
+}

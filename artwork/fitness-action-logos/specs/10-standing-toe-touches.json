@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-toe-touches",
+  "source_exercise_id": "Standing_Toe_Touches",
+  "slug": "standing-toe-touches",
+  "display_name_zh": "腳尖碰觸(站姿)",
+  "exercise_en": "standing toe touches",
+  "variant_en": "straight-leg standing forward fold",
+  "phase_en": "static forward fold with both legs straight and both hands hanging toward the toes",
+  "view_family": "side",
+  "view_description_en": "side view showing the hip hinge, straight legs, hanging arms, and both feet planted on the floor",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet stay planted with the legs straight or only minimally soft",
+    "the torso folds forward from the hips while the head and arms hang toward the toes",
+    "both hands reach downward in front of the feet without a weight or support",
+    "the pelvis stays over the feet and the back lengthens rather than rounding into a squat"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or support is used",
+    "both feet are the only visible ground contacts in the clean side profile"
+  ],
+  "load_path_en": "Body weight stays through both planted feet while the hip hinge lengthens the posterior chain and both arms reach toward the toes.",
+  "must_show_en": [
+    "a clear side-profile forward fold from the hips",
+    "both straight legs and both planted feet",
+    "both hanging arms and hands reaching toward the toes",
+    "a static no-equipment toe-touch posture"
+  ],
+  "must_not_show_en": [
+    "a barbell deadlift, RDL, or good morning with a weight",
+    "a deep squat, lunge, seated stretch, or bent-knee curl",
+    "one foot floating or hands on a support",
+    "a rounded collapse with missing arms or feet"
+  ],
+  "confusion_set_en": [
+    "a standing stiff-legged barbell deadlift",
+    "a standing hamstring stretch with a strap",
+    "a standing good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clean side profile of an unweighted forward fold: both legs remain straight, both feet stay planted, and both arms hang toward the toes. Do not add a barbell, bench, or strap."
+}

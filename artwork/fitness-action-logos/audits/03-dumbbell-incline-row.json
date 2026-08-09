@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-incline-row.png",
+  "image_sha256": "13b7346475c4a8f8d32366990d062669f17625fde2e62c7a4302446c4512c291",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The chest-down figure is supported on a steep incline bench and pulls two dumbbells up to the ribs with both elbows behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two rowing arms and hands, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest remains on the incline pad, both elbows flex behind the torso, shoulders retract, and the hips, knees, and ankles stay coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One sloped bench supports the chest and abdomen; two separate dumbbells are connected to the hands beside the ribs with no bar or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench slope, prone body, arms, dumbbells, legs, and floor supports share one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad carries the torso while both hands pull the dumbbells through the elbows toward the ribs; the feet remain outside the pull path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the incline pad, both hands and handles, elbows, two weights, legs, and feet despite the close body overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same rounded black silhouette, featureless head, restrained white separation, white background, square framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the steep incline support, two rib-level dumbbells, bent elbows, and prone line remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-supported incline pad and rib-level pull distinguish this from an unsupported row, incline press, or seated cable row."
+    }
+  }
+}

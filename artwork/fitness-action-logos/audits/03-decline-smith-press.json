@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-smith-press.png",
+  "image_sha256": "cc54eede39fb301ea6fb3782464d0b77a4c73626d046ef27113c016622c418ca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a declined bench press with a wide-grip bar lowered toward the chest inside a Smith machine."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both bent arms and hands, and both supported legs are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex symmetrically under the bar while the wrists remain aligned with the forearms over the lower chest."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar is continuous through both side carriages, both vertical guide rails are visible, and the decline bench sits inside the frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, bar, Smith uprights, bench, and base use one consistent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands load the guided bar, the bar is constrained by the rails, and the back and feet transfer force into the decline bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both forearms, hands, bar, bench pad, rail carriages, and body contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The filled black machine and human silhouette use the established rounded geometry, restrained cuts, and clean white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two guide rails, central bar, decline bench, and bent-arm press remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradients, shadows, scenery, extra bar, or malformed machine glyph is present."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The continuous guide rails and bar carriages distinguish this from a free barbell decline press or a handle-based chest machine."
+    }
+  }
+}

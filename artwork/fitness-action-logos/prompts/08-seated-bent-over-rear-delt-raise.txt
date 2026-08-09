@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated bent-over rear delt raise, specifically the seated bent-over two-dumbbell lateral rear-delt raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top raise with both dumbbells spread to shoulder height beside the hinged torso from a three-quarter front seated view that separates the bench, forward-hinged torso, two laterally raised dumbbells, slightly bent elbows, and both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso folds nearly parallel to the floor with the spine straight and head aligned, both arms lift out to the sides with soft elbow bends and the shoulder blades controlled, and the legs stay together with both feet planted and the pelvis anchored on the bench. Equipment geometry: one dumbbell is held in each hand with two compact weight shapes at the raised hands, a flat bench supports the seated pelvis while the torso hinges over the thighs, and the dumbbells remain lateral to the shoulders and do not touch the floor or bench. Load and contact path: Both dumbbells load the raised arms through the hands and shoulders while the seated bench and paired feet stabilize the hinged torso.
+
+Identity cues that must remain visible: two separate dumbbells raised laterally at shoulder height, a flat-back seated hinge over the thighs, and both elbows softly bent and both feet planted. The icon must be recognizable as a seated bent-over rear delt raise within three seconds and must not be confused with seated dumbbell lateral raise, bent-over dumbbell row, and reverse fly machine.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing lateral raise, upright row, or seated cable row, dumbbells touching the floor, crossing the torso, or merging with the hands, and a rounded collapsed back or a missing bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both dumbbells visibly out to the sides, the torso nearly horizontal over the thighs, and the seated bench unmistakable; avoid a row path toward the abdomen.

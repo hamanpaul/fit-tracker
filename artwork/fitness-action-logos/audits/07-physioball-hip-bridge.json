@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-physioball-hip-bridge.png",
+  "image_sha256": "b8e89e44256514059f77997c37cbd499a3ed57fbe81c4e0c33950fb80ed4db3e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show hips elevated into a bridge over a large exercise ball supporting the upper back, with both feet planted under bent knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, both legs, knees, and planted feet are complete, with the hips clearly unsupported above the ball."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper back rests on the ball, the hips extend upward, both knees flex over the feet, and the head and neck remain aligned."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One large rounded physioball contacts the upper back only and remains beneath the thoracic torso rather than the pelvis or feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, ball contact, raised hips, paired lower legs, and floor feet use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upper back presses into the physioball while hip extension transfers force through both legs and planted feet, leaving the hips above the ball."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation outlines the upper-back/ball interface and keeps both knees, feet, raised hips, and arms readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the established rounded black silhouette, circular head, restrained white cuts, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the large ball under the upper back, bridge arc, raised hips, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, border, detached ball, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball under the upper back with hips unsupported distinguishes this from a floor glute bridge, ball back extension, shoulder bridge, and hamstring curl."
+    }
+  }
+}

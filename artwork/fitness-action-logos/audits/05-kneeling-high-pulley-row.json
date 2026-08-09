@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-high-pulley-row.png",
+  "image_sha256": "5c58ab3ec1a4c13c2b16fd11d2be084f9bfafd4453b01323870a17977b4929fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show both knees down, upright trunk, both hands at the upper chest, and elbows flared outward/back in a row; this remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms/hands, and two kneeling legs are complete and separated by white cuts in the original and 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and drawn out/back, wrists meet the attachment at chest level, and the hips/knees form a stable kneeling base without impossible angles at either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley feeds one continuous vertical cable to one split attachment, which visibly branches to both hand contacts; no second cable or disconnected rope appears in original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, pulley wheel, cable, attachment, and hands share one simplified projection with the cable outside the body silhouette."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pulley-to-cable-to-attachment path terminates at both hands near the upper chest, while both knees and shins visibly ground the torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed forearms and the two bent lower limbs; both elbows and hand contacts remain readable at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold black rounded silhouette, round head, sparse white separation, simplified pulley, white canvas, and compatible margins at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the upright kneeling row, high pulley, single cable, chest-level attachment, and flared elbows remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, scenery, gradients, shadows, stray marks, or malformed cable/attachment fragments appear in original or 128px pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Chest-level hands and flared elbows with knees grounded distinguish this from a kneeling crunch, face pull, lat pulldown, or standing row at both inspected sizes."
+    }
+  }
+}

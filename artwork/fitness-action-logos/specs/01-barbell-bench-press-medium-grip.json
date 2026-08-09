@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-bench-press-medium-grip",
+  "source_exercise_id": "Barbell_Bench_Press_-_Medium_Grip",
+  "slug": "barbell-bench-press-medium-grip",
+  "display_name_zh": "槓鈴-臥推(中握)",
+  "exercise_en": "barbell bench press medium grip",
+  "variant_en": "flat-barbell bench press with a medium overhand grip",
+  "phase_en": "the paused bottom position with the bar touching the middle chest and the forearms vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the flat bench, rack uprights, medium-width hands, vertical forearms, and bar aligned over the middle chest",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, upper back, and pelvis remain supported by a flat bench",
+    "both elbows bend to about a right angle with the forearms vertical under the bar",
+    "both feet stay planted on the floor while the wrists remain stacked over the elbows"
+  ],
+  "equipment_cues_en": [
+    "a straight loaded barbell spans both hands above the middle chest",
+    "the hands use a medium overhand grip slightly wider than the shoulders, not an extreme wide grip",
+    "the bar is held between two rack uprights with the plates and sleeves aligned in one perspective"
+  ],
+  "load_path_en": "The rack supports the loaded barbell while both hands transmit the bar load through stacked wrists, vertical forearms, elbows, shoulders, and the supported torso into the bench and planted feet.",
+  "must_show_en": [
+    "a flat bench with a supine body and planted feet",
+    "a loaded barbell lightly touching the middle chest with both elbows flexed",
+    "a readable medium-width grip with vertical forearms and the bar between rack uprights"
+  ],
+  "must_not_show_en": [
+    "an incline or decline bench, a shoulder press, or a dumbbell press",
+    "an ultra-wide or close-grip hand position that changes the stated variant",
+    "the bar passing through the chest, neck, or hands or floating without rack context"
+  ],
+  "confusion_set_en": [
+    "an incline barbell bench press",
+    "a close-grip barbell bench press",
+    "a barbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bench flat and the paused bar-to-middle-chest contact explicit; use a medium grip with both forearms vertical, visible rack uprights, and planted feet so this cannot read as an incline, close-grip, or shoulder press."
+}

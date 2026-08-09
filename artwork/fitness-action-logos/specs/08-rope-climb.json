@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rope-climb",
+  "source_exercise_id": "Rope_Climb",
+  "slug": "rope-climb",
+  "display_name_zh": "爬繩",
+  "exercise_en": "rope climb",
+  "variant_en": "mid-climb hand-over-hand ascent with feet pinching the rope",
+  "phase_en": "a suspended climbing phase with one hand high, one hand low, and both knees drawn up",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that separates the continuous vertical rope, high and low hand grips, bent elbows, raised knees, and both feet pinching the rope",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and torso remain connected and vertical under the upper hand",
+    "one elbow is high and bent while the other arm pulls down on the rope",
+    "both knees lift toward the chest as both feet clamp the rope together"
+  ],
+  "equipment_cues_en": [
+    "one continuous thick rope runs from above the hands through both grips and between the feet",
+    "the rope remains straight and vertically tensioned without a bar or pulley",
+    "both feet visibly pinch the same rope below the knees"
+  ],
+  "load_path_en": "Both hands and the pinching feet share the rope load as the bent arms and tucked hips raise the suspended body toward the upper hand.",
+  "must_show_en": [
+    "one continuous vertical rope through both hands and both feet",
+    "one hand higher than the other in a hand-over-hand climb",
+    "both knees raised with the feet visibly pinching the rope"
+  ],
+  "must_not_show_en": [
+    "a disconnected rope, pull-up bar, or rope swing",
+    "feet on the floor or legs hanging straight without a rope pinch",
+    "a cable machine, missing hand, or rope passing through the head or torso"
+  ],
+  "confusion_set_en": [
+    "pull-up",
+    "towel pull-up",
+    "rope straight-arm pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rope continuous through both hands and the feet; the unequal hand heights and raised foot pinch must survive the 128px reduction."
+}

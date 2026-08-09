@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hammer-grip-incline-db-bench-press.png",
+  "image_sha256": "76ba2e04629da5305cc8ec69062aa0c60f9e4b88a72a56bc6e685e63a01cf4de",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a seated incline bench press with two dumbbells held overhead in parallel neutral grips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, incline-supported torso, both arms and hands, both legs, ankles, and planted feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back follows the incline, both elbows extend upward, wrists stay neutral, knees bend, and feet plant on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells connect to both hands, while one angled bench has a continuous seat and back support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, athlete, dumbbells, and floor contacts share consistent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The torso contacts the incline backrest, both hands grip the dumbbells, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both neutral dumbbell grips, arms, bench edge, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with rounded weights and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, two dumbbells, overhead press path, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain crisp black and white shapes only, with no text, watermark, color, gradient, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline backrest and two parallel dumbbells distinguish this from a flat press, fly, shoulder press, or barbell press."
+    }
+  }
+}

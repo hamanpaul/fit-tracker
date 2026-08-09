@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-pallof-press-with-rotation",
+  "slug": "pallof-press-with-rotation",
+  "source_exercise_id": "Pallof_Press_With_Rotation",
+  "display_name_zh": "纜繩-帕洛夫推旋轉",
+  "exercise_en": "cable anti-rotation press with rotation",
+  "variant_en": "two-hand Pallof press with a quarter-turn away from the pulley",
+  "phase_en": "the end position after pressing both arms away from the chest and rotating the torso a controlled quarter turn away from the pulley",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a standing subject with both arms extended forward and the torso turned away from a side cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet remain hip-width apart and planted while the hips stay square",
+    "the torso has visibly rotated a controlled quarter turn away from the pulley without leaning",
+    "both arms stay straight together in front of the rotated chest"
+  ],
+  "equipment_cues_en": [
+    "one handle is held by both hands after the initial one-hand reach and remains connected to a taut shoulder-height cable",
+    "the cable runs from the side tower pulley to the same handle without crossing the torso",
+    "the handle stays in front of the extended hands rather than becoming a free weight"
+  ],
+  "load_path_en": "The side cable pulls through one handle and both hands into the extended arms while the planted feet and square hips resist the torque created by the quarter-turn torso rotation.",
+  "must_show_en": [
+    "one taut side cable connected to a single two-hand handle",
+    "both arms straight forward with a visible controlled quarter-turn away from the pulley",
+    "planted feet and square hips that distinguish trunk rotation from a swinging step"
+  ],
+  "must_not_show_en": [
+    "a static non-rotating Pallof press with square shoulders throughout",
+    "a cable wood chop, a one-arm row, or a torso twist with the hips turning",
+    "a disconnected cable, crossed cable through the body, or feet pivoting off the floor"
+  ],
+  "confusion_set_en": [
+    "a standard Pallof press",
+    "a cable wood chop",
+    "a cable rotation",
+    "a standing cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the rotation phase, not the neutral press: keep both hands on one taut side cable handle, both arms straight, hips planted and square, and the torso visibly turned a controlled quarter turn away from the pulley."
+}

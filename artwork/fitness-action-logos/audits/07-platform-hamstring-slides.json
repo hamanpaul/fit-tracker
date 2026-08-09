@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-platform-hamstring-slides.png",
+  "image_sha256": "4ca334cb78f6cf9e3213b0ec74fb3ab18457f0659af1e5ccf7ecf13d0de16d04",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine grounded body with one knee bent over a small heel slider and the other leg extended straight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both legs, the bent working knee, straight opposite leg, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working knee flexes over its foot while the pelvis and back stay on the floor and the opposite hip, knee, and ankle extend naturally."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One thin slider is visibly placed under the working heel on the floor, separate from the pelvis, knee, and torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side view keeps the supine body, floor slider, heel contact, straight leg, and grounded pelvis in one depth system."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bent heel presses into the floor slider while the hamstring flexes the knee; the pelvis and opposite leg stabilize on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bent working leg from the straight leg and keep the heel-to-slider contact visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette series, featureless head, restrained white anatomy cuts, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine line, single bent knee, straight opposite leg, and slider under the heel remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, machine frame, floating slider, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one heel on a floor slider with a grounded pelvis distinguishes this from a bridge, machine curl, walkout, and double-leg slide."
+    }
+  }
+}

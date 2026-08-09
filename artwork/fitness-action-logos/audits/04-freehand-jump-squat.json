@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-freehand-jump-squat.png",
+  "image_sha256": "f4848debbe1a37b24e8031eb3191ed744664c709f4daaa7b877ed395ebfcb159",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one airborne vertical bodyweight jump-squat phase with the torso upright, arms crossed over the chest, and both feet clear of the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two crossed arms and hands, two separate legs, ankles, and feet are visible without missing or duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees extend from the countermovement, both ankles point down with soft knees, and the two feet hang separately beneath the body."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the open white space below both feet makes the airborne phase and lack of support explicit."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front silhouette keeps the head, crossed arms, trunk, paired legs, and feet in one coherent vertical projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The takeoff path runs from both feet through both ankles, knees, hips, and upright trunk; both feet are visibly unsupported at the captured airborne phase."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both crossed forearms and hands, the two legs, the hip line, and both feet from the torso silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the airborne feet, crossed chest-level arms, upright body, and separate legs remain identifiable as a jump squat."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, equipment, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-crossed arms, vertical airborne phase, and absence of a target distinguish this from a frog hop, tuck jump, box jump, or ordinary squat."
+    }
+  }
+}

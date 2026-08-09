@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kipping muscle-up, specifically the ring kipping muscle-up at the top transition.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top transition with the chest above two rings, elbows behind the torso, and the legs trailing after the kip from a three-quarter front suspended view that shows two separate rings, both hands, the chest above the rings, bent elbows, and airborne legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the body is suspended with both feet clearly off the floor and the chest rising above the ring handles, both elbows bend behind the torso as the shoulders roll over the rings, and the hips and legs trail behind in the kip rather than forming a seated or standing base. Equipment geometry: exactly two gymnastic rings hang from separate short straps above the hands, each hand visibly grips one ring and both rings remain below the chest in the transition, and no pull-up bar, single ring, bench, or cable is present. Load and contact path: The overhead straps load two ring-hand contacts, which transfer force through the bent elbows and shoulders as the chest moves above the rings while the body remains airborne.
+
+Identity cues that must remain visible: two distinct rings with two hand contacts, the chest above the ring level in a transition toward support, and airborne legs trailing behind the torso. The icon must be recognizable as a kipping muscle-up within three seconds and must not be confused with a pull-up, a ring dip, and a bar muscle-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a pull-up with the chest below the rings or a straight ring dip, feet touching the floor, one ring, a fixed bar, or a seated support, and disconnected straps, merged rings, or a second athlete; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the ring transition unmistakable: two separate strap-to-ring-to-hand paths, chest above ring level, elbows behind the torso, and feet fully airborne.

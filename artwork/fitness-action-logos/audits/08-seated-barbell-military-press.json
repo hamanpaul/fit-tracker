@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-barbell-military-press.png",
+  "image_sha256": "200615215c58afa3f08044ef12c046d6c66508df15bb5f854a88dc83c08b4956",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "200615215c58afa3f08044ef12c046d6c66508df15bb5f854a88dc83c08b4956",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete presses one loaded barbell overhead with both hands, both plate stacks visible, a supported bench behind the torso, and both feet planted; the head is clearly below the bar with white space."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "91798fe6751838f877c221de6b23bbcc2579c728db9b75e5dd50449290e691b5",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: loaded bar with paired plates, straight overhead arms, back-supported seat, head gap, and grounded feet remain clear."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top lockout of a seated barbell military press with both arms straight overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head/torso has two arms and hands on the bar, two legs, and two planted feet with no duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Wrists, elbows, and shoulders stack under the bar, the back is supported, hips remain seated, and knees/ankles are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar spans both hands and terminates in two coherent plate stacks, while the back pad and seat connect to the bench frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bar, plates, seated athlete, bench, and planted feet share one centered three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load passes through both hand contacts and straight arms into the shoulders and braced torso, with the bench and feet stabilizing the base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar remains above and in front of the head with a clear gap, and no bar segment passes through the skull, neck, hands, or elbows."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, restrained white separators, simple plate geometry, plain square canvas, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded bar, two plate stacks, overhead arms, seat back, and head-to-bar gap remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, bent bar, malformed plates, extra limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated back-supported posture and single loaded bar distinguish this from a seated dumbbell press, behind-neck press, or incline bench press."
+    }
+  }
+}

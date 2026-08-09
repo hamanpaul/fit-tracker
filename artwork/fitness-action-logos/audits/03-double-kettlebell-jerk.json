@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-kettlebell-jerk.png",
+  "image_sha256": "5b224e92fc772b89fd01484484462be5df3c8b15aeb9a09fce91b74433c69d3c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure is captured at overhead lockout with two kettlebells and an unmistakable front-back split catch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two extended arms and hands, two legs with two feet, and no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended under separate bells, the trunk is upright, and the front and rear knees are softly flexed in a mechanically coherent split."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate kettlebell bodies and handles sit above the two hands; no connecting bar, missing bell, or floating handle is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead bells, arms, upright trunk, split legs, and floor line share one coherent three-quarter-front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly supports one overhead kettlebell while the forward and rear feet contact the floor to absorb and stabilize the catch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms from the torso, both handles from the hands, and both legs and shoes from the floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the rounded black pictogram treatment, featureless head, white separation, white background, centered square, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two overhead bells and straight arms remain distinct and the front-back split stance is still obvious."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The split catch separates this from a parallel-foot push press or strict press, while two separate bells distinguish it from a barbell jerk."
+    }
+  }
+}

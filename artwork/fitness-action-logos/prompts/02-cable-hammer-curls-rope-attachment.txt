@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable hammer curls with rope attachment, specifically the standing neutral-grip rope cable curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both rope ends raised toward the shoulders from a three-quarter front view that shows the standing athlete, low pulley, rope, and flexed elbows. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright facing the low pulley with both feet planted, both elbows stay pinned beside the torso, both forearms flex upward with the palms facing each other, and the torso remains still with a natural neutral back. Equipment geometry: a low pulley sits directly in front of the athlete, a rope attachment connects the pulley to both hands, the two rope ends separate toward the shoulders at the contraction, and the cable and rope remain taut and clear of the torso. Load and contact path: The low pulley loads the taut rope into both neutral-grip hands and flexed elbows, while the fixed upper arms transfer the curl force into the biceps and the planted feet support the body.
+
+Identity cues that must remain visible: both rope ends held with palms facing each other, both elbows fixed at the sides with forearms raised, and the connected low-pulley cable and upright stance. The icon must be recognizable as a cable hammer curls with rope attachment within three seconds and must not be confused with a dumbbell hammer curl, a rope triceps pushdown, and a straight-bar cable curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: elbows drifting forward or shoulders swinging, a pronated bar curl or a triceps rope pushdown, a disconnected rope or cable passing through the body, and a missing arm, rope end, or planted foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both rope ends separated near the shoulders with neutral palms and both elbows visibly pinned to the ribs; preserve the low-pulley connection and do not add a bar.

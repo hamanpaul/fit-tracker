@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-arnold-press.png",
+  "image_sha256": "48246607c5253e7bb7d5b66e0188c5e2515adcab6c6cf8bc58de9964a34b8216",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render clearly shows one standing athlete with one kettlebell locked overhead and the opposite arm relaxed; the single-arm overhead silhouette survives at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two complete arms, two legs, and two separate planted feet with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow and wrist form a straight overhead stack under the kettlebell, the free elbow is relaxed, and the hips, knees, and ankles form an upright standing base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a visible handle above its rounded bell body, and the working hand visibly occupies the handle opening; no second weight or cable appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body and single overhead kettlebell use one coherent three-quarter-front silhouette with no incompatible bar or machine geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hand is contiguous with the handle, the handle is centered over the extended working arm and shoulder, and both feet visibly anchor the vertical press."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the handle, hand, raised forearm, head, and relaxed arm distinct; the single overhead load remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the batch's bold smooth black pictogram treatment, round head, white separators, white background, and simplified equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px one overhead kettlebell, one relaxed arm, and the standing two-foot base remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show no text, color, gradient, shadow, extra weight, malformed equipment, or unrelated scene."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single overhead kettlebell plus relaxed opposite arm distinguish this from a bilateral dumbbell Arnold press, a side carry, and a waiter curl."
+    }
+  }
+}

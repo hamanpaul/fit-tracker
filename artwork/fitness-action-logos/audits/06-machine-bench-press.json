@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-machine-bench-press.png",
+  "image_sha256": "4bd6851435f7b59356ba12b409bcd0d6c31a355607ba4a86ccfc3ea2cc4003d9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸三秒內可辨識為坐姿機械胸推：背靠椅墊、雙手向前推兩個分離把手，非自由槓臥推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見頭、軀幹、左右兩臂各自連到一個把手、雙腿與雙腳；肢體沒有多出或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩與肘部沿胸高前推方向排列，雙肘近伸直、腕部落在各自把手，髖膝彎曲坐姿合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "原尺寸清楚連出座椅／靠背、左右獨立把手、兩支上方槓臂、滑輪與左側配重堆；沒有自由槓或斷裂纜線。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、座椅、把手、槓臂與配重堆共用三分之四正面透視，近遠把手大小與位置一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "兩手各握獨立把手，雙把手向前連到槓臂／滑輪／配重堆；背部、臀部與雙腳提供穩定接觸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條前伸手臂由白色間隙分隔，兩個把手與兩個握持點不被軀幹吞沒，雙腳也分離可讀。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑白粗線、圓角機械輪廓、白色分隔線與無場景留白符合 batch-06 既有 logo 語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留坐姿、前推雙把手、靠背與配重堆，機械胸推拓撲不消失。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸及 128px 均無文字、假字、彩色、漸層、陰影、破碎背景或游離把手。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "兩支機械槓臂、雙獨立把手、坐姿靠背與配重堆排除了槓鈴臥推、槓桿胸推及肩推的主要混淆。"
+    }
+  }
+}

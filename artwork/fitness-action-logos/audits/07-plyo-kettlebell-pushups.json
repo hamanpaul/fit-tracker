@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plyo-kettlebell-pushups.png",
+  "image_sha256": "976f947b1ccf1ffb2c7eef8071b9437d5c03ebd86a77f919a52a56b687d2aeef",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rigid prone push-up body on both toes with both hands simultaneously airborne over one centered kettlebell."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, both legs, staggered toes, and lifted knees are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows are extended after the explosive push, hips stay level, knees remain off the floor, and both ankles point to the toe supports."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell stands independently on the floor beneath the chest with a continuous bell-and-handle shape and no hand contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, airborne hands, kettlebell, toe contacts, and floor share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The explosive push path runs through both hands immediately before release, the rigid torso, and both toes while the kettlebell remains a separate floor load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Clear white gaps under both hands and around the kettlebell separate the airborne limbs, body, and equipment."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the black rounded series silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the kettlebell, two airborne hands, rigid toe-supported body, and lifted knees remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, second kettlebell, or malformed hand artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single kettlebell centered under the chest and both hands airborne distinguish this from a standard push-up, renegade row, burpee, and mountain climber."
+    }
+  }
+}

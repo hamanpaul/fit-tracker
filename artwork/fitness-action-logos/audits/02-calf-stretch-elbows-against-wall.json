@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-stretch-elbows-against-wall.png",
+  "image_sha256": "25cf54d6a9aaa01d2f41756d95be5f0f62a7cb8861d7f6f137943ebba00cae22",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view silhouette shows a staggered calf stretch with the forearms and elbows braced into a vertical wall."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both feet form one continuous body with no missing major segment."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee is flexed, the rear leg is straight, and the rear heel stays grounded in a mechanically coherent stretch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single vertical wall is the only external element, with two separate rounded elbow or forearm contact shapes."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, wall, floor line, and two arm contacts share one coherent pictogram plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both elbows or forearms visibly press into the wall while the front foot and rear heel brace against the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arm paths and their distinct wall contacts readable at the shoulder and forearm."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the staggered legs, vertical wall, and two forward elbow contacts remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two elbow contacts rather than open palms distinguish this from the hands-against-wall calf stretch."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-vertical-swing.png",
+  "image_sha256": "02392e7bd9d0985d27e9a876ed583daac7f0d22c66396a94dcbd58505ec0e7bc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the figure shows a hip-hinged bottom-to-drive position with one dumbbell hanging between the legs in both hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, hinged torso, two arms and hands, one two-ended dumbbell, two legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge back, knees are softly bent, the back stays long, both arms hang straight, and both feet remain planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One central dumbbell handle connects both hands to two distinct end masses and has no cable, bench, or second weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, dumbbell between the thighs, both legs, and ground contacts use one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet anchor the hinge while hip and knee extension reverses the dumbbell arc through both hands and straight arms."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both forearms, hands, dumbbell handle, two end masses, thighs, and feet legible in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the canonical rounded black silhouette, sparse white separation lines, featureless head, and white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view retains the hinged torso, single dumbbell between the legs, straight arms, and planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, extra weight, malformed glyph, disconnected hand, or extra limb appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hip hinge and one two-hand dumbbell between the thighs distinguish this from overhead press, kettlebell swing, and front raise."
+    }
+  }
+}

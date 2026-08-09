@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bench-jump",
+  "source_exercise_id": "Bench_Jump",
+  "slug": "bench-jump",
+  "display_name_zh": "徒手-凳跳",
+  "exercise_en": "bench jump",
+  "variant_en": "two-foot jump over a flat bench with both feet clearing the bench",
+  "phase_en": "mid-flight above the bench with both knees flexed and both arms swinging forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a low flat bench directly beneath the airborne athlete and both feet clearly clearing its top",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete leaves the floor from a two-foot takeoff with the torso leaning slightly forward",
+    "both knees flex in flight and both feet stay visibly above the bench seat",
+    "both arms swing forward and upward to balance the jump over the obstacle"
+  ],
+  "equipment_cues_en": [
+    "one low flat bench forms a clear obstacle beneath the flight path",
+    "the bench remains on the floor with its legs and top surface in one perspective",
+    "no hand or foot rests on the bench during the airborne phase"
+  ],
+  "load_path_en": "Both legs generate the jump from the floor and both feet clear the bench before landing on the opposite side while the arms counterbalance the flight.",
+  "must_show_en": [
+    "both feet airborne above and beyond the flat bench obstacle",
+    "both knees flexed in a compact two-foot jump posture",
+    "both arms swinging forward with no contact on the bench"
+  ],
+  "must_not_show_en": [
+    "a one-foot step-up, one foot planted on the bench, or a seated bench pose",
+    "a jump onto a tall box, a squat jump without an obstacle, or hands touching the bench",
+    "one missing foot, a bench passing through the body, or a frozen standing stance"
+  ],
+  "confusion_set_en": [
+    "a bench step-up",
+    "a box jump onto a platform",
+    "a bodyweight squat jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the bench as an obstacle under the airborne body: both feet and both knees must clear the bench, with no foot planted on top; do not turn this into a step-up or box jump."
+}

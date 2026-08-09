@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upper-back-leg-grab.png",
+  "image_sha256": "f08a931b261bfea6b627c7c9307ba4822b46674105dafde4a1497a1854afeb6a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the seated figure folds the chest toward two extended close legs while both arms wrap beneath the thighs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pixels show one head, folded torso, two shoulder-to-arm paths, two extended legs, and two feet without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips flex deeply, both knees stay extended, the spine folds over the thighs, and both arms bend underneath the legs in a plausible grab."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support is present; the only contacts are the seated base, both feet, and the hands wrapping the thighs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered side-oriented body, close extended legs, feet, and arm wrap share one consistent projection at original and thumbnail sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The seated base stabilizes the stretch while the arms contact beneath both thighs and the extended feet remain unsupported beyond the hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the two legs, both arm wraps, chest-to-thigh fold, and separate feet in both actual-pixel views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset follows the canonical rounded black silhouette, restrained white anatomy cuts, featureless head, and clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the seated fold, two straight legs, two feet, and arms visibly wrapping under the thighs."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, equipment artifact, malformed glyph, or extra limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated close-leg fold and under-thigh arm wrap distinguish this from a standing toe touch, tuck, and bent-knee seated stretch."
+    }
+  }
+}

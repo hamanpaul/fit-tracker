@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-step-up-with-knee-raise",
+  "source_exercise_id": "Step-up_with_Knee_Raise",
+  "slug": "step-up-with-knee-raise",
+  "display_name_zh": "徒手-登階抬膝",
+  "exercise_en": "step-up with knee raise",
+  "variant_en": "top step-up balance with opposite knee lifted",
+  "phase_en": "top balance with one support foot on a box and the opposite knee raised high",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one foot planted on a box, the opposite knee lifted in front, the upright torso, and the box top and base",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the support hip and knee extend as one foot stands firmly on the box",
+    "the opposite hip and knee flex so the free knee lifts toward the chest",
+    "the torso stays upright with both arms balanced and the free foot off the floor",
+    "the box remains below the support foot with the body centered over it"
+  ],
+  "equipment_cues_en": [
+    "one stable box or bench has a clear top surface and floor base",
+    "the support foot contacts the box top while the raised foot has no ground contact",
+    "no barbell, dumbbell, cable, or second platform is present"
+  ],
+  "load_path_en": "Body weight travels from the upright trunk through the support leg and foot into the box and floor while the opposite knee lifts freely.",
+  "must_show_en": [
+    "one support foot visibly planted on the box",
+    "the opposite knee raised high with the free foot off the floor",
+    "the upright torso and both leg chains",
+    "one clear box top and stable base"
+  ],
+  "must_not_show_en": [
+    "a squat, lunge, or box jump with both feet airborne",
+    "both feet on the floor or both feet on the box",
+    "a barbell, dumbbells, cable, or a second box",
+    "a rear-leg kickback or an unsupported floating box"
+  ],
+  "confusion_set_en": [
+    "a box jump",
+    "a standing high-knee balance",
+    "a forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the top step-up endpoint, not a jump: one foot bears the body on the box while the opposite knee is lifted high and its foot is off the floor. Keep the box geometry connected and stable."
+}

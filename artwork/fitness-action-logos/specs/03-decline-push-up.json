@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-push-up",
+  "source_exercise_id": "Decline_Push-Up",
+  "slug": "decline-push-up",
+  "display_name_zh": "伏地挺身(下斜)",
+  "exercise_en": "decline push-up",
+  "variant_en": "a feet-elevated push-up with the hands on the floor and the body held in a rigid diagonal plank",
+  "phase_en": "the bottom position with the chest close to the floor, both elbows flexed, and both feet supported on a raised box",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view showing both hands on the floor, the straight diagonal body line, and both feet on the raised box behind the hips",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, hips, and heels form one rigid diagonal plank with the feet higher than the hands",
+    "both palms contact the floor below the shoulders while both elbows bend back from the lowered chest",
+    "both legs remain extended with the toes clearly resting on the raised box"
+  ],
+  "equipment_cues_en": [
+    "one simple box or flat bench elevates both feet while the hands contact the floor in front of it",
+    "the support box is separate from the torso and does not carry the chest",
+    "no parallel bars, handles, or other equipment are present"
+  ],
+  "load_path_en": "The hands and elevated toes are the only support contacts; the arms lower and press the rigid body while the box supplies the feet-elevated decline angle.",
+  "must_show_en": [
+    "both hands planted on the floor with elbows flexed",
+    "both feet visibly elevated on one box or bench",
+    "a straight body line from head through hips to the elevated toes"
+  ],
+  "must_not_show_en": [
+    "feet on the floor as in a standard push-up",
+    "a pike or downward-dog position with hips high",
+    "knees on the ground, a chest-supported bench, or hands on handles"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "an incline push-up",
+    "a pike push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the feet-elevated box and the rigid diagonal plank more prominent than the floor, with both hands visibly planted and the chest near the ground."
+}

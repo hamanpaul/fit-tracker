@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-decline-press",
+  "slug": "smith-machine-decline-press",
+  "source_exercise_id": "Smith_Machine_Decline_Press",
+  "source_index": 66,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機推舉(下斜)",
+  "exercise_en": "smith machine decline press",
+  "variant_en": "decline-bench Smith-machine barbell press",
+  "phase_en": "bottom press position with the guided bar lowered to the lower chest on a decline bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a decline bench with the head lower than the feet, the supported torso, both feet braced toward the higher end, both hands on one bar at the lower chest with elbows flexed, and two vertical Smith rails",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso lies on a visibly downward-sloping decline bench with the head lower than the feet",
+    "both hands grip one bar while both elbows flex toward the floor at the lower-chest bottom phase",
+    "both feet brace at the higher end of the bench to keep the body from sliding",
+    "the back remains supported with a modest natural arch and no shoulder-standing posture"
+  ],
+  "equipment_cues_en": [
+    "one decline bench visibly slopes downward toward the head inside a Smith machine",
+    "one transverse bar with both ends and plates travels vertically between two Smith rails",
+    "the bar is aligned above the lower chest and both hands visibly contact it"
+  ],
+  "load_path_en": "The Smith-guided bar loads both hands and flexed elbows over the lower chest while the back contacts the decline pad and both feet brace the raised end of the bench.",
+  "must_show_en": [
+    "the head-lower-than-feet decline bench angle",
+    "one guided bar with both ends lowered to the lower chest",
+    "both hands and both flexed elbows visible",
+    "both feet braced at the higher end of the decline bench"
+  ],
+  "must_not_show_en": [
+    "a flat or incline bench, bar at the upper chest, or feet floating",
+    "a standing overhead press, dumbbell press, or free bar with no Smith rails",
+    "the bar over the throat or abdomen outside the lower-chest path",
+    "one missing arm, a bar through the neck, or an unsupported torso"
+  ],
+  "confusion_set_en": [
+    "a Smith flat bench press",
+    "a Smith incline bench press",
+    "a decline dumbbell press",
+    "a Smith shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the decline geometry unmistakable: the head must be lower than the feet on a sloped bench, both feet brace the high end, and the Smith-guided bar lowers to the lower chest with both elbows flexed. Do not flatten or incline the bench and do not move the bar to the throat or upper chest."
+}

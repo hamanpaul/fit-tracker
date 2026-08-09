@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Butt_Lift_Bridge",
+  "id": "02-butt-lift-bridge",
+  "slug": "butt-lift-bridge",
+  "display_name_zh": "徒手-臀橋",
+  "exercise_en": "butt lift bridge",
+  "variant_en": "supine bodyweight glute bridge",
+  "phase_en": "top contraction with the hips lifted from the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a supine body with bent knees, planted heels, and raised hips",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person lies on the back with both knees bent",
+    "both heels are planted at about shoulder width",
+    "the hips lift until the shoulders, hips, and knees form a controlled line",
+    "both hands rest beside the torso on the floor"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the upper back, shoulders, hands, and both heels",
+    "no bench, bar, or external equipment is present"
+  ],
+  "load_path_en": "The heels press into the floor to extend both hips, while the upper back and shoulders remain supported and the raised pelvis forms the bridge.",
+  "must_show_en": [
+    "both bent knees and both planted heels",
+    "the pelvis visibly lifted in a bridge line",
+    "the supine upper-back and hand contacts with no external load"
+  ],
+  "must_not_show_en": [
+    "a flat pelvis resting on the floor",
+    "a bench-supported hip thrust or a barbell across the hips",
+    "straight legs or a reverse-crunch leg lift",
+    "a forearm plank or a missing foot"
+  ],
+  "confusion_set_en": [
+    "a barbell hip thrust",
+    "a reverse crunch",
+    "a butt-up forearm pike"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the classic top glute-bridge line from both planted heels through the raised hips to the shoulders; keep the hands on the floor and omit a bench or barbell."
+}

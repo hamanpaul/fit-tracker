@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-palms-down-dumbbell-wrist-curl-over-a-bench.png",
+  "image_sha256": "69f9c339b2590e269f0ebc9b1b98f0554b1a9b37b056effca8af3b6bd4a4908b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling wrist-curl setup with both forearms supported on a flat bench, both wrists beyond the edge, and two dumbbells."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, both kneeling legs, and feet are readable with no fused or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms stay supported and stationary on the bench while the hands and wrists form the small curl beyond its edge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate conventional dumbbells remain continuous through their handles and both hands; the bench supports both forearms without intersecting the weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The kneeling body, flat bench, two dumbbells, supported forearms, and floor contacts share one coherent three-quarter-front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell contacts a hand and moving wrist, while each forearm contacts the bench and both knees contact the floor for stability."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both forearms, wrists, two dumbbells, bench edge, knees, and feet at the hand-over-edge area."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series rounded black silhouette, simplified bench and weights, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the kneeling body, bench, two dumbbells, supported forearms, and over-edge wrist position remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, floating dumbbell, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two dumbbells, both forearms on the flat bench, and the palms-down wrist profile distinguish this from barbell, palms-up, and standing curls."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-crunches.png",
+  "image_sha256": "5e06dd20a7881fcb212437b3df7bd9fc2362db96d8c7f7b86f7d8e06c138b668",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the supine figure curls the shoulders a short distance from the mat while holding one round medicine ball at the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, curled torso, two folded arms and hands, two bent legs, and two feet are visible with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lower back stays grounded, shoulders flex upward, knees remain bent, and both feet form stable floor contacts beyond the hips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One plain mat supports the lower back and pelvis, and one medicine ball is centered between both hands at the chest."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, mat, bent knees, feet, hands, and chest-held ball share one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The mat and planted feet stabilize the base while abdominal flexion lifts the shoulders and both hands carry the chest-held ball."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the folded arms, ball, head, grounded torso, bent knees, and feet in original and thumbnail views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset follows the canonical rounded black pictogram, restrained white anatomy lines, featureless head, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the mat, short shoulder curl, two bent knees, planted feet, and chest-held ball remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size contains text, watermark, color, gradient, shadow, malformed glyph, detached ball, or extra limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded lower back and short shoulder curl with a chest-held ball distinguish this from full sit-up, leg raise, and Russian twist."
+    }
+  }
+}

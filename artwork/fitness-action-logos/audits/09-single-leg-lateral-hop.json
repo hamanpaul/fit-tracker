@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-lateral-hop.png",
+  "image_sha256": "a7791d34896828ee67dbdce2868a1de7a45952581aead65df395c295203fe455",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an airborne lateral single-leg hop over one cone, with one leg extended through the sideward flight, the opposite knee flexed, and both feet off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two balancing arms, two legs, and both feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The extended driving leg and flexed clearing knee form plausible hop geometry, while the shoulders and elbows counterbalance the lateral body line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One cone has a connected base and tapered body directly below the flight path and remains separate from both airborne feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, cone, and floor use one consistent lateral projection with no extra obstacle or mismatched view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The extended leg shows the takeoff direction, both feet are visibly airborne over the cone, and no external load or floor contact is present during flight."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arms, extended leg, flexed knee, cone, and two airborne feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series bold rounded silhouette, featureless head, white background, and restrained separation geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the single cone, lateral body flight, one extended leg, one flexed knee, and airborne feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white anatomy and cone geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sideward flight over one cone distinguishes this from a forward cone-hop progression, side hop-sprint, or skater jump."
+    }
+  }
+}

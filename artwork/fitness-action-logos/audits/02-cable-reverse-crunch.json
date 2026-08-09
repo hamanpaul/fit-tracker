@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-reverse-crunch.png",
+  "image_sha256": "ecaebc69a6d8ac35e14b9b09524799dd9b131377094695af68a974da9dc2cc2f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supine body on a mat with knees curled toward the torso, hips lifted, hands behind the head, and one low-pulley ankle cable; the 128px view preserves the reverse-crunch identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands behind the head, both bent legs and ankles, mat, and pulley are visible without duplicated or missing major body parts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain bent near ninety degrees, the pelvis curls upward, the shoulders stay supported on the mat, and the ankle strap aligns with the leg axis."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one taut cable to one ankle strap spanning both ankles; the cable remains outside the body and the strap is visibly continuous."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, mat, ankle strap, cable, and low pulley share one coherent three-quarter-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both ankles contact the same strap, the cable connects continuously to the pulley, the upper back contacts the mat, and the hands stay behind the head."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The raised hips, bent knees, ankle strap, cable, mat, and hands remain readable at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved rounded black pictogram, restrained white separation, white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the mat, supine curl, raised knees, ankle strap, and low pulley remain legible as a cable reverse crunch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, watermark, malformed strap, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low-pulley ankle strap and lifted hips with hands behind the head distinguish this from a hanging knee raise, kneeling cable crunch, and unweighted reverse crunch."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Seated_Lateral_Raise",
+  "id": "02-cable-seated-lateral-raise",
+  "slug": "cable-seated-lateral-raise",
+  "display_name_zh": "纜繩-側平舉(坐姿)",
+  "exercise_en": "cable seated lateral raise",
+  "variant_en": "seated bent-forward crossed low-pulley lateral raise",
+  "phase_en": "top contraction with both upper arms horizontal at shoulder height and elbows slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the bent-forward seated bench body, crossed low cables, and raised arms",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits at the edge of a flat bench and bends forward with a flat back",
+    "both feet extend in front of the knees while the torso rests over the thighs",
+    "both upper arms raise out to the sides until parallel with the floor",
+    "both elbows stay slightly bent and fixed while the shoulders move the arms"
+  ],
+  "equipment_cues_en": [
+    "two low pulleys sit opposite each other outside the bench",
+    "the left pulley cable runs under the knees to the right hand and the right pulley cable runs under the knees to the left hand",
+    "both taut cables cross beneath the knees before reaching the opposite hands",
+    "both single handles remain continuously connected while the bench supports the seated body"
+  ],
+  "load_path_en": "The two low pulleys load crossed taut cables through opposite-side hands and slightly bent elbows into both shoulders, while the bench, thighs, and feet support the forward-folded body.",
+  "must_show_en": [
+    "a flat bench with the seated torso bent forward over the thighs",
+    "both arms raised sideways to shoulder height with slight elbow bend",
+    "two low-pulley cables crossing under the knees to opposite hands",
+    "both feet forward and the bench contact"
+  ],
+  "must_not_show_en": [
+    "a standing lateral raise or a rear-delt row",
+    "same-side cable routing, cables through the thighs or torso, or one missing handle",
+    "fully straight locked elbows, a barbell, or floating bench and feet"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a cable rear-delt fly",
+    "a cable crossover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the bent-forward seated bench posture and the crossed routing under the knees: left low pulley to right hand and right low pulley to left hand, with both upper arms horizontal."
+}

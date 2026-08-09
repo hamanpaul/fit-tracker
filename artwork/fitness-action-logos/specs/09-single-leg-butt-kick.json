@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-butt-kick",
+  "slug": "single-leg-butt-kick",
+  "source_exercise_id": "Single_Leg_Butt_Kick",
+  "source_index": 47,
+  "batch": 9,
+  "display_name_zh": "徒手-臀踢(單腿)",
+  "exercise_en": "single-leg butt kick",
+  "variant_en": "airborne right-heel single-leg butt kick",
+  "phase_en": "top of the single-leg hop with the right heel drawn toward the right glute while the left leg stays extended below the pelvis",
+  "view_family": "side",
+  "view_description_en": "a pure side view showing the right heel close to the buttock, the left leg extended down as the landing leg, the arms counterbalancing, and the body briefly airborne",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the right knee flexes sharply so the right heel approaches the right glute",
+    "the left leg extends down beneath the pelvis and remains the single support or landing line",
+    "the arms counterbalance the hop without holding equipment",
+    "the torso stays upright and the head remains aligned over the hip"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor lies below the airborne landing leg"
+  ],
+  "load_path_en": "The left leg drives and prepares the landing while the right knee flexes the heel toward the glute; bodyweight remains the only load through the hopping leg and floor.",
+  "must_show_en": [
+    "one heel visibly close to the same-side buttock",
+    "the opposite leg extended below the pelvis as the landing line",
+    "a single-leg hop posture with arms counterbalancing",
+    "a clear side view of the heel-to-glute relationship"
+  ],
+  "must_not_show_en": [
+    "both heels kicking the buttocks together",
+    "a seated or machine hamstring curl with a pad",
+    "a standing leg curl with the kicking foot planted",
+    "a high-knee pose with the heel in front of the body"
+  ],
+  "confusion_set_en": [
+    "a two-leg butt-kick drill",
+    "a machine leg curl",
+    "a single-leg high-knee hop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the identity mechanical at a glance: the right heel must be tucked close to the right glute while the left leg extends below the pelvis as the single landing line. Keep the side view and arms balanced; do not show two heels, a machine, or a front high-knee pose."
+}

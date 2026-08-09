@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chair_Lower_Back_Stretch",
+  "id": "02-chair-lower-back-stretch",
+  "slug": "chair-lower-back-stretch",
+  "display_name_zh": "椅子下背伸展",
+  "exercise_en": "chair lower back stretch",
+  "variant_en": "seated unilateral chair side-bend stretch",
+  "phase_en": "held end-range side bend with one arm overhead and the opposite hand braced on the chair",
+  "view_family": "front",
+  "view_description_en": "a clear front view of the seated chair, both feet, lateral torso bend, overhead arm, and lower hand support",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright on a chair with both feet planted beneath the knees",
+    "the torso bends laterally to one side without folding forward or rotating",
+    "the arm on the bend side reaches overhead in one continuous line",
+    "the opposite hand holds the chair seat or side for balance"
+  ],
+  "equipment_cues_en": [
+    "one stable chair has a visible seat, back, and legs",
+    "the lower hand visibly contacts the chair while the seated pelvis stays supported",
+    "the chair remains upright and separate from the bent torso",
+    "no cable, bar, pad, or second support is present"
+  ],
+  "load_path_en": "The chair and lower hand stabilize the pelvis while both feet brace the floor and the overhead arm lengthens the lateral trunk into the lower-back stretch.",
+  "must_show_en": [
+    "a seated body with both feet planted on the floor",
+    "a clear one-sided lateral torso curve",
+    "one arm reaching overhead and the opposite hand contacting the chair",
+    "one coherent chair supporting the pelvis"
+  ],
+  "must_not_show_en": [
+    "a forward crunch, seated twist, or standing side bend",
+    "both arms overhead with no chair contact or a floating lower hand",
+    "a chair passing through the torso or a reclining seat",
+    "a cable, dumbbell, barbell, or resistance band"
+  ],
+  "confusion_set_en": [
+    "a standing side bend",
+    "a seated spinal twist",
+    "a seated overhead reach"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the lateral bend unmistakable in the front view: keep the pelvis seated and both feet planted, extend one arm overhead along the bent side, and show the opposite hand bracing the chair."
+}

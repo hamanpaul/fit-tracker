@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-one-arm-dumbbell-triceps-extension.png",
+  "image_sha256": "64341cd376dfc998fb4f91e8535493d4db7e99c9504a5b901bb0c42850908091",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one dumbbell at a single overhead lockout with the free arm empty at the side; the 128px view retains the unilateral identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, both arms, both legs, both feet, and the overhead hand contact are visible in the original and compact image."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working arm is vertical beside the head with an extended elbow, while the free arm hangs empty and hips, knees, and ankles stay planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell is visible above the working hand and no second weight, barbell, bench, or cable appears in either resolution."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body and overhead dumbbell maintain one coherent axis and spacing in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The single dumbbell contacts one hand above the straight arm, and both feet visibly contact the floor in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the dumbbell, hand, overhead arm, head, free arm, and legs; the critical single-arm cue survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes use the approved bold black silhouette, white background, rounded head, and minimal white separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px one overhead dumbbell and one empty hanging arm remain distinct and immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, scenery, malformed glyphs, or stray second implements appear in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single overhead dumbbell and empty free arm distinguish this from bilateral dumbbell extension, cable extension, and one-arm shoulder press."
+    }
+  }
+}

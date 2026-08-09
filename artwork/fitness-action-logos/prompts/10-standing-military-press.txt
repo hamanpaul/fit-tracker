@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing military press, specifically the strict barbell overhead press from the collarbone.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top strict lockout with the bar slightly in front of the head from three-quarter front view showing the loaded barbell above and slightly in front of the head, both straight arms, the upright torso, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains vertical with the feet shoulder-width apart, both arms press the bar straight overhead with the elbows locked, the bar finishes slightly in front of the head with the neck clear behind it, and the hips, knees, and ankles remain extended without a push-press dip. Equipment geometry: one loaded barbell is held by both hands in a wider-than-shoulder pronated grip, both end sleeves and symmetric plate stacks remain on the same transverse shaft, and the bar path rises from the collarbone/front-rack line to above the head. Load and contact path: The barbell load travels from both plates through the shaft and hand contacts into the straight arms and shoulders, through the stacked trunk and both grounded feet.
+
+Identity cues that must remain visible: one barbell with both plate stacks visible, both hands and both straight overhead arms, the bar slightly in front of the head with neck clearance, and a strict upright stance with no leg drive. The icon must be recognizable as a standing military press within three seconds and must not be confused with a standing barbell press behind the neck, a standing Bradford press, and a standing push press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a behind-neck press or Bradford transition, a push press, squat, jerk, split, or knee dip, dumbbells, a cable, or a missing plate stack, and the bar touching or passing through the head or neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the military press front path unmistakable: one loaded barbell rises from the collarbone to a strict lockout slightly in front of the head, with both elbows straight and no leg drive. Keep the neck clear; do not move behind the head.

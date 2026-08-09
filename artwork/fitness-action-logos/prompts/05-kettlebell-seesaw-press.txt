@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell seesaw press, specifically the alternating standing double-kettlebell press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one kettlebell at overhead lockout while the other remains racked at the opposite shoulder during the alternating transition from a three-quarter front standing view that clearly separates the two kettlebells, one overhead and one at the opposite shoulder, with both feet planted. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet planted in a stable shoulder-width stance, one working arm reaches to a straight overhead lockout while the other elbow stays bent under the racked bell, and the two shoulders alternate height without leaning or twisting the trunk. Equipment geometry: exactly two kettlebells are present, with one clearly overhead and one clearly racked at the opposite shoulder, each bell has its own visible handle and rounded body with a continuous hand contact, and no dumbbell, barbell, cable, or third weight is present. Load and contact path: Each kettlebell loads its own hand, wrist, elbow, and shoulder while the planted feet stabilize the alternating vertical press through the trunk.
+
+Identity cues that must remain visible: two distinct kettlebells in opposing positions, one locked overhead arm and one opposite-side shoulder rack, and an upright standing base with both feet grounded. The icon must be recognizable as a kettlebell seesaw press within three seconds and must not be confused with a bilateral double-kettlebell strict press, a single-arm kettlebell press, and an alternating dumbbell press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both kettlebells overhead or both bells hanging at the sides, a single kettlebell, dumbbells, a barbell, or a seated press, and leaning, swinging, or disconnected hands and bells; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the seesaw arrangement explicit: exactly two kettlebells, one overhead and the other visibly racked at the opposite shoulder; keep both feet planted and do not merge the bells.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-plate-raise.png",
+  "image_sha256": "318d9aaa4b815b11bc7c0545d1c085e33fe72e554bebdf11884f527ec9add909",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one circular plate held in front of the upper chest by both hands with both arms raised together."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms, two hands at the plate edges, two legs, and two planted feet are complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders flex forward symmetrically, both elbows remain nearly straight, and the hips, knees, and ankles support a stable upright stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single large circular plate has a visible center hole and continuous side-edge contact at the three-and-nine-o'clock positions; no bar or second load is attached."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body and vertical plate share a consistent view, with the plate edges and hands aligned in one depth plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The plate load visibly travels through both side grips, wrists, nearly straight elbows, and shoulders while both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White hand and forearm separations preserve both grips and the plate outline without the plate crossing the head, neck, or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the owner-reference black rounded silhouette, featureless head, clean white separation, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single round plate, center hole, two grips, upright torso, and planted feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show only clean black and white geometry with no lettering, watermark, color, gradient, shadow, malformed glyph, or scene clutter."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-hole circular plate held at opposite side edges distinguishes this from two-dumbbell raise, barbell press, lateral raise, or one-hand plate hold."
+    }
+  }
+}

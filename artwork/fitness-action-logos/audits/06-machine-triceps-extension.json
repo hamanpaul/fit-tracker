@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-machine-triceps-extension.png",
+  "image_sha256": "51b8e26cd31c45a15cb57685875cf408ce4a0e14ee48e267283b29fe9a0e1eef",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸可辨識坐姿機械三頭伸展：雙上臂壓在墊上固定，雙肘伸展把把手向前帶出。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見頭、軀幹、左右上臂與前臂、雙手、雙腿與雙腳；無額外人物或融合肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂穩定落在墊上，肘部由屈曲向前伸展，腕部各自落在垂直把手，髖膝坐姿合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "靠背座椅、兩個上臂墊、雙獨立垂直把手、前方連桿與樞軸機架均連續可見。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、座椅、墊、把手、連桿及前方樞軸共用三分之四正面透視，設備沒有穿過軀幹。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "兩手各握垂直把手，負重沿兩側把手進入前方連桿／樞軸；上臂墊、座椅與雙腳構成接觸支撐。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "左右前臂、雙握把與兩個墊由白色分隔線保留，中央連桿位於手下方且未遮蔽肘部。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑白圓角機械線條、白色留白分隔與無裝飾背景符合 batch-06 器械圖示系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留坐姿、雙上臂墊、雙前伸把手與前方樞軸，三頭伸展方向可讀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層、陰影、斷裂連桿或漂浮握把。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙上臂固定墊與向前伸展的肘路徑區隔機械二頭彎舉、牧師椅彎舉及纜繩下壓。"
+    }
+  }
+}

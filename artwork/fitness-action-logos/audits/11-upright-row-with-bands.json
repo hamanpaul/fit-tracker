@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upright-row-with-bands.png",
+  "image_sha256": "0dc4957f8b272d58fe1217442b19397bd983e996f4781aeca38c6681f5857fd1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the standing figure pulls two band handles toward the chin with both elbows visibly higher than the forearms."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pixels show one head, torso, two shoulders and arms, two hands on separate handles, two legs, and two feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows lead upward and outward, wrists remain below the elbows, the torso stays upright, and both feet are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct handles connect to two continuous band strands that descend to one under-foot band path beneath both feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, paired handles, vertical band strands, under-foot contact, and planted stance share one front three-quarter projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The feet anchor the band, tension travels through both strands and handles into the wrists and high elbows, and no band floats."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, handles, band strands, hands, legs, and the under-foot band in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the canonical rounded black silhouette, restrained white separation, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains two handles, high elbows, two long band strands, the feet, and the upright pull."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected band, malformed glyph, or duplicate limb appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two under-foot band paths and paired handles distinguish this from a barbell upright row, lateral raise, and front raise."
+    }
+  }
+}

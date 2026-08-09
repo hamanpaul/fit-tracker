@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-one-arm-upright-row",
+  "source_exercise_id": "Dumbbell_One-Arm_Upright_Row",
+  "slug": "dumbbell-one-arm-upright-row",
+  "display_name_zh": "啞鈴-直立划船(單手)",
+  "exercise_en": "dumbbell one-arm upright row",
+  "variant_en": "a standing single-arm upright row with one dumbbell close to the body and the elbow above the wrist",
+  "phase_en": "the top pull with one dumbbell near chin height, the loaded elbow high and wide, and the opposite hand empty at the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing one dumbbell close to the torso below the chin, one elbow higher than the forearm, and the free hand at the waist",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and stationary while the loaded shoulder elevates the arm close to the body",
+    "the loaded elbow drives upward and remains higher than the wrist and dumbbell",
+    "the opposite arm is relaxed and empty at the side while both feet stay planted"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell follows a close vertical path from the thigh toward the chin",
+    "the loaded hand visibly grips the handle and the free hand holds no weight",
+    "the dumbbell remains in front of the torso without a bar, cable, or bench"
+  ],
+  "load_path_en": "Both feet stabilize the body while the loaded shoulder and high elbow pull one dumbbell close along the torso; the opposite hand provides no load.",
+  "must_show_en": [
+    "one dumbbell close to the torso near chin height",
+    "the loaded elbow clearly higher than the wrist and weight",
+    "an empty opposite hand and an upright planted stance"
+  ],
+  "must_not_show_en": [
+    "the dumbbell held overhead like a shoulder press",
+    "two dumbbells, a barbell, or a bent-over row",
+    "the elbow below the wrist or a swinging torso"
+  ],
+  "confusion_set_en": [
+    "a one-arm dumbbell shoulder press",
+    "a dumbbell bicep curl",
+    "a two-arm dumbbell upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the high-elbow, low-wrist geometry and close-to-body dumbbell path unmistakable; keep exactly one weight and the opposite hand empty."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-rear-delt-fly.png",
+  "image_sha256": "369c41ad73d0082b6999920db3e37fb2675db823541fa59456e13ddab342a06d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an upright athlete with both straight arms pulled back and outward, two high pulleys, and crossed cables; the 128px view preserves the crossed cable rear-delt fly."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two straight arms and hands, two legs, and both feet are complete without extra or missing major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay extended, shoulders are level, the torso is stable, and both knees and ankles support the standing stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two high pulleys feed two taut cables that cross in front of the torso and reach the opposite-side hand handles; both connections remain visible around the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, two pulleys, crossed cable paths, handles, and floor share one three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact separate handles, both cable paths connect to their high pulleys, and both feet transfer support to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The crossing lines, both handles, straight arms, torso, and legs remain legible in original pixels and at 128px without merged hands."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved black rounded silhouette, restrained white separation, plain white background, square crop, and series-consistent margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two high pulleys, crossed cables, straight arms, and standing body remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradients, shadows, watermark, malformed cable, or stray handle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The opposite-side crossed pulley connections and straight arms distinguish this from a dumbbell reverse fly, cable crossover, and face pull."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a isometric side neck exercise, specifically the left-side manual isometric neck press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held unilateral side-resistance phase with the head neutral and resisting the palm without visible head movement from a three-quarter front standing view that clearly shows the left palm at the side of the head and the neutral neck line. The body must be anatomically coherent and mechanically believable. Body mechanics: the upright head faces forward and stays level over a relaxed neck, the left elbow bends outward while the left palm presses the left temple and side of the head, and the right arm hangs relaxed and both feet remain planted in a stable stance. Equipment geometry: no external equipment is present, the left hand is the only resistance contact at the side of the head, and the palm and head touch directly without a strap, pad, or machine. Load and contact path: The left palm applies lateral pressure to the stationary head while the neck resists without tilting, with the upright trunk supported by both planted feet.
+
+Identity cues that must remain visible: a neutral forward-facing head, one clear left palm-to-side-of-head contact with an outward elbow, and the relaxed opposite arm and both planted feet. The icon must be recognizable as a isometric side neck exercise within three seconds and must not be confused with a side neck stretch, a front or rear isometric neck press, and a one-arm shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: head tilt or visible side-bending, both hands on the head or a split left-and-right scene, and forehead, rear-head, shoulder, or external-equipment resistance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one left-side resistance phase only; make the palm contact at the side of the head and the unchanged neutral head position unmistakable.

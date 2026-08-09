@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-clean",
+  "source_exercise_id": "Dumbbell_Clean",
+  "slug": "dumbbell-clean",
+  "display_name_zh": "啞鈴-上膊",
+  "exercise_en": "dumbbell clean",
+  "variant_en": "a two-dumbbell clean received in a front-rack squat before standing",
+  "phase_en": "the receiving catch with both dumbbells at the shoulders, hips and knees flexed, and the feet planted after the pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing two separate dumbbells racked at the shoulders, a compact receiving squat, and both feet on the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees flex to receive the dumbbells while the torso stays tall rather than hinging into a curl",
+    "both elbows bend under the shoulders as the hands guide the two weights into a front-rack position",
+    "both feet remain planted at shoulder width and the knees track over the feet"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells travel from below the knees into two shoulder-rack positions",
+    "each dumbbell handle visibly connects to one hand and each weight rests beside one shoulder",
+    "the dumbbells have no bar connection and are not overhead"
+  ],
+  "load_path_en": "The floor drives both feet, hips, and knees through the pull; the hands receive the two dumbbells at the shoulders while the squat absorbs the catch.",
+  "must_show_en": [
+    "two dumbbells racked at the shoulders with both hand contacts",
+    "a compact receiving squat with flexed hips and knees",
+    "both feet planted under the body"
+  ],
+  "must_not_show_en": [
+    "a standing bicep curl, overhead snatch, or shoulder press",
+    "a single dumbbell or a connecting barbell",
+    "straight legs with both weights hanging at the thighs"
+  ],
+  "confusion_set_en": [
+    "a dumbbell snatch",
+    "a dumbbell bicep curl",
+    "a barbell clean"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two dumbbells visibly arrive at separate shoulder racks in a shallow squat; do not render a curl or overhead catch."
+}

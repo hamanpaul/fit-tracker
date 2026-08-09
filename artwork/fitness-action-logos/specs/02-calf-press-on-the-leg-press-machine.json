@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Press_On_The_Leg_Press_Machine",
+  "id": "02-calf-press-on-the-leg-press-machine",
+  "slug": "calf-press-on-the-leg-press-machine",
+  "display_name_zh": "機械-提踵(腿推機)",
+  "exercise_en": "calf press on the leg press machine",
+  "variant_en": "seated 45-degree leg-press machine calf press",
+  "phase_en": "top contraction with both heels raised on the lower edge of the leg-press platform and the knees fixed nearly straight",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the reclined leg-press seat, sled platform, extended legs, and heels raised beyond its lower edge",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits reclined with the torso and legs forming roughly a right angle",
+    "both legs stay nearly straight without locking the knees",
+    "the balls of both feet contact the lower portion of the sled platform",
+    "both heels rise and lower while the knees remain stationary"
+  ],
+  "equipment_cues_en": [
+    "a leg-press machine has a large sled platform directly in front of the feet",
+    "the back and hips contact the reclined seat and the platform remains on its rails",
+    "both forefeet share the lower platform edge while both heels extend beyond it",
+    "safety bars or machine rails are visible without obstructing the foot contacts"
+  ],
+  "load_path_en": "The leg-press sled resistance loads through the platform into both forefeet and extending ankles, while the reclined seat supports the torso and fixed knees transmit the force through the legs.",
+  "must_show_en": [
+    "the reclined leg-press seat and large sled platform",
+    "both balls of the feet on the lower platform edge with both heels raised beyond it",
+    "both nearly straight legs and stationary knees"
+  ],
+  "must_not_show_en": [
+    "a small seated calf-press machine",
+    "a full leg press with knees bending, feet flat, or heels hidden",
+    "a standing calf raise, floating body, or missing sled rails"
+  ],
+  "confusion_set_en": [
+    "a seated calf press machine",
+    "a leg press",
+    "a standing calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the leg-press sled and reclined seat unmistakable; place both forefeet on the platform's lower edge with both heels extending beyond and raised, while the knees stay fixed."
+}

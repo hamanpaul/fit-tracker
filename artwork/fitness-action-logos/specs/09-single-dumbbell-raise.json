@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-dumbbell-raise",
+  "slug": "single-dumbbell-raise",
+  "source_exercise_id": "Single_Dumbbell_Raise",
+  "source_index": 46,
+  "batch": 9,
+  "display_name_zh": "啞鈴-單邊上抬",
+  "exercise_en": "single dumbbell raise",
+  "variant_en": "two-hand raise of one dumbbell",
+  "phase_en": "top of the bilateral raise with both straight arms holding one dumbbell above shoulder level",
+  "view_family": "front",
+  "view_description_en": "a direct front view showing a wide stance, both straight arms lifted forward and slightly upward, and one vertical dumbbell held by both hands at its weighted head above the shoulders",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands wide with both feet planted and the hips and torso stationary",
+    "both elbows remain straight as the arms raise the single dumbbell forward and upward",
+    "both hands grasp the same dumbbell head rather than separate handles or weights",
+    "the head and chest stay centered with no lean or shoulder shrug"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held vertically by both hands around one weighted head, with no second dumbbell or bar"
+  ],
+  "load_path_en": "The single dumbbell load travels through both hand contacts into the straight arms and shoulders while the wide planted feet and stationary hips stabilize the torso.",
+  "must_show_en": [
+    "one dumbbell shared by both hands",
+    "both arms straight and lifted above shoulder level",
+    "a wide planted stance with stationary hips and torso",
+    "the hands visibly grasping the dumbbell head rather than a bar"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, or one free hand",
+    "bent elbows, an overhead press, or a torso lean",
+    "a dumbbell hanging at the waist or below shoulder height",
+    "a lateral raise with the arms spread directly sideways"
+  ],
+  "confusion_set_en": [
+    "a two-dumbbell front raise",
+    "a barbell front raise",
+    "an overhead shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly one vertical dumbbell held by both hands around its weighted head, with both elbows straight and the load above shoulder level in front of the body. Keep the wide stance and torso still; do not turn this into two dumbbells, a barbell, or a bent-elbow press."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-arnold-press",
+  "source_exercise_id": "Kettlebell_Arnold_Press",
+  "slug": "kettlebell-arnold-press",
+  "display_name_zh": "壺鈴-阿諾推舉",
+  "exercise_en": "kettlebell Arnold press",
+  "variant_en": "single-arm standing kettlebell Arnold press at the outward-rotated lockout",
+  "phase_en": "top lockout after pressing one kettlebell from the shoulder with the wrist rotated so the palm faces forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the single kettlebell overhead, the working palm forward, the free arm relaxed, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the head facing forward and both feet planted",
+    "one working arm reaches to a stable overhead lockout with the palm facing forward after rotation",
+    "the opposite arm hangs relaxed and the working shoulder remains stacked under the kettlebell"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held in the working hand above the shoulder line",
+    "the bell hangs below a visible handle with the handle aligned to the palm",
+    "no second kettlebell, dumbbell, barbell, or cable is present"
+  ],
+  "load_path_en": "The single kettlebell loads the rotated working palm, wrist, elbow, and shoulder in one vertical path while the trunk and both feet stabilize the press.",
+  "must_show_en": [
+    "one kettlebell locked overhead with a forward-facing working palm",
+    "a relaxed opposite arm to establish the single-arm variant",
+    "an upright standing base with both feet planted"
+  ],
+  "must_not_show_en": [
+    "two kettlebells or dumbbells",
+    "a kettlebell hanging at the side like a carry or swing",
+    "a bent overhead elbow, barbell press, or seated pose"
+  ],
+  "confusion_set_en": [
+    "a single-arm kettlebell strict press",
+    "a kettlebell waiter curl",
+    "a dumbbell Arnold press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one kettlebell only at overhead lockout with the palm turned forward; keep the free arm down so the rotational single-arm Arnold variant is not mistaken for a bilateral press."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-dumbbell-raise.png",
+  "image_sha256": "661763f42e2427ded94b04fc10f5a6c1c884795cdb3f415644ef44459b59ec34",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide-stance subject raising one vertical dumbbell above the shoulders with both straight arms and both hands around the same weighted head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two straight arms, two hands joined to one dumbbell, two legs, and both planted feet are visible without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form symmetric straight-arm paths to the single dumbbell; the torso and hips remain vertical with no bent-elbow press mechanics."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous dumbbell has two weighted heads, one central handle, and both hand contacts; no second dumbbell or barbell appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body, vertical dumbbell, two hand contacts, and wide floor stance use one coherent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The single dumbbell load is visibly shared by both hands through the straight arms while both feet stabilize the stationary hips and torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation leaves both arms, both hand contacts, the dumbbell heads/handle, torso, legs, and feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded silhouette, simplified black equipment, white background, and minimal separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the one dumbbell, two-hand grip, straight raised arms, wide stance, and stationary torso remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and dumbbell geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single shared dumbbell, two-hand head grip, straight arms, and stationary torso distinguish this from two-dumbbell or barbell front raises and a bent-elbow shoulder press."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upright-cable-row",
+  "source_exercise_id": "Upright_Cable_Row",
+  "slug": "upright-cable-row",
+  "display_name_zh": "纜繩-直立划船",
+  "exercise_en": "upright cable row",
+  "variant_en": "standing low-pulley straight-bar upright cable row",
+  "phase_en": "top pull with the straight bar near the upper chest, elbows above the forearms, and the low-pulley cable taut below",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the low pulley below the feet, a continuous cable rising to the straight bar, high elbows, and both bar ends",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands tall with a neutral back and both feet planted while the torso remains still",
+    "both elbows lead upward and outward above the forearms with a slightly narrow pronated grip",
+    "the bar travels close to the body from the thighs toward the upper chest without passing overhead"
+  ],
+  "equipment_cues_en": [
+    "a low pulley below and slightly behind the athlete sends one continuous taut cable to the center of a straight bar",
+    "both hands grip the same bar and both compact bar ends remain aligned on one transverse axis",
+    "the cable stays visible below the bar and does not pass through the torso or limbs"
+  ],
+  "load_path_en": "The low pulley tensions one continuous cable into the straight bar and both hands, the elbows lift the bar close to the torso, and both planted feet stabilize the upright pull.",
+  "must_show_en": [
+    "a low-pulley-to-cable-to-straight-bar path with both hands gripping the bar",
+    "both elbows higher than the forearms while the bar reaches the upper chest",
+    "a stable upright stance with the cable visibly continuing below the bar"
+  ],
+  "must_not_show_en": [
+    "a free barbell with no pulley or a disconnected cable",
+    "a cable pushdown, lat pulldown, bent-over row, or overhead press",
+    "the cable crossing through the torso, missing bar ends, or a single-arm pull"
+  ],
+  "confusion_set_en": [
+    "an upright barbell row",
+    "a cable triceps pushdown",
+    "a cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low pulley and continuous cable visibly below the straight bar; preserve the upright high-elbow row and do not let the cable disappear or cross the body."
+}

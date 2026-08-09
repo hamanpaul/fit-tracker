@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing toe touches, specifically the straight-leg standing forward fold.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static forward fold with both legs straight and both hands hanging toward the toes from side view showing the hip hinge, straight legs, hanging arms, and both feet planted on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet stay planted with the legs straight or only minimally soft, the torso folds forward from the hips while the head and arms hang toward the toes, both hands reach downward in front of the feet without a weight or support, and the pelvis stays over the feet and the back lengthens rather than rounding into a squat. Equipment geometry: no external equipment or support is used, and both feet are the only visible ground contacts in the clean side profile. Load and contact path: Body weight stays through both planted feet while the hip hinge lengthens the posterior chain and both arms reach toward the toes.
+
+Identity cues that must remain visible: a clear side-profile forward fold from the hips, both straight legs and both planted feet, both hanging arms and hands reaching toward the toes, and a static no-equipment toe-touch posture. The icon must be recognizable as a standing toe touches within three seconds and must not be confused with a standing stiff-legged barbell deadlift, a standing hamstring stretch with a strap, and a standing good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell deadlift, RDL, or good morning with a weight, a deep squat, lunge, seated stretch, or bent-knee curl, one foot floating or hands on a support, and a rounded collapse with missing arms or feet; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a clean side profile of an unweighted forward fold: both legs remain straight, both feet stay planted, and both arms hang toward the toes. Do not add a barbell, bench, or strap.

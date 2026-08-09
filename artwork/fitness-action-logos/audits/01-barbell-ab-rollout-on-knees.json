@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-barbell-ab-rollout-on-knees.png",
+  "image_sha256": "3ec0c6af983957cab695a5fdd1763f67968de7f3f51f543193b7a2855fca2553",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling rollout at full extension: both knees are grounded, the loaded barbell is far ahead, both hands grip the axle, and shoulders through hips form a low braced line."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso connect, both arms end in separate hands on the bar, both knees and lower legs are complete behind the hips, and no extra limb appears."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain on the floor, hips and shoulders extend forward, elbows stay straight, and the abdomen remains suspended above the ground without a collapsed joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The same loaded bar axle runs through both plate pairs and both hand contacts, with the bar level on the floor far in front of the kneeling base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, knees, hands, barbell, plate pairs, and floor plane share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands drive the bar forward while both knees provide the base and the braced trunk resists extension; the bar plates remain grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, axle, plates, knees, lower legs, shoulders, and hips distinct against the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the bold rounded black silhouette, restrained white contours, white background, and centered square margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two-knee base, long low rollout line, far barbell, and both plate ends remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, straight-leg stance, broken axle, floating plates, duplicated hands, or malformed limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both visible knees grounded and the extended low body line distinguish this from the straight-leg rollout, an ab wheel, or a kneeling push-up."
+    }
+  }
+}

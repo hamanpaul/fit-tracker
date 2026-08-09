@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-bent-over-rear-delt-raise.png",
+  "image_sha256": "402a96b724bf26c6d6cc37a8ba433984c6fd6f8300a01bf7631db82f4fa60397",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "402a96b724bf26c6d6cc37a8ba433984c6fd6f8300a01bf7631db82f4fa60397",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete hinges nearly horizontal over a bench with both arms raised laterally to shoulder height, each hand holding a separate dumbbell, both elbows softly bent, and both feet planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "fd9bb1421070da7478bb891648b880324e9f0a5f57372c8bdae7bf2101540f28",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: horizontal torso hinge, bench, two lateral dumbbells, raised arms, and paired feet remain readable as a rear-delt raise."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top seated bent-over rear-delt raise with both dumbbells spread laterally rather than pulled toward the abdomen."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head/torso has two raised arms, two hands, two legs, and two feet with no duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays hinged with a straight back, both elbows have a controlled soft bend, shoulders lift laterally, and knees/ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One compact dumbbell is attached to each raised hand; both weights stay separate from the body, bench, and floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated hinge, bench, laterally raised arms, dumbbells, and feet share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both dumbbell loads travel through the hands and shoulders while the bench supports the pelvis and both feet anchor the hinged base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms and dumbbells are separated from the torso and one another, with no weight passing through the head, joints, bench, or floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black athlete/bench silhouette, restrained white separators, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench hinge, two raised dumbbells, lateral arm line, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra weight, malformed bench, missing limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated near-horizontal hinge and lateral dumbbell path distinguish this from a seated lateral raise, bent-over row, or reverse-fly machine."
+    }
+  }
+}

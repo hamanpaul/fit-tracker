@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top of a bench-supported barbell hip thrust: the shoulder blades rest on a bench, the padded bar crosses the elevated hips, both feet are planted, and the pelvis is high."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, upper back and torso, both arms and hand contacts, both legs, and both feet are visible as a complete figure with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulder blades contact the bench, both knees are bent, both shins are near vertical, the hips extend into a controlled shoulder-to-knee line, and the feet remain flat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single padded barbell lies across the hips with both plate-and-sleeve ends visible; it remains separate from the torso and bench frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front side-biased body, bench, padded bar, plates, legs, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports the shoulder blades, the padded bar contacts the hips, and both planted feet drive the elevated pelvis; the bar is not attached to the abdomen."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours reveal the bench behind the shoulders, padded bar and both hand stabilizers, bent knees, near-vertical shins, feet, and plate ends."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px views use the bold rounded black pictogram, restrained white separators, plain white background, and centered square framing of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench behind the shoulders, elevated hips, padded bar, bent knees, and planted feet remain recognizable as a hip thrust."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken bar, floating feet, duplicated limbs, or bar passing through the torso is visible at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder blades on the bench and elevated hips distinguish this from the floor glute bridge, while the padded bar and hip contact distinguish it from a bodyweight bridge."
+    }
+  },
+  "image": "01-barbell-hip-thrust.png",
+  "image_sha256": "4b006af6452e4d779cdaad4d4b79c3d86367368f0bcebcc833ba5421cafe9fac",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

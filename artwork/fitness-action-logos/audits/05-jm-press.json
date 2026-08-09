@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jm-press.png",
+  "image_sha256": "fa4119546c65ca903cb4b35d4453f06246d10268dc589bfca2159cf2c551c79d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the head and upper back rest on a flat bench while a close-grip bar lowers over the upper chest with tucked elbows and near-vertical forearms; the supported setup remains at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both planted feet are complete and separated from the bench in both reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and tucked, forearms are near vertical, upper arms angle toward the legs, and the wrists remain aligned to the close bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell with balanced ends is gripped closely by both hands above a coherent flat bench with supported head and shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, body, bar axis, hands, and feet share one three-quarter side perspective without intersecting the head or torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar, the head and upper back contact the bench, and both feet ground the bench press base while elbows carry the lowering path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators distinguish both forearms, close hands, bar, head, bench pad, torso, and legs; the contacts remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black figure and bench/bar geometry, round head, restrained white lines, and plain white square canvas match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, supported head, close hand spacing, bent elbows, bar, and planted feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, malformed glyph, or disconnected bar/bench element."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Close hands, tucked elbows, upper-chest bar path, and supported bench distinguish JM press from wide/close bench press, skull crusher, and standing press."
+    }
+  }
+}

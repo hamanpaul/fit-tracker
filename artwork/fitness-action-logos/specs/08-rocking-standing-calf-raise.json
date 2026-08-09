@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rocking-standing-calf-raise",
+  "source_exercise_id": "Rocking_Standing_Calf_Raise",
+  "slug": "rocking-standing-calf-raise",
+  "display_name_zh": "槓鈴-搖擺式站姿提踵",
+  "exercise_en": "rocking standing calf raise",
+  "variant_en": "barbell-on-back heel-raise phase of the rocking calf sequence",
+  "phase_en": "the peak heel raise with the loaded bar supported across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that separates the loaded bar across the upper back, both hands, softly bent knees, planted toes, and elevated heels",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and neck stay above and behind the bar with the torso upright",
+    "both hands hold the bar outside the shoulders while both knees remain softly bent",
+    "the toes stay planted as both heels rise together in ankle plantarflexion"
+  ],
+  "equipment_cues_en": [
+    "one loaded straight barbell spans both shoulders with balanced plates at both ends",
+    "a squat-rack upright and hooks may sit behind the athlete without touching the neck",
+    "the bar rests across the upper back rather than across the throat"
+  ],
+  "load_path_en": "The bar load rests on the upper back and hands while both planted forefeet transmit the controlled heel raise through the ankles and calves.",
+  "must_show_en": [
+    "both heels visibly lifted above planted toes",
+    "the barbell resting across the upper back with both plate ends visible",
+    "soft knees and both hands controlling the bar"
+  ],
+  "must_not_show_en": [
+    "a bar passing through the neck or head",
+    "a seated calf machine, straight-leg jump, or flat heels",
+    "a missing plate, unbalanced bar, or knees collapsing into a squat"
+  ],
+  "confusion_set_en": [
+    "standard standing calf raise",
+    "tibialis raise",
+    "barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the simultaneous heel-up calf contraction, planted toes, soft knees, and safe upper-back bar position; keep the rocking sequence to this one readable phase."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable incline triceps extension, specifically the incline-bench high-pulley triceps extension.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both elbows extended and the bar overhead from a coherent side view of the incline bench, tucked upper arms, overhead straight bar, and high-pulley cable. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper back and hips are supported on an incline bench, both upper arms stay near a twenty-five-degree angle from the floor, both elbows remain tucked while the forearms extend the arms, and both feet stay anchored with the head and torso supported. Equipment geometry: a high pulley sits behind and above the incline bench, a straight bar attachment connects to one taut cable, both hands use a narrow pronated grip on the bar, and the bar finishes overhead while the cable stays clear of the head and face. Load and contact path: The high pulley loads the taut cable and narrow bar through both hands and elbows into the triceps, while the incline bench and planted feet support the body.
+
+Identity cues that must remain visible: the incline-bench-supported body with tucked upper arms, both hands on one narrow-grip bar overhead with elbows extended, and the connected high-pulley cable and clear head position. The icon must be recognizable as a cable incline triceps extension within three seconds and must not be confused with a cable incline pullover, a lying cable triceps extension, and a barbell skull crusher.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a wide-grip straight-arm pullover or cable incline pushdown, elbows flared away from the torso, a disconnected cable, bar through the face, or missing bench support, and a standing pushdown or a barbell replacing the cable; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both upper arms fixed and tucked with a narrow pronated grip, and show the high-pulley bar overhead at full elbow extension; preserve the incline bench and clear face gap.

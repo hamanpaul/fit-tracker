@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-car-drivers.png",
+  "image_sha256": "311cb4a2ac1032a9f0ccd0c601f89b250938c71e8424f6cfae05f71f4d4cfa4f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The upright three-quarter silhouette shows both arms steering one vertical round plate to the side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two hands, two legs, and two grounded feet are complete and continuous."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms extend at shoulder height with the torso upright and the legs planted in a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round plate has a visible center and rim, with one hand at each opposite edge and no second weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, vertical plate, hand grips, and floor share one coherent three-quarter-front pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The near hand visibly grips the plate edge, the far hand wraps the opposite edge, and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The plate rim and white separators preserve both edge hand contacts despite the far arm being partly behind the plate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the upright figure, single plate, and two edge contacts remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single plate held at opposite side edges distinguishes this from a front raise, halo, or cable woodchop."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

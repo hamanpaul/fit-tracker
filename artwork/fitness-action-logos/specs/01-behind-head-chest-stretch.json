@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-behind-head-chest-stretch",
+  "source_exercise_id": "Behind_Head_Chest_Stretch",
+  "slug": "behind-head-chest-stretch",
+  "display_name_zh": "胸伸展(頸後)",
+  "exercise_en": "behind-head chest stretch",
+  "variant_en": "seated partner-assisted chest stretch with both hands behind the head",
+  "phase_en": "the held chest-opening stretch with the elbows drawn wide and the sternum lifted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-seated view showing the upright torso, both hands clasped behind the head, wide elbows, and small partner support at the elbows from behind",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright on the floor with the pelvis grounded and the spine tall",
+    "both hands remain behind the head while both elbows open wide and move backward",
+    "the chest lifts into a controlled static stretch without shrugging or twisting"
+  ],
+  "equipment_cues_en": [
+    "a partner behind the seated figure provides light hand support at the outside of both elbows",
+    "the partner contact is limited to the elbows and does not pull the head or wrists",
+    "no bench, barbell, cable, or machine is present"
+  ],
+  "load_path_en": "The floor supports the seated pelvis while the partner's two elbow contacts gently limit the stretch and the hands stay behind the head.",
+  "must_show_en": [
+    "a seated upright torso supported on the floor",
+    "both hands visibly placed behind the head with both elbows opened wide",
+    "two small partner support hands contacting the outside of the elbows"
+  ],
+  "must_not_show_en": [
+    "hands in front of the face, a standing chest stretch, or a shoulder press",
+    "a partner pulling from the wrists, neck, or one elbow only",
+    "a rounded collapsed torso, crossed arms, or a full second exercise body obscuring the stretch"
+  ],
+  "confusion_set_en": [
+    "a standing chest stretch",
+    "a behind-the-back shoulder stretch",
+    "a seated overhead triceps stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both hands behind the head and both elbows wide the primary identity cues; depict only small partner hands behind the elbows so the seated stretcher remains the single readable subject."
+}

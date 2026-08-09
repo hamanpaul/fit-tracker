@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chair-squat.png",
+  "image_sha256": "acaa99f52ff1234812bdeafa452505887ade3e78d4ae087193ffd484a16226ff",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-biased silhouette clearly shows a deep machine-guided squat with the bar across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed, the torso stays braced, and both heels remain grounded in the bottom position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded bar crosses the upper back and connects coherently to two vertical guide rails with matching side plates."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The guided bar, rails, plates, athlete, and floor base share one coherent three-quarter-front machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands grip the bar, the bar contacts the upper back behind the neck, and both feet press the floor through the squat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bar, both hands, shoulders, knees, guide rails, and feet at the deep squat."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the guide rails, upper-back bar, deep squat, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two guide rails and feet-forward machine topology distinguish this from a free barbell back squat or leg press."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

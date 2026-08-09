@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-knee-tuck-jump.png",
+  "image_sha256": "ee093ec05e8db97b5136e5c8d67800c50572540b12fb1d783dc688f7f7ebe469",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an airborne compact tuck with both knees raised toward the chest and both hands reaching near the knees; the same silhouette remains recognizable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original view shows one round head, torso, two separate arms/hands, two thighs, two lower legs, and two feet without extra limbs; the paired feet remain distinct at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are visibly flexed in a coherent airborne tuck, with hands following the knees and no dislocated shoulder, elbow, knee, or ankle geometry at either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no equipment, cables, bars, platforms, or unsupported attachment marks."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The single three-quarter airborne body silhouette uses one projection with separated tucked limbs and no conflicting equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly detached from the white background with no floor contact; the leg-driven airborne phase and hand-to-knee reach are mechanically readable."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both tucked knees, lower legs, feet, and both reaching arms readable in the original; the key paired-knee and airborne cues survive at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series black filled rounded silhouette, featureless round head, white cuts, plain white square, and generous margins at original and 128px."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the compact airborne body, paired knees, hands near knees, and two detached feet remain legible as a knee tuck."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels show only a clean black pictogram on white, with no text, glyphs, scenery, gradients, shadows, stray marks, or broken edges; no such artifacts appear at 128px."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The detached feet, both knees-to-chest, and hands-near-knees cues distinguish this from a standing squat, jumping jack, or seated tuck at both inspected sizes."
+    }
+  }
+}

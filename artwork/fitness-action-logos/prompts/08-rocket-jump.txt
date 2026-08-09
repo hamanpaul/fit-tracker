@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a rocket jump, specifically the airborne full-extension bodyweight jump.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the airborne peak with the whole body extended and both arms reaching overhead from a three-quarter front airborne view that separates the extended torso, overhead arms, straight legs, and both feet clearly above the plain floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and neck remain aligned with a long fully extended torso, both arms reach straight overhead with the hands separated, and both hips, knees, and ankles extend while both feet leave the floor. Equipment geometry: no equipment is used and the plain floor is only a distant landing reference. Load and contact path: The jump drives from both feet through extended ankles, knees, hips, and trunk while both arms reach overhead during the airborne peak.
+
+Identity cues that must remain visible: a clearly airborne body with both feet off the floor, both arms reaching overhead in a straight rocket-like line, and full hip, knee, and ankle extension. The icon must be recognizable as a rocket jump within three seconds and must not be confused with tuck jump, jump squat, and burpee.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a half squat with feet still planted, tucked knees, a burpee, or a forward dive, and a barbell, box, rope, or decorative motion effect; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the straight overhead reach and fully extended airborne silhouette as the primary rocket-jump identity cue; do not add equipment or motion lines.

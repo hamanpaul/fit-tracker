@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-jump-squat.png",
+  "image_sha256": "9f3070004adafdb6f4b31e09c3420cf1b616b991440b85bed38c756dd2e16a18",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete is airborne in a bent-knee squat jump while a loaded bar rests across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, connected torso, two arms with both hands on the bar, two legs, and two airborne feet remain distinct at both sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are visibly flexed with ankles under the body, forming a coherent takeoff or landing shape."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar spans the shoulders, both hands contact it, and one readable plate is attached at each end."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plate ends, body silhouette, and limb projection share one centered three-quarter exercise-icon view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bar load is carried through both shoulders and hands while both feet are visibly off the white background with no false floor contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, bar ends, bent thighs, lower legs, and feet readable in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the canonical rounded black silhouette, restrained white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the airborne feet, squat bend, upper-back bar, and two plate ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size has text, color, gradient, shadow, watermark, malformed glyph, or duplicate body parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The loaded upper-back bar plus simultaneous airborne squat position separates this icon from a static weighted squat, lunge, or barbell jump."
+    }
+  }
+}

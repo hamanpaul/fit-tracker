@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-overhead-barbell-triceps-extension",
+  "source_exercise_id": "Standing_Overhead_Barbell_Triceps_Extension",
+  "slug": "standing-overhead-barbell-triceps-extension",
+  "display_name_zh": "槓鈴-過頭三頭伸展(站姿)",
+  "exercise_en": "standing overhead barbell triceps extension",
+  "variant_en": "close-grip overhead barbell extension",
+  "phase_en": "top lockout with the close-grip barbell directly overhead and both elbows close",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing both hands on a close grip, both elbows near the head, the loaded barbell overhead, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "both upper arms remain close to the head and point vertically upward",
+    "both elbows are extended at the top while the head remains between the arms",
+    "the hips, knees, and ankles stay extended without a press or leg drive"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell is held by both hands with a closer-than-shoulder-width pronated grip",
+    "both end sleeves and symmetric plate stacks remain visible on one transverse shaft",
+    "the barbell follows one vertical overhead path with no rack, cable, or second implement"
+  ],
+  "load_path_en": "The single barbell loads both hand contacts through the extended elbows and triceps into the shoulders and upright trunk, while both feet brace the body on the floor.",
+  "must_show_en": [
+    "one barbell with both visible plate stacks",
+    "both close hand contacts and both straight elbows near the head",
+    "the head clear between the overhead arms and shaft",
+    "both feet and the strict upright stance"
+  ],
+  "must_not_show_en": [
+    "a wide-grip military press or push press",
+    "a behind-neck press, Bradford press, or bar touching the neck",
+    "dumbbells, a cable, a rack, or missing plate stacks",
+    "a seated, kneeling, split, bent-over, or leaning posture"
+  ],
+  "confusion_set_en": [
+    "a standing military press",
+    "a standing dumbbell triceps extension",
+    "a standing behind-neck barbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the close-grip triceps-extension identity unmistakable: both elbows stay close to the head, both hands share one barbell, and the head remains between the arms. Do not widen the grip or turn it into a shoulder press."
+}

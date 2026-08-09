@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-forearm-stretch",
+  "source_exercise_id": "Kneeling_Forearm_Stretch",
+  "slug": "kneeling-forearm-stretch",
+  "display_name_zh": "跪姿前臂伸展",
+  "exercise_en": "kneeling forearm stretch",
+  "variant_en": "kneeling palms-back forearm stretch",
+  "phase_en": "leaned-back hold with both palms flat behind the hips, fingers pointing toward the knees, and both knees grounded",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that shows the knees down, upright-to-leaning trunk, both hands behind the hips, and palms contacting the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees and shins rest on the floor while the hips shift back toward the heels",
+    "the torso leans back from the knees with the elbows straight and shoulders open",
+    "both palms stay flat behind the hips with the fingers oriented toward the knees"
+  ],
+  "equipment_cues_en": [
+    "no exercise equipment or support is present",
+    "both hands contact the floor directly behind the pelvis rather than a handle",
+    "the floor is plain with no mat markings, bench, or prop"
+  ],
+  "load_path_en": "The knees and shins support the base while both palms press into the floor behind the hips, loading the wrists and forearms as the torso leans back.",
+  "must_show_en": [
+    "both knees grounded in a kneeling base",
+    "both palms flat behind the hips",
+    "a backward lean with straight arms and no equipment"
+  ],
+  "must_not_show_en": [
+    "a push-up, child's pose, prayer stretch, or seated wrist curl",
+    "palms turned forward, hands lifted, one knee up, or a bench",
+    "rounded forward collapse or feet carrying the body"
+  ],
+  "confusion_set_en": [
+    "a child's pose",
+    "a kneeling prayer stretch",
+    "a wrist push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the forearm stretch contact clearly: both knees down, both palms flat behind the hips with fingers toward the knees, straight arms, and a controlled backward lean."
+}

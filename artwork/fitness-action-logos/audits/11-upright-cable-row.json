@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upright-cable-row.png",
+  "image_sha256": "f72037e6b571c2a2ee6613db9e9703873b5db32b1a1570ecc8020ce934655d63",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the standing figure pulls a straight cable bar to the upper chest with both elbows high and feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image contains one head, torso, two shoulder-to-arm paths, two hands on the bar, two legs, and two feet with no missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows lift above the forearms, the wrists stay on the bar, the torso is upright, and the hips, knees, and ankles support the pull."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "At both sizes, the low pulley sits outside the right foot and one unbroken cable runs from it through open white space to a single center junction on the straight bar held by both hands; it never overlaps the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, bar, center junction, external diagonal cable, right-side low pulley, and ground contacts share one consistent three-quarter-front projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The low pulley tensions one continuous cable into the center bar connection and both hands, then the raised elbows and shoulders; the cable remains clear of torso, limbs, ankles, and feet while both feet stabilize."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the bar, two hands, center junction, external diagonal cable, pulley, high elbows, and both legs legible without the cable being hidden by or drawn over the body in either view."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the canonical bold black silhouette, minimal white separation, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the right-side low pulley, continuous cable in open space outside the legs, straight bar at chest, high elbows, and standing posture remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected cable, malformed glyph, or extra limb is visible at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley and cable-to-bar path distinguish this from a barbell upright row, lat pulldown, pushdown, and bent-over row."
+    }
+  }
+}

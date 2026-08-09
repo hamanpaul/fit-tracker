@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-push-up.png",
+  "image_sha256": "cc6daf61f74cb60a14b50e2549360734e4b9808fa90f5293b722372c242ba167",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a low push-up with both feet elevated on one box and the trunk held in a straight diagonal plank."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, two arms and hands on the floor, two legs, and both feet on the box are separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex back under the lowered chest while the hips stay aligned between shoulders and elevated heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single raised box supports both feet and remains separate from the torso; both palms contact the floor in front."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, floor, and raised box use one coherent three-quarter front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Hands and elevated toes are the only support points; the arms carry the lowered body against the feet-elevated decline."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms, the long torso, both lower legs, and the box top."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded pictogram, featureless head, white separation, plain background, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the elevated box, diagonal body line, and two floor-hand contacts remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, border, color, shadow, scenery, duplicated limb, or malformed object is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The feet-on-box geometry and rigid diagonal plank distinguish this from a standard or incline push-up and from a pike."
+    }
+  }
+}

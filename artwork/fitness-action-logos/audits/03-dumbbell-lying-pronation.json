@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a prone body on a flat bench, one fixed bent working elbow, and the working forearm rotated forward nearly parallel to the bench while holding one dumbbell."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two distinct arms with the non-working hand under the head, two legs, and two feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest stays supported, the working upper arm remains perpendicular to the torso, the elbow is near ninety degrees, and the forward forearm is not a press or curl."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous flat bench supports the prone body; exactly one dumbbell connects to the forward working hand and no bar or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, bench, arms, single dumbbell, and floor supports share one horizontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench carries the chest and head while the fixed upper arm and elbow transmit the rotational load through the forearm to the single dumbbell."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep the head-supporting hand/forearm, working elbow, forward hand, dumbbell, bench pad, and feet separated at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch silhouette language: rounded black figure, featureless head, restrained white separation, plain white square background, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, prone body, forward horizontal forearm, and single dumbbell remain legible as a forearm-rotation icon."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, detached weight, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward parallel forearm distinguishes this from the vertical-forearm supination finish, while the prone bench and fixed elbow exclude a curl, press, or rear lateral raise."
+    }
+  },
+  "image": "03-dumbbell-lying-pronation.png",
+  "image_sha256": "71cf73d89e13acc358bd16c75d7aebe503df228d6606511fe1fb658f7c4d0e96",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

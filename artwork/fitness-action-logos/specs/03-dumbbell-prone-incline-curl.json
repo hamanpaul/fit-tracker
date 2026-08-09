@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-prone-incline-curl",
+  "source_exercise_id": "Dumbbell_Prone_Incline_Curl",
+  "slug": "dumbbell-prone-incline-curl",
+  "display_name_zh": "啞鈴-彎舉(俯臥上斜)",
+  "exercise_en": "dumbbell prone incline curl",
+  "variant_en": "a chest-down incline-bench curl with two dumbbells and stationary upper arms",
+  "phase_en": "the top contraction with the shoulders and chest supported on an incline bench, both elbows close to the sides, and both forearms flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the prone incline bench, both dumbbells lifted under the shoulders, tucked elbows, and the lower legs straddling or resting behind the bench",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulders and chest rest on the upper incline pad while the head follows the bench line",
+    "both upper arms hang close to the torso and stay stationary as the forearms curl upward with palms forward",
+    "the lower body remains supported or straddles the bench without helping the curl"
+  ],
+  "equipment_cues_en": [
+    "one incline bench supports the chest and shoulders with the arms hanging from its sides",
+    "two separate dumbbells connect to both hands below the shoulders at the contracted position",
+    "the weights remain independent with no bar, cable, or bench contact"
+  ],
+  "load_path_en": "The incline pad supports the torso while both hands lift their dumbbells through stationary upper arms and flexed elbows.",
+  "must_show_en": [
+    "a chest-down body supported on an incline bench",
+    "two dumbbells lifted under the shoulders with both hand contacts",
+    "both elbows close to the torso while only the forearms curl"
+  ],
+  "must_not_show_en": [
+    "a standing curl, preacher curl, or unsupported bent-over row",
+    "dumbbells pressing overhead or one missing weight",
+    "upper arms swinging forward away from the torso"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell bicep curl",
+    "a dumbbell incline row",
+    "a preacher curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the chest and shoulders visibly supported by the incline bench, both dumbbells under the shoulders, and both upper arms fixed while the forearms curl."
+}

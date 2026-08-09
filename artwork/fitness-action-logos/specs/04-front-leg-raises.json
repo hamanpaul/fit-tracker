@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-leg-raises",
+  "slug": "front-leg-raises",
+  "display_name_zh": "徒手-前抬腿",
+  "exercise_en": "front leg raises",
+  "variant_en": "standing unilateral straight-leg front raise beside a support",
+  "phase_en": "top swing with the right straight leg raised forward and the left foot planted",
+  "view_family": "side",
+  "view_description_en": "a side view that shows one hand holding a chair or upright support, the right straight leg lifted forward, the left supporting foot on the floor, and the pelvis level",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright beside the support with one hand bracing at hip height and the free arm relaxed",
+    "the right hip flexes as the right knee stays straight and the right foot lifts forward to about hip height",
+    "the left leg remains straight enough to support the body with the left foot fully planted",
+    "the pelvis stays level and the spine remains neutral without a backward lean or trunk swing"
+  ],
+  "equipment_cues_en": [
+    "one narrow chair back or upright support is beside the athlete and one hand visibly grips it",
+    "the support touches only the hand and remains separate from both legs and the raised foot"
+  ],
+  "load_path_en": "The planted left foot transfers the floor reaction through the left ankle, knee, and hip while the right hip flexors lift the straight right leg and the hand support limits balance sway.",
+  "must_show_en": [
+    "one straight right leg raised forward with the knee extended",
+    "the left supporting foot planted and one hand gripping the support",
+    "an upright stationary torso with the pelvis level"
+  ],
+  "must_not_show_en": [
+    "both legs raised, a bent-knee march, a back kick, or a seated leg raise",
+    "a cable, ankle weight, resistance band, or support under the raised leg",
+    "a leaning torso, missing hand support, or the raised foot touching the floor"
+  ],
+  "confusion_set_en": [
+    "a standing hip flexion cable raise",
+    "a straight-leg kickback",
+    "a standing knee lift",
+    "a seated leg extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one controlled front swing: the right knee stays straight and the right foot is airborne in front, the left foot is planted, and one hand grips the chair support. Keep the pelvis and torso vertical with no momentum.",
+  "source_exercise_id": "Front_Leg_Raises"
+}

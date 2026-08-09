@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a step mill, specifically the stepmill climbing machine.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-step with one foot contacting a moving stair and both hands on the machine handles from three-quarter front view showing the person climbing the stepped belt, both hands on the handles, one planted stair, and the connected machine frame. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright and faces forward along the stair machine, one foot contacts a visible stair while the other leg rises toward the next step, both hands hold the side handles for balance and both arms remain readable, and the hips and knees flex in a climbing stride without a running leap. Equipment geometry: one stepmill has a continuous stair belt with multiple visible step treads, both side handles connect to the grounded machine frame, and the planted foot, rising foot, stair belt, handles, and base form one apparatus. Load and contact path: Body weight transfers through the planted foot into one machine stair while both hands stabilize on the connected handles and the other leg advances to the next tread.
+
+Identity cues that must remain visible: multiple connected stairs or a stepped belt, one planted foot on a stair and the other leg advancing, both hand contacts on the side handles, and the machine frame, handles, and floor base. The icon must be recognizable as a step mill within three seconds and must not be confused with a stairmaster machine, a treadmill, and a step-up with knee raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat treadmill, outdoor staircase, or free-standing step box, a seated stair climber or both feet floating, a barbell, dumbbells, cable, or disconnected handles, and a running jump, missing stair belt, or unsupported machine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the stepmill topology unmistakable: a continuous belt of multiple stairs, both hands on connected side handles, one foot on a tread and the other advancing, with a grounded machine frame.

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing inner-biceps curl, specifically the two-dumbbell outward curl with supinated top.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both dumbbells at shoulder level and the forearms flared toward the outer deltoids from three-quarter front view showing the upright body, both dumbbells at the shoulders outside the elbows, both supinated palms, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the legs shoulder-width apart, both upper arms remain stationary close to the torso, both elbows flex while the forearms flare outward toward the outer deltoids, and both wrists finish supinated with the palms facing up. Equipment geometry: one dumbbell is held in each hand with both hand contacts visible, the pair finishes at shoulder height outside the elbows rather than in front of the chest, and both dumbbells remain separate and no barbell or cable joins them. Load and contact path: Each dumbbell loads a supinated hand and forearm through a fixed elbow into the biceps and shoulder while the upright trunk and both feet stabilize the curl.
+
+Identity cues that must remain visible: two dumbbells at matching shoulder height, both forearms flared toward the outer shoulders, both supinated hand contacts and fixed upper arms, and an upright stance with both feet grounded. The icon must be recognizable as a standing inner-biceps curl within three seconds and must not be confused with a standing dumbbell reverse curl, a standing hammer curl, and a standing regular dumbbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a reverse curl with palms down, a hammer curl with neutral wrists, a barbell, single dumbbell, or alternating arm, and elbows drifting forward, torso swing, or overhead pressing; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the inner-biceps endpoint distinct: both dumbbells finish outside the elbows near the shoulders, forearms flare toward the outer deltoids, and palms are supinated. Do not use a reverse or hammer grip.

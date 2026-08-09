@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-romanian-deadlift-from-deficit",
+  "source_exercise_id": "Romanian_Deadlift_from_Deficit",
+  "slug": "romanian-deadlift-from-deficit",
+  "display_name_zh": "槓鈴-羅馬尼亞硬舉(赤字)",
+  "exercise_en": "Romanian deadlift from deficit",
+  "variant_en": "barbell RDL bottom hinge performed from a raised platform",
+  "phase_en": "the deepest controlled hinge with the bar below the platform top and the hips pushed far back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the raised platform, both planted feet on top, flat hinged back, soft knees, straight arms, and lowered barbell",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips travel far back with a neutral extended spine and aligned head",
+    "both knees remain softly bent while both shins stay near vertical",
+    "both feet stay fully supported on the elevated platform"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans both pronated hands and hangs below the platform surface",
+    "a thick raised deficit platform supports both feet and has a stable rectangular edge",
+    "the bar remains close to the legs with matching plate ends balanced in depth"
+  ],
+  "load_path_en": "The raised platform increases the hinge range as both hands guide the bar down the legs and the hamstrings, hips, and planted platform feet control the load.",
+  "must_show_en": [
+    "both feet visibly standing on a raised deficit platform",
+    "the bar lowered below the platform top while remaining close to the legs",
+    "a deep hip hinge with straight arms and neutral back"
+  ],
+  "must_not_show_en": [
+    "feet on the floor beside the platform",
+    "a squat, rounded spine, or bar drifting away from the legs",
+    "a bar passing through the platform, knees, torso, hands, or neck"
+  ],
+  "confusion_set_en": [
+    "standard Romanian deadlift",
+    "deficit conventional deadlift",
+    "good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the raised platform and the bar hanging visibly below its top edge unmistakable while preserving the straight-arm hamstring hinge."
+}

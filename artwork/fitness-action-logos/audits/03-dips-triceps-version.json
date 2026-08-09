@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dips-triceps-version.png",
+  "image_sha256": "bbc9875b1deed8725cc9aa30709e75a004cb5dd2bcd0a1a596589919f3f9d406",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The corrected actual pixels show an upright bottom triceps dip between parallel bars with both elbows tucked near 90 degrees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One featureless head, two arms with both hand contacts, two legs, and two hanging feet are clearly separated without duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain close to the ribs, both elbows are flexed near 90 degrees, and the torso stays vertical."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate parallel bars have continuous rails and posts; each hand contacts one bar and no seat or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal body and symmetric bars share one consistent projection with clean clearance around the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands support the suspended body through the bars while the tucked elbow path loads the triceps; both feet remain off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation makes both arms, hands, bars, torso, and paired hanging legs readable; decorative abdominal lines are absent."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected icon is a featureless black rounded silhouette with only restrained separation cuts and a plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the vertical trunk, tucked elbows, two bar rails, and hanging feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, muscle-detail lines, color, shadow, scenery, duplicate bar, or malformed glyph appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright trunk and tucked near-90-degree elbows distinguish it from the forward-leaning chest dip and seated dip machine."
+    }
+  }
+}

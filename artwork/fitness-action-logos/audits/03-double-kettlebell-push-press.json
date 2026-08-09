@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-kettlebell-push-press.png",
+  "image_sha256": "9a6606360b0072e262b6fbf49b6110ab7241928d01963b46e6086218f32d8e3c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure holds two kettlebells overhead after a compact leg drive, with both feet close and parallel rather than split."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two feet without duplicated or missing anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms finish extended, the trunk stays upright, and the knees remain softly flexed in a shallow synchronized dip stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct rounded kettlebells with separate handles are connected to the two overhead hands and are not joined by a bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, overhead bells, hands, feet, and floor line use one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the same floor line, transmitting the shallow knee-hip drive through the torso and arms into the two bells."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hand-to-handle connections, arms, knees, and the two feet separated at the compact pose."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the solid rounded silhouette, featureless head, restrained white cuts, plain white background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px both overhead bells, two hands, close parallel feet, and the compact knee bend remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating bell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The parallel-foot shallow dip distinguishes this from the split-catch jerk; two separate bells and the lack of a rack distinguish it from a strict press."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Butterfly",
+  "id": "02-butterfly",
+  "slug": "butterfly",
+  "display_name_zh": "機械-飛鳥(蝴蝶機)",
+  "exercise_en": "butterfly machine fly",
+  "variant_en": "seated machine chest fly",
+  "phase_en": "peak contraction with both machine handles brought together in front of the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated back pad, machine frame, and both converging handles",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso sits upright with the back flat against the machine pad",
+    "both upper arms remain near shoulder height with a slight elbow bend",
+    "both hands hold the machine handles and move together in front of the chest",
+    "both feet are planted on the machine floor supports"
+  ],
+  "equipment_cues_en": [
+    "a fixed seat and upright back pad support the torso",
+    "two independent padded arms or handles pivot inward from the machine frame",
+    "both handles meet in front of the chest at the contraction",
+    "the frame and seat remain behind the body without intersecting it"
+  ],
+  "load_path_en": "The machine resistance travels through both handles and slightly bent elbows into the chest while the back pad and seat support the torso and both feet brace on the floor supports.",
+  "must_show_en": [
+    "the seated back-supported body",
+    "both machine handles meeting in front of the chest",
+    "the two pivoting arms and stable machine frame"
+  ],
+  "must_not_show_en": [
+    "free dumbbells or a barbell bench press",
+    "a cable crossover with pulleys and loose cables",
+    "a shoulder press with handles traveling overhead",
+    "a missing seat, back pad, hand, or machine arm"
+  ],
+  "confusion_set_en": [
+    "a cable crossover",
+    "a dumbbell chest fly",
+    "a seated chest press machine"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the butterfly machine topology unmistakable: a seated back pad and two pivoting handles converge at the chest; do not render pulleys, dumbbells, or a pressing bar."
+}

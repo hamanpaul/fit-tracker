@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep barbell hack squat from the rear: the bar is held behind the thighs at arm's length while the hips and knees are flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and neck, torso, both straight arms and hands, both legs, and both planted feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper thighs approach parallel, both knees flex while tracking over the feet, the torso stays upright, and both arms extend downward behind the thighs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight barbell runs behind the thighs through both hand contacts and ends in matching visible plate-and-sleeve assemblies."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, rear bar path, plate ends, hands, legs, and feet share a coherent rear-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands support the bar behind the legs, the bar remains at arm's length, and both feet provide the squat base without the shaft floating."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep both downturned arms and hands visible in front of the bar, separate the bar from the thighs, and expose both feet and plate ends."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses bold rounded black silhouettes, restrained white limb separation, plain white background, and a centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low behind-the-thigh bar, downturned hands, deep knee bend, and two plate ends remain legible as a hack squat."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, rack, broken shaft, malformed plates, extra limbs, floating feet, or bar through the pelvis appears in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear-held bar and straight downward arms distinguish this from a back squat, front squat, deadlift, or barbell shrug."
+    }
+  },
+  "image": "01-barbell-hack-squat.png",
+  "image_sha256": "76df9ecf95cc0d5fd078e8762a1327de562c828141bdbb0349cc2cce5f1ace6e",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

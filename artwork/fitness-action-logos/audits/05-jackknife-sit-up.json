@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jackknife-sit-up.png",
+  "image_sha256": "afad862aaeb1dc83a6c61c440c3f94abb39631442fbff57287b882cdd2fe6be1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px icon shows a compact supine V: the upper torso lifts from the floor while two straight legs and two straight arms rise together toward the feet; this four-limb convergence survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two separate thinner arms, two separate thicker legs, and their distal ends are all visible without a missing limb in both reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain straight, both hips flex into the V, the upper torso curls from the floor anchor, and the arms remain straight alongside the legs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the lower hips/floor are the only support and the arms and legs meet in open space."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Head, curled torso, straight limbs, and floor base share one consistent side-view geometry at original and 128px sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The lower torso remains the floor-based anchor while the abdominal fold lifts the upper torso and straight limbs together; no external contact floats."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arms from each other and from the two legs, preserving the jackknife silhouette at small size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold rounded black silhouette, featureless round head, restrained white separators, and clean white canvas match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the folded V, two straight lower limbs, two upper reaching limbs, and floor anchor remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, malformed glyph, or extraneous prop is visible at either review size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The simultaneous straight-leg and straight-arm V distinguishes this from bent-knee sit-up, crunch, seated toe touch, and hanging leg raise."
+    }
+  }
+}

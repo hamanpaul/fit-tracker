@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the conventional deadlift bottom setup: a loaded bar rests on the floor in front of the shins, the hips hinge back, both knees bend moderately, and both hands grip the bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, aligned neck, torso, both arms and hands, both legs, and both planted feet are complete with no extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips sit behind the bar, the back remains flat and braced, the knees are flexed without collapsing inward, and the arms hang straight to the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single continuous straight bar spans both hand contacts at just outside the knees and terminates in two matching plate-and-sleeve assemblies on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, floor bar, plates, hands, shins, and feet use one coherent equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands directly contact the bar while the loaded plates contact the floor; the hips and feet form the visible braced lifting chain without a floating bar."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the torso from both arms, expose both hand grips and shins, and keep the floor bar and plate ends clear of the feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original uses bold rounded black forms, restrained white separations, plain white background, square canvas, and the same centered pictogram treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the floor-level bar, hinged torso, bent knees, planted feet, and large plate ends remain legible as a deadlift."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken shaft, asymmetric plate, duplicated limb, floating foot, or impossible bar-to-hand break is visible at either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar on the floor with hips hinged behind it distinguishes this from a squat, while the straight-arm floor setup distinguishes it from a bent-over row."
+    }
+  },
+  "image": "01-barbell-deadlift.png",
+  "image_sha256": "dd9f2e4d7fda594ac9429e5d5cbdf2607f1bb7bfd60906a970d502dd554bf6f7",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

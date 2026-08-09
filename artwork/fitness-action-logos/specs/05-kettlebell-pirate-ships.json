@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-pirate-ships",
+  "source_exercise_id": "Kettlebell_Pirate_Ships",
+  "slug": "kettlebell-pirate-ships",
+  "display_name_zh": "壺鈴-海盜船",
+  "exercise_en": "kettlebell pirate ships",
+  "variant_en": "right-side two-handed kettlebell rotational raise",
+  "phase_en": "top side-swing position with the single kettlebell raised to head height on the right while the torso rotates",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front rotational view that shows the wide stance, both hands on one kettlebell, trunk turn, and bell held beside the head",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet take a wide stable stance with both soles grounded",
+    "the torso rotates to the right while the pelvis remains controlled and the head follows the bell",
+    "both arms extend together from the waist toward the right side with hands joined on the handle"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held with both hands by its handle",
+    "the bell is raised to the right side around head height with its body clearly visible",
+    "no second kettlebell, cable, or barbell is present"
+  ],
+  "load_path_en": "The two-handed grip carries one kettlebell from the waist through trunk rotation to the right head-height position while both feet anchor the turn.",
+  "must_show_en": [
+    "one kettlebell at head height to one side",
+    "both hands joined on the same handle",
+    "a wide planted stance and visible torso rotation"
+  ],
+  "must_not_show_en": [
+    "a kettlebell held overhead or behind the head",
+    "one-handed swinging, a halo around the neck, or two kettlebells",
+    "feet leaving the floor or a stationary front raise"
+  ],
+  "confusion_set_en": [
+    "a kettlebell halo",
+    "a Russian twist",
+    "a kettlebell swing"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one top side position only: both hands must stay on one kettlebell at right head height with the torso visibly rotated and the wide stance grounded."
+}

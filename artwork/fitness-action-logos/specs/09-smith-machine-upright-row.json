@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-upright-row",
+  "slug": "smith-machine-upright-row",
+  "source_exercise_id": "Smith_Machine_Upright_Row",
+  "source_index": 77,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機直立划船",
+  "exercise_en": "smith machine upright row",
+  "variant_en": "standing two-arm Smith-machine upright row",
+  "phase_en": "top pull with both hands bringing the guided bar close to the chin while both elbows drive above the forearms",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one upright subject inside two Smith rails, both hands gripping one bar close to shoulder width near the upper chest and chin, both elbows high and flared, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays stationary and upright with both feet planted",
+    "both hands lift the same bar close to the body from the thighs toward the chin",
+    "both elbows remain higher than the forearms and point outward",
+    "both wrists stay below the elbows with no torso lean or leg drive"
+  ],
+  "equipment_cues_en": [
+    "one transverse Smith bar with both ends and plates travels vertically between two parallel rails",
+    "both hands visibly contact the bar at a shoulder-width pronated grip",
+    "the bar remains close in front of the torso and stops below the chin without crossing the neck"
+  ],
+  "load_path_en": "The Smith-guided bar load enters both hands and forearms, transfers through both high elbows into the shoulders and traps, while both feet anchor the stationary torso.",
+  "must_show_en": [
+    "both hands on one bar close to shoulder width",
+    "both elbows clearly above the forearms and flared outward",
+    "the bar close to the upper chest or chin in front of the body",
+    "both Smith rails, both bar ends, upright torso, and planted feet"
+  ],
+  "must_not_show_en": [
+    "one hand only, a straight-arm lateral or front raise, or a shoulder press",
+    "elbows below the wrists, a bar behind the neck, or a bar passing through the face",
+    "a curl with elbows pinned, torso lean, leg drive, seated posture, or missing hand",
+    "a free bar with no Smith rails or a cable handle"
+  ],
+  "confusion_set_en": [
+    "a Smith machine one-arm upright row",
+    "a Smith machine overhead shoulder press",
+    "a standing front raise",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the two-arm upright-row mechanics explicitly: both hands must grip one bar close to shoulder width, both elbows must be higher than the forearms and flared outward, and the bar must stay close to the torso just below the chin. Keep the body upright and stationary."
+}

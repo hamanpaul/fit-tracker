@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-posterior-tibialis-stretch",
+  "slug": "posterior-tibialis-stretch",
+  "source_exercise_id": "Posterior_Tibialis_Stretch",
+  "display_name_zh": "脛後肌伸展",
+  "exercise_en": "posterior tibialis stretch",
+  "variant_en": "seated belt-assisted foot-eversion stretch",
+  "phase_en": "the held end-range stretch with one extended heel lifted and the foot everted by a belt",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view of a subject pulling a belt around one extended foot toward the torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits on the floor with the torso upright and one leg extended",
+    "the extended heel stays lifted while the opposite leg remains bent and grounded",
+    "the extended foot rotates outward so the outside edge is drawn toward the subject"
+  ],
+  "equipment_cues_en": [
+    "one continuous belt, rope, or band loops around the extended foot",
+    "both hands hold the belt ends and pull them toward the torso without crossing the ankle joint",
+    "there is no foam roller, barbell, or machine cable"
+  ],
+  "load_path_en": "The belt tension travels from both hands around the extended foot to create outward eversion, while the seated pelvis and opposite leg stabilize the ankle stretch on the floor.",
+  "must_show_en": [
+    "one extended leg with the heel lifted",
+    "the foot visibly everted with its outside edge drawn inward toward the body",
+    "a continuous belt loop around the foot with both hands holding it"
+  ],
+  "must_not_show_en": [
+    "the foot turning inward as in a peroneal inversion stretch",
+    "a flat heel, a standing balance, or a hamstring-only stretch",
+    "a detached belt, belt through the ankle, or floating pelvis"
+  ],
+  "confusion_set_en": [
+    "a peroneal stretch",
+    "a seated hamstring stretch",
+    "a seated calf stretch",
+    "an ankle inversion stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the direction cue: the outside of the extended foot must be pulled toward the torso so the foot reads as everted, clearly opposite to an inversion-focused peroneal stretch."
+}

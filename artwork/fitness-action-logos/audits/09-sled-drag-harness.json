@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-drag-harness.png",
+  "image_sha256": "1181f82659bf88ec196b81256eb7d11bda97dad404cf6a0158d3870085203ec6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a forward-leaning walker with a broad harness, a single taut rear strap, and a loaded sled trailing behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two free arms, two legs, and both feet are complete and separated in the stride."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso leans along the strap, one knee drives forward, the other leg extends back, and both hip-knee-ankle chains are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded sled base, stacked weight plates, harness belt, rear ring, and one continuous strap form a connected topology with no hand-held handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear subject, sled runners, plates, harness, and strap share one consistent floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, the harness visibly wraps the hips or torso, and strap tension terminates at the sled front attachment and runners."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the harness belt, strap, free arms, staggered legs, sled base, and plate stack readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the series black rounded human and simplified-equipment treatment with generous white margins and no scene detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the sled, single strap, harness belt, forward lean, and walking stride remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show clean monochrome geometry without text, watermark, color, gradient, shadow, or broken strap segments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The broad body harness and free hands distinguish this from a sled push, hand-held drag, farmer carry, or standing cable belt pull."
+    }
+  }
+}

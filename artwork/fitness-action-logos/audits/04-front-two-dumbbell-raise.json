@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-two-dumbbell-raise.png",
+  "image_sha256": "236f447fb63d272accb8e5b126829530ee71cb91133acc3e8bdf058b2bec5efd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bilateral top front raise with both arms held straight forward at matching height and one compact dumbbell in each hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, upright torso, two distinct forward arms and hands, two legs, and two planted feet are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders flex forward symmetrically, elbows remain slightly soft, wrists stay aligned with the dumbbell handles, and hips and knees remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent dumbbell silhouettes each have a handle and matching weight blocks connected to one hand, with a visible gap between the two loads and no bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, splayed forward arms, paired dumbbells, and planted feet share one consistent projection and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell load connects through one hand, wrist, soft elbow, and shoulder while the stationary torso and both feet resist sway."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep the two arms and two dumbbell handles/weight blocks separate from one another and from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black rounded silhouette, featureless head, restrained white cuts, and clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two independent raised dumbbells, forward arms, upright torso, and both planted feet remain legible rather than forming a barbell."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain black and white shapes only, with no text, watermark, color, gradient, shadow, malformed glyph, or decorative object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bilateral straight-forward arms and two separated matching dumbbells distinguish this from an alternating raise, front plate raise, lateral raise, or shoulder press."
+    }
+  }
+}

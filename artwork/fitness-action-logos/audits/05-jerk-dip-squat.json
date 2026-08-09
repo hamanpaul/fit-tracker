@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jerk-dip-squat.png",
+  "image_sha256": "c23ef92bc835f1f29ea0d78b83540539457c4b2b2c59d8e8579f4c0251d6d6e6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render freezes a shallow vertical dip with both feet under the hips, a high front-rack bar, and high elbows; the short-dip geometry remains visible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both slightly flexed legs, and both planted feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees bend modestly under a nearly vertical torso, hips remain close beneath the shoulders, and elbows stay high beneath the front-rack bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell with balanced ends rests across the front shoulders; both hands grip the shaft and the bar stays in front of the neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Frontal bar axis, shoulder rack, upright torso, knees, and feet share one consistent perspective at original and 128px sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the front shoulders and both hands stabilize it while force travels through the small knee dip to both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators identify high elbows, hands, bar, torso, and both bent knees; the shallow dip remains visible after 128px reduction."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Heavy smooth black silhouette, round head, simple balanced barbell, and restrained white separators match accepted artwork."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the front-rack bar, high elbows, vertical trunk, slight knee bend, and feet-under-hips base remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both pixel reviews show clean monochrome artwork with no text, color, gradient, shadow, malformed glyph, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shallow vertical front-rack dip distinguishes this from a deep front squat, push-press dip, split jerk, and barbell back squat."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-star-jump.png",
+  "image_sha256": "c407114661ca4a38eaa68a82fae98e8242fe2ad66998f34fe527ac1cad3785ca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the centered airborne star position with arms and legs spread wide; the 128px view keeps the star-jump identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with separated hands, and two legs with separated feet are complete in both original and 128px images."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulder and hip chains radiate naturally from the centered trunk, with no twist, missing joint, or impossible bend in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment, platform, floor contact, or support appears in the original or compact image."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front airborne body remains one consistent projection with all four endpoints separated at both resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly off the floor and the spread limbs extend from the airborne trunk; no unsupported equipment or contact is present."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The centered trunk and white background leave all four limb directions and endpoints unobscured in original and 128px pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved bold black silhouette, white background, round head, and minimal interior detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the four-point star spread and airborne lack of floor contact remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, motion marks, color, scenery, platform, malformed glyphs, or stray objects appear in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "All four limbs spread from a centered airborne trunk distinguish this from jumping jack, squat jump, and split jump."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-drop-push",
+  "source_exercise_id": "Drop_Push",
+  "slug": "drop-push",
+  "display_name_zh": "落下爆發伏地挺身",
+  "exercise_en": "drop push",
+  "variant_en": "a low landing phase of a drop push between two platforms with the hands on the floor at shoulder width",
+  "phase_en": "the impact-absorption phase immediately after the hands drop from the platforms, with elbows flexed and the body held in a low push-up line",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view showing two low platforms flanking the athlete, both hands on the floor between them, and the body absorbing the drop",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and legs form a controlled push-up line with both elbows flexed to absorb the landing",
+    "both hands are now on the floor at shoulder width between the two platforms rather than on top of them",
+    "both toes remain on the floor behind the hips and the spine stays straight"
+  ],
+  "equipment_cues_en": [
+    "two separate low boxes or platforms stand 2 to 3 feet apart on either side of the hands",
+    "the floor is visibly below the platform tops and both palms contact the floor between the boxes",
+    "no raised hand handles, bench, or machine carries the chest"
+  ],
+  "load_path_en": "The hands absorb the drop on the floor while the toes and rigid trunk complete the push-up support; the two platforms define the fall and lateral boundaries.",
+  "must_show_en": [
+    "two low platforms with a clear gap",
+    "both hands on the floor between the platforms with elbows bent",
+    "a low rigid push-up body line with both toes grounded"
+  ],
+  "must_not_show_en": [
+    "a regular push-up with no platforms",
+    "both hands remaining on the boxes, a decline push-up, or a kneeling position",
+    "a depth jump, a clap push-up, or hands placed through a box"
+  ],
+  "confusion_set_en": [
+    "a decline push-up",
+    "a plyometric push-up",
+    "a depth jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both platforms visible on opposite sides and the hands visibly lower on the floor between them; show bent elbows absorbing the landing without arrows or text."
+}

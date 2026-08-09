@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-towel-triceps-extension",
+  "source_exercise_id": "Standing_Towel_Triceps_Extension",
+  "slug": "standing-towel-triceps-extension",
+  "display_name_zh": "徒手-站姿毛巾三頭伸展",
+  "exercise_en": "standing towel triceps extension",
+  "variant_en": "two-hand overhead towel extension against external resistance",
+  "phase_en": "top lockout with both hands holding one taut towel overhead and the elbows close",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing both hands on one towel overhead, both elbows close to the head, the taut towel direction, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "both upper arms remain close to the head and point vertically upward",
+    "both elbows are extended at the top while both hands share one towel",
+    "the hips, knees, and ankles stay still without a press dip or split"
+  ],
+  "equipment_cues_en": [
+    "one long towel is held by both hands above the head with a visibly taut resistance direction",
+    "both hand contacts share the same towel rather than separate weights",
+    "the towel remains a flexible fabric implement with no barbell, cable, or dumbbell"
+  ],
+  "load_path_en": "External resistance travels through the taut towel into both hand contacts, extended elbows, triceps, shoulders, and upright trunk while both feet brace the body.",
+  "must_show_en": [
+    "one towel held by both hands overhead",
+    "both close upper arms and straight elbows beside the head",
+    "a clear taut towel direction implying the partner resistance",
+    "both feet and the upright no-equipment stance"
+  ],
+  "must_not_show_en": [
+    "a dumbbell, barbell, cable, or two separate implements",
+    "a shoulder press with elbows flared or a towel shoulder stretch",
+    "a seated, kneeling, split, bent-over, or leaning stance",
+    "a loose towel with no hand contact or resistance direction"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell triceps extension",
+    "a standing overhead barbell triceps extension",
+    "a standing towel shoulder stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one towel and two hand contacts unmistakable: both elbows stay close to the head at overhead lockout, the towel is taut toward external partner resistance, and no weight or cable appears."
+}

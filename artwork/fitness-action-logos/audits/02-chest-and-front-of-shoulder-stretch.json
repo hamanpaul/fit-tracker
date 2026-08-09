@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-and-front-of-shoulder-stretch.png",
+  "image_sha256": "cadf00a064e0c85d39e6d1194c674e09062da0da09bca0d3e83ce0c8215dca15",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The silhouette shows a standing wide-grip shoulder pass with the pole visibly running behind the head rather than a press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two extended arms and hands, two legs, and both feet are complete with no missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders are abducted, both elbows stay extended, the feet are together, and the neck remains clear of the pole."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight transverse pole runs continuously through both hand contacts and is visibly occluded behind the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, wide pole, head overlap, hand contacts, and feet share one coherent front-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly wrap the same pole, both feet brace the floor, and the pole passes behind the head without touching the neck."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The head cleanly interrupts the pole with white clearance while both arms and hands remain separate and readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the wide pole, head overlap, extended arms, and feet-together stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pole behind the head with extended wide arms distinguishes this from an overhead press, front raise, or chest fly."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-v-bar-pullup",
+  "source_exercise_id": "V-Bar_Pullup",
+  "slug": "v-bar-pullup",
+  "display_name_zh": "徒手-V槓引體向上",
+  "exercise_en": "v-bar pullup",
+  "variant_en": "suspended neutral-grip V-bar pullup",
+  "phase_en": "top pull with the chest close to the V-handle, elbows flexed down and back, and the feet fully suspended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the overhead pull-up bar, centered V-handle attachment, two hands, raised chest, and feet clear of the ground",
+  "equipment_axis": "vertical",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the body hangs from the overhead attachment with both feet off the ground and the torso slightly reclined",
+    "both hands grip the two sides of one V-handle with a neutral orientation while both elbows pull down and back",
+    "the chest rises toward the V-handle and the head stays clear of the overhead bar"
+  ],
+  "equipment_cues_en": [
+    "one V-handle hangs from its center attachment on a separate overhead pull-up bar",
+    "both hands contact the two V-grips and the body has no seat, pad, or foot support",
+    "the overhead bar, V attachment, handles, and suspended load path remain visibly connected"
+  ],
+  "load_path_en": "The pull-up bar carries the V attachment, the attachment loads both neutral hands and flexed elbows, and the suspended body hangs with no ground contact.",
+  "must_show_en": [
+    "an overhead pull-up bar with a centered hanging V-handle and both hands gripping it",
+    "the chest close to the V-handle with both elbows bent down and back",
+    "both feet clearly suspended above the ground with no seat or thigh pad"
+  ],
+  "must_not_show_en": [
+    "a seated pulldown machine, thigh pad, low pulley, or feet touching the floor",
+    "a straight-bar wide grip, chin-up palms-up grip, dip, or hanging leg raise",
+    "a disconnected V attachment or a bar passing through the head"
+  ],
+  "confusion_set_en": [
+    "a V-bar pulldown",
+    "a standard pullup",
+    "a chin-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the V-handle hanging from the overhead bar and keep both feet visibly airborne; make the neutral two-hand grip and chest-to-handle top position unmistakable."
+}

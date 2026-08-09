@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-one-arm-triceps-extension",
+  "source_exercise_id": "Dumbbell_One-Arm_Triceps_Extension",
+  "slug": "dumbbell-one-arm-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(單手)",
+  "exercise_en": "dumbbell one-arm triceps extension",
+  "variant_en": "a standing single-arm overhead triceps extension with the dumbbell lowered behind the head",
+  "phase_en": "the bottom stretch with the upper arm vertical beside the head, elbow flexed, and one dumbbell behind the skull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing one upper arm beside the head, one bent forearm behind it, one dumbbell behind the head, and the free hand empty",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and the loaded upper arm remains vertical beside the head",
+    "only the loaded elbow bends so the forearm and dumbbell travel behind the head while the upper arm stays still",
+    "the opposite arm remains free at the side or lightly supports the loaded upper arm"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is connected to the loaded hand behind the head",
+    "the free hand is empty or supports the loaded upper arm without a second weight",
+    "the dumbbell stays on the rear side of the skull and no bench or bar is present"
+  ],
+  "load_path_en": "Both feet stabilize the standing body while the fixed upper arm transfers the single dumbbell load through the bent elbow and triceps.",
+  "must_show_en": [
+    "one dumbbell behind the head with one hand contact",
+    "a vertical upper arm beside the head and a clearly flexed elbow",
+    "an empty opposite hand and both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a shoulder-press lockout with the dumbbell above the head",
+    "two dumbbells, a barbell, or a lying skull crusher",
+    "the loaded upper arm moving away from the head or a bicep curl"
+  ],
+  "confusion_set_en": [
+    "a one-arm dumbbell shoulder press",
+    "a dumbbell skull crusher",
+    "a one-arm dumbbell bicep curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Place exactly one dumbbell behind the head with the upper arm vertical and elbow bent; the free hand must remain empty and no press lockout should appear."
+}

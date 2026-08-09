@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable rear delt fly, specifically the standing crossed high-pulley rear-delt fly.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak contraction with both straight arms pulled back and outward from the crossed start from a coherent three-quarter-front view that shows the upright torso, crossed cable paths, and both high pulleys. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with both feet planted, both arms remain straight as the shoulders move them back and outward, the elbows stay extended and the hands separate away from the front of the body, and the chest and torso remain stable while the rear shoulders contract. Equipment geometry: two high pulleys sit above the head on opposite sides, the left pulley cable connects to the right hand and the right pulley cable connects to the left hand, the two taut cables cross in front of the torso before reaching the hands, and both handles remain continuously connected to their opposite-side pulleys. Load and contact path: The two high pulleys load crossed taut cables through the opposite-side hands and straight arms into both rear shoulders, while both planted feet support the upright torso.
+
+Identity cues that must remain visible: two high pulleys and two continuous cables crossing in front of the body, both straight arms moving back and outward with one hand on each opposite-side handle, and an upright torso and both planted feet. The icon must be recognizable as a cable rear delt fly within three seconds and must not be confused with a dumbbell reverse fly, a cable chest crossover, and a cable face pull.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: same-side cables with no crossing, a cable chest crossover, face pull, or bent-elbow row, slack or disconnected cables, crossed arms through the torso, or missing handle, and dumbbells replacing the two cable paths; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve the crossed topology: left high pulley to right hand and right high pulley to left hand; show both straight arms opening back and outward at the rear-delt contraction.

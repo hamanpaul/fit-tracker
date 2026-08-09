@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-russian-twist.png",
+  "image_sha256": "37ae5b471f5bace9af5004494183c9d2da5fe6bedefbcb480435fc3382b8e557",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "37ae5b471f5bace9af5004494183c9d2da5fe6bedefbcb480435fc3382b8e557",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete holds a reclined V-sit with both bent feet elevated and the clasped hands rotated to one side of the torso; no implement or floor support touches the lifted legs."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "8de65590d873204569e8e8c168ec3921b72309ee75addce03982c902ddc5b29f",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: reclined torso, elevated bent legs, joined hands offset to one side, and compact V-sit silhouette remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the Russian-twist phase: torso reclined in a V-sit, feet elevated, and clasped hands rotated beside one hip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head/torso has two arms joined at the hands, two bent legs, and two elevated feet without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The trunk leans back, hips and knees flex evenly, feet stay elevated, and the shoulders/arms rotate as one coherent hand position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the movement is supported only by the athlete's reclined body and elevated feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side/three-quarter reclined body, hand offset, elevated legs, and implied floor plane share one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hips and trunk balance the body while both feet remain off the floor; clasped hands move freely with no external load or contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The joined hands are offset from the torso, both knees and feet are separated, and no limb or head is obscured by equipment or intersecting geometry."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black human silhouette, restrained white separators, plain square canvas, and centered negative space match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the reclined V, paired elevated feet, and hand rotation to one side remain recognizable as a Russian twist."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, equipment fragment, duplicated limbs, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clasped-hand torso rotation with both feet elevated distinguishes this from a bicycle crunch, sit-up, or V-sit hold."
+    }
+  }
+}

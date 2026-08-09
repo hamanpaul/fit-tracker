@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-press.png",
+  "image_sha256": "b2dbf87ac9215a2df4f0b983fd63d2f9d3d7f23bce1c891a51fee2672c47f221",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "A seated calf-press machine is readable from the supported torso, bent knees, shared foot platform, and raised heels."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms, both legs, and both feet are visible with no missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain slightly bent and stable while the ankles plantar-flex and the heels lift from the platform."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat/back, front foot platform, machine linkage, weight stack, and supporting frame form a distinct seated calf machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side body, seat, platform, linkage, and weight stack are rendered in a consistent three-quarter-side-to-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forefeet contact the shared platform, heel contours rise above it, and the back, hips, and seat provide fixed support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white separators keep both lower legs, feet, platform, and machine linkage readable despite the compact front assembly."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved black silhouette, white separation, plain white background, and square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the seated machine, weight stack, platform, bent knees, and raised-heel calf action remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels show no text, color, decorative scene, floating support, missing limb, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The compact seated calf machine and slightly bent knees distinguish this from a leg-press-machine calf press or standing calf raise."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rickshaw-carry",
+  "source_exercise_id": "Rickshaw_Carry",
+  "slug": "rickshaw-carry",
+  "display_name_zh": "人力車架負重行走",
+  "exercise_en": "rickshaw carry",
+  "variant_en": "loaded strongman frame carry with parallel handles",
+  "phase_en": "a mid-stride loaded walk with the frame held off the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front walking view that separates the upright torso, two parallel handles, low frame, visible load posts, leading foot, and trailing foot",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest stays high and the head faces forward with a braced neutral spine",
+    "both hands grip the two handles with straight but relaxed arms",
+    "one leg is clearly forward while the other trails in a controlled walking step"
+  ],
+  "equipment_cues_en": [
+    "two upright handles are rigidly joined to a low rectangular rickshaw frame",
+    "the frame carries matching low load masses and small rear support wheels below the handles",
+    "the frame is suspended from the athlete's grip rather than pushed from behind"
+  ],
+  "load_path_en": "The loaded frame pulls through both handles into the hands, shoulders, and braced trunk while alternating planted feet carry the frame and walking force.",
+  "must_show_en": [
+    "a visible mid-stride walking phase with one leading foot and one trailing foot",
+    "both hands on two parallel rickshaw handles",
+    "the low connected frame and its matching load masses held clear of the floor"
+  ],
+  "must_not_show_en": [
+    "a stationary rickshaw deadlift with both feet fixed",
+    "a prowler or sled being pushed from behind",
+    "a barbell, dumbbell, disconnected handle, or floating frame"
+  ],
+  "confusion_set_en": [
+    "rickshaw deadlift",
+    "farmer carry",
+    "prowler sprint"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two handle uprights and the low loaded frame visibly connected; the alternating foot placement must make this a carry rather than a lift."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-hip-circles",
+  "source_exercise_id": "Standing_Hip_Circles",
+  "slug": "standing-hip-circles",
+  "display_name_zh": "徒手-髖繞環(站姿)",
+  "exercise_en": "standing hip circles",
+  "variant_en": "single-leg supported hip-circle position",
+  "phase_en": "mid-circle hold with the unsupported knee lifted to hip height and opened to the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one hand on a vertical support, one planted balance foot, and the opposite knee lifted at roughly ninety degrees and opened outward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the support hand contacts a vertical post while the torso remains upright",
+    "one support foot stays planted under the hip",
+    "the opposite knee is lifted near hip height at about ninety degrees",
+    "the lifted thigh opens outward to show the hip-circle path without a squat or jump"
+  ],
+  "equipment_cues_en": [
+    "one simple vertical support post is held by one hand",
+    "the support is separate from the body and reaches the floor",
+    "no weights, cable, bench, or second support are present"
+  ],
+  "load_path_en": "Body weight travels through the single planted foot and the supporting hand stabilizes balance on the post while the raised hip moves the free leg through its circle.",
+  "must_show_en": [
+    "one planted foot and one lifted knee at hip height",
+    "the outward-opened thigh and ninety-degree knee position",
+    "one hand visibly holding a vertical support",
+    "an upright body with no external load"
+  ],
+  "must_not_show_en": [
+    "both feet planted in a squat or lunge",
+    "a side leg raise with a straight knee",
+    "a cable, dumbbell, barbell, or bench",
+    "a high-knee jump or a seated hip exercise"
+  ],
+  "confusion_set_en": [
+    "a standing hip flexor stretch",
+    "a standing side leg raise",
+    "a standing high-knee balance"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the hip-circle phase readable: one hand holds a vertical post, one foot balances on the floor, and the opposite knee is raised near hip height and opened outward. Keep the knee bent and the torso upright; do not draw a straight-leg side raise."
+}

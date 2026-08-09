@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-knee-across-the-body",
+  "source_exercise_id": "Knee_Across_The_Body",
+  "slug": "knee-across-the-body",
+  "display_name_zh": "膝跨體",
+  "exercise_en": "knee across the body",
+  "variant_en": "single-side supine lumbar rotation stretch",
+  "phase_en": "supine stretch hold with one leg straight, the opposite bent knee lowered across the midline, and one hand guiding that knee",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter top floor view that shows the supine trunk, one straight leg, one bent leg crossing the body, and the guiding hand",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies on the back with one leg extended straight on the floor",
+    "the opposite knee is bent and crosses over the midline toward the floor on the straight-leg side",
+    "one hand gently holds the crossed knee while the other arm rests out to the side and the head turns away"
+  ],
+  "equipment_cues_en": [
+    "no exercise equipment is present and the floor supports the back, straight leg, and shoulder",
+    "the guiding hand contacts the bent knee rather than a handle or prop",
+    "no bench, mat marking, cable, or weight is shown"
+  ],
+  "load_path_en": "The floor supports the supine trunk and straight leg while the guiding hand applies a gentle rotational contact to the crossed knee without lifting the pelvis.",
+  "must_show_en": [
+    "a supine floor position",
+    "one straight leg and one bent knee visibly crossing the body",
+    "a hand-to-knee contact with the other arm open to the side"
+  ],
+  "must_not_show_en": [
+    "both knees pulled to the chest, a seated twist, or a figure-four ankle lock",
+    "the pelvis lifted into a bridge or both legs straight",
+    "a bench, weight, strap, or unsupported floating torso"
+  ],
+  "confusion_set_en": [
+    "a supine spinal twist",
+    "a figure-four stretch",
+    "a lying knee-to-chest stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the crossed-knee identity in one clean floor silhouette: one leg straight, the other bent across the midline with a hand holding the knee down, and no hip lift."
+}

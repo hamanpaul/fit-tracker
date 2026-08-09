@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dips-chest-version",
+  "source_exercise_id": "Dips_-_Chest_Version",
+  "slug": "dips-chest-version",
+  "display_name_zh": "撐體胸",
+  "exercise_en": "chest-focused parallel-bar dip",
+  "variant_en": "a suspended chest-biased dip between parallel bars with the torso leaned forward and elbows slightly flared",
+  "phase_en": "the bottom stretch with the chest lowered, torso leaning about 30 degrees forward, and elbows bent and slightly away from the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view between two parallel bars showing both hands gripping the bars, the forward torso lean, and both feet suspended",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the body is suspended between the bars with both feet clearly off the ground",
+    "the torso leans forward about 30 degrees while both elbows flex and flare slightly to open the chest",
+    "both shoulders descend below the hands in a controlled bottom position without the hips touching a seat"
+  ],
+  "equipment_cues_en": [
+    "two separate parallel bars run front-to-back on either side of the torso",
+    "both hands visibly wrap the bar tops and the bars support the body through the shoulders",
+    "there is no seat, pad, cable, or machine frame around the athlete"
+  ],
+  "load_path_en": "The parallel bars carry the full body through both hand contacts; the forward torso and flexed elbows load the chest while the feet remain unsupported.",
+  "must_show_en": [
+    "two parallel bars with one hand on each bar",
+    "a forward-leaning suspended torso and slightly flared elbows",
+    "both legs hanging free with no floor or seat contact"
+  ],
+  "must_not_show_en": [
+    "an upright triceps dip with elbows pinned close",
+    "a seated dip machine or a bench-supported press",
+    "feet touching the floor, a cable, or a third support"
+  ],
+  "confusion_set_en": [
+    "a triceps-focused parallel-bar dip",
+    "a dip machine",
+    "a push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the forward lean and slight elbow flare as the chest identity cue; keep both bars and both hand contacts visible without adding a seat."
+}

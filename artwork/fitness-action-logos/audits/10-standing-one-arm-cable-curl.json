@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-one-arm-cable-curl.png",
+  "image_sha256": "74f2c8b393d4ab2c995277e705b2ab9223679d70e8eacb77bd87149465a82b1e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top one-arm cable curl with handle near the shoulder and free hand on the waist; the 128px view retains the same phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms, both legs, feet, working hand, and waist hand are complete and readable in both resolutions."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working upper arm stays beside the ribs with a flexed elbow, the free elbow bends to the waist, and both legs are planted without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley, one taut cable, and one handle are visible; the free hand is empty and no second line or handle appears in either size."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, pulley, cable, handle, and floor share one three-quarter front perspective in the original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cable visibly connects pulley to curled working hand, the free hand contacts the waist, and both feet contact the floor in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the curled arm, handle, cable, waist hand, and legs distinct; these cues remain at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels match the approved bold black silhouette, white background, rounded head, and minimal interior lines."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low pulley, single cable, curled hand, and waist hand remain legible as a one-arm cable curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, labels, color, background scene, malformed glyphs, or stray equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single cable topology and waist hand distinguish this from dumbbell curl, bilateral cable curl, and one-arm cable triceps extension."
+    }
+  }
+}

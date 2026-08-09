@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-two-arm-kettlebell-row.png",
+  "image_sha256": "57dced32eedf841d71db3fa8c912aeb118fd40b2f5275c8f2874e632fff84930",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the figure holds a clear hip hinge and pulls two separate kettlebells toward the abdomen with elbows behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, neutral torso, two shoulders and arms, two hands and kettlebells, two legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge with a long neutral back, knees remain softly bent, elbows travel behind the ribs, and both feet stay planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand connects to one independent kettlebell handle, with no bar, cable, bench, or other support attached."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, paired weights, hinged torso, and ground contacts retain one coherent projection at both resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each kettlebell loads through its handle, wrist, and bent arm into the shoulder and back while both feet anchor the hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, hands, bell handles, abdomen, thighs, and lower legs in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the canonical rounded black silhouette, minimal white limb separations, featureless head, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail keeps the hip hinge, two abdominal kettlebells, rearward elbows, and planted stance legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, malformed glyph, detached kettlebell, or extra limb appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hinged torso and two bells pulled to the abdomen distinguish this from an upright row, clean, and single-arm row."
+    }
+  }
+}

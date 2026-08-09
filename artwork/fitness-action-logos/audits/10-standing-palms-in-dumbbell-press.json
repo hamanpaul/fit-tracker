@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-palms-in-dumbbell-press.png",
+  "image_sha256": "4096f1b54bbc1a190a22fb92dba078574c1c305a6ea362ad1b54b5e28e0444db",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show two separate dumbbells in a bilateral neutral-grip overhead lockout with no bench; the 128px view retains the bilateral press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, and both feet are complete and readable in both inspected sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, palms face inward by the parallel handles, and the torso and legs remain upright without a dip in both views."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct dumbbells with separate handles and plate stacks are visible at matching height, with no connecting bar or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal three-quarter body and parallel dumbbell axes remain consistent and symmetrical in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly contacts one dumbbell, each arm stacks under its implement, and both feet contact the floor in both resolutions."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both dumbbells, hands, forearms, head, and legs; the two-implement topology survives the 128px reduction."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels use the approved monochrome bold silhouette, white background, round head, and restrained white lines."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px two separate matched dumbbells, two overhead arms, and the upright stance remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, background scene, malformed glyphs, or extra equipment appears in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two neutral-grip implements and no bench distinguish this from one-arm press, lateral raise, front raise, and Arnold press."
+    }
+  }
+}

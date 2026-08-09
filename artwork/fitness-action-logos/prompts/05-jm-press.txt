@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a JM press, specifically the bottom close-grip barbell JM press on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom lowering position with the close-grip bar near the upper chest and the tucked elbows flexed from a three-quarter front-side bench view that shows the supported head and upper back, close hand spacing, both bar ends, bar path near the upper chest, and tucked elbows. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and upper back rest on a flat bench with both feet planted on the floor, both hands use a close grip and both elbows stay tucked as the forearms remain nearly vertical, and the upper arms angle slightly toward the legs while the bar lowers toward the upper chest without touching the face. Equipment geometry: one straight barbell is held above the upper chest on the same bench axis, both hands contact the close section of the bar and the bar ends remain balanced, and a flat supported bench runs under the head, shoulders, and torso with no cable or machine. Load and contact path: The bar loads both close hand grips, tucked elbows, and triceps while the head, upper back, and both feet maintain stable bench-press contacts.
+
+Identity cues that must remain visible: a flat bench supporting the head and upper back, a close-grip bar directly above the upper chest with tucked elbows, and both planted feet and the short JM-press lowering path. The icon must be recognizable as a JM press within three seconds and must not be confused with a close-grip bench press, a lying triceps extension, and a skull crusher.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a wide-grip bench press or bar over the abdomen, the bar touching the forehead like a skull crusher, and a standing press, missing bench, or disconnected hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the JM geometry distinct: close hands, tucked elbows, forearms nearly vertical, upper arms angled toward the legs, and the bar close to the upper chest rather than the forehead.

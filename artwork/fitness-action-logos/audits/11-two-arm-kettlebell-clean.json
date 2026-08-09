@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-two-arm-kettlebell-clean.png",
+  "image_sha256": "a682fd87fd1fd0864c05b670456a2e674d2f0c0cefbfab96d04d80c1cc4f5c70",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, two separate kettlebells are visibly caught at the shoulders in a tall two-arm clean finish."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The figure has one head, continuous torso, two shoulders and arms, two hands around the kettlebell handles, two legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The wrists support the racked bells, elbows point down and forward, and the hips, knees, ankles, and upright spine form a plausible catch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand visibly connects to one independent kettlebell handle; the two bells remain separate with no bar, cable, or support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front three-quarter figure and both racked kettlebells keep matching scale and projection at original and thumbnail sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The two bells load through their handles into the wrists and bent elbows while both feet stabilize the standing catch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both handles, bell bodies, forearms, elbows, and chest so the rack contact remains readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the canonical black rounded silhouette, white separation language, featureless head, and empty white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, two distinct racked kettlebells and the upright catch remain visible without merging into the shoulders."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, malformed glyph, detached bell, or extra limb appears at either resolution."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder rack and two independent kettlebell handles distinguish the catch from a jerk, military press, and front squat."
+    }
+  }
+}

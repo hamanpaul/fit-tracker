@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine figure on an inclined bench in a rack at the paused bottom, with the loaded bar lowered toward the upper chest and both elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and neck, torso, both arms and hands, both legs, and both planted feet are complete with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and pelvis stay on the inclined pad, both elbows bend under the bar, both forearms are near vertical, wrists stack over elbows, and feet stay planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded bar spans both medium-width hand contacts and both plate pairs between rack uprights; its shaft remains below the head and clear of the neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, incline pad, rack, bar, plates, arms, and feet align in one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the bar over the upper-chest contact line while the incline bench supports the torso and the feet stabilize the base; the shaft is not floating or cutting through the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the incline pad, both elbows and forearms, medium hand spacing, bar, rack uprights, plates, and planted feet, with a clear head-to-bar gap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image has the established bold rounded black silhouette, restrained white separation, plain white background, square canvas, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, rack, upper-chest bar, flexed arms, and planted feet remain readable as an incline bench press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, malformed rack, broken shaft, duplicate hands, floating feet, or bar through head, neck, chest, or joints is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inclined pad and upper-chest bar line distinguish this from a flat press, while medium hand spacing and the rack distinguish it from a close-grip or shoulder press."
+    }
+  },
+  "image": "01-barbell-incline-bench-press-medium-grip.png",
+  "image_sha256": "724fd9876fb336fccf05ed4689a7fc1d19ca572f31388e5792ef487106b9fc76",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

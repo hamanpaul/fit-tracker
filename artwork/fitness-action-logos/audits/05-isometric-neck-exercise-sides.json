@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-isometric-neck-exercise-sides.png",
+  "image_sha256": "32b2d79abc323102f7086203153a48f0708b7042994b0b9746c7348a5b7c16c2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px a standing figure holds one palm against the side of the head while the head stays level; the unilateral side-pressure cue remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, neck, torso, both arms and hands, both legs, and both feet are complete; the relaxed opposite arm remains separate in both reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is bent outward, the head remains centered without a side tilt, the opposite arm hangs naturally, and both knees and feet are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the single direct palm-to-head contact is the only resistance interface."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, head, hand, and feet share one coherent frontal/three-quarter silhouette at original and 128px sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The palm visibly contacts the lateral head while the neck resists without movement, with both feet grounding the vertical body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white separation line identifies the palm and forearm at the head and keeps the relaxed arm distinct; the contact survives the 128px reduction."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, round featureless head, restrained white separator, and plain white square canvas match the accepted series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side-of-head palm, flared elbow, neutral head, and upright stance remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show only clean monochrome artwork with no text, color, gradient, shadow, malformed glyph, or extra object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One lateral palm contact with a neutral head distinguishes this from front/rear neck resistance, a side neck stretch, and a shoulder press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-drop-push.png",
+  "image_sha256": "cb45ad347ff92ad60323bae4cf6ce95f44b67e7babfed6cc0c2b2e60a1aef2c5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The low landing figure is in a rigid push-up line between two platforms, with both hands on the lower floor and elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The corrected actual pixels show one head, two arms and hands, two legs, and two separate feet/toes on the floor with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly bent to absorb impact, the trunk stays low and straight, the hips remain lifted, and both legs extend behind."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate low rectangular platforms flank the clear gap; both palms and both feet are on the floor between them, with no foot on a platform."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front body, hands, feet, two boxes, and floor use one consistent projection and shared floor line."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms absorb the drop on the floor while both toes support the rear of the rigid trunk; the platforms only define the lateral boundaries."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, bent elbows, torso, both rear feet, and each platform distinct in the low silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the rounded black pictogram treatment, featureless head, restrained white cuts, plain white background, square framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two flanking platforms, low body, two floor hands, bent elbows, and paired rear feet remain discernible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or platform-through-body artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired platforms with both hands and both toes on the lower floor distinguish this from a regular push-up, decline push-up, clap push-up, or depth jump."
+    }
+  }
+}

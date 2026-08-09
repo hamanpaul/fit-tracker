@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-glute-kickback.png",
+  "image_sha256": "4ae47010a9031091358885ef3929f9cea7562f79d7c48c576925bbc1c022c97f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a quadruped top right-leg kickback with the right thigh parallel to the floor, right knee bent, and right foot high."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, neutral torso, two straight supporting arms and hands, grounded left knee and lower leg, and lifted right leg with distinct shin and foot are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hands and the left knee support the body, the right hip extends behind the pelvis, and the right knee stays near 90 degrees with a vertical shin."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the floor is the only support plane and the open space below the raised shin makes the body-only topology explicit."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body and all floor contact points share one consistent view, with no hidden equipment or conflicting axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports both hands and the left knee, while the right glute extends the hip to lift the bent right shin and foot clear of the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both arm paths, the grounded knee, the right thigh-to-shin bend, and the raised foot without torso rotation or fusion."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black rounded silhouette, featureless head, restrained white cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px both floor hands, the grounded knee, the horizontal lifted thigh, bent raised shin, and airborne foot remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black shapes on white only, with no text, watermark, color, gradient, shadow, malformed glyph, or decorative object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-hand/one-knee floor support and bent raised leg distinguish this from a fire hydrant, straight-leg kickback, bird dog, or cable kickback."
+    }
+  }
+}

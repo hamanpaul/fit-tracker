@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bench dips, specifically the seated bench dip with both hands on the rear bench edge and hips lowered.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom dip with the elbows flexed near 90 degrees and the hips just in front of the bench from a three-quarter front view showing the bench behind the hips, both palms on its rear edge, bent elbows pointing down, and both legs extended forward. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips stay just in front of the bench edge while the torso remains close to vertical, both elbows bend near 90 degrees with the forearms pointing down and the elbows close to the ribs, and both legs extend forward with the heels grounded and the knees mostly straight. Equipment geometry: a single flat bench sits directly behind the torso and supports both hand contacts on its rear edge. Load and contact path: Both palms press into the bench edge to support the lowered body while the feet brace on the floor and the triceps control the elbow flexion.
+
+Identity cues that must remain visible: both hands visibly gripping the bench edge behind the hips, hips off the bench and lowered in front of its edge, and both elbows bent downward with both feet extended forward. The icon must be recognizable as a bench dips within three seconds and must not be confused with a parallel-bar triceps dip, a barbell bench press, and a push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hips sitting on the bench, feet tucked underneath, or hands on parallel bars, a bench press, push-up, or a torso lying on the bench, and straight locked elbows, missing palm contact, or a second bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the hands behind the hips on the same bench edge and show the hips clearly suspended in front of it; the two downward-bent elbows and forward heels must read as a bottom bench dip.

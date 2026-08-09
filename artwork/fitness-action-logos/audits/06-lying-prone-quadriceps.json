@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-prone-quadriceps.png",
+  "image_sha256": "77fcbdafa002d70fe97fe086d6596aef98bb4c30238bf09ff351184c9b5faffc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示主體俯臥、單膝屈曲使腳跟靠近臀部，helper 於膝與踝提供阻力；128px 仍清楚是 partner-assisted prone quadriceps stretch。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、兩條分離且向左伸出的主臂與雙手、一直腿、一本腿和雙腳均完整；上方兩段 helper 前臂只形成兩個手部接觸，沒有第二身體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "一側膝明顯屈曲、腳跟向臀部，另一髖膝踝沿地面伸直；helper 手分別在膝與踝，肩肘腕鏈條和膝髖方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "沒有機械、帶子或重量；軀幹、骨盆與伸直腿由同一地面支撐，helper contacts 與身體沒有不明器械連接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "俯臥主體、地面、屈腿和兩組 helper hand contacts 採一致三分之四後上方投影，遠近肢體分隔清楚。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "地面固定骨盆與伸直腿，主體嘗試伸直屈曲膝，helper 直接在膝與踝反向阻擋，等長負荷路徑可追蹤。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條主臂在左側彼此分開，屈腿與伸直腿由白色切線分離；helper 兩個接觸點位於屈腿上方且沒有黏合。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人物、白底、最少白色分隔線與寬安全邊界符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍看見俯臥姿勢、單膝屈曲、雙臂雙手、helper 兩點接觸與另一腿伸直。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸和 128px 無文字、邊框、陰影、漸層、彩色雜訊或多餘肢體生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "腳跟向臀部且 helper 同時握住膝踝、無機械滾筒的構圖，區別 prone leg curl、standing leg curl 與 lying glute stretch。"
+    }
+  }
+}

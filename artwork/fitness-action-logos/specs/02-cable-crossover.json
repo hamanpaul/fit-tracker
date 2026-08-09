@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Crossover",
+  "id": "02-cable-crossover",
+  "slug": "cable-crossover",
+  "display_name_zh": "纜繩-交叉",
+  "exercise_en": "cable crossover",
+  "variant_en": "standing high-pulley cable fly crossover",
+  "phase_en": "peak contraction with both handles crossed in front of the lower chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the standing body, two high pulleys, and cables crossing toward the hands",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands with one foot slightly forward and a small forward torso bend",
+    "both elbows stay softly bent while the arms sweep forward from the shoulders",
+    "both hands cross together in front of the lower chest",
+    "the torso and feet remain stable while the shoulders perform the fly"
+  ],
+  "equipment_cues_en": [
+    "one high pulley stands on each side above the head",
+    "a taut cable descends from each high pulley to the opposite hand",
+    "both handles cross in front of the lower chest at the contraction",
+    "the cables remain separate and clear of the head, neck, and torso"
+  ],
+  "load_path_en": "The two high pulleys load crossed cables into both hands and softly bent elbows, while the standing feet and braced torso resist the forward cable pull.",
+  "must_show_en": [
+    "both high pulleys with two cables crossing toward opposite hands",
+    "both hands and handles crossed in front of the lower chest",
+    "the staggered planted stance and slight forward torso lean"
+  ],
+  "must_not_show_en": [
+    "a seated cable chest press or a machine butterfly arm",
+    "arms held straight sideways like an iron cross",
+    "low pulleys, disconnected cables, or cables passing through the body",
+    "a single handle or a missing foot"
+  ],
+  "confusion_set_en": [
+    "a cable chest press",
+    "a dumbbell chest fly",
+    "a cable iron cross"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the high-pulley-to-opposite-hand topology and the two handles crossing in front of the lower chest; keep the elbows softly bent and the feet staggered."
+}

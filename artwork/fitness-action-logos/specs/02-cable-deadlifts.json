@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Deadlifts",
+  "id": "02-cable-deadlifts",
+  "slug": "cable-deadlifts",
+  "display_name_zh": "纜繩-硬舉",
+  "exercise_en": "cable deadlifts",
+  "variant_en": "standing double-cable deadlift",
+  "phase_en": "top position with the hips and knees fully extended and both handles at the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright athlete between two cable towers and both low cable paths",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are fully extended in a tall standing position",
+    "both feet are planted between the cable towers",
+    "the chest and head stay lifted with the spine neutral",
+    "both arms hang straight at the sides without rowing the handles"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits at the bottom of each cable tower",
+    "a taut cable runs from each low pulley to one hand handle",
+    "both handles hang beside the hips at the standing finish",
+    "the two cable towers remain outside the body without crossing the torso"
+  ],
+  "load_path_en": "The two low pulleys load taut cables and handles through both hands and straight arms into the extended hips and torso, while both planted heels transfer support to the floor.",
+  "must_show_en": [
+    "the upright top position with both handles beside the hips",
+    "two connected low-pulley cables, one on each side",
+    "both feet planted between the towers with a neutral torso"
+  ],
+  "must_not_show_en": [
+    "a barbell or dumbbell deadlift replacing the cables",
+    "a deep squat start with bent elbows or a cable row",
+    "one cable disconnected or a cable passing through the body",
+    "floating handles, feet, or missing cable towers"
+  ],
+  "confusion_set_en": [
+    "a barbell deadlift",
+    "a cable squat",
+    "a farmer carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the finished standing cable deadlift between two towers, with both low-pulley cables taut to handles at the hips and no barbell; keep the head and chest up."
+}

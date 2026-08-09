@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-supine-dumbbell-curl.png",
+  "image_sha256": "627f083c496b685922327b5decf3aec58b11023daaa352f9fc1b406a92acbcb8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示仰躺平凳、雙肘靠近軀幹固定、雙前臂屈曲把兩顆啞鈴帶向肩部；128px 仍可辨識 supine dumbbell curl。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、背部、雙上臂、雙前臂、雙手、雙腿與雙腳均完整；兩顆啞鈴分別接在左右手，沒有合併或額外手臂。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂貼近軀幹、肘關節固定、前臂屈曲向上，手腕與啞鈴保持中立到掌心向上的合理旋轉；雙足穩定地面。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩顆啞鈴有兩條獨立握把與重量片，沒有連接橫桿；平凳座面、兩組支柱與底腳形成完整支撐。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰躺人體、平凳、雙啞鈴與雙腳採一致三分之四前側投影，左右重量路徑相互獨立且不穿過軀幹。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "每隻手透過固定肘部彎舉一顆啞鈴，背部由凳面支撐，雙腳與地面穩定接觸，兩條負荷路徑均連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開雙前臂、胸腹、啞鈴和凳面，兩側握把與肘部沒有被軀幹遮成單臂。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角人物與啞鈴、白底、簡化凳架、無陰影與安全留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍看見仰躺平凳、兩個彎曲前臂、兩顆分離啞鈴與雙腳，沒有變成 chest press。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸及 128px 無文字、假字、邊框、漸層、陰影、彩色像素或啞鈴連接錯誤。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙肘靠身、前臂屈曲、雙啞鈴靠肩的路徑，清楚區別 lying triceps extension、barbell curl 與 supine dumbbell chest press。"
+    }
+  }
+}

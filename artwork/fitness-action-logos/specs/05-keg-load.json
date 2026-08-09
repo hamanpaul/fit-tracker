@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-keg-load",
+  "source_exercise_id": "Keg_Load",
+  "slug": "keg-load",
+  "display_name_zh": "酒桶負重",
+  "exercise_en": "keg load",
+  "variant_en": "chest-height keg carry toward a loading platform",
+  "phase_en": "mid-load with the cylindrical keg hugged high against the chest and the athlete extending through the hips and knees toward the platform",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front strongman view that shows the round keg against the chest, wrapped arms, planted feet, and a raised loading platform ahead",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly forward while both knees and hips extend beneath the load",
+    "both arms wrap around the keg with the forearms and hands visibly supporting its sides and underside",
+    "both feet are planted in a staggered strongman stance aimed toward the platform"
+  ],
+  "equipment_cues_en": [
+    "one large cylindrical keg is held horizontally high against the chest",
+    "the keg has a clear rounded end and continuous barrel body with no barbell plates",
+    "a simple raised loading platform stands ahead of the athlete without hiding the keg contacts"
+  ],
+  "load_path_en": "The arms and chest cradle the keg while hip, knee, and ankle extension drives the barrel toward the raised platform from both planted feet.",
+  "must_show_en": [
+    "a barrel-shaped keg hugged at chest height",
+    "both arms wrapped around and contacting the keg",
+    "a raised loading platform in front and a stable lifting stance"
+  ],
+  "must_not_show_en": [
+    "the keg carried on one shoulder or overhead",
+    "a round atlas stone, sandbag, or barbell substituted for the keg",
+    "a disconnected barrel, floating feet, or a platform behind the athlete"
+  ],
+  "confusion_set_en": [
+    "an atlas stone load",
+    "a bear-hug squat",
+    "a keg carry without a loading platform"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one unmistakable horizontal cylindrical keg at chest height and a simple platform ahead; show the wrap-and-lift contact rather than a shoulder carry."
+}

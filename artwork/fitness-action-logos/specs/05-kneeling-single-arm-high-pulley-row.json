@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-single-arm-high-pulley-row",
+  "source_exercise_id": "Kneeling_Single-Arm_High_Pulley_Row",
+  "slug": "kneeling-single-arm-high-pulley-row",
+  "display_name_zh": "跪姿單臂高位滑輪划船",
+  "exercise_en": "kneeling single-arm high pulley row",
+  "variant_en": "half-kneeling single-arm high-pulley row to the torso",
+  "phase_en": "top contraction with one handle at the lower ribs, the working elbow drawn down and back, and the opposite hand resting on the thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front half-kneeling view that shows the high pulley, one continuous cable-to-handle path, one working arm, and the opposite hand on the thigh",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one knee is grounded while the opposite foot is flat and the torso remains upright",
+    "the working elbow travels down and behind the torso with the handle at the lower ribs",
+    "the non-working hand rests on the front thigh and does not touch the cable"
+  ],
+  "equipment_cues_en": [
+    "one high pulley anchors one continuous cable to a single handle",
+    "the working hand visibly grips the handle while the cable stays connected through the pulley",
+    "no second handle, rope, barbell, bench, or bilateral grip is present"
+  ],
+  "load_path_en": "The high pulley loads one cable and handle into the working hand as the grounded knee and opposite foot stabilize the half-kneeling torso and the elbow rows to the ribs.",
+  "must_show_en": [
+    "one knee down and the opposite foot planted",
+    "one handle at the torso with a down-and-back working elbow",
+    "a continuous high-pulley-to-cable-to-handle-to-hand path"
+  ],
+  "must_not_show_en": [
+    "two working arms, a bilateral rope row, or a kneeling cable crunch",
+    "a disconnected cable, straight-bar attachment, seated bench, or both knees off the floor",
+    "the non-working hand gripping a second handle"
+  ],
+  "confusion_set_en": [
+    "a kneeling bilateral high-pulley row",
+    "a single-arm kneeling lat pulldown",
+    "a kneeling cable crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the unilateral topology unmistakable: one high pulley feeds one cable and one handle to the working hand at the ribs, while the opposite hand rests on the thigh and one knee remains grounded."
+}

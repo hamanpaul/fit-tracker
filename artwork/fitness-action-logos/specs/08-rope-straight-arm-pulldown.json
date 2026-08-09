@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rope-straight-arm-pulldown",
+  "source_exercise_id": "Rope_Straight-Arm_Pulldown",
+  "slug": "rope-straight-arm-pulldown",
+  "display_name_zh": "纜繩-下拉(繩索直臂)",
+  "exercise_en": "rope straight-arm pulldown",
+  "variant_en": "standing high-pulley rope pulldown with locked elbows",
+  "phase_en": "the bottom lockout with both rope ends beside the thighs and the torso slightly hinged",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the high pulley, taut cable, two-ended rope, straight arms, slight hip hinge, staggered feet, and thigh-level hands",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips hinge slightly with a long neutral spine and connected head and neck",
+    "both elbows stay fully straight as the shoulders pull the rope down",
+    "the feet use a staggered planted stance beneath the cable line"
+  ],
+  "equipment_cues_en": [
+    "a high pulley anchors one continuous cable to a two-ended rope attachment",
+    "both rope ends remain separate in the hands beside the thighs at lockout",
+    "the cable and rope path stays in front of the body without crossing the neck or joints"
+  ],
+  "load_path_en": "The high pulley tensions the rope into both straight arms and shoulders while the hinged trunk and staggered feet stabilize the downward pull.",
+  "must_show_en": [
+    "a high pulley and continuous taut cable",
+    "two rope ends held separately by straight arms beside the thighs",
+    "a slight hip hinge with both feet planted"
+  ],
+  "must_not_show_en": [
+    "bent elbows, a low pulley, or a disconnected rope",
+    "a barbell, overhead triceps position, or rope passing through the torso",
+    "an upright curl with the hands near the shoulders"
+  ],
+  "confusion_set_en": [
+    "cable pulldown",
+    "straight-arm bar pulldown",
+    "rope triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both rope ends distinct at thigh level and both elbows visibly locked; the high pulley-to-rope path must be continuous and taut."
+}

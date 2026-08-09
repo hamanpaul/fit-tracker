@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a isometric wipers push-up, specifically the left-loaded side-to-side push-up wiper.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom lateral weight-shift phase with the left elbow flexed and the right arm extended from a three-quarter front floor view that shows the straight body, hands just outside the shoulders, and the asymmetric side-loaded arms. The body must be anatomically coherent and mechanically believable. Body mechanics: the body stays straight from head through hips to both toes in a high push-up, the left elbow is flexed as the chest shifts toward the left hand while the right arm stays long, and both hands are just outside shoulder width and both toes contact the floor. Equipment geometry: no external equipment is used, both hands press directly into the floor as the only upper-body contacts, and the floor plane remains clear beneath the straight body. Load and contact path: The left hand and flexed elbow receive the shifted chest load while the right hand remains extended as a stabilizing contact, with both toes grounded.
+
+Identity cues that must remain visible: a straight high-push-up body line, one flexed elbow with the chest shifted toward that side, and two hands just outside the shoulders and both floor toes. The icon must be recognizable as a isometric wipers push-up within three seconds and must not be confused with a standard push-up, a side plank, and a mountain climber.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: kneeling, sagging hips, or a raised foot, both elbows flexed symmetrically like a standard push-up, and a side plank, mountain climber, or equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze the left-loaded bottom position rather than showing alternating phases; the asymmetric flexed-left/extended-right arm geometry must survive at icon size.

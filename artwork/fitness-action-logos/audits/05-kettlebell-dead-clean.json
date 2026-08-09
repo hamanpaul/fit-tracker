@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-dead-clean.png",
+  "image_sha256": "c342c3b32caf67fa117b316f992413fea953dbd886749c542dc7bce04c270986",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a one-hand kettlebell dead clean first pull: a flat hip hinge, moderately bent knees, and one bell just above the floor between planted feet; the hinge-and-low-bell cue remains at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two arms, two legs, and two separate feet without extra limbs or fused joints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine line is flat through the hinge, hips sit behind the knees, knees are moderately flexed, and both ankles resolve into grounded feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell has a continuous handle-to-bell silhouette, with the working hand visibly on the handle and no second weight, bar, or anchor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, bell, handle, and planted feet share one depth direction; the bell is not paired with a conflicting frontal bar view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working arm runs directly to the handle, the bell stays close to the shin, both feet support the pull, and a small white gap below the bell shows it has just left the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the working arm from the near leg and keep the handle and bell visible between the feet; the low bell and hand contact survive at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon keeps the batch's rounded black silhouette, minimal white separation cuts, plain white square background, and simplified kettlebell geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the low one-hand bell, flat hinge, bent knees, and two-foot base remain visible, including the small under-bell white separation."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, floor line, second weight, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-hand bell just clearing the floor distinguishes the dead clean from the already-airborne hang clean, while the static close path avoids a swing reading."
+    }
+  }
+}

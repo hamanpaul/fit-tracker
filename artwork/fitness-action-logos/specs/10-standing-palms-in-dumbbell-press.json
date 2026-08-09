@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-palms-in-dumbbell-press",
+  "source_exercise_id": "Standing_Palms-In_Dumbbell_Press",
+  "slug": "standing-palms-in-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(站姿掌心朝內)",
+  "exercise_en": "standing palms-in dumbbell press",
+  "variant_en": "bilateral neutral-grip dumbbell overhead press",
+  "phase_en": "top lockout with two dumbbells overhead and both palms facing inward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing two separate dumbbells overhead, both neutral palms, the head between the arms, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains vertical with the feet shoulder-width apart",
+    "both arms press straight overhead with the elbows locked or nearly locked",
+    "both palms face inward in a neutral grip and the head stays between the arms",
+    "the hips, knees, and ankles remain extended without a dip, lean, or split"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand with both hand contacts visible",
+    "both dumbbells finish overhead at matching height with their handles vertical",
+    "the pair follows parallel overhead paths with no connecting bar or cable"
+  ],
+  "load_path_en": "Each neutral-grip dumbbell loads one hand through a straight arm and shoulder into the braced trunk, while both feet transfer force to the floor.",
+  "must_show_en": [
+    "two distinct dumbbells at matching overhead height",
+    "both neutral hand contacts and both straight arms",
+    "the head clear between the raised arms",
+    "both feet and the strict no-leg-drive stance"
+  ],
+  "must_not_show_en": [
+    "one dumbbell, alternating arms, or a supported bench",
+    "a lateral raise, front raise, or Arnold rotation",
+    "a barbell, cable, or missing weight",
+    "a seated, kneeling, split, leaning, or push-press posture"
+  ],
+  "confusion_set_en": [
+    "a standing palm-in one-arm dumbbell press",
+    "a standing dumbbell lateral raise",
+    "a standing dumbbell Arnold press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bilateral neutral-grip identity explicit: two separate dumbbells, both palms facing inward, both elbows locked overhead, upright feet-planted torso, and no bench or alternating arm."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell thruster, specifically the double-kettlebell squat-to-overhead thruster.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the late drive from a front squat as both kettlebells travel overhead with the hips and knees extending from a three-quarter front transition view that shows both kettlebells rising overhead from a shallow squat, both hands, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete drives upward from a shallow front squat with the chest upright and both heels planted, both arms press together toward overhead lockout while the hips and knees finish extending, and the two elbows and shoulders remain symmetrical under their separate kettlebells. Equipment geometry: exactly two kettlebells are held at separate hands and travel from the shoulders toward overhead, both rounded bell bodies and handles are visible without merging into one bar, and no barbell, dumbbell, bench, or third weight is present. Load and contact path: The planted feet drive the squat extension through the hips and knees into both shoulders, hands, and kettlebells rising on parallel vertical paths.
+
+Identity cues that must remain visible: two separate kettlebells in a simultaneous overhead drive, a shallow squat or rising leg-drive position beneath the press, and both feet grounded and both hands connected to their own bells. The icon must be recognizable as a kettlebell thruster within three seconds and must not be confused with a double-kettlebell strict press, a kettlebell front squat, and a kettlebell seesaw press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated press, a single kettlebell, or one bell held at the side, a deep static goblet squat without an overhead drive, and a barbell, dumbbells, crossed arms, or disconnected equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the squat-to-press linkage in one frozen late-drive moment: knees and hips are extending from a shallow squat while two distinct kettlebells rise together overhead.

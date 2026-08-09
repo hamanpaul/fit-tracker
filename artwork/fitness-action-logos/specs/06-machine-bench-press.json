@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-machine-bench-press",
+  "slug": "machine-bench-press",
+  "source_exercise_id": "Machine_Bench_Press",
+  "display_name_zh": "機械-臥推",
+  "exercise_en": "machine bench press",
+  "variant_en": "seated chest press machine with the handles pressed forward",
+  "phase_en": "top press with both machine handles nearly extended in front of the chest and the back supported",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front machine view that shows the seated torso, backrest, two independent handles, the weight lever or stack, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back and pelvis against the machine backrest and both feet planted on the floor or foot support",
+    "both upper arms begin near horizontal beside the torso and both elbows extend forward as the handles reach the press position",
+    "both hands use a palms-down grip on separate handles while the head and chest remain upright"
+  ],
+  "equipment_cues_en": [
+    "a seated chest-press machine has a backrest, seat, two independent forward handles, and a connected lever or weight stack",
+    "each hand contacts one handle and both handle paths move forward without merging through the torso",
+    "the frame and foot support carry the machine load while the handles remain in front of the chest"
+  ],
+  "load_path_en": "Both hands press the independent handles through the elbows and chest while the backrest, seat, and feet stabilize the athlete and the levers transfer load to the stack",
+  "must_show_en": [
+    "an upright seated athlete against a backrest",
+    "two separate machine handles with both hands and nearly extended elbows",
+    "the seat, foot contacts, and connected machine lever or weight stack"
+  ],
+  "must_not_show_en": [
+    "a free barbell over a flat bench",
+    "a leverage chest press with hidden independent paths",
+    "handles above the head like a shoulder press",
+    "a handle, cable, or frame passing through the chest"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a leverage chest press",
+    "a seated machine shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the athlete upright against a backrest with two distinct handles pressing straight forward at chest height; expose the lever or stack connection and both planted feet."
+}

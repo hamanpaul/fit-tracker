@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-kettlebell-snatch",
+  "source_exercise_id": "Double_Kettlebell_Snatch",
+  "slug": "double-kettlebell-snatch",
+  "display_name_zh": "壺鈴-雙抓舉",
+  "exercise_en": "double kettlebell snatch",
+  "variant_en": "a two-kettlebell snatch at the end of the hip-driven overhead lockout",
+  "phase_en": "the late hip-drive lockout with both kettlebells rising directly from the swing into overhead arms, without a shoulder rack",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing both kettlebells overhead, a wide planted stance, fully extended hips, and no rack pause at the shoulders",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees extend powerfully from a wide stance after the kettlebells swing between the legs",
+    "both arms extend overhead in one uninterrupted pull with no shoulder rack or separate press phase",
+    "the torso rises tall and both kettlebells stay outside the forearms at the lockout"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells have visible handles and rounded bodies directly above the hands",
+    "the bells are held overhead with no bar connecting them and no shoulder-level resting position",
+    "the wide stance and hip-drive line from the floor to both hands remain visible"
+  ],
+  "load_path_en": "The floor drives both legs and hips, which transmit the swing through the hands into the two kettlebells in one continuous path to overhead lockout.",
+  "must_show_en": [
+    "two kettlebells overhead with both hand contacts",
+    "fully extended hips and a wide planted stance after a swing",
+    "no shoulder rack between the legs and the overhead bells"
+  ],
+  "must_not_show_en": [
+    "a rack-position jerk or push press",
+    "one kettlebell, a barbell snatch, or a dumbbell press",
+    "a split stance, bent hanging arms, or kettlebells resting on the shoulders"
+  ],
+  "confusion_set_en": [
+    "a double kettlebell jerk",
+    "a double kettlebell push press",
+    "a double kettlebell overhead carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Avoid a rack or split stance; the two bells must read as rising from the hip-driven swing straight to the overhead lockout."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-russian-twists.png",
+  "image_sha256": "000fc8f3a58c877035b6a680dc0d809b43af0a29f3d94a5ebd6cac38cab2fdb8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "A stability-ball cable Russian twist is readable from the elevated hips, both-hand handle, and arms swept across the torso away from the pulley."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, both arms and hands on one handle, both bent legs, and both feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is supported over the ball, hips are elevated, knees are bent, and the shoulders and arms show the quarter-turn reach."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One stability ball, one side middle pulley, one cable, and one handle held by both hands are distinguishable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side/three-quarter-side body, ball, handle direction, and pulley line use a consistent profile perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the single handle, the cable runs taut toward the pulley where unobscured, the back contacts the ball, and both feet ground the pose."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The torso naturally occludes part of the cable, but the handle, arms, pulley-side cable segment, ball, and foot contacts remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the monochrome silhouette language, white separation treatment, and clean white square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the ball, elevated body, crossed arms, single handle, cable, and side pulley remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative background, missing limb, duplicate limb, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball-supported elevated posture and cable-driven two-hand rotation distinguish it from a floor twist, standing woodchop, or kneeling crunch."
+    }
+  }
+}

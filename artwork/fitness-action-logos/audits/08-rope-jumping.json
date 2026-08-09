@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rope-jumping.png",
+  "image_sha256": "953a6c355edf56fbd2e1c4e36dfc3b0fe716738c3c50c556ba2da0185254de2d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "953a6c355edf56fbd2e1c4e36dfc3b0fe716738c3c50c556ba2da0185254de2d",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete is airborne with both hands on separate handles and one continuous rope making a readable overhead-and-under-feet loop; the body, handles, rope, and paired feet have generous separation."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "23f144bce8c5546d1135e676b9bf5f592f8333c432607cc5ffdb2b90f2c0e782",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the overhead arc, lower rope arc, two hand contacts, airborne legs, and compact jumping silhouette remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the airborne two-hand jump-rope phase, with the rope completing a loop over the head and under both feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head and torso, two arms with separate handles, two bent legs, and two feet are visible without duplicate or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and wrists angle naturally toward the handles, hips and knees flex for the jump, and both ankles/feet clear the lower rope."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous rope visibly connects both handles and traces the full overhead and lower loop; no extra cable or support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing athlete, paired handles, rope loop, and airborne feet share one centered square viewpoint and consistent scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The rope is driven from both hand contacts while the feet are suspended inside the loop, with no ground contact or unrelated support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The rope stays clear of the head, neck, torso, and joints; both hands, both handles, both feet, and the loop remain separately readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, restrained white separators, plain white square canvas, and centered margins match the established logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the compact athlete, overhead/lower rope loop, and airborne feet still read immediately as jump rope."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra person, broken rope segment, malformed handle, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The closed rope loop around an airborne two-hand jumper distinguishes this from a jumping jack, high-knee run, or rocket jump."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lying one-arm lateral raise, specifically the prone one-arm dumbbell lateral raise on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top raise with one dumbbell arm lifted sideways to shoulder height while the chest stays on the bench from a three-quarter rear view that shows the prone chest on the flat bench, one arm raised laterally with a dumbbell, the free hand holding the bench leg, and both legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face down with the chest and pelvis supported by a flat bench and both legs extended or braced, one shoulder abducts so the dumbbell arm rises sideways to roughly shoulder height with a slight elbow bend, and the opposite hand grips a bench leg for stability while the raised arm remains independent and the torso stays still. Equipment geometry: one distinct dumbbell is held in the raised hand with a visible handle-to-hand contact, the flat bench and one bench leg provide the support contact for the free hand, and no second dumbbell is present and the raised weight remains outside the torso. Load and contact path: The raised hand lifts one dumbbell through the shoulder while the chest and pelvis load the bench, and the free hand braces against the bench leg.
+
+Identity cues that must remain visible: one dumbbell in the laterally raised hand at shoulder height, the opposite hand visibly gripping a bench leg, and the prone torso on the flat bench with both legs complete. The icon must be recognizable as a lying one-arm lateral raise within three seconds and must not be confused with a lying rear-delt raise, a standing lateral raise, and a prone one-arm row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two dumbbells or a barbell, a seated or standing lateral raise, a rear-delt raise with both arms, and the raised arm passing through the bench or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show exactly one dumbbell raised sideways and the opposite hand gripping the bench leg; keep the chest face down and do not add a second weight.

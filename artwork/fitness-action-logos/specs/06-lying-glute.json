@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-glute",
+  "slug": "lying-glute",
+  "source_exercise_id": "Lying_Glute",
+  "display_name_zh": "徒手-臥姿臀部伸展",
+  "exercise_en": "partner-assisted lying glute stretch",
+  "variant_en": "supine crossed-leg glute isometric with partner knee and ankle support",
+  "phase_en": "isometric hold with one hip flexed and externally rotated, the foot over the opposite hip, and the helper holding the knee and ankle",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter top-front floor view centered on the supine athlete's crossed bent leg, supporting leg, pelvis, and two minimal helper contacts",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the main athlete lies supine with the back and pelvis supported on the floor and both arms resting beside the torso",
+    "one leg stays extended on the floor while the other hip flexes and rotates so its foot passes over the opposite hip and its lower leg points across the body",
+    "one helper hand steadies the bent knee and a second helper hand holds the ankle without showing a second full partner body"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the athlete's back, pelvis, and straight leg",
+    "two simplified partner hand contacts control the working knee and ankle with no machine, strap, or other equipment"
+  ],
+  "load_path_en": "The athlete attempts to push the crossed leg toward the helper while the helper resists at the knee and ankle, and the floor stabilizes the pelvis",
+  "must_show_en": [
+    "both of the athlete's arms and both legs",
+    "one bent leg crossed with its foot over the opposite hip and its lower leg perpendicular across the body",
+    "two distinct helper hand contacts at the working knee and ankle"
+  ],
+  "must_not_show_en": [
+    "a second complete person or extra legs",
+    "both knees folded in a butterfly stretch",
+    "a hamstring stretch with the leg straight overhead",
+    "helper hands at the shoulders instead of the working knee and ankle"
+  ],
+  "confusion_set_en": [
+    "a supine figure-four stretch",
+    "a lying crossover",
+    "a lying hamstring stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one main athlete only; use exactly two small helper hand contacts at the bent knee and ankle, with the foot visibly crossing over the opposite hip."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Shoulder_Press",
+  "id": "02-cable-shoulder-press",
+  "slug": "cable-shoulder-press",
+  "display_name_zh": "纜繩-肩推",
+  "exercise_en": "cable shoulder press",
+  "variant_en": "standing double-low-pulley overhead shoulder press",
+  "phase_en": "top press with both elbows extended and both handles directly overhead",
+  "view_family": "front",
+  "view_description_en": "a coherent front view of the standing athlete centered between two cable towers and two overhead handles",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands directly between the two uprights with both feet planted",
+    "both hands hold the cable handles at shoulder height before pressing",
+    "both elbows extend as the handles travel vertically overhead",
+    "the head and chest remain lifted with the torso upright"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits at the bottom of each upright",
+    "one taut cable runs from each low pulley to one hand handle",
+    "both handles rise separately over the shoulders without crossing the body",
+    "the two cable towers stay outside the athlete"
+  ],
+  "load_path_en": "The two low pulleys load taut cables and handles through both hands and extending elbows into the shoulders, while both planted feet stabilize the upright torso.",
+  "must_show_en": [
+    "the standing body centered between two cable towers",
+    "both separate low-pulley cables connected to both hands",
+    "both handles directly overhead with elbows extended",
+    "head and chest lifted and both feet planted"
+  ],
+  "must_not_show_en": [
+    "dumbbells or a barbell replacing the two cables",
+    "a lateral raise, front raise, or single-arm press",
+    "crossed cables, handles disconnected from the pulleys, or bent torso",
+    "missing tower, hand, elbow, or foot"
+  ],
+  "confusion_set_en": [
+    "a dumbbell shoulder press",
+    "a cable lateral raise",
+    "a cable chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a front view centered between two uprights; keep one low-pulley cable on each side connected to a separate handle pressed straight overhead with palms forward."
+}

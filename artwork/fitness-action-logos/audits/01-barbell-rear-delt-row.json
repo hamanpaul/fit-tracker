@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a loaded barbell pulled to the upper chest with a near-parallel hinged torso, wide hands, and elbows flared outward into a clear rear-delt T shape."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms and hand contacts, both legs, and both planted feet are complete with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays nearly parallel to the floor with a natural back, knees are only slightly bent, elbows flare away from the ribs, and the forearms pull the bar without a curl."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight loaded bar spans the wide hand contacts, reaches the upper chest, and terminates in two aligned plate-and-sleeve ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front side-biased body, bar axis, plate ends, hands, legs, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands directly contact the bar as the hinged feet and braced torso provide the base; the bar is pulled toward the upper chest rather than floating or touching the torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose both flared elbows, wide grips, bar shaft, upper chest target, knees, feet, and both plate ends without merging the arms into the bar."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses bold rounded black silhouettes, restrained white separation, plain white background, square framing, and centered margins consistent with the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the horizontal torso hinge, wide bar, flared elbows, and upper-chest pull remain readable as a rear-delt row."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken bar, malformed plates, extra limbs, floating feet, or bar through the torso appears at either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The near-parallel torso and flared T-shaped elbows distinguish this from a tucked row, upright row, shrug, or standing curl."
+    }
+  },
+  "image": "01-barbell-rear-delt-row.png",
+  "image_sha256": "4c47fab876e7e3683eb65214620811e2de5bdd7820adb3224dfb09cf2819ec2a",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

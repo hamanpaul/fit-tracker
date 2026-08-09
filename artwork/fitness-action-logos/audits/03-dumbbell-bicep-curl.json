@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-bicep-curl.png",
+  "image_sha256": "a1c8ef00e07d71a903e2aab4b6dc212b427a07e2845129642ff5e38a66be6339",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The upright figure holds two dumbbells at simultaneous peak curl beside the shoulders, with both elbows close to the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two bent arms with two hands, two legs, and two feet with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex while the upper arms remain down at the sides, the trunk is upright, and the hips, knees, and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells with visible handles and plate stacks connect directly to the two curled hands; no bar joins them."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, two dumbbells, arms, legs, feet, and floor share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet carry the standing load while simultaneous elbow flexion transfers force from both hands into the two shoulder-level dumbbells."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, handles, plate stacks, elbows, legs, and feet from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same rounded black pictogram, featureless head, restrained white separation, white background, and centered square."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px both shoulder-level weights, simultaneous curls, upright torso, and grounded feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two simultaneous supinated curls with elbows pinned distinguish this from a hammer curl, shoulder press, or high-elbow upright row."
+    }
+  }
+}

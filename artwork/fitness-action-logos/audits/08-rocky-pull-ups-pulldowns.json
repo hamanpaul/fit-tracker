@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rocky-pull-ups-pulldowns.png",
+  "image_sha256": "a9ca315929593d9b9c679b8b77cd3a49372fddcddbc23ae38d636489b45006f5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "a9ca315929593d9b9c679b8b77cd3a49372fddcddbc23ae38d636489b45006f5",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both wide overhand hands grip one bar, both elbows are bent down, the torso rises toward the bar in front of the upper chest, and both legs/feet hang suspended below the pelvis with a clear head-to-bar gap."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "6074c02c4b20c4bfed66ccd53d7b1fd829ec417b769edce2f2e987fe059aedca",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the wide bar and hands, bent elbows, torso below the bar, and airborne joined feet remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top wide-grip front-chest pull phase with the chest approaching the bar and both feet clearly off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A connected head/neck-to-torso silhouette has two arms with hand contacts, two bent legs, and two distinct suspended feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The wide shoulders lead to bent elbows pulling down, wrists remain on the bar, the torso leans slightly back, and knees/ankles stay together below the pelvis."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight horizontal bar spans both wide overhand grips and is flanked by two vertical supports; no extra bench or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The suspended front view keeps the bar, supports, hands, shoulders, torso, and dangling legs on one coherent vertical axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers through both overhand hands, bent elbows, and depressed shoulders into the supported pull-up bar while feet remain airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar stays in front of the upper chest with a visible white safety gap from the head/neck; both hands, elbows, torso, legs, feet, and supports remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series monochrome silhouette, restrained abdominal separators, plain square canvas, and simple equipment framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar, wide grips, bent elbows, torso lean, and suspended legs remain recognizable as the front pull phase."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, bar-through-head/neck artifact, duplicated limbs, or malformed support."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide overhand grip, front-chest bar, bent-elbow top position, and airborne feet distinguish this from a behind-neck pull-up, seated pulldown, or straight-arm hang."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "06-medicine-ball-scoop-throw",
+  "slug": "medicine-ball-scoop-throw",
+  "source_exercise_id": "Medicine_Ball_Scoop_Throw",
+  "display_name_zh": "藥球-鏟式拋擲",
+  "exercise_en": "medicine ball scoop throw",
+  "variant_en": "standing semi-squat medicine-ball scoop throw behind the body",
+  "phase_en": "late upward drive immediately before release, with the ball overhead and both hands still guiding it behind the crown",
+  "view_family": "front",
+  "view_description_en": "a straight front view showing one athlete in a visible semi-squat with both knees bent, both complete arms symmetrically driving one ball overhead, and both heels unloading from the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete rises from a semi-squat with the hips and knees extending and the torso opening upward",
+    "both arms sweep from low in front to overhead with both elbows nearly straight",
+    "both feet remain readable as the heels unload at the peak while the head stays clear of the ball path"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is held by both hands above and slightly behind the head",
+    "both hand contacts guide one continuous upward-backward ball path without intersecting the skull",
+    "no partner, hoop, wall, or other prop is needed to identify the throw"
+  ],
+  "load_path_en": "The planted feet drive through the legs and hips into both arms, and both hands transfer that force into the medicine ball on an overhead backward trajectory",
+  "must_show_en": [
+    "one medicine ball above the head with both hands still touching it",
+    "the semi-squat-to-extension body line with both feet visible",
+    "an overhead and backward scoop path rather than a chest-height pass"
+  ],
+  "must_not_show_en": [
+    "a chest pass, rotational throw, or medicine-ball slam",
+    "the ball touching or passing through the head",
+    "a barbell, dumbbell, or second athlete",
+    "an arrow, curved trajectory symbol, dashed line, motion graphic, or decorative direction mark",
+    "a static overhead press with no hip or knee drive"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball chest pass",
+    "a medicine-ball overhead slam",
+    "a barbell overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a straight front-facing athlete in a clearly visible semi-squat: hips back, both knees flexed about thirty degrees, feet apart, and both heels just unloading. Show both shoulders, both upper arms, both forearms, and both hands as separate symmetrical paths holding one compact medicine ball overhead during upward drive; neither arm may hide behind the ball or head. Express the backward scoop only through body geometry. Do not add an arrow, curved trajectory, dashed line, motion symbol, target, or decorative prop."
+}

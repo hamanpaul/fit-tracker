@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell sumo high pull, specifically the wide-stance two-handed kettlebell high pull.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction after the floor drive with the kettlebell at the upper chest and both elbows high from a three-quarter front strong stance that shows the wide feet, extended hips, high outward elbows, and single kettlebell below the hands. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are set wide with both soles planted and the hips and knees drive toward extension, both hands pull the bell upward while the elbows flare high and wide above the wrists, and the chest stays lifted with the bell centered in front of the upper torso. Equipment geometry: exactly one kettlebell is held with both hands by its handle below the upper chest, the rounded bell body and handle remain visible between the raised forearms, and no second kettlebell, barbell, cable, or swing arc is present. Load and contact path: Both planted feet drive the hips and knees while the joined hands pull one kettlebell vertically toward the upper chest through the high elbows.
+
+Identity cues that must remain visible: a wide sumo stance with both feet grounded, one central kettlebell held by both hands with elbows visibly high, and an upright chest and active hip extension. The icon must be recognizable as a kettlebell sumo high pull within three seconds and must not be confused with a kettlebell swing, a kettlebell sumo deadlift, and a kettlebell goblet squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a kettlebell swing, deadlift setup, or deep goblet squat, low elbows, one-handed grip, two kettlebells, or a barbell, and a bell floating away from the hands or feet leaving the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the identity cue of one central bell pulled to the upper chest by two hands with elbows clearly above the wrists and a wide planted sumo stance.

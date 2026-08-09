@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-close-grip-bench-press",
+  "slug": "smith-machine-close-grip-bench-press",
+  "source_exercise_id": "Smith_Machine_Close-Grip_Bench_Press",
+  "source_index": 65,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機臥推(窄握)",
+  "exercise_en": "smith machine close-grip bench press",
+  "variant_en": "flat-bench Smith-machine close-grip barbell press",
+  "phase_en": "bottom pause with the guided bar at the middle chest, a shoulder-width grip, and both elbows tucked close to the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front foot-side view showing a flat bench, both feet planted, both hands close together on one guided bar above the middle chest, both elbows bent and tucked, and two vertical Smith rails",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, upper back, and pelvis stay supported on a flat bench",
+    "both hands use a close pronated grip around shoulder width on the same bar",
+    "both elbows flex downward while remaining close to the ribcage",
+    "both feet are planted and the bar reaches the middle chest without the shoulders lifting"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the subject within a Smith machine",
+    "one transverse bar with both ends and plates is constrained between two vertical rails",
+    "both hands visibly grip the same bar close together above the middle chest"
+  ],
+  "load_path_en": "The guided bar transfers load through the close-grip hands and tucked elbows into the chest and triceps while the upper back and pelvis contact the flat bench and both feet brace the floor.",
+  "must_show_en": [
+    "a flat supported bench posture with both feet planted",
+    "one bar guided by two rails and gripped by both hands close together",
+    "both elbows tucked close to the torso at the middle-chest bottom phase",
+    "both bar ends visible without the shaft crossing the neck"
+  ],
+  "must_not_show_en": [
+    "a wide grip with elbows flared like a regular bench press",
+    "an incline or decline bench, standing press, or skull crusher",
+    "a dumbbell, free bar with no Smith rails, or one-handed grip",
+    "the bar at the throat, abdomen, or face"
+  ],
+  "confusion_set_en": [
+    "a regular wide-grip Smith bench press",
+    "a Smith incline bench press",
+    "a lying triceps extension",
+    "a close-grip free barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the close-grip distinction clearly: use a flat bench, two Smith rails, one bar at the middle chest, both hands close around shoulder width, and both elbows tucked tightly to the torso. Keep both feet planted and avoid a wide-grip or incline-press silhouette."
+}

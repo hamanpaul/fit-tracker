@@ -1,0 +1,43 @@
+{
+  "id": "04-gorilla-chin-crunch",
+  "slug": "gorilla-chin-crunch",
+  "display_name_zh": "懸垂-大猩猩捲腹",
+  "exercise_en": "gorilla chin crunch",
+  "variant_en": "top underhand chin-up with the knees crunched toward the chest",
+  "phase_en": "top contraction with the chin above the bar and both knees close to the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows both underhand hands on a high pull-up bar, the chin above the bar, elbows flexed, and both knees tucked high",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands use a shoulder-width underhand grip and both elbows pull down and back from fully extended arms",
+    "the chin rises above the bar while the neck stays clear of the shaft and the torso remains suspended",
+    "both hips flex so both knees draw close to the chest with both shins tucked and both feet airborne",
+    "the shoulders stay depressed and the torso does not swing or arch away from the bar"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar connects continuously to both underhand hands with both ends visible",
+    "the bar is elevated above the athlete with no floor, bench, band, or seat supporting the body",
+    "the bar remains separate from the head and neck while both hands carry the bodyweight"
+  ],
+  "load_path_en": "Bodyweight hangs through both underhand grips, wrists, flexed elbows, shoulders, and back while the abdominal crunch draws both knees toward the chest.",
+  "must_show_en": [
+    "the chin above one bar with both underhand hands gripping it",
+    "both elbows flexed down and back with the torso suspended",
+    "both knees tucked close to the chest and both feet airborne"
+  ],
+  "must_not_show_en": [
+    "an overhand pull-up, a straight-leg hanging raise, a seated pulldown, or feet touching a support",
+    "a bar through the neck, one missing hand, swinging legs, or an untucked torso",
+    "a cable, bench, resistance band, or extra limb"
+  ],
+  "confusion_set_en": [
+    "a conventional chin-up",
+    "a pull-up",
+    "a hanging knee raise",
+    "a toes-to-bar"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the gorilla chin crunch top: both underhand hands stay on the bar, the chin is above it, both elbows pull down, and both knees are visibly tucked close to the chest with both feet airborne. Do not draw a simple chin-up.",
+  "source_exercise_id": "Gorilla_Chin_Crunch"
+}

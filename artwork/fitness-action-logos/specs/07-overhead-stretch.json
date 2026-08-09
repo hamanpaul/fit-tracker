@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-stretch",
+  "slug": "overhead-stretch",
+  "source_exercise_id": "Overhead_Stretch",
+  "display_name_zh": "過頭伸展",
+  "exercise_en": "standing overhead stretch",
+  "variant_en": "standing interlaced-finger overhead torso stretch",
+  "phase_en": "the end-range standing hold with interlaced fingers, open palms, and both arms extended overhead",
+  "view_family": "front",
+  "view_description_en": "a straight front view of a standing subject reaching both joined hands vertically toward the ceiling",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with the tailbone drawn down and the abdomen stabilized",
+    "both arms extend overhead with the fingers interlaced and the palms opened toward the ceiling",
+    "both shoulders remain lowered while both feet stay planted under the hips"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; the two hands are joined above the head by interlaced fingers"
+  ],
+  "load_path_en": "The joined hands and extended arms create an upward stretch through both shoulders and the torso while the stabilized pelvis and both planted feet ground the body.",
+  "must_show_en": [
+    "one pair of joined hands with open palms above the head",
+    "both arms extended, shoulders down, and an upright elongated torso",
+    "both feet planted with no external load or support"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell, cable, or partner assisting the stretch",
+    "a standing overhead press, side bend, or one-arm reach",
+    "bent knees, a lifted heel, a seated body, or hands separated into two weights"
+  ],
+  "confusion_set_en": [
+    "a standing overhead press",
+    "a standing side bend",
+    "an overhead triceps stretch",
+    "a jump or reach"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the no-equipment stretch rather than a press: both hands are interlaced above the head with open palms, the shoulders stay down, the tailbone stays grounded, and both feet remain planted."
+}

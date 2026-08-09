@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-depth-jump-leap",
+  "source_exercise_id": "Depth_Jump_Leap",
+  "slug": "depth-jump-leap",
+  "display_name_zh": "深跳跳躍",
+  "exercise_en": "depth jump leap",
+  "variant_en": "a rebound leap from a lower box toward a higher box after dropping from the first platform",
+  "phase_en": "the airborne rebound phase between the lower takeoff box behind the athlete and the higher landing box ahead",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing two separated boxes of different heights and the athlete airborne between them with knees flexed and arms driving forward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet have left the lower box and the body travels forward and upward toward the higher box",
+    "both knees flex to absorb the coming landing while the hips and torso lean toward the target",
+    "both arms swing forward and upward with the body extended through the jump"
+  ],
+  "equipment_cues_en": [
+    "a lower takeoff box sits behind the athlete and a taller target box is clearly ahead with a gap between them",
+    "the two boxes have distinct heights and stable rectangular tops",
+    "the athlete is airborne with no hand contact on either box"
+  ],
+  "load_path_en": "The lower box supplies the takeoff contact before the airborne phase; the body and both feet travel toward the higher box for a two-foot rebound landing.",
+  "must_show_en": [
+    "two boxes with different heights and a clear gap",
+    "an airborne human with both feet off the lower box and knees prepared for a two-foot landing",
+    "forward arm drive and a trajectory toward the taller box"
+  ],
+  "must_not_show_en": [
+    "standing on one box without a jump",
+    "a single-box jump, a depth drop with no rebound, or a one-leg leap",
+    "a broad jump on a flat floor with no boxes"
+  ],
+  "confusion_set_en": [
+    "a box jump",
+    "a depth drop",
+    "a broad jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the lower takeoff box behind and the taller landing box ahead; show the athlete suspended between them rather than standing on either box."
+}

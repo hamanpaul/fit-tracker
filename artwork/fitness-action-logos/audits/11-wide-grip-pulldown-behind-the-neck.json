@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-pulldown-behind-the-neck.png",
+  "image_sha256": "df8f3dc84b2dd4144d50c01a10ddd419f3fbe8dd08e72cfeadc76332de5b5d06",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the seated athlete draws a wide straight bar behind the neck toward the upper shoulders with elbows down and back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with separate wide hands, two legs, and both feet are distinct and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows pull down and back beside the ribs, the head is forward of the rear bar, and the seated knees and hips are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The high pulley connects continuously to the center of one wide bar, both hands grip its ends, and both thighs contact the machine pad."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "High frame, pulley, cable, rear bar, thigh pad, seated body, and feet share one three-quarter-rear perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pulley tensions the center cable into both hands and the bar behind the shoulders while seat and thigh pad provide counter-support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A visible head-to-bar clearance and white limb separations keep the rear bar, both hands, cable junction, pad, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the canonical rounded monochrome pictogram, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rear bar behind the head, high pulley, seated pad, and wide arm pull remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and thumbnail contain no text, color, gradient, shadow, watermark, malformed cable, or extra anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar sits behind the neck with the head forward and above it, distinguishing this from the front chest pulldown, pull-up, and V-handle."
+    }
+  }
+}

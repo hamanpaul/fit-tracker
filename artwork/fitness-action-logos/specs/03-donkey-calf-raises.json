@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-donkey-calf-raises",
+  "source_exercise_id": "Donkey_Calf_Raises",
+  "slug": "donkey-calf-raises",
+  "display_name_zh": "驢式提踵",
+  "exercise_en": "donkey calf raise",
+  "variant_en": "a peak heel raise on a donkey calf raise machine with the hips under the padded lever",
+  "phase_en": "the top contraction with both heels lifted high from the calf block, knees nearly straight, and the torso braced under the hip pad",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing the forward-braced torso, padded lever over the hips, side handles, calf block, and both raised heels",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans forward while the lower back and hips contact the padded lever, with the tailbone under the pad",
+    "both arms hold the side handles and both knees stay straight without locking",
+    "the balls of both feet remain on the calf block while both heels rise above its edge"
+  ],
+  "equipment_cues_en": [
+    "a donkey calf raise frame has one padded lever resting over the hips, two side handles, and a raised calf block",
+    "both forefeet contact the block and the two heels extend visibly beyond its edge",
+    "the pad, handles, block, and machine base share one side-oriented perspective"
+  ],
+  "load_path_en": "The hip pad loads the body into the machine while the hands stabilize on the handles and the forefeet transfer force through the calf block; ankle extension lifts both heels.",
+  "must_show_en": [
+    "the hip or lower-back pad pressing on the pelvis",
+    "both hands on side handles with a forward-braced torso",
+    "both balls of the feet on the raised block and both heels elevated off the edge"
+  ],
+  "must_not_show_en": [
+    "a free-standing calf raise without a hip pad",
+    "a seated or bent-knee calf raise",
+    "a barbell on the shoulders, heels planted on the floor, or missing handles"
+  ],
+  "confusion_set_en": [
+    "a standing calf raise",
+    "a seated calf raise",
+    "a leg-press calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the pad-over-hips, side handles, and heels-over-edge topology unmistakable; keep both knees straight and both heels visibly high."
+}

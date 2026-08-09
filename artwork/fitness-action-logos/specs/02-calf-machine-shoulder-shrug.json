@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf-Machine_Shoulder_Shrug",
+  "id": "02-calf-machine-shoulder-shrug",
+  "slug": "calf-machine-shoulder-shrug",
+  "display_name_zh": "機械-聳肩(提踵機)",
+  "exercise_en": "calf machine shoulder shrug",
+  "variant_en": "standing calf-machine shoulder-pad shrug",
+  "phase_en": "top contraction with both shoulders elevated into the calf-machine pads and the torso upright",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the upright athlete inside the calf machine with shoulder pads above the shoulders",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands inside the calf machine with the torso straight",
+    "both shoulder pads rest above and contact the shoulders",
+    "both shoulders elevate toward the ears into the pads",
+    "both arms hang naturally by the sides and both feet remain on the platform"
+  ],
+  "equipment_cues_en": [
+    "a calf machine frame surrounds the upright body",
+    "two connected shoulder pads sit above the shoulders on the machine",
+    "the feet contact the calf-machine platform while the machine carries the resistance",
+    "no free cable, bar, or dumbbell is used"
+  ],
+  "load_path_en": "The calf-machine resistance loads through the connected shoulder pads into both elevated shoulders, while the platform transfers support through both feet and the upright torso.",
+  "must_show_en": [
+    "the calf-machine frame and two shoulder pads contacting both shoulders",
+    "the upright torso with shoulders visibly elevated into the pads",
+    "both arms by the sides and both feet on the machine platform"
+  ],
+  "must_not_show_en": [
+    "a cable or barbell shrug replacing the machine",
+    "a calf raise with the shoulders free of the pads",
+    "pads floating above the body, missing platform contact, or a bent torso"
+  ],
+  "confusion_set_en": [
+    "a cable shrug",
+    "a standing calf raise",
+    "a barbell shrug"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the calf machine's shoulder pads as the defining load contact: both shoulders press upward into the pads while the torso stays straight and both feet stand on the platform."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-squat.png",
+  "image_sha256": "d0d4b2b437f834748dd8c83a2c4d2ede410552b71e040eb78005f5e9008e015f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep wide-stance squat with both arms locked overhead under one barbell, clearly distinct from a front-rack squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, both flexed legs, and both planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed with coherent foot tracking, while the shoulders and elbows support straight overhead arms."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell connects both hands and both matching plate stacks; the shaft remains clear of the head and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, transverse bar, plate stacks, hands, and feet use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts both hands, force transfers through the locked shoulders, braced torso, hips, knees, and both feet to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both arms, the head gap, bar shaft, plate stacks, knees, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rounded black human and barbell silhouette, white cuts, plain background, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the overhead bar, wide deep squat, two plate stacks, and two-foot stance remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, disconnected plates, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar overhead with locked arms and deep squat distinguishes this from back squat, front squat, overhead press, and snatch catch."
+    }
+  }
+}

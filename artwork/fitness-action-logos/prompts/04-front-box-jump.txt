@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a front box jump, specifically the two-foot forward box jump landing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top landing on the box with both knees bent to absorb impact from a three-quarter front view that shows the athlete on top of a clear box, both feet contacting its upper surface, bent knees, forward-facing hips, and arms lifted for balance. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete faces the box direction with the torso slightly inclined forward and the head above the hips, both hips and knees are flexed on landing while both ankles dorsiflex to absorb impact, both feet are separate and fully supported on the top of the box with toes facing forward, and both arms swing forward and upward for balance without touching the box. Equipment geometry: one solid rectangular jump box is directly beneath both feet with a visible top plane and front face, and the box is the only equipment and its edges do not intersect the legs, hands, or torso. Load and contact path: The box top receives both foot contacts while the bent ankles, knees, and hips absorb the forward jump and the arms counterbalance the upright trunk.
+
+Identity cues that must remain visible: both feet landing on the top surface of the box, bent knees and hips in the impact-absorbing landing phase, and a distinct box with a top plane and front face. The icon must be recognizable as a front box jump within three seconds and must not be confused with a freehand jump squat, a dumbbell seated box jump, a step-up, and a broad jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a box beside the athlete, a step-up with one planted foot, or a bar/bench, both feet on the floor, a seated box squat, or a vertical jump with no target, and feet passing through the box, a floating box, or extra platforms; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze the landing on top of one box: both feet must visibly contact the same top plane, both knees must be bent, and the rectangular box front face must remain readable beneath them. Do not show a takeoff with no box contact.

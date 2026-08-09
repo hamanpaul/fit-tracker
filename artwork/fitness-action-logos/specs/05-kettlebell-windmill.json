@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-windmill",
+  "source_exercise_id": "Kettlebell_Windmill",
+  "slug": "kettlebell-windmill",
+  "display_name_zh": "壺鈴-風車",
+  "exercise_en": "kettlebell windmill",
+  "variant_en": "single-kettlebell overhead windmill",
+  "phase_en": "bottom side-bend with one kettlebell locked overhead and the free hand reaching toward the floor outside the opposite foot",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front wide-stance view that shows the lateral hip hinge, one overhead kettlebell, and the free hand reaching beside the grounded foot",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet are wide with both soles planted and turned slightly outward",
+    "the hips shift away from the overhead arm while the torso bends laterally with a long spine",
+    "the free arm reaches down toward the floor outside the opposite foot while the loaded arm stays straight"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held overhead in the locked working hand",
+    "the bell hangs below a visible handle and remains vertically stacked over the shoulder",
+    "no second kettlebell, barbell, bench, or cable is present"
+  ],
+  "load_path_en": "The wide planted feet stabilize the lateral hip hinge while the free hand approaches the floor and the opposite shoulder carries one kettlebell overhead.",
+  "must_show_en": [
+    "one kettlebell locked overhead",
+    "a clear side-bent torso and wide two-foot base",
+    "the free hand reaching down outside the opposite foot"
+  ],
+  "must_not_show_en": [
+    "an upright overhead press, a forward fold, or a seated side bend",
+    "a bent overhead elbow, a second kettlebell, or a hand touching the bell",
+    "feet leaving the floor or the overhead load crossing through the head"
+  ],
+  "confusion_set_en": [
+    "a standing kettlebell side bend",
+    "a kettlebell Turkish get-up",
+    "a single-arm overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the windmill geometry explicit: one locked overhead bell, wide planted feet, a lateral hip hinge, and the free hand reaching down outside the opposite foot."
+}

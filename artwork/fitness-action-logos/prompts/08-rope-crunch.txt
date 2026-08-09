@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a rope crunch, specifically the kneeling high-pulley rope crunch at the bottom flexion.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom spinal-flexion position with the rib cage curled toward the knees while the rope is pulled down from a three-quarter front kneeling view that separates the high pulley, continuous cable and rope, both hands near the head, curled torso, hips, and knees. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees contact the floor while the hips stay near the heels, the spine visibly flexes so the connected head and rib cage curl toward the thighs, and both hands hold the rope beside the head with elbows bent down. Equipment geometry: a high pulley housing anchors one continuous cable to a two-ended rope attachment, the cable descends to both rope ends without crossing the head, neck, or torso, and the rope is held symmetrically by both hands in front of the shoulders. Load and contact path: The high pulley tensions the cable and rope into both hands while the flexed spine brings the rib cage toward the knees and the kneeling feet and shins stabilize the base.
+
+Identity cues that must remain visible: a high pulley with one continuous cable and rope attachment, both hands holding the rope beside the head, and a clear kneeling torso curl toward the knees. The icon must be recognizable as a rope crunch within three seconds and must not be confused with standing cable crunch, kneeling lat pulldown, and reverse crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing cable pulldown or kneeling lat pulldown, a rope disconnected from the pulley or passing through the neck, and a reverse crunch, straight back, or missing knees; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the rope ends, high pulley, and curled kneeling spine visually inseparable from the identity; keep the cable path clear of the neck.

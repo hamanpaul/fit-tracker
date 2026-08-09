@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rope-straight-arm-pulldown.png",
+  "image_sha256": "3ba3673eaf7cd40540c4fee77602ca43901a59414633307641f63dac8cb278e2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3ba3673eaf7cd40540c4fee77602ca43901a59414633307641f63dac8cb278e2",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a slightly hinged athlete stands at a high pulley in the straight-arm pulldown finish, with a continuous cable to a split rope attachment, straight arms, two hand contacts, and rope ends beside the thighs."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "60ac3d2aa876cad3d002be623ab82b6c5703fed3d96368e67d5cba7d465f9f74",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the high pulley, vertical cable, split rope, straight arms, staggered stance, and bottom hand position remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing high-pulley rope straight-arm pulldown at the bottom position, with shoulders extended and elbows kept straight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two arms, two hands on the rope ends, two legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "A small hip hinge, straight elbows, aligned wrists, stable knees, and staggered planted ankles form a coherent bottom-phase posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The high pulley connects to one continuous cable, a central connector, and two rope ends that terminate at the two hands beside the thighs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Pulley, cable, rope, body, and staggered floor stance share a consistent front-side perspective with aligned vertical tension."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension runs from the overhead pulley through the cable and split rope into both hands while both feet anchor the slight hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Cable and rope remain in front of the body with safe white spacing from the head and neck; both arms, hands, and rope ends remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black figure and machine silhouette, restrained white separators, plain square canvas, and centered margins match the logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high pulley, single cable, split rope, straight-arm finish, and planted stance remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, cable break, extra limb, malformed pulley, or stray generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight elbows, split rope at the thighs, slight hinge, and overhead cable distinguish this from a triceps pressdown, lat pulldown, or cable row."
+    }
+  }
+}

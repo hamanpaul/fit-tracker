@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-full-range-of-motion-lat-pulldown",
+  "slug": "full-range-of-motion-lat-pulldown",
+  "display_name_zh": "纜繩-高位下拉(全行程)",
+  "exercise_en": "full range-of-motion lat pulldown",
+  "variant_en": "seated bilateral high-pulley stirrup pulldown with a close bottom position",
+  "phase_en": "bottom contraction with both stirrup handles near the upper chest and palms facing each other",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the high pulley frame, two separate continuous cables, crossed starting paths, both stirrup handles near the upper chest, seated hips, bent knees, and both braced feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis is seated on a high bench with the chest lifted and a controlled slight lower-back arch",
+    "both elbows pull down and back beside the ribcage while both shoulders stay depressed",
+    "both wrists rotate so the palms face each other at the bottom of the arc",
+    "both knees are bent and both feet brace on the floor or machine foot support"
+  ],
+  "equipment_cues_en": [
+    "two high pulleys sit above and outside the shoulders with one continuous cable descending from each pulley",
+    "the two cables connect without gaps to separate stirrup handles in both hands and the handles remain near the upper chest",
+    "the cable paths stay outside the head and torso even where the starting paths cross"
+  ],
+  "load_path_en": "Tension travels from both high pulleys through the two continuous cables and stirrup handles into both hands, forearms, elbows, and lats while the bench and braced feet stabilize the trunk.",
+  "must_show_en": [
+    "two high pulley to cable to stirrup-handle connections",
+    "both handles near the upper chest with elbows down and palms facing each other",
+    "a seated bench, bent knees, and both feet braced"
+  ],
+  "must_not_show_en": [
+    "a single straight pulldown bar, disconnected cable, or cable through the head or torso",
+    "arms overhead at the claimed bottom phase, a low cable row, or a chest press",
+    "a rowing machine seat, missing pulley, or unbraced feet"
+  ],
+  "confusion_set_en": [
+    "a standard straight-bar lat pulldown",
+    "a seated cable row",
+    "a cable chest press",
+    "a high cable curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the full-range endpoint clear: use two distinct high pulleys and two continuous cables ending in separate stirrup handles close to the upper chest, with elbows down and palms facing each other. Do not substitute one lat-bar.",
+  "source_exercise_id": "Full_Range-Of-Motion_Lat_Pulldown"
+}

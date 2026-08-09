@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-barbell-squat.png",
+  "image_sha256": "ea69797232b44874f806b639fe6063b3b05b297af86d8b9903ae7b739035a54f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a below-parallel front barbell squat with the shaft on the front deltoids, crossed gripping arms, upright torso, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two crossed arms and hands, two deep-squat legs, and two feet are visible with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex below parallel, the torso stays upright, the knees track over the toes, and both wrists hold the front bar through the crossed grip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight bar rests on both front shoulders below the chin and carries matching plate stacks at both visible ends; no rack or second bar appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front projection keeps the bar, both plates, crossed hands, squat joints, and planted feet aligned in one view with a clear neck gap."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load travels through both grips and forearms into the deltoids and upright trunk, then through the hips, knees, and both feet into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the bar from the neck, both crossed arms from the torso, the plate rims, and the two legs and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference bold black silhouette, featureless head, restrained white cuts, monochrome treatment, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the front-shoulder bar, both plates, crossed grip, deep squat, and two feet remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, or malformed bar geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The crossed full-hand front rack distinguishes this from a back squat, clean-grip front squat, open-handed Frankenstein squat, or overhead squat."
+    }
+  }
+}

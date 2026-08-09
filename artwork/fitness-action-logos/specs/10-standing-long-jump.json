@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-long-jump",
+  "source_exercise_id": "Standing_Long_Jump",
+  "slug": "standing-long-jump",
+  "display_name_zh": "徒手-立定跳遠(站姿)",
+  "exercise_en": "standing long jump",
+  "variant_en": "airborne broad-jump landing reach",
+  "phase_en": "airborne forward jump with both legs reaching ahead and the arms swinging forward",
+  "view_family": "side",
+  "view_description_en": "side view showing the torso leaning forward, both feet off the floor and reaching ahead, and both arms extended forward through the jump",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body travels forward from a partial-squat takeoff with the torso inclined",
+    "both hips and knees extend toward the forward landing while both feet remain airborne",
+    "both arms swing forward in the direction of travel",
+    "the legs stay separate enough to show both feet reaching ahead"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or support is present",
+    "the only scene reference is the clean floor-space beneath the airborne body"
+  ],
+  "load_path_en": "The takeoff force travels from both feet through the extended legs and hips into the airborne trunk while the arms and legs reach forward for the broad-jump landing.",
+  "must_show_en": [
+    "both feet visibly off the floor and reaching forward",
+    "a forward-inclined airborne torso",
+    "both arms swinging toward the landing direction",
+    "a compound jump silhouette with no box or apparatus"
+  ],
+  "must_not_show_en": [
+    "a vertical squat jump with the body rising straight up",
+    "a box, platform, hurdle, or measuring equipment",
+    "one foot planted or a running stride with only one leg visible",
+    "a seated tuck, lunge, or standing calf raise"
+  ],
+  "confusion_set_en": [
+    "a vertical squat jump",
+    "a box jump",
+    "a standing long-step lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the broad-jump direction, not a vertical jump: both feet are airborne and reaching forward, the torso leans toward the landing, and both arms swing forward. Keep the scene empty of boxes or hurdles."
+}

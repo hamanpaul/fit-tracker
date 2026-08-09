@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-stiff-legged-barbell-deadlift.png",
+  "image_sha256": "ed48b0eee0909a8615b6b703717ad2f7de54b743c792a5d0cd2262465d3324a5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The regenerated original shows a high-hip straight-arm barbell hinge with the bar suspended just over the feet; the 128px view retains the hinge and loaded bar identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, long torso, both arms/hands, both legs, and both feet are complete and readable in original and compact pixels."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are high and back, knees are only slightly flexed, the back stays long, arms hang straight, and no row or deep squat geometry appears."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse barbell has a connected shaft and symmetric plate stacks at both ends, with both hand contacts visible and no floor contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, barbell, plate stacks, and floor contacts share one coherent perspective in both inspected sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the shaft, the bar stays close over the shins/feet, and both feet transfer body weight to the floor in original and 128px views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, bar, plate stacks, legs, and feet distinct; the close-bar path remains readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels use the approved bold black rounded silhouette, white background, and simplified symmetric barbell treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high-hip hinge, straight arms, close bar, and two plate stacks remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, floor-resting bar, malformed glyphs, or missing plate stack appears in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Nearly straight knees, high hips, straight arms, and the suspended close bar distinguish this from conventional deadlift, RDL, and bent-over row."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-ball-side-bend",
+  "source_exercise_id": "Weighted_Ball_Side_Bend",
+  "slug": "weighted-ball-side-bend",
+  "display_name_zh": "抗力球-負重球側彎",
+  "exercise_en": "weighted ball side bend",
+  "variant_en": "side-lying exercise-ball side bend with a plate",
+  "phase_en": "top lateral flexion with the left side supported by the ball, feet crossed on the floor, and the plate beside the right side of the head",
+  "view_family": "side",
+  "view_description_en": "a clear side view that separates the round ball at the waist and hip, crossed feet, plate beside the head, and the torso lifting laterally",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the left side of the waist, hip, and shoulder contacts the exercise ball while the torso bends upward away from it",
+    "both legs extend down from the ball with the feet crossed and planted on the floor",
+    "the right hand holds one plate beside the right side of the head while the left hand rests across the obliques"
+  ],
+  "equipment_cues_en": [
+    "one round exercise ball supports the side of the torso rather than the back or belly",
+    "one weighted plate remains adjacent to the head in the right hand and the other hand has no external load",
+    "the crossed feet contact the floor and provide the lower counter-support"
+  ],
+  "load_path_en": "The ball supports the side of the torso, crossed feet anchor the lower body, and the plate adds lateral load through the right shoulder and oblique flexion.",
+  "must_show_en": [
+    "side contact between the ball and the waist, hip, and shoulder",
+    "a top lateral bend with crossed floor-supported feet and the free hand on the obliques",
+    "one plate held beside the head by the upper hand"
+  ],
+  "must_not_show_en": [
+    "a standing dumbbell side bend, side plank, back extension, or front crunch",
+    "the ball under the abdomen, the plate held at the chest, or both hands sharing the plate",
+    "uncrossed floating feet, a bench, a cable, or a twisted torso"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell side bend",
+    "a side plank",
+    "a weighted crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the profile view, side-of-torso ball contact, crossed floor feet, one plate beside the head, and lateral lift unmistakable."
+}

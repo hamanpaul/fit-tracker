@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-figure-8",
+  "source_exercise_id": "Kettlebell_Figure_8",
+  "slug": "kettlebell-figure-8",
+  "display_name_zh": "壺鈴-8字繞環",
+  "exercise_en": "kettlebell figure eight",
+  "variant_en": "mid-pass wide-stance bent-over figure-eight transfer",
+  "phase_en": "mid-pass with the kettlebell traveling between the legs from the forward hand toward the receiving hand behind the legs",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear hinge view that shows the wide stance, flat back, kettlebell between the thighs, and the receiving hand reaching from behind",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the stance is wider than shoulder width with both feet planted",
+    "the hips hinge back and the spine stays flat while the torso faces down between the thighs",
+    "one hand carries the bell in front of the legs and the other hand reaches behind to receive it"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell passes continuously between the legs from one hand to the other",
+    "the receiving hand is visibly behind the legs and close to the central pass point",
+    "the bell path stays below the pelvis without a cable, bar, or second bell"
+  ],
+  "load_path_en": "The hinged trunk and planted wide stance stabilize the body while one hand transfers the kettlebell through the gap between the legs to the opposite receiving hand.",
+  "must_show_en": [
+    "one kettlebell centered between the legs during a hand-to-hand pass",
+    "a wide flat-back hinge",
+    "one forward hand and one receiving hand behind the legs"
+  ],
+  "must_not_show_en": [
+    "an upright swing or a kettlebell held overhead",
+    "two kettlebells, a circular halo, or a disconnected hand path",
+    "bent rounded spine, narrow stance, or feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a kettlebell swing",
+    "a kettlebell pass between the legs",
+    "a kettlebell halo"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the figure-eight exchange explicit with one bell between the legs and the rear receiving hand visible; do not draw arrows or a second phase."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-oblique-crunch",
+  "source_exercise_id": "Decline_Oblique_Crunch",
+  "slug": "decline-oblique-crunch",
+  "display_name_zh": "徒手-腹斜肌捲腹(下斜)",
+  "exercise_en": "decline oblique crunch",
+  "variant_en": "a diagonal abdominal crunch on a declined bench with one hand beside the head and the opposite hand on the thigh",
+  "phase_en": "the top diagonal contraction with the right elbow reaching toward the left knee while the shoulder blades lift from the declined bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front foot-end view showing the head-low bench, secured legs, a 35-to-45-degree curled torso, and the right-elbow-to-left-knee twist",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both legs are secured at the high end of the declined bench",
+    "the torso rises only to a compact crunch angle while rotating left so the right elbow approaches the left knee",
+    "one hand stays beside the head and the other hand rests on the opposite thigh without pulling the neck"
+  ],
+  "equipment_cues_en": [
+    "one declined bench slopes from the lower head end to the elevated foot end",
+    "a single foot-end roller or brace visibly secures both lower legs",
+    "no external weight or bar is present"
+  ],
+  "load_path_en": "The abdominal contraction lifts and rotates the torso while the lower back and legs remain anchored by the declined bench and foot restraint; the hands are positional cues rather than load-bearing contacts.",
+  "must_show_en": [
+    "the diagonal right-elbow-to-left-knee relationship",
+    "one hand beside the head and the other on the thigh",
+    "both bent legs secured at the elevated end of the declined bench"
+  ],
+  "must_not_show_en": [
+    "a symmetric straight crunch with both elbows centered",
+    "a full sit-up with the torso upright or feet pushing from the floor",
+    "hands interlocked behind the neck, a flat floor, or any barbell or dumbbell"
+  ],
+  "confusion_set_en": [
+    "a standard decline crunch",
+    "a full decline sit-up",
+    "a Russian twist"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the leftward torso rotation and the diagonal right-elbow-to-left-knee cue unmistakable while preserving the compact crunch and the secured decline-bench legs."
+}

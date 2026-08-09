@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-lying-pronation",
+  "source_exercise_id": "Dumbbell_Lying_Pronation",
+  "slug": "dumbbell-lying-pronation",
+  "display_name_zh": "啞鈴-旋前(臥姿)",
+  "exercise_en": "dumbbell lying pronation",
+  "variant_en": "a prone flat-bench forearm rotation ending with the working forearm parallel to the floor",
+  "phase_en": "the end of the pronation rotation with the chest on a flat bench, the working upper arm horizontal, the elbow at ninety degrees, and the dumbbell reaching forward",
+  "view_family": "side",
+  "view_description_en": "a side view showing the face-down flat bench, one upper arm perpendicular to the torso, one forearm extended forward near floor level, and the other hand under the head",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and abdomen rest on the flat bench while the non-working hand folds under the head",
+    "the working upper arm stays horizontal and perpendicular to the torso with the elbow fixed at about ninety degrees",
+    "the forearm rotates forward until it is nearly parallel to the floor without the upper arm lifting"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the prone body and the head-supporting hand",
+    "exactly one dumbbell connects to the rotating working hand at the end of the forward arc",
+    "the weight follows the forearm rotation and no second dumbbell, cable, or bench edge interrupts the arm"
+  ],
+  "load_path_en": "The bench supports the chest and head while the fixed upper arm and elbow transmit the rotational load from one dumbbell through the forearm.",
+  "must_show_en": [
+    "a prone body on a flat bench with one hand under the head",
+    "one bent working elbow with the upper arm horizontal and forearm forward",
+    "exactly one dumbbell connected to the rotating hand"
+  ],
+  "must_not_show_en": [
+    "a supination finish with the forearm vertical toward the ceiling",
+    "an elbow extension, bicep curl, or rear lateral raise",
+    "two dumbbells, a standing body, or a missing bench"
+  ],
+  "confusion_set_en": [
+    "dumbbell lying supination",
+    "a prone rear lateral raise",
+    "a one-arm triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the upper arm fixed perpendicular to the torso and show the final forearm rotated forward parallel to the floor; the opposite hand must support the head."
+}

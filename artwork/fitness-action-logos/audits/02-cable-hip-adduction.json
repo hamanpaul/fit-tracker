@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-hip-adduction.png",
+  "image_sha256": "62e8f9c8c45b9d5207c99347f783d157ea7768cf8e62726537d0ae315067d102",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one cuffed leg crossing inward in front of the stationary leg while the athlete holds the pulley frame, clearly reading as standing cable hip adduction."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, upright torso, two arms with one hand on the frame, two legs, and both feet are visible with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support leg stays planted, the cuffed leg crosses the midline with a plausible hip path, the torso stays upright, and hips remain level."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low pulley beside the leg connects continuously through one taut cable to a visible ankle cuff; the support frame remains outside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, frame, low pulley, cable, cuff, crossed legs, and floor base share one coherent three-quarter-front perspective without cable-through-torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The far foot contacts the floor, one hand contacts the frame, and the cuffed ankle contacts the cuff while the cable remains taut to the low pulley."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation between the crossed legs keeps both feet, cuff, cable, support hand, and pulley path readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the approved black rounded pictogram, white background, restrained separation lines, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the inward-crossing leg, ankle cuff, diagonal low cable, pulley, support hand, and planted foot remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, shadow, arrow, disconnected cuff, floating foot, or cable crossing the torso appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The cuffed leg crossing inward separates this from cable hip abduction, standing lateral leg raise, and cable leg swing."
+    }
+  }
+}

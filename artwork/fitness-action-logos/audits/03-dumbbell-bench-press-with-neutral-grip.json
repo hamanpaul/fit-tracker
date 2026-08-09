@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-bench-press-with-neutral-grip.png",
+  "image_sha256": "80b8b452703b6e9a682b8a19493fe83e0907b135abd739da14d9c9fddf677db5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The supine figure is at the bottom of a flat-bench dumbbell press with the two weights beside the torso, tucked elbows, and a palms-facing grip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two feet without missing or duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms are close to the ribs and meet the bench at the bottom, both elbows are flexed, and the knees and feet are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the back and upper arms; two independent dumbbells have visible handles connected to both hands and no bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, body, two parallel dumbbells, limbs, and floor contacts use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The feet brace the floor and the bench receives the upper back and upper arms while both hands control the two weights beside the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the parallel handles, both hand contacts, tucked forearms, bench edge, knees, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the filled rounded silhouette, featureless head, restrained white cuts, plain background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, two parallel dumbbells, tucked elbows, and grounded feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The palms-facing parallel handles and tucked elbows distinguish this from the flared standard bench press, floor press, and fly."
+    }
+  }
+}

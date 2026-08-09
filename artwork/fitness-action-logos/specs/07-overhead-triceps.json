@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-triceps",
+  "slug": "overhead-triceps",
+  "source_exercise_id": "Overhead_Triceps",
+  "display_name_zh": "徒手-過頭三頭",
+  "exercise_en": "assisted overhead triceps stretch",
+  "variant_en": "partner-assisted seated overhead triceps stretch",
+  "phase_en": "the static resisted-extension phase with one arm raised beside the head, elbow flexed, and the partner holding the elbow and wrist",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a seated subject with one bent arm overhead and a compact assisting partner behind",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the primary subject sits upright on the floor with the pelvis and legs grounded",
+    "one upper arm stays vertical beside the ear while the elbow is flexed and the hand reaches behind the head",
+    "the partner resists extension by holding the raised elbow and wrist while the subject keeps the torso still"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; the partner's hands are the only resistance and contact",
+    "the partner's near hand contacts the elbow and the other hand contacts the wrist of the raised arm"
+  ],
+  "load_path_en": "The seated subject attempts to extend the raised arm against the partner's hands at the elbow and wrist, while the shoulder and torso remain supported by the grounded pelvis.",
+  "must_show_en": [
+    "a seated primary subject with one raised upper arm, flexed elbow, and hand behind the head",
+    "a compact partner behind with one clear hand at the elbow and one at the wrist",
+    "a static resisted stretch with no weight, cable, or leg drive"
+  ],
+  "must_not_show_en": [
+    "a solo standing overhead stretch or a dumbbell triceps extension",
+    "a partner pulling through the neck, a side-bent torso, or a lying pose",
+    "both arms overhead, a cable, a barbell, or an unsupported floating pelvis"
+  ],
+  "confusion_set_en": [
+    "a partner-assisted overhead lat stretch",
+    "a seated shoulder press",
+    "a standing interlaced-finger overhead stretch",
+    "a dumbbell overhead triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the triceps-stretch contact geometry: the primary seated subject has one vertical upper arm beside the ear, a bent elbow and hand behind the head, while the helper behind visibly holds that elbow and wrist. Do not add equipment."
+}

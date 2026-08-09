@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a rocking standing calf raise, specifically the barbell-on-back heel-raise phase of the rocking calf sequence.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the peak heel raise with the loaded bar supported across the upper back from a three-quarter front standing view that separates the loaded bar across the upper back, both hands, softly bent knees, planted toes, and elevated heels. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and neck stay above and behind the bar with the torso upright, both hands hold the bar outside the shoulders while both knees remain softly bent, and the toes stay planted as both heels rise together in ankle plantarflexion. Equipment geometry: one loaded straight barbell spans both shoulders with balanced plates at both ends, a squat-rack upright and hooks may sit behind the athlete without touching the neck, and the bar rests across the upper back rather than across the throat. Load and contact path: The bar load rests on the upper back and hands while both planted forefeet transmit the controlled heel raise through the ankles and calves.
+
+Identity cues that must remain visible: both heels visibly lifted above planted toes, the barbell resting across the upper back with both plate ends visible, and soft knees and both hands controlling the bar. The icon must be recognizable as a rocking standing calf raise within three seconds and must not be confused with standard standing calf raise, tibialis raise, and barbell squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bar passing through the neck or head, a seated calf machine, straight-leg jump, or flat heels, and a missing plate, unbalanced bar, or knees collapsing into a squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the simultaneous heel-up calf contraction, planted toes, soft knees, and safe upper-back bar position; keep the rocking sequence to this one readable phase.

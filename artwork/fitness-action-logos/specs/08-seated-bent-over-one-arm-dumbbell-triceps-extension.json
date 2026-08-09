@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-bent-over-one-arm-dumbbell-triceps-extension",
+  "source_exercise_id": "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+  "slug": "seated-bent-over-one-arm-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(坐姿俯身單手)",
+  "exercise_en": "seated bent-over one-arm dumbbell triceps extension",
+  "variant_en": "single-arm seated bent-over dumbbell triceps extension",
+  "phase_en": "the top extension with one tucked upper arm fixed beside the torso and its forearm straight back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the flat bench, hinged torso, one working dumbbell, tucked elbow, extended forearm, support hand, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso hinges forward with a flat back and the head remains connected to the spine",
+    "one upper arm stays close and parallel to the torso while only its elbow extends",
+    "the other hand supports the body on the thigh or bench and both feet stay planted"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in the working hand with a single compact weight at its end",
+    "the flat bench supports the seated pelvis and bent-over thighs",
+    "the working dumbbell travels behind the body without touching the bench or torso"
+  ],
+  "load_path_en": "The dumbbell load travels through the working hand and wrist into the fixed upper arm while the bench, support hand, and both feet stabilize the hinged body.",
+  "must_show_en": [
+    "one and only one working dumbbell in the extended arm",
+    "a seated bent-over torso with one elbow tucked beside it",
+    "the opposite support hand and both feet grounded around the bench"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a standing kickback, or a seated biceps curl",
+    "the upper arm swinging away from the torso or the dumbbell merged into the body",
+    "a missing support hand, bench, foot, or working forearm"
+  ],
+  "confusion_set_en": [
+    "dumbbell kickback",
+    "two-arm triceps extension",
+    "concentration curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use exactly one dumbbell and one extended working forearm; keep the tucked elbow, flat bench, support hand, and hinged back easy to distinguish from a kickback."
+}

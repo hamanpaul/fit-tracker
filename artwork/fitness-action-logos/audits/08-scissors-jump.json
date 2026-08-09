@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-scissors-jump.png",
+  "image_sha256": "0458fa1af589cae5c9998a9a9f4f571ccea0c3ee56c1c4c00474e164eaf9d917",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "0458fa1af589cae5c9998a9a9f4f571ccea0c3ee56c1c4c00474e164eaf9d917",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: an upright athlete is airborne in an alternating split-lunge switch, with the forward and rear legs separated, both feet off the floor, and the arms counter-swinging."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "fcc8c5f724ea76be02392125392b8ded83a1ed758c8f67e2f55e73cfddab2b0a",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the upright torso, opposite-height airborne legs, separated feet, and opposing arms remain readable as a scissors jump."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the mid-air lunge-switch phase rather than a planted lunge: one leg is forward, the other trails back, and both feet are suspended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head and torso, two counter-swinging arms, two bent legs, and two separate feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees form opposing split-lunge angles, the ankles point through the airborne exchange, and the upright trunk stays coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the open floor plane is the only landing/support context and does not intersect the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, split legs, arms, and implied floor share one consistent centered perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are clear of the floor during the switch, with the next landing path readable through the bent hips and knees; no external contact appears."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both legs and feet remain separated from each other and the torso, and both arm contours are clear without intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, restrained white separators, plain white square canvas, and generous centered margins match the logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the airborne split, upright torso, counter-swinging arms, and two feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra person, malformed joints, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The airborne exchange of forward and rear lunge legs distinguishes this from a static split squat, jumping jack, or ordinary vertical hop."
+    }
+  }
+}

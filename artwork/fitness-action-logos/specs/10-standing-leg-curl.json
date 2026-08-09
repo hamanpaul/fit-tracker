@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-leg-curl",
+  "source_exercise_id": "Standing_Leg_Curl",
+  "slug": "standing-leg-curl",
+  "display_name_zh": "機械-腿彎舉(站姿)",
+  "exercise_en": "standing leg curl",
+  "variant_en": "single-leg machine curl with thigh support",
+  "phase_en": "top contraction with the working lower leg curled behind while the thigh stays on the machine pad",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the forward-hinged torso, both hands on the machine handles, one planted support leg, and the opposite lower leg curled behind its thigh pad",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso hinges forward about thirty to forty-five degrees while the spine stays long",
+    "the support leg stays planted under the body with its knee softly bent",
+    "the working thigh remains fixed against the front pad while its lower leg bends backward",
+    "the working knee flexes without lifting the upper leg from the pad"
+  ],
+  "equipment_cues_en": [
+    "one standing leg-curl machine has a front thigh pad and a rear lower-leg roller on one lever",
+    "the working thigh contacts the upper pad while the lower calf contacts the curled lever pad",
+    "both hands hold the machine handles and the frame connects the pads to the floor"
+  ],
+  "load_path_en": "The machine lever resists the working ankle through the lower-leg pad while the thigh stays supported; the support foot and both hands stabilize the hinged body against the frame.",
+  "must_show_en": [
+    "one working lower leg visibly curled behind a fixed thigh",
+    "the thigh pad, lower-leg roller, handles, and connected machine frame",
+    "one planted support foot and the forward-hinged torso",
+    "both hand contacts on the machine"
+  ],
+  "must_not_show_en": [
+    "a prone or seated leg-curl machine",
+    "a cable, ankle strap, dumbbell, or barbell",
+    "the working thigh floating away from the pad",
+    "both legs curling together or a standing hamstring stretch"
+  ],
+  "confusion_set_en": [
+    "a prone leg curl",
+    "a standing cable leg curl",
+    "a standing hamstring stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the standing machine topology explicit: torso hinged forward, hands on side handles, one thigh pressed into the upper pad, and that leg's lower calf curled against the connected roller. Do not use a prone bench or cable."
+}

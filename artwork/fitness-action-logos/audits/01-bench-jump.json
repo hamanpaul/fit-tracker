@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a two-foot airborne jump over a flat bench with knees tucked and arms forward; at 128px the airborne-over-bench identity remains immediate."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms, both thighs, both lower legs, and two separate airborne feet are complete and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex in the compact flight posture, both ankles point toward the landing, and the arms reach forward without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low flat bench with two support legs forms a stable obstacle directly beneath the airborne body; neither foot or hand contacts it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench top, legs, athlete, and flight direction share a coherent three-quarter-front ground perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly off the floor and clear the bench, while the bent legs and forward arms show the two-foot jump and landing preparation."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both airborne legs, both feet, and both forward arms distinct above the bench."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same bold rounded monochrome pictogram, plain white square canvas, restrained white cuts, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the tucked airborne figure and bench obstacle remain readable as a bench jump rather than a step-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, extra platform, planted foot, floating limb artifact, or malformed bench is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet clear the bench in flight, distinguishing this from a bench step-up, box jump onto a platform, or obstacle-free squat jump."
+    }
+  },
+  "image": "01-bench-jump.png",
+  "image_sha256": "310c9726dee8d0c4c787771848a68433874fa159453e77d9413eab62bbdbd480",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

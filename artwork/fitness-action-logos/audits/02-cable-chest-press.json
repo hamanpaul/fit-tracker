@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-chest-press.png",
+  "image_sha256": "b7fcc9d31f787d254e21bbad423f548b3e210d5a9df7300c94c3c4030138e9d7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a seated back-supported press with both handles meeting at chest height and two rear cable paths, identifying the seated double-cable chest press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, both arms/hands, both legs, and both planted feet are visible without duplicate or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows extend forward from slightly open upper arms, shoulders stay against the pad, hips/knees are seated, and ankles are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate rear pulley housings connect through two taut cables to two distinct handles in the hands; the seat and back pad support the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, seat, back pad, pulleys, cables, handles, and feet share one coherent three-quarter-front perspective with cables outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand grips a handle, each handle connects to its rear pulley, the back contacts the pad, hips contact the seat, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two handles, both hands, both cable lines, rear pulley rims, back pad, and both feet remain readable through the chest-level overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved monochrome rounded silhouette, restrained white separation, plain white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the seated body, paired handles, two rear cable lines, pulleys, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No barbell, dumbbell, color, gradient, shadow, arrow, text, disconnected cable, or cable-through-head artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated back pad and rear dual-cable topology distinguish this from standing crossover, seated machine press, and barbell bench press."
+    }
+  }
+}

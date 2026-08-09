@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-smith-press",
+  "source_exercise_id": "Decline_Smith_Press",
+  "slug": "decline-smith-press",
+  "display_name_zh": "機械-推舉(下斜史密斯機)",
+  "exercise_en": "decline Smith press",
+  "variant_en": "a decline bench press in a Smith machine with a wide pronated grip and the guided bar lowered toward the torso",
+  "phase_en": "the controlled lower phase with the guided bar lightly contacting the lower chest, elbows flexed, and the feet secured on the decline bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the head-low decline bench, both Smith guide rails, the bar connected between them, and the wide-grip bar over the lower chest",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and upper back are supported by a decline bench while both feet contact the high end for stability",
+    "both elbows bend down and out moderately from a grip wider than shoulder width as the bar approaches the lower chest",
+    "the wrists stay stacked over the forearms and both hands remain on the same guided bar"
+  ],
+  "equipment_cues_en": [
+    "a straight Smith bar is mechanically connected to two vertical guide rails or uprights on both sides",
+    "one decline bench sits coherently inside the Smith frame with the bar above the chest",
+    "both visible bar ends and rail connections share the same three-quarter perspective"
+  ],
+  "load_path_en": "The hands push the guided bar while the back and feet transfer force into the decline bench; the Smith rails constrain the bar to its vertical path.",
+  "must_show_en": [
+    "two vertical Smith guide rails with the bar attached between them",
+    "a head-low decline bench and both feet supported at its high end",
+    "both hands on a wide bar over the lower chest with elbows flexed"
+  ],
+  "must_not_show_en": [
+    "a free barbell with no guide rails",
+    "an overhead press, a flat bench, or a bar passing through the neck",
+    "a chest press machine with independent handles instead of one guided bar"
+  ],
+  "confusion_set_en": [
+    "a decline barbell bench press",
+    "a chest press machine",
+    "a flat Smith press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the guide rails visibly continuous from above the bar to below the bench and make the bar-to-rail connection unmistakable; do not let the Smith frame intersect the body."
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-cable-raise",
+  "slug": "front-cable-raise",
+  "display_name_zh": "纜繩-前上抬",
+  "exercise_en": "front cable raise",
+  "variant_en": "standing unilateral left-arm low-pulley front raise",
+  "phase_en": "top contraction with the left straight arm slightly above horizontal",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the athlete facing away from a low pulley, the left hand and handle raised in front, the right arm relaxed, the continuous cable behind the body, and both feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and stationary with the head centered over both planted feet",
+    "the left shoulder flexes as the left arm reaches forward with a slight elbow bend and the palm facing down",
+    "the right arm hangs relaxed beside the thigh and does not touch the cable",
+    "both feet remain shoulder-width and planted while the hips and spine do not swing"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits behind the athlete at floor level and remains outside the body silhouette",
+    "one continuous cable runs from the low pulley behind the body to a single handle in the left hand without a gap",
+    "the cable path stays clear of the legs, torso, neck, and raised arm"
+  ],
+  "load_path_en": "Cable tension travels from the low pulley through one continuous cable into the left handle and hand, then through the slightly bent left arm and shoulder while both feet resist torso sway.",
+  "must_show_en": [
+    "the low pulley to continuous cable to left-hand handle connection",
+    "the left arm raised forward slightly above horizontal with the right arm down",
+    "an upright stationary torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable, cable through the torso, or a handle floating away from the hand",
+    "a dumbbell, resistance band, bilateral raise, cable row, or side lateral raise",
+    "a bent torso, missing right arm, or feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a front dumbbell raise",
+    "a cable lateral raise",
+    "a one-arm cable row",
+    "a resistance-band front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the unilateral topology explicit: the left hand holds one handle, the low pulley and cable stay behind the body in one continuous path, the left arm is raised forward, and the right arm remains down. Do not cross the cable through the torso.",
+  "source_exercise_id": "Front_Cable_Raise"
+}

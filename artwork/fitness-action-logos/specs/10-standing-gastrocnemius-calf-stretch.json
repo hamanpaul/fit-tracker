@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-gastrocnemius-calf-stretch",
+  "source_exercise_id": "Standing_Gastrocnemius_Calf_Stretch",
+  "slug": "standing-gastrocnemius-calf-stretch",
+  "display_name_zh": "站姿腓腸肌伸展",
+  "exercise_en": "standing gastrocnemius calf stretch",
+  "variant_en": "step-assisted straight-knee toe-hold stretch",
+  "phase_en": "static stretch with the forward knee straight, heel supported on a step, and toes pulled back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter side view showing one straight forward leg with its heel on a step, the hinged torso reaching to that foot, the slightly bent support leg, and both hand contacts",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the forward leg stays straight with its heel contacting the step and toes drawn toward the shin",
+    "the rear support knee is slightly bent with the support foot planted on the floor",
+    "the torso hinges forward while the spine stays long",
+    "the forward hand reaches the raised toes and the other hand braces on the support thigh"
+  ],
+  "equipment_cues_en": [
+    "one low step supports the forward heel and leaves the forefoot readable",
+    "the step has a clear top edge and stable base under the elevated foot",
+    "the raised foot, step, floor foot, and both hand contacts remain visible"
+  ],
+  "load_path_en": "The support leg carries body weight through its planted foot while the forward heel presses into the step; the reaching hand draws the toes back to lengthen the calf.",
+  "must_show_en": [
+    "one straight forward leg with heel on a step and toes lifted",
+    "one slightly bent support leg planted on the floor",
+    "a forward hip hinge with one hand on the toes and one on the thigh",
+    "the step and both lower-body contact points"
+  ],
+  "must_not_show_en": [
+    "a bent-knee quad stretch or elevated rear foot",
+    "a strap, cable, dumbbell, or barbell",
+    "both feet flat on the floor or a seated toe touch",
+    "a rounded collapse, lunge, or unsupported floating step"
+  ],
+  "confusion_set_en": [
+    "a standing hamstring and calf stretch",
+    "a standing toe touch",
+    "a standing elevated quad stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the gastrocnemius stretch specific: one forward knee is straight with its heel on a low step and toes pulled toward the shin, while the other knee is softly bent and planted. Show the toe-holding hand and support hand; do not add a strap."
+}

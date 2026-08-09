@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-one-arm-lateral-raise.png",
+  "image_sha256": "e24a92c76adf83610090be8bee08fe86db802df554ee4a68144a706b47f28558",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示胸腹俯臥平凳、單臂向側方抬至肩高並握一顆啞鈴，另一手抓凳腿；128px 仍可辨識 one-arm lateral raise。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、俯臥軀幹、抬起的單臂、下垂支撐臂、雙腿和雙腳均可分離；沒有第二啞鈴或缺失腿。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "抬起肩關節外展、肘略彎、腕與啞鈴成一直線；另一肩肘腕向凳腿下方支撐，髖膝踝保持延伸。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "單顆啞鈴的握把與抬起手清楚連接，平凳與單一凳腿/底腳形成支撐；啞鈴未穿過軀幹或凳面。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、平凳、凳腿與啞鈴採一致三分之四後側投影，抬起重量位於軀幹外側且沒有前後視角混接。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "抬起手經肩關節向外承受單顆啞鈴，胸腹與骨盆承托平凳，另一手清楚接觸凳腿以穩定身體。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開兩條手臂、胸腹、凳面和雙腿，握把/啞鈴接觸點與凳腿支撐沒有被軀幹遮住。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角人物與簡化凳子/啞鈴、白底、無場景和均衡留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留俯臥凳面、單側肩高啞鈴、另一手抓凳腿與雙腳，未變成雙臂 lateral raise。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、邊框、陰影、漸層、彩色像素或啞鈴重疊碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "一側啞鈴在肩高、另一手固定凳腿且胸腹貼凳的結構，區別 lying rear-delt raise、standing lateral raise 與 prone one-arm row。"
+    }
+  }
+}

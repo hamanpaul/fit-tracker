@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell hip thrust, specifically the bench-supported barbell hip thrust with a padded bar across the hips.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top hip-extension position with the shoulder blades on the bench, feet planted, and hips fully elevated from a three-quarter front side-biased view showing the bench behind the shoulder blades, padded bar across the hips, bent knees, planted feet, and elevated pelvis. The body must be anatomically coherent and mechanically believable. Body mechanics: the shoulder blades rest near the top edge of a bench while the head and upper back stay aligned, both feet are planted with knees bent and shins near vertical at the top, and the hips extend upward until the shoulders, hips, and knees form a controlled line. Equipment geometry: a loaded barbell with a thick pad rests across the front of the hips, both hands may steady the bar at the sides while the bench supports the upper back, and both plate ends remain clear of the thighs and bench frame. Load and contact path: The bench supports the shoulder blades while the planted feet drive the padded bar through the hips into full extension.
+
+Identity cues that must remain visible: shoulder blades supported on a bench rather than the floor, a padded barbell directly across the hips at full extension, and both planted feet, bent knees, and a lifted pelvis. The icon must be recognizable as a barbell hip thrust within three seconds and must not be confused with a barbell glute bridge, a bodyweight hip thrust, and a barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a floor glute bridge, bench press, or bar resting on the chest, hips on the floor, feet floating, or knees collapsing inward, and the bar passing through the pelvis, abdomen, or bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the bench-supported shoulder blades and floor-supported feet explicit so this reads as a hip thrust, not a floor bridge: padded bar across the hips, hips fully elevated, knees bent, and shins near vertical.

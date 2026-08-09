@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a low four-point contralateral bear crawl pulling a sled behind through a rear harness; the crawl and sled remain identifiable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, flat connected torso, both arms/hands, both thighs, both lower legs, and both feet are complete with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders stack over the hands, hips stay low, both knees hover in flexion, and the advanced hand/opposite foot create a plausible crawl pattern."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A visible hip harness carries one continuous chain to the sled ring, and the chain terminates at a sled with runners and a loaded plate."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, floor hands/feet, taut chain, and sled share one ground-plane perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and alternating feet contact the floor, the harness wraps the hips, and the taut rear chain transfers the crawl pull to the sled."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white harness bands and chain separation keep the rear connection distinct from the torso, while all four crawl supports remain visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same bold rounded monochrome silhouette, plain white background, minimal cuts, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low crawling body, sled behind, and diagonal taut chain remain distinguishable from a standing sled drag."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, disconnected chain, floating sled, duplicated hand, or malformed plate is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The four-point low crawl plus rear harness and sled distinguish this from an unresisted bear crawl, sled push, or farmer carry."
+    }
+  },
+  "image": "01-bear-crawl-sled-drags.png",
+  "image_sha256": "224f91c861e3daeec0f11ebb4d5b7eac341ea944c9f2daf4d2dd144da06be91d",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}
