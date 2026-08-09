@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-adductor-groin.png",
+  "image_sha256": "70642fbd99ba95ee39f9478eb55d2be12118b2e6e59048c9052dbae0540b9a41",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the supine participant at the bottom with both straight legs raised into a wide V while a partner at the feet holds both ankles."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The assisted movement intentionally contains two featureless heads, a complete supine participant with two legs, and a complete partner upper body with two arms; no extra or duplicated limbs are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The participant hips are flexed with both knees extended in the abducted V, and the partner hands meet the outer ankles without impossible wrist or knee angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No machine, bar, or cable is present; each partner hand visibly contacts one participant foot or ankle as the only external support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The participant, partner, raised legs, ankle contacts, and floor support share one centered front projection viewed from the feet."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The participant pelvis and back rest on the floor while the partner controls the outward stretch through two visible ankle contact points."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both raised legs, both partner hands, the participant torso, and the floor-supported pelvis distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both figures use the canonical bold rounded black silhouette, featureless heads, white background, restrained separation cuts, and generous square margins; the second figure is required by the partner-assisted contract."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the wide elevated V, bottom supine body, and two ankle-holding partner hands."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only clean black-and-white human silhouettes and contact shapes, with no text, glyphs, scenery, watermark, or stray artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide raised V plus two partner ankle contacts distinguishes this movement from an unassisted supine leg raise, seated groin stretch, or butterfly stretch."
+    }
+  }
+}

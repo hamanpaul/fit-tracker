@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-heavy-bag-thrust.png",
+  "image_sha256": "21366f5af067ee1b60f595eeaa64376ed84d51267aab1edc4889634ea4ec5988",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show an upright athlete in a wide staggered stance driving an open palm into a single hanging heavy bag at chest height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round-headed figure has two arms, two separate legs, and two readable feet; the pushing arm and trailing arm remain distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee is flexed, the rear leg is extended into the stagger, and the torso rotates toward the straight chest-height pushing arm without an impossible joint bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The heavy bag is one continuous vertical object with a visible suspension loop and support straps; the near hand visibly meets its side."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side view keeps the athlete, bag, suspension geometry, and floor stance in one projection with no floating contact."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The open palm is in direct contact with the bag at chest height, while both planted feet brace the rotated torso behind the push."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The straight pushing arm is separated from the torso and bag, the trailing arm is visible behind the torso, and both legs have distinct contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the same centered black monochrome silhouette language on white; foreground ratio is 0.1429 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the actual 128px reduction, the staggered legs, extended palm, and hanging bag remain immediately recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no color, no watermark, and no malformed disconnected foreground; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The open-palm bag contact and wide staggered torso thrust distinguish the icon from a clenched-fist boxing punch, a two-hand chest press, or a medicine-ball pass."
+    }
+  }
+}

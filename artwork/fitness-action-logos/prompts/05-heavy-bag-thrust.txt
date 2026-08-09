@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a heavy bag thrust, specifically the staggered-stance one-hand heavy bag thrust.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end of the fast thrust as the bag is pushed away from the chest from a three-quarter front view from the open side that shows the staggered stance, waist rotation, hand-to-bag contact, and the bag displaced forward. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with a wide staggered stance, the torso rotates from the waist toward the forward push, and the pushing arm is extended at chest height while the other arm stays clear. Equipment geometry: a single dense hanging heavy bag stands beside the athlete at chest height, the palm visibly contacts the near side of the bag, and the bag has moved forward along the thrust path without a floor or bench. Load and contact path: The rear foot and forward foot brace the rotated torso while force travels from the trunk through the extended arm and palm into the heavy bag at chest height.
+
+Identity cues that must remain visible: one hand pressing the bag at chest height, a clear staggered wide stance with both feet planted, and a rotated torso and forward displacement of the bag. The icon must be recognizable as a heavy bag thrust within three seconds and must not be confused with a standing chest press, a medicine-ball chest pass, and a boxing punch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a boxing punch with a clenched fist and no bag contact, both hands on the bag like a chest press, and a seated press, a flying ball, or a disconnected floating bag; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the bag as the only external object and keep the palm visibly driving it forward so the icon reads as a thrust rather than a punch.

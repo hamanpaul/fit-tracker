@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-high-cable-curls.png",
+  "image_sha256": "e197577dd7759ea4b13b3fbef7e6d32e55f0b2e4095d7bd0fc898f35f3008a34",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:30+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-view pixels show a standing figure between two high pulley towers, with a distinct handle in each hand beside the ears and both elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The figure has a round head, complete torso, two arms ending at separate handles, and two distinct legs and feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms are raised away from the torso, both elbows are flexed, and both forearms angle inward to the ears without dislocation."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each high tower has a visible top pulley, a continuous diagonal cable, and a distinct D-handle visibly gripped by the corresponding hand; both pulley-to-cable-to-handle paths are intact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The two towers and pulleys mirror the centered front view, and the cables terminate at the corresponding hand-held handles without crossing the head or torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly wrap separate handles at the cable endpoints, the elbows and upper arms carry the pull, and both feet contact the floor for standing stability."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms, both handles, and both cable lines remain separated from the torso and each other; the two legs and feet are distinct below the waist."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image is a centered black filled pictogram on white with rounded equipment and no tonal shading; foreground ratio is 0.1585 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains both towers, high pulleys, two diagonal cables, bent arms, and the two hand-held handles near the ears."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has white corners, no lettering or watermark, no colored pixels, and clean solid tower/cable silhouettes; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two high pulley paths ending in simultaneous ear-level curls distinguish this from a single dumbbell curl, a cable crossover, or a lateral raise."
+    }
+  }
+}
