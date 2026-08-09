@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a machine leg extension, specifically the seated bilateral knee extension on a leg-extension machine.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both knees extended and the shin pad lifted from a three-quarter front view that shows the seat, side handles, shared shin pad, and both extended lower legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and back stay supported against the seat and backrest, both knees extend forward with both feet pointing in the same direction, and both hands grip the side handles while the torso remains stationary. Equipment geometry: a padded roller rests across both lower shins just above the ankles, the shin roller is attached to a visible pivoting lever on the machine frame, and a seat, backrest, and two side handles hold the athlete in the same seated position. Load and contact path: Machine resistance acts through the pivoting shin pad; force travels from both feet and shins through knee extension while the seat, backrest, and handles stabilize the torso.
+
+Identity cues that must remain visible: the shared padded roller across both lower shins, the seated backrest and both side handles, and both feet and lower legs extended together at the top. The icon must be recognizable as a machine leg extension within three seconds and must not be confused with a seated leg curl, a machine leg press, and a bodyweight knee extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the pad across the feet, knees, or thighs, a prone leg curl or a lying body position, a large sled footplate instead of the shin roller, and floating legs without a seat or machine linkage; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the single shin roller visibly contact both lower shins above the ankles and keep the backrest, side handles, and lever pivot outside the legs.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-split-squat-with-dumbbells",
+  "source_exercise_id": "Split_Squat_with_Dumbbells",
+  "slug": "split-squat-with-dumbbells",
+  "display_name_zh": "啞鈴-分腿蹲",
+  "exercise_en": "dumbbell Bulgarian split squat",
+  "variant_en": "bottom position with the rear foot elevated",
+  "phase_en": "bottom of a Bulgarian split squat with the rear foot supported on a bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both dumbbells, the fully planted front foot, the elevated rear foot, and the bench",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front hip and knee are deeply flexed while the rear knee lowers toward the floor",
+    "the torso remains upright over the front foot",
+    "the front foot is fully planted and the rear foot rests behind on the bench",
+    "both legs remain distinct with the front knee tracking in line with the foot"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell hangs from each hand beside the hips",
+    "the top of the rear foot contacts a stable bench behind the lifter",
+    "both dumbbells remain separate and vertical with their handles connected to the hands"
+  ],
+  "load_path_en": "The dumbbells load both hands and arms while body weight transfers primarily through the planted front foot and flexed front leg; the elevated rear foot receives support from the bench.",
+  "must_show_en": [
+    "both dumbbells hanging at the sides",
+    "the front foot planted on the floor",
+    "the rear foot visibly elevated on the bench",
+    "both knees and the lowered split stance"
+  ],
+  "must_not_show_en": [
+    "both feet planted on the floor in an ordinary split squat",
+    "a jump, step-up, or rear foot floating without the bench",
+    "a barbell or a dumbbell held overhead",
+    "a collapsed front knee or missing hand"
+  ],
+  "confusion_set_en": [
+    "a bodyweight split squat",
+    "a reverse lunge",
+    "a dumbbell step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rear foot clearly supported on the top of the bench while the front foot remains fully planted; keep one dumbbell hanging from each hand beside the hips."
+}

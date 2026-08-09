@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-snatch.png",
+  "image_sha256": "6c80cdc30f3f8fda789ce23411fce8594d2c072d3f67db37e17b2960d4875644",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a low receiving catch with a very wide bar overhead, both arms locked, one foot forward and one back, both knees bent, and both feet planted in the split."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two locked arms and hand contacts, two distinct split legs with readable knees, and two separate planted feet; no missing or extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, the torso stays upright between the split hips, the forward and rear knees flex coherently, and both ankles meet the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight transverse bar passes through both wide hand contacts and into matching plate stacks at both ends, with the shaft clear of the head and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The wide overhead bar, paired plates, locked arms, torso, and front/back feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the overhead shaft through locked arms into the shoulders and upright torso, while both split feet visibly transfer the load to the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White clearance keeps the head between the arms and below the bar, while separate knee, shin, and foot contours preserve the asymmetric split."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner style's bold rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the wide overhead shaft, broad hands, locked arms, low split stance, two feet, and plate stacks remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome body and bar geometry with no text, border, gradient, shadow, stray marks, malformed glyphs, or disconnected plates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The very wide overhead grip and low front/back split distinguish this catch from a shoulder-width split jerk, a feet-together full snatch, or an overhead lunge."
+    }
+  }
+}

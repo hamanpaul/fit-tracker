@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-deltoid-raise.png",
+  "image_sha256": "ace03d9e873b6b21f933c6493278ff4d3e37b64882f1b9e01e19134bcb24c288",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright front-facing figure with one arm extended laterally at shoulder height and the opposite dumbbell lowered beside the thigh."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is joined through a visible neck to the torso, both arms and hands are present, and both planted legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The raised arm travels laterally with a softly bent elbow, the lowered elbow stays near the side, and the shoulders, hips, knees, and ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell aligns with the raised hand and a separate dumbbell aligns with the lowered hand beside the opposite thigh; neither weight floats."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, both arms, dumbbells, legs, and floor contacts share one consistent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both planted feet stabilize the upright torso while the raised arm carries one dumbbell laterally through the shoulder and the opposite side remains lowered."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the raised arm from the torso and both dumbbells from their hands and nearby body contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, connected featureless head, simplified dumbbells, white background, and generous margins consistent with the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction clearly preserves one horizontal raised dumbbell, one lowered dumbbell, and the upright body."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white pictogram with no text, glyphs, scenery, watermark, floating head, or malformed weight artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unilateral shoulder-height lateral arm and opposite lowered dumbbell distinguish this from a simultaneous lateral raise, alternating front raise, or shoulder press."
+    }
+  }
+}

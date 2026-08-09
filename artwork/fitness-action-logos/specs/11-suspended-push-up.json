@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-suspended-push-up",
+  "source_exercise_id": "Suspended_Push-Up",
+  "slug": "suspended-push-up",
+  "display_name_zh": "伏地挺身(懸吊)",
+  "exercise_en": "suspended push-up",
+  "variant_en": "suspension-handle push-up",
+  "phase_en": "bottom position with both elbows flexed near ninety degrees and the chest lowered",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the overhead anchor, two handles beside the chest, and the rigid diagonal plank",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, hips, and heels stay aligned in a rigid diagonal plank",
+    "both elbows flex outward and back to roughly ninety degrees as the chest lowers",
+    "both feet remain planted on the floor while the hands are elevated in suspension handles"
+  ],
+  "equipment_cues_en": [
+    "two separate suspension straps run continuously from one overhead rack anchor",
+    "each strap ends in a handle held by one hand beside the lower chest",
+    "the handles remain above the floor and do not merge into a bar or cable"
+  ],
+  "load_path_en": "The anchor tensions both straps into the handles and hands, while the rigid body transfers the push through the shoulders, hips, and planted feet to the floor.",
+  "must_show_en": [
+    "both hands gripping separate suspended handles",
+    "bent elbows and a lowered chest in one rigid plank",
+    "both feet planted with two continuous strap paths to the anchor"
+  ],
+  "must_not_show_en": [
+    "a normal floor push-up with no handles",
+    "sagging hips, knees on the floor, or disconnected straps",
+    "straight overhead arms that read as a suspended fallout"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a suspended fallout",
+    "a suspension row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both handles beside the lowered chest with elbows flexed, while the body stays one straight diagonal line from head to heels."
+}

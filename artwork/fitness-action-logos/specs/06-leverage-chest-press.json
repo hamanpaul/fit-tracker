@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-chest-press",
+  "slug": "leverage-chest-press",
+  "source_exercise_id": "Leverage_Chest_Press",
+  "display_name_zh": "機械-槓桿式胸推",
+  "exercise_en": "plate-loaded leverage chest press",
+  "variant_en": "seated bilateral leverage chest press",
+  "phase_en": "top press with both independent handles pushed forward from mid-chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both handles, the upright seat, and the independent lever arms in one projection",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and head remain upright against the backrest",
+    "both hands grip separate handles at mid-chest height",
+    "both elbows extend forward while both feet stay planted below the seat"
+  ],
+  "equipment_cues_en": [
+    "a seat and backrest support the torso behind the pressing path",
+    "two independent lever arms pivot behind the shoulders and carry one handle per side",
+    "visible weight plates sit on the outer horns or lever frames without crossing the body"
+  ],
+  "load_path_en": "Force travels from both hands through the separate handles and lever pivots into the mounted plates and frame, while the backrest and feet support the athlete.",
+  "must_show_en": [
+    "two separate handles with both hands gripping them",
+    "the upright seat and backrest",
+    "independent lever arms with visible plate loading outside the torso"
+  ],
+  "must_not_show_en": [
+    "a barbell, bench rack, or shared transverse bar",
+    "handles pressing overhead like a shoulder press",
+    "a cable crossing the chest",
+    "a missing arm or fused pair of handles"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a pec-deck fly",
+    "a machine shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two handles mechanically separate and level with the mid-chest, with each lever and plate outside the seated torso and no barbell."
+}

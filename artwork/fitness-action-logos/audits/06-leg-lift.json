@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-lift.png",
+  "image_sha256": "1380be14907acd987a1483571ade1703b1f8c870102ef497da6e25d3ff573ffb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素呈現直立人體以左右兩手分握同一支架的上下握點，一腳伸直踩地，另一膝在身後屈曲且腳跟抬向臀部，三秒內可辨識站姿屈腿上舉。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、直立軀幹、支撐腿與腳、身後屈曲腿與腳均完整可見；兩條獨立手臂分別連到上下兩個手部接觸點，未見缺腿、缺臂或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "支撐膝踝朝下保持直立，工作髖向後、膝明顯屈曲、腳跟靠近臀部；軀幹維持垂直，沒有前傾髖鉸鏈。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一根直立支柱與兩個縱向錯開的短握點構成同一連續穩定支架；上手和下手各自接觸一個握點，工作腳沒有纜線、負重或其他外接設備。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、支撐腿、屈曲工作腿和直立支架均以一致側視投影呈現，支架底座和地面方向沒有視角矛盾。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "支撐腳清楚落地承受體重，上下兩手分開接觸支架以穩定軀幹，身後屈曲腿懸空自由活動，沒有把支架當作抬腿承重點。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色留白將上、下兩條前臂和兩個圓形手部接觸點完全分開，也分出直腿與屈曲腿；沒有融合手或被支柱吞沒的接觸點。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、簡化支架、白底、無場景與寬留白符合 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍可辨識一腳踩地、一膝後屈抬腳、直立軀幹以及支架上下兩個分離手部接觸點。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、腳踝纜線、負重、陰影、漸層、彩色雜訊或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "膝後屈與腳跟靠臀、直立軀幹和雙手支架接觸清楚，未讀成站姿髖伸展、無扶單腳平衡或俯臥腿彎舉。"
+    }
+  }
+}

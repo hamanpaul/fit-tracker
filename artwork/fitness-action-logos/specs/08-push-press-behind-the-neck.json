@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-press-behind-the-neck",
+  "source_exercise_id": "Push_Press_-_Behind_the_Neck",
+  "slug": "push-press-behind-the-neck",
+  "display_name_zh": "槓鈴-借力推舉(頸後)",
+  "exercise_en": "behind-the-neck barbell push press",
+  "variant_en": "behind-the-neck push press from the upper-trap rack",
+  "phase_en": "mid-drive as the bar rises vertically from the upper-trap rack behind the head",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the bar behind the head, both hands, the shallow leg drive, and a visible clearance gap around the skull",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the knees and hips extend from a small dip with the feet planted under the hips",
+    "the torso remains upright and braced while both arms press upward",
+    "the shoulders and elbows guide the bar straight up without leaning the body back"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell begins across the upper traps behind the neck with both hands gripping it",
+    "matching plate stacks remain on one coherent transverse bar axis",
+    "the bar travels behind the head with a clear gap and never intersects the skull or neck"
+  ],
+  "load_path_en": "Both feet drive against the floor, the leg impulse passes through the torso and shoulders, and both hands raise the barbell from the upper-trap rack along a vertical path behind the head.",
+  "must_show_en": [
+    "the bar clearly positioned behind the neck on the upper traps",
+    "both hands and both ends of the bar following the same vertical rise",
+    "a shallow dip and re-extension that distinguish the push press from a static hold"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the skull, neck, or shoulders",
+    "a front-racked bar in front of the face",
+    "a deep squat or a split-stance jerk"
+  ],
+  "confusion_set_en": [
+    "a standard front-racked push press",
+    "a strict overhead press",
+    "a barbell back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clear rear three-quarter silhouette with generous empty space around the skull; the behind-neck bar placement must be readable without any bar-through-neck artifact."
+}

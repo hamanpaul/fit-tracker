@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hug-knees-to-chest.png",
+  "image_sha256": "2f6cb8d4943b3884fec02a817af6df5f1898c1ffa72786256ed15c1040a4bddc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view pixels show a supine figure with shoulders and back on the floor, both knees gathered toward the chest, and both arms holding beneath the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, grounded torso, two arm paths, two deeply flexed leg paths, and two separate elevated feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed, the knees are close to the chest, and both lower legs continue upward toward feet that remain off the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor is the only visible support surface."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, back, shoulders, arms, gathered knees, and feet share one clean side projection with no floating body parts."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and shoulders visibly contact the floor while both hands support the underside of the flexed knees and both feet remain airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around both arms and the two knee-to-foot contours keeps the double-knee hold readable without covering the kneecaps."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded silhouette on white with no shading; foreground ratio is 0.1191 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the floor-backed torso, knees gathered near the chest, supporting hands, and two lifted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no color, no watermark, and no malformed glyph-like marks; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Grounded shoulders with both hands under two airborne knees distinguish this stretch from child's pose, a double crunch, or a seated knee tuck."
+    }
+  }
+}

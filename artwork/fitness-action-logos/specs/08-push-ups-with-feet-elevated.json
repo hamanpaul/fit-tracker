@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-ups-with-feet-elevated",
+  "source_exercise_id": "Push-Ups_With_Feet_Elevated",
+  "slug": "push-ups-with-feet-elevated",
+  "display_name_zh": "徒手-伏地挺身(墊高腳)",
+  "exercise_en": "feet-elevated push-up",
+  "variant_en": "bodyweight push-up with both toes on a flat bench",
+  "phase_en": "bottom position with the chest close to the floor and the feet elevated",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows the sloping plank, floor hands, flat bench, and both toes contacting its top",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, shoulders, hips, and heels remain in one firm diagonal plank",
+    "both elbows flex as the chest approaches the floor",
+    "the hips stay below the shoulder line without collapsing toward the bench"
+  ],
+  "equipment_cues_en": [
+    "both palms press into the floor at the low end of the body",
+    "both toes contact the top surface of one stable flat bench",
+    "the bench is a short solid support aligned with the body's sagittal direction"
+  ],
+  "load_path_en": "The hands and the elevated toes form the two support points, with the body load passing through flexed arms while the bench carries both feet above the floor.",
+  "must_show_en": [
+    "both feet visibly planted on the top of the flat bench",
+    "both hands on the floor and the chest lowered between them",
+    "a continuous diagonal body line from the head to the elevated heels"
+  ],
+  "must_not_show_en": [
+    "both feet on the floor or a ball replacing the bench",
+    "a kneeling push-up or a sharply folded pike",
+    "a bench passing through the legs or a floating foot contact"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "an incline push-up",
+    "a pike push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Give the bench a clear top plane under both toes and keep the athlete in one diagonal plank so the elevated-foot variant is readable immediately."
+}

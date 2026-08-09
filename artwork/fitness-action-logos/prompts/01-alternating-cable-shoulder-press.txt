@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a alternating cable shoulder press, specifically the standing single-arm alternating low-cable overhead press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one-arm overhead lockout with the other cable handle held at shoulder height from a three-quarter front standing view showing both low cable origins, one overhead press, and the opposite shoulder-height handle. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains upright with the head and chest lifted, one elbow extends until its hand is directly overhead, and the opposite elbow stays flexed with its handle at shoulder height. Equipment geometry: two separate cables rise from low pulley origins to the two hand grips, the pressed-side cable follows a continuous diagonal path from the low pulley through the hand overhead, and the opposite cable remains taut from its low pulley to the shoulder-height hand. Load and contact path: Each low pulley feeds a continuous cable to one hand; the overhead hand transfers force through the locked arm while both feet stabilize the standing body.
+
+Identity cues that must remain visible: one cable handle held overhead in a straight-arm lockout, the other cable handle at shoulder height with a bent elbow, and both cables visibly connected to low pulleys without crossing the torso. The icon must be recognizable as a alternating cable shoulder press within three seconds and must not be confused with a simultaneous cable shoulder press, a dumbbell shoulder press, and a cable lateral raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell or dumbbell replacing the cable handles, both arms pressing overhead together, and a cable ending in mid-air or passing through the head and shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use two visibly distinct low cable paths and freeze one side overhead while the opposite side stays at the shoulder; preserve clear hand-to-handle contact.

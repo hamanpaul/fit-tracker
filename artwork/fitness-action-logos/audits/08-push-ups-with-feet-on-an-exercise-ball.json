@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-ups-with-feet-on-an-exercise-ball.png",
+  "image_sha256": "a3cdb104adef3ae299dec744dbd92b4e665180846baea1258960fb54d4b258c2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a push-up with the chest close to the floor, both elbows flexed, and a straight body line ending on one exercise ball."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head and torso, two distinct floor-reaching arms and palms, and two rear lower limbs with separate feet above the ball."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent under the shoulders, the hips remain aligned with the trunk rather than forming a pike, and both ankles extend back toward the ball."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One clean round exercise ball sits beneath and visibly contacts both feet; it is a single support object with no bench, frame, or disconnected equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter body, floor hand contacts, parallel plank line, and ball silhouette share one coherent ground-facing projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms carry the front support on the floor while both toes transfer the rear body load into the ball, whose lower arc rests on the floor plane."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two bent arms, two palms, diagonal trunk, separated legs, and two foot-to-ball contacts remain readable without a fused lower limb."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, circular featureless head, restrained white separation, plain white square canvas, and simplified support geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the low push-up, large single ball, diagonal plank, and elevated feet remain distinguishable from a floor-only push-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradient, shadow, scenery, duplicated limbs, or malformed glyph artifacts; the ball is a clean solid circle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single round ball under both feet, low chest position, and floor palms distinguish this from a standard push-up, feet-elevated bench push-up, and stability-ball plank."
+    }
+  }
+}

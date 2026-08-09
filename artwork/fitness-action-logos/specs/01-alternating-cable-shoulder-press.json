@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-cable-shoulder-press",
+  "source_exercise_id": "Alternating_Cable_Shoulder_Press",
+  "slug": "alternating-cable-shoulder-press",
+  "display_name_zh": "纜繩-肩推(交替)",
+  "exercise_en": "alternating cable shoulder press",
+  "variant_en": "standing single-arm alternating low-cable overhead press",
+  "phase_en": "one-arm overhead lockout with the other cable handle held at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing both low cable origins, one overhead press, and the opposite shoulder-height handle",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the head and chest lifted",
+    "one elbow extends until its hand is directly overhead",
+    "the opposite elbow stays flexed with its handle at shoulder height"
+  ],
+  "equipment_cues_en": [
+    "two separate cables rise from low pulley origins to the two hand grips",
+    "the pressed-side cable follows a continuous diagonal path from the low pulley through the hand overhead",
+    "the opposite cable remains taut from its low pulley to the shoulder-height hand"
+  ],
+  "load_path_en": "Each low pulley feeds a continuous cable to one hand; the overhead hand transfers force through the locked arm while both feet stabilize the standing body.",
+  "must_show_en": [
+    "one cable handle held overhead in a straight-arm lockout",
+    "the other cable handle at shoulder height with a bent elbow",
+    "both cables visibly connected to low pulleys without crossing the torso"
+  ],
+  "must_not_show_en": [
+    "a barbell or dumbbell replacing the cable handles",
+    "both arms pressing overhead together",
+    "a cable ending in mid-air or passing through the head and shoulders"
+  ],
+  "confusion_set_en": [
+    "a simultaneous cable shoulder press",
+    "a dumbbell shoulder press",
+    "a cable lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use two visibly distinct low cable paths and freeze one side overhead while the opposite side stays at the shoulder; preserve clear hand-to-handle contact."
+}

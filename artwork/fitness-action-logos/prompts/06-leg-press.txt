@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a machine leg press, specifically the seated 45-degree sled leg press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with both knees flexed near a right angle and both feet on the sled plate from a three-quarter side-biased front view that keeps the inclined seat, sled rails, footplate, and both legs in one perspective. The body must be anatomically coherent and mechanically believable. Body mechanics: the pelvis and back remain supported against the inclined seat and backrest, both feet stand shoulder-width apart on the large footplate, and both knees and hips flex toward a roughly right-angle bottom position. Equipment geometry: a large footplate is attached to a sled moving on two inclined rails, the seat and backrest support the pelvis behind the bent legs, and safety stops and the sled frame remain outside the body path. Load and contact path: The sled resistance presses into the footplate, both feet transmit force through the knees and hips, and the pelvis and back are supported by the inclined seat.
+
+Identity cues that must remain visible: the inclined rails, sled, and large footplate, both feet planted on the footplate with a stable width, and the reclined seat and backrest contacting the pelvis and back. The icon must be recognizable as a machine leg press within three seconds and must not be confused with a hack squat, a machine leg extension, and a seated calf raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell resting on the shoulders, a standing bodyweight squat or hack-squat shoulder pad, feet floating away from the footplate or the plate crossing the knees, and a small ankle roller from a leg-extension machine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one heavy sled footplate moving on two visible rails, with both feet and the reclined backrest in contact and no barbell on the athlete.

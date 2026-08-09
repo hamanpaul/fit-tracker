@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-hamstring-and-calf-stretch",
+  "slug": "seated-hamstring-and-calf-stretch",
+  "source_exercise_id": "Seated_Hamstring_and_Calf_Stretch",
+  "source_index": 5,
+  "batch": 9,
+  "display_name_zh": "腿後肌小腿伸展(坐姿)",
+  "exercise_en": "seated hamstring and calf stretch",
+  "variant_en": "seated belt-assisted unilateral toe-back stretch",
+  "phase_en": "held stretch with the belt drawing the right toes back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view angled toward the right foot so the belt loop, both hands, and both extended legs are visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both legs extend forward on the floor with separate heels planted",
+    "the torso leans slightly forward from the hips without collapsing",
+    "the right ankle is dorsiflexed as the toes are drawn back toward the shin",
+    "both hands pull the belt toward the torso while the elbows remain readable"
+  ],
+  "equipment_cues_en": [
+    "a belt, rope, or resistance strap forms a visible loop around the right forefoot",
+    "the strap runs continuously from the right foot to both gripping hands",
+    "the floor or mat supports the seated pelvis and both extended heels"
+  ],
+  "load_path_en": "Tension travels from both hands through the belt into the loop around the right forefoot, drawing the toes back; the seated pelvis and both heels transfer bodyweight into the floor or mat.",
+  "must_show_en": [
+    "one continuous strap looped around the right foot",
+    "both hands gripping the strap rather than the ankle",
+    "both legs extended with the right toes visibly pulled back",
+    "a slight seated forward lean"
+  ],
+  "must_not_show_en": [
+    "both knees bent or a standing calf stretch",
+    "a disconnected belt or a belt floating beside the foot",
+    "an unassisted ankle reach with no strap",
+    "the strap crossing through the knee, neck, or torso"
+  ],
+  "confusion_set_en": [
+    "a seated floor hamstring stretch without a strap",
+    "a bilateral seated hamstring stretch",
+    "a standing calf stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the strap-to-right-forefoot loop and the right toe-back angle explicit; the left leg stays extended and unlooped so this cannot read as a bilateral toe-touch."
+}

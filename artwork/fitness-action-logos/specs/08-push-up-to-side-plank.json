@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-up-to-side-plank",
+  "source_exercise_id": "Push_Up_to_Side_Plank",
+  "slug": "push-up-to-side-plank",
+  "display_name_zh": "徒手-伏地挺身接側棒式",
+  "exercise_en": "push-up to side plank",
+  "variant_en": "alternating bodyweight push-up with a side-plank rotation",
+  "phase_en": "top side-plank position immediately after a push-up, with one arm raised overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the supporting palm, raised arm, rotated torso, stacked feet, and floor contact",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso rotates into a side plank while the supporting arm stays straight",
+    "the feet stack or nearly stack with the hips lifted away from the floor",
+    "one arm reaches vertically overhead while the other palm remains planted"
+  ],
+  "equipment_cues_en": [
+    "one palm and the outer edges of both feet contact the floor as the support points",
+    "the raised hand is free in the air and has no handle or weight",
+    "the floor remains a single unobstructed support plane"
+  ],
+  "load_path_en": "The planted palm and stacked feet support the rotated body against the floor while the free arm reaches upward after the push-up press.",
+  "must_show_en": [
+    "one straight supporting arm with its palm on the floor",
+    "the opposite arm raised overhead and the trunk visibly rotated",
+    "both feet stacked or clearly aligned with the hips lifted"
+  ],
+  "must_not_show_en": [
+    "a symmetric two-hand push-up with no rotation",
+    "a missing supporting palm or a seated side bend",
+    "a dumbbell, bar, or other external load in the raised hand"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a static side plank",
+    "a renegade row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show only the post-push-up side-plank phase, with one palm down and the opposite arm vertical; do not create a two-frame sequence or duplicate limbs."
+}

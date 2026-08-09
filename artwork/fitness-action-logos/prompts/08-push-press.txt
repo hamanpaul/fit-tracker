@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell push press, specifically the front-racked barbell push press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-drive as a shallow knee dip reverses and the bar rises past the forehead from a three-quarter front view that shows the front rack, shallow leg drive, both hands, and both ends of the rising bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the knees and hips re-extend from a small dip while the heels remain grounded, the torso stays braced and nearly upright as the legs initiate the press, and both elbows drive upward with the hands following a vertical bar path. Equipment geometry: one straight barbell starts across the front shoulders with both hands gripping it, matching plate stacks share the bar axis and rise together, and the bar travels in front of the face with clear head and neck clearance. Load and contact path: Both feet push into the floor, the leg drive travels through the braced torso and both hands, and the hands accelerate the front-racked barbell upward along a vertical path.
+
+Identity cues that must remain visible: a visible shallow knee dip feeding the overhead press, both hands on one front-racked bar with matching plate stacks, and the bar rising in front of the face without touching the head or neck. The icon must be recognizable as a barbell push press within three seconds and must not be confused with a strict overhead press, a push jerk, and a front squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a motionless strict press with straight legs, a bar passing through the face, throat, or skull, and a front squat or a bar floating without hand contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the small coordinated knee-and-hip dip visible while preserving a single vertical bar path in front of the face; do not depict a split jerk.

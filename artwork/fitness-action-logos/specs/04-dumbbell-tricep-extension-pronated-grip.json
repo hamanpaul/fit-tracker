@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-tricep-extension-pronated-grip",
+  "slug": "dumbbell-tricep-extension-pronated-grip",
+  "display_name_zh": "啞鈴-三頭伸展(正握)",
+  "exercise_en": "dumbbell tricep extension",
+  "variant_en": "supine two-dumbbell tricep extension with a pronated grip",
+  "phase_en": "bottom position with both dumbbells beside the ears",
+  "view_family": "side",
+  "view_description_en": "a side view with a slight front turn that shows the flat bench, supported head and upper back, both tucked elbows, both forearms, and the two dumbbells beside the ears",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and upper back rest on the flat bench while the pelvis stays supported and the feet remain planted",
+    "both upper arms are nearly vertical and stationary with both elbows tucked toward the ribs",
+    "both elbows are flexed so the forearms angle back beside the head and both wrists stay stacked over the shoulders",
+    "both knees are bent with both feet clearly contacting the floor"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the palms facing forward in a pronated grip",
+    "the two dumbbells travel beside the ears and remain separate from the head and bench",
+    "a flat bench supports the head, upper back, and pelvis in one straight depth plane"
+  ],
+  "load_path_en": "Each dumbbell loads a pronated hand and wrist, travels through a flexed elbow and stationary upper arm into the supported shoulder and torso, while the bench supports the upper body and both feet stabilize the floor contact.",
+  "must_show_en": [
+    "both dumbbells beside the ears with both hands visibly connected",
+    "both elbows bent and tucked while the upper arms stay nearly vertical",
+    "the flat bench under the head, upper back, and pelvis with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a barbell skullcrusher or one dumbbell held with both hands",
+    "a dumbbell bench press with elbows moving wide or weights over the chest",
+    "the weights touching the face, passing through the head, or floating without hand contact"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a dumbbell skullcrusher with a neutral grip",
+    "a lying dumbbell pullover",
+    "a standing overhead tricep extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the bottom tricep-extension phase only: upper arms remain vertical and elbows stay tucked, while the two pronated dumbbells sit beside the ears. Keep the face and neck clear of both weights.",
+  "source_exercise_id": "Dumbbell_Tricep_Extension_-Pronated_Grip"
+}

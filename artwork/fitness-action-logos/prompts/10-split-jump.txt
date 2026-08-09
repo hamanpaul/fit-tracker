@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bodyweight split jump, specifically the airborne transition with the feet briefly together.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the airborne transition with both feet briefly together before returning to the lunge stance from a three-quarter front view that separates both airborne feet, both bent legs, and the arm swing against the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright in midair after a two-leg lunge takeoff, both knees are flexed as the feet draw together beneath the hips, both arms swing visibly to help the jump, and both feet are lifted clear of the floor and both legs remain distinct. Equipment geometry: no external equipment is used, the floor is visible below both feet with a clear airborne gap, and the bodyweight load is momentarily unsupported during the transition. Load and contact path: Both legs produced the takeoff force through the floor before this snapshot; during the airborne phase no foot carries load, and the body prepares to return to the lunge stance.
+
+Identity cues that must remain visible: both feet together in the air beneath the hips, both bent legs and both visible arms, the upright torso and a clear gap above the floor, and a lunge-style leg path rather than a static stance. The icon must be recognizable as a bodyweight split jump within three seconds and must not be confused with a bodyweight jump squat, a jumping lunge, and an alternating jumping split squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one foot carrying the body like a single-leg hop, a static split squat or a landing with the legs fixed apart, feet planted side by side on the floor, and any barbell, dumbbell, or other equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a single airborne transition snapshot: both feet briefly draw together under the hips after the lunge takeoff, with both arms swinging and a visible gap above the floor.

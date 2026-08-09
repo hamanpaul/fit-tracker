@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-one-arm-cable-pulley-rows",
+  "slug": "seated-one-arm-cable-pulley-rows",
+  "source_exercise_id": "Seated_One-arm_Cable_Pulley_Rows",
+  "source_index": 9,
+  "batch": 9,
+  "display_name_zh": "纜繩-坐姿單手滑輪划船",
+  "exercise_en": "seated one-arm cable pulley row",
+  "variant_en": "left-arm seated single-handle cable row",
+  "phase_en": "top contraction with the left handle at the abdomen",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view angled toward the subject's left working side so the low pulley, taut cable, single handle, seat, platform, and both separate arms are readable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits on the row machine with both knees slightly bent and both feet braced",
+    "the left elbow pulls close behind the torso while the left wrist finishes neutral",
+    "the left single handle rests near the left abdomen at the contracted position",
+    "the torso stays nearly upright with a slight natural arch and the right arm remains fully visible and relaxed beside the waist with no attachment"
+  ],
+  "equipment_cues_en": [
+    "a low pulley is mounted in front of the seated row station",
+    "one continuous cable runs from the low pulley to a single handle in the left hand",
+    "a front platform or crossbar supports both feet with the knees slightly bent",
+    "the machine seat supports the pelvis without a sliding rowing-ergometer seat"
+  ],
+  "load_path_en": "The low pulley tensions the cable into the single left handle, then force travels through the left hand, wrist, elbow, and shoulder into the braced torso; both feet transfer the seated support through the platform.",
+  "must_show_en": [
+    "a continuous low-pulley-to-cable-to-left-handle path",
+    "the left hand gripping one handle at the left abdomen",
+    "the left elbow behind the torso and the right arm visibly free beside the waist",
+    "both feet braced on the front platform"
+  ],
+  "must_not_show_en": [
+    "two handles, both hands on one handle, or a two-arm row",
+    "a disconnected cable, floating handle, or cable through the torso",
+    "a standing row or a sliding rowing-ergometer seat",
+    "a straight left arm at the claimed contraction"
+  ],
+  "confusion_set_en": [
+    "a seated two-arm cable row",
+    "a single-arm dumbbell row",
+    "a cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the left-side cable topology and the asymmetry: show one handle at the left abdomen gripped only by the left hand, the left elbow behind the torso, and the full right arm visibly separate and relaxed beside the waist with an empty hand and no second attachment."
+}

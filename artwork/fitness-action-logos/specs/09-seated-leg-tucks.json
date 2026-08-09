@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-leg-tucks",
+  "slug": "seated-leg-tucks",
+  "source_exercise_id": "Seated_Leg_Tucks",
+  "source_index": 8,
+  "batch": 9,
+  "display_name_zh": "徒手-坐姿收腿捲腹",
+  "exercise_en": "seated leg tucks",
+  "variant_en": "bench-supported seated knee-and-torso tuck",
+  "phase_en": "compact top contraction with both knees drawn toward the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view from the subject's front-right, with the bench top plane receding in depth and the pelvis fixed on the near half, showing the torso and head leaning backward about forty-five degrees behind the pelvis, the near hand on the near-left bench corner and the far hand visibly extended to the far-right bench corner beyond the far knee, both knees tight to the chest, and both feet airborne with white space below them",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis remains planted on the bench while the bench top plane recedes toward the far side",
+    "the torso and head lean backward about forty-five degrees, with the shoulders clearly behind the pelvis in the side-biased projection",
+    "both hips and knees flex tightly as both knees draw toward the chest",
+    "both feet lift clearly above the floor with a visible white gap below each airborne foot and the shins visibly tucked",
+    "the near forearm reaches to the near-left bench corner and the far forearm extends outward beyond the far knee to the far-right bench corner, with both hands visibly gripping separate sides as the torso curls toward the knees"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the pelvis and provides two side edges for the hands",
+    "no external weight, cable, or machine attachment is present"
+  ],
+  "load_path_en": "The hands and seated pelvis brace against the bench while the abdominal contraction brings both knees and the reclined torso toward one another; the feet remain unsupported in the air.",
+  "must_show_en": [
+    "a forty-five-degree backward-reclined seated torso and compact double-knee tuck",
+    "two separate forearms and two hands visibly gripping opposite bench corners, with the far hand outside the far knee",
+    "both feet clearly airborne above the floor",
+    "the bench supporting the pelvis rather than a floor crunch"
+  ],
+  "must_not_show_en": [
+    "a lying crunch with the back flat on the floor",
+    "a standing knee raise or hanging pull-up",
+    "one leg left straight while the other tucks",
+    "feet planted on the floor during the contraction",
+    "an upright torso with the knees resting on the bench",
+    "a side-leaning torso without backward recline"
+  ],
+  "confusion_set_en": [
+    "a hanging knee raise",
+    "a seated knee raise with a vertical torso",
+    "a reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a side-biased three-quarter-front camera from the subject's front-right so sagittal mechanics are unmistakable: the bench top must recede in depth, the pelvis must stay anchored on the near bench half, and the shoulders and head must sit clearly behind the pelvis on an approximately forty-five-degree backward recline. Keep both knees tightly pulled toward the chest and both feet visibly airborne with clear white space beneath them and no floor contact. Render exactly two separate forearms and two visible hands: the near hand grips the near-left bench corner, while the far forearm extends outward beyond the far knee to a clearly visible far hand gripping the far-right bench corner; do not hide or merge the far hand with the torso or legs. Do not render a vertical or merely side-leaning seated knee raise."
+}

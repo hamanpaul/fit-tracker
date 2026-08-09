@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternate-incline-dumbbell-curl",
+  "source_exercise_id": "Alternate_Incline_Dumbbell_Curl",
+  "slug": "alternate-incline-dumbbell-curl",
+  "display_name_zh": "啞鈴-彎舉(交替上斜)",
+  "exercise_en": "alternating incline dumbbell curl",
+  "variant_en": "seated alternating supinating dumbbell curl on an incline bench",
+  "phase_en": "the top contraction on one side with the other arm extended downward along the bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a side angle that exposes the inclined backrest, seated body, and one curled arm hanging freely",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and shoulders rest against an inclined bench with the pelvis seated",
+    "one upper arm hangs vertically from the shoulder while its forearm curls to the shoulder",
+    "the opposite arm extends down beside the bench with the elbow close to the torso"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is at shoulder height in the curled hand with the palm turned upward",
+    "the second dumbbell hangs below the opposite shoulder in the starting position",
+    "the inclined bench supports the back without hiding either arm"
+  ],
+  "load_path_en": "The incline bench supports the torso while the active hand curls its dumbbell through a stationary upper arm and the opposite arm remains extended under load.",
+  "must_show_en": [
+    "a clearly inclined bench backrest behind the upper body",
+    "one arm curled with a dumbbell at shoulder height and the other extended down",
+    "the active palm rotated upward at the contraction"
+  ],
+  "must_not_show_en": [
+    "a standing curl or flat bench",
+    "both arms curling together",
+    "the elbows drifting forward away from the torso"
+  ],
+  "confusion_set_en": [
+    "a standing alternating dumbbell curl",
+    "an alternating hammer curl",
+    "a seated shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the incline backrest and freely hanging arm unmistakable; depict the raised dumbbell with a turned-up palm while the opposite dumbbell stays down."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-deltoid-raise",
+  "source_exercise_id": "Alternating_Deltoid_Raise",
+  "slug": "alternating-deltoid-raise",
+  "display_name_zh": "啞鈴-三角肌平舉(交替)",
+  "exercise_en": "alternating deltoid raise",
+  "variant_en": "standing alternating dumbbell lateral raise",
+  "phase_en": "one-arm lateral raise at shoulder height while the opposite dumbbell remains at the side",
+  "view_family": "front",
+  "view_description_en": "a front view that makes the unilateral arm-out-to-the-side position and both dumbbells immediately readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted under the hips",
+    "one arm lifts laterally to shoulder height with a softly bent elbow",
+    "the opposite arm hangs beside the thigh and does not rise",
+    "the featureless head is joined to the upper torso by a solid visible neck bridge"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held at the end of the raised lateral arm",
+    "the second dumbbell hangs beside the lowered thigh",
+    "both dumbbells align with and remain connected to their hands"
+  ],
+  "load_path_en": "The planted feet stabilize the upright torso while the raised arm carries one dumbbell laterally through the shoulder; the other side remains lowered.",
+  "must_show_en": [
+    "one arm extended sideways at shoulder height",
+    "one dumbbell at the raised hand and one down at the opposite thigh",
+    "a neutral or slightly pronated hand position with no torso swing",
+    "a continuous head-to-neck-to-torso connection without a floating head"
+  ],
+  "must_not_show_en": [
+    "both arms raised together",
+    "both dumbbells lifted straight in front like a front raise",
+    "bent elbows pulled behind the body or an overhead press",
+    "a floating head or a white gap separating the head from the torso"
+  ],
+  "confusion_set_en": [
+    "a simultaneous dumbbell lateral raise",
+    "an alternating front raise",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The metadata alternates front and lateral raises; use the lateral shoulder-height phase as the single safest identity pose and keep the opposite arm down. Keep the round head joined to the torso by a thick solid black neck bridge touching both head and shoulder, with no white gap or floating head."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hug-knees-to-chest",
+  "source_exercise_id": "Hug_Knees_To_Chest",
+  "slug": "hug-knees-to-chest",
+  "display_name_zh": "環抱膝胸",
+  "exercise_en": "hug knees to chest",
+  "variant_en": "supine double-knee-to-chest stretch",
+  "phase_en": "held stretch with both knees drawn close to the chest and shoulders resting on the floor",
+  "view_family": "side",
+  "view_description_en": "a clear side view that shows the back on the floor, both flexed knees gathered over the chest, and both arms under the knees",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and shoulders remain supported on the floor",
+    "both hips and knees are deeply flexed toward the chest",
+    "both arms reach under the knees to hold the legs without covering the kneecaps"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the floor provides the only support"
+  ],
+  "load_path_en": "The floor supports the back and shoulders while both hands under the knees gently draw both flexed legs toward the chest.",
+  "must_show_en": [
+    "both knees touching or nearly touching the chest",
+    "both arms visibly under the knees",
+    "the supine back and shoulders contacting the floor"
+  ],
+  "must_not_show_en": [
+    "hands pressing over the kneecaps or only one knee drawn in",
+    "a seated tuck, standing stretch, or feet planted under the body",
+    "a crunch with the shoulders lifted off the floor"
+  ],
+  "confusion_set_en": [
+    "a child's pose",
+    "a double crunch",
+    "a seated knee tuck"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the shoulders and back visibly grounded and place both hands under both knees so the stretch reads as a supported double-knee hold."
+}

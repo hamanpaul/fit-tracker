@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-squats.png",
+  "image_sha256": "5f9eb0d65bc95f253d75a999aa3b0c7f6649db2992b6cbff666f85cd6485be72",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show an upright airborne leg-switch with one knee and foot forward, the opposite leg extended back, both feet clear of the floor, and both arms counterbalancing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two visible arms, a bent forward leg, an extended rear leg, and two separate airborne feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The forward hip and knee flex, the rear hip and knee extend along the switch path, the torso remains upright, and both ankle chains terminate in clear airborne feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or floor mark is present; the only visible object is the coherent bodyweight silhouette with a white gap below both feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The torso, counterbalancing arms, front/rear legs, and airborne feet share one coherent three-quarter-front projection with no inserted equipment depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly clear of the floor during the exchange, so no foot carries current load; the separated legs show the preceding split takeoff and next landing path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the front thigh/knee, long rear leg, both feet, and both arm swings distinct in the airborne split silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black pictogram, featureless round head, restrained white cuts, plain background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the upright body, counterbalancing arms, separated front/rear legs, two airborne feet, and floor gap remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome human shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or ground decoration."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Separated airborne front and rear feet distinguish the alternating split-squat switch from a static split squat, a landing lunge, or the feet-together split-jump transition."
+    }
+  }
+}
