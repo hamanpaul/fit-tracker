@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Stretch_Hands_Against_Wall",
+  "id": "02-calf-stretch-hands-against-wall",
+  "slug": "calf-stretch-hands-against-wall",
+  "display_name_zh": "小腿伸展(手扶牆)",
+  "exercise_en": "calf stretch hands against wall",
+  "variant_en": "standing staggered calf stretch with both hands on a wall",
+  "phase_en": "static stretch with both hands pressing the wall, the rear heel grounded, and the rear leg straight",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the staggered stance, two hand contacts on the wall, and the aligned rear-leg stretch",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces a wall from several feet away with one foot forward and one foot back",
+    "both hands press into the wall while the torso leans forward",
+    "the rear heel stays on the floor with the rear leg straight",
+    "the head, hip, and rear heel remain in one long line during the stretch"
+  ],
+  "equipment_cues_en": [
+    "one plain vertical wall is the only external support",
+    "both hands visibly contact the wall at shoulder height",
+    "both feet remain grounded and the rear heel does not lift",
+    "no cable, bar, or machine is present"
+  ],
+  "load_path_en": "The forward lean transfers through both hands into the wall, while the grounded rear heel and straight rear leg produce the calf stretch.",
+  "must_show_en": [
+    "a vertical wall with both hands visibly planted on it",
+    "a staggered stance with one straight rear leg and rear heel grounded",
+    "the torso leaning forward with the head, hip, and rear heel aligned"
+  ],
+  "must_not_show_en": [
+    "forearms or elbows as the primary wall contact",
+    "a push-up, wall plank, or lunge with the rear heel lifted",
+    "a cable, machine, floating hand, or parallel feet"
+  ],
+  "confusion_set_en": [
+    "a calf stretch with elbows against a wall",
+    "a wall push-up",
+    "a forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both palms the unmistakable wall contacts, not the forearms; show one forward foot, one straight rear leg, and a grounded rear heel in the static stretch."
+}

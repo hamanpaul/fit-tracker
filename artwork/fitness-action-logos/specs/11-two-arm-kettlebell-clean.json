@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-two-arm-kettlebell-clean",
+  "source_exercise_id": "Two-Arm_Kettlebell_Clean",
+  "slug": "two-arm-kettlebell-clean",
+  "display_name_zh": "壺鈴-上膊(雙手)",
+  "exercise_en": "two-arm kettlebell clean",
+  "variant_en": "two-kettlebell clean to shoulder rack",
+  "phase_en": "rack catch after the hip drive with both kettlebells resting beside the shoulders and the elbows angled down",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the two kettlebells at the shoulders and shows the feet-to-hips-to-hands drive",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted with the hips and knees extended after the hinge drive",
+    "both elbows are bent with the upper arms near the ribs and the wrists neutral at the catch",
+    "the torso is tall and braced without an overhead lockout or deep squat"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells are racked beside the shoulders, one on each side",
+    "each bell has its own visible handle and rounded mass with no bar linking them",
+    "the bells sit at shoulder height rather than hanging between the feet or rising overhead"
+  ],
+  "load_path_en": "The planted feet drive through the hips into both hands, which guide the two kettlebells from between the feet into the shoulder rack; the torso braces the catch.",
+  "must_show_en": [
+    "two distinct kettlebells caught beside the shoulders",
+    "a tall post-hip-drive stance with bent elbows and elbows down",
+    "separate handles and bells with no overhead press"
+  ],
+  "must_not_show_en": [
+    "kettlebells locked overhead or left on the floor",
+    "a single kettlebell or a barbell clean",
+    "a deep squat catch, jerk dip, or a bar linking both hands"
+  ],
+  "confusion_set_en": [
+    "a two-arm kettlebell jerk",
+    "a two-arm kettlebell military press",
+    "a double-kettlebell front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two independent kettlebells in a shoulder rack with visible handles; keep the catch tall and elbows down so it reads as a clean, not an overhead lift."
+}

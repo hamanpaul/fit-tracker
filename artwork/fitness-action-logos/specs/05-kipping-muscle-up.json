@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kipping-muscle-up",
+  "source_exercise_id": "Kipping_Muscle_Up",
+  "slug": "kipping-muscle-up",
+  "display_name_zh": "吊環借力上槓",
+  "exercise_en": "kipping muscle-up",
+  "variant_en": "ring kipping muscle-up at the top transition",
+  "phase_en": "top transition with the chest above two rings, elbows behind the torso, and the legs trailing after the kip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that shows two separate rings, both hands, the chest above the rings, bent elbows, and airborne legs",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body is suspended with both feet clearly off the floor and the chest rising above the ring handles",
+    "both elbows bend behind the torso as the shoulders roll over the rings",
+    "the hips and legs trail behind in the kip rather than forming a seated or standing base"
+  ],
+  "equipment_cues_en": [
+    "exactly two gymnastic rings hang from separate short straps above the hands",
+    "each hand visibly grips one ring and both rings remain below the chest in the transition",
+    "no pull-up bar, single ring, bench, or cable is present"
+  ],
+  "load_path_en": "The overhead straps load two ring-hand contacts, which transfer force through the bent elbows and shoulders as the chest moves above the rings while the body remains airborne.",
+  "must_show_en": [
+    "two distinct rings with two hand contacts",
+    "the chest above the ring level in a transition toward support",
+    "airborne legs trailing behind the torso"
+  ],
+  "must_not_show_en": [
+    "a pull-up with the chest below the rings or a straight ring dip",
+    "feet touching the floor, one ring, a fixed bar, or a seated support",
+    "disconnected straps, merged rings, or a second athlete"
+  ],
+  "confusion_set_en": [
+    "a pull-up",
+    "a ring dip",
+    "a bar muscle-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the ring transition unmistakable: two separate strap-to-ring-to-hand paths, chest above ring level, elbows behind the torso, and feet fully airborne."
+}

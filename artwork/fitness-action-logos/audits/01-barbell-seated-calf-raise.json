@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright seated figure on a flat bench with a thick padded bar across the thighs, both toe balls contacting the narrow block edge, and both heels visibly suspended high above it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and connected torso, both arms and hands, both thighs and lower legs, and both feet are complete with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips remain seated, knees stay bent and supported, the toe balls alone contact the block edge, and both ankles point the feet downward in synchronized plantarflexion with clear white gaps beneath the heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded barbell has a thick pad across both thighs above the knees, both plate ends remain outside the legs, and a narrow distinct raised block supports only the two forefeet at its front edge."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, calf block, bar, plates, seated body, and feet share one coherent equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The padded bar loads the thighs, the bench supports the seated body, and the two toe balls press the block edge while both plantar-flexed heels remain high and free of the top surface."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the bench seat, padded bar, both knee areas, narrow raised block, separate toe contacts, both elevated heels, and both plate ends without the bar crossing the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the bold rounded black style, restrained white separation, plain white background, centered square composition, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated bench, padded thigh bar, narrow toe block, and two upward-separated heel silhouettes remain readable as a seated calf raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, shoulder bar, broken bar, missing pad, floating plate, duplicated limb, or full-sole-flat pose is visible; both heels have white separation from the block."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated bench, above-knee thigh pad, toe-only block contact, strong synchronized heel lift, and plantar-flexed feet distinguish this from a standing calf raise, squat, leg press, or shoulder-loaded barbell movement."
+    }
+  },
+  "image": "01-barbell-seated-calf-raise.png",
+  "image_sha256": "44c968e2545c8a9abfc50e6566ade2660e7c42c985ed8c7e00ce65db16f1edc1",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_One_Arm_Tricep_Extension",
+  "id": "02-cable-one-arm-tricep-extension",
+  "slug": "cable-one-arm-tricep-extension",
+  "display_name_zh": "纜繩-三頭伸展(單手)",
+  "exercise_en": "cable one arm tricep extension",
+  "variant_en": "standing single-arm high-pulley triceps extension",
+  "phase_en": "top contraction with one working arm straight beside the torso and the elbow pinned to the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of one athlete in front of the high pulley, the working side single handle, and a staggered stance",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the working upper arm and elbow stay locked against the torso",
+    "the working forearm moves down until the elbow is fully extended",
+    "the working hand uses a supinated grip with the palm facing up",
+    "the opposite hand rests near the waist and the feet use a staggered balance stance"
+  ],
+  "equipment_cues_en": [
+    "one high pulley sits above and behind the standing athlete in front of the weight stack",
+    "one taut cable connects the high pulley to one single handle held by the working hand",
+    "the working handle stays on one side of the body without a second handle",
+    "the cable path remains clear of the torso and elbow"
+  ],
+  "load_path_en": "The high pulley loads one taut cable and single handle through the supinated hand, fixed elbow, and forearm into the working triceps, while the staggered feet support the standing body.",
+  "must_show_en": [
+    "one working hand on one single handle with a supinated grip",
+    "the working elbow pinned to the side and the working arm straight beside the torso",
+    "one connected high-pulley cable and the opposite hand near the waist",
+    "both planted feet in a staggered stance"
+  ],
+  "must_not_show_en": [
+    "two working handles or a two-arm pressdown",
+    "a pronated straight-bar pushdown, biceps curl, or shoulder swing",
+    "the upper arm moving away from the torso",
+    "a disconnected cable, cable through the body, or missing hand or foot"
+  ],
+  "confusion_set_en": [
+    "a cable biceps curl",
+    "a two-arm cable triceps pressdown",
+    "a dumbbell triceps kickback"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one supinated single handle only; keep the working upper arm and elbow pinned against the torso as the forearm finishes straight beside the hip, with the other hand at the waist and a staggered stance."
+}

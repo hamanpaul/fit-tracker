@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dips-triceps-version",
+  "source_exercise_id": "Dips_-_Triceps_Version",
+  "slug": "dips-triceps-version",
+  "display_name_zh": "徒手-撐體三頭",
+  "exercise_en": "triceps-focused parallel-bar dip",
+  "variant_en": "a suspended upright triceps dip between parallel bars with elbows close to the torso",
+  "phase_en": "the bottom position with the torso vertical, both elbows near 90 degrees, and the shoulders lowered between the bars",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view centered between two parallel bars showing the upright trunk, tucked elbows, hand contacts, and feet hanging free",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the body hangs vertically between the bars with the head above the hips and both feet off the floor",
+    "both elbows bend to about 90 degrees and stay close to the ribs rather than flaring",
+    "both shoulders lower below the hands while the torso remains upright and ready to press upward"
+  ],
+  "equipment_cues_en": [
+    "two independent parallel bars run on either side of the torso and support one hand each",
+    "both hands wrap the bars at shoulder level with a clear shoulder-to-hand load path",
+    "no seat, back pad, cable, or foot platform is present"
+  ],
+  "load_path_en": "Both bars carry the suspended body through the hands; tucked elbows and the triceps press path load the arms while the legs remain unsupported.",
+  "must_show_en": [
+    "two parallel bars and both hand contacts",
+    "an upright torso with elbows close and near 90 degrees",
+    "both feet hanging clear of the floor"
+  ],
+  "must_not_show_en": [
+    "a forward-leaning chest dip with flared elbows",
+    "a seated dip machine, bench press, or push-up",
+    "feet on a platform or a bar passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a chest-focused parallel-bar dip",
+    "a dip machine",
+    "a close-grip push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the trunk vertical and the elbows tucked; the bars must be visibly separate from the torso and both feet must remain suspended."
+}

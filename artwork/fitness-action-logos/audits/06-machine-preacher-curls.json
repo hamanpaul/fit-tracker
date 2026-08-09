@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-machine-preacher-curls.png",
+  "image_sha256": "4c90ad7e200df2e2b86aa9a663c8f00d3a620f091964033230e60b6c15e5c11b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸清楚呈現坐在單一寬大牧師椅墊後、雙肘固定、雙前臂上捲的機械牧師椅彎舉。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見單一頭部、軀幹、左右兩臂各自連到握把、雙腿及雙腳；沒有第三人或額外肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂沿同一寬墊支撐，雙肘固定而前臂向上屈曲，肩膀留在墊後，姿勢機械合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一塊寬斜牧師墊、座椅、雙握把、中央旋轉連桿與左側配重堆形成連續機械拓撲。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、牧師墊、座椅、連桿與配重堆皆以三分之四正面透視繪製，無零件穿過軀幹。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手各握獨立握把，握把連到外側連桿與配重；雙上臂／肘接觸寬墊，臀部坐墊、雙腳落地。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色分隔線保留雙前臂與雙握把，寬墊前緣和中央連桿仍可見，肢體未被機械件吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑白粗輪廓、圓角設備、白色分隔線與無文字白底與既有 batch-06 系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍可辨識單一寬牧師墊、坐姿與雙臂上捲，配重堆仍提供機械提示。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸及 128px 無文字、假字、顏色、漸層、陰影、破碎背景或漂浮握把。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "單一寬牧師墊與固定上臂清楚區隔兩個獨立上臂墊的標準機械彎舉、自由重量彎舉與肩推。"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Crunch",
+  "id": "02-cable-crunch",
+  "slug": "cable-crunch",
+  "display_name_zh": "纜繩-捲腹",
+  "exercise_en": "cable crunch",
+  "variant_en": "kneeling rope cable crunch",
+  "phase_en": "top contraction with the elbows traveling toward the middle of the thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the kneeling body, high pulley, rope, and curled torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees remain planted below the high pulley",
+    "the waist flexes and the torso curls forward while the hips stay nearly stationary",
+    "both hands hold the rope beside the face",
+    "both elbows travel toward the middle of the thighs without pulling the hips back"
+  ],
+  "equipment_cues_en": [
+    "a high pulley sits above and slightly in front of the kneeling athlete",
+    "a rope attachment hangs from the high pulley to both hands",
+    "the cable remains taut from the pulley through the rope",
+    "the rope stays clear of the neck and the knees remain on the floor"
+  ],
+  "load_path_en": "The high pulley loads the taut cable and rope into both hands and the flexing trunk, while both knees transfer the kneeling support into the floor.",
+  "must_show_en": [
+    "both hands holding the rope beside the face",
+    "the curled torso with both elbows moving toward the thighs",
+    "both knees planted under a connected high-pulley cable"
+  ],
+  "must_not_show_en": [
+    "a standing cable pulldown or a hip hinge with stationary torso",
+    "the rope or cable passing through the neck or head",
+    "a loose or disconnected cable path",
+    "a missing knee, hand, or rope end"
+  ],
+  "confusion_set_en": [
+    "a BOSU ball cable crunch",
+    "a decline sit-up",
+    "a kneeling cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both knees on the floor and make the abdominal curl visible from hips held back; show both rope ends near the face and the elbows approaching the thighs without turning the movement into a pulldown."
+}

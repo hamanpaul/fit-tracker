@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-hip-flexor",
+  "source_exercise_id": "Kneeling_Hip_Flexor",
+  "slug": "kneeling-hip-flexor",
+  "display_name_zh": "跪姿髖屈肌伸展",
+  "exercise_en": "kneeling hip flexor",
+  "variant_en": "half-kneeling hip flexor stretch",
+  "phase_en": "forward-shift hold with one foot flat in front, the opposite knee and instep on the floor, and the pelvis moving forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front half-kneeling view that clearly separates the forward foot, rear knee, rear instep, and upright torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one front foot is flat with the knee bent while the opposite knee and top of the foot rest on the floor behind",
+    "the pelvis shifts forward over the front foot while the torso stays upright",
+    "both hands rest lightly on the front thigh or hips without bearing weight"
+  ],
+  "equipment_cues_en": [
+    "no equipment or support is present",
+    "the floor supports the rear knee and instep while the front foot remains planted",
+    "no cable, bar, bench, or exercise mat marking is shown"
+  ],
+  "load_path_en": "The front foot and rear knee form a stable split-kneeling base while the pelvis translates forward to lengthen the rear hip flexor without a lumbar collapse.",
+  "must_show_en": [
+    "one forward flat foot and one opposite knee on the floor",
+    "an upright torso with the pelvis shifted forward",
+    "a clearly grounded rear instep"
+  ],
+  "must_not_show_en": [
+    "a standing lunge, both knees down, a rear foot lifted, or a forward fold",
+    "weights, cables, handles, or a hand braced on the floor",
+    "a bent rear knee floating above the floor or a seated pose"
+  ],
+  "confusion_set_en": [
+    "a forward lunge",
+    "a kneeling arm drill",
+    "a kneeling quadriceps stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the stretch base explicit: one flat front foot, the opposite knee and instep grounded behind, upright torso, and a controlled forward pelvic shift."
+}

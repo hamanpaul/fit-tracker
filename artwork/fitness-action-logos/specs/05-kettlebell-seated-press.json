@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-seated-press",
+  "source_exercise_id": "Kettlebell_Seated_Press",
+  "slug": "kettlebell-seated-press",
+  "display_name_zh": "壺鈴-推舉(坐姿)",
+  "exercise_en": "kettlebell seated press",
+  "variant_en": "single-arm floor-seated kettlebell overhead press",
+  "phase_en": "overhead lockout from a floor-seated wide-leg position with one kettlebell pressed above the shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that shows the splayed seated legs, upright trunk, racked-to-overhead working arm, and single kettlebell",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits directly on the floor with both legs spread comfortably and knees relaxed",
+    "the torso remains upright with the free hand bracing lightly beside the hip or relaxed",
+    "one arm reaches to a stable overhead lockout with the working shoulder stacked over the seated hip"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held in the overhead working hand",
+    "the bell hangs below its handle with a clear shoulder-to-overhead press path",
+    "no bench, second kettlebell, dumbbell, or barbell is present"
+  ],
+  "load_path_en": "The seated pelvis and spread legs stabilize the trunk while one hand drives the kettlebell vertically from the shoulder to overhead.",
+  "must_show_en": [
+    "both legs spread on the floor in a seated position",
+    "one kettlebell locked overhead above a seated shoulder",
+    "an upright torso and clear floor contact beneath the pelvis"
+  ],
+  "must_not_show_en": [
+    "standing, kneeling, or bench-supported pressing",
+    "two kettlebells, a barbell, or a Turkish get-up position",
+    "a kettlebell held only at the side with no overhead lockout"
+  ],
+  "confusion_set_en": [
+    "a standing kettlebell press",
+    "a seated dumbbell press",
+    "a Turkish get-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The floor-seated spread-leg base must remain visible beneath one single-kettlebell overhead lockout; do not substitute a bench or standing press."
+}

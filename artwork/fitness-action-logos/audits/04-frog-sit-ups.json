@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-frog-sit-ups.png",
+  "image_sha256": "b045151f0d182afc6c348395457dc5497708c4ab2ef49f2e90930ba4c81998ae",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top quarter of a frog sit-up on the floor: the upper torso curls while the pelvis stays down, knees open, and the soles meet at the center."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, curled torso, two crossed arms and hands, two wide thighs, paired lower legs, and both touching feet are represented without duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed outward into a diamond, both soles meet, and only the upper spine flexes into the short sit-up while the pelvis remains grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The floor supports the pelvis and lower back; no bench, ball, weight, cable, or other equipment interrupts the frog-leg contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter floor view keeps the curled trunk, crossed arms, wide legs, touching feet, and floor contact in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor anchors the pelvis while the abdominal contraction lifts the ribcage; both soles remain pressed together and the feet do not carry the torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed forearms, the two wide leg contours, the center sole contact, and the grounded lower body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference filled silhouette, featureless head, restrained white separation, monochrome palette, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the crossed arms, wide diamond legs, central foot contact, and short torso curl remain identifiable as frog sit-ups."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide knees, touching soles, crossed chest arms, and partial torso curl distinguish this from a conventional sit-up, butterfly stretch, crunch, or V-up."
+    }
+  }
+}

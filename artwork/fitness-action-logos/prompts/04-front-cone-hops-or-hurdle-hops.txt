@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a front cone hops or hurdle hops, specifically the two-foot forward hop over the first low cone in a row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the airborne passage over the first cone with both feet together from a three-quarter front view that shows one low cone beneath the airborne feet, a second cone ahead in the row, both knees flexed, and both arms swinging forward. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete faces the row and keeps the head and chest lifted during the forward hop, both hips, knees, and ankles flex together so both legs clear the cone without one leg trailing, both feet remain airborne and parallel with the toes directed toward the next cone, and both arms swing forward separately to help the body travel over the obstacle. Equipment geometry: a small cone or low hurdle is centered beneath the flight path and a second matching marker is visible farther ahead, and the markers remain on the floor and do not touch the athlete's feet, hands, or torso. Load and contact path: The next landing will receive both feet beyond the cone while the hips, knees, and ankles coordinate the forward flight and both arms counterbalance the trunk.
+
+Identity cues that must remain visible: both feet airborne together above the first cone, a row direction with at least one additional cone or hurdle ahead, and both arms swinging forward and both knees flexed for clearance. The icon must be recognizable as a front cone hops or hurdle hops within three seconds and must not be confused with a front box jump, a freehand jump squat, a frog hop, and a lateral cone hop.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a single-leg hop, a high vertical jump with no forward obstacle, or a box, a jump rope, barbell, dumbbells, or a crowded obstacle course, and feet touching the cone, one foot planted, or motion arrows; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one clean forward flight over a low cone with both feet together and a second marker ahead. Keep the cones small, the arms separate, and the athlete airborne; do not add arrows or turn it into a single-leg hop.

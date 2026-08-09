@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-hip-adductions",
+  "source_exercise_id": "Band_Hip_Adductions",
+  "slug": "band-hip-adductions",
+  "display_name_zh": "彈力帶-髖內收",
+  "exercise_en": "band hip adductions",
+  "variant_en": "standing unilateral banded lateral leg raise away from the anchor",
+  "phase_en": "the instruction-defined end position with the straight working leg lifted laterally away from the anchor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a side angle showing the support post, straight working leg lifted sideways, and taut ankle band",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with one hand lightly holding the support post",
+    "the support leg remains planted while the opposite knee stays straight and the leg lifts to the side",
+    "the pelvis stays level without leaning toward or away from the raised leg"
+  ],
+  "equipment_cues_en": [
+    "a resistance band is anchored to a solid post beside the support side",
+    "the free end loops securely around the ankle of the straight working leg",
+    "the band remains taut from the post to the ankle and does not cross the knee"
+  ],
+  "load_path_en": "The planted support foot and post stabilize the body while band tension pulls the working ankle toward the anchor as the leg is held laterally away.",
+  "must_show_en": [
+    "one straight leg lifted laterally away from the anchor",
+    "a continuous post-to-ankle band path",
+    "an upright support leg and a readable hand-to-post contact"
+  ],
+  "must_not_show_en": [
+    "a bent working knee or a forward leg swing",
+    "the band around the waist or thigh instead of the ankle",
+    "both feet planted or the working leg crossing behind the body"
+  ],
+  "confusion_set_en": [
+    "a standing hip abduction",
+    "a cable hip adduction",
+    "a standing side leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The metadata name says adductions, but its instructions describe lifting the banded leg away from the anchor; use that instruction-defined, safer unilateral lateral phase and preserve the post-to-ankle path."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell glute bridge, specifically the floor glute bridge with a padded barbell across the hips.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top hip-extension position with the upper back and heels grounded and the hips lifted through the bar from a three-quarter front side-biased view showing the floor-supported upper back, bent knees, planted heels, padded barbell across the hips, and elevated pelvis. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper back and shoulders remain on the floor while both knees stay bent, both heels are planted under the knees and drive the hips upward, and the pelvis reaches a straight shoulder-to-knee bridge without hyperextending the lower back. Equipment geometry: a loaded barbell with a thick pad rests horizontally across the front of the hips, both hands may steady the bar at the sides without lifting it from the pelvis, and both plate ends remain clear of the legs and floor. Load and contact path: The padded bar loads the hips while the planted heels drive hip extension and the upper back remains the floor contact point.
+
+Identity cues that must remain visible: a supine floor body with upper back grounded and knees bent, a padded barbell directly across the hips at the top of the bridge, and both heels planted and the pelvis elevated into a controlled straight line. The icon must be recognizable as a barbell glute bridge within three seconds and must not be confused with a barbell hip thrust, a bodyweight glute bridge, and a barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bench-supported hip thrust, a bar on the chest, or a barbell bench press, flat hips resting on the floor or knees collapsing inward, and a bar passing through the pelvis, abdomen, or thighs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep this floor glute bridge distinct from a bench hip thrust: upper back on the floor, heels planted, knees bent, padded bar directly on the hips, and pelvis fully elevated.

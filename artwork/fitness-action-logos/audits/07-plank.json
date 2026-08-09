@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plank.png",
+  "image_sha256": "dc7ed9c6ed835972394261d0208e9933a7fbb61cc770036d09f7680047b4c201",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a straight prone body held on two forearms with both elbows beneath the shoulders and toes at the far end."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two separately cut forearms, two legs, and two staggered feet are readable without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed under the shoulders, the hips stay level, the knees remain lifted, and the ankles extend coherently to the toes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; both forearms and both toes make the visible floor support contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body line, forearm supports, head, hips, legs, and paired feet share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The braced torso visibly transfers bodyweight through both elbows and forearms and through both toes into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms and both feet from the torso and floor line, preventing a one-arm or one-leg reading."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, featureless head, restrained white cuts, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the horizontal body line, paired forearms, level hips, and two toe contacts remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, detached limb, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-forearm support and level straight body distinguish this from a hand push-up, side plank, mountain climber, and bird dog."
+    }
+  }
+}

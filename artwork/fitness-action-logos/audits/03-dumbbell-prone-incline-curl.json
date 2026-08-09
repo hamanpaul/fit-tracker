@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a chest-down body supported on an incline bench, both elbows tucked, and two dumbbells lifted under the shoulders in a curl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two curling arms and hands, two legs, and two feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest and shoulders stay on the incline pad, both upper arms hang close and stationary, and both elbows flex the forearms upward with coherent legs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One incline bench supports the torso and two separate dumbbells connect to the two hands below the shoulders without a bar, cable, or bench contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front incline bench, prone body, bilateral arms, two dumbbells, legs, and floor supports share one perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad carries the chest and shoulders while both hands lift their independent dumbbells through fixed upper arms and flexed elbows."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both hand-to-dumbbell contacts, tucked elbows, incline edges, knees, and feet despite close overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white separation, plain white square, centered framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline support, chest-down posture, two curled dumbbells, tucked arms, and lower body remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or missing weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-down incline support, two independent weights, tucked stationary upper arms, and curled forearms distinguish this from a standing curl, incline row, preacher curl, or press."
+    }
+  },
+  "image": "03-dumbbell-prone-incline-curl.png",
+  "image_sha256": "662f002154cc2c5747acc8066ba6587872ee013fe2f2bc9d3636b5ed14561604",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a medicine ball slam, specifically the two-hand overhead medicine ball slam.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom impact phase immediately after the overhead throw, with the medicine ball contacting the floor in front of the feet from a three-quarter front view of a standing athlete hinged forward over a medicine ball striking the floor just in front of the stance. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted at a shoulder-width stance with the knees flexed, the torso folds forward from the hips in a forceful but coherent hinge, and both arms reach downward and forward after the two-hand throw. Equipment geometry: one round medicine ball is the same object contacted by both hands and the floor, and the ball sits directly in front of the feet at the impact point rather than floating overhead. Load and contact path: Both hands drive one medicine ball downward through the shoulders and hinged torso, and the ball transfers the impact to the floor directly in front of the planted feet.
+
+Identity cues that must remain visible: one round medicine ball visibly touching the floor in front of the stance, both hands and arms aligned toward the ball after the overhead slam, and a wide planted stance, bent knees, and a clear forward hip hinge. The icon must be recognizable as a medicine ball slam within three seconds and must not be confused with a medicine ball overhead hold, a standing overhead press, a medicine ball chest pass, and a kettlebell swing.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a ball held overhead without a slam impact or a standing overhead press, a kettlebell, dumbbell, barbell, or one-handed throw, and a disconnected ball, a ball behind the athlete, or a torso collapsed with impossible joints; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the slam unmistakable by depicting the bottom impact phase: one medicine ball touches the floor directly in front of the planted feet while both hands follow down and the torso is hinged. Do not show only the preparation with the ball overhead.

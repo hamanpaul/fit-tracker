@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-barbell-bench-press.png",
+  "image_sha256": "9348e93859534200564f850679928fb647036aaf2de7f9ea5a025ffa8dcc6f0e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete lies on a flat bench and presses a loaded straight bar over the mid chest with a grip wider than the shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, back-supported torso, two arms, two legs, both hands, and both planted feet remain readable without fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed below the bar with wrists aligned to the wide grip and feet positioned under the supported body."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar spans both hands, has a visible plate at each end, and the athlete's back and feet contact the flat bench and floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, bar, plate ends, body, arms, and floor contacts use one coherent side three-quarter press perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bar load is carried through both hands and bent arms toward the chest while the back contacts the bench and feet stay planted."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation shows the wide hands, bar, both plates, forearms, bench edge, and planted feet at original and thumbnail sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the rounded monochrome silhouette language, featureless anatomy, minimal white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, wide bar grip, loaded ends, supported back, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, malformed plates, or extra limbs appear in either review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat bench and wide bar position over mid chest distinguish this from a decline press, pullover, or shoulder press."
+    }
+  }
+}

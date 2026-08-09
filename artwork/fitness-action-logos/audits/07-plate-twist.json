@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plate-twist.png",
+  "image_sha256": "a47625414d58eea6098a92d6a5c561ef658058481d034462e36248df8e3f12de",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a leaned-back seated torso rotating one round plate toward the side while both bent lower legs remain airborne."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hand contacts, both thighs, lower legs, and two feet are readable without fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis stays grounded, the torso rotates, both knees flex, and the overlapping ankles and feet remain lifted in a coherent seated twist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round plate is held at both side rims by both hands with no bar or second weight, and its lower edge reaches the rotating side."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter seated body, plate plane, hand contacts, lifted legs, and floor relationship share one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The plate load passes through both hands and arms into the rotated braced torso while the pelvis stabilizes the airborne legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep both hands on the plate, the crossed/overlapping ankles, and the rotated torso contour legible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the established bold rounded silhouette, circular head, minimal white cuts, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the side-held plate, leaned-back seated body, and airborne bent-leg cue remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, disconnected plate, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one plate at the rotating side with lifted crossed legs distinguishes this from a standing twist, front raise, side bend, and static V-sit."
+    }
+  }
+}

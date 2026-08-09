@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Carioca_Quick_Step",
+  "id": "02-carioca-quick-step",
+  "slug": "carioca-quick-step",
+  "display_name_zh": "卡里奧卡步踏步(快速)",
+  "exercise_en": "carioca quick step",
+  "variant_en": "forward-facing lateral carioca step with a rear cross-step and lifted knee",
+  "phase_en": "the quick lateral transition with the right knee lifting after the right foot crosses behind the left leg",
+  "view_family": "front",
+  "view_description_en": "a coherent front view of the forward-facing athlete moving sideways, one supporting leg, the right rear-crossing foot, and athletic arm action",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces forward with the torso upright while traveling laterally",
+    "the left foot supports the body as the right foot crosses behind it without turning the toes",
+    "the right knee lifts straight upward immediately after the quick rear cross-step",
+    "the left arm stays raised in an athletic position while the other arm counterbalances the step"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor is the only support",
+    "the open space around both feet leaves the crossing step and lateral direction visible"
+  ],
+  "load_path_en": "Bodyweight transfers through the planted left foot and floor while the right leg crosses behind and lifts, with the trunk and arms counterbalancing the rapid lateral step.",
+  "must_show_en": [
+    "a forward-facing upright body moving sideways",
+    "the right leg visibly crossing behind the left with the right knee lifting",
+    "both feet and the supporting left foot contact readable in the transition",
+    "one raised athletic arm and a counterbalancing opposite arm"
+  ],
+  "must_not_show_en": [
+    "a forward-facing march with no cross-step or a stationary high-knee pose",
+    "feet turned sideways, a deep curtsy lunge, or a skater jump",
+    "a twist of the torso that hides the forward-facing orientation",
+    "dumbbells, bands, a platform, or other external equipment"
+  ],
+  "confusion_set_en": [
+    "a grapevine step",
+    "a skater step",
+    "a high-knee march"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the lateral carioca pattern unmistakable in one front-view frame: keep the torso facing forward, show the right foot crossing behind the planted left foot with the right knee lifting, and keep both feet pointing forward rather than twisting."
+}

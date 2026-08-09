@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-barbell-twist.png",
+  "image_sha256": "46844478e1f2a7b838366b0dee56d96b5544769a2767e7d3058563886b71ea7a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "46844478e1f2a7b838366b0dee56d96b5544769a2767e7d3058563886b71ea7a",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: one athlete sits on a flat bench with a wide-grip loaded bar across the upper shoulder shelf behind the head, both feet planted and both plate stacks visible; the head and cervical neck remain visibly clear above the bar."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "565fa18821e913d6e4db42ea94c983db61fc1f6748784d5f4be92125c9be9654",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: seated bench, bar with both plates, wide hands, planted feet, and safe head/bar separation remain readable; the torso rotation is subtle at this size."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the seated barbell-twist setup/side phase through the seated bench, wide bar grip, fixed feet, and bar-supported upper-back posture; torso rotation is present but restrained."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head/torso has two arms and hands on the bar, two legs, knees, ankles, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent outward, the hips remain seated, knees and ankles are stable, and the torso/head turn is kept within a coherent seated range."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight loaded bar spans both wide hand contacts and ends in two coherent plate stacks; the flat bench supports the pelvis and stays separate."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bar, plates, seated body, bench, and feet share one consistent three-quarter front perspective without a side-body/front-bar conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests across the upper shoulders behind the head while the planted feet and seated pelvis stabilize the controlled torso rotation."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The head and cervical neck remain fully visible above the bar with white separation; no bar segment passes through the throat, skull, hands, or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold monochrome silhouette, restrained white separators, simplified bar/plates, plain square canvas, and centered spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated barbell, both plate stacks, wide grip, bench, and safe head/bar gap remain legible, while the limited rotation is still visible as a turned setup."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, bar-through-neck artifact, broken plate stack, extra person, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated bench, wide bar across the upper shoulders, and fixed feet distinguish this from a seated Russian twist without a bar, shoulder press, or good morning."
+    }
+  }
+}

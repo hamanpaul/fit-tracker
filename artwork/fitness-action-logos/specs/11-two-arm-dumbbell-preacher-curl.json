@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-two-arm-dumbbell-preacher-curl",
+  "source_exercise_id": "Two-Arm_Dumbbell_Preacher_Curl",
+  "slug": "two-arm-dumbbell-preacher-curl",
+  "display_name_zh": "啞鈴-牧師椅彎舉(雙手)",
+  "exercise_en": "two-arm dumbbell preacher curl",
+  "variant_en": "seated two-dumbbell preacher curl",
+  "phase_en": "top contraction with both dumbbells curled near the shoulders while both upper arms remain supported on the sloped preacher pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both upper arms lying on the sloped pad, both dumbbells, and the seated support",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits behind the preacher bench with both upper arms resting fully on the angled pad",
+    "both elbows flex so the forearms rise toward the shoulders while the shoulders stay behind the pad",
+    "the seat and both feet support a stable posture without the torso lifting from the bench"
+  ],
+  "equipment_cues_en": [
+    "two distinct dumbbells are held independently, one in each hand",
+    "the sloped preacher pad supports both upper arms from the armpits toward the elbows",
+    "the dumbbells have compact plates and handles with no bar linking the hands"
+  ],
+  "load_path_en": "Both hands lift their separate dumbbells by flexing the elbows while the preacher pad fixes the upper arms; the seat and feet transfer the supported load to the floor.",
+  "must_show_en": [
+    "two separate dumbbells near the shoulders",
+    "both upper arms visibly contacting the sloped preacher pad",
+    "a seated body and stable feet behind the bench"
+  ],
+  "must_not_show_en": [
+    "a single barbell linking both hands",
+    "standing curls with unsupported upper arms",
+    "an incline bench press, cable curl, or preacher machine arm pad"
+  ],
+  "confusion_set_en": [
+    "a standing two-dumbbell curl",
+    "an incline dumbbell curl",
+    "a barbell preacher curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two independent dumbbells and both upper-arm-to-pad contacts legible; the sloped preacher pad must sit between the torso and forearms."
+}

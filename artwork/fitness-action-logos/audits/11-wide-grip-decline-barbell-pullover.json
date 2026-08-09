@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-decline-barbell-pullover.png",
+  "image_sha256": "ca72363b5ee9b118b5d64a4991a0622af305acb548423b51fdd4621994bac0c7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete lies on a decline bench and holds a loaded straight bar with wide hands behind the head in a pullover position."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette shows one head, supported torso, two straight arms with separate hands, two legs, and both feet secured on the bench."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders extend overhead with elbows nearly straight, hips and knees stay secured on the decline, and no joint crosses unnaturally."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The decline bench supports the body and feet while a straight bar with both visible plate ends connects to both wide hands behind the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench slope, foot restraint, body, overhead bar, and plate ends share one coherent side three-quarter view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load travels through both hands and straight arms toward the shoulders while back and feet contact the decline bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the bar clear of the head, both arms, plates, decline pad, and foot restraint readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold rounded black silhouette, featureless head, sparse white cuts, and plain white background match the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the decline orientation, straight overhead arms, wide bar, loaded ends, and secured feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, malformed bar, or duplicate body part appears in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight arms carrying a wide loaded bar behind the head on a decline bench distinguish the pullover from a decline press or pulldown."
+    }
+  }
+}

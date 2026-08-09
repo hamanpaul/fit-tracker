@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a flat-bench paused press with a loaded bar and two hanging chains; at 128px the bar, bench, and bilateral chains remain identifiable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A connected round head is visible at the head end below the bar with white separation, and both arms/hands, torso, legs, and feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed under the bar, the feet are planted with a controlled arch, and the bar is clear of the head and neck."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each chain begins at its own bar sleeve, continues through linked segments, and pools on the floor; both plate stacks, rack, and bench are coherent."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bar, plates, rack, bench, body, and both floor chains share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands load the bar at the lower chest, the arched back and feet brace the press, and the chains visibly add hanging load from each sleeve to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white gap keeps the head separate from the shaft, both hands remain visible, and the two chain paths are unobscured beside the rack."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the bold rounded monochrome style, plain white background, restrained line cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench/rack, lower-chest bar, bilateral chain drops, and floor pools remain readable as a chains bench press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, bands, broken links, chains attached to the body, bar through the head, or floating plates are visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two sleeve-connected floor-pooling chains distinguish this from a band bench press, standard bench press, or guillotine press."
+    }
+  },
+  "image": "01-bench-press-with-chains.png",
+  "image_sha256": "256c3923b87e02a55004277156c379adb61fbee1735f975c7bd1ef134454b228",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

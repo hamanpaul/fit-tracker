@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-two-arm-dumbbell-preacher-curl.png",
+  "image_sha256": "0f435010a3641c27a1ac1e4efdacfeb224e7287c0996f3cdc62665bcc8f1427d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the seated figure curls two separate dumbbells with both upper arms supported on the sloped preacher pad."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pixels show one head, torso, two shoulders and arms, two hands, two thighs, lower legs, and planted feet without a duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay on the pad while both forearms flex toward the shoulders; the seated hips, knees, and ankles form coherent support geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent dumbbells are each connected to one hand, and both upper arms visibly rest on one sloped preacher support with no cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front three-quarter body, symmetric dumbbells, sloped pad, and seated base share one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads through a distinct hand and forearm into an elbow on the pad while the hips and feet stabilize the seated station."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both forearms, hands, dumbbell heads, elbows, and pad edges readable in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the canonical rounded black silhouette, restrained white separations, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains two weights, the sloped arm support, the seated posture, and the simultaneous curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size contains text, watermark, color, gradient, shadow, malformed glyphs, detached weight, or extra limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two weights and both upper arms on the preacher pad distinguish this from a standing curl, hammer curl, and cable curl."
+    }
+  }
+}

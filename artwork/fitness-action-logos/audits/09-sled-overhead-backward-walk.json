@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-overhead-backward-walk.png",
+  "image_sha256": "93ad0a39e6d96249e411f457ccea025c73355ab4898f0bf620ebcdbe75e22f78",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a subject stepping backward with both arms straight overhead, two handles, two taut lines, and the sled ahead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two separate overhead arms, two legs, and both feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended above the shoulders, the torso is upright, and one leg steps back with a coherent hip-knee-ankle chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct overhead handles connect through two continuous taut lines to two sled attachment points on one loaded sled."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, overhead handles, paired lines, sled base, plates, and floor contacts share one three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry line tension overhead while one foot steps back and the other remains grounded; each line terminates at the sled."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, both hands, both lines, stepping legs, sled base, and weight stack distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded monochrome silhouettes, simplified sled geometry, centered square layout, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two overhead arms, paired cables, backward step, and sled ahead remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels have no text, watermark, color, gradient, shadow, malformed glyph, or disconnected line."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Separated handles and a sled ahead with a backward step distinguish this from a harness drag, overhead carry, triceps extension, or shoulder press."
+    }
+  }
+}

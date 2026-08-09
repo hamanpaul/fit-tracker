@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell rear delt row, specifically the wide-grip bent-over barbell rear-delt row with flared elbows.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the contracted top position with the torso near parallel to the floor and the bar pulled toward the upper chest from a three-quarter front side-biased view showing the wide bar grip, near-parallel torso, flared elbows, and bar at the upper chest. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted with knees only slightly bent and the torso hinged near parallel to the floor, both elbows flare outward perpendicular to the torso as the upper arms pull back, and the spine keeps its natural arch and the arms act as hooks without a biceps curl. Equipment geometry: a straight loaded barbell spans both hands in a wide overhand grip, the bar travels toward the upper chest with both plate ends level, and the hands remain wide and the bar stays below the shoulder line until the pull. Load and contact path: The bar loads both hands while the hinged hips and planted feet stabilize the torso and the flared elbows drive the rear-delt row.
+
+Identity cues that must remain visible: a near-parallel bent-over torso with a flat back, wide hands and elbows flared out to form a rear-delt T shape, and a loaded barbell pulled toward the upper chest. The icon must be recognizable as a barbell rear delt row within three seconds and must not be confused with a barbell bent-over row, a barbell upright row, and a dumbbell rear-delt raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a narrow elbow row, upright row, shrug, or standing curl, the torso upright or the elbows tucked tightly to the ribs, and a rounded back, bar through the torso, or missing plate end; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the wide-grip rear-delt identity: torso near parallel, elbows flared outward into a T, bar drawn to the upper chest, and no tucked cable-row or upright-row geometry.

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a v-bar pullup, specifically the suspended neutral-grip V-bar pullup.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top pull with the chest close to the V-handle, elbows flexed down and back, and the feet fully suspended from a three-quarter front view that shows the overhead pull-up bar, centered V-handle attachment, two hands, raised chest, and feet clear of the ground. The body must be anatomically coherent and mechanically believable. Body mechanics: the body hangs from the overhead attachment with both feet off the ground and the torso slightly reclined, both hands grip the two sides of one V-handle with a neutral orientation while both elbows pull down and back, and the chest rises toward the V-handle and the head stays clear of the overhead bar. Equipment geometry: one V-handle hangs from its center attachment on a separate overhead pull-up bar, both hands contact the two V-grips and the body has no seat, pad, or foot support, and the overhead bar, V attachment, handles, and suspended load path remain visibly connected. Load and contact path: The pull-up bar carries the V attachment, the attachment loads both neutral hands and flexed elbows, and the suspended body hangs with no ground contact.
+
+Identity cues that must remain visible: an overhead pull-up bar with a centered hanging V-handle and both hands gripping it, the chest close to the V-handle with both elbows bent down and back, and both feet clearly suspended above the ground with no seat or thigh pad. The icon must be recognizable as a v-bar pullup within three seconds and must not be confused with a V-bar pulldown, a standard pullup, and a chin-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated pulldown machine, thigh pad, low pulley, or feet touching the floor, a straight-bar wide grip, chin-up palms-up grip, dip, or hanging leg raise, and a disconnected V attachment or a bar passing through the head; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the V-handle hanging from the overhead bar and keep both feet visibly airborne; make the neutral two-hand grip and chest-to-handle top position unmistakable.

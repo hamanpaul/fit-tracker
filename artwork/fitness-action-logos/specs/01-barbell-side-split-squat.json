@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-side-split-squat",
+  "source_exercise_id": "Barbell_Side_Split_Squat",
+  "slug": "barbell-side-split-squat",
+  "display_name_zh": "槓鈴-側分腿蹲",
+  "exercise_en": "barbell side split squat",
+  "variant_en": "lateral split squat with a barbell across the upper back",
+  "phase_en": "the bottom lateral position with the lead-side knee and hip flexed and the opposite leg only slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the wide lateral stance, angled lead foot, bent lead knee, nearly straight opposite leg, and bar across the upper back",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet stand wide apart with the lead foot turned outward to the side",
+    "the lead hip and knee bend deeply while the opposite leg stays long with only slight knee flexion",
+    "the torso remains braced and the head stays aligned over the lead side without twisting"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back slightly below the neck",
+    "both hands stabilize the bar at its sides and both plate ends remain level",
+    "the bar stays across the shoulders while the lower body moves laterally"
+  ],
+  "load_path_en": "The upper-back bar loads the wide stance while the lead heel and foot drive the bent hip and knee and the opposite leg stabilizes laterally.",
+  "must_show_en": [
+    "a wide side-to-side stance with one foot angled outward",
+    "one deeply bent lead knee and one opposite leg only slightly bent",
+    "a loaded barbell across the upper back and a braced torso"
+  ],
+  "must_not_show_en": [
+    "a forward lunge, bilateral squat, or narrow split stance",
+    "both knees equally bent, the opposite heel lifting, or the torso twisting",
+    "the bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell lunge",
+    "a barbell full squat",
+    "a lateral bodyweight squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the lateral asymmetry dominant: wide feet, lead foot angled outward, lead hip and knee deeply flexed, opposite leg nearly straight, and bar across the upper back; do not turn it into a forward lunge."
+}

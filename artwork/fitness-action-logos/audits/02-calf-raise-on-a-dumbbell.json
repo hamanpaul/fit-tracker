@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-raise-on-a-dumbbell.png",
+  "image_sha256": "459ca65d7bd4051d9e4e32cd9dccedeb4c91ecfc3edb5647fcbaa78666fd8394",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view silhouette clearly shows a single-foot calf raise with the working heel raised over a horizontal dumbbell."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two legs, two feet, and the supporting arm are continuous with no missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working ankle is plantar-flexed with the heel high, while the knee and free leg form a stable balance position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell has a central handle between two round ends, and a separate vertical balance support is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view athlete, dumbbell, floor line, and vertical support share one coherent pictogram plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working forefoot visibly presses the dumbbell handle, the free foot meets the floor, and one hand grips the support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the working foot, handle, round dumbbell ends, support hand, and raised heel readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the support, raised heel, dumbbell, and single-leg stance remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The dumbbell handle under one forefoot and the separate balance support distinguish this from a flat-foot calf raise or barbell raise."
+    }
+  }
+}

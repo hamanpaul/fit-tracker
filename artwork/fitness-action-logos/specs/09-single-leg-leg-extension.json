@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-leg-extension",
+  "slug": "single-leg-leg-extension",
+  "source_exercise_id": "Single-Leg_Leg_Extension",
+  "source_index": 44,
+  "batch": 9,
+  "display_name_zh": "機械-腿屈伸(單腿)",
+  "exercise_en": "single-leg leg extension",
+  "variant_en": "seated machine right-leg extension",
+  "phase_en": "top of the single-leg extension with the right knee straight and the shin pad pressing against the lower right shin",
+  "view_family": "side",
+  "view_description_en": "a pure side view showing the seated torso against the back pad, the machine pivot aligned with the right knee, the right lower leg extended forward under its shin pad, and the left leg bent and relaxed",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and back remain supported by the machine seat and upright back pad",
+    "the right thigh stays seated while the right knee extends the lower leg forward",
+    "the left knee remains bent with the left foot lower and relaxed rather than extending",
+    "the hands stay on the seat or side grips and the torso remains upright without lifting"
+  ],
+  "equipment_cues_en": [
+    "one leg-extension machine has a seat, back pad, knee-level pivot, rotating lever, and one padded roller contacting the lower right shin above the ankle",
+    "the machine frame and lever remain connected without a cable crossing the body"
+  ],
+  "load_path_en": "The supported pelvis and back stabilize the body while the right quadriceps extends the lower leg through the knee pivot into the padded roller; the left leg remains unloaded and bent.",
+  "must_show_en": [
+    "the seated back pad and pelvis support",
+    "one right leg fully extended with a pad on the lower shin, not the ankle",
+    "the left leg bent and clearly not extending",
+    "a visible knee-aligned pivot and continuous machine lever"
+  ],
+  "must_not_show_en": [
+    "both legs extending together or a free-standing kick",
+    "the pad pressing directly on the ankle or foot",
+    "a prone or seated leg curl machine, cable, or dumbbell",
+    "a floating lever, missing seat support, or impossible knee pivot"
+  ],
+  "confusion_set_en": [
+    "a seated leg curl",
+    "a bilateral leg extension",
+    "a standing front kick"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the back and pelvis against the machine, show only the right lower leg fully extended under a roller on the shin above the ankle, and leave the left knee bent. The knee-aligned pivot and connected lever must read as a single-leg leg-extension machine rather than a curl or free kick."
+}

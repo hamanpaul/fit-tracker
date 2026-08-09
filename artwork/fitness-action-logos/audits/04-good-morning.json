@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-good-morning.png",
+  "image_sha256": "c0161298161324bafae374ec31907adcd1c59216ed701928e7a9015c2161c344",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a barbell good morning with hips pushed back and the torso hinged near horizontal."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine stays long, hips hinge behind the feet, knees remain softly flexed, and both feet are planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar crosses the upper back and connects continuously to matching plate stacks at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, bar shaft, plates, and floor contacts share consistent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests across the upper back with both hands stabilizing it, while both feet carry the hinge reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bar, hands, head, hinged torso, legs, and both plate stacks."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette series with rounded equipment and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded upper-back bar, hip hinge, paired plates, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels show crisp black and white shapes only, with no text, watermark, color, gradient, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar-on-back hinge with hips behind the feet distinguishes this from a squat, deadlift, row, or upright bar hold."
+    }
+  }
+}

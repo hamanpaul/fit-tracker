@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-peroneals-stretch",
+  "slug": "peroneals-stretch",
+  "source_exercise_id": "Peroneals_Stretch",
+  "display_name_zh": "腓骨肌伸展",
+  "exercise_en": "peroneal stretch",
+  "variant_en": "seated band-assisted foot-inversion stretch",
+  "phase_en": "the held end-range stretch with one leg extended, heel lifted, and the foot gently inverted by a belt",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view of a subject holding a belt looped around one extended foot",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits on the floor with one leg extended and the heel lifted",
+    "the other leg stays bent or grounded while the torso remains upright and stable",
+    "the extended foot turns inward so the sole and toes rotate toward the body"
+  ],
+  "equipment_cues_en": [
+    "one belt, rope, or band forms a continuous loop around the extended foot",
+    "both hands pull the belt toward the torso without the belt crossing the ankle joint"
+  ],
+  "load_path_en": "The belt applies a gentle inward rotational force through the extended foot and ankle while the seated pelvis and opposite leg stabilize the stretch on the floor.",
+  "must_show_en": [
+    "one extended leg with a lifted heel and a visibly inverted foot",
+    "a continuous belt loop around that foot with both hands holding the free ends",
+    "a seated grounded torso and a separate bent or resting opposite leg"
+  ],
+  "must_not_show_en": [
+    "a standing balance, a foam roller, or a barbell or cable",
+    "a foot pointing downward without inversion, a hamstring-only stretch, or a flat heel",
+    "a detached belt, a belt cutting through the foot, or an unsupported floating pelvis"
+  ],
+  "confusion_set_en": [
+    "a seated hamstring stretch",
+    "a seated calf stretch",
+    "an ankle plantarflexion stretch",
+    "a seated figure-four stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the belt-assisted peroneal stretch rather than a generic leg stretch: one leg is extended with the heel lifted and the foot visibly turned inward, while a continuous belt loops around the foot and both hands pull it toward the torso."
+}

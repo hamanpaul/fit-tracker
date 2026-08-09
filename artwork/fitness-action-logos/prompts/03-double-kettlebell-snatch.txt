@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a double kettlebell snatch, specifically the a two-kettlebell snatch at the end of the hip-driven overhead lockout.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the late hip-drive lockout with both kettlebells rising directly from the swing into overhead arms, without a shoulder rack from a three-quarter front view showing both kettlebells overhead, a wide planted stance, fully extended hips, and no rack pause at the shoulders. The body must be anatomically coherent and mechanically believable. Body mechanics: both hips and knees extend powerfully from a wide stance after the kettlebells swing between the legs, both arms extend overhead in one uninterrupted pull with no shoulder rack or separate press phase, and the torso rises tall and both kettlebells stay outside the forearms at the lockout. Equipment geometry: two separate kettlebells have visible handles and rounded bodies directly above the hands, the bells are held overhead with no bar connecting them and no shoulder-level resting position, and the wide stance and hip-drive line from the floor to both hands remain visible. Load and contact path: The floor drives both legs and hips, which transmit the swing through the hands into the two kettlebells in one continuous path to overhead lockout.
+
+Identity cues that must remain visible: two kettlebells overhead with both hand contacts, fully extended hips and a wide planted stance after a swing, and no shoulder rack between the legs and the overhead bells. The icon must be recognizable as a double kettlebell snatch within three seconds and must not be confused with a double kettlebell jerk, a double kettlebell push press, and a double kettlebell overhead carry.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a rack-position jerk or push press, one kettlebell, a barbell snatch, or a dumbbell press, and a split stance, bent hanging arms, or kettlebells resting on the shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Avoid a rack or split stance; the two bells must read as rising from the hip-driven swing straight to the overhead lockout.

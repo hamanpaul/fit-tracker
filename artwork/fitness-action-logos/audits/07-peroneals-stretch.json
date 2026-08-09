@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-peroneals-stretch.png",
+  "image_sha256": "57b998d450046235e91389a7de4ce9b5b7d01dd811dac75654f13c90bb31c696",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated subject with one extended leg, lifted heel, inward-turned foot, and a continuous belt loop pulled by both hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, two arms and hands, extended leg, and separately bent opposite leg are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The extended knee and lifted ankle form a coherent line while the foot turns inward; the opposite knee stays bent and the torso remains stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous belt loops around the extended foot and both free runs connect back to the two hands without crossing through the ankle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter body, extended leg, inverted foot, belt lines, hands, and floor contacts share one consistent viewpoint."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Belt tension visibly runs from both hands around the foot to create inward ankle rotation while the seated pelvis and opposite leg ground the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both belt strands, both hand grips, the extended lower leg, lifted heel, and the bent opposite leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the black rounded pictogram language, featureless circular head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated posture, extended leg, looped belt, two hands, and opposite bent leg remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, watermark, border, detached belt, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The looped belt and visibly inverted lifted-foot posture distinguish this from a hamstring-only stretch, calf stretch, plantarflexion stretch, and figure-four stretch."
+    }
+  }
+}

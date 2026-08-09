@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-sumo-high-pull",
+  "source_exercise_id": "Kettlebell_Sumo_High_Pull",
+  "slug": "kettlebell-sumo-high-pull",
+  "display_name_zh": "壺鈴-相撲高拉",
+  "exercise_en": "kettlebell sumo high pull",
+  "variant_en": "wide-stance two-handed kettlebell high pull",
+  "phase_en": "top contraction after the floor drive with the kettlebell at the upper chest and both elbows high",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front strong stance that shows the wide feet, extended hips, high outward elbows, and single kettlebell below the hands",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet are set wide with both soles planted and the hips and knees drive toward extension",
+    "both hands pull the bell upward while the elbows flare high and wide above the wrists",
+    "the chest stays lifted with the bell centered in front of the upper torso"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held with both hands by its handle below the upper chest",
+    "the rounded bell body and handle remain visible between the raised forearms",
+    "no second kettlebell, barbell, cable, or swing arc is present"
+  ],
+  "load_path_en": "Both planted feet drive the hips and knees while the joined hands pull one kettlebell vertically toward the upper chest through the high elbows.",
+  "must_show_en": [
+    "a wide sumo stance with both feet grounded",
+    "one central kettlebell held by both hands with elbows visibly high",
+    "an upright chest and active hip extension"
+  ],
+  "must_not_show_en": [
+    "a kettlebell swing, deadlift setup, or deep goblet squat",
+    "low elbows, one-handed grip, two kettlebells, or a barbell",
+    "a bell floating away from the hands or feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a kettlebell swing",
+    "a kettlebell sumo deadlift",
+    "a kettlebell goblet squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the identity cue of one central bell pulled to the upper chest by two hands with elbows clearly above the wrists and a wide planted sumo stance."
+}

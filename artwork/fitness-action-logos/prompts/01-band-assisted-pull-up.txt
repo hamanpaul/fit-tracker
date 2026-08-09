@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a band-assisted pull-up, specifically the top-position overhand pull-up with one knee supported in a band loop.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top position with the chin above the bar and one bent knee loaded into the assistance band from a three-quarter front suspended view that shows both overhand grips, the bar, the knee loop, and the chin above the bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the body hangs freely with both hands gripping the pull-up bar overhand, both elbows flex down and back until the chin rises above the bar, and one knee is bent into the band loop while the opposite leg hangs separately. Equipment geometry: a straight pull-up bar spans above the head with both hands in contact, an assistance band loops over the center of the bar and down to one bent knee, and the band remains taut from the bar through the knee loop without touching the neck. Load and contact path: The hands pull against the overhead bar while the assistance band transfers part of the body load from the bar into the supported knee.
+
+Identity cues that must remain visible: both hands gripping the same overhead bar, the chin above the bar with both elbows flexed, and one bent knee clearly inside a taut assistance-band loop and no foot on the floor. The icon must be recognizable as a band-assisted pull-up within three seconds and must not be confused with an unassisted pull-up, a dead hang, and a machine lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the band passing around the neck or head, feet touching the floor or both legs supported by the band, and a seated lat pulldown or a dead hang with straight elbows; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bar-to-band-to-knee assistance path explicit while preserving the normal pull-up identity: chin above bar, overhand hands, and suspended feet.

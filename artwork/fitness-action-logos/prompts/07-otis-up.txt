@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a weighted sit-up and overhead press, specifically the Otis-Up.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top seated position immediately after the sit-up, with the weight pressed overhead from a three-quarter front view of a seated torso rising from the floor with bent knees, secured feet, and one weight held overhead. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is flexed upright from the floor into a seated position, both knees remain bent and both feet are visibly secured against the floor, and both shoulders and elbows extend upward after the abdominal sit-up. Equipment geometry: one compact weight is held with both hands above the head at the top position, and the same weight travels through both hands rather than appearing as two separate dumbbells. Load and contact path: The single weight is supported by both hands above the head, transfers through both shoulders and the braced torso, and is grounded through the secured feet and bent legs.
+
+Identity cues that must remain visible: a seated sit-up posture with bent knees and secured feet, both hands holding one weight overhead at the top, and a clear floor contact behind the pelvis rather than a standing press stance. The icon must be recognizable as a weighted sit-up and overhead press within three seconds and must not be confused with a bodyweight sit-up, a standing overhead press, a weighted crunch, and a pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing overhead press or a flat abdominal crunch with no seated rise, two separate weights, a barbell, or a weight floating away from both hands, and straight legs, missing foot support, or a second movement phase in the same icon; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the Otis-Up identity explicit: show the subject seated at the top of a sit-up with both feet secured and one compact weight held overhead by both hands. Do not show a standing press or two simultaneous poses.

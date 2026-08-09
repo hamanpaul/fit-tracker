@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-parallel-bar-dip.png",
+  "image_sha256": "1fd43490d469f7b95f5d644941c4755344620ed505b6b86cecfa483aca23648f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a body suspended in top support between two separate parallel handles, with both arms straight and feet hanging off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hand contacts, two legs, and two feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form straight support lines to the handles, while hips, knees, and ankles hang in a stable suspended posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct horizontal handles connect to separate vertical posts and remain on opposite sides of the torso without intersecting it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The parallel handles, posts, hand contacts, torso, hanging legs, and floor bases share a consistent frontal three-quarter layout."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight visibly transfers from torso and shoulders through both hands into the two handles and down both posts to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation leaves both arms, handles, posts, torso sides, and hanging legs readable with no bar through the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the rounded black pictogram style, featureless head, restrained white cuts, and plain white square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two posts, two handles, suspended body, straight arms, and feet-off-floor cue remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, border, floating post, or malformed glyph appears in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-hand suspended top support with both feet off the floor distinguishes this from bench dip, push-up, pull-up, and a floor-supported support hold."
+    }
+  }
+}

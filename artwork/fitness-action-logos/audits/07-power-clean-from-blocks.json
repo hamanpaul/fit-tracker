@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-clean-from-blocks.png",
+  "image_sha256": "38f5f1828dbaea187bda8022fbd9040ffa45c1cf47fbde8258f19b0f1ac56d92",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a braced power-clean setup with both hands on a barbell physically resting on two raised blocks below the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two straight arms and hands, both bent legs, and both planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are lowered, shoulders sit just ahead of the bar, knees flex over the feet, and both arms stay straight in the starting pull."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell with matching plate stacks is supported at both ends by two equal-height blocks, with both hands gripping the shaft."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, transverse bar, plate stacks, two blocks, hands, and feet share one coherent depth perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The blocks visibly carry the bar before the pull, while both hands and straight arms establish the intended transfer into the hips, knees, and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands, the bar-to-block contacts, both blocks, plate stacks, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two blocks, barbell, wide hand positions, hinged body, and planted feet remain clearly readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, floating bar, missing support, or malformed equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar physically resting on two raised blocks distinguishes this from a floor power clean, rack pull, deadlift, and hang clean."
+    }
+  }
+}

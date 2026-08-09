@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-overhead-backward-walk",
+  "slug": "sled-overhead-backward-walk",
+  "source_exercise_id": "Sled_Overhead_Backward_Walk",
+  "source_index": 54,
+  "batch": 9,
+  "display_name_zh": "雪橇過頭後退行走",
+  "exercise_en": "sled overhead backward walk",
+  "variant_en": "backward sled walk with dual overhead handles",
+  "phase_en": "mid-step backward walk with both elbows extended and both handles held directly overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the sled-facing side showing the sled ahead of the subject, both arms straight above the head, a distinct handle in each hand, two taut lines running forward to the sled, and one foot stepping backward",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject faces the sled and shifts backward with one foot stepping behind the other",
+    "both shoulders are flexed overhead with both elbows clearly extended",
+    "the torso stays upright and controlled while the feet perform a backward walk",
+    "both hands remain separated above the head, each carrying one handle"
+  ],
+  "equipment_cues_en": [
+    "a compact sled with visible runners or base sits in front of the subject along the travel line",
+    "two separate handles are held overhead, one in each hand",
+    "two continuous taut ropes or chains run from the overhead handles forward to distinct sled attachment points"
+  ],
+  "load_path_en": "The sled load tensions two lines from its front attachments through the dual handles into both overhead hands and shoulders while the backward-stepping feet brace the upright body.",
+  "must_show_en": [
+    "both arms straight and both hands directly above the head",
+    "two distinct overhead handles and two taut lines connected to the sled",
+    "one foot stepping backward with the other foot grounded",
+    "the sled visibly ahead of the subject along the same line"
+  ],
+  "must_not_show_en": [
+    "flexed elbows or hands held at shoulder height",
+    "a harness around the torso or hands pulling from behind the body",
+    "a triceps extension with both hands together on one handle",
+    "a disconnected cable, slack line, overhead barbell, or forward lunge"
+  ],
+  "confusion_set_en": [
+    "a sled harness drag",
+    "an overhead carry",
+    "a sled overhead triceps extension",
+    "a standing shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the sled ahead of the athlete and mechanically connect it with two separate taut lines to two separate handles held directly overhead. Show both elbows straight and one clear backward step; do not merge the handles, add a harness, or turn the pose into a triceps extension or shoulder press."
+}

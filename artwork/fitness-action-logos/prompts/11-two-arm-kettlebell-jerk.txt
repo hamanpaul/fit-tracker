@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a two-arm kettlebell jerk, specifically the double-kettlebell jerk overhead lockout.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead lockout after the dip and drive with both kettlebells overhead and a slight knee re-bend under the load from a three-quarter front view that shows both overhead kettlebells, the dip-and-drive leg posture, and the rack-to-overhead path. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted with the knees slightly re-bent after the rapid drive, both arms reach full overhead extension with the head between the upper arms, and the torso is braced and upright, showing a dynamic catch rather than a strict motionless press. Equipment geometry: two separate kettlebells are locked overhead, one above each shoulder, each kettlebell has a visible handle and rounded bell with no bar connecting the hands, and the shoulder-rack start is implied by a clean vertical path from both sides of the chest. Load and contact path: The legs dip and drive from the floor through the hips and shoulders into both hands, sending the two kettlebells from the rack to overhead lockout while the knees re-bend under them.
+
+Identity cues that must remain visible: two distinct kettlebells overhead with elbows locked, a slight knee re-bend and planted feet under the overhead load, and the head positioned between the arms and separate handles visible. The icon must be recognizable as a two-arm kettlebell jerk within three seconds and must not be confused with a two-arm kettlebell military press, a two-arm kettlebell clean, and a double-kettlebell push press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a strict straight-leg press with no dip or catch, kettlebells held only at the shoulders or a single-arm lift, and a barbell, dumbbell pair, or kettlebell path disconnected from the hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Emphasize exactly two kettlebells overhead and a subtle knee re-bend beneath them; retain a visible dynamic dip-and-drive cue so the pose is a jerk rather than a strict press.

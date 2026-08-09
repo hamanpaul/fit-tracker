@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-hip-flexors",
+  "source_exercise_id": "Standing_Hip_Flexors",
+  "slug": "standing-hip-flexors",
+  "display_name_zh": "站姿髖屈肌伸展",
+  "exercise_en": "standing hip flexor stretch",
+  "variant_en": "split-stance bent-knee hip-flexor hold",
+  "phase_en": "static hold with the rear heel lifted and the pelvis pressed forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the slightly forward front foot, bent knees, lifted rear heel, upright spine, and forward-shifted pelvis",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the spine remains vertical with one foot slightly in front of the other",
+    "both knees bend softly while the rear heel lifts from the floor",
+    "the pelvis presses forward without the torso leaning backward",
+    "both feet remain visible in a small split stance and the head stays stacked over the trunk"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or support is used",
+    "the only contacts are both feet on the floor with the rear heel raised"
+  ],
+  "load_path_en": "Body weight is shared by the two bent legs and floor contacts while the rear heel lift and forward pelvis position lengthen the rear hip flexor.",
+  "must_show_en": [
+    "one slightly forward foot and one rear foot with heel lifted",
+    "both knees softly bent and both feet grounded at the forefoot",
+    "an upright torso with the pelvis visibly shifted forward",
+    "a static no-equipment stretch posture"
+  ],
+  "must_not_show_en": [
+    "a kneeling lunge or deep split squat",
+    "a backward torso lean or lumbar arch",
+    "a step, bench, cable, or external weight",
+    "both heels flat or a jumping stance"
+  ],
+  "confusion_set_en": [
+    "a standing elevated quad stretch",
+    "a standing calf stretch",
+    "a forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze a small split-stance hip-flexor stretch: both knees softly bent, rear heel visibly lifted, spine vertical, and pelvis pressed forward. Do not turn it into a kneeling lunge or backward lean."
+}

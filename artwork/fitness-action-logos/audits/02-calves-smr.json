@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calves-smr.png",
+  "image_sha256": "b214d782387790957548a2d5929f7eadc69b4d9d5c877a6baa35d0db636f3800",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view silhouette shows seated calf self-myofascial release with one calf resting on a foam roller."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both feet form a complete supported floor position."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are lifted, both arms brace behind the torso, one leg extends over the roller, and the other leg supports bent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One horizontal cylindrical foam roller sits beneath the extended calf with no second roller or machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view athlete, floor, and roller share one coherent flat pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and the supporting foot load the floor while the extended calf visibly contacts the single roller."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep the roller under the calf, the bent support leg, and both rear hand contacts distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the seated support, extended calf, and single roller remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The lifted seated position with one roller under the calf distinguishes this from a lying hamstring roll or ordinary seated stretch."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Iron_Cross",
+  "id": "02-cable-iron-cross",
+  "slug": "cable-iron-cross",
+  "display_name_zh": "纜繩-鐵十字",
+  "exercise_en": "cable iron cross",
+  "variant_en": "standing double-high-pulley iron cross",
+  "phase_en": "peak contraction with both straight arms extended in a horizontal T",
+  "view_family": "front",
+  "view_description_en": "a direct front view of the upright athlete centered between two high pulleys and taut side cables",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with the chest and head lifted",
+    "both elbows remain fully extended at shoulder height",
+    "both arms form a horizontal T on the sides of the torso",
+    "both feet remain planted in a stable stance between the pulleys"
+  ],
+  "equipment_cues_en": [
+    "one high pulley stands on each side above shoulder height",
+    "a taut cable runs from each pulley to one hand handle",
+    "both handles are held directly out to the sides at shoulder height",
+    "the two cable paths remain outside the body and do not cross the torso"
+  ],
+  "load_path_en": "The two high pulleys load both taut cables into the outstretched hands and shoulders, while the upright torso and both planted feet resist the lateral pull.",
+  "must_show_en": [
+    "both arms fully extended in a horizontal T",
+    "two high pulleys with separate cables connected to both handles",
+    "the upright body centered between the pulleys with both feet planted"
+  ],
+  "must_not_show_en": [
+    "hands crossing in front like a cable crossover",
+    "bent elbows, a single cable, or a dumbbell lateral raise",
+    "cables passing through the head, torso, or arms",
+    "a missing handle, pulley, arm, or foot"
+  ],
+  "confusion_set_en": [
+    "a cable crossover",
+    "a dumbbell lateral raise",
+    "a crucifix hold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the front-facing iron-cross silhouette: both straight arms form a level T between two high pulleys, with separate taut cables and no forward hand crossover."
+}

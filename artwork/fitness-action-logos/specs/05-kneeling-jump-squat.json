@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-jump-squat",
+  "source_exercise_id": "Kneeling_Jump_Squat",
+  "slug": "kneeling-jump-squat",
+  "display_name_zh": "跪姿跳深蹲",
+  "exercise_en": "kneeling jump squat",
+  "variant_en": "barbell kneeling jump squat transition",
+  "phase_en": "explosive transition from kneeling with one foot stepping up, the opposite knee lifting from the floor, and the barbell held across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front dynamic kneeling-to-stand view that shows the bar across the upper back, both hands gripping, one stepping foot, and the opposite knee leaving the floor",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso rises upright from a kneeling start as one foot plants forward and the opposite knee begins to leave the floor",
+    "both hands grip the bar near the shoulders while the hips drive upward",
+    "the bar rests across the upper back behind the neck with the head clear of the shaft"
+  ],
+  "equipment_cues_en": [
+    "one continuous barbell crosses the upper back with visible end sleeves and weight plates in the same three-quarter axis",
+    "both hands contact the bar just outside the shoulders and the bar remains supported by the upper back",
+    "no front-rack bar, cable, kettlebell, or disconnected plate is present"
+  ],
+  "load_path_en": "The planted stepping foot and rising hip drive the barbell through the upper-back contact while the opposite knee transitions off the floor.",
+  "must_show_en": [
+    "a barbell across the upper back with both hands gripping",
+    "one foot stepping up from a kneeling base",
+    "the opposite knee visibly lifting from the floor"
+  ],
+  "must_not_show_en": [
+    "a standard two-foot back squat, a front-rack clean, or a seated barbell pose",
+    "the bar passing through the neck or head, missing hands, or asymmetric plates",
+    "both feet already planted with no kneeling transition"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a kneeling lunge",
+    "a barbell clean"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the kneeling jump-squat transition rather than a normal squat: one foot steps up while the opposite knee leaves the floor, with one coherent barbell resting across the upper back and both plate ends visible."
+}

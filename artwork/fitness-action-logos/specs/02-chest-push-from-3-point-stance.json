@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_Push_from_3_point_stance",
+  "id": "02-chest-push-from-3-point-stance",
+  "slug": "chest-push-from-3-point-stance",
+  "display_name_zh": "藥球-胸推(三點站姿)",
+  "exercise_en": "chest push from 3 point stance",
+  "variant_en": "low three-point medicine-ball chest-push setup",
+  "phase_en": "initial three-point setup with one palm planted, the ball on the floor ahead, and the athlete loaded to step and pull it to the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the low three-point body, one floor hand, both feet, and one medicine ball placed directly in front",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces forward in a low athletic three-point stance with the back flat",
+    "one palm plants on the floor while the other arm stays free to reach for the ball",
+    "both knees and hips are flexed with both feet bracing the floor",
+    "the body is loaded forward for the first step rather than standing upright"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball rests on the floor directly in front of the athlete",
+    "the ball is separate from the planted hand and positioned on the forward chest-push path",
+    "the floor is the only other support and no wall, cable, or bar is present",
+    "the three-point base remains open enough to show the ball and hand contacts"
+  ],
+  "load_path_en": "The planted palm and both feet brace the low body while the medicine ball waits on the forward path for the step-in two-hand chest push.",
+  "must_show_en": [
+    "one palm clearly contacting the floor in a low three-point stance",
+    "both feet planted with knees bent and the back held flat",
+    "one medicine ball directly in front of the athlete",
+    "an open reaching side that can pull the ball to the chest without extra limbs"
+  ],
+  "must_not_show_en": [
+    "both hands holding the ball while a third hand is planted on the floor",
+    "an upright chest pass, a push-up, or a burpee with no medicine ball",
+    "a released ball, wall target, cable, bar, or other equipment",
+    "a rounded collapsed back or floating planted hand"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball chest pass",
+    "a burpee",
+    "a three-point football stance"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the mechanically possible three-point setup: show exactly one planted palm, two grounded feet, a flat-backed low stance, and one medicine ball resting ahead; do not put the ball in both hands while the palm is planted."
+}

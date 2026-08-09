@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing front-barbell shrug at the top: both shoulders are visibly raised toward the ears while the straight arms hold the bar in front of the thighs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and connected neck, upright torso, both arms and hands, both legs, and both planted feet are complete without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain locked, arms hang straight, hips and knees stay still, the torso remains upright, and the shoulder girdle visibly elevates."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous loaded barbell hangs in front of the thighs through both pronated hand contacts with two matching plate-and-sleeve ends and a clear thigh gap."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, front bar, plate ends, hands, legs, and feet share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands support the bar while the planted feet stabilize the upright body; the shoulder elevation is visible above the static straight-arm bar path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the raised shoulder peaks, straight arms, both hands, bar shaft, thigh clearance, and both plate ends without an elbow bend."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the established bold rounded black treatment, restrained white separation, plain white background, square canvas, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright stance, shoulder elevation, straight arms, front bar, and plate ends remain readable as a shrug."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, bent elbow, torso lean, broken bar, missing plate, floating foot, or bar through the thighs appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The front thigh-level bar with locked elbows and elevated shoulders distinguishes this from a curl, upright row, deadlift, or behind-the-back shrug."
+    }
+  },
+  "image": "01-barbell-shrug.png",
+  "image_sha256": "6281e757bc3162fcfbc5a15dbf4f0bcd9261d7cc2a716101a7bbd49cbd4b19ba",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

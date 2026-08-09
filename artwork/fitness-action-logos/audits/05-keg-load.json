@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-keg-load.png",
+  "image_sha256": "da135e2db96413ba3c9a99ab65da13de3bd8a5ec9197f4ebc873d87d92f63df1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a strongman carrying one horizontal keg high against the chest while stepping toward a raised platform; the barrel, staggered stance, and platform remain identifiable at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one round head, torso, two wrapping arms, two legs, and two separate planted feet without duplicated or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso leans slightly toward the platform, both knees are flexed in a staggered base, and the ankles terminate in stable feet beneath the load."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barrel body with a rounded end is visibly enclosed by both arms, and the raised rectangular loading platform is a separate coherent object ahead."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, cylindrical keg, and platform share the same three-quarter-front projection; the platform top and barrel end use compatible simplified depth cues."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "White separation cuts show both forearms and hands contacting the keg sides/underside while both feet support the forward drive toward the platform."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the chest, arms, barrel bands, and legs; at 128px the wrap contact and two-foot base remain readable despite the large keg overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's bold rounded black silhouette, restrained white separation cuts, plain white square field, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the barrel silhouette, chest hug, staggered stance, and raised platform remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, scenery, malformed glyphs, or disconnected prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The cylindrical barrel and platform ahead distinguish this from an atlas-stone load, bear-hug squat, and a keg carry without a loading target."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-one-legged-deadlift.png",
+  "image_sha256": "aee3b587a3821a825ce147654a20304c9fff6604661b64fb62734ea36862f06b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render clearly shows a bottom single-leg hinge: one foot planted, the opposite leg straight behind and airborne, and one kettlebell hanging on the planted-leg side; all cues survive at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two arms, two legs, the planted foot, and a separate lifted foot without duplicated or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is nearly parallel to the floor, the planted knee is slightly bent, the free leg extends straight from the hip, and the hanging arm follows the standing-leg side."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has an intact handle and body, with the working hand directly on the handle; no second bell, bench, or support appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, planted leg, rear leg, arm, and kettlebell share one coherent hinge projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bell hangs from the visible working hand on the same side as the grounded foot, while the grounded foot is the sole floor contact and the free foot is visibly airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the lifted rear leg, torso, standing leg, arm, and bell; the one-foot base and rear-leg gap remain clear at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render retains the batch's rounded black silhouette, restrained white separation, centered square composition, and minimal kettlebell geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the horizontal hinge, one planted foot, one rear airborne leg, and same-side bell remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, second weight, support object, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single-foot base and straight rear leg distinguish this from a two-leg kettlebell deadlift, swing, or conventional bent-over row."
+    }
+  }
+}

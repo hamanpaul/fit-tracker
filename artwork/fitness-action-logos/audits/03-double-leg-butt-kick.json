@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-leg-butt-kick.png",
+  "image_sha256": "7c0a1bd59bcbc4e688765e6f7c073b191f87820249403cabd3c395160dfb69e9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The upright figure is airborne with both knees flexed and both lower legs folded back so the two feet tuck toward the glutes."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two bent legs, and two separate feet with no floor contact or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex beneath the hips, both heels fold behind the body, and the upright trunk and balancing arms remain anatomically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or support is present; the airborne body is isolated above the white background with no attached object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright torso, bent knees, tucked feet, head, and arms share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "No external support contacts the figure; both feet are airborne and the jump load is carried through the body rather than a platform or machine."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both bent legs, two tucked feet, arms, and torso readable at the overlapping knees."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the rounded black silhouette, featureless head, restrained white separation, white background, square framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright airborne torso, two tucked feet, bent knees, and balancing arms remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floor artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both heels folded behind the body distinguish this from a tuck jump with knees to chest, high knees, or a jump squat."
+    }
+  }
+}

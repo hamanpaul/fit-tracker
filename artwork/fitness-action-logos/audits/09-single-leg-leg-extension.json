@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-leg-extension.png",
+  "image_sha256": "66fbb7e96ea8f98bc69758f1fa5eb33a7a1fc632a5fe5c0d88dc3678440ce35a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated machine with the back supported, the right lower leg extended forward under a padded roller, and the left leg bent, clearly reading as a single-leg leg extension."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two thighs, two lower legs, and both feet are visible; the right extended leg and left bent leg remain distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right knee is aligned with the circular machine pivot and the lower-leg lever extends forward; the left knee remains flexed with plausible seated angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat, upright back pad, frame, knee pivot, lever, and distal padded roller form one connected leg-extension machine with no floating cable or lever."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side body, seat, back pad, pivot, roller, floor feet, and machine base share one coherent sagittal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and back contact the seat and pad while the right lower leg presses into the distal shin roller; the left foot remains a bent relaxed support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the back pad, torso, two legs, knee pivot, lever, roller, and feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The machine icon matches the series simplified black equipment, rounded body silhouette, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the seat, back support, single extended leg, circular pivot/roller, and bent opposite leg remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and machine geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated back-supported posture, forward shin roller, and one extended knee distinguish this from a leg curl, bilateral extension, or standing kick."
+    }
+  }
+}

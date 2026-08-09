@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-hamstring-and-calf-stretch",
+  "source_exercise_id": "Standing_Hamstring_and_Calf_Stretch",
+  "slug": "standing-hamstring-and-calf-stretch",
+  "display_name_zh": "腿後肌小腿伸展(站姿)",
+  "exercise_en": "standing hamstring and calf stretch",
+  "variant_en": "strap-assisted straight-front-leg hinge stretch",
+  "phase_en": "static stretch with the straight front leg toes lifted and the strap drawing the foot back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter side view showing one straight forward leg with raised toes, the bent rear support leg, the forward torso hinge, and one strap running from the foot to the hand",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front leg stays straight with the toes lifted off the floor",
+    "the rear leg bends slightly and its foot stays planted behind the front foot",
+    "the torso leans forward from the hips while the spine remains long",
+    "the front ankle is dorsiflexed as the strap-assisted foot is held toward the shin"
+  ],
+  "equipment_cues_en": [
+    "one belt, band, or rope loops around the front foot",
+    "the single strap runs continuously from the foot to one visible hand",
+    "the strap does not become a cable machine or a second implement"
+  ],
+  "load_path_en": "The rear planted leg supports the body while the straight front leg loads the hamstring and calf; the strap transmits the hand pull to the lifted toes.",
+  "must_show_en": [
+    "one straight forward leg with toes visibly lifted",
+    "one bent rear support leg and both feet readable",
+    "a forward hip hinge with the strap held to the front foot",
+    "one continuous looped strap and its hand contact"
+  ],
+  "must_not_show_en": [
+    "a step-assisted heel stretch with no strap",
+    "a seated or lying hamstring stretch",
+    "a cable pulley, dumbbell, or barbell",
+    "both knees straight, both toes flat, or a rounded collapse"
+  ],
+  "confusion_set_en": [
+    "a standing gastrocnemius calf stretch",
+    "a standing toe touch",
+    "a standing leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one strap looped around the lifted toes of the straight front leg and held by one hand, with the rear knee bent and planted. Keep the forward hinge and strap load path visible; do not substitute a step or machine."
+}

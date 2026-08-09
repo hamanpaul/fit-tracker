@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated biceps isometric, specifically the seated partner-resisted biceps contraction with arms behind.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the isometric effort with the seated athlete's elbows resisting while both wrists are held behind the body from a three-quarter rear floor-seated view that separates the athlete's bent knees, arms extended behind, two wrist contacts, and a minimal partner support silhouette. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits on the floor with both knees bent and the torso upright, both arms extend straight behind with palms facing inward and elbows resisting flexion, and the partner's hands hold both wrists without pulling the athlete off the floor. Equipment geometry: no gym equipment is used, a minimal standing partner provides two clear wrist-support contacts behind the seated athlete, and the partner support stays separate from the athlete's head, arms, and knees. Load and contact path: The seated athlete braces through the hips and bent knees while both biceps resist the partner's wrist hold isometrically without visible joint travel.
+
+Identity cues that must remain visible: one seated athlete with both arms extended behind, two distinct wrist contacts held by a minimal partner support, and bent knees and an upright floor-seated base. The icon must be recognizable as a seated biceps isometric within three seconds and must not be confused with seated biceps stretch, seated triceps extension, and standing biceps curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells, barbells, cables, or an unsupported floating pair of arms, a partner yanking the wrists, a standing curl, or a triceps pressdown, and merged bodies, crossed wrists, or missing bent knees; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one clear seated athlete and only the compact partner hands/forearms needed to show the two wrist supports; keep the isometric behind-the-body arm position readable without clutter.

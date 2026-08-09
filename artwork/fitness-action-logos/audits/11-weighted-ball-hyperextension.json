@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-ball-hyperextension.png",
+  "image_sha256": "0dc9c2882679ea26bd49b2e9acef39701e527bb1c3d4cf47677423693d07d17f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the torso is lifted in extension over a large exercise ball while both feet stay on the floor and a plate is held behind the neck."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pixels show one head, torso, two arms around the neck-held load, two legs, and two planted feet with continuous joints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge over the ball, the torso extends upward, both legs reach back, and both ankles and feet form stable floor contacts."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round ball supports the abdomen and hips, one plate stays at the upper shoulders behind the neck, and no bench or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-side body, ball, neck-held plate, legs, and floor contacts share one projection at original and thumbnail size."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The ball supports the abdomen and hips, both feet anchor the lower body, and the plate loads the extended torso through the upper shoulders."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the ball boundary, torso hinge, both legs, feet, arms, head, and neck-held plate readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the canonical black rounded silhouette, minimal white anatomy separators, featureless head, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the large ball, raised torso, rearward legs, grounded feet, and neck-held circular load remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, detached plate, malformed glyph, or extra limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball-supported back extension with feet grounded and plate behind the neck distinguishes this from bench extension, rollout, and superman."
+    }
+  }
+}

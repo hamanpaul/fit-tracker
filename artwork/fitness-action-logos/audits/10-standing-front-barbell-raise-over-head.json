@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-front-barbell-raise-over-head.png",
+  "image_sha256": "234e702da6bc3c5d0552abfc9509f2f9f0f9db1ce151fe1c8acd32db77299460",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one loaded barbell at the overhead endpoint with a close pronated grip, nearly straight soft elbows, upright feet-planted stance, and a visible white gap from the crown; the same front-raise icon remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, torso, both shoulders and arms, both hand contacts on one shaft, two legs, and both feet; the full silhouette remains complete in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders raise the bar through almost straight arms with only slight elbow softness, while hips, knees, and ankles stay extended without a dip, split, or lean in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell shaft carries symmetric plate stacks on both ends, with both hands visibly contacting the close grip; no second implement or disconnected plate appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, shaft, both plate stacks, arms, head gap, and floor contacts share one consistent projection without a side-body/front-bar conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the shaft, the bar load passes through the nearly straight arms into the shoulders and braced trunk, and both feet transfer force to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, arms, head, shaft, and plates distinct; the bar stays above and in front of the crown without crossing the head, neck, or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px original and 128px reduction use the approved bold rounded black silhouette, restrained white cuts, monochrome barbell, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single barbell, two plate stacks, close hand spacing, near-straight arms, and upright stance remain visible as one overhead front-raise endpoint."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes contain no text, color, gradient, shadow, stray glyph, malformed plate, extra limb, floating foot, or disconnected bar segment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The close pronated grip, softly bent straight-raise arms, bar in front of the crown, and absence of leg drive distinguish this from a bent-elbow military press, dumbbell front raise, or Bradford press."
+    }
+  }
+}

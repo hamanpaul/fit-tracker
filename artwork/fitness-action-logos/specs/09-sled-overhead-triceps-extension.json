@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-overhead-triceps-extension",
+  "slug": "sled-overhead-triceps-extension",
+  "source_exercise_id": "Sled_Overhead_Triceps_Extension",
+  "source_index": 55,
+  "batch": 9,
+  "display_name_zh": "雪橇過頭三頭伸展",
+  "exercise_en": "sled overhead triceps extension",
+  "variant_en": "standing dual-handle overhead triceps extension against a sled",
+  "phase_en": "top extension with both elbows straight overhead and both hands together after extending the sled handles",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the athlete's front showing the sled behind the subject, two taut lines converging from the sled to the hands held together overhead, two upper arms close to the ears, both elbows extended, and a staggered stance",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper arms stay beside the ears while both elbows extend upward to finish the triceps action",
+    "both hands hold the dual handles together above the head with palms facing each other",
+    "the subject faces away from the sled with a small staggered stance for stability",
+    "the torso stays upright and the feet remain planted rather than walking the sled"
+  ],
+  "equipment_cues_en": [
+    "a low sled with a connected base remains behind the subject",
+    "two handle ends are visibly joined in the athlete's two hands above the head",
+    "two taut ropes or chains run from the sled rear-facing attachment toward the joined overhead handles"
+  ],
+  "load_path_en": "Sled resistance travels through two taut lines into the joined handles and both hands, then through the extended elbows and upper arms while the staggered feet stabilize the torso.",
+  "must_show_en": [
+    "both elbows extended with both upper arms close to the ears",
+    "both hands together on the dual handles directly overhead",
+    "two distinct taut lines connecting the overhead handles to the sled behind",
+    "a stable staggered stance with no walking step"
+  ],
+  "must_not_show_en": [
+    "hands separated at shoulder width or one handle in each side hand",
+    "a backward walk with elbows locked and arms treated as a carry",
+    "a harness, barbell, dumbbell, or disconnected line",
+    "arms moving from the shoulders with the elbows flared wide"
+  ],
+  "confusion_set_en": [
+    "a sled overhead backward walk",
+    "a standing cable triceps extension",
+    "a standing overhead shoulder press",
+    "a resistance-band overhead extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the top triceps-extension finish, not a walk: the athlete faces away from the sled, stands in a stable staggered stance, keeps both upper arms beside the ears, and visibly joins both hands on the dual handles overhead while two taut lines reach back to the sled."
+}

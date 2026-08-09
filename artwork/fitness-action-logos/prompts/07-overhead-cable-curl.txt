@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a overhead cable curl, specifically the bilateral high-pulley overhead cable curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top curl contraction with both forearms drawn inward toward the upper arms from a straight front view of a standing subject centered between two high cable pulleys. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted shoulder-width apart and the torso remains upright and still, both upper arms stay extended horizontally at shoulder height with the elbows fixed, and both elbows are flexed so the forearms and biceps draw inward toward one another. Equipment geometry: two separate handles are held with an underhand grip at the ends of two cables, each cable runs continuously from a hand out to a high pulley above the corresponding shoulder, and the left and right pulley paths remain separate and do not cross the torso. Load and contact path: Each cable runs from a high pulley to its handle, through one underhand grip and fixed elbow, and into the corresponding shoulder while both feet ground the stationary body.
+
+Identity cues that must remain visible: two high pulley anchors with two continuous cables and two hand contacts, both upper arms horizontal with elbows fixed at shoulder height, and both forearms curled inward at the contraction without the torso moving. The icon must be recognizable as a overhead cable curl within three seconds and must not be confused with a cable chest fly, a double-biceps pose, a standing dumbbell curl, and a cable front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing curl with elbows hanging beside the ribs, a cable chest fly, front raise, or a single cable crossing the body, and disconnected cables, handles floating near the hands, or arms locked straight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both elbows fixed at shoulder height and show two distinct high-pulley cables ending in underhand handles. The identity cue is the bilateral forearm curl inward while the upper arms stay horizontal; do not turn it into a chest fly.

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-plie-dumbbell-squat",
+  "slug": "plie-dumbbell-squat",
+  "source_exercise_id": "Plie_Dumbbell_Squat",
+  "display_name_zh": "啞鈴-芭蕾蹲(寬站距)",
+  "exercise_en": "plie dumbbell squat",
+  "variant_en": "wide-stance toes-out dumbbell squat",
+  "phase_en": "the bottom squat position with the thighs near parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a standing subject in a wide turned-out squat holding one dumbbell between both hands",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet stand much wider than the shoulders with both toes turned outward",
+    "both knees bend and track over the turned-out feet as the thighs approach parallel",
+    "the torso remains upright and both arms stay stationary in front of the hips"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held vertically by its base with both hands between the thighs",
+    "the dumbbell remains centered and separate from the knees and floor",
+    "there is no barbell or second dumbbell"
+  ],
+  "load_path_en": "The dumbbell load travels through both hands into the braced torso while squat force transfers through both hips, knees, and turned-out feet to the floor.",
+  "must_show_en": [
+    "a distinctly wide stance with both toes turned out",
+    "both hands holding one vertical dumbbell at its base",
+    "both feet flat and both knees flexed in the low squat"
+  ],
+  "must_not_show_en": [
+    "a narrow parallel-foot squat, lunge, or deadlift hinge",
+    "a barbell, two dumbbells, or a dumbbell swing",
+    "heels lifting or knees collapsing inward"
+  ],
+  "confusion_set_en": [
+    "a bodyweight plie squat",
+    "a goblet squat",
+    "a sumo deadlift",
+    "a dumbbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the plie stance decisive: both feet must be wide and turned out, both knees must track outward, and one dumbbell must hang vertically from both hands between the thighs."
+}

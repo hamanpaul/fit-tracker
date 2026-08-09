@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-sissy-squat",
+  "source_exercise_id": "Weighted_Sissy_Squat",
+  "slug": "weighted-sissy-squat",
+  "display_name_zh": "槓鈴-負重西西深蹲",
+  "exercise_en": "weighted sissy squat",
+  "variant_en": "supported sissy squat with one hand on a rack and a plate at the chest",
+  "phase_en": "bottom position with the knees driven forward, heels lifted, torso leaning back, one hand holding the rack, and the plate held at the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the rack support, both forward knees, raised heels, free hand holding the plate, and torso lean",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees travel forward over the toes while the hips descend and the torso leans back in a controlled sissy-squat line",
+    "both heels are lifted with the toes contacting the floor and both legs remain visible",
+    "one hand holds a vertical squat-rack beam while the opposite hand keeps one plate against the chest"
+  ],
+  "equipment_cues_en": [
+    "one hand has a clear contact with a vertical squat-rack beam used only for balance",
+    "one weighted plate is held at the chest by the other hand and does not connect to the rack",
+    "the toes are the ground contacts and the rack does not support the hips or feet"
+  ],
+  "load_path_en": "The toes and quadriceps control the forward-knee squat while the rack hand provides balance and the chest-held plate adds external load to the reclining torso.",
+  "must_show_en": [
+    "a vertical rack beam held by one hand and a single plate held at the chest by the other",
+    "both knees forward, heels elevated, toes planted, and torso leaning back",
+    "a supported but freestanding lower-body squat with no bench seat"
+  ],
+  "must_not_show_en": [
+    "a barbell back squat, leg extension machine, lunge, or seated sissy-squat machine",
+    "both hands on the rack, the plate hanging at the side, flat heels, or a rack carrying the body",
+    "a split stance, one-legged squat, or overhead weight"
+  ],
+  "confusion_set_en": [
+    "a weighted squat",
+    "a leg extension",
+    "a supported reverse lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the unusual sissy geometry—knees forward, heels raised, torso leaning back—with one rack hand and the single plate pressed to the chest."
+}

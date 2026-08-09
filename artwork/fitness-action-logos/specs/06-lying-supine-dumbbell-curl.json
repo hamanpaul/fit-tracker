@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-supine-dumbbell-curl",
+  "slug": "lying-supine-dumbbell-curl",
+  "source_exercise_id": "Lying_Supine_Dumbbell_Curl",
+  "display_name_zh": "啞鈴-彎舉(臥姿仰臥)",
+  "exercise_en": "lying supine dumbbell curl",
+  "variant_en": "supine two-dumbbell curl with the elbows fixed close to the torso",
+  "phase_en": "top curl with both dumbbells near the shoulders, palms turned upward, and upper arms stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side bench view that shows the supine athlete, both bent forearms, two separate dumbbells, the flat bench, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face up on a flat bench with the back supported and both feet planted or braced",
+    "both upper arms stay close to the torso with the elbows fixed while both forearms curl upward",
+    "both wrists rotate to a supinated palm-up grip at the top without the shoulders lifting from the bench"
+  ],
+  "equipment_cues_en": [
+    "two distinct dumbbells are held one in each hand with separate handles and no connecting bar",
+    "the dumbbells rise along independent paths beside the torso toward the shoulders",
+    "the flat bench supports the back and both feet stabilize the body"
+  ],
+  "load_path_en": "Each hand curls one dumbbell through a fixed elbow and biceps path while the bench and feet stabilize the supine body",
+  "must_show_en": [
+    "both hands holding two separate dumbbells near the shoulders",
+    "both elbows close to the torso with both forearms flexed",
+    "the flat bench and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a barbell joining the two dumbbells",
+    "a triceps extension with weights beside the ears",
+    "a chest press with straight or flared elbows",
+    "one missing forearm or merged dumbbells"
+  ],
+  "confusion_set_en": [
+    "a lying dumbbell triceps extension",
+    "a barbell curl",
+    "a supine dumbbell chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show two independent dumbbells curling beside the torso toward the shoulders, both elbows fixed close in, and palms turned up; never place the weights beside the ears."
+}

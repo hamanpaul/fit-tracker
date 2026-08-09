@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-hamstring.png",
+  "image_sha256": "31abacde85933c93f31a754cf8582bd58fb3283cbb0368391cba25962570e322",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示主體仰躺、一腿在地面伸直、另一腿近乎直線抬向天花板；畫面只有一隻 helper hand 握踝與一個微小 calf contact，128px 仍清楚是 lying hamstring stretch。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、軀幹、兩條分離且向左伸出的主臂與雙腿完整可讀；唯一完整 helper element 是踝部手掌，另有一個小型 calf contact，沒有 helper 頭、軀幹、骨盆或腿。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "抬起腿的髖屈曲、膝近伸直與踝在骨盆上方的鏈條連續，支撐腿維持伸直；踝部 helper hand 與小型 calf contact 方向合理，未見反折關節。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "沒有器械、纜線或重量；主體背部、骨盆與地面腿由同一地面輪廓支撐，抬腿沒有浮動吊帶。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰躺主體、地面與兩個極簡 helper contacts 使用一致的三分之四側前投影；抬腿垂直方向與地面腿的深度沒有衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "地面承托主體骨盆與支撐腿，單一 helper hand 直接握住抬起踝、微小 calf contact 輕觸小腿，形成可讀的伸展/等長阻力路徑。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條主臂在地面輪廓左側以白色空隙分開，抬腿、踝部手掌與小型 calf contact 清楚，沒有 helper 軀幹或腿造成遮擋。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人物、無場景白底、節制的白色分隔線與留白比例符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍可辨一條近垂直直腿、另一條地面直腿、踝部手掌、小型 calf contact 與兩條主臂，核心伸展方向沒有消失。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 均無文字、假字、邊框、陰影、漸層、彩色像素或斷裂生成痕跡。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "一腿朝天且 helper 控制踝/小腿的直腿結構區別 lying glute stretch、straight-leg raise 與 seated hamstring stretch。"
+    }
+  }
+}

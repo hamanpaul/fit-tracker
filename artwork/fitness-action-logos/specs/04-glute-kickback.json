@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-glute-kickback",
+  "slug": "glute-kickback",
+  "display_name_zh": "徒手-臀部後踢",
+  "exercise_en": "glute kickback",
+  "variant_en": "quadruped right-leg bent-knee glute kickback",
+  "phase_en": "top contraction with the right thigh parallel to the floor and the right shin vertical",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view that shows both hands and the left knee on the floor, the right thigh lifted behind the hips, the right knee bent at 90 degrees, and the right foot raised",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are shoulder-width apart on the floor with straight supportive arms and the head aligned with the spine",
+    "the left knee and lower leg remain grounded under the left hip while the pelvis stays square",
+    "the right hip extends so the right thigh is parallel to the floor and the right knee stays bent at about 90 degrees",
+    "the right shin points upward with the right foot flexed and the torso remains stable without rotating"
+  ],
+  "equipment_cues_en": [
+    "the floor or mat supports both hands and the left knee with no bench, cable, ankle weight, or machine",
+    "the open space below the lifted right shin makes the kickback path and airborne foot explicit"
+  ],
+  "load_path_en": "The floor carries the body through both hands and the left knee while the right glute extends the hip and keeps the right knee bent, lifting the shin and foot behind the torso.",
+  "must_show_en": [
+    "both hands and the left knee on the floor",
+    "the right thigh lifted parallel to the floor with the right knee bent and foot high",
+    "a square stable pelvis and neutral torso"
+  ],
+  "must_not_show_en": [
+    "a straight-leg back kick, side fire hydrant, bird dog with a straight arm, or standing kick",
+    "a cable, resistance band, ankle weight, bench, or one-hand support",
+    "the lifted right foot touching the floor, an arched rotating torso, or a missing knee"
+  ],
+  "confusion_set_en": [
+    "a fire hydrant",
+    "a quadruped straight-leg kickback",
+    "a bird dog",
+    "a cable glute kickback"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the right-side top kickback: both hands and the left knee stay on the floor, the right thigh is parallel to the floor, the right knee remains bent at 90 degrees, and the right foot is high. Keep the pelvis square and do not add equipment.",
+  "source_exercise_id": "Glute_Kickback"
+}

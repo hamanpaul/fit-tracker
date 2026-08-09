@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Butt-Ups",
+  "id": "02-butt-ups",
+  "slug": "butt-ups",
+  "display_name_zh": "徒手-抬臀",
+  "exercise_en": "butt-ups",
+  "variant_en": "forearm-plank hip pike",
+  "phase_en": "top position with the glutes lifted toward the ceiling",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a forearm-supported body with the hips peaked high",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both forearms and elbows support the body on the floor",
+    "the hips rise high toward the ceiling with the abdominals braced",
+    "both legs remain extended with both toes planted",
+    "the back forms a controlled high-bridge or pike rather than sagging"
+  ],
+  "equipment_cues_en": [
+    "the floor supports both forearms and both toes",
+    "no external equipment is present"
+  ],
+  "load_path_en": "Bodyweight transfers through both forearms and elbows into the floor while both toes provide the opposite support and the abdominal contraction lifts the hips.",
+  "must_show_en": [
+    "both forearms planted with elbows bent near ninety degrees",
+    "the glutes visibly lifted high above the shoulders",
+    "both extended legs ending in planted toes"
+  ],
+  "must_not_show_en": [
+    "hands supporting the body like a downward-dog position",
+    "hips sagging in a flat forearm plank",
+    "knees resting on the floor or a seated bridge",
+    "a bar, bench, or other external equipment"
+  ],
+  "confusion_set_en": [
+    "a forearm plank",
+    "a downward-facing dog",
+    "a body-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both forearms on the floor while the glutes peak upward into a high bridge; do not substitute a hand-supported downward dog or a flat plank."
+}

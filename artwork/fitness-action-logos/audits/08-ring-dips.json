@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-ring-dips.png",
+  "image_sha256": "3179f8a5d319f831cb13e74f93e1a39acd107d4b993ca4f2276bd3a577f8fffc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3179f8a5d319f831cb13e74f93e1a39acd107d4b993ca4f2276bd3a577f8fffc",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the connected figure is suspended between two independent rings, both hands press on the rings, elbows are deeply bent, the torso leans forward, and both feet hang free."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "cf65db437cf390a1c0284abae9391e2606a550db493a4a9b681afb6b5b13db39",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: two separate ring outlines, straps, bent arms, suspended torso, bent knees, and airborne feet remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom ring-dip phase with the chest between the rings, arms bent, shoulders below the hands, and the body suspended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head, torso, two arms with hand contacts, two bent legs, and two distinct feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beside the torso, shoulders sit below the ring contacts, hips and knees are flexed, and ankles remain airborne."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent circular rings each connect to its own vertical strap and one hand; there is no fused ring or missing suspension line."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front view keeps both rings, straps, shoulders, hands, and the suspended body on a consistent symmetric equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers from the suspended torso through both bent arms and hands into the two rings and straps; feet do not contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Each hand sits inside a separate ring with clear white separation from the torso and straps; knees and feet remain visible without limb-through-ring artifacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The monochrome silhouette, rounded joints, sparse white separators, plain square background, and centered composition match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the paired rings, straps, bent arms, forward torso, and suspended feet still read as ring dips."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, stray glyphs, extra people, duplicated limbs, or malformed ring shapes."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Independent hanging rings and the suspended bent-elbow posture distinguish this from parallel-bar dips, ring rows, and a push-up."
+    }
+  }
+}

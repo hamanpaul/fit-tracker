@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a power clean from blocks, specifically the barbell power-clean starting pull from two blocks.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the starting pull position with the barbell resting on two blocks below the knees from a three-quarter front view of a hinged subject gripping a barbell supported on two raised blocks. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are planted under the hips while the hips lower and the chest stays lifted, the shoulders sit just in front of the bar with the back braced and both arms straight, and both hands use a grip just outside the legs while the knees remain flexed. Equipment geometry: one straight barbell with matching plate stacks rests on two equal-height blocks below the knees, both hands grip the shaft while the blocks support the bar before the first pull, and the bar, blocks, feet, and torso share one depth perspective and the bar does not rest on the floor. Load and contact path: Before the pull, the bar load is carried by both blocks; both hands then transfer it through the straight arms, hips, knees, and planted feet as the clean begins.
+
+Identity cues that must remain visible: two separate raised blocks physically supporting one barbell, both hands on the bar with straight arms and shoulders just in front, and a power-clean setup above the blocks rather than a floor deadlift. The icon must be recognizable as a power clean from blocks within three seconds and must not be confused with a power clean from the floor, a rack pull, a deadlift, and a hang clean.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the barbell resting on the floor or on the front shoulders, a seated machine, rack with uprights, or a deep full squat, and a disconnected block, missing plate stack, or floating bar; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the block origin unmistakably: one barbell must sit on two equal raised blocks below the knees while both hands grip it in a braced power-clean setup; do not move the bar to the floor or front rack.

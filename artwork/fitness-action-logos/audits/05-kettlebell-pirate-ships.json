@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-pirate-ships.png",
+  "image_sha256": "b44a7206013216e21eeef9774c6c0971a5644fd834a18a4b86076b36bdebbfec",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a wide grounded athlete holding one kettlebell with both hands at the right side of head height; the side raise and broad stance remain readable at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two joined arms, two legs, and two separate planted feet with no extra weight or limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms extend together to the side-held bell, the trunk leans/turns toward the load, hips are centered over a wide stance, and knees/ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a continuous handle and rounded body at head height, with both hands visibly sharing the handle; no second bell, bar, or cable appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, wide foot axis, joined arms, and side-held kettlebell are rendered in one consistent projection without a neck halo."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact one handle, the arms carry the bell from the trunk toward right head height, and both feet visibly anchor the rotational raise."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the two arms, handle, bell body, torso, and both legs distinct; the one-bell side position remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's heavy rounded black silhouette, sparse white cuts, square white background, and simplified kettlebell shape."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the wide stance, single side-held kettlebell, joined hands, and torso-to-bell diagonal remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, extra bell, halo, or malformed prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bell is held with both hands at one side and head height rather than overhead or around the neck, distinguishing this from a halo, Russian twist, and one-handed swing."
+    }
+  }
+}

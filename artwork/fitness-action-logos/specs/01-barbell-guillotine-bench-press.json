@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-guillotine-bench-press",
+  "source_exercise_id": "Barbell_Guillotine_Bench_Press",
+  "slug": "barbell-guillotine-bench-press",
+  "display_name_zh": "槓鈴-斷頭台臥推",
+  "exercise_en": "barbell guillotine bench press",
+  "variant_en": "flat-barbell guillotine press with a medium grip and a neck-level hover",
+  "phase_en": "the paused bottom position with the bar hovering about one inch above the neck and the elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the flat bench, supported head, medium-width hands, bar hovering above the neck, and both rack uprights",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, upper back, and pelvis remain supported by a flat bench",
+    "both elbows flex to about a right angle while the forearms stay vertical under the bar",
+    "the wrists stay stacked and the upper arms open laterally without lifting the shoulders"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell spans both hands at a medium overhand grip",
+    "the bar is held between rack uprights and hovers just above the neck with a clear safe gap",
+    "both plate ends and sleeves remain aligned without touching the head or throat"
+  ],
+  "load_path_en": "The rack and both hands support the loaded bar while the bench supports the body and the flexed elbows control the carefully hovered neck-level bottom path.",
+  "must_show_en": [
+    "a flat bench with the head supported beneath the bar",
+    "a loaded bar hovering just above the neck with a visible white gap, never touching it",
+    "medium-width hands, vertical forearms, flexed elbows, and both rack uprights"
+  ],
+  "must_not_show_en": [
+    "the bar touching or passing through the neck, face, head, or throat",
+    "a normal middle-chest bench press, incline press, shoulder press, or dumbbell press",
+    "an extreme wide or close grip, floating plates, or a missing rack"
+  ],
+  "confusion_set_en": [
+    "a standard barbell bench press",
+    "a close-grip bench press",
+    "a barbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "This variant must remain safe and visually distinct: flat bench, supported head, medium grip, vertical forearms, and a loaded bar hovering about one inch above the neck with an obvious white gap; never let the bar touch or cross the head or throat."
+}

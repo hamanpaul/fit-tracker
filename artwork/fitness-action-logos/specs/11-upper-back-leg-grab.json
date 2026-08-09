@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upper-back-leg-grab",
+  "source_exercise_id": "Upper_Back-Leg_Grab",
+  "slug": "upper-back-leg-grab",
+  "display_name_zh": "坐姿抱腿上背伸展",
+  "exercise_en": "upper back leg grab",
+  "variant_en": "seated straight-leg forward fold with an under-thigh hug",
+  "phase_en": "static end-range hold with both knees together and extended, the chest folded toward the legs, and both arms wrapped underneath the thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated floor contact, joined extended legs, forward-curled chest, and both arms wrapping under the thighs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis stays seated while both legs extend forward together with the knees close and the feet on the floor",
+    "the torso folds from the hips so the chest approaches the thighs and the upper back rounds in the hold",
+    "both arms reach underneath and around the thighs with the hands visibly hugging the legs"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment, bench, cable, or weight",
+    "the floor supports the seated pelvis and extended heels",
+    "the only load-bearing contacts are the seated base, feet, and both arm-to-leg wraps"
+  ],
+  "load_path_en": "The floor supports the seated pelvis and extended feet while the static fold brings the chest toward the thighs; both arms maintain a gentle under-thigh hug without external resistance.",
+  "must_show_en": [
+    "a seated pelvis with both legs extended together and knees near each other",
+    "the chest and rounded upper back folded toward the thighs",
+    "both arms visibly wrapping underneath the thighs with readable hand contact"
+  ],
+  "must_not_show_en": [
+    "a standing toe touch, a seated twist, or a bent-knee tuck",
+    "arms reaching over the shins without an under-thigh hug",
+    "a bench, strap, weight, cable, or unsupported floating pelvis"
+  ],
+  "confusion_set_en": [
+    "a seated hamstring stretch",
+    "a seated forward fold",
+    "an upper back stretch with clasped hands"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both straight legs together and make both forearms visibly pass under the thighs into a hug; the seated floor contact and curled chest must remain clear."
+}

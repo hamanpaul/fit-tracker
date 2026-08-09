@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a power clean, specifically the barbell power-clean catch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the catch in a shallow receiving squat with the bar racked across the front shoulders from a three-quarter front view of a subject catching one barbell in a shallow squat with high elbows. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are flat in a stable stance with the hips and knees flexed only into a shallow receiving squat, the torso is upright and both elbows point forward and high beneath the bar, and both hands remain on the bar while the head stays clear of its path. Equipment geometry: one straight barbell is racked across the front collarbones and shoulders, both hands grip the same shaft outside the shoulders and matching plate stacks align on its axis, and the bar remains in front of the neck rather than behind the head. Load and contact path: The bar rests across the front shoulders and is stabilized by both hands and high elbows, transferring through the braced torso, hips, knees, and both planted feet.
+
+Identity cues that must remain visible: a front-rack barbell with both elbows visibly high, a shallow squat catch with both feet flat, and both hands and both matching plate stacks on one bar. The icon must be recognizable as a power clean within three seconds and must not be confused with a front squat, a power jerk, a hang clean, and a barbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an overhead lockout, deep full squat, or split stance, the bar behind the neck or floating above the shoulders, and a deadlift setup, barbell curl, or one-handed catch; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the catch phase decisive: show the bar resting across the front shoulders, both elbows high, a shallow receiving squat, and both feet flat rather than an overhead press or deep squat.

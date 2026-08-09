@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-butt-kick.png",
+  "image_sha256": "09466bd6b42724beea1e1cb106e597f9212d676af5e74e7f587c2c938f963e23",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a side-view single-leg hop with the right heel tucked close to the buttock, the opposite leg extended downward, and the arms counterbalancing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and both feet are represented; the tucked heel and extended landing foot remain separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right knee is sharply flexed behind the hip toward the heel, the left hip and knee form the landing line, and the arms stay in plausible counterbalance positions."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the floor is the only support below the extended landing leg."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side body, airborne leg, landing line, and floor use one coherent sagittal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left leg extends as the single landing/support line while the right heel curls toward the glute without an external pad or resistance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps distinguish the heel-to-glute bend, extended opposite leg, both arms, torso, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series rounded black silhouette, featureless head, white background, and restrained separation geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the heel-to-butt cue, one downward leg, and counterbalancing arms remain immediately visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white anatomy with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The airborne heel-to-glute relationship and single extended landing leg distinguish this from a two-leg butt-kick drill, machine curl, or high-knee hop."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure pulling exactly one dumbbell close to chin height with the loaded elbow high above the wrist and an empty opposite hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands, two legs, and two planted feet without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso remains upright, the loaded arm stays close to the body, the elbow is clearly higher than the wrist and dumbbell, and the free arm hangs naturally."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell follows a close vertical path in front of the torso and connects to the raised hand; no second weight, bar, cable, bench, or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing figure, close dumbbell, high elbow, free arm, shoes, and floor use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the upright stance while the loaded shoulder and high elbow pull one dumbbell close along the torso; the empty hand carries no load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours preserve the loaded hand/handle contact, high elbow, single dumbbell plates, free hand, legs, and shoes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the rounded black pictogram, featureless head, restrained white cuts, plain white background, square composition, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single close weight, high loaded elbow, empty opposite hand, and upright stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or extra weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high-elbow/low-wrist close path distinguishes this from an overhead shoulder press, bicep curl, bent-over row, or two-arm upright row."
+    }
+  },
+  "image": "03-dumbbell-one-arm-upright-row.png",
+  "image_sha256": "1fe367607b99cb1e1d9d9b403b5e3d20363663db8ba27139287826e86eec696a",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

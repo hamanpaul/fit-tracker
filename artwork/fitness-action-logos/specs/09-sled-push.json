@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-push",
+  "slug": "sled-push",
+  "source_exercise_id": "Sled_Push",
+  "source_index": 56,
+  "batch": 9,
+  "display_name_zh": "雪橇推",
+  "exercise_en": "sled push",
+  "variant_en": "forward athletic sled push with both hands on upright handles",
+  "phase_en": "mid-drive with the torso leaned into the sled, both arms extended, and one leg extending through the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view showing the subject behind and pushing the sled forward, both hands contacting two upright handles, the torso pitched low over the arms, one knee driving forward, and the other leg extending behind",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans forward in an athletic line from the planted rear foot into the handles",
+    "both elbows remain extended with both hands firmly on the sled handles",
+    "one knee drives forward while the opposite hip and knee extend to push the floor",
+    "the head stays clear above the shoulder line and the body moves in the sled's travel direction"
+  ],
+  "equipment_cues_en": [
+    "one low sled has a readable base or runners and a visible loaded plate or weight block",
+    "two upright push handles rise from the sled front and remain connected to the sled base",
+    "both hands contact the handles directly with no rope, harness, or separate cable path"
+  ],
+  "load_path_en": "Force travels from the planted feet through extending hips and knees into the straight arms and both hands, then directly through the two handles into the loaded sled base and runners.",
+  "must_show_en": [
+    "one loaded sled in front of the subject",
+    "both hands visibly gripping two upright push handles",
+    "a low forward lean with straight arms and an athletic staggered drive",
+    "one leg extending backward against the floor while the other leg advances"
+  ],
+  "must_not_show_en": [
+    "a rope, harness, or handle-free sled drag",
+    "the subject standing upright behind slack handles",
+    "a seated or kneeling push, a push-up, or a prowler pull",
+    "floating hands, disconnected handles, or an unloaded empty floor sled"
+  ],
+  "confusion_set_en": [
+    "a sled drag",
+    "an incline push-up",
+    "a standing cable press",
+    "a sled row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make direct pushing unmistakable: place the loaded sled in front, keep both hands on two connected upright handles, pitch the torso low with straight arms, and show one leg driving behind while the other advances. Do not add a rope or harness and do not make the body upright or seated."
+}

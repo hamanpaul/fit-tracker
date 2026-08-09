@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-glute-bridge",
+  "slug": "single-leg-glute-bridge",
+  "source_exercise_id": "Single_Leg_Glute_Bridge",
+  "source_index": 48,
+  "batch": 9,
+  "display_name_zh": "徒手-臀橋(單腿)",
+  "exercise_en": "single leg glute bridge",
+  "variant_en": "top single-leg floor glute bridge",
+  "phase_en": "top bridge position with the left heel planted, the hips lifted, and the right knee drawn toward the chest",
+  "view_family": "side",
+  "view_description_en": "a pure side view showing the shoulders and upper back on the floor, the pelvis elevated, the left foot planted with a bent knee, and the right thigh drawn toward the chest with the right foot off the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulders and upper back remain on the floor while the pelvis lifts into a straight shoulder-to-left-knee bridge line",
+    "the left heel stays planted under the bent left knee and drives the hip extension",
+    "the right knee is drawn toward the chest with the right foot clearly off the floor",
+    "the head and neck stay relaxed on the floor without a sit-up or spinal curl"
+  ],
+  "equipment_cues_en": [
+    "the plain floor is the only support for the shoulders, upper back, and planted left heel; no bench or pad is used"
+  ],
+  "load_path_en": "Bodyweight is supported by the upper back and planted left heel as the left hip extends to lift the pelvis while the right knee remains drawn to the chest without floor contact.",
+  "must_show_en": [
+    "elevated hips with shoulders and upper back on the floor",
+    "one left foot planted and one right knee drawn toward the chest",
+    "the right foot visibly off the floor",
+    "a single-leg bridge line from the upper back through the left hip and knee"
+  ],
+  "must_not_show_en": [
+    "both feet planted in a bilateral glute bridge",
+    "a bench-supported hip thrust or machine",
+    "both knees extended or a dead-bug trunk position",
+    "hips resting on the floor at the claimed top phase"
+  ],
+  "confusion_set_en": [
+    "a two-leg glute bridge",
+    "a barbell hip thrust",
+    "a dead bug"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the top floor bridge: shoulders and upper back stay down, hips are visibly lifted, only the left heel contacts the floor, and the right knee is pulled toward the chest with its foot off the floor. Do not add a bench or let both feet plant."
+}

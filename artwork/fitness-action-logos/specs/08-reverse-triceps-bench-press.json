@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-triceps-bench-press",
+  "source_exercise_id": "Reverse_Triceps_Bench_Press",
+  "slug": "reverse-triceps-bench-press",
+  "display_name_zh": "槓鈴-三頭臥推(反向)",
+  "exercise_en": "reverse-grip close-grip barbell bench press",
+  "variant_en": "supinated close-grip triceps press on a flat bench",
+  "phase_en": "the bottom position with the bar touching the middle chest and both elbows tucked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the flat bench, close hand spacing, bar over the middle chest, tucked elbows, and rack supports",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, and upper back stay supported on the flat bench",
+    "both elbows track close to the ribs with both wrists stacked under the bar",
+    "both knees are bent and both feet press into the floor"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans a close supinated grip above the flat bench",
+    "the bar is held between two rack uprights with the plates balanced on both ends",
+    "the flat bench, rack hooks, and feet share one coherent support perspective"
+  ],
+  "load_path_en": "The bar load enters both supinated hands and tucked elbows, passes through the chest and upper back into the bench, and is stabilized by both planted feet.",
+  "must_show_en": [
+    "the bar touching the middle chest on a flat bench",
+    "close palms-up hand spacing with both elbows tucked",
+    "the rack, both plates, both feet, and bench support"
+  ],
+  "must_not_show_en": [
+    "a wide overhand bench press or elbows flared away from the torso",
+    "a bar passing through the neck, chest, hands, or bench",
+    "assistance bands, an incline bench, or a front-rack bar"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell bench press",
+    "a close-grip overhand bench press",
+    "a reverse-band bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the close palms-up grip and tucked elbows visible at the middle chest; keep the flat bench and rack hooks clear."
+}

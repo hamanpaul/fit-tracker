@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-jm-press",
+  "source_exercise_id": "JM_Press",
+  "slug": "jm-press",
+  "display_name_zh": "槓鈴-JM推舉",
+  "exercise_en": "JM press",
+  "variant_en": "bottom close-grip barbell JM press on a flat bench",
+  "phase_en": "bottom lowering position with the close-grip bar near the upper chest and the tucked elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side bench view that shows the supported head and upper back, close hand spacing, both bar ends, bar path near the upper chest, and tucked elbows",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and upper back rest on a flat bench with both feet planted on the floor",
+    "both hands use a close grip and both elbows stay tucked as the forearms remain nearly vertical",
+    "the upper arms angle slightly toward the legs while the bar lowers toward the upper chest without touching the face"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is held above the upper chest on the same bench axis",
+    "both hands contact the close section of the bar and the bar ends remain balanced",
+    "a flat supported bench runs under the head, shoulders, and torso with no cable or machine"
+  ],
+  "load_path_en": "The bar loads both close hand grips, tucked elbows, and triceps while the head, upper back, and both feet maintain stable bench-press contacts.",
+  "must_show_en": [
+    "a flat bench supporting the head and upper back",
+    "a close-grip bar directly above the upper chest with tucked elbows",
+    "both planted feet and the short JM-press lowering path"
+  ],
+  "must_not_show_en": [
+    "a wide-grip bench press or bar over the abdomen",
+    "the bar touching the forehead like a skull crusher",
+    "a standing press, missing bench, or disconnected hands"
+  ],
+  "confusion_set_en": [
+    "a close-grip bench press",
+    "a lying triceps extension",
+    "a skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the JM geometry distinct: close hands, tucked elbows, forearms nearly vertical, upper arms angled toward the legs, and the bar close to the upper chest rather than the forehead."
+}

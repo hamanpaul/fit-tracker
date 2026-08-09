@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-barbell-curl.png",
+  "image_sha256": "bbeb48d058f061b4cdd060f64e8364738f1d21f608bda6c987ae9a49ba4ad701",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright athlete at the contracted top of a barbell curl with one straight bar at shoulder level, both forearms raised, and elbows held close to the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the torso, both arms terminate in hands on the bar, both legs end in complete planted feet, and no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso remains upright, both upper arms stay near the sides, elbows remain below the shoulders, and both wrists and forearms align naturally with the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell runs continuously through both hand contacts and both small plate pairs, with no cable, separate dumbbell, or broken sleeve."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, straight bar, paired plates, hands, arms, and feet share one centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands hold the bar at shoulder level while the fixed upper arms and planted feet stabilize the torso at the top contraction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation reveals both hands, forearms, close elbows, bar shaft, plates, torso, and feet against the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded black silhouette, restrained white contours, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the standing figure, single barbell at shoulder height, raised forearms, and close elbows remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, torso swing, duplicated bar, broken plates, floating hands, or malformed limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single barbell, shoulder-level contracted position, underhand-width hand spacing, and close elbows distinguish this from a shoulder press, dumbbell curl, or cable curl."
+    }
+  }
+}

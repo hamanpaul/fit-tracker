@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a drag curl, specifically the a standing barbell drag curl with the elbows pulled behind the torso and the bar kept against the body.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the bar dragged up the torso toward the upper abdomen or lower chest, elbows behind, and shoulders relaxed from a three-quarter front standing view showing both bar ends, both hands, the bar touching the torso, and the elbows pulled rearward. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both elbows traveling behind the body rather than remaining pinned at the sides, both forearms flex upward while the bar stays in contact with the front of the torso, and the shoulders remain down and the feet stay planted without leaning backward. Equipment geometry: one barbell with aligned plates runs across both hands and remains close to the torso from hip to upper abdomen, both hands use an underhand grip with clear contact on the shaft, and the bar path visibly follows the body instead of floating forward. Load and contact path: Both hands load the bar through the biceps while the bar contacts the torso and the feet transfer the standing load into the floor; the elbows travel backward to keep the bar close.
+
+Identity cues that must remain visible: a barbell touching or nearly touching the torso, both elbows behind the torso with both forearms flexed, and both hands and both feet clearly visible. The icon must be recognizable as a drag curl within three seconds and must not be confused with a standing barbell curl, a reverse curl, and an upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standard curl with elbows fixed forward or the bar floating away from the body, a reverse-grip curl, upright row, shrug, or shoulder swing, and dumbbells, a cable, or one missing bar end; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the rearward elbow travel and bar-to-torso contact visible; do not let the shoulders shrug or the bar float in front of the body.

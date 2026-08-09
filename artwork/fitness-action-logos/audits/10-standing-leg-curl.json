@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-leg-curl.png",
+  "image_sha256": "9b006787c42f9c0ed8cba7676a534f1aca67c0d71aebd76a8e9601f10f7dc0cd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing machine leg-curl contraction: the torso hinges forward, both hands grip the front handles, one foot supports on the base, the opposite lower leg curls behind its fixed thigh, and the machine is unmistakable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, forward-hinged torso, both arms and hands, one planted support leg, one curled working leg, both feet, and all major machine contacts; the thumbnail preserves the anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support hip, knee, and ankle stay grounded while the working thigh remains fixed and the lower leg flexes behind at the knee; the hinge and joints remain coherent in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The thigh pad, rear lower-leg roller, lever pivots, two handles, uprights, and floor base form one connected standing leg-curl machine with no disconnected parts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, machine pads, roller, handles, frame, and floor base share one consistent perspective without a prone/seated mismatch."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the handles, the working thigh contacts the upper pad, the calf contacts the rear roller, and the support foot contacts the machine base/floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms and hands, the fixed thigh pad, curled lower leg, roller, support foot, and frame readable; no arm or roller is hidden beyond interpretation."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px original and 128px reduction match the approved bold silhouette, restrained white equipment cuts, monochrome machine, white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward hinge, two-handle grip, planted support foot, curled working leg, thigh pad, and roller remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, color, gradient, shadow, detached machine piece, stray glyph, extra limb, floating roller, or malformed base."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The standing support foot, two-hand machine grip, fixed thigh pad, and rear roller distinguish this from prone/seated leg curl, cable curl, or hamstring stretch."
+    }
+  }
+}

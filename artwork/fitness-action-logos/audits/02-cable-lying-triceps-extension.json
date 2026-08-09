@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-lying-triceps-extension.png",
+  "image_sha256": "03a548547486007d579b86baedc6c3074cdbf943a0dd654f0fea29161d478846",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a flat-bench-supported body lowering one narrow straight bar toward the forehead from a low pulley, and the 128px view retains the lying triceps-extension identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arm silhouettes and hand contacts at the bar, both legs, and planted feet are present without duplicate or missing major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper arms remain near vertical, elbows flex toward the forehead, the torso lies flat on the bench, and the knees and ankles form stable foot support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one taut cable continuously to one straight bar held above the forehead; the cable and bar stay outside the head and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, flat bench, low pulley, bar, and cable share one consistent side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts both hands and lightly reaches the forehead area, the cable connects to the bar, the back and hips contact the bench, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bent elbows, bar, face gap, bench, cable, and feet remain readable despite the side overlap; the 128px thumbnail preserves the key geometry."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original pixels use the rounded black silhouette, restrained white separation, white background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, bent-arm bar position, head, and low cable remain legible as a lying cable triceps extension."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, watermark, malformed bar, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat bench, low pulley, and forehead-level straight bar distinguish this from a barbell skull crusher, incline cable extension, and cable chest press."
+    }
+  }
+}

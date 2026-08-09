@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-platform-hamstring-slides",
+  "slug": "platform-hamstring-slides",
+  "source_exercise_id": "Platform_Hamstring_Slides",
+  "display_name_zh": "平台腿後肌滑行",
+  "exercise_en": "platform hamstring slides",
+  "variant_en": "single-leg supine heel slide on a floor slider",
+  "phase_en": "the top knee-flexion position with one heel sliding toward the pelvis",
+  "view_family": "side",
+  "view_description_en": "a side view of a supine subject with one knee bent over a heel slider and the other leg extended",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject lies supine with the pelvis and back resting on the floor",
+    "one knee flexes as its heel travels toward the pelvis while the other leg stays straight",
+    "both legs remain aligned with the hips and the working knee does not lift off the floor plane"
+  ],
+  "equipment_cues_en": [
+    "one thin towel or sliding platform sits under the working heel on the floor",
+    "the heel remains in contact with the slider as it moves along the floor",
+    "there is no bench, cable, roller, or machine leg-curl pad"
+  ],
+  "load_path_en": "The working heel presses into the slider while the hamstring flexes the knee, and the pelvis, back, and straight opposite leg stabilize against the floor.",
+  "must_show_en": [
+    "a supine grounded body with one knee bent and one leg straight",
+    "the working heel visibly resting on a small floor slider",
+    "the pelvis remaining on the floor rather than lifting into a bridge"
+  ],
+  "must_not_show_en": [
+    "both knees bending together or a hip bridge",
+    "a seated leg curl, machine pad, or suspended foot",
+    "a roller or a slider detached from the working heel"
+  ],
+  "confusion_set_en": [
+    "a glute bridge",
+    "a lying leg curl machine",
+    "a hamstring walkout",
+    "a double-leg heel slide"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the sliding contact rather than a bridge: one heel must stay on a small towel or platform against the floor while the knee bends toward the grounded pelvis, with the other leg straight."
+}

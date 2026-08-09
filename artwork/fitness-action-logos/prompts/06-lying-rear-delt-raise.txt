@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lying rear delt raise, specifically the prone two-dumbbell rear delt raise on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top raise with both dumbbells lifted laterally to shoulder height and the elbows slightly bent from a three-quarter rear view that shows the prone chest on the flat bench, both arms spread wide, two independent dumbbells, and both legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face down with the chest and pelvis supported on a flat bench and both legs extended or braced, both shoulders raise the arms sideways until both elbows reach shoulder height with a slight bend, and both hands keep neutral grips and the torso remains flat rather than pulling the elbows toward the ribs. Equipment geometry: two separate dumbbells are held one in each hand with distinct handles and independent lateral paths, the flat bench supports the chest and pelvis while both weights remain outside the bench and body, and no bar connects the dumbbells and neither weight touches the bench. Load and contact path: Both hands lift separate dumbbells through the shoulder joints while the supported chest and pelvis anchor the torso to the bench.
+
+Identity cues that must remain visible: both arms raised laterally with both hands and two separate dumbbells visible, a prone chest-supported flat bench, and both legs complete and the elbows slightly bent at shoulder height. The icon must be recognizable as a lying rear delt raise within three seconds and must not be confused with a lying one-arm lateral raise, a prone dumbbell row, and a seated rear delt raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one dumbbell or one missing arm, a barbell connecting the weights, a one-arm lateral raise or a seated shoulder press, and the elbows pulled behind the ribs like a row; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both arms spread wide at shoulder height with two independent dumbbells and a flat prone bench; do not merge the weights or turn the pose into a row.

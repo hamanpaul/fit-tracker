@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-low-pulley-one-arm-triceps-extension.png",
+  "image_sha256": "da7c452acd44c060a80b6bc4ed3f6a0fdd1a9a0a7a510093592ec6b6f6080382",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the overhead single-arm triceps lockout, elbow support, low pulley, and rear-facing upright stance; the 128px image preserves the same identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Original pixels show one head, torso, both arms, both legs, both feet, and readable hand contacts; the 128px reduction retains all limbs without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working upper arm is vertical with an extended elbow and the free arm reaches the elbow; hips, knees, and ankles remain planted in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Original pixels show exactly one low pulley, one continuous cable, and one overhead handle; the 128px view still separates pulley, cable, and handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, pulley, cable, handle, and feet share one coherent view in the original and the 128px reduction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable visibly runs from the low pulley to the working hand, the free hand contacts the working elbow, and both feet contact the floor in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the overhead arm, supporting hand, cable, torso, and feet readable in the original; the compact view retains the critical separations."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels use the approved bold black silhouette, white background, rounded head, and restrained white separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead arm, elbow support, low pulley, and cable remain legible as one action."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes contain no text, lettering, color, scene, malformed glyphs, or stray generation artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible overhead arm plus free-hand elbow support and low-pulley cable distinguish this from a cable curl, dumbbell extension, and lateral raise in both sizes."
+    }
+  }
+}

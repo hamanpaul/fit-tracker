@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-shoulder-press",
+  "source_exercise_id": "Barbell_Shoulder_Press",
+  "slug": "barbell-shoulder-press",
+  "display_name_zh": "槓鈴-肩推",
+  "exercise_en": "barbell shoulder press",
+  "variant_en": "seated back-supported barbell shoulder press in a squat rack",
+  "phase_en": "the bottom position with the bar at shoulder level slightly in front of the head and both elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the back-supported seat, rack uprights, bar just in front of the head at shoulder level, and both flexed elbows",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso and head remain supported by an upright bench back",
+    "both elbows bend below the bar with the forearms near vertical and the wrists stacked",
+    "both feet stay planted while the bar path remains just in front of the face"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell spans both hands at a pronated shoulder-width grip",
+    "the bar is held at shoulder level slightly in front of the head between rack uprights",
+    "both plate ends and rack hooks remain visible without the bar touching the head"
+  ],
+  "load_path_en": "The rack and supported seat stabilize the body while both hands press the bar vertically from shoulder level through the stacked wrists and elbows.",
+  "must_show_en": [
+    "a seated back-supported torso inside a squat rack",
+    "a loaded bar at shoulder height slightly in front of the head with elbows flexed",
+    "both planted feet, pronated hands, and vertical press-ready forearms"
+  ],
+  "must_not_show_en": [
+    "a flat bench press, standing push press, or dumbbell shoulder press",
+    "the bar behind the head or passing through the face and neck",
+    "a seat without back support, floating bar, or missing plate end"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a barbell push press",
+    "a behind-the-neck press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the seated back support and shoulder-level bottom position clearly: bar slightly in front of the head, elbows flexed, pronated hands, rack uprights, planted feet, and no behind-neck path."
+}

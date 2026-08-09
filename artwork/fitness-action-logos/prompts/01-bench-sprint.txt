@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bench sprint, specifically the alternating rapid step sprint on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one-foot drive with one foot planted near the bench edge and the opposite knee lifted high from a three-quarter front view showing one foot planted on the flat bench near its edge, the opposite knee driving high, and both arms pumping. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete leans slightly forward in a running posture with one foot firmly planted on the bench, the opposite knee drives high while the opposite lower leg leaves the floor for the alternating step, and both elbows are bent and the arms pump in opposition to the legs. Equipment geometry: one low flat bench supports only the planted foot and remains stable on the floor, and the planted foot is near the bench edge with its heel close to the edge as in a rapid step sprint. Load and contact path: The planted foot drives through the bench to extend the hip and knee while the free knee rises and the arms counter-swing for a rapid alternating bench step.
+
+Identity cues that must remain visible: one clear foot contact on top of the bench, the other knee lifted high with the opposite foot off the floor, and running-style opposite arm and leg action rather than a static step-up. The icon must be recognizable as a bench sprint within three seconds and must not be confused with a slow bench step-up, a bench jump, and a stair sprint.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted on the bench, a two-foot jump over the bench, or a standing rest, a barbell, a hand-supported dip, or a tall box jump, and a straight upright torso with no knee drive or missing bench contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the rapid alternating sprint cue rather than a step-up: one foot is on the bench, the opposite knee is high and the arms pump in opposition; keep the bench low and flat.

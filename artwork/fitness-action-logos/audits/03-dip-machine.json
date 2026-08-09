@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dip-machine.png",
+  "image_sha256": "94cdb1b91aa0c8f8c80e9754f15785863f8267dfe21a0d46e1f6a67c63e33484",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a seated dip machine press with a supported torso and both side handles pushed down."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two legs, and both feet are readable in the seated body."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay close to the ribs in a near-bottom press while the trunk remains upright against the support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat/back support, independent side handles, lever linkage, weight stack, and base are visibly connected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The person, machine frame, handles, stack, seat, and base share one three-quarter front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hips and back are supported by the seat while both hands press the independent handles through the machine resistance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both forearms and hands from the torso and separate the seat, handles, and frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The machine and body use the established bold black rounded geometry, restrained white cuts, and clean margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated posture, side handles, machine frame, and weight stack remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, scenery, duplicated handles, or malformed machine symbols appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seat, back support, weight stack, and independent handles distinguish this from unsupported parallel-bar dips."
+    }
+  }
+}

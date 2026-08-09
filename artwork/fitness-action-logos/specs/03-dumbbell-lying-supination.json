@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-lying-supination",
+  "source_exercise_id": "Dumbbell_Lying_Supination",
+  "slug": "dumbbell-lying-supination",
+  "display_name_zh": "啞鈴-旋後(臥姿)",
+  "exercise_en": "dumbbell lying supination",
+  "variant_en": "a side-lying flat-bench forearm rotation ending with the working forearm vertical",
+  "phase_en": "the end of the supination rotation with the body side-lying, the working upper arm fixed beside the torso, the elbow at ninety degrees, and the dumbbell raised upward",
+  "view_family": "side",
+  "view_description_en": "a side view showing the side-lying body on a flat bench, the head supported by the free hand, and one bent working forearm vertical toward the ceiling",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body lies on its side on a flat bench while the free hand folds under the head",
+    "the working upper arm stays beside and aligned with the torso while the elbow remains at about ninety degrees",
+    "the forearm rotates upward into a vertical position with the wrist and dumbbell above the torso"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the side-lying torso and head-supporting hand",
+    "exactly one dumbbell connects to the rotating working hand above the body",
+    "the dumbbell follows the forearm arc with no second weight, cable, or bar"
+  ],
+  "load_path_en": "The bench supports the side-lying body while the fixed upper arm and elbow transmit the rotational load from one dumbbell through the forearm.",
+  "must_show_en": [
+    "a side-lying body on a flat bench with the free hand under the head",
+    "one fixed upper arm beside the torso and a bent forearm vertical upward",
+    "exactly one dumbbell above the torso with a visible hand contact"
+  ],
+  "must_not_show_en": [
+    "a pronation finish with the forearm forward and parallel to the floor",
+    "an elbow extension, bicep curl, or two-dumbbell raise",
+    "a standing body, missing bench, or detached dumbbell"
+  ],
+  "confusion_set_en": [
+    "dumbbell lying pronation",
+    "a one-arm dumbbell shoulder press",
+    "a one-arm bicep curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the side-lying bench and head support clear, then show the fixed upper arm and the final forearm vertical with one dumbbell above the torso."
+}

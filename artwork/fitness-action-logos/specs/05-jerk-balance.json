@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-jerk-balance",
+  "source_exercise_id": "Jerk_Balance",
+  "slug": "jerk-balance",
+  "display_name_zh": "槓鈴-上挺平衡",
+  "exercise_en": "jerk balance",
+  "variant_en": "barbell split-jerk receiving balance drill",
+  "phase_en": "bottom receiving position with the bar locked overhead and the athlete in a long front-back split",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front weightlifting view that clearly shows the overhead bar, vertical torso, bent front knee, and rear foot split",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright while the right foot steps forward and the left foot extends back",
+    "the front knee is bent over the planted front foot and the rear knee is softly flexed",
+    "both arms are straight overhead with shoulders stacked under the bar"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans horizontally above the head with balanced ends",
+    "both hands grip the same bar in a wide jerk grip",
+    "the bar stays clear of the head and neck in the locked-out overhead position"
+  ],
+  "load_path_en": "The overhead bar loads both locked arms and the upright trunk while force is received through the bent front leg and stable rear-foot split.",
+  "must_show_en": [
+    "a locked-out barbell overhead",
+    "a clearly asymmetric front-back split stance",
+    "an upright torso and bent front knee under the bar"
+  ],
+  "must_not_show_en": [
+    "both feet parallel in a squat or a bar in the front rack",
+    "a bar passing through the head or bent pressing elbows",
+    "a walking lunge, overhead carry, or missing rear foot"
+  ],
+  "confusion_set_en": [
+    "a split jerk",
+    "an overhead lunge",
+    "a jerk dip squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the receiving balance at the bottom of the split with the bar overhead and arms locked; make the front-back foot split larger than a normal staggered stance."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-cable-crunch-with-alternating-oblique-twists.png",
+  "image_sha256": "86067573b6ae92c2f9581e40d5741b4679d44bd7acfb05dcd5dd838749a5c721",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show both knees down, a curled torso rotated to one side, elbows beside the head, and both hands at the split attachment; the same oblique crunch identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both upper and lower limbs, both knees, and both hand contacts are visible as coherent regions in the original; no extra or fused limb appears at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beside the head, the trunk is flexed and rotated, and the kneeling hips/knees form a plausible base without cable-induced joint distortion at either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single high pulley visibly feeds one uninterrupted diagonal cable to the attachment, which splits to the two hand contacts; no second pulley or disconnected segment appears in original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, pulley tower, wheel, cable, and attachment use a coherent three-quarter rear projection; the cable stays outside the body silhouette at both inspected sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension is visually carried from high pulley through cable and attachment into both hands beside the head, while both knees and feet remain grounded in the kneeling base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve both elbow/forearm paths and the rotated torso; the attachment and both hands remain distinguishable from the head in original and 128px views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same bold rounded black silhouette, round head, minimal white cuts, simplified machine geometry, white background, and margins as the series at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the pulley-to-cable path, both-knees-down base, hands beside the head, and asymmetric curled torso remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no lettering, gradient, shadow, scenery, stray objects, broken cable fragments, or malformed glyphs; the reduction stays clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rotated curled trunk and attachment at both sides of the head distinguish this from a neutral kneeling crunch, standing woodchop, or kneeling lat pulldown at original and 128px."
+    }
+  }
+}

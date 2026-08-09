@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-ball-side-bend.png",
+  "image_sha256": "1b2662fc32f19adb12b6e71f4fc48939b3fce3facaadba5a5fb59857decc1c24",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the profile figure lifts laterally from a side-supported exercise ball with one plate beside the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, side-bending torso, two arms, two legs, and two crossed feet are visible with a distinct plate in the upper hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The waist flexes laterally over the ball, the lower arm crosses the obliques, and both legs extend from the ball to crossed floor contacts."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One ball contacts the side of the torso and hip, one plate is held beside the head, and the crossed feet contact the floor with no other support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, ball, plate, crossed feet, and lateral bend remain in one coherent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The ball supports the side body, crossed feet anchor the legs, and the head-side plate loads the upper side during lateral flexion."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate both arms, the plate, ball, waist, legs, and crossed feet in the original and 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the canonical smooth black silhouette, restrained white separation lines, featureless head, and white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the side ball, head-side plate, lateral torso bend, and two crossed feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, detached weight, malformed glyph, or extra limb appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The profile ball contact, crossed feet, and plate beside the head distinguish this from standing side bend, side plank, and weighted crunch."
+    }
+  }
+}

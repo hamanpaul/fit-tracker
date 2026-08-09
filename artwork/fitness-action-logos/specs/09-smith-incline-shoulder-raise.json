@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-incline-shoulder-raise",
+  "slug": "smith-incline-shoulder-raise",
+  "source_exercise_id": "Smith_Incline_Shoulder_Raise",
+  "source_index": 60,
+  "batch": 9,
+  "display_name_zh": "槓鈴-肩上抬(史密斯機上斜)",
+  "exercise_en": "smith incline shoulder raise",
+  "variant_en": "incline-bench barbell shoulder raise in a Smith machine",
+  "phase_en": "top raise with the Smith bar elevated above the shoulders and both elbows nearly straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the subject lying on an incline bench inside two vertical Smith rails, both hands on one transverse bar above the shoulders, both arms nearly straight and angled toward the head, and both feet supported",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the upper back, pelvis, and head remain supported by the inclined bench",
+    "both shoulders drive the bar upward while both elbows stay only slightly bent",
+    "both hands use a shoulder-width pronated grip on the same bar",
+    "the bar is raised toward the head from the upper-chest line without bending into a chest press"
+  ],
+  "equipment_cues_en": [
+    "one inclined bench supports the full back and pelvis inside a Smith machine",
+    "one guided transverse bar with visible end plates travels vertically between two parallel Smith rails",
+    "both hands contact the same bar above the shoulders and both feet remain supported by the floor or bench base"
+  ],
+  "load_path_en": "The Smith-guided bar and plates load both hands and nearly straight arms into the shoulders while the incline bench supports the back and pelvis and the feet stabilize the base.",
+  "must_show_en": [
+    "an inclined bench with the back supported rather than a flat bench",
+    "one bar with both ends and plates guided by two vertical Smith rails",
+    "both hands on the bar above the shoulders with elbows nearly straight",
+    "the shoulder-raise path toward the head instead of a bar lowered to the chest"
+  ],
+  "must_not_show_en": [
+    "a flat-bench press with deeply flexed elbows",
+    "a bar touching the chest, throat, or face",
+    "a free barbell with no Smith rails, a dumbbell, or a cable",
+    "a standing overhead raise, missing hand, or bar passing through the head"
+  ],
+  "confusion_set_en": [
+    "a Smith incline bench press",
+    "a barbell pullover",
+    "a standing front raise",
+    "a Smith shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make this a Smith incline shoulder raise, not an incline press: keep the torso on a clearly inclined bench, show both hands on one guided bar between two rails, keep both elbows nearly straight, and place the raised bar above the shoulders toward the head without touching the chest or face."
+}

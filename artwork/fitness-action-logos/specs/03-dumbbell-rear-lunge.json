@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-rear-lunge",
+  "source_exercise_id": "Dumbbell_Rear_Lunge",
+  "slug": "dumbbell-rear-lunge",
+  "display_name_zh": "啞鈴-後弓步蹲",
+  "exercise_en": "dumbbell rear lunge",
+  "variant_en": "a backward lunge with two dumbbells held at the sides",
+  "phase_en": "the bottom of a rear lunge with one foot stepped behind, the rear knee lowered, the front shin nearly vertical, and the torso upright",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells beside the hips, one front foot planted under the knee, and the opposite foot extended backward with its knee near the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one leg steps backward and its knee descends near the floor while the front knee stays over the front ankle",
+    "the pelvis lowers between the split feet and the torso remains upright without leaning forward",
+    "both arms hang straight beside the thighs while the dumbbells remain still"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells hang vertically from the two hands beside the hips",
+    "each handle connects to one hand and both weights clear the legs and floor",
+    "no bench, step, or barbell supports the backward split stance"
+  ],
+  "load_path_en": "The front heel and rear forefoot share the floor load while the hips and knees absorb the backward step; both hands carry the dumbbells at the sides.",
+  "must_show_en": [
+    "two dumbbells beside the hips",
+    "one rear foot clearly behind with its knee lowered",
+    "an upright torso, front shin near vertical, and both feet grounded"
+  ],
+  "must_not_show_en": [
+    "the forward foot stepping out as the primary movement",
+    "feet parallel in a squat, a step-up, or a Bulgarian split squat",
+    "dumbbells at the shoulders or one missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a dumbbell forward lunge",
+    "a dumbbell split squat",
+    "a dumbbell Bulgarian split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rearward step and lowered rear knee the key cue, with the front shin nearly vertical and two dumbbells hanging at the sides; do not reverse the lunge."
+}

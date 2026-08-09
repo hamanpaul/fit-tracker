@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-squat.png",
+  "image_sha256": "15b5bdddc9727dd778c5ad3c3be09f3a4c79512867a46e2abb6777716f43639b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both sizes, the athlete holds a deep wide-stance squat while a central plate hangs from a weighted belt and chain."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two bent legs, and two planted feet are distinct with no missing or duplicated body parts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are deeply flexed in a wide stance, with both ankles aligned under the planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A belt around the pelvis connects through one visible chain to one centered hanging plate, while each foot rests on a separate low support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, belt chain, plate, support platforms, and feet share the same centered three-quarter squat projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The plate load travels through the central chain into the belt and pelvis; both feet visibly load the two supports."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve the belt, chain, hanging plate, bent thighs, lower legs, and both support contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold rounded black silhouette geometry, featureless head, sparse white cuts, and white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail retains the deep wide squat, centered hanging weight, and two separate foot supports."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither scale contains text, color, gradient, shadow, watermark, malformed glyph, or duplicate anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide deep stance and belt-to-chain hanging plate distinguish weighted squat from a jump squat, lunge, or barbell squat."
+    }
+  }
+}

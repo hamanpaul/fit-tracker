@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rope-crunch",
+  "source_exercise_id": "Rope_Crunch",
+  "slug": "rope-crunch",
+  "display_name_zh": "纜繩-捲腹(繩索)",
+  "exercise_en": "rope crunch",
+  "variant_en": "kneeling high-pulley rope crunch at the bottom flexion",
+  "phase_en": "the bottom spinal-flexion position with the rib cage curled toward the knees while the rope is pulled down",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front kneeling view that separates the high pulley, continuous cable and rope, both hands near the head, curled torso, hips, and knees",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees contact the floor while the hips stay near the heels",
+    "the spine visibly flexes so the connected head and rib cage curl toward the thighs",
+    "both hands hold the rope beside the head with elbows bent down"
+  ],
+  "equipment_cues_en": [
+    "a high pulley housing anchors one continuous cable to a two-ended rope attachment",
+    "the cable descends to both rope ends without crossing the head, neck, or torso",
+    "the rope is held symmetrically by both hands in front of the shoulders"
+  ],
+  "load_path_en": "The high pulley tensions the cable and rope into both hands while the flexed spine brings the rib cage toward the knees and the kneeling feet and shins stabilize the base.",
+  "must_show_en": [
+    "a high pulley with one continuous cable and rope attachment",
+    "both hands holding the rope beside the head",
+    "a clear kneeling torso curl toward the knees"
+  ],
+  "must_not_show_en": [
+    "a standing cable pulldown or kneeling lat pulldown",
+    "a rope disconnected from the pulley or passing through the neck",
+    "a reverse crunch, straight back, or missing knees"
+  ],
+  "confusion_set_en": [
+    "standing cable crunch",
+    "kneeling lat pulldown",
+    "reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rope ends, high pulley, and curled kneeling spine visually inseparable from the identity; keep the cable path clear of the neck."
+}

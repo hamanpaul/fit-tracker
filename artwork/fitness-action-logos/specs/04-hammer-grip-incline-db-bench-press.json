@@ -1,0 +1,43 @@
+{
+  "id": "04-hammer-grip-incline-db-bench-press",
+  "slug": "hammer-grip-incline-db-bench-press",
+  "display_name_zh": "啞鈴-中立握上斜臥推",
+  "exercise_en": "hammer grip incline dumbbell bench press",
+  "variant_en": "incline bench press with two dumbbells in a neutral grip",
+  "phase_en": "top press position with both neutral-grip dumbbells above the upper chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the inclined bench back, both dumbbells above the upper chest, neutral wrists, both arms, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper back and pelvis contact the inclined bench while the head remains supported by the backrest",
+    "both shoulders press upward with both elbows nearly extended and both palms facing inward",
+    "both wrists stack over the forearms and both dumbbells remain separate above the upper chest",
+    "both knees are bent and both feet stay flat on the floor to brace the bench press"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells connect continuously to both neutral hands with matching handles and weight blocks",
+    "one inclined bench supports the head, shoulders, and pelvis with a visible seat and backrest",
+    "the dumbbells stay above the upper chest rather than over the face or abdomen"
+  ],
+  "load_path_en": "Each dumbbell load passes through one neutral hand, wrist, elbow, and shoulder into the upper chest while the bench and both feet stabilize the body.",
+  "must_show_en": [
+    "an inclined bench supporting the head, upper back, and pelvis",
+    "two separate dumbbells held in neutral grips above the upper chest",
+    "both feet planted and both arms pressing upward"
+  ],
+  "must_not_show_en": [
+    "a flat bench press, barbell press, shoulder press, flye, or one-arm press",
+    "dumbbells touching the face, missing bench contact, floating feet, or merged weights",
+    "a cable, machine chest press, or extra limb"
+  ],
+  "confusion_set_en": [
+    "a flat dumbbell bench press",
+    "a dumbbell flye",
+    "a shoulder press",
+    "a barbell incline press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the incline neutral-grip press lockout: both separate dumbbells sit above the upper chest, palms face inward, the inclined back supports the head and torso, and both feet stay flat. Keep the weights away from the face.",
+  "source_exercise_id": "Hammer_Grip_Incline_DB_Bench_Press"
+}

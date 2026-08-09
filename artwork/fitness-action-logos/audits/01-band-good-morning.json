@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-good-morning.png",
+  "image_sha256": "30e65313201dc8e1698e10158d4afd3ed02035125e43bad2f9329d5001924d3a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing band good morning at the bottom hinge: hips pushed back, torso inclined forward, knees only slightly bent, and the band rising from both feet to the upper shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the aligned torso, both arms and hands are visible near the shoulders, both legs end in complete feet, and no extra or missing limb appears."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge behind the knees, the knees stay mildly flexed, the back remains a long neutral line, and the ankles stay planted under the band."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two taut band sides visibly run from under the left and right feet upward along the body to the shoulder area, with no post, pulley, or disconnected segment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The hinged body, feet, paired band sides, hands, and shoulder path share one coherent three-quarter-front side-biased projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet pin the continuous band to the floor, the band loads the upper shoulders, and the hips and planted feet oppose the forward hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep both band sides, feet, hands, elbows, hips, and the neutral back readable against the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the rounded black-and-white series treatment, plain white background, smooth contours, and centered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the pronounced hip hinge, two planted feet, and paired foot-to-shoulder band lines remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, barbell, post, broken band, duplicated limbs, or malformed edges."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The band visibly trapped under both feet and rising behind the shoulders distinguishes this from a barbell good morning, band pull-through, or Romanian deadlift."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-plyo-push-up",
+  "slug": "plyo-push-up",
+  "source_exercise_id": "Plyo_Push-up",
+  "display_name_zh": "徒手-增強式伏地挺身",
+  "exercise_en": "plyometric push-up",
+  "variant_en": "explosive push-up with both hands leaving the floor",
+  "phase_en": "the airborne hand-release at the top of an explosive push-up",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a rigid prone body with both hands visibly lifted above the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject keeps a straight line from the head through the hips to both toes",
+    "the elbows have just extended powerfully and both hands leave the floor beneath the shoulders",
+    "both knees remain straight and the feet stay planted on the toes"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; the hands and toes are the only support points before and after the airborne moment"
+  ],
+  "load_path_en": "The explosive force travels through both hands and the braced torso into both toes immediately before hand release, while the airborne hands show the plyometric phase.",
+  "must_show_en": [
+    "both hands clearly separated from the floor by a visible gap",
+    "a straight push-up body with hips level",
+    "both toes contacting the floor while the knees stay lifted"
+  ],
+  "must_not_show_en": [
+    "a standard static push-up with hands planted",
+    "knees on the floor, a sagging hip, or feet leaving the floor",
+    "a handstand push-up, burpee, or seated movement"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a burpee",
+    "a handstand push-up",
+    "a mountain climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the explosive cue unmistakable at small size: both hands must float just above the floor with a clear white gap while the straight body remains supported by both toes."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-cable-raise.png",
+  "image_sha256": "e85d9b90a67cdfc57169ffa8a58537b9d91c2ab9d887b50aacbf7112436a3a17",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing unilateral front cable raise: the left arm is raised forward, the right arm hangs down, and the athlete faces away from a low pulley."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two legs, and two planted feet are visible without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left shoulder flexes with a slight elbow bend, the right arm remains relaxed at the thigh, the torso is upright, and both knees and ankles stay stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low pulley behind the athlete connects through one visible cable path to a single handle in the left hand; the cable stays outside the torso and legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter view keeps the pulley, cable, handle, raised arm, relaxed arm, torso, and both feet in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension travels from the low pulley through the cable and handle into the left hand, elbow, and shoulder while both feet stabilize the standing trunk."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the continuous cable and handle outside the body silhouette, separates both arms, and exposes both feet and the pulley."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference black silhouette, featureless head, restrained white cuts, monochrome palette, and square white composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low pulley, cable-to-left-handle path, raised left arm, relaxed right arm, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels contain no text, watermark, color, gradient, shadow, arrows, disconnected handle, or malformed cable artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unilateral low-pulley path and forward raised arm distinguish this from a dumbbell raise, lateral raise, cable row, or resistance-band raise."
+    }
+  }
+}

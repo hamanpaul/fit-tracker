@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-lateral-stretch",
+  "source_exercise_id": "Standing_Lateral_Stretch",
+  "slug": "standing-lateral-stretch",
+  "display_name_zh": "側向伸展(站姿)",
+  "exercise_en": "standing lateral stretch",
+  "variant_en": "one-arm-overhead side-bend hold",
+  "phase_en": "static side-bend hold with one hand behind the head and the opposite hand on the hip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both feet, one hand on the hip, the other hand behind the head, and the torso inclining sideways",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet take a slightly wider-than-hip stance with both knees softly bent",
+    "one arm reaches overhead with its hand placed behind the head",
+    "the opposite hand rests on the same-side hip while the torso bends to that side",
+    "both legs continue to share the floor weight without the hip collapsing outward"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used",
+    "the only hand contacts are one hand behind the head and one hand on the hip"
+  ],
+  "load_path_en": "Body weight transfers evenly through both planted feet while the hand on the hip stabilizes the trunk and the opposite arm lengthens the lateral side during the bend.",
+  "must_show_en": [
+    "one hand clearly behind the head and the other on the hip",
+    "a visible side bend through the ribs and waist",
+    "both knees, legs, and feet grounded in a wide stance",
+    "a static no-equipment stretch rather than a loaded side exercise"
+  ],
+  "must_not_show_en": [
+    "a straight overhead reach with no side bend",
+    "a dumbbell, cable, barbell, or support post",
+    "a seated, kneeling, or one-leg balance posture",
+    "a crunch with both hands behind the head or a forward fold"
+  ],
+  "confusion_set_en": [
+    "a standing oblique crunch",
+    "a standing overhead side bend with a dumbbell",
+    "a standing hip flexor stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one hand behind the head, the opposite hand on the hip, and an unmistakable lateral trunk bend while both feet remain planted. Keep the stretch unloaded and static; do not put both hands behind the head."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-dead-clean",
+  "source_exercise_id": "Kettlebell_Dead_Clean",
+  "slug": "kettlebell-dead-clean",
+  "display_name_zh": "壺鈴-靜止上膊(地面起)",
+  "exercise_en": "kettlebell dead clean",
+  "variant_en": "single-kettlebell clean rising directly from the floor",
+  "phase_en": "first pull immediately after the kettlebell leaves the floor, with the hips hinged and the handle close to the shin",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side hinge view that shows one kettlebell leaving the floor between the feet, a flat back, and the working hand close to the shin",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips hinge back with the spine flat and the head looking forward",
+    "both knees are bent moderately as the hips and legs begin extending from the dead start",
+    "one hand grips the kettlebell handle while the opposite arm stays free and the feet remain planted"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell starts between the feet and is visibly just clear of the floor",
+    "the bell travels close to the working shin along a vertical clean path",
+    "no second kettlebell, barbell, or hanging anchor is present"
+  ],
+  "load_path_en": "The dead-start kettlebell leaves the floor through the working hand as hip and knee extension drives it close to the shin, with both feet transferring force to the ground.",
+  "must_show_en": [
+    "one kettlebell visibly departing from the floor between the feet",
+    "a flat-back hip hinge and close shin path",
+    "one gripping hand and a planted two-foot base"
+  ],
+  "must_not_show_en": [
+    "a kettlebell already hanging at mid-thigh with no floor-start cue",
+    "a completed overhead press, swing, or two-handed lift",
+    "a rounded back, floating bell, or barbell"
+  ],
+  "confusion_set_en": [
+    "a kettlebell hang clean",
+    "a kettlebell deadlift",
+    "a kettlebell swing"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the dead-start cue: the single bell must be just above the floor between the feet, with a flat hinge and close shin path rather than a hang position."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell incline row, specifically the a chest-supported incline row with two dumbbells pulled to the ribs.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the chest supported on an incline bench, elbows behind the torso, and both dumbbells beside the ribs from a three-quarter front view showing the sloped chest-support bench, both hands, two dumbbells at the ribs, and both elbows pulled rearward. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest and abdomen rest on the incline pad so the torso stays supported and angled upward, both shoulder blades retract as the elbows travel behind the torso and the forearms bend toward the ribs, and the head follows the bench line and both lower legs remain outside the row path. Equipment geometry: one incline bench supports the chest and abdomen with the head above the feet, two separate dumbbells connect to both hands and finish beside the lower ribs, and the weights travel along the bench sides without a connecting bar or floor support. Load and contact path: The incline pad carries the torso while both hands pull the two dumbbells toward the ribs through the elbows and retracted shoulder blades.
+
+Identity cues that must remain visible: the chest supported on a clearly sloped incline bench, two dumbbells at the ribs with both elbows behind the torso, and both hand-to-handle contacts and a supported prone body. The icon must be recognizable as a dumbbell incline row within three seconds and must not be confused with a bent-over dumbbell row, an incline dumbbell press, and a seated cable row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an unsupported bent-over row or a seated cable row, dumbbells pressing overhead or one missing weight, and straight arms at the claimed top contraction or a flat bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the chest and abdomen visibly supported by the incline pad and both dumbbells pulled to the ribs with elbows behind; do not make a press or unsupported row.

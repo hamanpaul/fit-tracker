@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-behind-the-back-shrug",
+  "slug": "smith-machine-behind-the-back-shrug",
+  "source_exercise_id": "Smith_Machine_Behind_the_Back_Shrug",
+  "source_index": 61,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機背後聳肩",
+  "exercise_en": "smith machine behind the back shrug",
+  "variant_en": "standing Smith-machine behind-the-back barbell shrug",
+  "phase_en": "top shrug with the shoulders elevated while the bar stays behind the thighs and both arms remain straight",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing an upright subject inside two Smith rails, both hands gripping one transverse bar behind the thighs, both arms hanging straight, and both shoulders visibly raised toward the ears",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with the head and chest lifted",
+    "both shoulders elevate straight upward without elbow or wrist flexion",
+    "both arms remain extended behind the hips and both hands hold a pronated grip",
+    "both feet are planted under the body while the shrug is isolated at the shoulder girdle"
+  ],
+  "equipment_cues_en": [
+    "one Smith machine provides two parallel vertical guide rails around the subject",
+    "one transverse bar with both end plates travels vertically behind the thighs",
+    "both hands visibly contact the same bar behind the body with no front-rack position"
+  ],
+  "load_path_en": "The Smith-guided bar loads both straight hands and arms behind the thighs, transferring vertically into the elevated shoulders while both feet anchor the upright body.",
+  "must_show_en": [
+    "both shoulders raised toward the ears with a long straight neck line",
+    "one bar held behind the thighs by both straight arms and hands",
+    "both Smith rails aligned vertically with the bar path",
+    "both feet planted and the torso upright"
+  ],
+  "must_not_show_en": [
+    "the bar in front of the thighs or across the upper back",
+    "bent elbows, an upright row, or a barbell curl",
+    "a free barbell with no Smith rails or a dumbbell in each hand",
+    "a squat, hip hinge, seated posture, or one missing hand"
+  ],
+  "confusion_set_en": [
+    "a front barbell shrug",
+    "a dumbbell shoulder shrug",
+    "an upright row",
+    "a Smith machine deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a three-quarter rear view to expose the defining topology: both hands grip one Smith-guided bar behind the thighs, both arms stay straight, and both shoulders lift directly toward the ears. Do not move the bar to the front or upper back and do not bend the elbows."
+}

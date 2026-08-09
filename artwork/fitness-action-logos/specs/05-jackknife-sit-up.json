@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-jackknife-sit-up",
+  "source_exercise_id": "Jackknife_Sit-Up",
+  "slug": "jackknife-sit-up",
+  "display_name_zh": "徒手-折刀式仰臥起坐",
+  "exercise_en": "jackknife sit-up",
+  "variant_en": "mid-range straight-leg jackknife",
+  "phase_en": "mid-repetition folded position with the upper torso and straight legs lifted to meet above the abdomen",
+  "view_family": "side",
+  "view_description_en": "a clear three-quarter side floor view showing the supine base, lifted upper torso, straight raised legs, and parallel reaching arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper torso curls off the floor from a supine start",
+    "both legs remain straight and lift together at a moderate angle above the floor",
+    "both arms stay straight and reach parallel to the raised legs toward the feet"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor or mat supports only the lower back and hips during the fold",
+    "the arms and legs meet in open space without a prop or bench"
+  ],
+  "load_path_en": "The abdominal fold lifts the upper torso and straight legs together while the lower body remains the floor-based reference, with no external load.",
+  "must_show_en": [
+    "a pronounced V or jackknife shape with torso and legs converging",
+    "both legs straight and lifted together",
+    "both arms straight and parallel to the legs"
+  ],
+  "must_not_show_en": [
+    "bent knees or one leg missing",
+    "a flat crunch with the legs grounded",
+    "a seated toe touch, hanging leg raise, or equipment"
+  ],
+  "confusion_set_en": [
+    "a bent-knee sit-up",
+    "a V-up",
+    "a seated toe touch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the straight legs and straight arms converge with the lifted torso in one clean jackknife V; keep the lower-body floor relationship visible."
+}

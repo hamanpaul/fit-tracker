@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a upward stretch, specifically the standing overhead palm-press stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static overhead reach with both palms touching above the head, arms extended, and the back straight from a centered front view that separates the joined overhead palms, both straight arms, upright torso, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with a long neutral back, head aligned, and both feet planted, both arms extend straight above the head with the palms pressed together and the shoulders elevated, and the hands push gently upward and slightly back without arching the lower back or bending sideways. Equipment geometry: there is no external equipment, wall, bench, or support, the only hand contact is palm-to-palm above the head and the only ground contacts are both feet, and the joined hands remain unsupported in the air. Load and contact path: Both feet stabilize the static stance while the joined palms reach upward and the shoulders lengthen the torso without external resistance.
+
+Identity cues that must remain visible: two arms visibly meeting in one palm-to-palm contact directly above the head, an upright straight-backed torso with shoulders reaching upward, and both feet planted in an equipment-free standing posture. The icon must be recognizable as a upward stretch within three seconds and must not be confused with an upper back stretch, a standing triceps stretch, and an overhead shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands reaching forward, behind the back, or to one side, a triceps side stretch, upper-back clasped-hand stretch, side bend, or overhead press, and weights, a cable, a wall, a bench, or a one-foot stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two palms visibly touching above the head and both arms straight; emphasize the upward reach and neutral back rather than a loaded press or side stretch.

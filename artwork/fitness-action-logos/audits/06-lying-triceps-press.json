@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-triceps-press.png",
+  "image_sha256": "57f0bc0705126b0818bfc6783c6e44bb99a1806c503e395b47f46d8199109b9a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸可直接讀出單人仰臥於平板凳、肘屈曲且槓鈴停在額頭上方的臥姿三頭推舉低點；不是胸前鎖定的臥推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可見圓頭、軀幹、兩條屈曲手臂、兩條屈曲腿與兩個分離的腳部輪廓；沒有多出的身體或融合肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "兩側上臂近垂直固定，肘部屈曲後前臂向額頭，髖膝彎曲且腳掌落地，關節輪廓連續。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "平板凳、支架、單一 EZ 槓、近端圓片與短縮遠端槓線形成一致拓撲；槓身沒有穿過頭、頸或軀幹。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、凳面與側面短縮槓軸同為純側面幾何；近端圓片與遠端短線符合 foreshortened bar visibility。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "兩手接觸槓身，槓位在額頭上方且由屈曲肘路徑控制；背部接觸凳面、兩腳接地，負重路徑閉合。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "前後手臂以白色分隔線保留，兩個腳部輪廓仍分離；頭部與額頭上方槓保持白色間隙。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色粗圓角 pictogram、白色分隔線、無場景與寬安全留白，與既有 batch-06 系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留臥凳、仰臥人體、額頭上方槓與雙腳的主要輪廓，動作方向可辨。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 均無文字、假字、色彩、漸層、陰影、破碎背景或不自然浮游器械。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "槓在額頭上方且肘屈曲、上臂固定，與槓鈴胸前臥推、背後頭伸展及胸前鎖定階段形成可見差異。"
+    }
+  }
+}

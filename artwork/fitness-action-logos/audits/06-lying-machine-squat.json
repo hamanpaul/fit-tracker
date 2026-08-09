@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-machine-squat.png",
+  "image_sha256": "21f2dd67e07bdaec6072795dcadb37e549717356f3f134bed2de726dc4a4911e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示主體仰躺在機械內、雙膝深屈於下蹲底部、雙腳踩住頭上方傾斜平台；128px 仍可辨識 lying machine squat。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、背部與骨盆、雙腿、雙腳和兩側上肢輪廓完整；雙膝屈曲方向一致，沒有平台造成的缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙髖膝屈曲至 below-parallel 底部、踝背屈且膝蓋朝腳趾方向，背部與頭部貼支撐；未見平台穿過膝或軀幹。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "頭上方腳踏平台固定在傾斜雙側軌架，肩墊壓在肩上，背墊、側握把、樞軸與右側配重連成同一機架。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、平台、肩墊、背墊、傾斜軌道與配重採一致三分之四前側投影，平台與軌道的深度方向互相匹配。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳接觸同一上方平台，平台負荷沿斜軌和機架下傳；肩墊與背墊約束軀幹，手部在握把處提供穩定接觸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "平台白色條紋、雙腳輪廓和兩個肩墊清楚分開，雙膝與上肢沒有被滑軌或底座吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心機械與人體、純白背景、簡化但連續的機械節點及留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留仰躺軀幹、頭上平台、雙腳、深屈雙膝和斜向機架等核心辨識形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸和 128px 無文字、邊框、漸層、陰影、彩色雜訊或平台/軌道斷裂。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "仰躺、肩墊、頭上腳踏平台與雙膝深屈的組合區別 upright seated leg press、hack squat 與 free-weight back squat。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-squats-with-two-kettlebells.png",
+  "image_sha256": "e8b6935f24f345de053fc4be1418a8270ebe48d1a4214b09fe4a573258476a8c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep front squat with one kettlebell held at each shoulder and both elbows lifted beside the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and two separate planted feet are all visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex symmetrically, ankles remain grounded, and both elbows and wrists support the shoulder-racked kettlebells."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate kettlebell bodies and curved handles connect continuously to the two hands at matching shoulder height; no bar or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered frontal squat, paired kettlebells, handles, limbs, and feet use matching scale and depth with bilateral symmetry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each kettlebell handle contacts one hand at the shoulder, while both feet contact the floor and carry the deep squat reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve both handles, hands, elbows, knees, and feet while keeping both kettlebell bodies outside the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference monochrome rounded silhouette, featureless head, white limb cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the deep squat, two rounded kettlebell bodies, shoulder handles, and two planted feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black and white geometry only, without text, watermark, color, gradient, shadow, glyph fragments, or scene clutter."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired shoulder-racked kettlebells and deep squat distinguish this from a goblet squat, barbell front squat, single-kettlebell squat, or shoulder press."
+    }
+  }
+}

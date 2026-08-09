@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-stretch-hands-against-wall.png",
+  "image_sha256": "73336e0579a3951ad0781ad098025ac7219a49065c7692174c763092b4dceea9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view silhouette clearly shows a staggered calf stretch with both hands planted on a wall."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two hands, two legs, and both feet are continuous and fully readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee bends toward the wall while the rear leg stays straight with its heel grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One simple vertical wall provides the only external contact surface, with two separate palm shapes at its face."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, wall, floor line, and hand contacts share one coherent pictogram plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms visibly meet the wall, the arms lean into it, and both feet brace on the floor with the rear heel down."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators distinguish both hands and forearms from the wall and preserve the staggered-leg silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, both palms, wall, staggered stance, and grounded rear heel remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two open palm contacts distinguish this from the elbow-braced wall stretch and from an unsupported standing pose."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

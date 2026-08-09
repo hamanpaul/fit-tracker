@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-assisted-pull-up.png",
+  "image_sha256": "ff0ad443abb88ca682028bc566f1a4c24806dcc3c68b335382dd8263e80eccfb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a suspended athlete at the top of a pull-up with both hands on one bar, chin above it, one knee supported in a central elastic cradle, and the opposite leg hanging separately."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head joins the torso, both arms terminate in separate hands on the bar, the supported bent leg and the straight hanging leg are both complete, and no extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed down from the bar, one knee is clearly bent into the support, the other hip and knee extend downward, and the suspended posture has coherent shoulder and hip alignment."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar is continuous through both hand contacts, and the central black support band visibly descends from the bar into a U-shaped cradle under one knee without merging with the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, hand contacts, central support, suspended body, and both legs share one centered three-quarter-front pictogram projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the pull-up load through the bar, the assistance band supports only the bent knee, and neither foot contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both hands, elbows, bar, central band cradle, raised knee, and the separate hanging leg against the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the established bold rounded black silhouette, restrained white separation, white background, centered square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead bar, two hand grips, one raised supported knee, separate hanging leg, and central band cradle remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, duplicate limbs, floating bar, broken support band, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible knee-in-band assistance path and suspended top position distinguish this from an unassisted pull-up, straight-arm hang, or seated lat pulldown."
+    }
+  }
+}

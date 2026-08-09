@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_Push_multiple_response",
+  "id": "02-chest-push-multiple-response",
+  "slug": "chest-push-multiple-response",
+  "display_name_zh": "藥球-胸推多次反應",
+  "exercise_en": "chest push multiple response",
+  "variant_en": "kneeling medicine-ball chest push with forward-catch recovery between repetitions",
+  "phase_en": "forward-catch recovery between repetitions with both hands braced on the floor after the ball reaches the wall target",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the kneeling recovery, two floor hand contacts, planted knees, and one medicine ball at a plain wall target",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces a plain wall from a kneeling position after the forward chest pass",
+    "both hands catch the floor in front of the shoulders while both knees remain grounded",
+    "the torso leans forward in a controlled recovery rather than standing or lying flat",
+    "the hips are ready to return the athlete upright for another repetition"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is visibly at or against the plain wall target after the pass",
+    "the wall sits forward of the athlete and does not become a scene or partner",
+    "the floor supports both hands and both knees during the catch",
+    "no second ball, cable, bar, or machine is present"
+  ],
+  "load_path_en": "The released medicine ball travels forward to the wall while both hands and knees absorb the athlete's controlled forward catch before the next repetition.",
+  "must_show_en": [
+    "both hands visibly planted on the floor in front of the kneeling body",
+    "both knees grounded and a forward catch-recovery posture",
+    "one medicine ball separated from the body at a plain wall target",
+    "a clear forward pass direction from the athlete toward the wall"
+  ],
+  "must_not_show_en": [
+    "a standing throw, a ball held at the chest, or a lying push-up with no target",
+    "a ball passing through the head, torso, hands, or wall",
+    "one hand missing, a floating knee, a partner, or scene clutter",
+    "a single upright repetition with no forward catch phase"
+  ],
+  "confusion_set_en": [
+    "a kneeling push-up",
+    "a medicine-ball chest pass",
+    "a burpee recovery"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Represent the multiple-response recovery phase, not the initial hold: both hands catch the floor, both knees stay down, and one medicine ball is visibly at the wall target so the forward pass and repeat cycle read together."
+}

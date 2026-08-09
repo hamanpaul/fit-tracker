@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a rope climb, specifically the mid-climb hand-over-hand ascent with feet pinching the rope.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the a suspended climbing phase with one hand high, one hand low, and both knees drawn up from a three-quarter front suspended view that separates the continuous vertical rope, high and low hand grips, bent elbows, raised knees, and both feet pinching the rope. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and torso remain connected and vertical under the upper hand, one elbow is high and bent while the other arm pulls down on the rope, and both knees lift toward the chest as both feet clamp the rope together. Equipment geometry: one continuous thick rope runs from above the hands through both grips and between the feet, the rope remains straight and vertically tensioned without a bar or pulley, and both feet visibly pinch the same rope below the knees. Load and contact path: Both hands and the pinching feet share the rope load as the bent arms and tucked hips raise the suspended body toward the upper hand.
+
+Identity cues that must remain visible: one continuous vertical rope through both hands and both feet, one hand higher than the other in a hand-over-hand climb, and both knees raised with the feet visibly pinching the rope. The icon must be recognizable as a rope climb within three seconds and must not be confused with pull-up, towel pull-up, and rope straight-arm pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a disconnected rope, pull-up bar, or rope swing, feet on the floor or legs hanging straight without a rope pinch, and a cable machine, missing hand, or rope passing through the head or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the rope continuous through both hands and the feet; the unequal hand heights and raised foot pinch must survive the 128px reduction.

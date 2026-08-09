@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kneeling cable triceps extension, specifically the kneeling high-cable straight-bar overhead triceps extension.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead lockout after extending both elbows while facing away from the high pulley from a three-quarter rear kneeling view that shows the high pulley behind the athlete, the straight bar overhead, close upper arms, and both knees grounded. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees remain on the floor with the torso upright and facing away from the pulley, both upper arms stay near the ears while the elbows extend to an overhead lockout, and both hands hold the short straight bar with the head clear of the cable path. Equipment geometry: one high pulley connects through a continuous cable to a short straight bar, both hands grip the same bar overhead and the cable stays behind the athlete, and no rope, second cable, bench, or dumbbell is present. Load and contact path: The high pulley loads the continuous cable and straight bar into both hands while the kneeling knees and trunk stabilize the overhead elbow extension.
+
+Identity cues that must remain visible: a high pulley to cable to straight-bar to both-hands path, both knees grounded and the athlete facing away from the pulley, and close upper arms with elbows extended overhead. The icon must be recognizable as a kneeling cable triceps extension within three seconds and must not be confused with a kneeling overhead press, a kneeling cable lat pulldown, and a kneeling cable crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a shoulder press, lat pulldown, cable crunch, or front-facing row, a rope attachment, disconnected cable, bent elbows below the head, or a bench, and the bar passing through the head, neck, or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the triceps-extension topology and geometry explicit: one rear high pulley feeds a straight bar held by both hands overhead, with upper arms close to the ears and both knees down.

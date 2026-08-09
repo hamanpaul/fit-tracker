@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-knee-hip-raise-on-parallel-bars.png",
+  "image_sha256": "530a07bae04629e0e203db5a9bdec3ac11692f8c4c92e342aef5e78a66f02af3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render clearly shows a captain's-chair straight-leg raise: torso against a back pad, both forearms supported, both legs extended nearly horizontal and airborne; the machine-and-raise identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two arms/forearms, two extended legs, and two separate feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are supported at roughly right angles on the pads, hips flex with both knees extended, and the raised legs remain parallel and aligned forward."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The station has a continuous back-pad and frame, two separate forearm pads, two vertical handles with hand contacts, and supporting posts/feet; no cable path is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front machine, torso, pads, handles, frame, and raised legs use one coherent simplified perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forearms visibly bear on the pads, both hands grip the handles, the back contacts the pad, and both straight legs are unsupported in the raised position."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two pads, forearms, handles, torso, frame, and legs; the straight-leg raise topology remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render keeps the batch's bold rounded black pictogram language, restrained white separation, white background, and simplified machine detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the captain's-chair back, paired pads and handles, supported torso, and two raised legs remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, cable, floor-contact feet, or malformed machine artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forearm-pad and handle support frame distinguishes this from a hanging leg raise, a parallel-bar dip, and a seated leg-raise machine."
+    }
+  }
+}

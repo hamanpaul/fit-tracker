@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-incline-shoulder-raise",
+  "source_exercise_id": "Dumbbell_Incline_Shoulder_Raise",
+  "slug": "dumbbell-incline-shoulder-raise",
+  "display_name_zh": "啞鈴-肩上抬(上斜)",
+  "exercise_en": "dumbbell incline shoulder raise",
+  "variant_en": "an incline-bench scapular shrug with two dumbbells held overhead and the arms locked",
+  "phase_en": "the top shrug with the head and back on an incline bench, shoulders lifted toward the ears, and both arms remaining straight overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end showing the incline bench slope, head nested between elevated shoulders, two dumbbells overhead, locked elbows, and the raised shoulder line",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and back stay supported along the incline bench while the pelvis remains on the pad",
+    "both shoulders shrug upward toward the ears without bending the elbows or pressing through the arms",
+    "both arms remain straight and nearly perpendicular to the floor with the torso fixed to the bench"
+  ],
+  "equipment_cues_en": [
+    "one incline bench supports the supine body at a visible upward slope",
+    "two separate dumbbells are held overhead with one handle in each locked hand",
+    "the weights remain aligned above the shoulders and no bar connects them"
+  ],
+  "load_path_en": "The incline pad supports the torso while the elevated shoulder blades move the two dumbbells a short distance through straight arms; the elbows do not press.",
+  "must_show_en": [
+    "an incline bench under the head and back",
+    "two dumbbells overhead with straight locked arms",
+    "the shoulders visibly shrugged upward toward the ears"
+  ],
+  "must_not_show_en": [
+    "bent elbows or a dumbbell shoulder press",
+    "a flat bench, standing body, or one missing dumbbell",
+    "arms lowering wide into a fly or lateral raise"
+  ],
+  "confusion_set_en": [
+    "an incline dumbbell shoulder press",
+    "a dumbbell shrug while standing",
+    "a dumbbell scaption"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the incline bench and locked overhead arms clear, then show the shoulder girdle shrugging toward the ears with no elbow bend or press phase."
+}

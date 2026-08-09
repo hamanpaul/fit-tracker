@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-overhead-shoulder-press",
+  "slug": "smith-machine-overhead-shoulder-press",
+  "source_exercise_id": "Smith_Machine_Overhead_Shoulder_Press",
+  "source_index": 72,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機過頭肩推",
+  "exercise_en": "smith machine overhead shoulder press",
+  "variant_en": "seated back-supported Smith-machine overhead barbell press",
+  "phase_en": "bottom press position with the guided bar lowered to chin level and both elbows flexed while the subject remains seated",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one subject seated upright on a flat back-supported bench inside two Smith rails, both hands on one bar immediately in front of the chin, both elbows flexed downward, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright and supported by a nearly vertical bench back",
+    "both hands use a pronated grip on the same bar in front of the face",
+    "both elbows flex downward from the bar at chin height",
+    "both feet remain stationary on the floor and the head stays in front of the bar"
+  ],
+  "equipment_cues_en": [
+    "one transverse loaded bar with both visible ends travels between two vertical Smith rails",
+    "a flat bench with back support holds the seated torso inside the rails",
+    "the bar stays in front of the face at chin level rather than behind the neck"
+  ],
+  "load_path_en": "The Smith-guided bar load enters both hands and flexed elbows into both shoulders while the back-supported bench and planted feet stabilize the seated body.",
+  "must_show_en": [
+    "a seated upright torso against a flat back support",
+    "both hands on one bar at chin level in front of the face",
+    "both flexed elbows visible below the bar",
+    "both Smith rails, both bar ends, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a standing press, incline bench press, or shoulder raise with nearly straight elbows",
+    "the bar behind the neck, across the throat, through the face, or over the abdomen",
+    "a dumbbell, free bar with no rails, one hand, or one missing elbow",
+    "a bent-forward torso, leg drive, or unsupported floating bench"
+  ],
+  "confusion_set_en": [
+    "a Smith incline bench press",
+    "a Smith incline shoulder raise",
+    "a Smith upright row",
+    "a behind-the-neck shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep this unmistakably seated: show the upright back-supported bench, both feet planted, both hands on one bar directly in front of the chin, and both elbows flexed downward. Do not put the bar behind the neck or turn the body into an incline press."
+}

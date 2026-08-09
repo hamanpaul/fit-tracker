@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-floor-press",
+  "source_exercise_id": "Dumbbell_Floor_Press",
+  "slug": "dumbbell-floor-press",
+  "display_name_zh": "啞鈴-地板臥推",
+  "exercise_en": "dumbbell floor press",
+  "variant_en": "a supine floor press with two dumbbells and the upper arms resting on the floor at the bottom",
+  "phase_en": "the bottom pause with both upper arms contacting the floor, knees bent, and the two dumbbells held above the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view showing the supine body, both upper arms on the floor, two dumbbells above the chest, and bent knees without a bench",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis lie on the floor while both upper arms touch the floor at the bottom",
+    "both elbows are bent with the forearms vertical and the hands hold the dumbbells over the chest",
+    "both knees are bent with the feet planted and there is no elevated support under the torso"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held above the chest with one handle in each hand",
+    "the dumbbell heads stay clear of the floor and no bench or rack is present",
+    "both upper arms visibly contact the floor as the bottom range limiter"
+  ],
+  "load_path_en": "The floor supports the back and upper arms while the feet brace the bent knees; both hands press the two dumbbells vertically through the elbows.",
+  "must_show_en": [
+    "a back and both upper arms directly on the floor",
+    "two dumbbells above the chest with two hand contacts",
+    "bent knees and no bench"
+  ],
+  "must_not_show_en": [
+    "a flat or incline bench under the back",
+    "a barbell, push-up, or dumbbell fly with wide arms",
+    "feet floating or the dumbbells resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a push-up",
+    "dumbbell flyes"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the upper arms visibly meet the floor and leave the bench completely absent; the two dumbbells must stay above the chest with bent knees."
+}

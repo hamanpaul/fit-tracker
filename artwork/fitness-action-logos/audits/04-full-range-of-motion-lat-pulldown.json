@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-full-range-of-motion-lat-pulldown.png",
+  "image_sha256": "ed17ddf3e30d2c488b82c6319bb330dd5b4753b6785d5dc38970cddf781cf2df",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated bottom-position pulldown with both stirrup handles near the upper chest, elbows down, and a high dual-pulley frame."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, seated torso, two arms and hands, two bent legs, and two braced feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows pull down beside the ribs, wrists remain connected to the handles, knees are bent, and both feet brace on the machine support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The frame has two high pulleys, two continuous cable paths, and two separate stirrup handles; the crossing starting paths remain connected and outside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frame, pulleys, cables, bench, foot support, and seated body use a coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each cable runs from a high pulley to one handle and hand, while the bench supports the hips and both feet contact the lower brace."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Cable lines remain outside the head and torso, white cuts separate both arms and handles, and the feet and bench do not merge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the owner-reference monochrome filled silhouette, rounded frame and pulley forms, restrained white cuts, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high frame, two pulley-to-handle cable paths, seated body, bent knees, and braced feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black line and silhouette geometry on white, with no text, watermark, color, gradient, shadow, glyph artifact, or clutter."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two high pulleys, crossed continuous cables, separate stirrups, and close bottom position distinguish this from a straight-bar pulldown, cable row, chest press, or curl."
+    }
+  }
+}

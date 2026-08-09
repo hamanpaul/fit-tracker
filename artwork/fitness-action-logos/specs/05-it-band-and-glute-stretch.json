@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-it-band-and-glute-stretch",
+  "source_exercise_id": "IT_Band_and_Glute_Stretch",
+  "slug": "it-band-and-glute-stretch",
+  "display_name_zh": "髂脛束臀部伸展",
+  "exercise_en": "IT band and glute stretch",
+  "variant_en": "supine strap-assisted cross-body right-leg stretch",
+  "phase_en": "held end range with one straight foot lifted and the right leg drawn across the body toward the opposite side",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "an overhead three-quarter floor view that clearly separates the grounded opposite leg, cross-body straight working leg, and strap path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies on the back with shoulders, pelvis, and the non-working leg grounded",
+    "the right knee stays straight while the right leg crosses toward the left side with the foot off the floor",
+    "both hands pull the strap to draw the toes upward while the neck stays neutral"
+  ],
+  "equipment_cues_en": [
+    "one belt, rope, or stretch strap loops continuously around the right foot",
+    "both hands hold the same taut strap near the torso",
+    "the strap follows the raised foot across the body without a pulley or machine"
+  ],
+  "load_path_en": "The grounded back and pelvis stabilize the body while both hands tension the strap through the right foot, drawing the straight leg across the body with the toes lifted.",
+  "must_show_en": [
+    "one straight right leg crossing over the body with its foot visibly off the floor",
+    "a taut strap looped around that foot and held by both hands",
+    "a grounded opposite leg, back, pelvis, and neutral head"
+  ],
+  "must_not_show_en": [
+    "a bent working knee or foot resting on the floor",
+    "a seated straddle or a strap disconnected from the foot",
+    "a large twist with the shoulders lifted from the floor"
+  ],
+  "confusion_set_en": [
+    "a supine groin stretch",
+    "a lying hamstring stretch",
+    "a supine spinal twist"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the straight working leg crossing the body and off the floor; show the strap-to-foot loop and both hand holds as one continuous tension path."
+}

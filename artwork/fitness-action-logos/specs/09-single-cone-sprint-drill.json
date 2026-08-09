@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-cone-sprint-drill",
+  "slug": "single-cone-sprint-drill",
+  "source_exercise_id": "Single-Cone_Sprint_Drill",
+  "source_index": 40,
+  "batch": 9,
+  "display_name_zh": "單角錐衝刺訓練",
+  "exercise_en": "single-cone sprint drill",
+  "variant_en": "rightward cone-circling sprint footwork",
+  "phase_en": "mid-stride cut around the single cone with the right knee high, the left foot driving, and the arms in opposition",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one cone beside the runner's inside line, the right knee lifted high, the left foot contacting the floor, the left arm back, and the right arm forward while the torso leans around the cone",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject leans slightly into a rightward turn while keeping the chest lifted",
+    "the right knee rises sharply toward the waist as the left leg drives against the floor",
+    "the arms oppose the legs with the left arm back and the right arm forward",
+    "the head stays above the torso and the free foot is preparing the next quick step around the cone"
+  ],
+  "equipment_cues_en": [
+    "one small training cone stands on the floor immediately beside the turning path and remains separate from both feet"
+  ],
+  "load_path_en": "Bodyweight transfers through the planted left foot during the cut while the raised right knee and opposing arms carry rapid forward-right sprint momentum around the single cone.",
+  "must_show_en": [
+    "one and only one cone beside the turning path",
+    "a high right knee with the left foot visibly driving from the floor",
+    "opposite arm action with the left arm back and right arm forward",
+    "a compact forward lean and quick-footwork posture around the cone"
+  ],
+  "must_not_show_en": [
+    "a line of cones, hurdles, or a ladder replacing the single cone",
+    "both feet planted in a static stance or a straight vertical high-knee pose",
+    "a side hop, lateral shuffle, or long jump instead of circling sprint footwork",
+    "a barbell, dumbbell, cable, or hand-held resistance"
+  ],
+  "confusion_set_en": [
+    "a side hop-sprint",
+    "a high-knee run in place",
+    "a cone shuffle drill"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep exactly one small cone beside the runner and make the rightward turn unmistakable: the right knee is high, the left foot drives on the floor, and the arms oppose the legs. Show compact quick-footwork around the cone rather than a generic sprint, static high-knee pose, or lateral hop."
+}

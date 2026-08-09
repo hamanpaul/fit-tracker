@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-drag-curl",
+  "source_exercise_id": "Drag_Curl",
+  "slug": "drag-curl",
+  "display_name_zh": "槓鈴-貼身彎舉",
+  "exercise_en": "drag curl",
+  "variant_en": "a standing barbell drag curl with the elbows pulled behind the torso and the bar kept against the body",
+  "phase_en": "the top contraction with the bar dragged up the torso toward the upper abdomen or lower chest, elbows behind, and shoulders relaxed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing both bar ends, both hands, the bar touching the torso, and the elbows pulled rearward",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with both elbows traveling behind the body rather than remaining pinned at the sides",
+    "both forearms flex upward while the bar stays in contact with the front of the torso",
+    "the shoulders remain down and the feet stay planted without leaning backward"
+  ],
+  "equipment_cues_en": [
+    "one barbell with aligned plates runs across both hands and remains close to the torso from hip to upper abdomen",
+    "both hands use an underhand grip with clear contact on the shaft",
+    "the bar path visibly follows the body instead of floating forward"
+  ],
+  "load_path_en": "Both hands load the bar through the biceps while the bar contacts the torso and the feet transfer the standing load into the floor; the elbows travel backward to keep the bar close.",
+  "must_show_en": [
+    "a barbell touching or nearly touching the torso",
+    "both elbows behind the torso with both forearms flexed",
+    "both hands and both feet clearly visible"
+  ],
+  "must_not_show_en": [
+    "a standard curl with elbows fixed forward or the bar floating away from the body",
+    "a reverse-grip curl, upright row, shrug, or shoulder swing",
+    "dumbbells, a cable, or one missing bar end"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "a reverse curl",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rearward elbow travel and bar-to-torso contact visible; do not let the shoulders shrug or the bar float in front of the body."
+}

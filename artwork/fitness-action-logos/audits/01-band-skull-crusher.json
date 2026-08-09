@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-skull-crusher.png",
+  "image_sha256": "71e4dbe7d12420a0d59b95fb75199d193dc91dff4b1a43a60e08dcd3a4e7c837",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine athlete on a flat bench with both upper arms raised, elbows flexed, and both hands controlling a band above the forehead from a low bench-base anchor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, both arms, hands, both legs, and feet are complete and connected, with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and pelvis stay supported, upper arms remain near vertical, both elbows bend in a controlled extension position, and the lower body remains stable on the bench and floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two taut band strands run continuously from the low anchor behind the head to the two hand contacts above the forehead, and the bench is a distinct continuous support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, flat bench, low anchor, paired band strands, and hand contacts share one coherent three-quarter-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports the body while the low anchor tensions the band over the head into both hands and the fixed upper arms load the flexed elbows."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate both hands, forearms, head, band strands, low anchor, bench pad, and feet sufficiently to read the extension."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the established bold rounded black pictogram, restrained white separation, white background, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, low anchor, paired band lines, bent upper-arm position, and supine body remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, barbell, broken band, band crossing the face, or malformed bench and limb shapes."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low anchor-to-two-hands band topology on a flat bench distinguishes this from a cable pushdown, lying dumbbell extension, or barbell skull crusher."
+    }
+  }
+}

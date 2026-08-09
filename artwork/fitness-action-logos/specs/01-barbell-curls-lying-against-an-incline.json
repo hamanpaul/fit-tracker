@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-curls-lying-against-an-incline",
+  "source_exercise_id": "Barbell_Curls_Lying_Against_An_Incline",
+  "slug": "barbell-curls-lying-against-an-incline",
+  "display_name_zh": "槓鈴-彎舉(臥姿上斜)",
+  "exercise_en": "barbell curls lying against an incline",
+  "variant_en": "incline-bench barbell curl with the arms hanging below the shoulders",
+  "phase_en": "the contracted top position with the barbell curled toward the upper chest while the back rests on the incline pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the sloped bench back, supported torso, hanging upper arms, bent forearms, and straight barbell at the upper chest",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the back and pelvis remain supported against a clearly inclined bench",
+    "both upper arms hang down from the shoulders and stay fixed while the elbows remain low",
+    "only the forearms curl upward without swinging the torso or lifting the shoulders"
+  ],
+  "equipment_cues_en": [
+    "a single straight barbell spans both hands with an underhand shoulder-width grip",
+    "small plates and sleeves are visible at both bar ends",
+    "the bar stays in front of the upper chest and is separate from the incline bench frame"
+  ],
+  "load_path_en": "The supported incline bench stabilizes the torso while both hands curl the bar through the forearms with the upper arms held stationary.",
+  "must_show_en": [
+    "a visibly inclined back pad supporting the supine torso",
+    "both upper arms hanging below the shoulders with elbows low and forearms curled",
+    "one continuous barbell held at the upper chest by both hands"
+  ],
+  "must_not_show_en": [
+    "a flat-bench press, standing curl, or shoulder press",
+    "upper arms drifting forward or elbows rising above the shoulders",
+    "dumbbells, a cable handle, a broken bar, or a bar passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "an incline dumbbell curl",
+    "a barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the inclined back support and hanging fixed upper arms unmistakable; show the contracted barbell curl with the bar near the upper chest, low elbows, underhand hands, and no press geometry."
+}

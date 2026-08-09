@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-palms-down-dumbbell-wrist-curl-over-a-bench",
+  "slug": "palms-down-dumbbell-wrist-curl-over-a-bench",
+  "source_exercise_id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+  "display_name_zh": "啞鈴-腕彎舉越過凳(掌心朝下)",
+  "exercise_en": "dumbbell wrist curl over a bench",
+  "variant_en": "palms-down two-dumbbell wrist curl over a flat bench",
+  "phase_en": "the top wrist-flexion position with both wrists curled upward beyond the bench edge",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a kneeling subject facing a flat bench with both forearms supported and both wrists hanging past its near edge",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject kneels on both knees facing the flat bench",
+    "both forearms rest on the bench top while the elbows and forearms remain stationary",
+    "both wrists extend beyond the edge and flex upward with the palms facing down"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held in a pronated grip with one dumbbell in each hand",
+    "the dumbbell handles and both small weight heads remain beyond the bench edge with the wrists",
+    "the bench top supports both forearms and does not pass through the hands or weights"
+  ],
+  "load_path_en": "Each dumbbell load travels through a pronated hand and moving wrist while the forearm stays supported on the bench, with the kneeling knees and floor stabilizing the body.",
+  "must_show_en": [
+    "two distinct dumbbells held palms-down beyond the near edge of a flat bench",
+    "both forearms visibly resting on the bench while only the wrists curl upward",
+    "both knees on the floor and the bench support clearly separate from the weights"
+  ],
+  "must_not_show_en": [
+    "a barbell, a palms-up grip, or a standing dumbbell curl",
+    "forearms lifting off the bench, elbows bending, or a preacher-curl pad",
+    "one missing dumbbell, weights floating away from the hands, or a bench crossing the wrists"
+  ],
+  "confusion_set_en": [
+    "a palms-down barbell wrist curl over a bench",
+    "a palms-up dumbbell wrist curl over a bench",
+    "a seated dumbbell curl",
+    "a preacher curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the palms-down wrist-curl geometry: both forearms are flat on the bench, both wrists extend beyond its edge, and two separate dumbbells are curled upward with pronated hands while the elbows stay still."
+}

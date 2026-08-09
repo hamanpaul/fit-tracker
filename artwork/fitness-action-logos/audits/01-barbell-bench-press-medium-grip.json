@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-barbell-bench-press-medium-grip.png",
+  "image_sha256": "dc31a43d5f6806cd51fe7873253084ff64c2a54c090e3c293a47bbb2905cf284",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine figure on a flat bench with the complete loaded barbell lowered onto the middle-chest line, a fully visible round head separated above it, both elbows flexed, rack uprights visible, and feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, and both feet are complete and connected with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and pelvis rest on the flat bench, both elbows bend under the bar with vertical forearms, wrists remain stacked, and both feet stay grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight barbell is continuous through both medium-width hand contacts and both plate pairs, positioned between two rack uprights; the shaft sits below the head at the chest rather than through the head or neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, flat bench, bar, rack, plates, arms, and planted feet share one coherent gym-equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The loaded bar is carried by both hands over the middle chest while the bench supports the back and pelvis and the feet stabilize on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the lower chest bar, both hands, vertical forearms, elbows, bench pad, rack uprights, plates, and feet; a white gap separates the shaft from the round head and neck."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black treatment, restrained white separation, plain white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, rack, horizontal loaded bar, bent arms, and planted feet remain clearly readable as a bench press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, floating bar, broken plates, duplicated limbs, or bar passing through the head, neck, chest, or hands."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat bench, middle-chest bar path, medium hand spacing, and rack distinguish this from an incline press, close-grip press, or shoulder press."
+    }
+  }
+}

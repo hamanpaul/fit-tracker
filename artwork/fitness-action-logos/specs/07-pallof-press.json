@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-pallof-press",
+  "slug": "pallof-press",
+  "source_exercise_id": "Pallof_Press",
+  "display_name_zh": "纜繩-帕洛夫推",
+  "exercise_en": "cable anti-rotation press",
+  "variant_en": "two-hand Pallof press",
+  "phase_en": "the fully extended anti-rotation press with both hands away from the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a standing subject facing forward while a shoulder-height cable approaches from one side",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted hip-width apart with slightly bent knees",
+    "the hips and shoulders stay square and the torso resists rotation away from the cable",
+    "both arms press straight forward together from the middle of the chest"
+  ],
+  "equipment_cues_en": [
+    "one standard handle is held with both hands in front of the chest and then at full arm extension",
+    "one continuous cable runs from a shoulder-height tower pulley at the subject's side to the handle",
+    "the cable enters from the side and remains taut without crossing through the torso"
+  ],
+  "load_path_en": "Cable tension travels from the tower pulley through one handle and both hands into the extended arms and braced torso, while both feet resist the sideways pull against the floor.",
+  "must_show_en": [
+    "a taut side cable connected to a shoulder-height pulley and one two-hand handle",
+    "both arms fully extended forward from the chest with the hips and shoulders square",
+    "a stable hip-width stance resisting the cable's lateral pull"
+  ],
+  "must_not_show_en": [
+    "a cable chest press facing the tower or a cable fly with separate handles",
+    "a torso rotation, a wood-chop path, or a one-handed press",
+    "a disconnected cable, a cable passing through the torso, or feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a cable chest press",
+    "a cable fly",
+    "a cable wood chop",
+    "a Pallof press with rotation"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the anti-rotation cue dominant: the cable must come from one side into a single handle held by both hands, while the hips and shoulders stay square and both arms press straight forward without rotating."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a chair lower back stretch, specifically the seated unilateral chair side-bend stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held end-range side bend with one arm overhead and the opposite hand braced on the chair from a clear front view of the seated chair, both feet, lateral torso bend, overhead arm, and lower hand support. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright on a chair with both feet planted beneath the knees, the torso bends laterally to one side without folding forward or rotating, the arm on the bend side reaches overhead in one continuous line, and the opposite hand holds the chair seat or side for balance. Equipment geometry: one stable chair has a visible seat, back, and legs, the lower hand visibly contacts the chair while the seated pelvis stays supported, the chair remains upright and separate from the bent torso, and no cable, bar, pad, or second support is present. Load and contact path: The chair and lower hand stabilize the pelvis while both feet brace the floor and the overhead arm lengthens the lateral trunk into the lower-back stretch.
+
+Identity cues that must remain visible: a seated body with both feet planted on the floor, a clear one-sided lateral torso curve, one arm reaching overhead and the opposite hand contacting the chair, and one coherent chair supporting the pelvis. The icon must be recognizable as a chair lower back stretch within three seconds and must not be confused with a standing side bend, a seated spinal twist, and a seated overhead reach.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a forward crunch, seated twist, or standing side bend, both arms overhead with no chair contact or a floating lower hand, a chair passing through the torso or a reclining seat, and a cable, dumbbell, barbell, or resistance band; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the lateral bend unmistakable in the front view: keep the pelvis seated and both feet planted, extend one arm overhead along the bent side, and show the opposite hand bracing the chair.

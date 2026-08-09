@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-pistol-squat.png",
+  "image_sha256": "2a5f9e9dd62db846c14bbcae19f15da13fb5a71eae2461d60b282ed7b238d10a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show a bottom pistol squat: one foot is planted under a deeply flexed leg while the opposite straight leg extends forward off the floor beneath a Smith bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands on the bar, deeply flexed working leg, extended opposite leg, and both feet are visible without a second planted foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted-side hip and knee are deeply flexed with the working foot grounded; the opposite knee remains extended and its foot projects forward with a visible air gap."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar with both ends rests across the upper back between two vertical Smith rails, and both hands stabilize the same guided bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front projection keeps the single planted base, airborne leg, upper-back bar, rail pair, and bar ends in one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The Smith bar contacts the upper back and both hands stabilize it while the planted foot carries the squat load; the forward foot is visibly not load-bearing."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the planted heel, deeply bent knee, extended airborne leg and foot, both bar hands, and rail/bar path at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the bold rounded black silhouette, featureless head, white background, centered square, and consistent Smith-machine line treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single planted foot, deep squat, forward airborne leg, upper-back bar, and twin rails remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean monochrome body and Smith geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward straight airborne leg and one planted foot distinguish this from a bilateral Smith squat, split squat, lunge, or single-leg deadlift."
+    }
+  }
+}

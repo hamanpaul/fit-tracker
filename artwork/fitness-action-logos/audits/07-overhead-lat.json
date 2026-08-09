@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-lat.png",
+  "image_sha256": "cf68cbd2bdc5b37ff3152f37d5169634b78ecc45f8888b2395810207ae9b9487",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated primary subject with one arm vertical beside the head, elbow flexed and hand behind the back, while a partner assists from behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both featureless heads, the primary seated body and limbs, and the helper's supporting limbs remain distinguishable with no duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The primary shoulder and flexed elbow form a coherent overhead stretch, with the partner's hands contacting the raised arm without neck or joint distortion."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the visible support topology is the seated pelvis and legs on the floor plus the partner's hand contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The two kneeling or seated bodies, arm contact, and floor positions share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Partner contact is visible at the raised upper arm and wrist, while the primary pelvis and legs provide grounded support for the static stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the primary overhead arm, bent elbow, hand-behind-back path, helper hands, and both seated figures readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouettes, restrained white cuts, plain background, and centered margins remain consistent with the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the seated primary, one overhead bent arm, helper behind, and arm contact remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, equipment, detached hand, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated partner-assisted overhead bent-arm stretch distinguishes this from a standing press, solo stretch, and equipment-based exercise."
+    }
+  }
+}

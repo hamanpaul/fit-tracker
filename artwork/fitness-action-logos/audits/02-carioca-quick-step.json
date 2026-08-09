@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-carioca-quick-step.png",
+  "image_sha256": "f1d06003f7c4a87c3eafc89679a9110d70d247df24f686d14f69af84f3b4fbf4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-view silhouette shows a carioca transition with the right leg crossing behind the planted left leg."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both feet are complete with the crossing leg clearly separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left leg bears weight while the right hip and knee flex into a rear cross-step and the arms counterbalance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor is the only support and the open space exposes the footwork."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The forward-facing body, floor contacts, and crossing legs share one coherent front pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left supporting foot visibly meets the floor while the right foot lifts through the quick rear-crossing transition."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep the crossing right leg distinct from the planted left leg and preserve both arm contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the planted leg, rear-crossing lifted foot, and athletic arms remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible rear cross-step and forward-facing torso distinguish this from a high-knee march, skater jump, or simple grapevine."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-walking-treadmill",
+  "source_exercise_id": "Walking_Treadmill",
+  "slug": "walking-treadmill",
+  "display_name_zh": "機械-跑步機(行走)",
+  "exercise_en": "walking treadmill",
+  "variant_en": "upright walking on a treadmill",
+  "phase_en": "mid-stride with one foot planted on the moving belt, the opposite foot lifted forward, and the hands off the rails",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the walking figure, continuous treadmill belt, deck edges, side rails, and upright console",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stays upright with the head aligned, one leg supporting the body, and the opposite knee and foot moving forward",
+    "the stride is a walking step with controlled heel-to-toe contact rather than a running flight phase",
+    "both arms swing naturally beside the torso and neither hand holds the rail"
+  ],
+  "equipment_cues_en": [
+    "both feet occupy the same continuous treadmill belt bounded by a rigid deck",
+    "the belt runs longitudinally between two side rails that rise toward one simple front console",
+    "the machine frame supports the belt and feet without adding a stair, bench, or outdoor ground scene"
+  ],
+  "load_path_en": "The treadmill deck supports the moving belt, one planted foot transfers body weight into the belt, and the other leg swings forward for the next walking contact.",
+  "must_show_en": [
+    "one continuous belt under the feet with a deck and simple treadmill frame",
+    "a clear walking mid-stride with one foot on the belt and the other lifted forward",
+    "an upright figure with both hands free of the rails and a front console visible"
+  ],
+  "must_not_show_en": [
+    "outdoor ground, a road, a stationary standing pose, cycling, stair climbing, or a running flight phase",
+    "hands gripping both rails, a barbell, a cable, or a bench replacing the treadmill",
+    "a broken belt, floating feet, or a console intersecting the head or torso"
+  ],
+  "confusion_set_en": [
+    "outdoor walking",
+    "treadmill running",
+    "a stair climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the belt, deck, side rails, and front console unmistakable while the free-handed figure shows a walking step rather than a run or static stance."
+}

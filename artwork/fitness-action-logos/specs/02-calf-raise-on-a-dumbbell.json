@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Raise_On_A_Dumbbell",
+  "id": "02-calf-raise-on-a-dumbbell",
+  "slug": "calf-raise-on-a-dumbbell",
+  "display_name_zh": "啞鈴-提踵",
+  "exercise_en": "calf raise on a dumbbell",
+  "variant_en": "single-foot standing calf raise on a rolling dumbbell handle",
+  "phase_en": "top contraction with the working heel raised as the forefoot rolls over the dumbbell handle",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the balancing support, one working foot on the dumbbell handle, and the raised-heel calf position",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete stands beside a sturdy support and uses one hand for balance",
+    "one working forefoot contacts the round dumbbell handle while the working heel lifts",
+    "the other leg stabilizes the body beside or behind the dumbbell",
+    "the working ankle plantar-flexes over the handle without the knee collapsing"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell lies horizontally on the floor with round plates or ends",
+    "the working foot contacts the handle at the forefoot and rolls slightly over it",
+    "the dumbbell remains on the floor as the only loaded foot support",
+    "the balance support is separate from the dumbbell and held by one hand"
+  ],
+  "load_path_en": "The body's weight loads through the working forefoot onto the dumbbell handle and into the plantar-flexed calf, while the free leg and sturdy support stabilize balance.",
+  "must_show_en": [
+    "one working foot clearly contacting a horizontal dumbbell handle",
+    "the working heel visibly raised at the calf contraction",
+    "a second stabilizing leg and one hand on a sturdy support",
+    "the dumbbell's handle and round ends visible on the floor"
+  ],
+  "must_not_show_en": [
+    "both feet standing flat on a dumbbell",
+    "a barbell or step replacing the dumbbell handle",
+    "a seated calf raise, floating dumbbell, or missing balance support"
+  ],
+  "confusion_set_en": [
+    "a standing calf raise",
+    "a barbell calf raise",
+    "a balance-board calf exercise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one horizontal dumbbell as a rolling foot handle: one forefoot contacts its handle and the heel is raised, while the other leg and a sturdy hand support keep balance."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-push-off.png",
+  "image_sha256": "2e920b3974bd2d7b67ed2a0aa8cba277b99b5b901f60f28b4f76db3ac412e68c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one left foot pressing the top of a low box, the body rising over that leg, the right foot trailing behind off the floor, and the arms driving the push-off."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and both feet are visible; the left box foot and trailing right foot remain distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left ankle, knee, and hip align over the box for extension, the right leg trails with a flexed knee, and the arms counterbalance without contacting the box."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low box has a connected top plane and two side faces; only the left shoe contacts its top and no hand or second apparatus touches it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, box planes, floor, and two foot positions share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Force visibly transfers from the planted left shoe through the box into the extending left leg while the right trailing foot remains airborne and the arms assist."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the box top, left foot, extending leg, trailing right foot, arms, and torso readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series rounded black silhouette, simplified box, white background, and restrained separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the single box foot, trailing foot, upward drive, and arm action remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and box geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-foot box contact with a trailing airborne foot distinguishes this from a two-foot box jump, airborne stride jump, or static high-box balance."
+    }
+  }
+}

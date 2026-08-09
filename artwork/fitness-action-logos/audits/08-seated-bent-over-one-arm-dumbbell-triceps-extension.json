@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-bent-over-one-arm-dumbbell-triceps-extension.png",
+  "image_sha256": "474fe5ed1bb4c7592613dd2d01989422e7021e7614fcaeac0db07fbaf3218be7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "474fe5ed1bb4c7592613dd2d01989422e7021e7614fcaeac0db07fbaf3218be7",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete hinges over a flat bench with one working arm extended straight backward holding exactly one dumbbell, while the other empty hand supports the thigh and both feet are grounded."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "7c464f200f92dd45499bcd61e6bf58175d33ed1862600b70f36203a89bda2d9e",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the bench hinge, single back-extended dumbbell arm, empty support hand, and planted feet remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top of a seated bent-over one-arm triceps extension with one tucked upper arm and the weighted forearm straight back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two arms, one weighted hand and one support hand, two legs, and two feet without a second weight or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is hinged, the working elbow stays beside the torso, the working forearm extends behind, and the support arm/feet stabilize the base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one compact dumbbell is attached to the working hand and remains separate from the torso, support hand, and flat bench."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Hinged athlete, single dumbbell, bench, and planted feet share one coherent three-quarter side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the working hand and fixed upper arm while the support hand, bench, and feet stabilize the hinged body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The working arm and dumbbell are clear of the head, torso, bench, and legs; the support hand remains a separate contact on the thigh."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black figure and bench, restrained white anatomical separators, plain square background, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hinged seat, single dumbbell, straight-back working arm, and support hand remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, second weight, floating object, missing foot, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One dumbbell, one tucked elbow, and the seated hinged bench posture distinguish this from a two-arm extension, rear-delt raise, or concentration curl."
+    }
+  }
+}

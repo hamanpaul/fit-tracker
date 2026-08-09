@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-bench-press",
+  "slug": "smith-machine-bench-press",
+  "source_exercise_id": "Smith_Machine_Bench_Press",
+  "source_index": 62,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機臥推",
+  "exercise_en": "smith machine bench press",
+  "variant_en": "flat-bench Smith-machine barbell bench press",
+  "phase_en": "bottom pause with the guided bar touching the middle chest and both elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot-side of a flat bench showing the supported torso, both feet planted, both hands on one transverse bar at the middle chest, flexed elbows, and two vertical Smith rails with visible hooks or guides",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, upper back, and pelvis remain supported on a flat bench",
+    "both hands use a pronated grip wider than the shoulders on the same bar",
+    "both elbows flex downward toward the floor as the bar reaches the middle chest",
+    "both feet stay planted while the torso remains stable and the back is not seated upright"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the subject inside a Smith machine",
+    "one transverse bar with both end plates is constrained between two vertical Smith rails",
+    "the bar is visibly aligned above the middle chest with both hands contacting it"
+  ],
+  "load_path_en": "The Smith rails guide the loaded bar into both hands and flexed elbows over the middle chest while the shoulders and upper back press into the flat bench and both feet brace the floor.",
+  "must_show_en": [
+    "a flat bench supporting the head, back, and pelvis",
+    "one guided bar with both ends and both hands gripping it",
+    "the bar contacting or hovering immediately above the middle chest with both elbows flexed",
+    "both feet planted at the floor"
+  ],
+  "must_not_show_en": [
+    "an incline or decline bench angle",
+    "the bar over the throat, abdomen, or face",
+    "a standing press, floor press, dumbbells, or a free bar with no Smith rails",
+    "one arm, one hand, or a bar passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a free-weight barbell bench press",
+    "a Smith incline bench press",
+    "a Smith decline press",
+    "a chest press machine"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the Smith topology and flat support unmistakable: show two vertical rails constraining one bar with both ends, a flat bench under the supported body, both hands on the bar at the middle chest, and both elbows flexed. Do not incline or decline the bench and do not place the bar at the throat or abdomen."
+}

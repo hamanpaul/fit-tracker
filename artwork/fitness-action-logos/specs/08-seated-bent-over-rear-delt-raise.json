@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-bent-over-rear-delt-raise",
+  "source_exercise_id": "Seated_Bent-Over_Rear_Delt_Raise",
+  "slug": "seated-bent-over-rear-delt-raise",
+  "display_name_zh": "啞鈴-後三角上抬(坐姿俯身)",
+  "exercise_en": "seated bent-over rear delt raise",
+  "variant_en": "seated bent-over two-dumbbell lateral rear-delt raise",
+  "phase_en": "the top raise with both dumbbells spread to shoulder height beside the hinged torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench, forward-hinged torso, two laterally raised dumbbells, slightly bent elbows, and both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso folds nearly parallel to the floor with the spine straight and head aligned",
+    "both arms lift out to the sides with soft elbow bends and the shoulder blades controlled",
+    "the legs stay together with both feet planted and the pelvis anchored on the bench"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with two compact weight shapes at the raised hands",
+    "a flat bench supports the seated pelvis while the torso hinges over the thighs",
+    "the dumbbells remain lateral to the shoulders and do not touch the floor or bench"
+  ],
+  "load_path_en": "Both dumbbells load the raised arms through the hands and shoulders while the seated bench and paired feet stabilize the hinged torso.",
+  "must_show_en": [
+    "two separate dumbbells raised laterally at shoulder height",
+    "a flat-back seated hinge over the thighs",
+    "both elbows softly bent and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a standing lateral raise, upright row, or seated cable row",
+    "dumbbells touching the floor, crossing the torso, or merging with the hands",
+    "a rounded collapsed back or a missing bench"
+  ],
+  "confusion_set_en": [
+    "seated dumbbell lateral raise",
+    "bent-over dumbbell row",
+    "reverse fly machine"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both dumbbells visibly out to the sides, the torso nearly horizontal over the thighs, and the seated bench unmistakable; avoid a row path toward the abdomen."
+}

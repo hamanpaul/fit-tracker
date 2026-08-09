@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-medicine-ball-scoop-throw.png",
+  "image_sha256": "e6984a65942ee2c3cd7959d18b32eaaea801022a36ced219f719d0157e44b2de",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "正面原尺寸呈現藥球鏟式拋擲的 late-drive 階段：雙膝半蹲、雙臂把球由下方驅至頭頂，腳跟剛卸力。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見一個頭、完整軀幹、左右肩臂與雙手、雙腿與雙腳；無第二人物、缺肢或融合肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩抬臂、雙肘近伸直，髖膝呈可見半蹲角度，雙踝與腳掌／腳趾仍在地面卸力位置。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "唯一器材為一顆完整圓形藥球，雙手分別接觸球的左右側；無箭頭、軌跡線、靶標或其他道具。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "正面人體與球採同一平面透視，球位於頭頂兩手之間，不穿過頭部或手腕。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳承地、髖膝伸展、雙手接球並將力量導向上方，從地面到腿髖、軀幹、雙臂與球的路徑完整。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "球體與頭部之間留白，兩條手臂在球兩側分離，半蹲雙膝與雙腳未互相吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "粗黑圓角人體、白色關節分隔、純白背景與簡潔留白符合 batch-06 非器械藥球圖示。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留頭頂球、雙臂、寬半蹲與雙腳，與靜態肩推的腿部差異可辨。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、箭頭、虛線、假字、色彩、漸層、陰影或碎裂邊緣。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "半蹲髖膝驅動與頭頂藥球區隔胸傳、旋轉傳球及站姿槓鈴肩推；未加入方向符號替代動作。"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Incline_Triceps_Extension",
+  "id": "02-cable-incline-triceps-extension",
+  "slug": "cable-incline-triceps-extension",
+  "display_name_zh": "纜繩-三頭伸展(上斜)",
+  "exercise_en": "cable incline triceps extension",
+  "variant_en": "incline-bench high-pulley triceps extension",
+  "phase_en": "top contraction with both elbows extended and the bar overhead",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the incline bench, tucked upper arms, overhead straight bar, and high-pulley cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the upper back and hips are supported on an incline bench",
+    "both upper arms stay near a twenty-five-degree angle from the floor",
+    "both elbows remain tucked while the forearms extend the arms",
+    "both feet stay anchored with the head and torso supported"
+  ],
+  "equipment_cues_en": [
+    "a high pulley sits behind and above the incline bench",
+    "a straight bar attachment connects to one taut cable",
+    "both hands use a narrow pronated grip on the bar",
+    "the bar finishes overhead while the cable stays clear of the head and face"
+  ],
+  "load_path_en": "The high pulley loads the taut cable and narrow bar through both hands and elbows into the triceps, while the incline bench and planted feet support the body.",
+  "must_show_en": [
+    "the incline-bench-supported body with tucked upper arms",
+    "both hands on one narrow-grip bar overhead with elbows extended",
+    "the connected high-pulley cable and clear head position"
+  ],
+  "must_not_show_en": [
+    "a wide-grip straight-arm pullover or cable incline pushdown",
+    "elbows flared away from the torso",
+    "a disconnected cable, bar through the face, or missing bench support",
+    "a standing pushdown or a barbell replacing the cable"
+  ],
+  "confusion_set_en": [
+    "a cable incline pullover",
+    "a lying cable triceps extension",
+    "a barbell skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both upper arms fixed and tucked with a narrow pronated grip, and show the high-pulley bar overhead at full elbow extension; preserve the incline bench and clear face gap."
+}

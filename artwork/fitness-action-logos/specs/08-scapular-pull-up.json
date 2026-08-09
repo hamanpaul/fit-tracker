@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-scapular-pull-up",
+  "source_exercise_id": "Scapular_Pull-Up",
+  "slug": "scapular-pull-up",
+  "display_name_zh": "肩胛引體向上",
+  "exercise_en": "scapular pull-up",
+  "variant_en": "straight-arm suspended scapular depression on an overhand pull-up bar",
+  "phase_en": "the top shrug-down phase with the body lifted slightly while both elbows remain straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that separates the overhead bar, both overhand hands, straight elbows, depressed shoulders, connected torso, and hanging feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both elbows remain locked straight while the shoulder girdle depresses and the torso rises a few inches",
+    "the head and neck stay aligned with the hanging trunk",
+    "both knees and feet hang together beneath the pelvis without a kip"
+  ],
+  "equipment_cues_en": [
+    "one straight horizontal pull-up bar spans both pronated hands with both ends visible",
+    "the bar is supported by two overhead uprights and remains safely above the head",
+    "both hands keep a firm overhand grip without a cable or strap"
+  ],
+  "load_path_en": "Body weight hangs from both hands while the shoulder blades depress to raise the trunk without elbow flexion; the feet remain suspended.",
+  "must_show_en": [
+    "straight elbows and a small shoulder-driven body lift",
+    "both hands gripping one overhead bar with both feet hanging",
+    "depressed shoulders rather than a full elbow-driven pull"
+  ],
+  "must_not_show_en": [
+    "bent elbows, chin above the bar, or a kipping swing",
+    "a bar passing through the head or neck",
+    "feet on the floor, a lat pulldown seat, or missing hand contact"
+  ],
+  "confusion_set_en": [
+    "full pull-up",
+    "active hang",
+    "lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the straight elbows and small shoulder-only lift obvious; keep the bar clearly above the head with both feet suspended."
+}

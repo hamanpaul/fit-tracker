@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing front barbell raise over head, specifically the close-grip straight-arm barbell front raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top overhead endpoint with the barbell above the head and elbows only slightly bent from three-quarter front view showing the loaded barbell above the head, both hands in a close pronated grip, both slightly soft elbows, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the feet shoulder-width apart, both arms raise forward in front of the body and finish overhead, both elbows remain only slightly bent and do not drive a press, and the hips, knees, and ankles stay stacked without leaning or leg drive. Equipment geometry: one loaded barbell is held by both hands in a close pronated grip, both end sleeves and symmetric plate stacks remain visible on one shaft, and the bar travels from in front of the thighs to directly above the head. Load and contact path: The barbell load travels through both hand contacts and nearly straight arms into the front shoulders and braced trunk, with both feet supporting the upright raise.
+
+Identity cues that must remain visible: one barbell with both visible plate stacks, both close hand contacts and slightly bent straight-raise arms, the bar above the head at the front-raise endpoint, and both feet and a strict upright posture. The icon must be recognizable as a standing front barbell raise over head within three seconds and must not be confused with a standing military press, a standing dumbbell front raise, and a standing Bradford press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bent-elbow military press or push press, dumbbells, a cable, or a single missing barbell end, a behind-neck or Bradford bar path, and a torso lean, split stance, knee dip, or swing; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show a close pronated grip and a single barbell raised in front of the body to above the head; keep elbows only slightly bent and the torso strict. Do not turn the path into a military press or behind-neck transition.

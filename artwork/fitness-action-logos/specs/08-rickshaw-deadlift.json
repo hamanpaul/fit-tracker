@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rickshaw-deadlift",
+  "source_exercise_id": "Rickshaw_Deadlift",
+  "slug": "rickshaw-deadlift",
+  "display_name_zh": "人力車架硬舉",
+  "exercise_en": "rickshaw deadlift",
+  "variant_en": "strongman frame deadlift from the floor",
+  "phase_en": "the top lockout with the loaded frame lifted clear of the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front lockout view that separates the upright torso, two hands on parallel handles, raised frame, low load masses, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are fully extended with the chest up and head facing forward",
+    "both arms hang straight from the shoulders to the two handles",
+    "both feet stay planted shoulder-width under the elevated frame"
+  ],
+  "equipment_cues_en": [
+    "two parallel handles are rigidly connected to a single low rickshaw frame",
+    "matching load masses and support wheels hang below the frame on both sides",
+    "the complete frame is elevated evenly rather than resting on the floor"
+  ],
+  "load_path_en": "Both hands lift the frame through the handles while the extended hips and knees transmit the load through the braced trunk into both planted feet.",
+  "must_show_en": [
+    "a fully extended deadlift lockout with both feet fixed",
+    "both hands gripping the parallel handles at the sides",
+    "the connected loaded frame visibly raised above the floor"
+  ],
+  "must_not_show_en": [
+    "a walking step or alternating foot position",
+    "a barbell or trap bar replacing the rickshaw frame",
+    "a frame resting on the floor, floating handle, or rounded collapsed back"
+  ],
+  "confusion_set_en": [
+    "rickshaw carry",
+    "trap-bar deadlift",
+    "conventional barbell deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the frame and both side load masses visibly lifted at a stationary lockout; the fixed feet and parallel handles must distinguish the deadlift from the carry."
+}

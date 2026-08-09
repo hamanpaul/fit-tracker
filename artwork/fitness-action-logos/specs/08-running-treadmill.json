@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-running-treadmill",
+  "source_exercise_id": "Running_Treadmill",
+  "slug": "running-treadmill",
+  "display_name_zh": "機械-跑步(跑步機)",
+  "exercise_en": "treadmill running",
+  "variant_en": "mid-stride run on a powered treadmill",
+  "phase_en": "a mid-stride running phase with one foot on the belt and the opposite foot lifted behind",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view that separates the runner's upright torso, bent opposite arms, one belt contact, lifted trailing foot, treadmill deck, side rails, and front console",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and torso remain upright with a slight natural forward lean",
+    "both elbows are bent in opposite running arm positions",
+    "one foot contacts the moving belt while the other knee and foot lift behind"
+  ],
+  "equipment_cues_en": [
+    "a continuous treadmill belt runs around a deck with two side rails",
+    "a front console and upright handrail are connected to the deck frame",
+    "the runner stays centered over the belt without holding the rails"
+  ],
+  "load_path_en": "The contacting foot transfers running force into the treadmill belt and deck while the opposite leg and bent arms counterbalance the moving stride.",
+  "must_show_en": [
+    "a clear treadmill belt, deck, side rails, and front console",
+    "one planted running foot and one lifted trailing foot",
+    "opposite bent arm swing with an upright runner"
+  ],
+  "must_not_show_en": [
+    "walking with both feet flat, cycling pedals, or a runner holding the rails",
+    "an outdoor scene, road, text on the console, or a disconnected belt",
+    "a machine frame passing through the legs or torso"
+  ],
+  "confusion_set_en": [
+    "outdoor running",
+    "stationary rowing",
+    "treadmill walking"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the belt loop, deck, side rails, and front console visibly connected while the one-foot mid-stride silhouette stays readable at small size."
+}

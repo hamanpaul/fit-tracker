@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sledgehammer-swings",
+  "slug": "sledgehammer-swings",
+  "source_exercise_id": "Sledgehammer_Swings",
+  "source_index": 59,
+  "batch": 9,
+  "display_name_zh": "大錘掄擊輪胎",
+  "exercise_en": "sledgehammer swings",
+  "variant_en": "right-handed two-hand sledgehammer tire strike",
+  "phase_en": "downward strike with both hands on the shaft and the hammer head contacting the tire",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one tire on the floor in front of a staggered athlete, the torso rotating toward the tire, both feet planted apart, and one long sledgehammer descending diagonally with two distinct hands on the handle",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject uses a staggered stance about two feet from the tire with both feet planted",
+    "the torso rotates and hinges toward the tire while the head stays clear of the descending shaft",
+    "both hands are separated along one handle, with the lower hand near the butt and the upper hand just above it during the strike",
+    "the arms guide the hammer down rather than pressing it overhead or swinging one-handed"
+  ],
+  "equipment_cues_en": [
+    "one thick tire rests on the floor as the single impact target",
+    "one long sledgehammer has one shaft and one heavy head with no second tool",
+    "the hammer head visibly meets the tire top while both hands contact the same shaft"
+  ],
+  "load_path_en": "Force transfers from the staggered feet through the rotating hips and torso into both hands and the single hammer shaft, ending at the hammer head's contact with the tire.",
+  "must_show_en": [
+    "one tire directly under the descending hammer head",
+    "one long hammer with a single head and two distinct hands on its shaft",
+    "a staggered stance with both feet planted and the torso rotating into the strike",
+    "the hammer head contacting the tire rather than floating above it"
+  ],
+  "must_not_show_en": [
+    "a kettlebell, medicine ball, axe, or one-handed hammer swing",
+    "a second tire, second hammer, or extra person",
+    "an overhead press, wood-chop without a tire, or straight static stance",
+    "hands fused together, a broken shaft, or a hammer head passing through the body"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball slam",
+    "a cable wood chop",
+    "a kettlebell swing",
+    "a tire flip"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render the decisive tire strike: keep exactly one tire under one descending sledgehammer head, show a staggered planted stance and torso rotation, and preserve two distinct hands on the same shaft with the lower hand near the butt. Do not substitute a medicine ball, kettlebell, axe, or one-handed swing."
+}

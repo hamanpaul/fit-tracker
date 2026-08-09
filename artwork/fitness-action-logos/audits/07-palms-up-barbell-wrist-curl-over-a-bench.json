@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-palms-up-barbell-wrist-curl-over-a-bench.png",
+  "image_sha256": "98630ede7d4fc741bef08603dd925afd7f973404d01148bb65600b60327d0290",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling subject with both forearms on a flat bench, wrists past the edge, and one barbell lifted in a clearly underhand grip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, and both kneeling legs are complete and separated by clean white cuts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows and forearms remain supported on the bench while both wrists curl upward beyond the edge; the kneeling joints are mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight shaft runs continuously through matching end plates and both supinated hand contacts, without passing through the bench or wrists."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter view keeps the bar, bench, arms, kneeling body, and floor bases in a shared perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path runs from the bar through both supinated hands and flexing wrists into forearms supported on the bench, with knees grounding the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both forearms, the bench edge, two under-bar hand grips, shaft, plates, and kneeling legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the series black rounded pictogram language, featureless round head, white separators, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, one barbell, two underhand grips, supported forearms, and kneeling posture remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, watermark, border, floating plate, or malformed glyph appears in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single barbell and visibly under-bar supinated hands distinguish this from palms-down barbell, two dumbbells, standing curl, and preacher-curl silhouettes."
+    }
+  }
+}

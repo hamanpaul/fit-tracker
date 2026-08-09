@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a butt lift bridge, specifically the supine bodyweight glute bridge.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the hips lifted from the floor from a three-quarter front view of a supine body with bent knees, planted heels, and raised hips. The body must be anatomically coherent and mechanically believable. Body mechanics: the person lies on the back with both knees bent, both heels are planted at about shoulder width, the hips lift until the shoulders, hips, and knees form a controlled line, and both hands rest beside the torso on the floor. Equipment geometry: the floor supports the upper back, shoulders, hands, and both heels, and no bench, bar, or external equipment is present. Load and contact path: The heels press into the floor to extend both hips, while the upper back and shoulders remain supported and the raised pelvis forms the bridge.
+
+Identity cues that must remain visible: both bent knees and both planted heels, the pelvis visibly lifted in a bridge line, and the supine upper-back and hand contacts with no external load. The icon must be recognizable as a butt lift bridge within three seconds and must not be confused with a barbell hip thrust, a reverse crunch, and a butt-up forearm pike.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat pelvis resting on the floor, a bench-supported hip thrust or a barbell across the hips, straight legs or a reverse-crunch leg lift, and a forearm plank or a missing foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the classic top glute-bridge line from both planted heels through the raised hips to the shoulders; keep the hands on the floor and omit a bench or barbell.

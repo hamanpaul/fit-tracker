@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-grip-lat-pulldown",
+  "source_exercise_id": "Wide-Grip_Lat_Pulldown",
+  "slug": "wide-grip-lat-pulldown",
+  "display_name_zh": "纜繩-高位下拉(寬握)",
+  "exercise_en": "wide-grip lat pulldown",
+  "variant_en": "seated front wide-overhand lat pulldown",
+  "phase_en": "top contraction with the wide straight bar at the upper chest in front of the face, elbows down and back, and the torso slightly reclined",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the high pulley, continuous cable, wide straight bar, both hands, thigh pad, and seated torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits with both thighs secured under the pad and the torso reclined slightly with the chest lifted",
+    "both hands use a grip wider than the shoulders on one overhand bar while both elbows pull down and back",
+    "the bar finishes at the upper chest in front of the face and never behind the neck"
+  ],
+  "equipment_cues_en": [
+    "a high pulley feeds one continuous cable to the center of one wide straight bar with both ends visible",
+    "both hands grip the bar and both thighs contact one retaining pad attached to the seat",
+    "the cable, pulley, bar, seat, pad, body, and feet share one coherent machine projection"
+  ],
+  "load_path_en": "The high pulley tensions the cable into the wide bar, both hands, and down-driving elbows while the seat and thigh pad support the pelvis and legs.",
+  "must_show_en": [
+    "a high pulley-to-cable-to-wide-bar path with both overhand hands spaced wider than the shoulders",
+    "the bar at the upper chest in front of the face with both elbows down and back",
+    "a seated body with both thighs visibly secured under the pad"
+  ],
+  "must_not_show_en": [
+    "a behind-neck bar path, V-handle, underhand grip, pull-up bar, or disconnected cable",
+    "a seated row, pushdown, overhead press, or standing wide-grip row",
+    "a missing thigh pad, bar passing through the head, or feet supporting a suspended body"
+  ],
+  "confusion_set_en": [
+    "an underhand cable pulldown",
+    "a V-bar pulldown",
+    "a wide-grip pulldown behind the neck"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the wide overhand spacing, front upper-chest bar position, high pulley, continuous cable, and thigh-pad contact unmistakable."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-posterior-tibialis-stretch.png",
+  "image_sha256": "6821fb2283892512504a33b4d8cdcc1e8bdb67d6f96f8a7715f54167de6cdbd6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated belt-assisted stretch with one extended heel lifted, the foot rolled outward, and both hands pulling the belt."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, two arms and hands, extended leg, bent opposite leg, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The extended knee and lifted ankle form a coherent chain, the foot is visibly everted, and the opposite knee remains bent and grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous belt loops around the extended foot and both belt runs connect to the two hand grips without cutting through the ankle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter body, extended leg, everted foot, belt path, hands, and floor contacts share one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Belt tension runs from both hands around the foot to create outward eversion while the seated pelvis and opposite leg stabilize the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators preserve both belt strands, both hands, the outward-rolled foot, lifted heel, and bent opposite leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established rounded black silhouette, featureless head, restrained white anatomy cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated posture, belt loop, extended leg, outward foot, two hands, and bent opposite leg remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no arrows, symbols, text, color, gradient, shadow, border, detached belt, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The outside-edge-outward foot roll distinguishes this from the existing inversion-focused peroneal stretch, hamstring stretch, calf stretch, and ankle inversion stretch."
+    }
+  }
+}

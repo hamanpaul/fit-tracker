@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-knee-tuck-jump",
+  "source_exercise_id": "Knee_Tuck_Jump",
+  "slug": "knee-tuck-jump",
+  "display_name_zh": "收膝跳",
+  "exercise_en": "knee tuck jump",
+  "variant_en": "airborne bodyweight knee tuck jump",
+  "phase_en": "airborne tuck with both knees driven toward the chest and both hands reaching forward near the knees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front airborne view that separates the tucked knees, flexed hips, forward hands, and feet clear of the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the entire body is airborne with both feet visibly clear of the floor",
+    "both hips and knees flex sharply so the knees rise toward the chest",
+    "both hands reach forward near the tucked knees while the torso stays compact"
+  ],
+  "equipment_cues_en": [
+    "no equipment or support is present",
+    "the hands are empty and reach toward the knees rather than holding a bar",
+    "the white background has no floor line, platform, or jump box"
+  ],
+  "load_path_en": "The jump is driven from the legs before takeoff and the airborne tuck brings both knees toward the chest while no body part contacts the floor.",
+  "must_show_en": [
+    "both knees tucked toward the chest",
+    "both hands reaching near the knees",
+    "both feet airborne beneath the compact body"
+  ],
+  "must_not_show_en": [
+    "a standing squat, a seated tuck, or one knee left down",
+    "a jumping jack, split leap, box, bar, or motion arrow",
+    "a foot touching the floor or a second person"
+  ],
+  "confusion_set_en": [
+    "a squat jump",
+    "a jumping jack",
+    "a seated tuck-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze a true airborne tuck: both knees high toward the chest, both hands near the knees, and both feet clearly detached from the floor with no platform."
+}

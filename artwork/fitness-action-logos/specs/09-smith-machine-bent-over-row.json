@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-bent-over-row",
+  "slug": "smith-machine-bent-over-row",
+  "source_exercise_id": "Smith_Machine_Bent_Over_Row",
+  "source_index": 63,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機划船(俯身)",
+  "exercise_en": "smith machine bent over row",
+  "variant_en": "Smith-machine barbell bent-over row",
+  "phase_en": "top contraction with the bar pulled toward the lower abdomen while the torso stays nearly parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a hip-hinged subject inside two vertical Smith rails, slightly bent knees, a nearly horizontal straight back, both hands on one bar near the lower abdomen, and both elbows pulled behind the torso",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the knees are slightly bent and the hips hinge back while the torso stays nearly parallel to the floor",
+    "the back remains straight and the head stays aligned with the torso",
+    "both elbows flex close to the body and travel behind the torso at the top contraction",
+    "both feet stay planted and the bar is pulled toward the lower abdomen without standing upright"
+  ],
+  "equipment_cues_en": [
+    "one Smith machine has two vertical rails constraining the bar path",
+    "one transverse bar with both ends and plates is held by both hands near the lower abdomen",
+    "the bar hangs within the rail path in front of the hinged torso and does not cross the neck"
+  ],
+  "load_path_en": "The guided bar load travels through both hands and flexed elbows into the retracted shoulders and braced hip-hinged torso while both feet transfer force to the floor.",
+  "must_show_en": [
+    "a near-parallel torso and slight knee bend with a stable hip hinge",
+    "both elbows behind the torso and the bar near the lower abdomen",
+    "both hands on one bar with both bar ends visible between Smith rails",
+    "both feet planted and the head aligned with the straight back"
+  ],
+  "must_not_show_en": [
+    "an upright torso, squat, or seated row posture",
+    "straight arms at the claimed top contraction or a bar at the floor",
+    "a bar path through the neck, head, or knees",
+    "a free barbell with no rails, dumbbells, or a cable machine"
+  ],
+  "confusion_set_en": [
+    "a free-weight bent-over barbell row",
+    "a Romanian deadlift",
+    "a Smith machine deadlift",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the Smith rails while making the row mechanics explicit: keep the torso nearly parallel with a straight back, pull one guided bar to the lower abdomen, and show both elbows behind the body. Do not render an upright Smith squat, an RDL with straight arms, or a bar crossing the neck."
+}

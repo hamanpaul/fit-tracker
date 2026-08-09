@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell rollout from bench, specifically the bench-kneeling barbell rollout with both knees supported on the bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the extended rollout with both knees on the bench, arms straight, and the bar rolled forward on the floor from a three-quarter front side-biased view showing both knees on the bench, the barbell on the floor ahead, and straight arms reaching forward from the bench. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees remain on the top of the bench while the lower legs trail behind, the shoulders extend forward with the abdomen off the floor and the trunk braced, and both arms stay straight as the shoulders flex over the bar. Equipment geometry: a loaded barbell rests on the floor just beyond the end of the bench, both hands use a medium-to-narrow grip on the same axle, and the bar rolls forward on its two plates while the bench remains behind the knees. Load and contact path: Both hands push the bar forward on the floor while the bench-supported knees anchor the body and the braced trunk resists extension.
+
+Identity cues that must remain visible: both knees visibly supported on a bench rather than the floor, a loaded barbell far ahead on the floor with both hands on the axle, and straight arms and a low extended rollout line with the abdomen off the floor. The icon must be recognizable as a barbell rollout from bench within three seconds and must not be confused with a kneeling barbell ab rollout, a straight-leg barbell rollout, and an ab wheel rollout.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: knees on the floor, straight-leg toes support, or a standing rollout, a high pike, bent elbows, or the abdomen resting on the floor, and a bar passing through the bench, body, or missing plate pair; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bench-supported knees the primary cue: both knees on top of the bench, barbell on the floor beyond its end, straight arms, and a low extended rollout; do not put the knees on the floor.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-piriformis-smr",
+  "slug": "piriformis-smr",
+  "source_exercise_id": "Piriformis-SMR",
+  "display_name_zh": "滾筒-梨狀肌肌筋膜放鬆",
+  "exercise_en": "piriformis self-myofascial release",
+  "variant_en": "seated figure-four foam-roll release",
+  "phase_en": "the held rolling position with the ankle of one crossed leg resting over the opposite knee and the pelvis shifted toward the crossed side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view of a subject balanced on a foam roller with one ankle crossed over the opposite knee",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the buttocks are supported on top of one horizontal foam roller with both knees bent",
+    "one ankle crosses clearly over the opposite knee in a seated figure-four shape",
+    "the pelvis shifts toward the crossed-leg side while the torso stays controlled and one hand may support the floor"
+  ],
+  "equipment_cues_en": [
+    "one cylindrical foam roller is directly beneath the buttocks and contacts the floor",
+    "the roller remains separate from the crossed ankle, knees, and upper back"
+  ],
+  "load_path_en": "The seated pelvis presses into the foam roller while the crossed-leg side receives the rolling pressure, with the opposite foot and any supporting hand stabilizing the body.",
+  "must_show_en": [
+    "a foam roller directly under the seated buttocks",
+    "one ankle visibly crossed over the opposite knee in a figure-four",
+    "both bent legs and a controlled seated torso with the pelvis shifted to one side"
+  ],
+  "must_not_show_en": [
+    "a side-lying peroneal roll, a floor glute bridge, or a seated stretch with no roller",
+    "the roller under the back, hamstrings, or feet instead of the buttocks",
+    "an uncrossed squat, a floating roller, or a collapsed torso with fused legs"
+  ],
+  "confusion_set_en": [
+    "a seated figure-four stretch",
+    "a peroneal foam roll",
+    "a glute bridge",
+    "a seated hip external-rotation stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the piriformis release unmistakable: the buttocks sit on one foam roller, one ankle is crossed over the opposite knee in a figure-four, and the pelvis shifts toward the crossed side. Do not place the roller under the back or legs."
+}

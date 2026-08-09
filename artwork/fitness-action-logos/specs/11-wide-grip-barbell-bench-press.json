@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-grip-barbell-bench-press",
+  "source_exercise_id": "Wide-Grip_Barbell_Bench_Press",
+  "slug": "wide-grip-barbell-bench-press",
+  "display_name_zh": "槓鈴-臥推(寬握)",
+  "exercise_en": "wide-grip barbell bench press",
+  "variant_en": "flat-bench wide overhand barbell press",
+  "phase_en": "mid press with the wide-grip barbell above the middle chest, elbows extending, upper back on the flat bench, and both feet planted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the flat bench, head and upper-back support, wide hands on one bar, both plate ends, chest path, and planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete lies supine with the head and upper back supported by a flat bench and both feet firm on the floor",
+    "both hands use a grip wider than the shoulders on one bar while the elbows extend from the middle-chest line",
+    "the bar travels vertically above the chest rather than toward the face or abdomen"
+  ],
+  "equipment_cues_en": [
+    "one continuous barbell with symmetric plate stacks is held by both hands above the chest",
+    "a flat bench supports the head, upper back, and pelvis while both feet contact the floor",
+    "the bar, plates, bench, hands, chest, and feet share one coherent three-quarter projection"
+  ],
+  "load_path_en": "The plates load one bar through both hands and extending arms into the chest and shoulders while the bench and feet stabilize the press.",
+  "must_show_en": [
+    "a flat bench with head and upper back supported and both feet planted",
+    "one barbell with both plate ends and a clearly wide hand spacing over the middle chest",
+    "both arms pressing the same bar along a vertical chest path"
+  ],
+  "must_not_show_en": [
+    "a decline or incline bench, overhead press, floor press, dumbbell press, or narrow grip",
+    "the bar over the throat or abdomen, a missing hand, or asymmetric plate geometry",
+    "floating feet, a bar through the head, or a bench/rack in a conflicting perspective"
+  ],
+  "confusion_set_en": [
+    "a standard-grip barbell bench press",
+    "a wide-grip decline bench press",
+    "a barbell overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the flat bench, wide overhand grip, bar directly above the middle chest, and both matching plate stacks; keep the head and feet supported correctly."
+}

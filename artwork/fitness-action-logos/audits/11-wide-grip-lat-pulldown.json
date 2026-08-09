@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-lat-pulldown.png",
+  "image_sha256": "66433aee072e3964e914d5ff5e1258d72f22c5fc7a9f5a884cd35d74f7afc42a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At original and 128px scales, the seated athlete pulls a straight wide bar down in front of the face to the upper chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, connected torso, two arms with separate wide hands, two legs, and both feet are visibly complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are drawn down beside the torso, shoulders adduct toward the upper chest, and the seated hips and knees are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley feeds one continuous cable into the center of one straight bar; both hands grip the bar and both thighs meet the pad."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Machine frame, pulley, cable, bar, thigh pad, body, and feet remain aligned in one consistent three-quarter view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The continuous pulley-to-cable-to-bar path reaches both hands and upper chest, while seat and thigh pad resist the upward load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep the head above the front bar, cable junction, wide hands, thigh pad, and both feet readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected redraw uses the owner-reference rounded black silhouette, minimal white cuts, featureless head, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the high pulley, continuous center cable, front chest bar, wide hands, and seated pad."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size contains text, color, gradient, shadow, watermark, malformed cable, or duplicate limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar is clearly in front at upper chest with head above it, separating this from behind-neck pulldown, pull-up, and V-bar variants."
+    }
+  }
+}

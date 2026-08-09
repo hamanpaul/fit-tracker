@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-good-morning-off-pins.png",
+  "image_sha256": "762305b710357ddab57f7aa6b54186699a50e1f9bc0db94b168ac7d14dff3d97",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show the bottom good-morning hinge with a loaded bar across the upper back at the safety-pin height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips travel back, knees stay softly bent, the torso hinges forward, and both feet remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Rack uprights carry short safety pins beneath the inner plate edges while one continuous bar crosses both hands and plates."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front rack, bar, athlete, plates, pins, and floor share coherent scale and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back, both hands stabilize it, the pins sit under the loaded ends, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the safety pins, rack uprights, bar, hands, hinged body, legs, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with simple rounded rack hardware and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack uprights, loaded bar, pin supports, hinge, and planted feet remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed rack parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The safety pins visibly supporting the bar ends and the bar-on-back hinge distinguish this from a free good morning or squat."
+    }
+  }
+}

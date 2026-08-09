@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-squat",
+  "source_exercise_id": "Weighted_Squat",
+  "slug": "weighted-squat",
+  "display_name_zh": "負重深蹲",
+  "exercise_en": "weighted squat",
+  "variant_en": "weighted-belt squat standing on two benches",
+  "phase_en": "bottom squat with the belt weight hanging between the legs, both feet on separate benches, toes turned out, and arms extended at the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the two bench tops, both feet, hanging belt weight, turned-out knees, and deep squat torso",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete squats below parallel with both knees tracking toward the turned-out toes and the head and chest lifted",
+    "both feet remain planted on two separate flat benches placed shoulder width apart",
+    "both arms hang straight at the sides while the pelvis descends between the bench-supported feet"
+  ],
+  "equipment_cues_en": [
+    "two distinct flat benches support the left and right feet and leave an open gap between them",
+    "a weighted belt wraps the waist and a short chain or weight hangs vertically between the legs",
+    "the hanging weight does not touch either bench, foot, or floor and no barbell crosses the shoulders"
+  ],
+  "load_path_en": "The two bench tops receive the planted feet, the belt transfers the hanging load into the pelvis, and both legs drive the deep squat from the supported stance.",
+  "must_show_en": [
+    "two separate bench surfaces under both feet with a central gap",
+    "a belt and hanging weight between the legs with both arms free at the sides",
+    "a deep symmetrical squat with toes turned out and chest lifted"
+  ],
+  "must_not_show_en": [
+    "a barbell back squat, jump squat, split squat, or a weight held in the hands",
+    "one bench merging into the other, feet on the floor beside the benches, or a cable machine",
+    "the belt chain passing through the thighs, knees, or bench tops"
+  ],
+  "confusion_set_en": [
+    "a barbell squat",
+    "a weighted jump squat",
+    "a split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the pair of separate foot benches and the belt weight hanging in their central gap unmistakable; do not add a shoulder bar or hand-held weight."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-otis-up",
+  "slug": "otis-up",
+  "source_exercise_id": "Otis-Up",
+  "display_name_zh": "仰臥起坐推舉",
+  "exercise_en": "weighted sit-up and overhead press",
+  "variant_en": "Otis-Up",
+  "phase_en": "the top seated position immediately after the sit-up, with the weight pressed overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a seated torso rising from the floor with bent knees, secured feet, and one weight held overhead",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is flexed upright from the floor into a seated position",
+    "both knees remain bent and both feet are visibly secured against the floor",
+    "both shoulders and elbows extend upward after the abdominal sit-up"
+  ],
+  "equipment_cues_en": [
+    "one compact weight is held with both hands above the head at the top position",
+    "the same weight travels through both hands rather than appearing as two separate dumbbells"
+  ],
+  "load_path_en": "The single weight is supported by both hands above the head, transfers through both shoulders and the braced torso, and is grounded through the secured feet and bent legs.",
+  "must_show_en": [
+    "a seated sit-up posture with bent knees and secured feet",
+    "both hands holding one weight overhead at the top",
+    "a clear floor contact behind the pelvis rather than a standing press stance"
+  ],
+  "must_not_show_en": [
+    "a standing overhead press or a flat abdominal crunch with no seated rise",
+    "two separate weights, a barbell, or a weight floating away from both hands",
+    "straight legs, missing foot support, or a second movement phase in the same icon"
+  ],
+  "confusion_set_en": [
+    "a bodyweight sit-up",
+    "a standing overhead press",
+    "a weighted crunch",
+    "a pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the Otis-Up identity explicit: show the subject seated at the top of a sit-up with both feet secured and one compact weight held overhead by both hands. Do not show a standing press or two simultaneous poses."
+}

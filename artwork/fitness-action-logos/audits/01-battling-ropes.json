@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a bent-knee athlete driving two rope waves with one crest high and the other low; both alternating waves remain legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms with separate hands, both legs, and both grounded feet are complete and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are softly flexed in an athletic stance, the raised and lowered shoulders/arms have plausible alternating angles, and no joint is reversed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate thick rope strands begin at the two hand grips, remain continuous through their waves, and terminate at one visible floor anchor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, rope waves, floor anchor, and ground stance share a coherent three-quarter-front perspective without a rope passing through the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand grips one rope end, both feet stay grounded, and the visible wave paths carry force from the hands to the shared anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two hands and rope origins are separated from the torso; the high and low waves remain distinct without overlap that would hide a strand."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the bold rounded black pictogram treatment, white background, smooth silhouettes, and restrained separation of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the person, two unequal rope waves, and shared anchor remain readable as battling ropes rather than a jump rope."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, watermark, broken strand, extra handle, or malformed glyph is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two thick anchored waves with one high and one low crest distinguish this from a jump rope, cable row, or single-arm wave."
+    }
+  },
+  "image": "01-battling-ropes.png",
+  "image_sha256": "32dee3e369798d6c7e27d9c62d91b4d379a7d8d85deba84e314073cbb2444fda",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

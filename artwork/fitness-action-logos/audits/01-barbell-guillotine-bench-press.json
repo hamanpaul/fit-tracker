@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine figure on a flat bench inside a rack at the paused bottom, with the loaded bar hovering just above the throat/neck, the head fully below and behind it, and both elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, and both planted feet are complete with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back, supported head, shoulders, and pelvis are on the flat bench, both elbows are flexed under the bar, both forearms are near vertical, and both feet remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded straight bar is continuous through both medium-grip hand contacts and both plate pairs between the rack uprights; it runs above the head with a continuous white clearance gap from the head, face, and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, flat bench, rack, bar, plates, arms, and feet share one consistent rack perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands support the bar at the paused neck-level hover while the bench and planted feet stabilize the body; the shaft is visibly suspended above the throat and does not touch the head or neck."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours reveal both hands, flexed elbows, the shaft above the fully visible head, bench pad, rack uprights, and foot contacts; an uninterrupted white band prevents any bar-to-head or bar-to-neck merge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the same bold rounded black treatment, restrained white separation, plain white background, and square centered layout as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack, flat bench, horizontal bar above the head/neck, clear white gap, bent arms, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, broken shaft, malformed rack, duplicated limbs, floating feet, or bar crossing/merging with the head, face, neck, or torso is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat rack bench, neck-level hover, head fully below the shaft, and continuous white gap distinguish this from a normal middle-chest press, incline press, or shoulder press."
+    }
+  },
+  "image": "01-barbell-guillotine-bench-press.png",
+  "image_sha256": "42217864fd51e2b3dc6790d5add318ad2f5abefbe2565a5b4c83552b9f05a27a",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

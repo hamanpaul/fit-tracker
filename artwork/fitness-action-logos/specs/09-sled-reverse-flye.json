@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-reverse-flye",
+  "slug": "sled-reverse-flye",
+  "source_exercise_id": "Sled_Reverse_Flye",
+  "source_index": 57,
+  "batch": 9,
+  "display_name_zh": "雪橇飛鳥(反向)",
+  "exercise_en": "sled reverse flye",
+  "variant_en": "standing bilateral sled-handle reverse flye",
+  "phase_en": "top reverse-flye contraction with both straight arms lifted upward and apart from the waist",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of the subject facing the sled, with a slight knee bend, chest lifted, both arms abducted upward and outward with elbows straight, one handle in each hand, and two taut lines descending forward to the sled",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees remain slightly bent while the chest and head stay lifted",
+    "both arms travel upward and apart from waist level without bending either elbow",
+    "both palms face forward at the top with the shoulder blades drawing together",
+    "the feet stay planted in a stable stance while the shoulders, not the hips, drive the motion"
+  ],
+  "equipment_cues_en": [
+    "one compact sled with a visible base sits in front of the subject along the pull line",
+    "one distinct handle is gripped in each hand at the ends of the two arm paths",
+    "two continuous taut ropes or chains run from the handles forward to separate sled attachment points"
+  ],
+  "load_path_en": "The sled load travels through two taut lines into the two handles and palms, then through the straight elbows and shoulders while both planted feet stabilize the slightly bent-knee stance.",
+  "must_show_en": [
+    "both arms lifted upward and apart from the waist with elbows straight",
+    "one handle in each hand and two separate taut lines to the sled",
+    "palms facing forward and chest lifted toward the sled",
+    "both feet planted with only a slight knee bend"
+  ],
+  "must_not_show_en": [
+    "bent elbows or a rowing pull toward the ribs",
+    "dumbbells, a barbell, a second person, or a disconnected cable",
+    "a standing lateral raise without a sled and two lines",
+    "a seated posture, deep squat, or torso hinge"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell reverse flye",
+    "a sled row",
+    "a cable crossover",
+    "a standing lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the sled directly ahead and show two separate taut lines to two handles. Raise both straight arms upward and apart from waist level with palms forward and the chest lifted; the slight knee bend and visible sled topology must separate this from a bent-arm row or an unsupported dumbbell flye."
+}

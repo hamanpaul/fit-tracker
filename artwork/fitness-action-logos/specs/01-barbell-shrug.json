@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-shrug",
+  "source_exercise_id": "Barbell_Shrug",
+  "slug": "barbell-shrug",
+  "display_name_zh": "槓鈴-聳肩",
+  "exercise_en": "barbell shrug",
+  "variant_en": "standing front-barbell shrug with a pronated grip",
+  "phase_en": "the top contraction with both shoulders elevated toward the ears and the arms straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing the barbell in front of the thighs, straight arms, elevated shoulders, and both plate ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright with both feet planted at shoulder width",
+    "both shoulders visibly elevate toward the ears while the elbows stay locked and the arms hang straight",
+    "the hips and elbows remain still so the movement comes from the shoulder girdle"
+  ],
+  "equipment_cues_en": [
+    "a single loaded barbell hangs in front of the thighs in both hands",
+    "both hands use a pronated grip slightly wider than shoulder width",
+    "the bar stays level and clear of the knees and torso"
+  ],
+  "load_path_en": "Both hands hold the front bar while the planted feet stabilize the torso and the elevated shoulders create the shrug contraction without elbow flexion.",
+  "must_show_en": [
+    "a standing upright figure with both feet grounded",
+    "straight arms holding a front barbell and shoulders visibly raised",
+    "a clear gap between the bar and the thighs with both plate ends"
+  ],
+  "must_not_show_en": [
+    "a barbell curl, upright row, deadlift, or bar behind the body",
+    "elbows bending, torso leaning, or shoulders remaining level",
+    "the bar passing through the knees, thighs, or hands"
+  ],
+  "confusion_set_en": [
+    "a barbell curl",
+    "a barbell upright row",
+    "a barbell shrug behind the back"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the shoulder elevation and straight elbows primary: front bar at thigh level, both shoulders up toward the ears, upright planted stance, and no arm curl or upright-row pull."
+}

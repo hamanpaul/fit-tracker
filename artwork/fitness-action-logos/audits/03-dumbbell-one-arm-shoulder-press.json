@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing figure with exactly one dumbbell locked directly overhead, one fully extended loaded arm, and the opposite hand at the waist."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands, two legs, and two planted feet with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded shoulder and elbow form a vertical lockout, the torso stays upright, the free elbow is bent naturally to the waist, and both legs are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell connects to the overhead loaded hand; the opposite hand is empty and no bar, bench, machine, or second weight is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, overhead dumbbell, arms, hands, shoes, and floor use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the body while the loaded hand transmits force through one shoulder and locked elbow to the single overhead dumbbell; the free hand carries no load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the overhead hand contact, dumbbell plates, loaded arm, empty waist hand, legs, and shoes distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, plain white square, centered stance, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead dumbbell, straight loaded arm, empty opposite hand, and planted stance remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or extra weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One vertical lockout with an empty hand at the waist distinguishes this from a two-arm press, a lateral raise, or a behind-head triceps extension."
+    }
+  },
+  "image": "03-dumbbell-one-arm-shoulder-press.png",
+  "image_sha256": "0b1bd29bcb02d4d2835b2e4e739cfaf6d5082b378eddffd2b769947dd7742777",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

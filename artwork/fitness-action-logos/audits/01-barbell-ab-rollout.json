@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-barbell-ab-rollout.png",
+  "image_sha256": "f42f8b62db73611acecad7bb664468070cd3fabcd31f1fea03b3c121c3b7d99c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the straight-leg barbell rollout return: both toes are grounded, both knees are off the floor, hips are high, and both hands reach down to a loaded barbell."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the trunk, both straight arms terminate in hands on the axle, both legs end in separate feet, and no extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain extended, hips are elevated in a controlled pike, shoulders hinge over the bar, and the spine follows a coherent loaded return line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous straight bar joins both visible plate pairs and both hand contacts, with the loaded plates resting on the same floor plane near the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, barbell axle, paired plates, hands, feet, and floor contact share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands push the bar along the floor while straight arms transfer load through the shoulders and elevated hips into the toes; the plates remain grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both hands, the axle, both plate pairs, the straight legs, and the high-hip torso line against the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the rounded black-and-white series language, plain white background, smooth contours, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high-hip straight-leg stance, barbell plates, and arms reaching to the bar remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, kneeling contact, floating plates, broken axle, duplicated limbs, or malformed glyphs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight legs and toes-only base distinguish this from the separate kneeling barbell rollout, an ab wheel, or a barbell plank."
+    }
+  }
+}

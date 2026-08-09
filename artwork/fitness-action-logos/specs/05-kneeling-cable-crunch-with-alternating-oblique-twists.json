@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-cable-crunch-with-alternating-oblique-twists",
+  "source_exercise_id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+  "slug": "kneeling-cable-crunch-with-alternating-oblique-twists",
+  "display_name_zh": "跪姿纜繩捲腹交替轉體",
+  "exercise_en": "kneeling cable crunch with alternating oblique twists",
+  "variant_en": "kneeling high-rope oblique cable crunch",
+  "phase_en": "bottom contraction with both knees grounded, the torso flexed and rotated to one side, and the rope held behind the head",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear kneeling view that shows the high pulley, rope behind the head, flexed rotated torso, and both knees on the floor",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees are planted behind the cable tower with the hips back and the torso curled forward",
+    "the trunk rotates to one side at the bottom of the crunch while the pelvis stays near the knees",
+    "both elbows bend beside the head and both hands hold the rope ends"
+  ],
+  "equipment_cues_en": [
+    "a high pulley anchors one continuous cable that travels down to a rope attachment",
+    "both hands contact the two rope ends behind the head near the ears",
+    "the cable, rope, hands, and pulley form one visible path with no barbell or bench"
+  ],
+  "load_path_en": "The high pulley feeds tension through the cable and rope into both hands behind the head while the kneeling feet and knees stabilize the flexed rotating trunk.",
+  "must_show_en": [
+    "a high pulley to cable to rope to both-hands path",
+    "both knees grounded in a kneeling base",
+    "a curled torso with a visible one-side oblique twist"
+  ],
+  "must_not_show_en": [
+    "a standing crunch, a rope held in front of the chest, or an upright row",
+    "a disconnected cable, straight bar, bench, or second pulley",
+    "a neutral unrotated torso, missing rope contact, or feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a kneeling cable crunch",
+    "a cable woodchop",
+    "a kneeling lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both topology and twist explicit: one high pulley feeds one rope into both hands behind the head, with both knees down and the torso visibly curled and rotated to one side."
+}

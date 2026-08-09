@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Seated_Crunch",
+  "id": "02-cable-seated-crunch",
+  "slug": "cable-seated-crunch",
+  "display_name_zh": "纜繩-捲腹(坐姿)",
+  "exercise_en": "cable seated crunch",
+  "variant_en": "seated flat-bench high-pulley rope crunch",
+  "phase_en": "top contraction with the hips stationary and both elbows traveling toward the hips",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the seated flat bench, rope over the shoulders, high pulley behind, and flexed waist",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on a flat bench with the back facing the high pulley",
+    "both hands hold the rope over the shoulders with the palms facing each other",
+    "the waist flexes forward while the hips remain stationary on the bench",
+    "both elbows travel toward the hips while the lower body stays seated"
+  ],
+  "equipment_cues_en": [
+    "one high pulley sits behind and above the bench",
+    "one taut cable connects the pulley to one rope attachment held by both hands",
+    "the rope passes behind the shoulders without crossing the head or torso",
+    "the flat bench supports the seated hips and feet remain planted"
+  ],
+  "load_path_en": "The high pulley loads one taut cable and rope through both hands and the flexing trunk, while the flat bench and planted feet hold the hips stationary.",
+  "must_show_en": [
+    "a seated flat bench with the back facing a high pulley",
+    "both hands holding one rope over the shoulders",
+    "the curled waist and both elbows moving toward the hips",
+    "one connected high-pulley cable and seated hip contact"
+  ],
+  "must_not_show_en": [
+    "a kneeling cable crunch or a seated lat pulldown",
+    "hips lifting from the bench or the rope held as a bar",
+    "a cable through the head, neck, or torso, or missing bench contact"
+  ],
+  "confusion_set_en": [
+    "a kneeling cable crunch",
+    "a seated cable lat pulldown",
+    "a machine abdominal crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hips seated on the flat bench while the waist curls and both elbows move toward the hips; show the rope over both shoulders and one high-pulley connection behind the body."
+}

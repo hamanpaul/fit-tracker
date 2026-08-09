@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-high-bench-barbell-curl.png",
+  "image_sha256": "2085358ea8d57dedecbce5008ff6ce3d332364295cb80688bce1835768db3c21",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示胸口伏在高凳末端、雙肘固定、雙手把槓鈴從凳下向上彎舉；128px 仍可辨識 lying high-bench barbell curl。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、俯臥軀幹、雙臂、雙手與雙腿均有獨立輪廓；兩側握槓接觸和雙腳沒有缺失或重複肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂從凳端向下、肘部固定，前臂向槓鈴屈曲；肩肘腕鏈條連續，膝踝在凳後同向支撐。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "高凳有座面、兩支垂直支架與底腳，槓鈴由連續橫軸連到左右匹配圓片並位於凳下，沒有穿過軀幹。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、高凳、槓鈴軸、兩側片與地面底腳皆使用同一三分之四前側投影，兩端圓片的縮短程度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手接觸同一槓鈴、雙前臂向上拉動、胸口由高凳支撐；槓鈴兩端與圓片的重量路徑連續且不浮空。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "凳面與軀幹用白色分隔線區分，雙前臂、雙手、槓鈴、兩端圓片與雙腿沒有被支架遮成不可讀。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器材、純白底、無陰影與縮小後的留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍看見伏在高凳上的人體、下方槓鈴、兩端片與彎舉雙臂，沒有變成站姿 curl。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素無文字、假字、邊框、漸層、陰影、彩色雜訊或破碎器材。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "胸口越過高凳端、槓鈴低於凳面且雙肘固定的幾何，明確區別 preacher curl、standing curl 與 lying triceps extension。"
+    }
+  }
+}

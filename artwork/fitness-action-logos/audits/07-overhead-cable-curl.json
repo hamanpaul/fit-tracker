@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-cable-curl.png",
+  "image_sha256": "63781ba8976a4c010ecb569e43a6d7e76cc3f11d7ac63f5b39c91430dd54bd0d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing bilateral high-pulley curl: upper arms are horizontal and both forearms bend upward toward the fixed elbows."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The featureless head, torso, two arms, two hands, two legs, and two feet are separately readable without fused or extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form stable horizontal upper arms with coherent flexed forearms and a stationary upright torso."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate cables visibly run from two high pulleys to two distinct handles at the hands; neither cable crosses the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front body, paired pulley towers, handles, cable angles, and planted feet use one consistent frontal equipment layout."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each taut cable reaches a handle, each handle contacts a hand, and each load path continues through the flexed elbow and shoulder to the grounded stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both horizontal upper arms, bent forearms, handles, cables, torso, and legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rounded black pictogram, white background, simplified machine geometry, and centered safe margins match the established series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px both pulleys, cable lines, handles, horizontal upper arms, and bent forearms remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, watermark, detached cable, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two high pulley paths and fixed shoulder-height elbows distinguish the icon from a standing curl, cable fly, and front raise."
+    }
+  }
+}

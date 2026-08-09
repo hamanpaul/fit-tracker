@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-lat",
+  "slug": "overhead-lat",
+  "source_exercise_id": "Overhead_Lat",
+  "display_name_zh": "過頭背闊",
+  "exercise_en": "assisted lat stretch",
+  "variant_en": "partner-assisted seated overhead lat stretch",
+  "phase_en": "the static assisted stretch with one arm raised overhead, elbow flexed, and the partner stabilizing the upper arm and wrist",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a seated subject with one assisting partner positioned directly behind the raised arm",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the primary subject sits upright on the floor with the pelvis grounded",
+    "one upper arm reaches vertically beside the head while the elbow flexes and the hand moves behind the upper back",
+    "the assisting partner remains behind the subject and gently stabilizes the raised triceps and wrist"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; the only resistance and contact come from the partner's hands on the raised arm",
+    "the seated pelvis and legs remain visibly supported by the floor"
+  ],
+  "load_path_en": "The partner's stabilizing hands guide the raised upper arm and wrist, the stretch travels through the shoulder and lat side of the seated torso, and the pelvis remains grounded on the floor.",
+  "must_show_en": [
+    "a seated upright primary subject with one overhead bent arm and hand behind the back",
+    "a compact assisting partner directly behind with clear hand contact at the raised upper arm and wrist",
+    "a static stretch posture rather than a lifting or pressing action"
+  ],
+  "must_not_show_en": [
+    "a solo standing shoulder press or both arms lifting a weight overhead",
+    "a lying stretch, a cable, a barbell, or any external apparatus",
+    "the partner pulling through the neck, a side-bent torso, or unsupported floating legs"
+  ],
+  "confusion_set_en": [
+    "a partner-assisted overhead triceps stretch",
+    "a solo seated lat stretch",
+    "a seated shoulder press",
+    "a standing overhead stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the source's partner-assisted identity: keep the primary subject seated upright, show one bent arm overhead with the hand behind the back, and include a compact helper behind whose hands visibly stabilize the upper arm and wrist."
+}

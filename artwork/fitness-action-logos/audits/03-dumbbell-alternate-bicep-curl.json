@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-alternate-bicep-curl.png",
+  "image_sha256": "43dfb34ad0ccdf96c4fd1049488197f7e1359873517bc178f4e4b21d6a5c277d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The standing figure shows one dumbbell curled to the shoulder with the palm up while the opposite dumbbell hangs beside the thigh."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two planted feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The curled elbow is flexed beside the torso, the opposite elbow is extended toward the thigh, the trunk is upright, and the legs are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are visible at distinct heights, each with a handle connected to one hand; no barbell or detached weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, two dumbbells, arms, feet, and floor line use one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor; one hand loads the high dumbbell through the flexed arm while the other supports the low dumbbell by the thigh."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the two hand-to-dumbbell contacts, high and low weights, arms, legs, and feet separated from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white separation, plain white background, square frame, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high-versus-low dumbbell asymmetry, bent and straight elbows, upright torso, and feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-up/one-down dumbbell arrangement distinguishes this from a simultaneous curl, shoulder press, hammer curl, or barbell curl."
+    }
+  }
+}

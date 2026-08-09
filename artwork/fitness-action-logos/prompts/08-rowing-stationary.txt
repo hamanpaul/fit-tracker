@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a stationary rowing, specifically the rowing-machine drive finish with the handle at the upper abdomen.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the drive finish with both legs extended, torso slightly reclined, and the handle pulled to the upper abdomen from a three-quarter side view that separates the rower seat, footplates and straps, extended legs, slightly reclined torso, both hands on the handle, chain, and flywheel housing. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are extended while both heels stay in the foot straps, the torso leans slightly back with the head and neck connected, and both elbows bend behind the torso as both hands draw the handle to the upper abdomen. Equipment geometry: a sliding seat sits on one connected rail between the footplates and flywheel housing, one continuous chain runs from the flywheel to the centered handle in both hands, and both feet contact separate strapped footplates with the heels supported. Load and contact path: Both feet drive the footplates through the extended legs while the hips and back stabilize the torso and both hands pull the chain-connected handle to the abdomen.
+
+Identity cues that must remain visible: the seated rower machine with rail, seat, footplates, and flywheel housing, both feet strapped into the footplates and both hands on one handle, and a continuous chain and the drive-finish handle at the upper abdomen. The icon must be recognizable as a stationary rowing within three seconds and must not be confused with seated cable row, barbell bent-over row, and stationary bike.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free barbell row, disconnected chain, or standing cable row, knees compressed at the catch while the handle stays away from the body, and a missing seat, floating feet, or chain passing through the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the rower topology unmistakable: rail, sliding seat, strapped footplates, flywheel, continuous chain, and handle at the abdomen.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-biceps",
+  "source_exercise_id": "Seated_Biceps",
+  "slug": "seated-biceps",
+  "display_name_zh": "徒手-二頭(坐姿)",
+  "exercise_en": "seated biceps isometric",
+  "variant_en": "seated partner-resisted biceps contraction with arms behind",
+  "phase_en": "the isometric effort with the seated athlete's elbows resisting while both wrists are held behind the body",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear floor-seated view that separates the athlete's bent knees, arms extended behind, two wrist contacts, and a minimal partner support silhouette",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on the floor with both knees bent and the torso upright",
+    "both arms extend straight behind with palms facing inward and elbows resisting flexion",
+    "the partner's hands hold both wrists without pulling the athlete off the floor"
+  ],
+  "equipment_cues_en": [
+    "no gym equipment is used",
+    "a minimal standing partner provides two clear wrist-support contacts behind the seated athlete",
+    "the partner support stays separate from the athlete's head, arms, and knees"
+  ],
+  "load_path_en": "The seated athlete braces through the hips and bent knees while both biceps resist the partner's wrist hold isometrically without visible joint travel.",
+  "must_show_en": [
+    "one seated athlete with both arms extended behind",
+    "two distinct wrist contacts held by a minimal partner support",
+    "bent knees and an upright floor-seated base"
+  ],
+  "must_not_show_en": [
+    "dumbbells, barbells, cables, or an unsupported floating pair of arms",
+    "a partner yanking the wrists, a standing curl, or a triceps pressdown",
+    "merged bodies, crossed wrists, or missing bent knees"
+  ],
+  "confusion_set_en": [
+    "seated biceps stretch",
+    "seated triceps extension",
+    "standing biceps curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one clear seated athlete and only the compact partner hands/forearms needed to show the two wrist supports; keep the isometric behind-the-body arm position readable without clutter."
+}

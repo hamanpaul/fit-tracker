@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-inner-biceps-curl.png",
+  "image_sha256": "4f3aea255d9d38991ee7341f2c04630060650460145d119e3edd2b886712ccd4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of an inner-biceps curl: two dumbbells finish at matching shoulder height outside the elbows, both forearms flare toward the outer deltoids, and the upright stance remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, torso, both arms, both hand contacts, two legs, and both planted feet; the paired silhouette remains complete in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay near the torso while both elbows flex and forearms angle outward; shoulders and wrists form coherent supinated curl paths in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one separate dumbbell is held in each hand, with matching plate stacks outside the elbows; no barbell, cable, or single-weight setup appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, two outside dumbbells, forearms, shoulders, torso, and feet share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell handle contacts one supinated hand, loads through its fixed elbow into the shoulder, and both feet brace the upright trunk."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both handles, hands, forearms, elbows, and outer plate stacks; no weight merges into the head, neck, or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px and 128px versions match the approved bold black silhouette, restrained white anatomy lines, monochrome weights, white background, and centered crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two outside shoulder-level dumbbells, flared forearms, fixed upper arms, and grounded stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show no text, color, gradient, shadow, stray symbols, extra limbs, malformed plates, floating weights, or barbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The supinated forearms flared outside the elbows distinguish this from reverse curl, hammer curl, regular front curl, alternating curl, or overhead press."
+    }
+  }
+}

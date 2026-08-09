@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-isometric-wipers",
+  "source_exercise_id": "Isometric_Wipers",
+  "slug": "isometric-wipers",
+  "display_name_zh": "徒手-雨刷式(等長)",
+  "exercise_en": "isometric wipers push-up",
+  "variant_en": "left-loaded side-to-side push-up wiper",
+  "phase_en": "bottom lateral weight-shift phase with the left elbow flexed and the right arm extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that shows the straight body, hands just outside the shoulders, and the asymmetric side-loaded arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body stays straight from head through hips to both toes in a high push-up",
+    "the left elbow is flexed as the chest shifts toward the left hand while the right arm stays long",
+    "both hands are just outside shoulder width and both toes contact the floor"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used",
+    "both hands press directly into the floor as the only upper-body contacts",
+    "the floor plane remains clear beneath the straight body"
+  ],
+  "load_path_en": "The left hand and flexed elbow receive the shifted chest load while the right hand remains extended as a stabilizing contact, with both toes grounded.",
+  "must_show_en": [
+    "a straight high-push-up body line",
+    "one flexed elbow with the chest shifted toward that side",
+    "two hands just outside the shoulders and both floor toes"
+  ],
+  "must_not_show_en": [
+    "kneeling, sagging hips, or a raised foot",
+    "both elbows flexed symmetrically like a standard push-up",
+    "a side plank, mountain climber, or equipment"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a side plank",
+    "a mountain climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the left-loaded bottom position rather than showing alternating phases; the asymmetric flexed-left/extended-right arm geometry must survive at icon size."
+}

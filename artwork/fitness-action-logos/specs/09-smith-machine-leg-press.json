@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-leg-press",
+  "slug": "smith-machine-leg-press",
+  "source_exercise_id": "Smith_Machine_Leg_Press",
+  "source_index": 70,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機腿推",
+  "exercise_en": "smith machine leg press",
+  "variant_en": "supine Smith-machine barbell leg press",
+  "phase_en": "top press with both feet driving one guided bar upward while the hips and knees remain partly extended and not locked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing a supine subject beneath one low transverse Smith bar, both soles pressing the bar, both knees and hips partly extended, the upper back and pelvis supported on the floor or low pad, and two vertical Smith rails",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the subject lies supine beneath the low Smith bar with the upper back and pelvis supported",
+    "both soles press the same bar while both hips and knees extend upward together",
+    "both knees remain slightly bent at the top rather than locking out",
+    "both hands stay away from the bar while the feet provide the only driving contact"
+  ],
+  "equipment_cues_en": [
+    "one loaded transverse bar with both visible ends travels vertically between two parallel Smith rails",
+    "the bar is low above the supine feet and remains inside the rail path",
+    "the floor or low support is beneath the back and pelvis without becoming a bench press station"
+  ],
+  "load_path_en": "The guided bar load enters both soles, travels through the partly extended knees and hips into the supported pelvis and upper back, while both hands remain off the bar.",
+  "must_show_en": [
+    "a supine supported body beneath a low Smith bar",
+    "both feet visibly pressing one bar with both hips and knees partly extended",
+    "both Smith rails and both bar ends in one vertical path",
+    "both hands away from the bar and knees not locked at the top"
+  ],
+  "must_not_show_en": [
+    "a seated leg press, standing squat, or bench press with hands on the bar",
+    "feet on the floor, one missing foot, or a bar floating without sole contact",
+    "fully locked knees, a bar behind the head, or a bar passing through the torso",
+    "a hip raise with the pelvis lifted off the support or a leg-raise silhouette"
+  ],
+  "confusion_set_en": [
+    "a Smith machine hip raise",
+    "a supine leg raise",
+    "a Smith machine squat",
+    "a seated or 45-degree leg press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the feet-to-bar topology unmistakable: show one supine person beneath a low Smith bar, both soles pressing it, both hips and knees partly extended but not locked, and the upper back and pelvis supported. Keep both hands off the bar and do not lift the pelvis into a hip raise."
+}

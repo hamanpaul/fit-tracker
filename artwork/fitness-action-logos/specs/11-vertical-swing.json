@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-vertical-swing",
+  "source_exercise_id": "Vertical_Swing",
+  "slug": "vertical-swing",
+  "display_name_zh": "啞鈴-垂直擺盪",
+  "exercise_en": "vertical swing",
+  "variant_en": "two-hand dumbbell vertical swing",
+  "phase_en": "bottom-to-drive transition with one dumbbell between the legs, straight arms, a hip hinge, and the hips beginning to extend",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the single dumbbell, both hands, hip hinge, softly bent knees, and planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete hinges at the hips with a long neutral back, head aligned, and knees softly bent",
+    "both arms hang straight between the thighs while both hands hold one dumbbell by its handle",
+    "the hips and knees begin to drive upward from the bottom instead of the arms pressing the weight"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell with two end masses connects to both hands at a single central handle",
+    "the dumbbell hangs in the open space between the legs and has no bench, cable, or support",
+    "the weight remains below the hips in the chosen drive phase and does not float beside one hand"
+  ],
+  "load_path_en": "Both feet anchor the hinge, the hips and knees reverse the dumbbell's downward arc, and the swing load travels through both hands and straight arms into the shoulders.",
+  "must_show_en": [
+    "one dumbbell held by both hands between the legs with a clear two-end silhouette",
+    "a hip hinge, neutral back, softly bent knees, and straight arms",
+    "both feet planted while the dumbbell begins its vertical upward swing"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a kettlebell, a barbell, or a single-arm swing",
+    "a strict overhead press, front raise, curl, or deep squat with the torso upright",
+    "the dumbbell touching the floor, crossing the legs, or floating away from both hands"
+  ],
+  "confusion_set_en": [
+    "a dumbbell overhead press",
+    "a kettlebell swing",
+    "a dumbbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the single two-hand dumbbell between the thighs, the hip hinge, and the early hip-driven swing; do not render a static shoulder press."
+}

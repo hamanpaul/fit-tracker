@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top transition of a barbell step-up: one complete lead foot is planted on a raised platform while the opposite trailing foot lifts from the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms and hands, both legs, the planted lead foot, and the lifted trailing foot are complete with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead hip and knee extend over the platform, the trailing leg lifts with its knee flexed, the torso remains upright, and the lead foot is fully supported by the platform."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded barbell rests across the upper back through both hand contacts and terminates in two matching plate-and-sleeve ends; the platform is a distinct raised object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, upper-back bar, plate ends, raised platform, feet, and floor share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar loads the upper-back shoulder shelf, both hands stabilize it, the lead foot contacts the platform, and the trailing foot is visibly unsupported during the step transition."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the platform edge, full lead foot, lifted trailing foot, both hand contacts, upper-back bar, and both plate ends without merging the feet into the box."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the bold rounded black silhouette, restrained white separation, plain white background, centered square composition, and generous safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the raised platform, one planted foot, one lifted foot, upright torso, upper-back bar, and plate ends remain recognizable as a step-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, jump, two-feet-on-platform pose, lunge, broken bar, missing plate, duplicated limb, or floating platform appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-foot-on-platform topology and lifted trailing leg distinguish this from a lunge, squat, jump, leg press, or two-foot platform stance."
+    }
+  },
+  "image": "01-barbell-step-ups.png",
+  "image_sha256": "d25c355eb85f635d44564414b5c5da5e16e080a69b48189483144f865fe7eadd",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

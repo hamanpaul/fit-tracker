@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chair_Leg_Extended_Stretch",
+  "id": "02-chair-leg-extended-stretch",
+  "slug": "chair-leg-extended-stretch",
+  "display_name_zh": "椅子腿伸展(延伸)",
+  "exercise_en": "chair leg extended stretch",
+  "variant_en": "seated single-leg extended lateral stretch",
+  "phase_en": "end-range outward leg extension with one knee straight, the ankle flexed, and the raised leg held away from center",
+  "view_family": "front",
+  "view_description_en": "a clear front view of the seated athlete, chair, two hands separated at the seat sides, grounded support foot, and one leg extended outward",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright on one chair with the pelvis supported and the spine tall",
+    "both hands grip the sides of the chair seat for stability",
+    "one leg is lifted outward with the knee fully extended and the ankle flexed",
+    "the other foot remains planted on the floor beneath the chair"
+  ],
+  "equipment_cues_en": [
+    "one ordinary chair has a seat, back, and stable legs",
+    "both hands visibly contact the side edges of the same seat",
+    "the chair supports the pelvis while the grounded foot supports the lower body",
+    "no cable, pad, resistance machine, or second chair is present"
+  ],
+  "load_path_en": "The chair and both hand contacts stabilize the seated pelvis while the grounded foot supports the body and the extended leg moves outward from the hip into the stretch.",
+  "must_show_en": [
+    "an upright seated body with both hands gripping the chair seat",
+    "one straight raised leg clearly extended outward from the chair",
+    "a flexed raised ankle and one separate foot planted on the floor",
+    "the chair seat and legs forming one coherent support"
+  ],
+  "must_not_show_en": [
+    "a seated leg-extension machine, ankle weight, or resistance cable",
+    "both feet on the floor, a bent raised knee, or a standing side leg lift",
+    "hands floating away from the seat or a chair passing through the body",
+    "a reclining chair pose or a forward hamstring stretch"
+  ],
+  "confusion_set_en": [
+    "a seated leg extension machine",
+    "a seated hip abduction",
+    "a standing side leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clear front view so both contacts are readable: render exactly two separate arms spreading down and outward from the shoulders, with two distinct rounded hands visibly gripping the left and right outer edges of the chair seat and white gaps separating each hand from the torso and chair. One foot stays on the floor, and the opposite knee is straight as the flexed-ankle leg extends clearly outward."
+}

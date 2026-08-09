@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-palms-up-barbell-behind-the-back-wrist-curl.png",
+  "image_sha256": "493c19d4698e1f188559ea485394486e7511088928ea1dafa5337bc997e3a368",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the barbell held behind the glutes at the top wrist-flexion phase with an upright stance; the 128px view retains the behind-body identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Rear-view head, torso, both arms and hands, both legs, and both feet are complete and readable in both resolutions."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms stay straight at the sides while the wrists curl the shaft upward behind the glutes; hips, knees, and ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One barbell with one shaft, symmetric end sleeves, and both plate stacks is visible behind the body; no rack, cable, or second implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, behind-body shaft, plate stacks, and floor contacts share one coherent perspective in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the shaft behind the glutes, forearms remain fixed, and both feet contact the floor in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation outlines the hands and bar against the lower torso and keeps plate stacks and feet readable; the topology survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved black silhouette, white background, rounded anatomy, and restrained white separation style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the behind-glute barbell, two plate stacks, and upright rear stance remain legible as one action."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels contain no text, labels, color, scenery, malformed glyphs, or unrelated implements."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Behind-glute placement with fixed straight arms distinguishes this from front wrist curl, shrug, row, barbell curl, and behind-neck press."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-olympic-plate-hand-squeeze",
+  "source_exercise_id": "Standing_Olympic_Plate_Hand_Squeeze",
+  "slug": "standing-olympic-plate-hand-squeeze",
+  "display_name_zh": "奧林匹克槓片捏握(站姿)",
+  "exercise_en": "standing Olympic plate hand squeeze",
+  "variant_en": "two-plate rim-pinch hold at the sides",
+  "phase_en": "top grip hold with one weight plate pinched by the rim in each hand",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one plate hanging from each hand by its rim, both arms extended at the sides, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "both arms hang at the sides with the elbows extended",
+    "both shoulders remain level while the fingers pinch the plate rims",
+    "the hips, knees, ankles, and feet stay stable during the static grip"
+  ],
+  "equipment_cues_en": [
+    "one round Olympic weight plate is held by its outer ridge in each hand",
+    "the two plates hang separately at the sides with the fingers visibly contacting their rims",
+    "neither plate has a bar through it and no dumbbell handle replaces the rim grip"
+  ],
+  "load_path_en": "Each plate loads the pinching fingers and hand through the extended arm into the shoulder while the upright trunk and both feet provide the stable base.",
+  "must_show_en": [
+    "two distinct weight plates held by their rims",
+    "both hand and finger contacts at the plate edges",
+    "straight arms at the sides and an upright torso",
+    "both planted feet and no other equipment"
+  ],
+  "must_not_show_en": [
+    "dumbbells held by handles or a barbell through the plates",
+    "plates pressed overhead or raised in a lateral raise",
+    "one missing plate or a plate floating away from the hand",
+    "a curl, shrug, lunge, or seated grip"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell farmer hold",
+    "a standing dumbbell lateral raise",
+    "a barbell plate front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the Olympic-plate identity: one round plate in each hand, fingers pinching the outer rims, plates hanging at the sides, and no handles or bar through them. Keep the elbows straight and the hold static."
+}

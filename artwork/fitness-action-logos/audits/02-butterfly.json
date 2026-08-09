@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-butterfly.png",
+  "image_sha256": "0f81cb4cc7f087bc6c8c588665654107e8c7321425d3de5613cec59564ef4140",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an upright seated athlete pressing two machine handles together in front of the chest against a back pad, clearly reading as a butterfly machine fly."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two bent arms/hands, two legs, and two feet on separate machine supports are visible with no extra person or limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms sit near shoulder height with softly bent elbows, wrists meet the handles, and the seated hips/knees/ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A fixed seat and tall back pad support the torso; two independent pivot arms rise from the frame and terminate in the two handles meeting at the chest."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Person, back pad, seat, frame, pivot joints, handle arms, and foot supports share one three-quarter-front machine perspective without intersecting the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the converging handles, the back contacts the pad, the hips contact the seat, and both feet contact the machine supports."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve both hands, two padded handles, pivot joints, back pad, seat edge, and both feet despite the dense frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the approved black rounded pictogram, minimal white lines, plain white background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the seated body, back pad, paired pivot arms, converged handles, and foot supports remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, pulleys, loose cables, dumbbells, barbell, color, shadow, arrow, malformed glyph, or stray arm is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The fixed back pad and two converging pivot arms distinguish this from a cable crossover, dumbbell fly, or seated chest press machine."
+    }
+  }
+}

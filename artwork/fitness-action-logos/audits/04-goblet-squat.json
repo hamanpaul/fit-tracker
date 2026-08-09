@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-goblet-squat.png",
+  "image_sha256": "0ce1fc6836ef425cdaea9c7ac5bec7aac1765479d940ecfc662623b281191c25",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a deep bilateral squat with one kettlebell held at the chest by both hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms, both hands, both bent legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips sit low, knees bend over the feet, elbows point down, and the torso stays upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous kettlebell handle joins both hands to one rounded bell body; no second load appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, kettlebell, feet, and floor share coherent scale and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the chest-held kettlebell, both feet contact the floor, and the squat load runs through both legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, the bell handle, knees, ankles, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the monochrome silhouette language, rounded forms, white cuts, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the chest kettlebell, deep squat, upright torso, and two planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain only crisp black and white shapes with no text, watermark, color, gradient, or malformed object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single chest-held kettlebell and bilateral deep stance distinguish this from a swing, lunge, barbell squat, or bodyweight squat."
+    }
+  }
+}

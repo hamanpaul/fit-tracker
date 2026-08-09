@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-reverse-crunch",
+  "source_exercise_id": "Decline_Reverse_Crunch",
+  "slug": "decline-reverse-crunch",
+  "display_name_zh": "徒手-捲腹(下斜反向)",
+  "exercise_en": "decline reverse crunch",
+  "variant_en": "a supine reverse crunch on a declined bench with both hands gripping the upper bench and both knees drawn toward the chest",
+  "phase_en": "the top contraction with the pelvis rolled backward and the hips lifted from the bench while the knees approach the chest",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing the head-low decline angle, both hands anchoring the upper bench, and the compact knees-to-chest pelvic curl",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso lies supine on the declined bench with both hands gripping the upper bench to prevent sliding",
+    "both legs stay together with a slight knee bend as the pelvis rolls backward and the hips lift",
+    "the knees travel toward the chest while the shoulders remain supported instead of performing a sit-up"
+  ],
+  "equipment_cues_en": [
+    "one declined bench with a visible upper frame or edge for both hands to grip",
+    "both hands contact that upper bench anchor above the shoulders",
+    "no foot pad or external weight is required"
+  ],
+  "load_path_en": "The hands and shoulders anchor the body to the declined bench while the abdominals roll the pelvis and legs toward the chest; the feet remain together and off the floor.",
+  "must_show_en": [
+    "both hands gripping the upper bench",
+    "both knees together near the chest with the pelvis visibly curled off the pad",
+    "the head-low declined bench supporting the shoulders and back"
+  ],
+  "must_not_show_en": [
+    "shoulders lifting in a standard crunch while the pelvis stays flat",
+    "a straight-leg raise without the pelvis lifting",
+    "hands floating free, feet on the floor, or an inverted hanging position"
+  ],
+  "confusion_set_en": [
+    "a decline crunch",
+    "a hanging knee raise",
+    "a lying straight-leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the pelvic roll and hips lifting from the decline pad; keep the shoulders anchored and both hands visibly gripping the upper bench."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-knee-across-the-body.png",
+  "image_sha256": "0d82bc6cf839c03eb92fb05316314ece72bb5de797fb4a5924dc1e89b78f043a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a supine floor stretch with one leg long and straight, the other bent knee crossed over the midline, and a hand visibly holding that knee; the identity survives at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, supine torso, two arms, one straight leg, and one crossed bent leg with separate foot contours."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The crossed hip and knee are flexed, the straight leg remains extended on the floor, the shoulders stay grounded, and the hand reaches naturally to the crossed knee."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the only load/contact objects are the floor-supported body and the visible hand-to-knee stretch contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter top floor view keeps the supine trunk, straight leg, crossed leg, open arm, and guiding hand in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and shoulders lie on the floor, the straight leg is grounded, and the opposite hand visibly cups the crossed knee without lifting the pelvis."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed thigh from the straight leg and show the guiding hand on the knee; the open arm and head remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the batch's bold rounded body silhouette, sparse white cuts, plain white background, and minimal equipment-free treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the supine base, one straight leg, crossed bent knee, and hand-to-knee contact remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, equipment, bridge, or malformed limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single crossed knee with a guiding hand and one straight leg distinguishes this from both-knees-to-chest, figure-four, and seated twisting stretches."
+    }
+  }
+}

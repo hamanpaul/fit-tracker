@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-hang-clean",
+  "source_exercise_id": "Kettlebell_Hang_Clean",
+  "slug": "kettlebell-hang-clean",
+  "display_name_zh": "壺鈴-懸垂上膊",
+  "exercise_en": "kettlebell hang clean",
+  "variant_en": "single-kettlebell airborne hang pull from between the thighs",
+  "phase_en": "early hang pull with the kettlebell suspended above the floor between the thighs as the hips extend",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side hinge view that separates the airborne kettlebell between the thighs from the planted feet and shows the upward clean path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees extend from a loaded hinge while the back stays flat and the head remains up",
+    "both feet stay planted and the free arm remains relaxed while the working elbow begins to travel back",
+    "the kettlebell rises close to the body from the hang position rather than from the floor"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is visibly suspended between the thighs above the floor",
+    "one hand grips the handle and the bell follows a close vertical path toward the working shoulder",
+    "no floor contact, second bell, barbell, or cable is visible"
+  ],
+  "load_path_en": "Hip and knee extension drive the airborne kettlebell from the hang between the thighs through the working hand toward the shoulder while both feet stay grounded.",
+  "must_show_en": [
+    "one airborne kettlebell between the thighs rather than on the floor",
+    "a loaded hinge transitioning into hip extension",
+    "one working hand, close bell path, and planted feet"
+  ],
+  "must_not_show_en": [
+    "the kettlebell touching the floor as a dead clean start",
+    "a wide-arc swing, overhead press, or two-handed lift",
+    "a rounded spine, floating person, or second kettlebell"
+  ],
+  "confusion_set_en": [
+    "a kettlebell dead clean",
+    "a kettlebell swing",
+    "a kettlebell snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The hanging distinction is mandatory: show the single kettlebell clearly airborne between the thighs, with no floor contact, as the hips extend into the clean."
+}

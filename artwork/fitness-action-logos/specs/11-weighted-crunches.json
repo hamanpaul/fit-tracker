@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-crunches",
+  "source_exercise_id": "Weighted_Crunches",
+  "slug": "weighted-crunches",
+  "display_name_zh": "藥球-負重捲腹",
+  "exercise_en": "weighted crunches",
+  "variant_en": "supine medicine-ball crunch",
+  "phase_en": "top crunch with the shoulders lifted from the floor, lower back grounded, knees bent, feet planted, and the medicine ball held at the chest",
+  "view_family": "side",
+  "view_description_en": "a clear side view that separates the floor mat, grounded lower back, curled shoulders, bent knees, planted feet, and medicine ball at the chest",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the figure lies supine with the lower back and pelvis on the mat while the shoulders curl upward",
+    "both knees stay bent with both feet flat on the floor and the hips remain grounded",
+    "both hands hold one round medicine ball against the chest without extending it overhead"
+  ],
+  "equipment_cues_en": [
+    "one plain mat supports the lower back and pelvis with no bench, cable, or machine",
+    "one medicine ball is centered between both hands at the chest and follows the curled torso",
+    "both feet contact the floor beyond the bent knees"
+  ],
+  "load_path_en": "The mat and feet support the supine base while the abdominal curl lifts the shoulders and the medicine ball adds load through both hands at the chest.",
+  "must_show_en": [
+    "a grounded lower back with shoulders visibly lifted in a short crunch",
+    "both knees bent and both feet planted on the floor",
+    "one medicine ball held at the chest by both hands"
+  ],
+  "must_not_show_en": [
+    "a full sit-up with the torso vertical, leg raise, reverse crunch, or Russian twist",
+    "the lower back lifting from the mat, a barbell, or the medicine ball floating away from both hands",
+    "straight legs, a bench, or a cable machine"
+  ],
+  "confusion_set_en": [
+    "a bodyweight crunch",
+    "a weighted sit-up",
+    "a medicine-ball Russian twist"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the movement short with the lower back grounded and the medicine ball pressed to the chest; do not turn the crunch into a full sit-up."
+}

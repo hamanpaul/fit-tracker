@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-machine-shoulder-shrug.png",
+  "image_sha256": "3dcd7d08e2758305536479fb60febb094ec2a7bef6f958f3b4269691dedb45ee",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The calf-machine shoulder shrug is clear from the upright figure pressing upward into two shoulder pads."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and two feet are visible and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays upright, shoulders are elevated into the pads, arms hang by the sides, and legs remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The surrounding calf-machine frame, platform, two shoulder pads, side supports, and resistance plate are distinguishable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, machine uprights, pads, platform, and side plate share one coherent machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both shoulder pads visibly contact the shoulders and both feet contact the machine platform; no free cable or bar is used."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the head, shoulders, pads, arms, legs, and platform enough to preserve the load contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the approved monochrome silhouette, white separators, clean white background, and square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the machine frame, two shoulder pads, upright body, platform, and elevated-shoulder action remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, decorative scene, missing limb, floating pad, or malformed generation artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder-pad contact and calf-machine frame distinguish this from a cable shrug, barbell shrug, or standing calf raise."
+    }
+  }
+}

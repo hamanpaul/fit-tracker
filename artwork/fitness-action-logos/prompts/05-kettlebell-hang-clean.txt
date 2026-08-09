@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell hang clean, specifically the single-kettlebell airborne hang pull from between the thighs.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the early hang pull with the kettlebell suspended above the floor between the thighs as the hips extend from a three-quarter side hinge view that separates the airborne kettlebell between the thighs from the planted feet and shows the upward clean path. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees extend from a loaded hinge while the back stays flat and the head remains up, both feet stay planted and the free arm remains relaxed while the working elbow begins to travel back, and the kettlebell rises close to the body from the hang position rather than from the floor. Equipment geometry: exactly one kettlebell is visibly suspended between the thighs above the floor, one hand grips the handle and the bell follows a close vertical path toward the working shoulder, and no floor contact, second bell, barbell, or cable is visible. Load and contact path: Hip and knee extension drive the airborne kettlebell from the hang between the thighs through the working hand toward the shoulder while both feet stay grounded.
+
+Identity cues that must remain visible: one airborne kettlebell between the thighs rather than on the floor, a loaded hinge transitioning into hip extension, and one working hand, close bell path, and planted feet. The icon must be recognizable as a kettlebell hang clean within three seconds and must not be confused with a kettlebell dead clean, a kettlebell swing, and a kettlebell snatch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the kettlebell touching the floor as a dead clean start, a wide-arc swing, overhead press, or two-handed lift, and a rounded spine, floating person, or second kettlebell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The hanging distinction is mandatory: show the single kettlebell clearly airborne between the thighs, with no floor contact, as the hips extend into the clean.

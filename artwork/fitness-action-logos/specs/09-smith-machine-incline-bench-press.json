@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-incline-bench-press",
+  "slug": "smith-machine-incline-bench-press",
+  "source_exercise_id": "Smith_Machine_Incline_Bench_Press",
+  "source_index": 69,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機上斜臥推",
+  "exercise_en": "smith machine incline bench press",
+  "variant_en": "incline-bench Smith-machine barbell press",
+  "phase_en": "bottom pause with the guided bar lowered to the upper chest on an incline bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front foot-side view showing the upper back supported on an inclined bench, both feet planted, both hands wider than the shoulders on one bar at the upper chest with both elbows flexed, and two vertical Smith rails",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the upper back and pelvis rest on a clearly inclined bench with the head higher than the hips",
+    "both hands use a pronated grip wider than shoulder width on the same bar",
+    "both elbows flex downward while the bar lowers to the upper chest",
+    "both feet stay planted and the torso remains supported rather than upright"
+  ],
+  "equipment_cues_en": [
+    "one incline bench supports the subject inside a Smith machine",
+    "one transverse bar with both ends and plates is constrained between two vertical rails",
+    "the bar is aligned above the upper chest with both hands visibly contacting it"
+  ],
+  "load_path_en": "The Smith-guided bar transfers load through both hands and flexed elbows into the upper chest and shoulders while the upper back and pelvis contact the incline pad and both feet brace the floor.",
+  "must_show_en": [
+    "a clear incline bench angle with the upper chest higher than the hips",
+    "one bar guided between two vertical rails with both ends visible",
+    "both hands in a wide pronated grip and both elbows flexed at the upper-chest bottom phase",
+    "both feet planted and the head supported"
+  ],
+  "must_not_show_en": [
+    "a flat or decline bench, bar at the middle or lower chest, or a standing press",
+    "a shoulder raise with nearly straight elbows or a bar behind the head",
+    "a dumbbell, free bar with no Smith rails, or one-handed grip",
+    "the bar crossing the throat, face, or neck"
+  ],
+  "confusion_set_en": [
+    "a Smith machine flat bench press",
+    "a Smith machine decline press",
+    "a Smith incline shoulder raise",
+    "a free-weight incline barbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the incline press geometry explicit: show a bench sloping upward toward the head, both feet planted, a wide two-hand grip on one Smith-guided bar, and both elbows flexed as the bar reaches the upper chest. Keep the bar in front of the body and do not render a shoulder raise with straight elbows."
+}

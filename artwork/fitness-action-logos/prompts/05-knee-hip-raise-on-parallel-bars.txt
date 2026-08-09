@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a knee hip raise on parallel bars, specifically the captain's-chair parallel-bar straight-leg hip raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top raise with straight legs near horizontal while the forearms support the body on parallel-bar pads from a three-quarter front captain's-chair view that shows both forearms on pads, both hands on handles, the back against the pad, and legs raised forward. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is supported upright with both forearms resting on separate pads and both feet airborne, both legs stay extended together and lift forward until they are nearly parallel to the floor, and the pelvis curls slightly under the supported torso without swinging. Equipment geometry: a vertical leg-raise station has two forearm pads and two parallel handles with continuous support posts, both forearms contact the pads and both hands contact the handles, and no hanging bar, bench seat, cable, or free-standing floor support is present. Load and contact path: The pads and handles support the forearms and hands while the station frame carries the body and the abdominal-driven hip flexion raises both legs forward.
+
+Identity cues that must remain visible: two forearm pads with two hand grips, both straight legs lifted forward and feet off the floor, and a supported torso against the captain's-chair back pad. The icon must be recognizable as a knee hip raise on parallel bars within three seconds and must not be confused with a hanging leg raise, a parallel-bar dip, and a seated leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a hanging leg raise, parallel-bar dip, or seated machine leg extension, bent knees, feet on the floor, a single support arm, or a swinging body, and disconnected handles, a bench seat, or a cable attachment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the captain's-chair topology clearly: two pad-to-forearm and handle-to-hand contacts, torso supported against the back pad, and both straight legs raised together.

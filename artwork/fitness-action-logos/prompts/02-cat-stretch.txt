@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cat stretch, specifically the quadruped spinal-flexion cat stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held top position with the spine rounded upward, the abdomen drawn in, and the head dropped from a coherent three-quarter-front view of both hand contacts, both knee contacts, rounded spine, dropped head, and tucked pelvis. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete is on both hands and both knees with the hands under the shoulders, the abdomen draws inward as the entire spine rounds upward from the lower back through the shoulders, the head and neck drop naturally between the shoulders, and the hips remain over the knees while the elbows stay straight but soft. Equipment geometry: the floor is the only support and all four hand-and-knee contacts remain grounded, and no cable, bar, bench, pad, or machine is present. Load and contact path: Bodyweight transfers through both palms and both knees into the floor while the rounded spine and dropped head express the static cat stretch.
+
+Identity cues that must remain visible: both hands and both knees grounded in a quadruped base, one continuous rounded arch through the lower back, shoulders, and neck, the head dropped toward the floor between the shoulders, and the hips positioned over the knees rather than sitting back on the heels. The icon must be recognizable as a cat stretch within three seconds and must not be confused with a cow stretch, a child's pose, and a quadruped plank.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a neutral tabletop, cow stretch with the back arched downward, or a quadruped plank, a child's pose with the hips on the heels, missing hand or knee contact, straight flat spine, or a floating body, and any exercise equipment or standing posture; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Emphasize the held cat shape: both palms and knees stay on the floor, the whole spine forms one high rounded arch, the abdomen is tucked, and the head hangs down; do not render cow pose or child's pose.

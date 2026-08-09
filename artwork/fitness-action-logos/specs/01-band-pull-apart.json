@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-pull-apart",
+  "source_exercise_id": "Band_Pull_Apart",
+  "slug": "band-pull-apart",
+  "display_name_zh": "彈力帶-拉開",
+  "exercise_en": "band pull-apart",
+  "variant_en": "standing straight-arm horizontal band pull-apart",
+  "phase_en": "the end contraction with both straight arms opened to the sides and the band drawn across the chest",
+  "view_family": "front",
+  "view_description_en": "a straight front view that makes the band span between both hands and the equal shoulder-height arms unmistakable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted shoulder-width apart",
+    "both elbows remain extended as the hands move laterally away from each other",
+    "the shoulders stay down and back while the band reaches the chest line"
+  ],
+  "equipment_cues_en": [
+    "one resistance band is held continuously between both hands",
+    "the band is stretched horizontally across the front of the chest at shoulder height",
+    "both hands remain at the two visible ends of the same band with no anchor or pulley"
+  ],
+  "load_path_en": "Both hands pull against the band in opposite lateral directions while the planted feet stabilize the upright torso and the shoulder blades retract.",
+  "must_show_en": [
+    "both straight arms opened laterally at shoulder height",
+    "one taut band spanning continuously between both hands across the chest",
+    "an upright stance with no external anchor"
+  ],
+  "must_not_show_en": [
+    "bent elbows like a row or reverse fly",
+    "a band attached to a wall or machine",
+    "dumbbells, handles, or a bar replacing the single elastic band"
+  ],
+  "confusion_set_en": [
+    "a band back fly",
+    "a cable row",
+    "a dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the single band visibly continuous from hand to hand across the chest; use straight elbows and equal shoulder-height hands to distinguish it from a row."
+}

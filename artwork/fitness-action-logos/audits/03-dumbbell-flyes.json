@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-flyes.png",
+  "image_sha256": "fd2e5a2dce2570098d103051cd762c4dd567fe58c536d7ba842f03ab4197c023",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The supine figure lies on a flat bench with both dumbbells opened wide beside the chest and the arms held in a soft-elbow fly arc."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders abduct the arms, elbows remain slightly bent, the upper back is supported, and the hips, knees, and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench is continuous under the upper back and two independent dumbbells connect to the two open hands with no cable or bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, body, wide arms, weights, legs, and floor use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench and both feet stabilize the body while the shoulder joints control the two dumbbells through the wide arc."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, dumbbell heads, bent elbows, bench pad, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, plain white background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, two widely separated dumbbells, open arms, and planted feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide symmetric shoulder arc and softly bent elbows distinguish this from a dumbbell press, cable fly, or pullover."
+    }
+  }
+}

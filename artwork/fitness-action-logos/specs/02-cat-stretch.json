@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cat_Stretch",
+  "id": "02-cat-stretch",
+  "slug": "cat-stretch",
+  "display_name_zh": "貓式伸展",
+  "exercise_en": "cat stretch",
+  "variant_en": "quadruped spinal-flexion cat stretch",
+  "phase_en": "the held top position with the spine rounded upward, the abdomen drawn in, and the head dropped",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of both hand contacts, both knee contacts, rounded spine, dropped head, and tucked pelvis",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete is on both hands and both knees with the hands under the shoulders",
+    "the abdomen draws inward as the entire spine rounds upward from the lower back through the shoulders",
+    "the head and neck drop naturally between the shoulders",
+    "the hips remain over the knees while the elbows stay straight but soft"
+  ],
+  "equipment_cues_en": [
+    "the floor is the only support and all four hand-and-knee contacts remain grounded",
+    "no cable, bar, bench, pad, or machine is present"
+  ],
+  "load_path_en": "Bodyweight transfers through both palms and both knees into the floor while the rounded spine and dropped head express the static cat stretch.",
+  "must_show_en": [
+    "both hands and both knees grounded in a quadruped base",
+    "one continuous rounded arch through the lower back, shoulders, and neck",
+    "the head dropped toward the floor between the shoulders",
+    "the hips positioned over the knees rather than sitting back on the heels"
+  ],
+  "must_not_show_en": [
+    "a neutral tabletop, cow stretch with the back arched downward, or a quadruped plank",
+    "a child's pose with the hips on the heels",
+    "missing hand or knee contact, straight flat spine, or a floating body",
+    "any exercise equipment or standing posture"
+  ],
+  "confusion_set_en": [
+    "a cow stretch",
+    "a child's pose",
+    "a quadruped plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the held cat shape: both palms and knees stay on the floor, the whole spine forms one high rounded arch, the abdomen is tucked, and the head hangs down; do not render cow pose or child's pose."
+}

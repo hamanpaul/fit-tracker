@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a weighted pull-ups, specifically the overhand pull-up with a dip-belt weight.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top pull with the head above the bar, elbows down and back, feet suspended, and one plate hanging from the waist belt from a three-quarter front view that shows the overhead pull-up bar, both overhand hands, raised torso, dip belt chain, hanging plate, and airborne feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the body hangs with both feet off the ground and the torso slightly reclined with the chest lifted, both hands use a shoulder-width overhand grip while both elbows pull down and back toward the ribs, and the head rises above the bar and a compact weight hangs below the waist. Equipment geometry: one overhead pull-up bar connects to both hands and remains clear of the head and neck, a dip belt wraps the waist and a short chain suspends one weight plate below the pelvis, and the plate hangs freely below the body without touching the floor, bar, or legs. Load and contact path: The bar carries the body through both hands and shoulders while the waist belt transfers the hanging plate load into the suspended torso and legs.
+
+Identity cues that must remain visible: both overhand hands on one overhead bar with the head above it, a visible belt and chain from the waist to one hanging plate, and both feet airborne with no seat, pad, or floor support. The icon must be recognizable as a weighted pull-ups within three seconds and must not be confused with an unweighted pull-up, a weighted chin-up, and a weighted lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an unweighted pull-up, chin-up palms-up grip, lat pulldown, or hanging leg raise, the weight plate on the floor, held in a hand, or fused to a foot, and the bar passing through the head, disconnected hands, or one missing arm; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the dip belt, short chain, and single hanging plate readable below the waist while preserving the strict overhand top pull and airborne feet.

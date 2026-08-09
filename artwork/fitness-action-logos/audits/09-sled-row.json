@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-row.png",
+  "image_sha256": "1fdaa11e9aa8868054209dd8b8a01950718cdc92223440342f1cd87c505352ad",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing subject with both handles pulled to the lower ribs, both elbows behind the torso, and two lines leading to a sled."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two attached bent arms and hands, two legs, and both feet are visible without limb duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex behind the body, knees stay slightly bent, the torso remains upright, and shoulder-to-hand chains are mechanically plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two handles at the ribs connect through two continuous taut lines to two points on one loaded sled base with runners."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front standing body, paired cables, sled, plate stack, and floor contacts use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands receive cable tension at the lower ribs, elbows and shoulder blades retract, and both planted feet brace the standing body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both bent elbows, hands, legs, cable lines, sled attachments, and the torso at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded monochrome silhouette, simplified sled and plate treatment, and clean centered framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px both lower-rib handles, bent elbows, paired cables, planted stance, and sled remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels show no text, watermark, color, gradient, shadow, malformed glyph, or disconnected line."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright bent-elbow finish with handles at the ribs distinguishes this from the straight-arm reverse flye, seated row, pulldown, or unsupported cable row."
+    }
+  }
+}

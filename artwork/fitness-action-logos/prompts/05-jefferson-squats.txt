@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Jefferson squat, specifically the bottom barbell Jefferson squat with offset front-and-rear grips.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom squat position with the thighs near parallel, torso vertical, and the lengthwise bar suspended between the legs from a three-quarter front oblique view that reveals the bar running between the feet and the two hands gripping it at front and rear positions. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees and hips are deeply flexed with the thighs near parallel to the floor, the torso stays upright over the middle of the bar and the head remains lifted, and both feet are shoulder width apart with toes slightly turned out and knees tracking the toes. Equipment geometry: one straight barbell runs lengthwise between the feet rather than across the shoulders, the right hand grips the front section and the left hand grips the rear section in neutral alignment, and the bar is centered under the torso with balanced front and rear reach and visible ends outside the stance. Load and contact path: The two neutral hand grips suspend the lengthwise bar between the legs while the vertical torso transfers the load through both bent knees and planted feet.
+
+Identity cues that must remain visible: a barbell aligned front-to-back between the feet, one hand in front of the torso and the other hand behind it on the same bar, and a deep upright squat with both feet planted. The icon must be recognizable as a Jefferson squat within three seconds and must not be confused with a conventional barbell deadlift, a barbell front squat, and a Zercher squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bar across the shoulders or in a front rack, both hands on the same side of the body or a conventional deadlift stance, and a missing bar end, floating hands, or a one-legged squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The lengthwise bar and offset front/rear neutral grips are the identity cue: keep the bar between the feet and never place it across the shoulders.

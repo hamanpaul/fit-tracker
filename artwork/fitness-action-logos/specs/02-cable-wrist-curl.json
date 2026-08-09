@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Wrist_Curl",
+  "id": "02-cable-wrist-curl",
+  "slug": "cable-wrist-curl",
+  "display_name_zh": "纜繩-腕彎舉",
+  "exercise_en": "cable wrist curl",
+  "variant_en": "seated low-pulley straight-bar wrist curl",
+  "phase_en": "top contraction with both wrists flexed upward while the forearms rest motionless on the thighs",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the seated bench, forearms on thighs, hanging wrists, straight bar, and low pulley",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete sits on a flat bench with both forearms resting on the top of the thighs",
+    "both wrists extend just beyond the knees and flex upward at the top",
+    "the forearms remain stationary while only the wrists move",
+    "both hands use a narrow-to-shoulder-width supinated grip"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits in front of the flat bench",
+    "one straight bar attaches continuously to one taut low-pulley cable",
+    "both hands contact the same bar with palms facing up",
+    "the bar hangs just beyond the knees without lifting the forearms from the thighs"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and straight bar through both supinated hands into the flexing wrists and forearms, while the thighs and bench provide the fixed support.",
+  "must_show_en": [
+    "both forearms resting on the thighs with wrists beyond the knees",
+    "both hands on one straight bar with palms up",
+    "the wrists visibly flexed upward while the forearms stay still",
+    "one connected low-pulley cable and seated bench support"
+  ],
+  "must_not_show_en": [
+    "a biceps curl with the elbows moving",
+    "a reverse wrist curl with palms down",
+    "forearms lifting from the thighs, disconnected cable, missing bench, or bar through the knees"
+  ],
+  "confusion_set_en": [
+    "a barbell wrist curl",
+    "a cable biceps curl",
+    "a reverse wrist curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the thigh-supported forearms and hanging wrists prominent; show the same straight bar on one low-pulley cable with palms up and only the wrists curled upward."
+}

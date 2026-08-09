@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing lateral stretch, specifically the one-arm-overhead side-bend hold.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static side-bend hold with one hand behind the head and the opposite hand on the hip from three-quarter front view showing both feet, one hand on the hip, the other hand behind the head, and the torso inclining sideways. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet take a slightly wider-than-hip stance with both knees softly bent, one arm reaches overhead with its hand placed behind the head, the opposite hand rests on the same-side hip while the torso bends to that side, and both legs continue to share the floor weight without the hip collapsing outward. Equipment geometry: no external equipment is used, and the only hand contacts are one hand behind the head and one hand on the hip. Load and contact path: Body weight transfers evenly through both planted feet while the hand on the hip stabilizes the trunk and the opposite arm lengthens the lateral side during the bend.
+
+Identity cues that must remain visible: one hand clearly behind the head and the other on the hip, a visible side bend through the ribs and waist, both knees, legs, and feet grounded in a wide stance, and a static no-equipment stretch rather than a loaded side exercise. The icon must be recognizable as a standing lateral stretch within three seconds and must not be confused with a standing oblique crunch, a standing overhead side bend with a dumbbell, and a standing hip flexor stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a straight overhead reach with no side bend, a dumbbell, cable, barbell, or support post, a seated, kneeling, or one-leg balance posture, and a crunch with both hands behind the head or a forward fold; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one hand behind the head, the opposite hand on the hip, and an unmistakable lateral trunk bend while both feet remain planted. Keep the stretch unloaded and static; do not put both hands behind the head.

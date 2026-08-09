@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upward-stretch.png",
+  "image_sha256": "762c26e3ead19388d71b8ffea6c6bde968bf31a8edcf979d3e5210d999dd0277",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the centered figure stands with both palms joined directly overhead and both arms reaching upward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, upright torso, two arm paths meeting at the palms, two legs, and two planted feet are visible without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and shoulders extend in a coherent overhead line, the spine stays upright, and the knees and ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support is present; the only hand contact is palm-to-palm above the head and both feet contact the ground."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, joined hands, straight arms, torso, and bilateral feet remain in one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the static stance while the joined palms reach upward without a weight, cable, wall, or bench load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arms, overhead palm contact, head, shoulders, legs, and feet readable in both actual-pixel views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the canonical smooth black pictogram, sparse white cuts, featureless head, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the overhead joined hands, long arms, upright torso, and two planted feet remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither view contains text, watermark, color, gradient, shadow, equipment artifact, malformed glyph, or extra limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The palm-to-palm overhead reach and unloaded stance distinguish this from an upper-back stretch, triceps side stretch, and shoulder press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-push-multiple-response.png",
+  "image_sha256": "727b1104ade7740756410be35b0dc7b47fa4272e86ce52bd91ec6f76e0688db5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The kneeling forward-catch recovery after a medicine-ball chest push is clear, with the ball at a plain wall target."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two knees, and both lower legs are continuous with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows support a controlled forward catch, both knees stay planted, and the torso leans toward the target."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round medicine ball visibly contacts a single plain wall target ahead of the kneeling athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The kneeling body, two floor hands, wall target, and ball share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the floor, both knees brace the floor, and the ball is separated forward at the wall after the pass."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep both arms, hands, knees, ball, and wall distinct without arrows or motion marks."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the kneeling catch, two floor hands, wall, and ball remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, bursts, color, decorative scene, malformed glyph, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball at the wall plus both-hand kneeling recovery distinguishes this from a kneeling push-up or static chest-pass setup."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

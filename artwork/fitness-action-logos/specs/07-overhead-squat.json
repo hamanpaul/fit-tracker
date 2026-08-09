@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-squat",
+  "slug": "overhead-squat",
+  "source_exercise_id": "Overhead_Squat",
+  "display_name_zh": "槓鈴-過頭蹲",
+  "exercise_en": "barbell overhead squat",
+  "variant_en": "wide-grip barbell overhead squat",
+  "phase_en": "the bottom squat position with the barbell locked overhead and slightly behind the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a wide-stance athlete squatting under a barbell held overhead",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hips and knees are deeply flexed with both feet planted wider than shoulder width",
+    "the torso stays braced and relatively upright while the bar remains overhead",
+    "both elbows are fully extended and the head remains clear beneath the bar"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held with a wide pronated grip above and slightly behind the head",
+    "both hands contact the same bar and matching plate stacks align on its transverse axis",
+    "the bar path stays clear of the skull and neck while the arms remain locked"
+  ],
+  "load_path_en": "The barbell rests in both locked hands above the shoulders, transfers through the braced torso and flexed hips and knees, and reaches the ground through both planted feet.",
+  "must_show_en": [
+    "both arms straight overhead with the bar slightly behind the head",
+    "a deep squat with both knees tracking over both planted feet",
+    "both hands and both matching barbell plate stacks in one three-quarter perspective"
+  ],
+  "must_not_show_en": [
+    "a front-rack squat, a barbell press, or a snatch catch with one bent elbow",
+    "the bar passing through the head or neck or resting across the shoulders",
+    "a missing foot, a narrow stance, or a pure side body combined with a full front-view bar"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a barbell front squat",
+    "a standing overhead press",
+    "a snatch catch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the wide-grip barbell clearly overhead and slightly behind the head with both elbows locked, while the hips and knees are visibly deep in the squat. Show both plate stacks in one coherent three-quarter perspective and never place the bar in front-rack position."
+}

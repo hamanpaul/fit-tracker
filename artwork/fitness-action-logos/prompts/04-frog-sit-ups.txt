@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a frog sit-ups, specifically the partial supine frog sit-up with the soles touching and knees wide.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top quarter sit-up with the trunk curled off the floor from a three-quarter front floor view that shows the supported pelvis, wide bent knees, touching soles forming a diamond, and crossed arms over the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the lower back and pelvis remain on the floor while the upper torso curls upward in a short sit-up, both hips and knees are flexed outward with the knees wide and the soles of both feet pressed together, the two thighs and lower legs form a readable diamond-shaped frog position, and both forearms cross over the chest with each hand touching the opposite shoulder. Equipment geometry: the floor or thin mat supports the pelvis and lower back, and no bench, ball, anchor, or weight interrupts the open leg diamond. Load and contact path: The floor supports the pelvis and lower back while the abdominal contraction curls the ribcage toward the touching soles without lifting the hips or changing the frog-leg contact.
+
+Identity cues that must remain visible: both soles touching at the center with both knees wide, a short upper-torso curl while the pelvis stays on the floor, and crossed arms over the chest and a clear diamond-shaped leg position. The icon must be recognizable as a frog sit-ups within three seconds and must not be confused with a conventional sit-up, a butterfly stretch, a floor crunch, and a V-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: straight legs, feet apart, or a standard knees-together sit-up, hands behind the head, a hanging leg raise, or a V-up, and a bench, exercise ball, cable, or elevated pelvis; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the frog identity dominant: soles touch, knees open into a diamond, arms cross the chest, and only the upper torso curls off the floor. Keep the pelvis grounded and do not turn it into a full sit-up.

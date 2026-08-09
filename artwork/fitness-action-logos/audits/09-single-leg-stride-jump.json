@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-stride-jump.png",
+  "image_sha256": "1051907fece6ccc839ff2b82d4d0662260e7e0c56b31af88d27fd6bdb0f0166a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a subject airborne above one box, with one leg reaching back toward the box, the opposite knee driven high, and both arms swinging upward in a single-leg stride jump."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two raised arms, two separated legs, and both feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The rear reaching leg, high flexed opposite knee, extended hips, and raised arm chains form a coherent airborne takeoff posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low rectangular box has a readable top and side faces below the takeoff line; no second obstacle or body contact is present in flight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view airborne body, box planes, and floor use one consistent projection with no conflicting apparatus angle."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The extended leg reaches back along the prior box push-off path while both feet are airborne and the raised arms carry the upward drive."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both arms, the high knee, the rear leg, both feet, and the box at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon maintains the series bold rounded human silhouette, simple box geometry, white background, and restrained separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the box, airborne body, high knee, rear-reaching leg, and upward arms remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white body and box geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-leg rear reach toward the box, high opposite knee, and upward arm drive distinguish this from a two-foot box jump, high-knee jump, or static push-off."
+    }
+  }
+}

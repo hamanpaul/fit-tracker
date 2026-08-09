@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-kettlebell-push-press",
+  "source_exercise_id": "Double_Kettlebell_Push_Press",
+  "slug": "double-kettlebell-push-press",
+  "display_name_zh": "壺鈴-雙借力推舉",
+  "exercise_en": "double kettlebell push press",
+  "variant_en": "a two-kettlebell push press with a shallow leg dip and both feet kept parallel",
+  "phase_en": "the overhead lockout immediately after the shallow dip and leg drive, with both feet parallel and knees softly unlocked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing two kettlebells overhead, a compact dip-and-drive stance, and both feet aligned without a split",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both kettlebells travel from the shoulders overhead as the knees and hips provide a small synchronized dip and drive",
+    "the torso stays upright and both feet remain parallel on the same floor line",
+    "both arms finish extended overhead with the hands under separate kettlebell handles"
+  ],
+  "equipment_cues_en": [
+    "two kettlebells with distinct handles and rounded bodies are held overhead without a bar",
+    "both feet visibly share a parallel stance with no forward-back split",
+    "the shoulder rack and short leg-drive geometry remain readable in one compact pose"
+  ],
+  "load_path_en": "The parallel feet and brief knee-hip drive transfer force from the floor through the torso and arms into both overhead kettlebells.",
+  "must_show_en": [
+    "two kettlebells at overhead lockout",
+    "both feet parallel with a shallow knee bend rather than a split stance",
+    "an upright trunk and two separate hand-to-handle contacts"
+  ],
+  "must_not_show_en": [
+    "a split jerk with one foot forward",
+    "a strict press with straight legs and no dip",
+    "a barbell press, one kettlebell, or kettlebells resting on the shoulders"
+  ],
+  "confusion_set_en": [
+    "a double kettlebell jerk",
+    "a strict double-kettlebell press",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both feet on one parallel line and a subtle synchronized knee dip; do not introduce a split catch or a barbell."
+}

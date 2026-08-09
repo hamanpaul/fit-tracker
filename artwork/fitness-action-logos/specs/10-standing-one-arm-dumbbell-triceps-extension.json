@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-one-arm-dumbbell-triceps-extension",
+  "source_exercise_id": "Standing_One-Arm_Dumbbell_Triceps_Extension",
+  "slug": "standing-one-arm-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(站姿單手)",
+  "exercise_en": "standing one-arm dumbbell triceps extension",
+  "variant_en": "single-dumbbell overhead extension",
+  "phase_en": "top lockout with one dumbbell overhead in the working hand",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing one dumbbell above the head, one vertical working arm, the free arm down at the side, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "the working upper arm remains close to the head and points vertically upward",
+    "the working elbow is extended at the top while the free arm hangs empty beside the body",
+    "the hips, knees, and ankles remain still without a lean, split, or press dip"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is held in the working hand above the head",
+    "the dumbbell follows one vertical hand-to-shoulder load path with no second weight",
+    "the free hand is empty and clearly separate from the dumbbell"
+  ],
+  "load_path_en": "The single dumbbell loads the working hand through the extended elbow and triceps into the shoulder and braced trunk, while both feet transfer body weight to the floor.",
+  "must_show_en": [
+    "one dumbbell only above the head",
+    "one straight working arm close to the head with a visible hand contact",
+    "the free hand and arm empty at the side",
+    "both feet and the upright standing posture"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, or a cable",
+    "a two-arm overhead extension or a shoulder press",
+    "the free hand gripping the weight or a second implement",
+    "a seated, kneeling, split, bent-over, or leaning stance"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell triceps extension",
+    "a standing one-arm cable triceps extension",
+    "a standing one-arm dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single-arm identity explicit: one dumbbell, one straight arm beside the head, and the free arm visibly empty at the side. Keep the torso upright and do not add a second weight or a shoulder-press dip."
+}

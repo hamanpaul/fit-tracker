@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Reverse_Crunch",
+  "id": "02-cable-reverse-crunch",
+  "slug": "cable-reverse-crunch",
+  "display_name_zh": "纜繩-捲腹(反向)",
+  "exercise_en": "cable reverse crunch",
+  "variant_en": "supine low-pulley ankle-strap reverse crunch",
+  "phase_en": "top contraction with both knees drawn toward the torso and the hips lifted from the mat",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the supine mat body, bent legs, lifted hips, and low-pulley ankle connection",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine on a mat with both hands behind the head",
+    "both knees start bent near ninety degrees and draw inward toward the torso",
+    "the pelvis curls upward so the hips visibly lift from the floor",
+    "the shoulders and upper back remain supported while the legs move as one unit"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits in line with the feet beyond the mat",
+    "one taut cable connects the low pulley to an ankle strap spanning the ankles",
+    "both ankles visibly contact the same strap while the knees stay bent",
+    "the cable follows the leg axis without crossing the torso"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and ankle strap through both ankles into the curling hips and abdominals, while the mat and upper back provide the supine support.",
+  "must_show_en": [
+    "a supine body on a mat with both hands behind the head",
+    "both knees pulled inward and the hips lifted in the reverse-crunch phase",
+    "one connected low-pulley cable with an ankle strap contacting both ankles"
+  ],
+  "must_not_show_en": [
+    "shoulders lifting into a standard crunch or sit-up",
+    "a hanging knee raise or a cable crunch at the upper body",
+    "two unrelated cables, a loose ankle strap, or cable through the torso",
+    "missing mat, hand, knee, ankle, or hip support"
+  ],
+  "confusion_set_en": [
+    "a hanging knee raise",
+    "a kneeling cable crunch",
+    "a standard floor reverse crunch without a cable"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the upper back on the mat and lift the hips as both ninety-degree knees curl toward the torso; show one low-pulley cable connected to an ankle strap across both ankles."
+}

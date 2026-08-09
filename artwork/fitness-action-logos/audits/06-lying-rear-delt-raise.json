@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-rear-delt-raise.png",
+  "image_sha256": "dd2164677a4d6c7e05419f7094bb033c01ed5e857e7e383a06e00f747fe9bf6e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示胸腹俯臥平凳、雙臂向兩側抬至肩高並各握一顆啞鈴；128px 仍能辨識 prone rear-delt raise。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、胸腹、左右臂、雙手、雙腿和雙腳均有獨立輪廓，左右啞鈴各自接在一隻手上，未見缺肢或黏合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩外展至近水平、兩肘保持輕微屈曲，腕與啞鈴在左右對稱路徑上；胸腹與髖膝保持凳面支撐。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩顆啞鈴各有獨立握把與外側重量片，沒有橫桿把兩顆重量連在一起；平凳由兩組支架和底腳支撐。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、平凳、兩側啞鈴及底腳採一致三分之四後側投影，雙臂的前後深度與重量大小一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手各自沿肩關節外展路徑承托啞鈴，胸腹與骨盆把反力傳入平凳，兩側重量沒有浮離握把。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開雙臂、軀幹、凳面和雙腿，左右手/啞鈴接觸點完全可辨，沒有被凳子或身體吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人物、啞鈴和凳架、純白背景、無場景與均衡留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留俯臥平凳、雙臂水平張開和兩顆分離啞鈴等 rear-delt identity cues。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、邊框、陰影、漸層、彩色雜訊或不規則重量片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙臂外展、雙啞鈴、胸腹貼凳且肘未拉向肋骨，區別 one-arm lateral raise、prone row 與 seated rear-delt raise。"
+    }
+  }
+}

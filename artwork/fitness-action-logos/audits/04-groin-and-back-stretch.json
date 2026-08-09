@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-groin-and-back-stretch.png",
+  "image_sha256": "bf38ebf523a0015aec04bd23948c013a6c3074dfdfa8f5b344b59d01d50fecd0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a seated butterfly groin and back stretch with a forward-curled torso and hands behind the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, curled torso, both arms and hands, both thighs, knees, lower legs, and joined feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips externally rotate, knees open, soles meet, elbows point inward, and the spine curls forward."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the pose relies only on the athlete and floor contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body and floor contact use coherent bilateral scale and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and feet contact the floor, the hands support the head, and elbows press inside the open thighs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the interlocked hands, head, elbows, thighs, open knees, and joined soles."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with rounded anatomy and a clean square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated butterfly base, hands behind head, open knees, and forward curl remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain only crisp black and white anatomy with no text, watermark, color, gradient, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The joined soles, wide open knees, elbows inside thighs, and hands behind head distinguish this from a seated fold or crunch."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bench-press-with-bands",
+  "source_exercise_id": "Bench_Press_-_With_Bands",
+  "slug": "bench-press-with-bands",
+  "display_name_zh": "彈力帶-臥推(彈力帶)",
+  "exercise_en": "resistance-band bench press",
+  "variant_en": "flat-bench resistance-band chest press using two handles anchored under the bench",
+  "phase_en": "the bottom press position with both elbows bent near 90 degrees and the handles at mid-chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the supine body on a flat bench, two separate hand handles at the chest, and two taut bands running to anchors beneath the head end",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and upper back lie on a flat bench with both feet planted on the floor",
+    "both elbows flex near 90 degrees as the upper arms open from the chest and the wrists stay neutral",
+    "both hands remain visibly separate at mid-chest rather than sharing a bar"
+  ],
+  "equipment_cues_en": [
+    "two separate resistance-band handles are held by the two hands at the same chest height",
+    "two continuous bands run from the handles down and rearward to secure anchors under the head-end bench leg",
+    "the bands remain taut and visible without crossing the torso, neck, or elbows"
+  ],
+  "load_path_en": "Each hand presses against one taut band handle while the bands pull continuously toward their under-bench anchors and the bench supports the back and head.",
+  "must_show_en": [
+    "a flat bench with a supine body and both feet planted",
+    "two distinct handles in two hands at mid-chest with both elbows bent",
+    "two continuous taut bands visibly connected from the handles to the under-bench anchor"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbells, disconnected bands, or handles without an anchor path",
+    "bands passing through the torso, neck, elbows, or bench without a visible attachment",
+    "an upright standing band press, a cable machine, or one merged hand"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a cable chest press",
+    "a dumbbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "This is a handle-and-band press, not a barbell: show two separate handles, two taut continuous bands, and both bands terminating at a visible anchor under the head-end leg of the flat bench."
+}

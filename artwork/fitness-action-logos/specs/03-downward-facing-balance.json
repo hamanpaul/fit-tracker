@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-downward-facing-balance",
+  "source_exercise_id": "Downward_Facing_Balance",
+  "slug": "downward-facing-balance",
+  "display_name_zh": "抗力球-面朝下平衡",
+  "exercise_en": "downward facing balance",
+  "variant_en": "a prone balance over one exercise ball with hands walking forward on the floor and both legs lifted",
+  "phase_en": "the extended balance position with the abdomen supported on the exercise ball, elbows and knees straight, and both feet raised",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing one round exercise ball under the abdomen, both hands on the floor ahead, and both legs extended and lifted behind",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the abdomen and pelvis rest on one exercise ball while the shoulders reach forward to the floor",
+    "both elbows and knees remain extended with the torso and legs forming a long near-horizontal line",
+    "both legs lift clear of the floor behind the ball while the head faces down"
+  ],
+  "equipment_cues_en": [
+    "one large round exercise ball visibly contacts the underside of the abdomen",
+    "both hands are planted on the floor ahead of the ball with the arms straight",
+    "both feet are elevated behind the ball and no second ball or platform is present"
+  ],
+  "load_path_en": "The exercise ball supports the abdomen while both hands and shoulders brace against the floor; the lifted legs remain unsupported and counterbalance the forward reach.",
+  "must_show_en": [
+    "one ball under the abdomen",
+    "both hands on the floor in front of the ball",
+    "both extended legs lifted behind with feet off the floor"
+  ],
+  "must_not_show_en": [
+    "a push-up or plank with the torso off the ball",
+    "knees or feet resting on the ball, legs on the floor, or a supine pose",
+    "a second ball, a bench, or bent elbows and knees"
+  ],
+  "confusion_set_en": [
+    "a stability-ball plank",
+    "a floor Superman",
+    "a stability-ball rollout"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the round ball-to-abdomen contact and the two lifted legs unmistakable; keep the hands forward on the floor and the head facing down."
+}

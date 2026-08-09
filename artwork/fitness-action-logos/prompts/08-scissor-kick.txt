@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a scissor kick, specifically the supine alternating straight-leg scissor position.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one leg raised about forty-five degrees while the opposite straight leg hovers just above the floor from a clean side view that separates the supine torso, both long slightly bent legs at opposite heights, stationary arms beside the body, and low floor clearance. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, neck, and back stay connected against the floor, both arms remain long and stationary beside the torso with palms down, and one leg rises while the opposite leg lowers close to the floor with both knees softly bent. Equipment geometry: the plain floor or mat is the only support beneath the supine back and arms. Load and contact path: The abdominal brace keeps the lower back grounded while both legs alternate in opposite scissor paths and the arms stabilize against the floor.
+
+Identity cues that must remain visible: two long legs at clearly opposite heights, one heel low and hovering just above the floor while the other leg rises, and both arms stationary beside the supine torso. The icon must be recognizable as a scissor kick within three seconds and must not be confused with flutter kick, leg raise, and bicycle crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both legs raised together, bicycle pedaling, or a bent-knee crunch, a floating lower back, missing arm, or feet touching an object, and a straight-leg V-up, bar, cable, or exercise ball; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the side silhouette to show the unmistakable opposite-height scissor legs and low heel clearance while both palms remain grounded and still.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-oblique-crunch.png",
+  "image_sha256": "1c144f29a1f520e535744d90c00068d25a2417992198898fbb2afe49823d8431",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a compact torso rotation on a visibly declined bench, with the right elbow reaching diagonally toward the opposite knee."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, two arms in distinct positions, two bent legs, and both lower-leg/foot contacts at the bench restraint are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine is curled and rotated, the reaching elbow and opposite knee form a coherent diagonal, and the free arm rests on the thigh."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The declined pad, support frame, and foot-end roller are continuous and the body is seated on the pad rather than floating."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bench slope, roller, and support legs share one three-quarter foot-end projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The abdominal curl and rotation move the torso while the back and secured legs contact the decline bench; no external weight is used."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the torso, both thighs, the diagonal arm, and the bench despite the curled overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established black rounded silhouette, featureless head, restrained white cuts, white background, and safe square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the declined bench, curled asymmetric torso, raised arm, and opposite-knee diagonal remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The PNG has no text, border, color, gradient, shadow, scenery, malformed glyph, or stray equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-hand-behind-head/one-hand-on-thigh asymmetry and elbow-to-opposite-knee twist distinguish it from a symmetric decline crunch or full sit-up."
+    }
+  }
+}

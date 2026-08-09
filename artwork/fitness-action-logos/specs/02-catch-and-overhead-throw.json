@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Catch_and_Overhead_Throw",
+  "id": "02-catch-and-overhead-throw",
+  "slug": "catch-and-overhead-throw",
+  "display_name_zh": "藥球-接過頭拋擲",
+  "exercise_en": "catch and overhead throw",
+  "variant_en": "standing two-hand medicine-ball overhead throw wind-up",
+  "phase_en": "the late wind-up with the medicine ball held behind the head, both elbows bent, and the torso extended before the forward throw",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the standing athlete facing a plain wall target, the medicine ball behind the head, and both hands preparing the overhead throw",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands facing forward toward a plain wall target with both feet planted in a stable stance",
+    "both hands hold one medicine ball behind and slightly above the head with the elbows bent",
+    "the chest opens and the torso extends slightly during the late wind-up",
+    "the shoulders and trunk are loaded to drive the ball forward in the next phase"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is continuously held by both hands behind the head",
+    "the ball is clearly separated from the head and neck and has no cable, bar, or handle",
+    "a simple vertical wall target sits in front of the athlete without becoming a background scene",
+    "the floor supports both planted feet while the throw path points forward toward the wall"
+  ],
+  "load_path_en": "The medicine ball loads both hands, bent elbows, shoulders, and extended trunk behind the head, with both feet bracing against the floor for the forward overhead throw.",
+  "must_show_en": [
+    "one medicine ball held behind the head by both clearly contacting hands",
+    "bent elbows and a slightly extended standing torso facing the forward target",
+    "both feet planted and the forward throw direction readable",
+    "a plain wall target separated from the body and ball"
+  ],
+  "must_not_show_en": [
+    "a ball passing through the head, neck, or torso",
+    "a one-hand throw, chest pass, overhead press, or pullover",
+    "a released ball with no hand contact in the wind-up phase",
+    "a partner or scene clutter, cable, barbell, or missing foot support"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball chest pass",
+    "a medicine-ball overhead press",
+    "a dumbbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both hands visibly wrapped around one medicine ball behind the head, with the ball clear of the neck and both elbows bent; show the forward-facing wall target and planted feet so the overhead-throw wind-up is unmistakable."
+}
