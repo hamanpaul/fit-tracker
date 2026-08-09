@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 11,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Zercher_Squats",
     "Zottman_Curl",
     "Zottman_Preacher_Curl"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "11-straight-arm-pulldown",
+      "source_exercise_id": "Straight-Arm_Pulldown"
+    },
+    {
+      "logo_id": "11-straight-bar-bench-mid-rows",
+      "source_exercise_id": "Straight_Bar_Bench_Mid_Rows"
+    },
+    {
+      "logo_id": "11-straight-raises-on-incline-bench",
+      "source_exercise_id": "Straight_Raises_on_Incline_Bench"
+    },
+    {
+      "logo_id": "11-stride-jump-crossover",
+      "source_exercise_id": "Stride_Jump_Crossover"
+    },
+    {
+      "logo_id": "11-sumo-deadlift",
+      "source_exercise_id": "Sumo_Deadlift"
+    },
+    {
+      "logo_id": "11-sumo-deadlift-with-bands",
+      "source_exercise_id": "Sumo_Deadlift_with_Bands"
+    },
+    {
+      "logo_id": "11-sumo-deadlift-with-chains",
+      "source_exercise_id": "Sumo_Deadlift_with_Chains"
+    },
+    {
+      "logo_id": "11-superman",
+      "source_exercise_id": "Superman"
+    },
+    {
+      "logo_id": "11-supine-chest-throw",
+      "source_exercise_id": "Supine_Chest_Throw"
+    },
+    {
+      "logo_id": "11-supine-one-arm-overhead-throw",
+      "source_exercise_id": "Supine_One-Arm_Overhead_Throw"
+    },
+    {
+      "logo_id": "11-supine-two-arm-overhead-throw",
+      "source_exercise_id": "Supine_Two-Arm_Overhead_Throw"
+    },
+    {
+      "logo_id": "11-suspended-fallout",
+      "source_exercise_id": "Suspended_Fallout"
+    },
+    {
+      "logo_id": "11-suspended-push-up",
+      "source_exercise_id": "Suspended_Push-Up"
+    },
+    {
+      "logo_id": "11-suspended-reverse-crunch",
+      "source_exercise_id": "Suspended_Reverse_Crunch"
+    },
+    {
+      "logo_id": "11-suspended-row",
+      "source_exercise_id": "Suspended_Row"
+    },
+    {
+      "logo_id": "11-suspended-split-squat",
+      "source_exercise_id": "Suspended_Split_Squat"
+    },
+    {
+      "logo_id": "11-svend-press",
+      "source_exercise_id": "Svend_Press"
+    },
+    {
+      "logo_id": "11-t-bar-row-with-handle",
+      "source_exercise_id": "T-Bar_Row_with_Handle"
+    },
+    {
+      "logo_id": "11-tate-press",
+      "source_exercise_id": "Tate_Press"
+    },
+    {
+      "logo_id": "11-the-straddle",
+      "source_exercise_id": "The_Straddle"
+    },
+    {
+      "logo_id": "11-thigh-abductor",
+      "source_exercise_id": "Thigh_Abductor"
+    },
+    {
+      "logo_id": "11-thigh-adductor",
+      "source_exercise_id": "Thigh_Adductor"
+    },
+    {
+      "logo_id": "11-tire-flip",
+      "source_exercise_id": "Tire_Flip"
+    },
+    {
+      "logo_id": "11-toe-touchers",
+      "source_exercise_id": "Toe_Touchers"
+    },
+    {
+      "logo_id": "11-torso-rotation",
+      "source_exercise_id": "Torso_Rotation"
+    },
+    {
+      "logo_id": "11-trail-running-walking",
+      "source_exercise_id": "Trail_Running_Walking"
+    },
+    {
+      "logo_id": "11-trap-bar-deadlift",
+      "source_exercise_id": "Trap_Bar_Deadlift"
+    },
+    {
+      "logo_id": "11-tricep-dumbbell-kickback",
+      "source_exercise_id": "Tricep_Dumbbell_Kickback"
+    },
+    {
+      "logo_id": "11-tricep-side-stretch",
+      "source_exercise_id": "Tricep_Side_Stretch"
+    },
+    {
+      "logo_id": "11-triceps-overhead-extension-with-rope",
+      "source_exercise_id": "Triceps_Overhead_Extension_with_Rope"
+    },
+    {
+      "logo_id": "11-triceps-pushdown",
+      "source_exercise_id": "Triceps_Pushdown"
+    },
+    {
+      "logo_id": "11-triceps-pushdown-rope-attachment",
+      "source_exercise_id": "Triceps_Pushdown_-_Rope_Attachment"
+    },
+    {
+      "logo_id": "11-triceps-pushdown-v-bar-attachment",
+      "source_exercise_id": "Triceps_Pushdown_-_V-Bar_Attachment"
+    },
+    {
+      "logo_id": "11-triceps-stretch",
+      "source_exercise_id": "Triceps_Stretch"
+    },
+    {
+      "logo_id": "11-tuck-crunch",
+      "source_exercise_id": "Tuck_Crunch"
+    },
+    {
+      "logo_id": "11-two-arm-dumbbell-preacher-curl",
+      "source_exercise_id": "Two-Arm_Dumbbell_Preacher_Curl"
+    },
+    {
+      "logo_id": "11-two-arm-kettlebell-clean",
+      "source_exercise_id": "Two-Arm_Kettlebell_Clean"
+    },
+    {
+      "logo_id": "11-two-arm-kettlebell-jerk",
+      "source_exercise_id": "Two-Arm_Kettlebell_Jerk"
+    },
+    {
+      "logo_id": "11-two-arm-kettlebell-military-press",
+      "source_exercise_id": "Two-Arm_Kettlebell_Military_Press"
+    },
+    {
+      "logo_id": "11-two-arm-kettlebell-row",
+      "source_exercise_id": "Two-Arm_Kettlebell_Row"
+    },
+    {
+      "logo_id": "11-underhand-cable-pulldowns",
+      "source_exercise_id": "Underhand_Cable_Pulldowns"
+    },
+    {
+      "logo_id": "11-upper-back-leg-grab",
+      "source_exercise_id": "Upper_Back-Leg_Grab"
+    },
+    {
+      "logo_id": "11-upper-back-stretch",
+      "source_exercise_id": "Upper_Back_Stretch"
+    },
+    {
+      "logo_id": "11-upright-barbell-row",
+      "source_exercise_id": "Upright_Barbell_Row"
+    },
+    {
+      "logo_id": "11-upright-cable-row",
+      "source_exercise_id": "Upright_Cable_Row"
+    },
+    {
+      "logo_id": "11-upright-row-with-bands",
+      "source_exercise_id": "Upright_Row_-_With_Bands"
+    },
+    {
+      "logo_id": "11-upward-stretch",
+      "source_exercise_id": "Upward_Stretch"
+    },
+    {
+      "logo_id": "11-v-bar-pulldown",
+      "source_exercise_id": "V-Bar_Pulldown"
+    },
+    {
+      "logo_id": "11-v-bar-pullup",
+      "source_exercise_id": "V-Bar_Pullup"
+    },
+    {
+      "logo_id": "11-vertical-swing",
+      "source_exercise_id": "Vertical_Swing"
+    },
+    {
+      "logo_id": "11-walking-treadmill",
+      "source_exercise_id": "Walking_Treadmill"
+    },
+    {
+      "logo_id": "11-weighted-ball-hyperextension",
+      "source_exercise_id": "Weighted_Ball_Hyperextension"
+    },
+    {
+      "logo_id": "11-weighted-ball-side-bend",
+      "source_exercise_id": "Weighted_Ball_Side_Bend"
+    },
+    {
+      "logo_id": "11-weighted-bench-dip",
+      "source_exercise_id": "Weighted_Bench_Dip"
+    },
+    {
+      "logo_id": "11-weighted-crunches",
+      "source_exercise_id": "Weighted_Crunches"
+    },
+    {
+      "logo_id": "11-weighted-jump-squat",
+      "source_exercise_id": "Weighted_Jump_Squat"
+    },
+    {
+      "logo_id": "11-weighted-pull-ups",
+      "source_exercise_id": "Weighted_Pull_Ups"
+    },
+    {
+      "logo_id": "11-weighted-sissy-squat",
+      "source_exercise_id": "Weighted_Sissy_Squat"
+    },
+    {
+      "logo_id": "11-weighted-sit-ups-with-bands",
+      "source_exercise_id": "Weighted_Sit-Ups_-_With_Bands"
+    },
+    {
+      "logo_id": "11-weighted-squat",
+      "source_exercise_id": "Weighted_Squat"
+    },
+    {
+      "logo_id": "11-wide-grip-barbell-bench-press",
+      "source_exercise_id": "Wide-Grip_Barbell_Bench_Press"
+    },
+    {
+      "logo_id": "11-wide-grip-decline-barbell-bench-press",
+      "source_exercise_id": "Wide-Grip_Decline_Barbell_Bench_Press"
+    },
+    {
+      "logo_id": "11-wide-grip-decline-barbell-pullover",
+      "source_exercise_id": "Wide-Grip_Decline_Barbell_Pullover"
+    },
+    {
+      "logo_id": "11-wide-grip-lat-pulldown",
+      "source_exercise_id": "Wide-Grip_Lat_Pulldown"
+    },
+    {
+      "logo_id": "11-wide-grip-pulldown-behind-the-neck",
+      "source_exercise_id": "Wide-Grip_Pulldown_Behind_The_Neck"
+    },
+    {
+      "logo_id": "11-wide-grip-rear-pull-up",
+      "source_exercise_id": "Wide-Grip_Rear_Pull-Up"
+    },
+    {
+      "logo_id": "11-wide-grip-standing-barbell-curl",
+      "source_exercise_id": "Wide-Grip_Standing_Barbell_Curl"
+    },
+    {
+      "logo_id": "11-wide-stance-barbell-squat",
+      "source_exercise_id": "Wide_Stance_Barbell_Squat"
+    },
+    {
+      "logo_id": "11-wide-stance-stiff-legs",
+      "source_exercise_id": "Wide_Stance_Stiff_Legs"
+    },
+    {
+      "logo_id": "11-wind-sprints",
+      "source_exercise_id": "Wind_Sprints"
+    },
+    {
+      "logo_id": "11-windmills",
+      "source_exercise_id": "Windmills"
+    },
+    {
+      "logo_id": "11-worlds-greatest-stretch",
+      "source_exercise_id": "Worlds_Greatest_Stretch"
+    },
+    {
+      "logo_id": "11-wrist-circles",
+      "source_exercise_id": "Wrist_Circles"
+    },
+    {
+      "logo_id": "11-wrist-roller",
+      "source_exercise_id": "Wrist_Roller"
+    },
+    {
+      "logo_id": "11-wrist-rotations-with-straight-bar",
+      "source_exercise_id": "Wrist_Rotations_with_Straight_Bar"
+    },
+    {
+      "logo_id": "11-yoke-walk",
+      "source_exercise_id": "Yoke_Walk"
+    },
+    {
+      "logo_id": "11-zercher-squats",
+      "source_exercise_id": "Zercher_Squats"
+    },
+    {
+      "logo_id": "11-zottman-curl",
+      "source_exercise_id": "Zottman_Curl"
+    },
+    {
+      "logo_id": "11-zottman-preacher-curl",
+      "source_exercise_id": "Zottman_Preacher_Curl"
+    }
   ],
   "exercises": [
     {

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 9,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Smith_Machine_Stiff-Legged_Deadlift",
     "Smith_Machine_Upright_Row",
     "Smith_Single-Leg_Split_Squat"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "09-seated-floor-hamstring-stretch",
+      "source_exercise_id": "Seated_Floor_Hamstring_Stretch"
+    },
+    {
+      "logo_id": "09-seated-front-deltoid",
+      "source_exercise_id": "Seated_Front_Deltoid"
+    },
+    {
+      "logo_id": "09-seated-glute",
+      "source_exercise_id": "Seated_Glute"
+    },
+    {
+      "logo_id": "09-seated-good-mornings",
+      "source_exercise_id": "Seated_Good_Mornings"
+    },
+    {
+      "logo_id": "09-seated-hamstring",
+      "source_exercise_id": "Seated_Hamstring"
+    },
+    {
+      "logo_id": "09-seated-hamstring-and-calf-stretch",
+      "source_exercise_id": "Seated_Hamstring_and_Calf_Stretch"
+    },
+    {
+      "logo_id": "09-seated-head-harness-neck-resistance",
+      "source_exercise_id": "Seated_Head_Harness_Neck_Resistance"
+    },
+    {
+      "logo_id": "09-seated-leg-curl",
+      "source_exercise_id": "Seated_Leg_Curl"
+    },
+    {
+      "logo_id": "09-seated-leg-tucks",
+      "source_exercise_id": "Seated_Leg_Tucks"
+    },
+    {
+      "logo_id": "09-seated-one-arm-cable-pulley-rows",
+      "source_exercise_id": "Seated_One-arm_Cable_Pulley_Rows"
+    },
+    {
+      "logo_id": "09-seated-one-arm-dumbbell-palms-down-wrist-curl",
+      "source_exercise_id": "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl"
+    },
+    {
+      "logo_id": "09-seated-one-arm-dumbbell-palms-up-wrist-curl",
+      "source_exercise_id": "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl"
+    },
+    {
+      "logo_id": "09-seated-overhead-stretch",
+      "source_exercise_id": "Seated_Overhead_Stretch"
+    },
+    {
+      "logo_id": "09-seated-palm-up-barbell-wrist-curl",
+      "source_exercise_id": "Seated_Palm-Up_Barbell_Wrist_Curl"
+    },
+    {
+      "logo_id": "09-seated-palms-down-barbell-wrist-curl",
+      "source_exercise_id": "Seated_Palms-Down_Barbell_Wrist_Curl"
+    },
+    {
+      "logo_id": "09-seated-side-lateral-raise",
+      "source_exercise_id": "Seated_Side_Lateral_Raise"
+    },
+    {
+      "logo_id": "09-seated-triceps-press",
+      "source_exercise_id": "Seated_Triceps_Press"
+    },
+    {
+      "logo_id": "09-seated-two-arm-palms-up-low-pulley-wrist-curl",
+      "source_exercise_id": "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl"
+    },
+    {
+      "logo_id": "09-see-saw-press-alternating-side-press",
+      "source_exercise_id": "See-Saw_Press_Alternating_Side_Press"
+    },
+    {
+      "logo_id": "09-shotgun-row",
+      "source_exercise_id": "Shotgun_Row"
+    },
+    {
+      "logo_id": "09-shoulder-circles",
+      "source_exercise_id": "Shoulder_Circles"
+    },
+    {
+      "logo_id": "09-shoulder-press-with-bands",
+      "source_exercise_id": "Shoulder_Press_-_With_Bands"
+    },
+    {
+      "logo_id": "09-shoulder-raise",
+      "source_exercise_id": "Shoulder_Raise"
+    },
+    {
+      "logo_id": "09-shoulder-stretch",
+      "source_exercise_id": "Shoulder_Stretch"
+    },
+    {
+      "logo_id": "09-side-lying-floor-stretch",
+      "source_exercise_id": "Side-Lying_Floor_Stretch"
+    },
+    {
+      "logo_id": "09-side-bridge",
+      "source_exercise_id": "Side_Bridge"
+    },
+    {
+      "logo_id": "09-side-hop-sprint",
+      "source_exercise_id": "Side_Hop-Sprint"
+    },
+    {
+      "logo_id": "09-side-jackknife",
+      "source_exercise_id": "Side_Jackknife"
+    },
+    {
+      "logo_id": "09-side-lateral-raise",
+      "source_exercise_id": "Side_Lateral_Raise"
+    },
+    {
+      "logo_id": "09-side-laterals-to-front-raise",
+      "source_exercise_id": "Side_Laterals_to_Front_Raise"
+    },
+    {
+      "logo_id": "09-side-leg-raises",
+      "source_exercise_id": "Side_Leg_Raises"
+    },
+    {
+      "logo_id": "09-side-lying-groin-stretch",
+      "source_exercise_id": "Side_Lying_Groin_Stretch"
+    },
+    {
+      "logo_id": "09-side-neck-stretch",
+      "source_exercise_id": "Side_Neck_Stretch"
+    },
+    {
+      "logo_id": "09-side-standing-long-jump",
+      "source_exercise_id": "Side_Standing_Long_Jump"
+    },
+    {
+      "logo_id": "09-side-to-side-box-shuffle",
+      "source_exercise_id": "Side_to_Side_Box_Shuffle"
+    },
+    {
+      "logo_id": "09-side-to-side-chins",
+      "source_exercise_id": "Side_To_Side_Chins"
+    },
+    {
+      "logo_id": "09-side-wrist-pull",
+      "source_exercise_id": "Side_Wrist_Pull"
+    },
+    {
+      "logo_id": "09-single-arm-cable-crossover",
+      "source_exercise_id": "Single-Arm_Cable_Crossover"
+    },
+    {
+      "logo_id": "09-single-arm-linear-jammer",
+      "source_exercise_id": "Single-Arm_Linear_Jammer"
+    },
+    {
+      "logo_id": "09-single-arm-push-up",
+      "source_exercise_id": "Single-Arm_Push-Up"
+    },
+    {
+      "logo_id": "09-single-cone-sprint-drill",
+      "source_exercise_id": "Single-Cone_Sprint_Drill"
+    },
+    {
+      "logo_id": "09-single-leg-high-box-squat",
+      "source_exercise_id": "Single-Leg_High_Box_Squat"
+    },
+    {
+      "logo_id": "09-single-leg-hop-progression",
+      "source_exercise_id": "Single-Leg_Hop_Progression"
+    },
+    {
+      "logo_id": "09-single-leg-lateral-hop",
+      "source_exercise_id": "Single-Leg_Lateral_Hop"
+    },
+    {
+      "logo_id": "09-single-leg-leg-extension",
+      "source_exercise_id": "Single-Leg_Leg_Extension"
+    },
+    {
+      "logo_id": "09-single-leg-stride-jump",
+      "source_exercise_id": "Single-Leg_Stride_Jump"
+    },
+    {
+      "logo_id": "09-single-dumbbell-raise",
+      "source_exercise_id": "Single_Dumbbell_Raise"
+    },
+    {
+      "logo_id": "09-single-leg-butt-kick",
+      "source_exercise_id": "Single_Leg_Butt_Kick"
+    },
+    {
+      "logo_id": "09-single-leg-glute-bridge",
+      "source_exercise_id": "Single_Leg_Glute_Bridge"
+    },
+    {
+      "logo_id": "09-single-leg-push-off",
+      "source_exercise_id": "Single_Leg_Push-off"
+    },
+    {
+      "logo_id": "09-sit-up",
+      "source_exercise_id": "Sit-Up"
+    },
+    {
+      "logo_id": "09-sit-squats",
+      "source_exercise_id": "Sit_Squats"
+    },
+    {
+      "logo_id": "09-skating",
+      "source_exercise_id": "Skating"
+    },
+    {
+      "logo_id": "09-sled-drag-harness",
+      "source_exercise_id": "Sled_Drag_-_Harness"
+    },
+    {
+      "logo_id": "09-sled-overhead-backward-walk",
+      "source_exercise_id": "Sled_Overhead_Backward_Walk"
+    },
+    {
+      "logo_id": "09-sled-overhead-triceps-extension",
+      "source_exercise_id": "Sled_Overhead_Triceps_Extension"
+    },
+    {
+      "logo_id": "09-sled-push",
+      "source_exercise_id": "Sled_Push"
+    },
+    {
+      "logo_id": "09-sled-reverse-flye",
+      "source_exercise_id": "Sled_Reverse_Flye"
+    },
+    {
+      "logo_id": "09-sled-row",
+      "source_exercise_id": "Sled_Row"
+    },
+    {
+      "logo_id": "09-sledgehammer-swings",
+      "source_exercise_id": "Sledgehammer_Swings"
+    },
+    {
+      "logo_id": "09-smith-incline-shoulder-raise",
+      "source_exercise_id": "Smith_Incline_Shoulder_Raise"
+    },
+    {
+      "logo_id": "09-smith-machine-behind-the-back-shrug",
+      "source_exercise_id": "Smith_Machine_Behind_the_Back_Shrug"
+    },
+    {
+      "logo_id": "09-smith-machine-bench-press",
+      "source_exercise_id": "Smith_Machine_Bench_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-bent-over-row",
+      "source_exercise_id": "Smith_Machine_Bent_Over_Row"
+    },
+    {
+      "logo_id": "09-smith-machine-calf-raise",
+      "source_exercise_id": "Smith_Machine_Calf_Raise"
+    },
+    {
+      "logo_id": "09-smith-machine-close-grip-bench-press",
+      "source_exercise_id": "Smith_Machine_Close-Grip_Bench_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-decline-press",
+      "source_exercise_id": "Smith_Machine_Decline_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-hang-power-clean",
+      "source_exercise_id": "Smith_Machine_Hang_Power_Clean"
+    },
+    {
+      "logo_id": "09-smith-machine-hip-raise",
+      "source_exercise_id": "Smith_Machine_Hip_Raise"
+    },
+    {
+      "logo_id": "09-smith-machine-incline-bench-press",
+      "source_exercise_id": "Smith_Machine_Incline_Bench_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-leg-press",
+      "source_exercise_id": "Smith_Machine_Leg_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-one-arm-upright-row",
+      "source_exercise_id": "Smith_Machine_One-Arm_Upright_Row"
+    },
+    {
+      "logo_id": "09-smith-machine-overhead-shoulder-press",
+      "source_exercise_id": "Smith_Machine_Overhead_Shoulder_Press"
+    },
+    {
+      "logo_id": "09-smith-machine-pistol-squat",
+      "source_exercise_id": "Smith_Machine_Pistol_Squat"
+    },
+    {
+      "logo_id": "09-smith-machine-reverse-calf-raises",
+      "source_exercise_id": "Smith_Machine_Reverse_Calf_Raises"
+    },
+    {
+      "logo_id": "09-smith-machine-squat",
+      "source_exercise_id": "Smith_Machine_Squat"
+    },
+    {
+      "logo_id": "09-smith-machine-stiff-legged-deadlift",
+      "source_exercise_id": "Smith_Machine_Stiff-Legged_Deadlift"
+    },
+    {
+      "logo_id": "09-smith-machine-upright-row",
+      "source_exercise_id": "Smith_Machine_Upright_Row"
+    },
+    {
+      "logo_id": "09-smith-single-leg-split-squat",
+      "source_exercise_id": "Smith_Single-Leg_Split_Squat"
+    }
   ],
   "exercises": [
     {

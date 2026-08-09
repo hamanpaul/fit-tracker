@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 2,
   "exercise_count": 80,
   "exercise_ids": [
@@ -83,6 +83,328 @@
     "Childs_Pose",
     "Chin-Up",
     "Chin_To_Chest_Stretch"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "02-bent-over-low-pulley-side-lateral",
+      "source_exercise_id": "Bent_Over_Low-Pulley_Side_Lateral"
+    },
+    {
+      "logo_id": "02-bent-over-one-arm-long-bar-row",
+      "source_exercise_id": "Bent_Over_One-Arm_Long_Bar_Row"
+    },
+    {
+      "logo_id": "02-bent-over-two-arm-long-bar-row",
+      "source_exercise_id": "Bent_Over_Two-Arm_Long_Bar_Row"
+    },
+    {
+      "logo_id": "02-bent-over-two-dumbbell-row",
+      "source_exercise_id": "Bent_Over_Two-Dumbbell_Row"
+    },
+    {
+      "logo_id": "02-bent-over-two-dumbbell-row-with-palms-in",
+      "source_exercise_id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In"
+    },
+    {
+      "logo_id": "02-bent-press",
+      "source_exercise_id": "Bent_Press"
+    },
+    {
+      "logo_id": "02-bicycling",
+      "source_exercise_id": "Bicycling"
+    },
+    {
+      "logo_id": "02-bicycling-stationary",
+      "source_exercise_id": "Bicycling_Stationary"
+    },
+    {
+      "logo_id": "02-board-press",
+      "source_exercise_id": "Board_Press"
+    },
+    {
+      "logo_id": "02-body-up",
+      "source_exercise_id": "Body-Up"
+    },
+    {
+      "logo_id": "02-body-tricep-press",
+      "source_exercise_id": "Body_Tricep_Press"
+    },
+    {
+      "logo_id": "02-bodyweight-flyes",
+      "source_exercise_id": "Bodyweight_Flyes"
+    },
+    {
+      "logo_id": "02-bodyweight-mid-row",
+      "source_exercise_id": "Bodyweight_Mid_Row"
+    },
+    {
+      "logo_id": "02-bodyweight-squat",
+      "source_exercise_id": "Bodyweight_Squat"
+    },
+    {
+      "logo_id": "02-bodyweight-walking-lunge",
+      "source_exercise_id": "Bodyweight_Walking_Lunge"
+    },
+    {
+      "logo_id": "02-bosu-ball-cable-crunch-with-side-bends",
+      "source_exercise_id": "Bosu_Ball_Cable_Crunch_With_Side_Bends"
+    },
+    {
+      "logo_id": "02-bottoms-up-clean-from-the-hang-position",
+      "source_exercise_id": "Bottoms-Up_Clean_From_The_Hang_Position"
+    },
+    {
+      "logo_id": "02-bottoms-up",
+      "source_exercise_id": "Bottoms_Up"
+    },
+    {
+      "logo_id": "02-box-jump-multiple-response",
+      "source_exercise_id": "Box_Jump_Multiple_Response"
+    },
+    {
+      "logo_id": "02-box-skip",
+      "source_exercise_id": "Box_Skip"
+    },
+    {
+      "logo_id": "02-box-squat",
+      "source_exercise_id": "Box_Squat"
+    },
+    {
+      "logo_id": "02-box-squat-with-bands",
+      "source_exercise_id": "Box_Squat_with_Bands"
+    },
+    {
+      "logo_id": "02-box-squat-with-chains",
+      "source_exercise_id": "Box_Squat_with_Chains"
+    },
+    {
+      "logo_id": "02-brachialis-smr",
+      "source_exercise_id": "Brachialis-SMR"
+    },
+    {
+      "logo_id": "02-bradford-rocky-presses",
+      "source_exercise_id": "Bradford_Rocky_Presses"
+    },
+    {
+      "logo_id": "02-butt-ups",
+      "source_exercise_id": "Butt-Ups"
+    },
+    {
+      "logo_id": "02-butt-lift-bridge",
+      "source_exercise_id": "Butt_Lift_Bridge"
+    },
+    {
+      "logo_id": "02-butterfly",
+      "source_exercise_id": "Butterfly"
+    },
+    {
+      "logo_id": "02-cable-chest-press",
+      "source_exercise_id": "Cable_Chest_Press"
+    },
+    {
+      "logo_id": "02-cable-crossover",
+      "source_exercise_id": "Cable_Crossover"
+    },
+    {
+      "logo_id": "02-cable-crunch",
+      "source_exercise_id": "Cable_Crunch"
+    },
+    {
+      "logo_id": "02-cable-deadlifts",
+      "source_exercise_id": "Cable_Deadlifts"
+    },
+    {
+      "logo_id": "02-cable-hammer-curls-rope-attachment",
+      "source_exercise_id": "Cable_Hammer_Curls_-_Rope_Attachment"
+    },
+    {
+      "logo_id": "02-cable-hip-adduction",
+      "source_exercise_id": "Cable_Hip_Adduction"
+    },
+    {
+      "logo_id": "02-cable-incline-pushdown",
+      "source_exercise_id": "Cable_Incline_Pushdown"
+    },
+    {
+      "logo_id": "02-cable-incline-triceps-extension",
+      "source_exercise_id": "Cable_Incline_Triceps_Extension"
+    },
+    {
+      "logo_id": "02-cable-internal-rotation",
+      "source_exercise_id": "Cable_Internal_Rotation"
+    },
+    {
+      "logo_id": "02-cable-iron-cross",
+      "source_exercise_id": "Cable_Iron_Cross"
+    },
+    {
+      "logo_id": "02-cable-judo-flip",
+      "source_exercise_id": "Cable_Judo_Flip"
+    },
+    {
+      "logo_id": "02-cable-lying-triceps-extension",
+      "source_exercise_id": "Cable_Lying_Triceps_Extension"
+    },
+    {
+      "logo_id": "02-cable-one-arm-tricep-extension",
+      "source_exercise_id": "Cable_One_Arm_Tricep_Extension"
+    },
+    {
+      "logo_id": "02-cable-preacher-curl",
+      "source_exercise_id": "Cable_Preacher_Curl"
+    },
+    {
+      "logo_id": "02-cable-rear-delt-fly",
+      "source_exercise_id": "Cable_Rear_Delt_Fly"
+    },
+    {
+      "logo_id": "02-cable-reverse-crunch",
+      "source_exercise_id": "Cable_Reverse_Crunch"
+    },
+    {
+      "logo_id": "02-cable-rope-overhead-triceps-extension",
+      "source_exercise_id": "Cable_Rope_Overhead_Triceps_Extension"
+    },
+    {
+      "logo_id": "02-cable-rope-rear-delt-rows",
+      "source_exercise_id": "Cable_Rope_Rear-Delt_Rows"
+    },
+    {
+      "logo_id": "02-cable-russian-twists",
+      "source_exercise_id": "Cable_Russian_Twists"
+    },
+    {
+      "logo_id": "02-cable-seated-crunch",
+      "source_exercise_id": "Cable_Seated_Crunch"
+    },
+    {
+      "logo_id": "02-cable-seated-lateral-raise",
+      "source_exercise_id": "Cable_Seated_Lateral_Raise"
+    },
+    {
+      "logo_id": "02-cable-shoulder-press",
+      "source_exercise_id": "Cable_Shoulder_Press"
+    },
+    {
+      "logo_id": "02-cable-shrugs",
+      "source_exercise_id": "Cable_Shrugs"
+    },
+    {
+      "logo_id": "02-cable-wrist-curl",
+      "source_exercise_id": "Cable_Wrist_Curl"
+    },
+    {
+      "logo_id": "02-calf-machine-shoulder-shrug",
+      "source_exercise_id": "Calf-Machine_Shoulder_Shrug"
+    },
+    {
+      "logo_id": "02-calf-press",
+      "source_exercise_id": "Calf_Press"
+    },
+    {
+      "logo_id": "02-calf-press-on-the-leg-press-machine",
+      "source_exercise_id": "Calf_Press_On_The_Leg_Press_Machine"
+    },
+    {
+      "logo_id": "02-calf-raise-on-a-dumbbell",
+      "source_exercise_id": "Calf_Raise_On_A_Dumbbell"
+    },
+    {
+      "logo_id": "02-calf-raises-with-bands",
+      "source_exercise_id": "Calf_Raises_-_With_Bands"
+    },
+    {
+      "logo_id": "02-calf-stretch-elbows-against-wall",
+      "source_exercise_id": "Calf_Stretch_Elbows_Against_Wall"
+    },
+    {
+      "logo_id": "02-calf-stretch-hands-against-wall",
+      "source_exercise_id": "Calf_Stretch_Hands_Against_Wall"
+    },
+    {
+      "logo_id": "02-calves-smr",
+      "source_exercise_id": "Calves-SMR"
+    },
+    {
+      "logo_id": "02-car-deadlift",
+      "source_exercise_id": "Car_Deadlift"
+    },
+    {
+      "logo_id": "02-car-drivers",
+      "source_exercise_id": "Car_Drivers"
+    },
+    {
+      "logo_id": "02-carioca-quick-step",
+      "source_exercise_id": "Carioca_Quick_Step"
+    },
+    {
+      "logo_id": "02-cat-stretch",
+      "source_exercise_id": "Cat_Stretch"
+    },
+    {
+      "logo_id": "02-catch-and-overhead-throw",
+      "source_exercise_id": "Catch_and_Overhead_Throw"
+    },
+    {
+      "logo_id": "02-chain-handle-extension",
+      "source_exercise_id": "Chain_Handle_Extension"
+    },
+    {
+      "logo_id": "02-chain-press",
+      "source_exercise_id": "Chain_Press"
+    },
+    {
+      "logo_id": "02-chair-leg-extended-stretch",
+      "source_exercise_id": "Chair_Leg_Extended_Stretch"
+    },
+    {
+      "logo_id": "02-chair-lower-back-stretch",
+      "source_exercise_id": "Chair_Lower_Back_Stretch"
+    },
+    {
+      "logo_id": "02-chair-squat",
+      "source_exercise_id": "Chair_Squat"
+    },
+    {
+      "logo_id": "02-chair-upper-body-stretch",
+      "source_exercise_id": "Chair_Upper_Body_Stretch"
+    },
+    {
+      "logo_id": "02-chest-and-front-of-shoulder-stretch",
+      "source_exercise_id": "Chest_And_Front_Of_Shoulder_Stretch"
+    },
+    {
+      "logo_id": "02-chest-push-from-3-point-stance",
+      "source_exercise_id": "Chest_Push_from_3_point_stance"
+    },
+    {
+      "logo_id": "02-chest-push-multiple-response",
+      "source_exercise_id": "Chest_Push_multiple_response"
+    },
+    {
+      "logo_id": "02-chest-push-single-response",
+      "source_exercise_id": "Chest_Push_single_response"
+    },
+    {
+      "logo_id": "02-chest-push-with-run-release",
+      "source_exercise_id": "Chest_Push_with_Run_Release"
+    },
+    {
+      "logo_id": "02-chest-stretch-on-stability-ball",
+      "source_exercise_id": "Chest_Stretch_on_Stability_Ball"
+    },
+    {
+      "logo_id": "02-childs-pose",
+      "source_exercise_id": "Childs_Pose"
+    },
+    {
+      "logo_id": "02-chin-up",
+      "source_exercise_id": "Chin-Up"
+    },
+    {
+      "logo_id": "02-chin-to-chest-stretch",
+      "source_exercise_id": "Chin_To_Chest_Stretch"
+    }
   ],
   "exercises": [
     {

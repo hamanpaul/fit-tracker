@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 1,
   "exercise_count": 80,
   "exercise_ids": [
@@ -83,6 +83,328 @@
     "Bent-Knee_Hip_Raise",
     "Bent_Over_Barbell_Row",
     "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "01-3-4-sit-up",
+      "source_exercise_id": "3_4_Sit-Up"
+    },
+    {
+      "logo_id": "01-90-90-hamstring",
+      "source_exercise_id": "90_90_Hamstring"
+    },
+    {
+      "logo_id": "01-ab-crunch-machine",
+      "source_exercise_id": "Ab_Crunch_Machine"
+    },
+    {
+      "logo_id": "01-ab-roller",
+      "source_exercise_id": "Ab_Roller"
+    },
+    {
+      "logo_id": "01-adductor",
+      "source_exercise_id": "Adductor"
+    },
+    {
+      "logo_id": "01-adductor-groin",
+      "source_exercise_id": "Adductor_Groin"
+    },
+    {
+      "logo_id": "01-advanced-kettlebell-windmill",
+      "source_exercise_id": "Advanced_Kettlebell_Windmill"
+    },
+    {
+      "logo_id": "01-air-bike",
+      "source_exercise_id": "Air_Bike"
+    },
+    {
+      "logo_id": "01-all-fours-quad-stretch",
+      "source_exercise_id": "All_Fours_Quad_Stretch"
+    },
+    {
+      "logo_id": "01-alternate-hammer-curl",
+      "source_exercise_id": "Alternate_Hammer_Curl"
+    },
+    {
+      "logo_id": "01-alternate-heel-touchers",
+      "source_exercise_id": "Alternate_Heel_Touchers"
+    },
+    {
+      "logo_id": "01-alternate-incline-dumbbell-curl",
+      "source_exercise_id": "Alternate_Incline_Dumbbell_Curl"
+    },
+    {
+      "logo_id": "01-alternate-leg-diagonal-bound",
+      "source_exercise_id": "Alternate_Leg_Diagonal_Bound"
+    },
+    {
+      "logo_id": "01-alternating-cable-shoulder-press",
+      "source_exercise_id": "Alternating_Cable_Shoulder_Press"
+    },
+    {
+      "logo_id": "01-alternating-deltoid-raise",
+      "source_exercise_id": "Alternating_Deltoid_Raise"
+    },
+    {
+      "logo_id": "01-alternating-floor-press",
+      "source_exercise_id": "Alternating_Floor_Press"
+    },
+    {
+      "logo_id": "01-alternating-hang-clean",
+      "source_exercise_id": "Alternating_Hang_Clean"
+    },
+    {
+      "logo_id": "01-alternating-kettlebell-press",
+      "source_exercise_id": "Alternating_Kettlebell_Press"
+    },
+    {
+      "logo_id": "01-alternating-kettlebell-row",
+      "source_exercise_id": "Alternating_Kettlebell_Row"
+    },
+    {
+      "logo_id": "01-alternating-renegade-row",
+      "source_exercise_id": "Alternating_Renegade_Row"
+    },
+    {
+      "logo_id": "01-ankle-circles",
+      "source_exercise_id": "Ankle_Circles"
+    },
+    {
+      "logo_id": "01-ankle-on-the-knee",
+      "source_exercise_id": "Ankle_On_The_Knee"
+    },
+    {
+      "logo_id": "01-anterior-tibialis-smr",
+      "source_exercise_id": "Anterior_Tibialis-SMR"
+    },
+    {
+      "logo_id": "01-anti-gravity-press",
+      "source_exercise_id": "Anti-Gravity_Press"
+    },
+    {
+      "logo_id": "01-arm-circles",
+      "source_exercise_id": "Arm_Circles"
+    },
+    {
+      "logo_id": "01-arnold-dumbbell-press",
+      "source_exercise_id": "Arnold_Dumbbell_Press"
+    },
+    {
+      "logo_id": "01-around-the-worlds",
+      "source_exercise_id": "Around_The_Worlds"
+    },
+    {
+      "logo_id": "01-atlas-stone-trainer",
+      "source_exercise_id": "Atlas_Stone_Trainer"
+    },
+    {
+      "logo_id": "01-atlas-stones",
+      "source_exercise_id": "Atlas_Stones"
+    },
+    {
+      "logo_id": "01-axle-deadlift",
+      "source_exercise_id": "Axle_Deadlift"
+    },
+    {
+      "logo_id": "01-back-flyes-with-bands",
+      "source_exercise_id": "Back_Flyes_-_With_Bands"
+    },
+    {
+      "logo_id": "01-backward-drag",
+      "source_exercise_id": "Backward_Drag"
+    },
+    {
+      "logo_id": "01-backward-medicine-ball-throw",
+      "source_exercise_id": "Backward_Medicine_Ball_Throw"
+    },
+    {
+      "logo_id": "01-balance-board",
+      "source_exercise_id": "Balance_Board"
+    },
+    {
+      "logo_id": "01-ball-leg-curl",
+      "source_exercise_id": "Ball_Leg_Curl"
+    },
+    {
+      "logo_id": "01-band-assisted-pull-up",
+      "source_exercise_id": "Band_Assisted_Pull-Up"
+    },
+    {
+      "logo_id": "01-band-good-morning",
+      "source_exercise_id": "Band_Good_Morning"
+    },
+    {
+      "logo_id": "01-band-good-morning-pull-through",
+      "source_exercise_id": "Band_Good_Morning_Pull_Through"
+    },
+    {
+      "logo_id": "01-band-hip-adductions",
+      "source_exercise_id": "Band_Hip_Adductions"
+    },
+    {
+      "logo_id": "01-band-pull-apart",
+      "source_exercise_id": "Band_Pull_Apart"
+    },
+    {
+      "logo_id": "01-band-skull-crusher",
+      "source_exercise_id": "Band_Skull_Crusher"
+    },
+    {
+      "logo_id": "01-barbell-ab-rollout",
+      "source_exercise_id": "Barbell_Ab_Rollout"
+    },
+    {
+      "logo_id": "01-barbell-ab-rollout-on-knees",
+      "source_exercise_id": "Barbell_Ab_Rollout_-_On_Knees"
+    },
+    {
+      "logo_id": "01-barbell-bench-press-medium-grip",
+      "source_exercise_id": "Barbell_Bench_Press_-_Medium_Grip"
+    },
+    {
+      "logo_id": "01-barbell-curl",
+      "source_exercise_id": "Barbell_Curl"
+    },
+    {
+      "logo_id": "01-barbell-curls-lying-against-an-incline",
+      "source_exercise_id": "Barbell_Curls_Lying_Against_An_Incline"
+    },
+    {
+      "logo_id": "01-barbell-deadlift",
+      "source_exercise_id": "Barbell_Deadlift"
+    },
+    {
+      "logo_id": "01-barbell-full-squat",
+      "source_exercise_id": "Barbell_Full_Squat"
+    },
+    {
+      "logo_id": "01-barbell-glute-bridge",
+      "source_exercise_id": "Barbell_Glute_Bridge"
+    },
+    {
+      "logo_id": "01-barbell-guillotine-bench-press",
+      "source_exercise_id": "Barbell_Guillotine_Bench_Press"
+    },
+    {
+      "logo_id": "01-barbell-hack-squat",
+      "source_exercise_id": "Barbell_Hack_Squat"
+    },
+    {
+      "logo_id": "01-barbell-hip-thrust",
+      "source_exercise_id": "Barbell_Hip_Thrust"
+    },
+    {
+      "logo_id": "01-barbell-incline-bench-press-medium-grip",
+      "source_exercise_id": "Barbell_Incline_Bench_Press_-_Medium_Grip"
+    },
+    {
+      "logo_id": "01-barbell-incline-shoulder-raise",
+      "source_exercise_id": "Barbell_Incline_Shoulder_Raise"
+    },
+    {
+      "logo_id": "01-barbell-lunge",
+      "source_exercise_id": "Barbell_Lunge"
+    },
+    {
+      "logo_id": "01-barbell-rear-delt-row",
+      "source_exercise_id": "Barbell_Rear_Delt_Row"
+    },
+    {
+      "logo_id": "01-barbell-rollout-from-bench",
+      "source_exercise_id": "Barbell_Rollout_from_Bench"
+    },
+    {
+      "logo_id": "01-barbell-seated-calf-raise",
+      "source_exercise_id": "Barbell_Seated_Calf_Raise"
+    },
+    {
+      "logo_id": "01-barbell-shoulder-press",
+      "source_exercise_id": "Barbell_Shoulder_Press"
+    },
+    {
+      "logo_id": "01-barbell-shrug",
+      "source_exercise_id": "Barbell_Shrug"
+    },
+    {
+      "logo_id": "01-barbell-shrug-behind-the-back",
+      "source_exercise_id": "Barbell_Shrug_Behind_The_Back"
+    },
+    {
+      "logo_id": "01-barbell-side-bend",
+      "source_exercise_id": "Barbell_Side_Bend"
+    },
+    {
+      "logo_id": "01-barbell-side-split-squat",
+      "source_exercise_id": "Barbell_Side_Split_Squat"
+    },
+    {
+      "logo_id": "01-barbell-squat-to-a-bench",
+      "source_exercise_id": "Barbell_Squat_To_A_Bench"
+    },
+    {
+      "logo_id": "01-barbell-step-ups",
+      "source_exercise_id": "Barbell_Step_Ups"
+    },
+    {
+      "logo_id": "01-barbell-walking-lunge",
+      "source_exercise_id": "Barbell_Walking_Lunge"
+    },
+    {
+      "logo_id": "01-battling-ropes",
+      "source_exercise_id": "Battling_Ropes"
+    },
+    {
+      "logo_id": "01-bear-crawl-sled-drags",
+      "source_exercise_id": "Bear_Crawl_Sled_Drags"
+    },
+    {
+      "logo_id": "01-behind-head-chest-stretch",
+      "source_exercise_id": "Behind_Head_Chest_Stretch"
+    },
+    {
+      "logo_id": "01-bench-dips",
+      "source_exercise_id": "Bench_Dips"
+    },
+    {
+      "logo_id": "01-bench-jump",
+      "source_exercise_id": "Bench_Jump"
+    },
+    {
+      "logo_id": "01-bench-press-powerlifting",
+      "source_exercise_id": "Bench_Press_-_Powerlifting"
+    },
+    {
+      "logo_id": "01-bench-press-with-bands",
+      "source_exercise_id": "Bench_Press_-_With_Bands"
+    },
+    {
+      "logo_id": "01-bench-press-with-chains",
+      "source_exercise_id": "Bench_Press_with_Chains"
+    },
+    {
+      "logo_id": "01-bench-sprint",
+      "source_exercise_id": "Bench_Sprint"
+    },
+    {
+      "logo_id": "01-bent-arm-barbell-pullover",
+      "source_exercise_id": "Bent-Arm_Barbell_Pullover"
+    },
+    {
+      "logo_id": "01-bent-arm-dumbbell-pullover",
+      "source_exercise_id": "Bent-Arm_Dumbbell_Pullover"
+    },
+    {
+      "logo_id": "01-bent-knee-hip-raise",
+      "source_exercise_id": "Bent-Knee_Hip_Raise"
+    },
+    {
+      "logo_id": "01-bent-over-barbell-row",
+      "source_exercise_id": "Bent_Over_Barbell_Row"
+    },
+    {
+      "logo_id": "01-bent-over-dumbbell-rear-delt-raise-with-head-on-bench",
+      "source_exercise_id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench"
+    }
   ],
   "exercises": [
     {

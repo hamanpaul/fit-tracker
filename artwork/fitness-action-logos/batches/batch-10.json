@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 10,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Stiff_Leg_Barbell_Good_Morning",
     "Stomach_Vacuum",
     "Straight-Arm_Dumbbell_Pullover"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "10-snatch",
+      "source_exercise_id": "Snatch"
+    },
+    {
+      "logo_id": "10-snatch-balance",
+      "source_exercise_id": "Snatch_Balance"
+    },
+    {
+      "logo_id": "10-snatch-deadlift",
+      "source_exercise_id": "Snatch_Deadlift"
+    },
+    {
+      "logo_id": "10-snatch-from-blocks",
+      "source_exercise_id": "Snatch_from_Blocks"
+    },
+    {
+      "logo_id": "10-snatch-pull",
+      "source_exercise_id": "Snatch_Pull"
+    },
+    {
+      "logo_id": "10-snatch-shrug",
+      "source_exercise_id": "Snatch_Shrug"
+    },
+    {
+      "logo_id": "10-speed-band-overhead-triceps",
+      "source_exercise_id": "Speed_Band_Overhead_Triceps"
+    },
+    {
+      "logo_id": "10-speed-box-squat",
+      "source_exercise_id": "Speed_Box_Squat"
+    },
+    {
+      "logo_id": "10-speed-squats",
+      "source_exercise_id": "Speed_Squats"
+    },
+    {
+      "logo_id": "10-spell-caster",
+      "source_exercise_id": "Spell_Caster"
+    },
+    {
+      "logo_id": "10-spider-crawl",
+      "source_exercise_id": "Spider_Crawl"
+    },
+    {
+      "logo_id": "10-spider-curl",
+      "source_exercise_id": "Spider_Curl"
+    },
+    {
+      "logo_id": "10-spinal-stretch",
+      "source_exercise_id": "Spinal_Stretch"
+    },
+    {
+      "logo_id": "10-split-clean",
+      "source_exercise_id": "Split_Clean"
+    },
+    {
+      "logo_id": "10-split-jerk",
+      "source_exercise_id": "Split_Jerk"
+    },
+    {
+      "logo_id": "10-split-jump",
+      "source_exercise_id": "Split_Jump"
+    },
+    {
+      "logo_id": "10-split-snatch",
+      "source_exercise_id": "Split_Snatch"
+    },
+    {
+      "logo_id": "10-split-squat-with-dumbbells",
+      "source_exercise_id": "Split_Squat_with_Dumbbells"
+    },
+    {
+      "logo_id": "10-split-squats",
+      "source_exercise_id": "Split_Squats"
+    },
+    {
+      "logo_id": "10-squat-jerk",
+      "source_exercise_id": "Squat_Jerk"
+    },
+    {
+      "logo_id": "10-squat-with-bands",
+      "source_exercise_id": "Squat_with_Bands"
+    },
+    {
+      "logo_id": "10-squat-with-chains",
+      "source_exercise_id": "Squat_with_Chains"
+    },
+    {
+      "logo_id": "10-squat-with-plate-movers",
+      "source_exercise_id": "Squat_with_Plate_Movers"
+    },
+    {
+      "logo_id": "10-squats-with-bands",
+      "source_exercise_id": "Squats_-_With_Bands"
+    },
+    {
+      "logo_id": "10-stairmaster",
+      "source_exercise_id": "Stairmaster"
+    },
+    {
+      "logo_id": "10-standing-alternating-dumbbell-press",
+      "source_exercise_id": "Standing_Alternating_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-barbell-calf-raise",
+      "source_exercise_id": "Standing_Barbell_Calf_Raise"
+    },
+    {
+      "logo_id": "10-standing-barbell-press-behind-neck",
+      "source_exercise_id": "Standing_Barbell_Press_Behind_Neck"
+    },
+    {
+      "logo_id": "10-standing-bent-over-one-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-bent-over-two-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-biceps-cable-curl",
+      "source_exercise_id": "Standing_Biceps_Cable_Curl"
+    },
+    {
+      "logo_id": "10-standing-biceps-stretch",
+      "source_exercise_id": "Standing_Biceps_Stretch"
+    },
+    {
+      "logo_id": "10-standing-bradford-press",
+      "source_exercise_id": "Standing_Bradford_Press"
+    },
+    {
+      "logo_id": "10-standing-cable-chest-press",
+      "source_exercise_id": "Standing_Cable_Chest_Press"
+    },
+    {
+      "logo_id": "10-standing-cable-lift",
+      "source_exercise_id": "Standing_Cable_Lift"
+    },
+    {
+      "logo_id": "10-standing-cable-wood-chop",
+      "source_exercise_id": "Standing_Cable_Wood_Chop"
+    },
+    {
+      "logo_id": "10-standing-calf-raises",
+      "source_exercise_id": "Standing_Calf_Raises"
+    },
+    {
+      "logo_id": "10-standing-concentration-curl",
+      "source_exercise_id": "Standing_Concentration_Curl"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-calf-raise",
+      "source_exercise_id": "Standing_Dumbbell_Calf_Raise"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-press",
+      "source_exercise_id": "Standing_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-reverse-curl",
+      "source_exercise_id": "Standing_Dumbbell_Reverse_Curl"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-straight-arm-front-delt-raise-above-head",
+      "source_exercise_id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-upright-row",
+      "source_exercise_id": "Standing_Dumbbell_Upright_Row"
+    },
+    {
+      "logo_id": "10-standing-elevated-quad-stretch",
+      "source_exercise_id": "Standing_Elevated_Quad_Stretch"
+    },
+    {
+      "logo_id": "10-standing-front-barbell-raise-over-head",
+      "source_exercise_id": "Standing_Front_Barbell_Raise_Over_Head"
+    },
+    {
+      "logo_id": "10-standing-gastrocnemius-calf-stretch",
+      "source_exercise_id": "Standing_Gastrocnemius_Calf_Stretch"
+    },
+    {
+      "logo_id": "10-standing-hamstring-and-calf-stretch",
+      "source_exercise_id": "Standing_Hamstring_and_Calf_Stretch"
+    },
+    {
+      "logo_id": "10-standing-hip-circles",
+      "source_exercise_id": "Standing_Hip_Circles"
+    },
+    {
+      "logo_id": "10-standing-hip-flexors",
+      "source_exercise_id": "Standing_Hip_Flexors"
+    },
+    {
+      "logo_id": "10-standing-inner-biceps-curl",
+      "source_exercise_id": "Standing_Inner-Biceps_Curl"
+    },
+    {
+      "logo_id": "10-standing-lateral-stretch",
+      "source_exercise_id": "Standing_Lateral_Stretch"
+    },
+    {
+      "logo_id": "10-standing-leg-curl",
+      "source_exercise_id": "Standing_Leg_Curl"
+    },
+    {
+      "logo_id": "10-standing-long-jump",
+      "source_exercise_id": "Standing_Long_Jump"
+    },
+    {
+      "logo_id": "10-standing-low-pulley-deltoid-raise",
+      "source_exercise_id": "Standing_Low-Pulley_Deltoid_Raise"
+    },
+    {
+      "logo_id": "10-standing-low-pulley-one-arm-triceps-extension",
+      "source_exercise_id": "Standing_Low-Pulley_One-Arm_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-military-press",
+      "source_exercise_id": "Standing_Military_Press"
+    },
+    {
+      "logo_id": "10-standing-olympic-plate-hand-squeeze",
+      "source_exercise_id": "Standing_Olympic_Plate_Hand_Squeeze"
+    },
+    {
+      "logo_id": "10-standing-one-arm-cable-curl",
+      "source_exercise_id": "Standing_One-Arm_Cable_Curl"
+    },
+    {
+      "logo_id": "10-standing-one-arm-dumbbell-curl-over-incline-bench",
+      "source_exercise_id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench"
+    },
+    {
+      "logo_id": "10-standing-one-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_One-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-overhead-barbell-triceps-extension",
+      "source_exercise_id": "Standing_Overhead_Barbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-palm-in-one-arm-dumbbell-press",
+      "source_exercise_id": "Standing_Palm-In_One-Arm_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-palms-in-dumbbell-press",
+      "source_exercise_id": "Standing_Palms-In_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-palms-up-barbell-behind-the-back-wrist-curl",
+      "source_exercise_id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl"
+    },
+    {
+      "logo_id": "10-standing-pelvic-tilt",
+      "source_exercise_id": "Standing_Pelvic_Tilt"
+    },
+    {
+      "logo_id": "10-standing-rope-crunch",
+      "source_exercise_id": "Standing_Rope_Crunch"
+    },
+    {
+      "logo_id": "10-standing-soleus-and-achilles-stretch",
+      "source_exercise_id": "Standing_Soleus_And_Achilles_Stretch"
+    },
+    {
+      "logo_id": "10-standing-toe-touches",
+      "source_exercise_id": "Standing_Toe_Touches"
+    },
+    {
+      "logo_id": "10-standing-towel-triceps-extension",
+      "source_exercise_id": "Standing_Towel_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-two-arm-overhead-throw",
+      "source_exercise_id": "Standing_Two-Arm_Overhead_Throw"
+    },
+    {
+      "logo_id": "10-star-jump",
+      "source_exercise_id": "Star_Jump"
+    },
+    {
+      "logo_id": "10-step-up-with-knee-raise",
+      "source_exercise_id": "Step-up_with_Knee_Raise"
+    },
+    {
+      "logo_id": "10-step-mill",
+      "source_exercise_id": "Step_Mill"
+    },
+    {
+      "logo_id": "10-stiff-legged-barbell-deadlift",
+      "source_exercise_id": "Stiff-Legged_Barbell_Deadlift"
+    },
+    {
+      "logo_id": "10-stiff-legged-dumbbell-deadlift",
+      "source_exercise_id": "Stiff-Legged_Dumbbell_Deadlift"
+    },
+    {
+      "logo_id": "10-stiff-leg-barbell-good-morning",
+      "source_exercise_id": "Stiff_Leg_Barbell_Good_Morning"
+    },
+    {
+      "logo_id": "10-stomach-vacuum",
+      "source_exercise_id": "Stomach_Vacuum"
+    },
+    {
+      "logo_id": "10-straight-arm-dumbbell-pullover",
+      "source_exercise_id": "Straight-Arm_Dumbbell_Pullover"
+    }
   ],
   "exercises": [
     {

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 6,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Neck-SMR",
     "Neck_Press",
     "Oblique_Crunches"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "06-kneeling-squat",
+      "source_exercise_id": "Kneeling_Squat"
+    },
+    {
+      "logo_id": "06-landmine-180s",
+      "source_exercise_id": "Landmine_180s"
+    },
+    {
+      "logo_id": "06-landmine-linear-jammer",
+      "source_exercise_id": "Landmine_Linear_Jammer"
+    },
+    {
+      "logo_id": "06-lateral-bound",
+      "source_exercise_id": "Lateral_Bound"
+    },
+    {
+      "logo_id": "06-lateral-box-jump",
+      "source_exercise_id": "Lateral_Box_Jump"
+    },
+    {
+      "logo_id": "06-lateral-cone-hops",
+      "source_exercise_id": "Lateral_Cone_Hops"
+    },
+    {
+      "logo_id": "06-lateral-raise-with-bands",
+      "source_exercise_id": "Lateral_Raise_-_With_Bands"
+    },
+    {
+      "logo_id": "06-latissimus-dorsi-smr",
+      "source_exercise_id": "Latissimus_Dorsi-SMR"
+    },
+    {
+      "logo_id": "06-leg-over-floor-press",
+      "source_exercise_id": "Leg-Over_Floor_Press"
+    },
+    {
+      "logo_id": "06-leg-up-hamstring-stretch",
+      "source_exercise_id": "Leg-Up_Hamstring_Stretch"
+    },
+    {
+      "logo_id": "06-leg-extensions",
+      "source_exercise_id": "Leg_Extensions"
+    },
+    {
+      "logo_id": "06-leg-lift",
+      "source_exercise_id": "Leg_Lift"
+    },
+    {
+      "logo_id": "06-leg-press",
+      "source_exercise_id": "Leg_Press"
+    },
+    {
+      "logo_id": "06-leg-pull-in",
+      "source_exercise_id": "Leg_Pull-In"
+    },
+    {
+      "logo_id": "06-leverage-chest-press",
+      "source_exercise_id": "Leverage_Chest_Press"
+    },
+    {
+      "logo_id": "06-leverage-deadlift",
+      "source_exercise_id": "Leverage_Deadlift"
+    },
+    {
+      "logo_id": "06-leverage-decline-chest-press",
+      "source_exercise_id": "Leverage_Decline_Chest_Press"
+    },
+    {
+      "logo_id": "06-leverage-high-row",
+      "source_exercise_id": "Leverage_High_Row"
+    },
+    {
+      "logo_id": "06-leverage-incline-chest-press",
+      "source_exercise_id": "Leverage_Incline_Chest_Press"
+    },
+    {
+      "logo_id": "06-leverage-iso-row",
+      "source_exercise_id": "Leverage_Iso_Row"
+    },
+    {
+      "logo_id": "06-leverage-shoulder-press",
+      "source_exercise_id": "Leverage_Shoulder_Press"
+    },
+    {
+      "logo_id": "06-leverage-shrug",
+      "source_exercise_id": "Leverage_Shrug"
+    },
+    {
+      "logo_id": "06-linear-3-part-start-technique",
+      "source_exercise_id": "Linear_3-Part_Start_Technique"
+    },
+    {
+      "logo_id": "06-linear-acceleration-wall-drill",
+      "source_exercise_id": "Linear_Acceleration_Wall_Drill"
+    },
+    {
+      "logo_id": "06-linear-depth-jump",
+      "source_exercise_id": "Linear_Depth_Jump"
+    },
+    {
+      "logo_id": "06-log-lift",
+      "source_exercise_id": "Log_Lift"
+    },
+    {
+      "logo_id": "06-london-bridges",
+      "source_exercise_id": "London_Bridges"
+    },
+    {
+      "logo_id": "06-looking-at-ceiling",
+      "source_exercise_id": "Looking_At_Ceiling"
+    },
+    {
+      "logo_id": "06-low-cable-crossover",
+      "source_exercise_id": "Low_Cable_Crossover"
+    },
+    {
+      "logo_id": "06-low-cable-triceps-extension",
+      "source_exercise_id": "Low_Cable_Triceps_Extension"
+    },
+    {
+      "logo_id": "06-low-pulley-row-to-neck",
+      "source_exercise_id": "Low_Pulley_Row_To_Neck"
+    },
+    {
+      "logo_id": "06-lower-back-smr",
+      "source_exercise_id": "Lower_Back-SMR"
+    },
+    {
+      "logo_id": "06-lower-back-curl",
+      "source_exercise_id": "Lower_Back_Curl"
+    },
+    {
+      "logo_id": "06-lunge-pass-through",
+      "source_exercise_id": "Lunge_Pass_Through"
+    },
+    {
+      "logo_id": "06-lunge-sprint",
+      "source_exercise_id": "Lunge_Sprint"
+    },
+    {
+      "logo_id": "06-lying-bent-leg-groin",
+      "source_exercise_id": "Lying_Bent_Leg_Groin"
+    },
+    {
+      "logo_id": "06-lying-cable-curl",
+      "source_exercise_id": "Lying_Cable_Curl"
+    },
+    {
+      "logo_id": "06-lying-cambered-barbell-row",
+      "source_exercise_id": "Lying_Cambered_Barbell_Row"
+    },
+    {
+      "logo_id": "06-lying-close-grip-bar-curl-on-high-pulley",
+      "source_exercise_id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley"
+    },
+    {
+      "logo_id": "06-lying-close-grip-barbell-triceps-extension-behind-the-head",
+      "source_exercise_id": "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head"
+    },
+    {
+      "logo_id": "06-lying-close-grip-barbell-triceps-press-to-chin",
+      "source_exercise_id": "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin"
+    },
+    {
+      "logo_id": "06-lying-crossover",
+      "source_exercise_id": "Lying_Crossover"
+    },
+    {
+      "logo_id": "06-lying-dumbbell-tricep-extension",
+      "source_exercise_id": "Lying_Dumbbell_Tricep_Extension"
+    },
+    {
+      "logo_id": "06-lying-face-down-plate-neck-resistance",
+      "source_exercise_id": "Lying_Face_Down_Plate_Neck_Resistance"
+    },
+    {
+      "logo_id": "06-lying-face-up-plate-neck-resistance",
+      "source_exercise_id": "Lying_Face_Up_Plate_Neck_Resistance"
+    },
+    {
+      "logo_id": "06-lying-glute",
+      "source_exercise_id": "Lying_Glute"
+    },
+    {
+      "logo_id": "06-lying-hamstring",
+      "source_exercise_id": "Lying_Hamstring"
+    },
+    {
+      "logo_id": "06-lying-high-bench-barbell-curl",
+      "source_exercise_id": "Lying_High_Bench_Barbell_Curl"
+    },
+    {
+      "logo_id": "06-lying-leg-curls",
+      "source_exercise_id": "Lying_Leg_Curls"
+    },
+    {
+      "logo_id": "06-lying-machine-squat",
+      "source_exercise_id": "Lying_Machine_Squat"
+    },
+    {
+      "logo_id": "06-lying-one-arm-lateral-raise",
+      "source_exercise_id": "Lying_One-Arm_Lateral_Raise"
+    },
+    {
+      "logo_id": "06-lying-prone-quadriceps",
+      "source_exercise_id": "Lying_Prone_Quadriceps"
+    },
+    {
+      "logo_id": "06-lying-rear-delt-raise",
+      "source_exercise_id": "Lying_Rear_Delt_Raise"
+    },
+    {
+      "logo_id": "06-lying-supine-dumbbell-curl",
+      "source_exercise_id": "Lying_Supine_Dumbbell_Curl"
+    },
+    {
+      "logo_id": "06-lying-t-bar-row",
+      "source_exercise_id": "Lying_T-Bar_Row"
+    },
+    {
+      "logo_id": "06-lying-triceps-press",
+      "source_exercise_id": "Lying_Triceps_Press"
+    },
+    {
+      "logo_id": "06-machine-bench-press",
+      "source_exercise_id": "Machine_Bench_Press"
+    },
+    {
+      "logo_id": "06-machine-bicep-curl",
+      "source_exercise_id": "Machine_Bicep_Curl"
+    },
+    {
+      "logo_id": "06-machine-preacher-curls",
+      "source_exercise_id": "Machine_Preacher_Curls"
+    },
+    {
+      "logo_id": "06-machine-shoulder-military-press",
+      "source_exercise_id": "Machine_Shoulder_Military_Press"
+    },
+    {
+      "logo_id": "06-machine-triceps-extension",
+      "source_exercise_id": "Machine_Triceps_Extension"
+    },
+    {
+      "logo_id": "06-medicine-ball-chest-pass",
+      "source_exercise_id": "Medicine_Ball_Chest_Pass"
+    },
+    {
+      "logo_id": "06-medicine-ball-full-twist",
+      "source_exercise_id": "Medicine_Ball_Full_Twist"
+    },
+    {
+      "logo_id": "06-medicine-ball-scoop-throw",
+      "source_exercise_id": "Medicine_Ball_Scoop_Throw"
+    },
+    {
+      "logo_id": "06-middle-back-shrug",
+      "source_exercise_id": "Middle_Back_Shrug"
+    },
+    {
+      "logo_id": "06-middle-back-stretch",
+      "source_exercise_id": "Middle_Back_Stretch"
+    },
+    {
+      "logo_id": "06-mixed-grip-chin",
+      "source_exercise_id": "Mixed_Grip_Chin"
+    },
+    {
+      "logo_id": "06-monster-walk",
+      "source_exercise_id": "Monster_Walk"
+    },
+    {
+      "logo_id": "06-mountain-climbers",
+      "source_exercise_id": "Mountain_Climbers"
+    },
+    {
+      "logo_id": "06-moving-claw-series",
+      "source_exercise_id": "Moving_Claw_Series"
+    },
+    {
+      "logo_id": "06-muscle-snatch",
+      "source_exercise_id": "Muscle_Snatch"
+    },
+    {
+      "logo_id": "06-muscle-up",
+      "source_exercise_id": "Muscle_Up"
+    },
+    {
+      "logo_id": "06-narrow-stance-hack-squats",
+      "source_exercise_id": "Narrow_Stance_Hack_Squats"
+    },
+    {
+      "logo_id": "06-narrow-stance-leg-press",
+      "source_exercise_id": "Narrow_Stance_Leg_Press"
+    },
+    {
+      "logo_id": "06-narrow-stance-squats",
+      "source_exercise_id": "Narrow_Stance_Squats"
+    },
+    {
+      "logo_id": "06-natural-glute-ham-raise",
+      "source_exercise_id": "Natural_Glute_Ham_Raise"
+    },
+    {
+      "logo_id": "06-neck-smr",
+      "source_exercise_id": "Neck-SMR"
+    },
+    {
+      "logo_id": "06-neck-press",
+      "source_exercise_id": "Neck_Press"
+    },
+    {
+      "logo_id": "06-oblique-crunches",
+      "source_exercise_id": "Oblique_Crunches"
+    }
   ],
   "exercises": [
     {
