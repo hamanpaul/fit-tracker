@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-zottman-curl",
+  "source_exercise_id": "Zottman_Curl",
+  "slug": "zottman-curl",
+  "display_name_zh": "啞鈴-佐特曼彎舉",
+  "exercise_en": "Zottman curl",
+  "variant_en": "standing dumbbell Zottman curl during the pronated eccentric",
+  "phase_en": "early controlled lowering immediately after the supinated top contraction, with both dumbbells descending from the shoulders and both palms rotated down",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright body, both separate dumbbells, tucked elbows, and the palms-down eccentric path from shoulder height",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted and both upper arms held close to the torso",
+    "both forearms begin lowering from shoulder height while the wrists have rotated from the supinated curl to palms down",
+    "both elbows remain fixed beside the ribs and the dumbbells stay separate on the left and right sides"
+  ],
+  "equipment_cues_en": [
+    "one distinct dumbbell is held in each hand with compact handles and matching weight heads",
+    "both hands remain connected to their own dumbbells through the controlled eccentric path",
+    "the weights move beside the torso without a barbell, bench, cable, or shoulder support"
+  ],
+  "load_path_en": "Each dumbbell loads its hand and forearm while the fixed upper arm controls elbow extension; both feet support the upright body and the wrist rotation changes the grip for the eccentric.",
+  "must_show_en": [
+    "two separate dumbbells lowering from shoulder level beside a standing torso",
+    "both elbows tucked and both palms rotated down for the Zottman eccentric",
+    "a clear two-arm curl silhouette with both feet planted and no torso swing"
+  ],
+  "must_not_show_en": [
+    "a barbell, hammer-neutral grip, standing reverse curl from the start, or a preacher bench",
+    "elbows drifting forward, shoulder raises, torso rocking, or one missing dumbbell",
+    "overhead pressing, lateral raises, a cable handle, or a single-arm pose"
+  ],
+  "confusion_set_en": [
+    "a standard dumbbell curl",
+    "a hammer curl",
+    "a reverse dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the Zottman phase explicit: both dumbbells are just leaving the shoulders after a palms-up curl, wrists now rotated palms-down, elbows pinned beside the torso, and no bench or barbell."
+}

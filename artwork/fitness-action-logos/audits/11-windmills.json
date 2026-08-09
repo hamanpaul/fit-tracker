@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-windmills.png",
+  "image_sha256": "5c818239859f52d5b62367fa6e64339e6a024ec8535f3290df04a928cc6c5707",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:58:36+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and true 128px, the body lies flat with both arms in a horizontal T while one straight leg sweeps diagonally across the torso toward the far-side hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two outstretched arms and hands, two straight legs, and both feet are visible without fusion."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lifted leg crosses from the hip toward the opposite hand while the second leg stays straight on the same floor plane as the head, shoulders, and back."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor-level supine support is the only contact system and no object intersects the limbs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The oblique overhead view keeps both horizontal T arms, the cross-body leg, opposite hand, head, back, and fixed leg on one floor-plane projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The head, shoulders, back, and fixed straight leg read as floor contact while the other straight leg sweeps across the pelvis toward the opposite hand."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossing leg from the torso and preserve both hands, both feet, and the second leg at both scales."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same rounded monochrome silhouette, featureless head, restrained white separations, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The true 128px thumbnail retains the supine floor-plane orientation, two horizontal arms, one crossed raised leg, opposite hand target, and fixed straight leg."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, disconnected body segment, or extra limb appears in either view."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The arms-wide supine cross-body sweep distinguishes this from a bicycle crunch, standing windmill, or simple leg raise."
+    }
+  }
+}

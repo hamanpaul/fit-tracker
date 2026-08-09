@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-zottman-curl.png",
+  "image_sha256": "8ab204b855c4e91a50a130d085dbf31e668d9e3e5f1cfa80bf5ba46274c7906b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:00:37+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At original and true 128px, the upright athlete holds two separate dumbbells just below shoulder height with tucked elbows in the controlled curl phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two upper arms, two forearms and hands, two legs, and both planted feet remain complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay beside the ribs while the forearms lower outward from the top curl and the wrists show the rotated eccentric orientation."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One independent dumbbell remains connected to each hand with matching compact heads and no bar, bench, cable, or machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, paired dumbbells, elbows, hands, feet, and weight heads use one centered three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads its hand and forearm through a fixed elbow while both feet support the upright body and the wrists rotate for the eccentric."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both upper arms, forearms, hands, dumbbell handles, and weight heads at both reviewed sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The redraw matches the rounded monochrome silhouette, featureless head, restrained white cuts, and uncluttered white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains two separate dumbbells near shoulder height, tucked elbows, and the upright planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size contains text, color, gradient, shadow, watermark, cable, bench artifact, or duplicate body parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired dumbbell curl with tucked elbows and palms-down eccentric cue distinguishes this from standard, hammer, and reverse curls."
+    }
+  }
+}

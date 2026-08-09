@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wrist-roller.png",
+  "image_sha256": "346978b423057aa9c167224f2f45d8a95f05868eb50b2c4c285adf66a5449902",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, an upright athlete holds a wrist roller horizontally while its central spool winds a rope toward a hanging weight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two extended arms, both hands, two legs, and both planted feet are visible and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms extend forward at shoulder height with elbows controlled and wrists aligned to the roller bar; the stance is stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands connect to one roller bar, a distinct central spool carries one continuous rope, and the rope connects to one hanging weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, horizontal roller, spool, vertical rope, weight, and floor contacts share one three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Wrist torque passes from both hand contacts through the central spool and taut rope to the hanging weight while both feet load the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both hands, roller shaft, spool rings, rope, weight, and feet at original and thumbnail scales."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render retains the rounded black silhouette, featureless head, restrained equipment detail, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the horizontal roller, center spool, hanging rope and weight, arms, and planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, disconnected rope, or duplicate limb appears in either review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The spool-to-rope-to-weight topology separates this from a barbell front raise, wrist circles, and a cable front raise."
+    }
+  }
+}

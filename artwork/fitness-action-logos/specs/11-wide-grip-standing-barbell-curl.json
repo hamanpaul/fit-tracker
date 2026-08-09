@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-grip-standing-barbell-curl",
+  "source_exercise_id": "Wide-Grip_Standing_Barbell_Curl",
+  "slug": "wide-grip-standing-barbell-curl",
+  "display_name_zh": "槓鈴-彎舉(寬握站姿)",
+  "exercise_en": "wide-grip standing barbell curl",
+  "variant_en": "standing wide-grip palms-forward barbell curl",
+  "phase_en": "top contraction with the bar at shoulder level, both elbows close to the torso, and the upper arms held stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright body, wide hand spacing, bar at shoulder height, both elbows tucked, and both loaded bar ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted shoulder width apart and the torso still",
+    "both upper arms stay close to the ribs while both forearms curl the bar upward",
+    "both wrists and hands hold a palms-forward grip wider than the shoulders at the contracted height"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans both hands with matching compact plate ends aligned on the same shaft",
+    "both hands contact the bar at the wide outer grip while the elbows remain below the hands",
+    "the bar is free in front of the torso with no bench, cable, rack, or overhead support"
+  ],
+  "load_path_en": "The plate load travels through the bar into both hands and forearms while the fixed upper arms hinge at the elbows and both feet transfer the standing load to the floor.",
+  "must_show_en": [
+    "a loaded straight bar held with both hands wider than shoulder width",
+    "the bar raised to shoulder level with both elbows close to the torso",
+    "an upright standing body with both feet planted and the torso not leaning"
+  ],
+  "must_not_show_en": [
+    "dumbbells, a narrow curl, a reverse palms-down curl, or a cable handle",
+    "the elbows swinging forward, the bar overhead, or the torso using a backward lean",
+    "a squat, upright row, front raise, or missing plate end"
+  ],
+  "confusion_set_en": [
+    "a standard-grip barbell curl",
+    "a reverse barbell curl",
+    "an upright barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the wide outer hand spacing, palms-forward curl, tucked elbows, and bar at shoulder height unmistakable; keep the upper arms still and do not turn it into an upright row."
+}
