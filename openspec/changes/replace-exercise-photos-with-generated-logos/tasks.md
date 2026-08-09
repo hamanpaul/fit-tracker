@@ -6,7 +6,7 @@
 
 ## 2. Pilot 與全量 Render
 
-- [ ] 2.1 生成、actual-pixel audit 並 gate `Barbell_Squat` pilot
+- [x] 2.1 生成、actual-pixel audit 並 gate `Barbell_Squat` pilot
 - [ ] 2.2 Pilot PASS 後讓 11 個批次逐動作生成 1:1 黑白 PNG
 - [ ] 2.3 Root 逐張檢視 actual pixels、退修缺陷並重新 stamp 最終 SHA
 - [ ] 2.4 執行全系列 prompt check 與 `fitness_logo_gate.py --fail-on major --detail`

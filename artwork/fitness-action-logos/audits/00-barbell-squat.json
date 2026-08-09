@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "00-barbell-squat.png",
+  "image_sha256": "6f7a14c1265e4fcb2eb8c970dbbf065bf90ea886d17fc16d6590d68087c723f3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:17:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "直接檢視最終 1254x1254 像素：人物在深屈髖屈膝底部，橫槓置於上背、雙手在槓上、雙腳著地且兩端槓片可見；整體在三秒內明確讀為 barbell squat，沒有椅子或纜繩。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "實際像素呈現一個圓頭、一個軀幹、左右兩臂與手、左右兩條大腿/小腿及左右兩隻腳；肩、髖與踝的白色分隔切線保持雙側肢體獨立，未見多肢、缺肢或黏合肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "像素輪廓顯示雙髖與雙膝深屈、兩側小腿由膝連到足部，雙肘在握槓位置自然彎曲；軀幹保持支撐與頭部直立，未見反向關節或脫臼角度。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "同一條連續水平槓身從左槓片穿過左手、軀幹上方與右手再連到右槓片；兩側槓片/套筒以白色分隔辨識，畫面沒有纜線、滑輪或斷裂器械。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "槓身、兩側槓片、肩線、手臂與雙腿共享同一置中的正面投影；左右槓片沿同一橫向軸對稱呈現，未見側身身體搭配正面完整槓的視角衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "白色頸部間隙清楚顯示槓位在頭後、上背/肩部承槓；兩手各自與槓接觸，雙足完整落地，肩→軀幹→髖膝→足底的承重鏈可由輪廓連續讀取。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "實際像素中的頸部、雙手、兩側髖膝與兩側踝足均保留白色分離；即使軀幹與大腿重疊，左右膝、左右小腿和左右腳仍可獨立辨認。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "與已 view 的七張 style-only references 比對，成品維持 1:1 白底、粗圓角黑色剪影、無臉圓頭、白色必要分隔與寬留白；未複製任何參考姿勢，尤其沒有 04-lat-pulldown 的頸後下拉 cable/pulley 幾何。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "將最終像素縮到 128x128 直接檢視後，槓身、左右槓片、圓頭、深蹲雙膝與兩隻腳仍形成連續高對比圖形；128px 前景覆蓋約 21.5%，主要動作輪廓未消失。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "直接檢視完整畫布與角落像素：只有黑白人物與槓鈴，沒有文字、假字、徽章、邊框、陰影、漸層、場景或水印；PNG 為 8-bit RGB、四角為近白背景且無彩色像素。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "畫面有明確背肩槓、雙手握槓與雙腳深屈膝，排除了 bodyweight squat；槓不在胸前，排除了 front squat；軀幹非髖鉸鏈直腿拉槓，排除了 good morning。"
+    }
+  }
+}
