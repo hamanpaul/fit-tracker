@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bodyweight-mid-row.png",
+  "image_sha256": "e2558f42d301e3560567c7f50d92c9a26d04e23c8244cfc1466d3f40020784c0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a raised horizontal torso pulling toward an apparatus bar with tucked legs draped over the opposite support, identifying a bodyweight mid row."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two arms/hands on the upper bar, two bent legs, and both far-side foot contacts are visible with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed toward the ribs, the torso is elevated, and both knees remain tucked with mechanically plausible leg angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent uprights support one upper horizontal hand bar and a separate far-side support bar contacted by both tucked legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The apparatus uprights, transverse upper bar, horizontal body, and far support share a clean three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the upper bar while both tucked legs visibly contact the opposite support, showing the suspended body support path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the two hand grips, flexed arms, tucked knees, both far-side leg contacts, and clear bar-to-frame connections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, featureless head, restrained white cuts, plain white background, and minimal apparatus."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The upper bar, raised torso, tucked legs, far support, and suspended relationship remain readable at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, shadow, malformed glyph, floor-standing feet, or disconnected apparatus element is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The raised torso between hand and far-leg contacts distinguishes this from a vertical pull-up, feet-on-floor inverted row, and front lever."
+    }
+  }
+}

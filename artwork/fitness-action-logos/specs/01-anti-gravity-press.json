@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-anti-gravity-press",
+  "source_exercise_id": "Anti-Gravity_Press",
+  "slug": "anti-gravity-press",
+  "display_name_zh": "槓鈴-反重力推舉",
+  "exercise_en": "anti-gravity barbell press",
+  "variant_en": "prone incline-bench barbell forward press",
+  "phase_en": "the mid-press with both arms extending the bar forward away from the head at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle that shows the face-down incline bench, the bar ahead of the head, and parallel arms",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the person lies face down with the chest and abdomen supported by an inclined bench",
+    "both elbows extend forward while the upper arms stay parallel to the floor",
+    "the head remains clear behind the moving bar and the legs stay supported by the bench"
+  ],
+  "equipment_cues_en": [
+    "both hands hold the same straight barbell with a pronated grip",
+    "the barbell travels forward away from the head rather than vertically above the body",
+    "the incline bench supports the prone torso and remains behind the hands"
+  ],
+  "load_path_en": "The hands push the barbell forward through both extending arms while the prone torso transfers the load into the inclined bench support.",
+  "must_show_en": [
+    "a face-down torso supported by an incline bench",
+    "both hands gripping one barbell ahead of the head",
+    "arms extending forward in a roughly horizontal press path"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the neck or head",
+    "a supine incline bench press with the bar over the chest",
+    "a vertical overhead press or a bar resting on the floor"
+  ],
+  "confusion_set_en": [
+    "an incline barbell bench press",
+    "a barbell pullover",
+    "a reverse barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the unusual forward horizontal press geometry: the bar must stay in front of the head, with both arms parallel to the floor and no neck contact."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-ankle-circles.png",
+  "image_sha256": "f1d7c12de8d6b8dd59786853810983f07a0c0eded4be391e795d0cf48175fcaa",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure with one fully planted support foot, a stable lifted shin, and the opposite low foot visibly turned outward through the ankle while one hand holds a separate vertical support rack."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head is joined to the shoulders by a solid black neck bridge, both arms and hands are present, and both legs end in one planted and one hovering foot without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support knee is softly bent, the lifted shin stays nearly fixed, and the low foot rotates outward from a clearly separated ankle while the supporting shoulder and elbow reach the rack without an impossible bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single freestanding rack has a continuous vertical post, base, and holes; the supporting hand contacts its side while the post remains clear of both legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, support hand, rack post, floor base, planted foot, and low lifted foot share one consistent three-quarter standing projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted foot carries the body to the floor, the hand transfers balance into the rack, and the lifted ankle remains free of ground contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the rack edge, gripping hand, both lower legs, and the hovering foot distinct from the torso and support post."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black pictogram, restrained white separation, plain white square background, and generous safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction retains the one-foot support, outward-turned low foot with a visible ankle break, upright figure, and separate rack with hand contact."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, floating head, duplicate limbs, or rack crossing through the body."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The stable low shin plus strongly outward-turned ankle and foot distinguish this from a neutral single-leg balance, standing calf raise, or large standing hip circle."
+    }
+  }
+}

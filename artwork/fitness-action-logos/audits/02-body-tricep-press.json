@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-body-tricep-press.png",
+  "image_sha256": "de1ad9b141dc02a076595ea17852576bcf2514c333f78b7e9d99924f2ff7c1dd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a straight-bodied athlete leaning toward a chest-height rack bar with both hands and flexed elbows, identifying a standing bodyweight triceps press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two separated arms/hands, two legs, and two together feet are visible; no extra or missing limb is apparent."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The body forms one continuous diagonal line from head through hips to the feet, with both elbows bent and the chest lowered toward the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight bar is held by independent rack uprights and stays in front of the chest; the uprights and floor feet form one stable rack."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, foreshortened transverse bar, rack uprights, and floor bases share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar through flexed elbows while both feet contact the floor behind it, showing the bodyweight support path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both hands, the bent arms, straight body line, paired feet, bar, and rack supports at icon size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established rounded black silhouette, featureless head, restrained white cuts, plain white background, and no decorative treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The bar, two rack uprights, leaning body, paired feet, and chest-level press relationship remain legible when reduced."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, shadow, malformed glyph, duplicated limb, or disconnected rack element is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The fixed chest-height rack bar and straight leaning body distinguish this press from an incline push-up, bench dip, and standard floor push-up."
+    }
+  }
+}

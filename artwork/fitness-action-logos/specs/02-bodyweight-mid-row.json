@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bodyweight_Mid_Row",
+  "id": "02-bodyweight-mid-row",
+  "slug": "bodyweight-mid-row",
+  "display_name_zh": "徒手中位划船",
+  "exercise_en": "bodyweight mid row",
+  "variant_en": "tucked-knee bodyweight mid row on a pull-up apparatus",
+  "phase_en": "top contraction with the torso raised and the legs contacting the apparatus",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the horizontal pulling body and the apparatus bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "both hands use a medium-to-wide overhand grip on the bar",
+    "the elbows are flexed and pull down and back toward the ribs",
+    "the torso rises toward the bar while the knees stay tucked",
+    "both legs drape over and contact the opposite side of the apparatus"
+  ],
+  "equipment_cues_en": [
+    "a pull-up apparatus provides one horizontal bar for both hands",
+    "the bar is independent of the head and neck",
+    "the tucked legs contact the opposite side of the apparatus for support",
+    "the body remains suspended between the hand grip and leg contact"
+  ],
+  "load_path_en": "The body pulls through both hands and flexed elbows toward the apparatus bar, while the tucked legs contact the opposite side of the apparatus and share the body support.",
+  "must_show_en": [
+    "both overhand hands gripping one bar",
+    "the torso raised with elbows flexed in a mid-row pull",
+    "both tucked legs visibly contacting the opposite side of the apparatus"
+  ],
+  "must_not_show_en": [
+    "a vertical pull-up with the body hanging below the bar",
+    "feet planted on the floor like a normal inverted row",
+    "a dip with the torso between parallel bars",
+    "hands or legs floating without apparatus contact"
+  ],
+  "confusion_set_en": [
+    "a pull-up",
+    "a feet-on-floor inverted row",
+    "a front lever"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the knees tucked over the far side of the apparatus and show both legs contacting it while both elbows pull the torso toward the bar; do not render a hanging pull-up."
+}

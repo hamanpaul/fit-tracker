@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-cable-flye.png",
+  "image_sha256": "b512fb3422878bf7888ddeeac1a69b811160decffdc54489ba91fafa2f4c1d72",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the contracted top of an incline cable flye, with both slightly bent arms bringing the separate handles together above the face while the athlete lies on an incline bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso and hips, two arms with hands, two legs, and two planted feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders elevate the arms along the bench angle, both elbows retain a slight bend, and the wrists meet the handles above the face without a deep press bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two low pulley units each feed a continuous cable up to one hand-held handle; the handles meet together above the face and no high pulley or disconnected line appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The inclined bench, supine body, low pulleys, paired rising cables, arms, and floor feet share one coherent three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both low pulleys tension cables into the two hand contacts, the slightly bent arms carry the load through the shoulders, the back and hips contact the bench, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both cable lines, the touching handles above the face, both forearms, the incline pad, and both feet readable at full size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses a centered black rounded pictogram on a plain white square with the established restrained white separation and no scene detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the inclined bench, two low pulleys, converging cable paths, handles together above the face, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no watermark, no colored pixels, and no malformed cable, handle, bench, or limb artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley paths and slightly bent arms meeting above the face distinguish this contracted incline flye from the cable chest press, dumbbell flye, or pec deck."
+    }
+  }
+}

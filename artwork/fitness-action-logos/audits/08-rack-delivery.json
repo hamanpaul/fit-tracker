@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rack-delivery.png",
+  "image_sha256": "2f4da8303d9228eca47d4ae3a95f823bd56399fde9f3e050203905646e9a405d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "2f4da8303d9228eca47d4ae3a95f823bd56399fde9f3e050203905646e9a405d",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the bar is on the front shoulder shelf below the throat, both hands guide it, and both elbows are high."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "a008d667ed9e23dd0676495c840b06848dcf8b9c2e8aa0f0bb7e8b555e5db9f5",
+      "status": "PASS",
+      "evidence": "Viewed as a 128px thumbnail: the barbell, high-elbow front rack, two plate stacks, and standing body remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a barbell turnover into a front-rack catch: the bar is close to the front shoulders, both elbows are high, and both hands still guide it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The icon has one connected head-neck-torso, two separate arms and hands, two legs with readable knees and ankles, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and lifted with upper arms near horizontal, shoulders form a stable shelf, and the hips, knees, and ankles remain coherent in a tall stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar runs through both hand contacts and carries matching plate stacks and sleeves on one transverse axis, with no disconnected bar fragments."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, hand contacts, bar axis, matching plates, and planted feet share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the standing body while both hands guide the bar onto the front shoulder shelf; the throat remains clear of the load path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, elbows, forearms, plate stacks, feet, and the white throat gap remain distinct without fused limbs or hidden bar contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white separation lines, plain white square background, and simplified barbell treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel review preserves the front-rack bar, high elbows, matching plates, and planted stance as a rack delivery."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, throat intersection, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The guided bar at the front shoulder shelf, high elbows, and clear throat gap distinguish this from a front squat, a completed power clean, and a front raise."
+    }
+  }
+}

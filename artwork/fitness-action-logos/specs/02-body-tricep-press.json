@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Body_Tricep_Press",
+  "id": "02-body-tricep-press",
+  "slug": "body-tricep-press",
+  "display_name_zh": "徒手-身體三頭推舉",
+  "exercise_en": "body tricep press",
+  "variant_en": "standing bodyweight triceps press on a rack bar",
+  "phase_en": "bottom position with the chest lowered toward the rack bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the leaning body and both hands on the rack bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the body remains one straight line from head through hips to feet",
+    "the feet are together and planted behind the rack bar",
+    "both elbows flex as the shoulders and chest move toward the bar",
+    "the torso leans forward while the heels stay on the floor"
+  ],
+  "equipment_cues_en": [
+    "a straight rack bar is fixed at chest height",
+    "both hands grip the same bar at shoulder width",
+    "the rack uprights support the bar independently of the athlete",
+    "the bar stays in front of the chest and clear of the neck"
+  ],
+  "load_path_en": "The bodyweight load travels through both hands and flexed elbows into the fixed rack bar, with both feet providing the counter-support on the floor.",
+  "must_show_en": [
+    "both hands gripping the chest-height rack bar",
+    "both elbows flexed with the chest approaching the bar",
+    "the straight leaning body and both feet planted together"
+  ],
+  "must_not_show_en": [
+    "a bench, parallel bars, or an overhead press",
+    "a normal vertical push-up with hands on the floor",
+    "kneeling, split feet, or a broken hip line",
+    "a bar passing through the body or disconnected rack supports"
+  ],
+  "confusion_set_en": [
+    "an incline push-up",
+    "a bench dip",
+    "a standard push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rack bar at chest height in front of the leaning athlete, show both hands and tucked elbows, and preserve one straight body line with feet together behind the bar."
+}

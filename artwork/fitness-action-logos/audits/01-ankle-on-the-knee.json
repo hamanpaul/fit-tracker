@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-ankle-on-the-knee.png",
+  "image_sha256": "75e8281e40468c65bacced8d72426f73962a6e1fce51754c86c80853020f93dc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine floor-supported figure-four: one ankle crosses the opposite knee while the bent legs are drawn toward the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head connects through a solid black neck bridge to the torso, both legs and feet are present, and the two arm and hand silhouettes converge behind the bottom thigh without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The crossed ankle rests on the opposite knee, the bottom leg stays bent with its foot planted, and the hips and back remain in a believable supine stretch position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor is the only support surface beneath the back, pelvis, and planted foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine torso, crossed legs, hand contacts, head, and floor plane share one consistent three-quarter floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the back and pelvis while both hands pull behind the bottom thigh and the crossed ankle rests passively on the opposite knee."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines expose the ankle-over-knee crossing, the bottom thigh, the two forearm paths, and the planted foot despite the compact overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the same bold rounded black human silhouette, white separation accents, white square background, and centered safe margins as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine profile, raised crossed foot, opposite planted foot, and compact figure-four overlap remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, floating head, duplicated limbs, or equipment artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ankle-on-opposite-knee crossing plus hands behind the bottom thigh distinguishes this from a simple knee-to-chest, seated figure-four, or butterfly stretch."
+    }
+  }
+}

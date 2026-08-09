@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-shotgun-row.png",
+  "image_sha256": "146e2a02a9d0c36a09eece1485e5853a9b837e408deabe1d39000e99f97a1709",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one athlete in a wide split stance, pulling a single right-hand cable handle back to the lower ribs with the right elbow behind the torso and the left arm free."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The three-quarter silhouette shows one head, torso, two distinct arms and hands, two separated legs, and two grounded feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right shoulder is retracted and right elbow flexed behind the body, the left arm hangs independently, and both hips/knees support the wide split stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley at the floor connects through a single uninterrupted taut cable to one right-hand handle; no second handle, bench, or high pulley is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, low anchor, cable, handle, split stance, and floor contacts share one projection, with the cable staying in front of the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the resistance path from low pulley through the taut cable to the right handle, supinated right hand, flexed elbow, retracted shoulder, braced trunk, and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the right hand/handle, bent elbow, free left arm, torso, both legs, cable, pulley, and feet at full size and in the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, plain white background, and centered square layout."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the wide split stance, right elbow-back row, single handle, diagonal cable, and low pulley remain clearly legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual render contains clean black-and-white geometry with no text, watermark, gradient, shadow, color, or malformed cable/limb artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide split base, low front anchor, one cable handle at the lower ribs, right elbow behind the torso, and free left arm distinguish this from a generic single-arm cable row, low-cable curl, and dumbbell row."
+    }
+  }
+}

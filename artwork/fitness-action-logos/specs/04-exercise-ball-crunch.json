@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-exercise-ball-crunch",
+  "slug": "exercise-ball-crunch",
+  "display_name_zh": "抗力球-捲腹",
+  "exercise_en": "exercise ball crunch",
+  "variant_en": "supine abdominal crunch with the lower back supported on a stability ball",
+  "phase_en": "top contraction with the shoulders curled upward",
+  "view_family": "side",
+  "view_description_en": "a side view with a slight front turn that shows the round exercise ball under the lower back, both planted feet, bent knees, the curled trunk, and arms crossed over the chest",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lower back remains in contact with the curved upper surface of the exercise ball while the pelvis stays balanced",
+    "the shoulders and upper trunk curl upward through the waist while the neck remains neutral",
+    "both knees are bent and both feet press firmly into the floor in a stable stance",
+    "both forearms cross over the chest with both hands visible and not pulling the head"
+  ],
+  "equipment_cues_en": [
+    "one large spherical exercise ball supports the lower back and remains in contact with the floor",
+    "the ball is centered under the lumbar curve rather than under the feet or head"
+  ],
+  "load_path_en": "Both feet stabilize on the floor, the ball supports the lower back and pelvis, and the abdominal contraction flexes the trunk upward while the crossed arms add no external load.",
+  "must_show_en": [
+    "the rounded ball directly supporting the lower back",
+    "both feet planted with both knees bent and both legs readable",
+    "the shoulders curled upward with both forearms crossed over the chest"
+  ],
+  "must_not_show_en": [
+    "the lower back losing contact with the ball or the ball placed under the knees",
+    "hands pulling behind the head, a full sit-up, or a hip bridge",
+    "a missing foot, flattened ball, or any weight or cable"
+  ],
+  "confusion_set_en": [
+    "a floor crunch",
+    "a full sit-up",
+    "an exercise ball hip bridge",
+    "an exercise ball pull-in"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The lumbar-to-ball contact must stay visible in the single top-crunch phase. Keep both feet on the floor and both forearms crossed over the chest; do not place the hands behind the head or turn the pose into a sit-up.",
+  "source_exercise_id": "Exercise_Ball_Crunch"
+}

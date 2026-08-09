@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-elevated-cable-rows.png",
+  "image_sha256": "fa42bca0a9e7d3c1b8a3befdd3b43d9b92644aba8e3df117e2e0b82d1e38e761",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the single seated elevated cable-row phase: the pelvis is on a raised platform, both hands hold the close handle at the abdomen, and both elbows travel behind the torso at contraction."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, both shoulders and arms, both gripping hands, both bent thighs and lower legs, and both feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The knees remain bent in front of the elevated seat, the feet brace forward, the torso is upright with a slight row contraction, and the elbows are visibly flexed and drawn behind the ribcage."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low front pulley feeds one continuous diagonal cable to one close V-handle; both hands grip that same handle, while the raised seat/riser and lower front footplate form distinct equipment contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, raised platform, front footplate, low pulley, diagonal cable, and handle share one coherent depth and scale relationship."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension runs from the low pulley through the uninterrupted line to the handle and both hands; the handle loads the flexed elbows and back while the pelvis rests on the riser and both feet brace on the front plate."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the cable away from the torso, the V-handle and both hands visible at the abdomen, both feet distinct on the footplate, and the seat edge readable beneath the pelvis."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the seated elevated row remains identifiable through the compact seated silhouette, raised seat, low pulley, diagonal cable, handle, and braced feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley-to-abdomen cable, elevated seat/riser, close handle, and feet on the lower plate distinguish this from a standard floor seated row, cable pulldown, cable chest press, or machine fly."
+    }
+  }
+}

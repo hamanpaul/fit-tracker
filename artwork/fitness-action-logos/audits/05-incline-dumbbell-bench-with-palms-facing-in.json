@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-dumbbell-bench-with-palms-facing-in.png",
+  "image_sha256": "3e8ff030f2a2fbf0e07069b52d9586149ac61f48f14245583bfe2a89095d1b69",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the bottom of an incline dumbbell bench press, with the athlete back-supported on an incline bench and two dumbbells held beside the upper chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso, two bent arms and hands, two legs, and two planted feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly bent near ninety degrees below the dumbbells, with each upper arm tracking from the shoulder and each forearm supporting one weight."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate dumbbells are each connected through a visible handle to one hand beside the chest; no bar spans the hands and the incline bench is one connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The inclined bench, back-supported body, paired dumbbells, arms, legs, and feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands grip their own dumbbells, the weights load through bent forearms and elbows into the chest, the back contacts the incline pad, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both dumbbells and hand contacts beside the chest, the two elbow bends, the incline pad, and both feet at the original pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG is a centered black monochrome pictogram on white with rounded geometry, restrained white separation, and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the incline bench, two separate weights beside the chest, bent elbows, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, color, malformed glyphs, duplicated weights, or barbell artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline pad, two neutral-grip dumbbells beside the upper chest, and near-ninety-degree elbows distinguish this from a barbell press, flye, or neutral-grip shoulder press."
+    }
+  }
+}

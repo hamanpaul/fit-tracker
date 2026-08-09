@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-extended-range-one-arm-kettlebell-floor-press",
+  "slug": "extended-range-one-arm-kettlebell-floor-press",
+  "display_name_zh": "壺鈴-地板臥推(單手延伸行程)",
+  "exercise_en": "extended range one-arm kettlebell floor press",
+  "variant_en": "single-arm kettlebell floor press with the working shoulder allowed beyond the usual floor stop",
+  "phase_en": "bottom extended-range position with the working elbow lightly contacting the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view from the working side that shows the right-hand kettlebell, the lowered right elbow, the crossed right knee, the extended opposite leg, and the full shoulder-to-floor relationship",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and shoulder blades rest on the floor while the working right elbow is flexed and reaches slightly below the ordinary floor-press range",
+    "the right knee is bent and crosses gently over the body's midline while the right foot stays grounded",
+    "the opposite left leg extends separately along the floor with the left foot visible",
+    "the right wrist stays stacked over the forearm beside the chest and the left arm rests clear of the kettlebell"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held by its handle in the right hand with the bell body outside the wrist and clear of the face",
+    "the handle, right hand, wrist, elbow, shoulder, and floor form one continuous pressing alignment",
+    "no bench supports the body; the floor is the only torso support"
+  ],
+  "load_path_en": "The kettlebell load travels from the bell body through its handle into the right hand and wrist, through the flexed right elbow and shoulder into the torso and floor; the right foot and crossed knee stabilize the pelvis while the left leg remains extended.",
+  "must_show_en": [
+    "one kettlebell connected to the right hand by its handle with the bell beside the chest",
+    "the right elbow visibly below the ordinary floor-press stop while the shoulder blade remains grounded",
+    "the right knee crossing the midline, the left leg extended, and the floor supporting the torso"
+  ],
+  "must_not_show_en": [
+    "two kettlebells, a barbell, a bench press, or the bell floating without a handle grip",
+    "the working elbow tucked at the ordinary floor limit with no extended range",
+    "the kettlebell crossing the face or neck, a missing opposite leg, or a Turkish get-up"
+  ],
+  "confusion_set_en": [
+    "a standard one-arm kettlebell floor press",
+    "a two-arm kettlebell floor press",
+    "a dumbbell floor press",
+    "a Turkish get-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the extended range explicit in one bottom phase: the working elbow lightly touches the floor behind the normal stop, the right knee crosses the midline, and the opposite leg extends on the floor. Keep the single kettlebell handle and hand connection visible.",
+  "source_exercise_id": "Extended_Range_One-Arm_Kettlebell_Floor_Press"
+}

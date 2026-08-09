@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-arm-circles",
+  "source_exercise_id": "Arm_Circles",
+  "slug": "arm-circles",
+  "display_name_zh": "手臂繞環",
+  "exercise_en": "arm circles",
+  "variant_en": "standing bilateral shoulder-height arm circles",
+  "phase_en": "the lateral portion of a controlled circle with both arms extended at shoulder height",
+  "view_family": "front",
+  "view_description_en": "a straight front view that makes the symmetrical lateral arm span and upright stance immediately readable",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted under the hips",
+    "both arms are fully extended sideways at shoulder height and perpendicular to the torso",
+    "the shoulders remain relaxed while the small circular motion is centered at each shoulder"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports both planted feet"
+  ],
+  "load_path_en": "The planted feet support the upright body while both shoulders move the extended arms through equal small circles without external load.",
+  "must_show_en": [
+    "both straight arms level at shoulder height",
+    "a symmetrical standing T-shaped base with both feet planted",
+    "empty hands with no weights or handles"
+  ],
+  "must_not_show_en": [
+    "dumbbells or resistance bands in the hands",
+    "one arm raised higher than the other like a single-arm raise",
+    "overhead circles, bent elbows, or a jumping jack"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a shoulder press",
+    "a jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the equal shoulder-height portion of the circle without motion arrows; the absence of equipment and the perfectly bilateral span must remain obvious."
+}

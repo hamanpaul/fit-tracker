@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-bench-pull",
+  "source_exercise_id": "Incline_Bench_Pull",
+  "slug": "incline-bench-pull",
+  "display_name_zh": "槓鈴-俯臥划船(上斜凳)",
+  "exercise_en": "incline bench pull",
+  "variant_en": "prone incline-bench dumbbell pull with flared elbows",
+  "phase_en": "top contraction with both upper arms level with the back and the elbows flared to the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view above the incline bench that shows the prone torso, both hanging dumbbells, flared elbows, and the bench angle",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and abdomen lie supported on an incline bench set near thirty degrees",
+    "both elbows flare outward while the upper arms form a T with the torso",
+    "both forearms hang below the upper arms with the neck neutral"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with a pronated grip",
+    "the dumbbells travel beside the bench rather than across the chest",
+    "the incline bench supports the prone torso and leaves both arms free"
+  ],
+  "load_path_en": "The bench supports the prone torso while both hands pull the dumbbells upward through the elbows and upper back, with the load ending at the raised arms beside the bench.",
+  "must_show_en": [
+    "both dumbbells and both hands clearly separated",
+    "the prone chest supported on an inclined bench",
+    "both elbows flared with the upper arms level with the back"
+  ],
+  "must_not_show_en": [
+    "a barbell spanning the hands or a supine pressing position",
+    "a standing hip hinge with the torso unsupported",
+    "arms hanging straight at the claimed top contraction"
+  ],
+  "confusion_set_en": [
+    "an incline dumbbell reverse fly",
+    "a bent-over dumbbell row",
+    "an incline barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Follow the metadata's dumbbell setup even though the display name contains barbell wording; the prone incline bench and T-shaped elbow position must dominate."
+}

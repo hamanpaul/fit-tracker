@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-tire-flip",
+  "source_exercise_id": "Tire_Flip",
+  "slug": "tire-flip",
+  "display_name_zh": "輪胎翻轉",
+  "exercise_en": "tire flip",
+  "variant_en": "angled heavy-tire flip drive",
+  "phase_en": "initial drive with the thick tire lifted to roughly forty-five degrees and the chest and hands pushing the tread",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the thick tire tilted off the ground, both hands under the tread, the chest close to the tire, and the wide planted stance",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees extend from a low athletic stance while the chest drives into the tire",
+    "both arms reach under the tire tread with the hands contacting its lower inner edge",
+    "both feet stay planted behind the tire with the spine braced and the head neutral"
+  ],
+  "equipment_cues_en": [
+    "one large thick rubber tire is tilted diagonally with its tread and central opening readable",
+    "the tire bottom remains near the ground while the upper rim rises toward the athlete",
+    "no bar, plate, machine, or second tire is attached to the load"
+  ],
+  "load_path_en": "Both feet drive into the ground through the hips, knees, and shoulders while the hands and chest transfer force into the lower tread to rotate the tire about its ground edge.",
+  "must_show_en": [
+    "one thick tire visibly tilted rather than flat",
+    "both hands and the chest contacting the tire during the drive",
+    "a low powerful stance with both feet planted behind the tire"
+  ],
+  "must_not_show_en": [
+    "a flat tire lying untouched on the floor",
+    "a barbell deadlift, sled push, or atlas-stone lift",
+    "a floating tire, missing central opening, or impossible hand contact"
+  ],
+  "confusion_set_en": [
+    "a sled push",
+    "a conventional deadlift",
+    "an atlas-stone lift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single thick tire and its angled tread the dominant identity cue; both hands must push under the rim while the chest drives the tire from the ground."
+}

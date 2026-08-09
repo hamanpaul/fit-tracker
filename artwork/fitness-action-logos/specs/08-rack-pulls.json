@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rack-pulls",
+  "source_exercise_id": "Rack_Pulls",
+  "slug": "rack-pulls",
+  "display_name_zh": "槓鈴-架上硬舉",
+  "exercise_en": "barbell rack pull",
+  "variant_en": "rack pull from elevated power-rack pins",
+  "phase_en": "top lockout with the bar held close to the upper thighs above the pins",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view that shows the elevated pins, rack uprights, bar at lockout, both hands, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are fully extended at the top of the pull",
+    "both shoulders finish back with straight arms hanging from the bar",
+    "both feet remain under the hips and the bar stays close to the thighs"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans both hands above the rack pins",
+    "two elevated pins visibly support the bar's starting height below the thighs",
+    "the power-rack uprights frame the bar without intersecting the athlete"
+  ],
+  "load_path_en": "Both hands suspend the bar from the rack height while the extended hips and knees transfer its load through both planted feet to the floor, with the rack defining the elevated start.",
+  "must_show_en": [
+    "a barbell at lockout above clearly elevated rack pins",
+    "both hands gripping the bar with straight arms",
+    "both feet planted and the rack uprights aligned with the bar"
+  ],
+  "must_not_show_en": [
+    "resistance bands attached to the bar",
+    "a bar starting on the floor like a conventional deadlift",
+    "a rounded spine, shrug-only posture, or disconnected rack pins"
+  ],
+  "confusion_set_en": [
+    "a banded rack pull",
+    "a conventional deadlift",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the elevated rack pins and upright frame conspicuous enough to distinguish this from a floor deadlift, while keeping the bar close to the upper thighs."
+}

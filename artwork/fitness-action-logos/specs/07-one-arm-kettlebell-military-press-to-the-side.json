@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-military-press-to-the-side",
+  "slug": "one-arm-kettlebell-military-press-to-the-side",
+  "source_exercise_id": "One-Arm_Kettlebell_Military_Press_To_The_Side",
+  "display_name_zh": "壺鈴-軍事推舉(單手側向)",
+  "exercise_en": "kettlebell military press",
+  "variant_en": "one-arm kettlebell military press to the side",
+  "phase_en": "strict overhead lockout with the kettlebell pressed up and slightly outward while the athlete looks at it",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the single kettlebell slightly out to one side above the shoulder",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted and the knees and hips remain extended without a dip",
+    "the torso stays braced and upright while the loaded arm presses up and out",
+    "the head turns toward and the eyes face the overhead kettlebell"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held by one hand with the palm facing inward",
+    "the kettlebell travels from the shoulder to a locked position above and slightly outside it",
+    "the hand, forearm, and shoulder remain connected with the kettlebell clear of the head"
+  ],
+  "load_path_en": "The kettlebell load travels from the handle through the inward-facing hand, forearm, elbow, and shoulder into the braced torso and both planted feet without leg drive.",
+  "must_show_en": [
+    "one kettlebell locked overhead and slightly to the side",
+    "a straight pressing arm with the palm turned inward",
+    "an upright no-dip stance and the head looking toward the kettlebell"
+  ],
+  "must_not_show_en": [
+    "a knee dip, split stance, or leg-driven push press",
+    "a kettlebell behind the head or at the opposite shoulder",
+    "a two-arm press or a weight disconnected from the hand"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell para press",
+    "a one-arm kettlebell push press",
+    "a one-arm kettlebell jerk",
+    "a dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the strict press distinct from a push press: knees and hips stay extended, the inward-facing palm and gaze toward the kettlebell are visible, and the weight finishes slightly out to the side."
+}

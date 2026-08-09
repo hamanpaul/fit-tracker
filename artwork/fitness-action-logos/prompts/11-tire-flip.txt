@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a tire flip, specifically the angled heavy-tire flip drive.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the initial drive with the thick tire lifted to roughly forty-five degrees and the chest and hands pushing the tread from a three-quarter front view showing the thick tire tilted off the ground, both hands under the tread, the chest close to the tire, and the wide planted stance. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees extend from a low athletic stance while the chest drives into the tire, both arms reach under the tire tread with the hands contacting its lower inner edge, and both feet stay planted behind the tire with the spine braced and the head neutral. Equipment geometry: one large thick rubber tire is tilted diagonally with its tread and central opening readable, the tire bottom remains near the ground while the upper rim rises toward the athlete, and no bar, plate, machine, or second tire is attached to the load. Load and contact path: Both feet drive into the ground through the hips, knees, and shoulders while the hands and chest transfer force into the lower tread to rotate the tire about its ground edge.
+
+Identity cues that must remain visible: one thick tire visibly tilted rather than flat, both hands and the chest contacting the tire during the drive, and a low powerful stance with both feet planted behind the tire. The icon must be recognizable as a tire flip within three seconds and must not be confused with a sled push, a conventional deadlift, and an atlas-stone lift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat tire lying untouched on the floor, a barbell deadlift, sled push, or atlas-stone lift, and a floating tire, missing central opening, or impossible hand contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the single thick tire and its angled tread the dominant identity cue; both hands must push under the rim while the chest drives the tire from the ground.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-para-press.png",
+  "image_sha256": "6aca14a6cc38fff2bc5d8e0347525f649ee04335eb78a5dd85e575a2fdf2c7b4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a stable standing body with one genuinely straight loaded arm reaching a kettlebell overhead and slightly outside the shoulder; it reads as a one-arm kettlebell para press lockout."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms and hands, two straight legs, and two planted feet are readable with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulder, fully extended elbow, wrist, and hand form one continuous straight loaded-arm line angled slightly outward, while the hips, knees, and ankles remain stable without a dip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One rounded kettlebell body and loop handle remain continuously connected to the straight loaded hand above and slightly outside the shoulder; no second hand or disconnected weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, straight slightly-outward arm, outside-shoulder weight position, and planted feet share one consistent perspective with the weight clear of the head."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path is visible from the kettlebell through the forward-facing loaded hand, fully extended elbow, and shoulder into the braced torso and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the straight loaded arm from the torso and head, keeps the free arm separate, and preserves both legs and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the series black rounded silhouette, featureless circular head, simplified kettlebell, restrained white cuts, plain white field, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the straight outward-angled arm, overhead outside kettlebell, stable standing stance, and free arm remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, border, detached equipment, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight arm angled slightly outward, outside-shoulder lockout, and no-dip stance distinguish this from the bent mid-press, tucked military press, push press, jerk, and dumbbell shoulder press."
+    }
+  }
+}

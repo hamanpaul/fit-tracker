@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a ankle on the knee stretch, specifically the supine figure-four glute stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held figure-four position with the crossed ankle on the opposite knee and both legs drawn toward the chest from a three-quarter front floor view that makes the crossed ankle, bottom thigh, and supine torso readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and pelvis remain supported on the floor with a short solid black neck bridge joining the round head to the shoulders and both knees bent, one ankle rests visibly across the opposite knee to form a figure-four shape, and both hands hold behind the bottom thigh and draw the two legs toward the chest. Equipment geometry: no external equipment is present, and the floor supports the back, pelvis, and the bottom foot. Load and contact path: The floor supports the pelvis while the hands pull the bottom thigh toward the chest and the crossed ankle rests passively on the opposite knee.
+
+Identity cues that must remain visible: a clear ankle-over-opposite-knee figure-four crossing, both hands visibly holding the bottom thigh or knee, and the supine back and pelvis staying on the floor. The icon must be recognizable as a ankle on the knee stretch within three seconds and must not be confused with a supine knee-to-chest stretch, a seated figure-four stretch, and a butterfly stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both ankles crossed together, a seated figure-four stretch or standing balance pose, and hands pulling on the crossed ankle instead of the bottom thigh; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the figure-four ankle-to-knee contact and the hand-to-bottom-thigh contact as separate, readable overlaps; preserve a solid black neck bridge touching both the head and shoulders with no floating head or white gap.

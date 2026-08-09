@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bodyweight-walking-lunge.png",
+  "image_sha256": "98ae553813830511d54481860ba0db661b69998353b66f4050ece923872317f3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright unloaded lunge with one forward bent leg and the opposite rear knee nearly at the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two arms/hands on the hips, two staggered legs, and two visible feet are present with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee is bent over the front foot, the rear knee is lowered close to the floor, the rear heel is lifted, and the torso stays upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the front heel and rear toe are the two visible floor contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front upright torso, staggered hips, forward foot, and near-floor rear knee share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight visibly loads through the planted front heel and rear toe while the empty hands rest on the hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both arms/hands, the front knee and foot, the rear knee near the floor, and the rear toe contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, featureless head, restrained white cuts, plain white background, and no decorative treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The long forward step, upright torso, low rear knee, front heel, and rear toe remain recognizable at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No weights, equipment, text, watermark, color, shadow, malformed glyph, floating foot, or missing rear leg is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The long forward step, rear knee near the ground, front heel, and rear toe distinguish walking lunge from squat, static split squat, and step-up."
+    }
+  }
+}

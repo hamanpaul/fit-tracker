@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-jerk",
+  "slug": "one-arm-kettlebell-jerk",
+  "source_exercise_id": "One-Arm_Kettlebell_Jerk",
+  "display_name_zh": "壺鈴-上挺(單手)",
+  "exercise_en": "kettlebell jerk",
+  "variant_en": "one-arm kettlebell jerk",
+  "phase_en": "overhead receiving squat beneath a locked-out kettlebell after the shoulder dip and drive",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one kettlebell overhead, a deeper receiving knee bend, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the loaded arm is locked overhead while the body drops slightly beneath the weight",
+    "both knees and hips are flexed in the receiving position with the torso upright",
+    "both feet stay planted under the body and the free arm remains visibly separate"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held by one hand in a locked overhead position",
+    "the kettlebell handle, wrist, elbow, and shoulder form one vertical load path",
+    "the kettlebell stays clear of the head and the free hand does not touch it"
+  ],
+  "load_path_en": "The kettlebell travels from the shoulder rack through the loaded hand, wrist, elbow, and shoulder to the overhead lockout while the receiving dip places the body under the load through both planted feet.",
+  "must_show_en": [
+    "one kettlebell locked overhead over one shoulder",
+    "a visible receiving squat or deeper knee bend beneath the weight",
+    "both planted feet, an upright torso, and a clear head-to-weight gap"
+  ],
+  "must_not_show_en": [
+    "a strict standing press with straight knees",
+    "a shallow push-press dip without receiving under the weight",
+    "a split stance, two kettlebells, or a weight passing through the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell clean and jerk",
+    "a one-arm kettlebell push press",
+    "a one-arm kettlebell snatch",
+    "a one-arm kettlebell military press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the jerk identity come from the receiving squat beneath the locked overhead kettlebell; show one compact catch phase only, with no split stance and no second pose."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-ez-bar-press",
+  "source_exercise_id": "Close-Grip_EZ-Bar_Press",
+  "slug": "close-grip-ez-bar-press",
+  "display_name_zh": "EZ槓-推舉(窄握)",
+  "exercise_en": "close-grip EZ-bar press",
+  "variant_en": "narrow-grip flat-bench EZ-bar chest press",
+  "phase_en": "the bottom position with the EZ bar near the lower chest and the elbows tucked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view that shows the flat bench, narrow EZ-bar grip, both hands, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and upper back are supported by the flat bench",
+    "both elbows stay close to the torso as the bar descends to the lower chest",
+    "both feet remain planted to stabilize the bench press"
+  ],
+  "equipment_cues_en": [
+    "both hands use the narrow inner handles of one EZ bar",
+    "the EZ bar follows a short path to the lower chest with both ends aligned",
+    "the flat bench supports the lifter without the bar entering the face or neck"
+  ],
+  "load_path_en": "Both hands control the EZ bar over the lower chest while the upper back contacts the bench and both planted feet stabilize the body against the floor.",
+  "must_show_en": [
+    "the bent EZ-bar shaft and narrow inner grip",
+    "the bar near the lower chest with both elbows tucked",
+    "both hands, the bench, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "the bar lowering behind the head or onto the forehead",
+    "a wide grip or flared elbows",
+    "a missing hand, floating bench, or bar through the neck"
+  ],
+  "confusion_set_en": [
+    "a close-grip barbell bench press",
+    "an EZ-bar skull crusher",
+    "a chest press machine"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the distinctive EZ-bar bends and inner close grip while keeping the bar over the lower chest; exclude any skull-crusher trajectory behind the head."
+}

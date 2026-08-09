@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-dumbbell-curl",
+  "source_exercise_id": "Incline_Dumbbell_Curl",
+  "slug": "incline-dumbbell-curl",
+  "display_name_zh": "啞鈴-彎舉(上斜)",
+  "exercise_en": "incline dumbbell curl",
+  "variant_en": "supine incline-bench dumbbell curl with palms forward",
+  "phase_en": "contracted top position with both dumbbells near shoulder height and the upper arms kept stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the inclined back support, both hanging upper arms, both dumbbells, and the forward-facing palms",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, back, and hips rest against an incline bench with both feet planted",
+    "both upper arms hang close to the torso and remain fixed behind the shoulder line",
+    "both elbows flex so the forearms curl forward toward the shoulders"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand",
+    "both palms face forward in a supinated grip",
+    "the incline bench supports the torso while the arms hang freely below the shoulders"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and forearm through a fixed elbow into the biceps, while the incline bench supports the back and both feet stabilize the curl.",
+  "must_show_en": [
+    "both dumbbells near shoulder height",
+    "both palms facing forward with upper arms stationary",
+    "a supported incline bench and both feet planted"
+  ],
+  "must_not_show_en": [
+    "palms facing each other like a hammer curl",
+    "shoulders lifting or elbows drifting forward during the curl",
+    "a seated upright curl, one missing dumbbell, or a bench press posture"
+  ],
+  "confusion_set_en": [
+    "a seated dumbbell curl",
+    "an incline hammer curl",
+    "an incline dumbbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the supine incline setup and palms-forward curl with the upper arms behind the torso; do not let the shoulders or elbows swing forward."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-tire-flip.png",
+  "image_sha256": "aafd1e0630010710eafd30de7aebeb1da06743eecaa977a715227d0bef60e50b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and in the 128px thumbnail, one thick treaded tire is tilted roughly 45 degrees with a large central opening while an athlete drives into it from a low stance."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The redraw's round head, braced torso, two distinct reaching arms, two separately readable hand shapes on the lower inner tread, two bent legs, and both planted feet are visible at both sizes without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed behind the tire, the spine stays braced, and the shoulders and elbows form a plausible forward drive into the tread."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous thick tire has readable tread, a central opening, and a lower edge near the ground; no bar, plate, machine, or second tire is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The tire ellipse, tread depth, athlete, hand contacts, and ground edge share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly drive against the ground, the chest is close to the tire, and the reaching hands contact the lower tread where force rotates the tire around its ground edge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms and both hand contacts from the tire; the original and 128px pixels retain the two-hand lower-tread drive, central opening, and tread."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the dominant angled tire, central opening, low athlete, two planted feet, and forward push posture."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels at both reviewed sizes contain no text, labels, watermark, color, gradient, shadow, extra object, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The thick tilted tire, tread opening, chest-and-hand contact, and low stance distinguish tire flip from sled push, conventional deadlift, and atlas-stone lift."
+    }
+  }
+}

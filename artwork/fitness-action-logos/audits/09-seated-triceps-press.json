@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-triceps-press.png",
+  "image_sha256": "a37642e0b47809608d9fac1537c75625766459b40279a6b25965a323e0b275c5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one subject seated against an upright bench back with a single dumbbell lowered behind the head and both upper arms held close to the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The three-quarter seated silhouette shows one head, torso, the paired bent arm chains sharing the handle, two thighs, two lower legs, and two feet without an extra limb or duplicated weight."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain nearly vertical beside the head, both elbows are flexed, and the forearms sweep backward to the shared dumbbell while the hips stay supported."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell has a single central grip and two aligned plate stacks behind the head; both hands meet that grip, and the upright bench pad supports the back with no barbell or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side-biased seated view keeps the head, tucked arms, behind-head dumbbell, bench back, pelvis, and feet in one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The shared dumbbell loads both hands and forearms behind the head through the flexed elbows; the back, pelvis, and both feet visibly contact the bench/floor support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head from the tucked arm line, delineate the dumbbell plates and shared grip, and keep the bench, knees, and feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner reference's bold rounded black pictogram, featureless head, restrained white separation, plain white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the upright bench, seated body, behind-head single load, tucked-arm shape, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome geometry with no text, watermark, gradient, shadow, color, or malformed glyph-like artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single shared dumbbell behind the head, close vertical upper arms, seated back support, and flexed forearms distinguish this from a seated shoulder press, standing overhead extension, and lying skull crusher."
+    }
+  }
+}
