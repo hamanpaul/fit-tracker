@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-jerk.png",
+  "image_sha256": "48a8a049cf4c094bb90dacbc69627155ff1355086daf39f354a7b722cf2181a2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a bar locked directly overhead in a shoulder-width grip, both arms straight, the head between the arms, and one foot forward with the other back; the split jerk catch is unmistakable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two separate locked arms and hand contacts, two bent split legs, and two distinct floor-contact feet; no duplicated or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, shoulders support the shaft, the front and rear knees are partially bent in a shallow split, and both ankle chains meet the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar joins both hand contacts and matching plate stacks at both ends, centered over the split base with no disconnected or floating equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead bar, paired plates, locked arms, torso, and front/back feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the overhead shaft through locked arms into the shoulders and upright torso, with the split hips, knees, and both feet supporting the load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White clearance keeps the round head between the arms and under the bar, while separate knee, shin, and foot contours preserve the asymmetric split."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner style's heavy rounded black silhouette, featureless head, restrained white cuts, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the overhead shaft, shoulder-width hands, locked arms, head clearance, split feet, and paired plates remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome body and bar geometry with no text, border, gradient, shadow, stray marks, malformed glyphs, or disconnected plate."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar is fully overhead with locked elbows and a shallow front/back split, excluding a shoulder front-rack split clean, a parallel power jerk, or a wide-grip split snatch."
+    }
+  }
+}

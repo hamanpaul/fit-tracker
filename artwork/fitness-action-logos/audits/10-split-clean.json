@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-clean.png",
+  "image_sha256": "e37065848aa589b73efad9f9dbe9209d734024a90da764af8673487f405d5221",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a barbell caught across the front shoulders with high elbows and an asymmetric forward/back split stance; the barbell split-clean catch is readable without an overhead phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two raised arms and hand contacts, two bent legs separated front-to-back, and two distinct planted feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed high beneath the front-rack shaft, both knees are partially bent in the split, and both hip-to-ankle chains terminate coherently at the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous transverse bar rests across both front shoulders, both hands contact the shaft near the shoulders, and matching plate stacks remain attached at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-rack bar, paired plates, high elbows, torso, and front/back feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly rests on both front shoulders and is stabilized by both hands and elbows; the upright torso transfers the load through both split legs to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both high elbows and hand contacts distinct from the shoulders, while the forward and rear shins and feet remain separately readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black silhouette, featureless round head, restrained white cuts, plain background, and centered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the front-rack shaft, high elbows, asymmetric split feet, bent knees, and two plate stacks remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome body and bar shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or floating plates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar remains below the chin in a front rack with high elbows and a split base, excluding a split jerk overhead lockout, a power-clean parallel stance, or a split snatch."
+    }
+  }
+}

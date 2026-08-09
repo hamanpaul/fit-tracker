@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-supine-one-arm-overhead-throw.png",
+  "image_sha256": "a74247b6103d02a267b2fea22553adb9e5c43f0916431d3ecf0f5ef760d0a64a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a partial sit-up with one arm extended toward a ball forward of the head and the empty arm held separately."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two distinct arms and hands, two bent legs, and two planted feet are complete without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The trunk curls from a supine base, both knees remain bent over planted feet, and the throwing shoulder and elbow follow the forward arm line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one solid medicine ball is separated forward of the head along the single throwing arm; the opposite hand is empty."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The partial-sit-up body, both feet, two arms, and forward ball share one side-biased three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the floor, the pelvis anchors the curl, and one hand alone supplies the visible path toward the released ball."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the empty hand, throwing forearm, both knees, and both feet distinguishable from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the curled torso, empty balancing hand, single forward ball, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, motion trails, speed lines, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One empty hand and the ball forward of the head distinguish this throw from a two-arm chest throw, overhead throw, or weighted sit-up."
+    }
+  }
+}

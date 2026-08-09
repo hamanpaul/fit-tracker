@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-superman",
+  "source_exercise_id": "Superman",
+  "slug": "superman",
+  "display_name_zh": "徒手-超人式",
+  "exercise_en": "superman",
+  "variant_en": "prone bodyweight back-extension hold",
+  "phase_en": "top hold with the chest, both arms, and both legs lifted from the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view of a prone body with all four limbs separated and the floor contact visible under the center",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the face-down body is lengthened with both arms reaching forward",
+    "the chest and both thighs lift into a gentle extension while the pelvis stays near the mat",
+    "both elbows and knees remain straight with both feet clearly off the floor"
+  ],
+  "equipment_cues_en": [
+    "a plain floor or exercise mat supports the central abdomen and pelvis",
+    "no external apparatus or weight is present around the body",
+    "the floor contact remains separate from the lifted hands and feet"
+  ],
+  "load_path_en": "The mat supports the central torso while the back and hip extensors lift the chest, arms, and legs; no external load or hanging support is used.",
+  "must_show_en": [
+    "a prone body with both arms reaching forward",
+    "both legs lifted behind the body with straight knees",
+    "a gentle whole-body arch over a visible floor or mat"
+  ],
+  "must_not_show_en": [
+    "a plank or push-up with hands bearing the body",
+    "one-arm or one-leg bird-dog asymmetry",
+    "deeply bent knees or an extreme upright cobra stretch"
+  ],
+  "confusion_set_en": [
+    "a prone back extension",
+    "a bird-dog",
+    "a cobra stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep all four limbs extended and lifted together in one readable flying silhouette, with the abdomen or pelvis as the only clear floor contact."
+}

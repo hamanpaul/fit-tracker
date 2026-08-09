@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-spinal-stretch",
+  "source_exercise_id": "Spinal_Stretch",
+  "slug": "spinal-stretch",
+  "display_name_zh": "脊椎伸展",
+  "exercise_en": "seated spinal stretch",
+  "variant_en": "chair-supported rotational flexion toward one side",
+  "phase_en": "end-range seated rotation and forward flexion toward one side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that makes the chair, both flat feet, interlaced hands, and one elbow reaching inside the knee readable",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis stays seated with the back initially long and both feet flat on the floor",
+    "both hands are interlaced behind the head with both elbows open",
+    "the torso rotates and folds forward toward one side without lifting the hips",
+    "one elbow reaches toward the floor inside the corresponding knee while the other elbow stays visible"
+  ],
+  "equipment_cues_en": [
+    "a simple chair supports the seated pelvis and lower body",
+    "the chair seat, back, and both floor contacts share the same perspective",
+    "no external weight or exercise apparatus is present"
+  ],
+  "load_path_en": "Body weight transfers through the seated pelvis into the chair while both planted feet brace on the floor; the interlaced hands guide the head without carrying an external load.",
+  "must_show_en": [
+    "the chair supporting the pelvis",
+    "both flat feet on the floor",
+    "both hands interlaced behind the head",
+    "the rotated forward torso and one elbow reaching inside the knee"
+  ],
+  "must_not_show_en": [
+    "a standing toe touch or an unsupported squat",
+    "a lying spinal twist",
+    "a lifted foot, missing hand, or floating pelvis",
+    "a barbell, dumbbell, or other external load"
+  ],
+  "confusion_set_en": [
+    "a seated torso twist",
+    "a seated toe touch",
+    "a seated good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the chair unmistakable and keep both feet flat; show one elbow reaching toward the floor inside the corresponding knee while the other elbow remains open behind the head."
+}

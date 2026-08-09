@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-supine-one-arm-overhead-throw",
+  "source_exercise_id": "Supine_One-Arm_Overhead_Throw",
+  "slug": "supine-one-arm-overhead-throw",
+  "display_name_zh": "藥球-過頭拋擲(仰臥單手)",
+  "exercise_en": "supine one-arm overhead throw",
+  "variant_en": "single-arm supine medicine-ball overhead throw",
+  "phase_en": "release as the torso curls up and one arm throws the ball forward from behind the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing the partial sit-up, one throwing arm, the empty balancing arm, and the forward ball path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees remain bent with both feet grounded as the supine torso curls upward",
+    "one throwing arm extends from behind the head toward the forward release while the other arm stays distinct and empty",
+    "the pelvis and feet stabilize the trunk as the shoulder initiates the throw"
+  ],
+  "equipment_cues_en": [
+    "one hand alone holds a single medicine ball at the release point",
+    "the ball travels forward away from the head in the body's sagittal direction",
+    "the opposite hand is visibly separate from the ball and the floor supports the feet"
+  ],
+  "load_path_en": "The grounded feet and pelvis stabilize the curling torso while one shoulder and one hand transfer force to the medicine ball along a forward sagittal path.",
+  "must_show_en": [
+    "exactly one hand contacting or releasing the ball",
+    "a partial sit-up with bent knees and planted feet",
+    "the ball clearly forward of the head rather than over the chest"
+  ],
+  "must_not_show_en": [
+    "both hands touching the ball",
+    "the ball held on the chest or a flat passive torso",
+    "a second ball, standing throw, or disconnected throwing arm"
+  ],
+  "confusion_set_en": [
+    "a supine two-arm overhead throw",
+    "a supine chest throw",
+    "a weighted sit-up with a ball"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the empty non-throwing hand unmistakable and place the single ball forward of the head at release; the partial sit-up must be visible in the same side-biased view."
+}

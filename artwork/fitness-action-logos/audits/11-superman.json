@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-superman.png",
+  "image_sha256": "194a97f7e4b5fee46bed4a46d0e8c8ec227cc935467828d12d7f753e7d535461",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a prone body in a gentle flying arch, with both arms reaching forward and both legs lifted behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two separated forward arms and hands, and two lifted legs with feet are readable without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders, hips, elbows, and knees form a continuous gentle extension arc without a dislocated or sharply compressed joint."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or weight is present; the plain silhouette is supported only by the implied floor beneath the central torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front body projection keeps the head, torso, four limbs, and central floor relationship in one view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and feet are visibly lifted while the abdomen and pelvis form the low central support zone for the back-extension hold."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both reaching arms, the torso edge, both thighs, and the two raised feet from the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the long forward arms, lifted rear legs, and arched prone-body profile."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, mat pattern, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "All four limbs extend together in a symmetric flying arch, distinguishing Superman from a bird-dog, cobra stretch, or ordinary prone extension."
+    }
+  }
+}
