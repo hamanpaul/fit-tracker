@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-flat-bench-leg-pull-in",
+  "source_exercise_id": "Seated_Flat_Bench_Leg_Pull-In",
+  "slug": "seated-flat-bench-leg-pull-in",
+  "display_name_zh": "徒手-收腿(坐姿平凳)",
+  "exercise_en": "seated flat bench leg pull-in",
+  "variant_en": "seated tuck with simultaneous knees-and-torso pull-in",
+  "phase_en": "the contracted tuck with both knees drawn toward the chest while the torso folds toward them",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front bench view that separates the flat bench, hands gripping its sides, reclined torso, two bent knees, and both feet lifted together",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete reclines about forty-five degrees while gripping both sides of the flat bench",
+    "both knees draw toward the chest as the torso closes toward the thighs",
+    "both feet lift together and remain clear of the floor beneath the bench"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the hips and provides two side hand grips",
+    "both hands visibly hold the bench edges behind the hips",
+    "the open area below the bench keeps both tucked feet separate from the floor"
+  ],
+  "load_path_en": "The hands anchor the reclined torso to the bench while the abdominals pull both knees and feet inward together without an external load.",
+  "must_show_en": [
+    "both hands gripping the flat bench sides",
+    "a reclined torso and both knees pulled toward the chest",
+    "both feet lifted together in a compact bench tuck"
+  ],
+  "must_not_show_en": [
+    "a floor crunch, hanging leg raise, or seated cable exercise",
+    "one leg extending away while the other tucks, or hands floating off the bench",
+    "feet touching the floor, a backrest, or a bar passing through the body"
+  ],
+  "confusion_set_en": [
+    "bench knee raise",
+    "reverse crunch",
+    "seated cable knee tuck"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the flat bench side grips, reclined torso, simultaneous knee-to-chest tuck, and two lifted feet read as one compact supported movement; keep the feet off the floor."
+}

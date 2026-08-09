@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-calf-raise",
+  "source_exercise_id": "Seated_Calf_Raise",
+  "slug": "seated-calf-raise",
+  "display_name_zh": "機械-提踵(坐姿)",
+  "exercise_en": "seated calf raise",
+  "variant_en": "seated lever-machine bilateral heel raise",
+  "phase_en": "the top contraction with both heels lifted high under the thigh pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front machine view that separates the seated pad, lower foot platform, toes, raised heels, thigh lever pad, and both hands bracing on the pad",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with both thighs under the lever pad",
+    "both forefeet and toes press into the lower platform while both heels rise together",
+    "both hands rest on top of the lever pad to stabilize the body"
+  ],
+  "equipment_cues_en": [
+    "a seated calf-raise machine has one padded lever across both lower thighs",
+    "a lower foot platform supports both forefeet with the heels extending beyond its edge",
+    "the lever pad, seat, frame, and foot platform are visibly connected"
+  ],
+  "load_path_en": "Both toes press into the foot platform and both calves raise the heels against the thigh-pad lever while the seat and hands stabilize the athlete.",
+  "must_show_en": [
+    "both heels elevated above a foot platform edge",
+    "a thigh pad pressing across the lower thighs",
+    "both hands bracing on the pad and both toes contacting the platform"
+  ],
+  "must_not_show_en": [
+    "a standing calf raise, leg press, or seated leg extension",
+    "heels planted while the knees move, or feet floating away from the platform",
+    "a disconnected lever pad, missing seat, or barbell on the shoulders"
+  ],
+  "confusion_set_en": [
+    "standing calf raise",
+    "seated leg extension",
+    "leg press calf press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the key machine triangle—seat, thigh lever pad, and forefoot platform—with both heels visibly lifted beyond the platform edge; keep both hands on the pad."
+}

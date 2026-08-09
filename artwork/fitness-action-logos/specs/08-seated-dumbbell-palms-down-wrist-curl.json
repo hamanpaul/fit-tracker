@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-dumbbell-palms-down-wrist-curl",
+  "source_exercise_id": "Seated_Dumbbell_Palms-Down_Wrist_Curl",
+  "slug": "seated-dumbbell-palms-down-wrist-curl",
+  "display_name_zh": "啞鈴-腕彎舉(坐姿掌心朝下)",
+  "exercise_en": "seated dumbbell palms-down wrist curl",
+  "variant_en": "seated bilateral overhand wrist flexion with forearms braced on thighs",
+  "phase_en": "the top wrist curl with both dumbbells raised slightly while the forearms remain flat on the thighs and palms face down",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench edge, both forearms on the thighs, overhand hands at the knees, two dumbbells, and planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits with both feet planted and both forearms resting along the thighs",
+    "both wrists extend over the knees while the palms face down and only the hands lift",
+    "both elbows and forearms remain stationary against the thighs"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each overhand hand with two separate weights",
+    "the dumbbells hang just beyond the knees and rise through small wrist motion only",
+    "the bench supports the seated pelvis while the forearms use the thighs as a brace"
+  ],
+  "load_path_en": "The two dumbbells load the overhand wrists while both forearms stay braced on the thighs and the feet stabilize the seated base.",
+  "must_show_en": [
+    "two dumbbells held palms down beyond the knees",
+    "both forearms resting on the thighs with stationary elbows",
+    "a small raised-wrist top position and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a biceps curl, palms-up wrist curl, or standing wrist exercise",
+    "forearms lifting off the thighs or dumbbells rising from the elbows",
+    "one missing dumbbell, merged wrists, or feet off the floor"
+  ],
+  "confusion_set_en": [
+    "seated palms-up wrist curl",
+    "seated dumbbell curl",
+    "barbell wrist curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both forearms visibly braced on the thighs and both palms facing down; show only the small wrist lift at the knee edge, not an elbow curl."
+}
