@@ -35,8 +35,7 @@ does not fetch, package, render, or redistribute the referenced photographs.
 Run both gates before packaging:
 
 ```bash
-python3 ~/.agents/skills/fitness-action-logo-pipeline/tools/fitness_logo_gate.py \
-  --project artwork/fitness-action-logos --fail-on major --detail
+python3 tools/run_fitness_logo_gate.py --project artwork/fitness-action-logos
 python3 tools/build_exercise_logo_assets.py --check
 ```
 
