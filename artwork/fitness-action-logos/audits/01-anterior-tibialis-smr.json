@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-anterior-tibialis-smr.png",
+  "image_sha256": "f700f4e560d1d9a32f2f67694484b901c4e88675c6c8005b08b315fd305f2195",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated floor position with both knees bent and a compact roller pressing horizontally along the outside of one shin between knee and ankle."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is joined to the torso, both arms and hands hold the roller ends, both bent legs and feet are present, and no extra limbs appear."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The seated hips and knees stay flexed, the working lower leg presents its outer shin to the roller, and the roller contact is below the knee and above the ankle rather than across a joint."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One short solid roller has a continuous cylindrical body and end caps, with each end connected to a visible hand and its center aligned across the working shin."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, both lower legs, hands, roller axis, and floor contacts share one three-quarter floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the seated body and feet while both hands apply controlled pressure through the roller into the outer shin."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines distinguish the roller from the shin, reveal both end grips, and keep the working lower leg separate from the opposite bent leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series black rounded silhouette, restrained white contour breaks, white square background, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated base, horizontal roller, and single shin contact remain visible without turning into a generic standing stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, floating head, duplicated limbs, or roller detached from its hand contacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated compact roller across one outer shin distinguishes this from a calf roll, seated tibialis raise, or outer-thigh foam roll."
+    }
+  }
+}

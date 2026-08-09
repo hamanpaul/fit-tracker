@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline dumbbell bench press with palms facing in, specifically the incline neutral-grip dumbbell bench press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the controlled bottom position with both neutral-grip dumbbells beside the upper chest and elbows bent near ninety degrees from a three-quarter front view that shows the incline bench, both dumbbells, neutral palms, upper arms, elbows, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, upper back, and hips rest on an inclined bench, both upper arms flare roughly perpendicular to the torso with elbows bent near ninety degrees, and both feet remain planted on the floor while the wrists stay neutral. Equipment geometry: one dumbbell is held in each hand beside the upper chest, both palms face each other in a neutral grip, and the incline bench supports the body at a coherent thirty-to-forty-five-degree angle. Load and contact path: Each dumbbell loads one hand and neutral wrist through the bent elbow and shoulder into the chest, while the incline bench and planted feet stabilize the pressing body.
+
+Identity cues that must remain visible: two separate dumbbells beside the upper chest, both palms facing inward toward each other, and both elbows near ninety degrees with the back supported on an incline bench. The icon must be recognizable as a incline dumbbell bench press with palms facing in within three seconds and must not be confused with a barbell incline bench press, an incline dumbbell flye, and a neutral-grip shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: palms facing forward like a pronated press, a single dumbbell, locked elbows, or a flat bench, and a flye with nearly straight elbows or an overhead shoulder press; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The inward-facing palms are identity-critical; keep both dumbbells beside the upper chest with bent elbows and an unmistakable incline back support.

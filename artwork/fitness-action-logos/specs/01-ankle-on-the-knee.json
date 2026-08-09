@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-ankle-on-the-knee",
+  "source_exercise_id": "Ankle_On_The_Knee",
+  "slug": "ankle-on-the-knee",
+  "display_name_zh": "腳踝置膝伸展",
+  "exercise_en": "ankle on the knee stretch",
+  "variant_en": "supine figure-four glute stretch",
+  "phase_en": "the held figure-four position with the crossed ankle on the opposite knee and both legs drawn toward the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that makes the crossed ankle, bottom thigh, and supine torso readable",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain supported on the floor with a short solid black neck bridge joining the round head to the shoulders and both knees bent",
+    "one ankle rests visibly across the opposite knee to form a figure-four shape",
+    "both hands hold behind the bottom thigh and draw the two legs toward the chest"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports the back, pelvis, and the bottom foot"
+  ],
+  "load_path_en": "The floor supports the pelvis while the hands pull the bottom thigh toward the chest and the crossed ankle rests passively on the opposite knee.",
+  "must_show_en": [
+    "a clear ankle-over-opposite-knee figure-four crossing",
+    "both hands visibly holding the bottom thigh or knee",
+    "the supine back and pelvis staying on the floor"
+  ],
+  "must_not_show_en": [
+    "both ankles crossed together",
+    "a seated figure-four stretch or standing balance pose",
+    "hands pulling on the crossed ankle instead of the bottom thigh"
+  ],
+  "confusion_set_en": [
+    "a supine knee-to-chest stretch",
+    "a seated figure-four stretch",
+    "a butterfly stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the figure-four ankle-to-knee contact and the hand-to-bottom-thigh contact as separate, readable overlaps; preserve a solid black neck bridge touching both the head and shoulders with no floating head or white gap."
+}

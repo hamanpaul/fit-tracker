@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-shotgun-row",
+  "slug": "shotgun-row",
+  "source_exercise_id": "Shotgun_Row",
+  "source_index": 19,
+  "batch": 9,
+  "display_name_zh": "纜繩-單手獵槍划船",
+  "exercise_en": "shotgun row",
+  "variant_en": "right-arm standing single-handle low-cable row",
+  "phase_en": "top contraction with the handle at the lower ribs and the palm turned up",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view angled toward the working right side so the low pulley, taut cable, split stance, elbow path, and palm-up handle are visible",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands in a wide split stance with both feet planted",
+    "the right shoulder retracts and the right elbow flexes behind the torso",
+    "the right handle finishes near the lower ribs with the right palm turned upward",
+    "the torso stays braced with a slight lean away from the low anchor while the left arm remains free"
+  ],
+  "equipment_cues_en": [
+    "a single handle is attached to a low cable pulley near the floor",
+    "one continuous cable runs taut from the low pulley to the right hand",
+    "the cable anchor stays in front of the split-stance athlete and does not cross the body",
+    "no second handle, bench, or high pulley is present"
+  ],
+  "load_path_en": "Resistance travels from the low pulley through the taut cable to the right handle, then through the right hand, supinated wrist, elbow, and shoulder into the braced torso and both planted feet.",
+  "must_show_en": [
+    "a continuous low-pulley-to-cable-to-right-handle path",
+    "the right elbow behind the torso with the handle at the lower ribs",
+    "the right palm turned up at the contraction",
+    "a wide split stance with both feet grounded and the left arm not gripping another handle"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable or a handle floating beside the hand",
+    "a two-arm row or a high-pulley face pull",
+    "a narrow parallel stance or unsupported seated body",
+    "the palm-down starting reach presented as the contraction"
+  ],
+  "confusion_set_en": [
+    "a standing single-arm cable row",
+    "a low-cable biceps curl",
+    "a single-arm dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low cable taut and clear of the torso; the wide split stance, right elbow behind the body, handle at the lower ribs, and palm-up finish must all remain visible in one projection."
+}

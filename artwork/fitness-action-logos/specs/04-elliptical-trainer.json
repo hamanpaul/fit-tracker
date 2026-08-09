@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elliptical-trainer",
+  "slug": "elliptical-trainer",
+  "display_name_zh": "機械-橢圓機訓練器",
+  "exercise_en": "elliptical trainer",
+  "variant_en": "standing mid-stride on a cross-trainer with moving handles",
+  "phase_en": "mid-stride with the right pedal forward and the left pedal back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front machine view that separates both pedals, both shoes, the upright console mast, both moving handles, both hands, and the supported machine base",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with the pelvis centered between the two pedals and the head over the torso",
+    "the right leg is slightly forward and extended while the left leg is slightly back and flexed in the same elliptical cycle",
+    "both feet remain fully planted on separate foot pedals and both knees track forward without twisting",
+    "both elbows are softly bent and both hands grip the corresponding moving handles"
+  ],
+  "equipment_cues_en": [
+    "two separate foot pedals connect to the machine base through visible cranks or curved rails",
+    "a central upright console mast rises from the base between the handles without text on the display",
+    "two moving handles pivot from the base and remain continuously connected to both hands",
+    "a wide stable base supports the pedals and contacts the floor under the machine"
+  ],
+  "load_path_en": "Both feet transfer body force into separate pedals and their crank or rail linkages into the machine base, while both hands apply force to the connected moving handles and the base remains supported on the floor.",
+  "must_show_en": [
+    "both shoes contacting separate pedals in opposite phases of the elliptical path",
+    "both hands gripping the two moving handles with visible handle-to-base pivots",
+    "the central console mast and stable floor-contacting machine base"
+  ],
+  "must_not_show_en": [
+    "a treadmill belt, bicycle seat, stair steps, or a rowing seat",
+    "feet floating outside the pedals, hands disconnected from handles, or a handle passing through the body",
+    "display text, decorative scenery, or a machine with only one pedal or one handle"
+  ],
+  "confusion_set_en": [
+    "a treadmill",
+    "a stationary bicycle",
+    "a stair climber",
+    "a rowing ergometer"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render one mid-stride frame only: right pedal forward, left pedal back, both hands on the corresponding moving handles, and both pedals connected to the same base. Simplify the console to a blank shape with no text.",
+  "source_exercise_id": "Elliptical_Trainer"
+}

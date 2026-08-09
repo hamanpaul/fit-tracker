@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-two-arm-palms-up-low-pulley-wrist-curl",
+  "slug": "seated-two-arm-palms-up-low-pulley-wrist-curl",
+  "source_exercise_id": "Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl",
+  "source_index": 17,
+  "batch": 9,
+  "display_name_zh": "纜繩-腕彎舉(坐姿雙手掌心朝上低滑輪)",
+  "exercise_en": "seated two-arm palms-up low-pulley wrist curl",
+  "variant_en": "bilateral supinated low-pulley bar wrist curl",
+  "phase_en": "top wrist-curl contraction with the palms up and the bar near the thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the low pulley, taut cable, bar attachment, bench, thighs, both hands, and both feet in one projection",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the subject sits on a bench with both feet about shoulder width apart and firmly planted",
+    "the torso leans forward and both forearms rest on the upper thighs",
+    "both palms face up while only both wrists curl the bar upward",
+    "both elbows and forearms stay anchored as the bar reaches the top of the thigh"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits behind or below the bench with its cable running continuously to the attachment",
+    "a straight barbell or EZ-curl handle spans both hands at shoulder width",
+    "the cable remains taut from the pulley to the center of the bar attachment",
+    "the bench supports the seated pelvis and the thighs support both forearms"
+  ],
+  "load_path_en": "The low pulley tensions the cable into the center of the bar attachment, the bar loads both supinated hands and wrists, and both forearms transfer that load into the supported thighs while the bench and feet stabilize the body.",
+  "must_show_en": [
+    "a continuous low-pulley-to-cable-to-bar path",
+    "both hands gripping one bar with palms facing up",
+    "both forearms supported on the thighs with the wrists over the knees",
+    "both feet planted and the bar held near the top of the thighs"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable or free barbell with no pulley tension",
+    "palms facing down or a one-arm cable curl",
+    "forearms lifting away from the thighs like a biceps curl",
+    "the cable passing through the bench, torso, hands, or knees"
+  ],
+  "confusion_set_en": [
+    "a seated palms-up barbell wrist curl",
+    "a seated palms-down low-pulley wrist curl",
+    "a low-pulley biceps curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Resolve the source wording anatomically by showing the palm-side/front of both wrists supported over the knees while the palms face up; preserve a continuous low-pulley-to-bar cable path and do not depict the contradictory backs-of-wrists contact."
+}

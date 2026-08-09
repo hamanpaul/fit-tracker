@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-side-lateral-raise.png",
+  "image_sha256": "c416410d08ee93602263725cf4ffb11fb4a396556955682c789792e8798320c0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one subject seated upright at the end of a flat bench, with both arms lifted laterally to shoulder height and one separate dumbbell in each hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The centered front silhouette contains one head, one torso, two distinct arms ending in hands, two thighs, two lower legs, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders abduct to a horizontal arm line, both elbows retain a small bend, and both wrist/hand silhouettes angle slightly forward while the pelvis stays seated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent dumbbells have separate shafts and plate stacks at the two hands; the flat bench and legs are visible, with no cable, barbell, or connecting machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body, symmetric shoulder-height loads, bench, and floor feet use one coherent frontal projection without a side/front equipment mismatch."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell visibly loads its own hand through the slightly flexed arm into the shoulders; the pelvis contacts the bench and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arm chains, hands and dumbbells, thighs, bench, and feet distinct at full size and in the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner reference language with a bold rounded black silhouette, featureless round head, restrained white cuts, plain white background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the seated base, horizontal two-arm position, two side loads, bench, and planted feet remain separable and recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The rendered pixels contain only clean black-and-white exercise geometry; there is no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated bench, two separate shoulder-height dumbbells, lateral arm line, and slight pouring-hand tilt distinguish this from a seated front raise, seated shoulder press, and standing lateral raise."
+    }
+  }
+}

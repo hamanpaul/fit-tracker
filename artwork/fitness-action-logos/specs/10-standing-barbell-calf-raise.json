@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-barbell-calf-raise",
+  "source_exercise_id": "Standing_Barbell_Calf_Raise",
+  "slug": "standing-barbell-calf-raise",
+  "display_name_zh": "槓鈴-提踵(站姿)",
+  "exercise_en": "standing barbell calf raise",
+  "variant_en": "barbell calf raise on a calf block",
+  "phase_en": "top heel-raised position with the bar across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the transverse bar, both plate stacks, both forefeet on a calf block, and both heels lifted clear of the floor",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright with the head forward and knees softly unlocked but stationary",
+    "both balls of the feet stay on the block while both heels rise together",
+    "both feet remain parallel to slightly turned out and the ankles extend evenly",
+    "both hands grip the bar while the shoulders support it across the upper back"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back with both matching plate stacks visible",
+    "a narrow calf block supports the balls of both feet and leaves both heels over its edge",
+    "the bar shaft crosses the shoulders behind the neck rather than the front rack"
+  ],
+  "load_path_en": "The bar load travels through the upper back and braced trunk into both legs, while both ankle joints extend against the block through the forefeet.",
+  "must_show_en": [
+    "both heels visibly elevated above the floor",
+    "both forefeet contacting one calf block",
+    "the bar across the upper back with both ends and both hands visible",
+    "stationary knees and an upright standing calf-raise posture"
+  ],
+  "must_not_show_en": [
+    "a deep squat, lunge, or jumping motion",
+    "a front-rack or overhead bar position",
+    "heels flat on the floor or only one heel raised",
+    "a machine shoulder pad or a leg-press sled"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a standing machine calf raise",
+    "a leg press calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the calf-raise endpoint: both forefeet stand on one small calf block, both heels are high and clear of the floor, knees remain nearly still, and the bar rests across the upper back. Do not turn the block into a squat box."
+}

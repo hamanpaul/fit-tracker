@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-thigh-abductor.png",
+  "image_sha256": "63a7709035c3cc4b67753d0559109ad67ca16c92a97963948ce7a50e3227692e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and in the 128px thumbnail, the seated figure opens both knees against two outer-thigh pads while holding the side handles of a connected machine."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "At both sizes, the round head, torso, two arms and hands, two thighs and lower legs, and two feet are distinct with no extra limbs or fused hands."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips remain seated, both knees flex downward as the thighs abduct, and the elbows and wrists reach the handles with mechanically coherent angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat, backrest, split outer pads, pivot levers, foot supports, and visible weight-stack and cable assembly are visibly connected in the original pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, machine frame, pads, handles, weight stack, and foot rails share one coherent three-quarter-front projection without intersections through the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both outer thighs meet the separate pads, the pads continue through their levers into the frame, both hands contact handles, and the seat and foot supports stabilize the load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both thighs, pads, lower legs, hands, and machine rails readable at full size; the 128px view still preserves the open-knee cue."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the seated machine tower, split pads, opened knees, side handles, and planted foot supports."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels at both reviewed sizes contain no text, labels, watermark, color, gradient, shadow, extra person, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The opened knees, outer-thigh pad contact, and seated machine topology distinguish this from the adductor, seated leg press, and seated leg curl."
+    }
+  }
+}

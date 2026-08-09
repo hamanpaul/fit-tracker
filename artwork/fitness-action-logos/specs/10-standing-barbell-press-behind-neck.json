@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-barbell-press-behind-neck",
+  "source_exercise_id": "Standing_Barbell_Press_Behind_Neck",
+  "slug": "standing-barbell-press-behind-neck",
+  "display_name_zh": "槓鈴-頸後推舉(站姿)",
+  "exercise_en": "standing barbell press behind neck",
+  "variant_en": "strict behind-neck barbell press",
+  "phase_en": "standing overhead lockout after a behind-neck press",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the bar overhead just behind the crown, both plates and hands, and parallel grounded feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays vertical with feet planted about shoulder-width apart",
+    "both elbows are straight at the overhead lockout with shoulders level",
+    "the head remains clear beneath the bar and the ribs stay stacked over the pelvis",
+    "both knees and hips stay extended without a dip, split, or backward lean"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell is held overhead from a rear-rack path behind the neck",
+    "both hands hold the shaft at a moderate press width and both plate stacks are visible",
+    "the bar sits slightly behind the crown in the rear plane while remaining clear of the head"
+  ],
+  "load_path_en": "The bar load travels from both hands through straight arms and the shoulder girdle into the upright trunk and evenly grounded feet.",
+  "must_show_en": [
+    "a standing overhead lockout with the bar's rear-rack identity readable",
+    "both hands, both straight elbows, both bar ends, and both feet",
+    "a clear vertical body line with no leg drive",
+    "the bar above and slightly behind the head without touching the neck"
+  ],
+  "must_not_show_en": [
+    "a deep catch, split stance, or snatch-grip squat",
+    "a front-rack bar path or a bar touching the neck",
+    "a push press dip or torso lean",
+    "a behind-neck pulldown or missing plate stack"
+  ],
+  "confusion_set_en": [
+    "a standing front barbell overhead press",
+    "a barbell snatch balance",
+    "a behind-neck lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a three-quarter rear silhouette to preserve the behind-neck identity: show a strict standing lockout with the bar just behind the crown, moderate hand spacing, both plate stacks, and no knee dip or squat catch. Keep the head clear and never place the bar on the neck."
+}

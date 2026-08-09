@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-see-saw-press-alternating-side-press.png",
+  "image_sha256": "3edd35e3b777e903134a0d195a487efeec9381b2a36bbcd23ab33f94e60432ba",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing subject with the left dumbbell fully overhead, the right dumbbell held at the shoulder, and the torso visibly bent toward the right side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The centered silhouette has one head, torso, two asymmetric arm chains, two legs, and two grounded feet without duplicated limbs or a missing hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left elbow and shoulder form the extended overhead path, the right elbow stays flexed at shoulder height, and the trunk/hip line bends laterally right while both knees remain planted."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are independently held, one above the left hand and one beside the right shoulder, with no bar, cable, bench, or machine connecting them."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, asymmetric dumbbell axes, lateral torso bend, and both floor contacts use one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The overhead load travels through the left hand and straight arm into the bent torso and both feet, while the second dumbbell remains supported at the right shoulder and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the head, overhead dumbbell, shoulder-height dumbbell, two hands, asymmetric elbows, bent trunk, legs, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels follow the owner reference's bold rounded black silhouette, featureless head, minimal white cuts, plain white background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the one-overhead/one-shoulder dumbbell asymmetry, rightward torso bend, standing base, and both feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain only clean monochrome exercise geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric left-overhead/right-shoulder loads and rightward bend distinguish this from a symmetric Arnold press, alternating vertical shoulder press, and a single-dumbbell side bend."
+    }
+  }
+}

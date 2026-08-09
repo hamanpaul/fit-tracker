@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "01-ankle-circles",
+  "source_exercise_id": "Ankle_Circles",
+  "slug": "ankle-circles",
+  "display_name_zh": "腳踝繞環",
+  "exercise_en": "ankle circles",
+  "variant_en": "standing single-leg ankle mobility circles",
+  "phase_en": "one foot lifted just above the floor while the toes trace a controlled circle",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly separates the planted support leg, the low lifted foot, and the nearby support rack",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with a short solid black neck bridge visibly joining the round head to the shoulders while one knee is softly bent over the planted support foot",
+    "the opposite shin stays stable and the foot is lifted only a few inches above the floor with the ankle clearly articulated",
+    "the lifted foot is visibly turned outward into a strong eversion or inversion angle while the lifted knee stays nearly still and the small circle comes from the ankle"
+  ],
+  "equipment_cues_en": [
+    "a sturdy squat rack or vertical support post stands beside the person",
+    "one hand lightly holds the post for balance",
+    "the post remains separate from the body and does not cross either leg"
+  ],
+  "load_path_en": "The planted foot carries body weight to the floor, the supporting hand stabilizes against the rack, and the lifted ankle moves freely without a ground contact.",
+  "must_show_en": [
+    "one stable planted foot and one other foot hovering just above the floor",
+    "a clear ankle-focused lifted-foot pose rather than a high knee lift",
+    "a distinct support hand contacting a sturdy rack or post",
+    "the low lifted foot turned visibly outward with a white ankle separation from the stable shin"
+  ],
+  "must_not_show_en": [
+    "both feet planted or both legs lifted",
+    "a marching high-knee position, a large hip circle, or a neutral straight-ahead lifted foot that reads as generic single-leg balance",
+    "a barbell, weight plate, or support post passing through the limbs"
+  ],
+  "confusion_set_en": [
+    "a single-leg balance",
+    "a standing calf raise",
+    "a standing hip circle"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the low-foot ankle-circle phase without motion arrows; keep the support rack and the small lifted-foot clearance visually unmistakable; turn the low foot strongly outward in inversion or eversion while the shin stays stable, and use a clear white ankle separation; preserve a solid black neck bridge touching both the head and shoulders with no floating head or white gap."
+}

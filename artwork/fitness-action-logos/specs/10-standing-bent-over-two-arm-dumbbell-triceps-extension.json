@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-bent-over-two-arm-dumbbell-triceps-extension",
+  "source_exercise_id": "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+  "slug": "standing-bent-over-two-arm-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(站姿俯身雙手)",
+  "exercise_en": "standing bent-over two-arm dumbbell triceps extension",
+  "variant_en": "two-arm bent-over triceps kickback",
+  "phase_en": "top lockout with both forearms extended straight behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter side view showing the nearly horizontal torso, both feet, both dumbbells extended behind, and both fixed upper arms",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is nearly parallel to the floor with the spine long and both knees softly bent",
+    "both upper arms stay close to and parallel with the torso",
+    "both elbows remain fixed while both forearms extend straight behind the hips",
+    "both feet stay planted and the shoulders remain square to the floor"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both palms facing the torso",
+    "both dumbbells finish behind the hip line at the ends of straight forearms",
+    "the two dumbbells remain separate and level rather than touching"
+  ],
+  "load_path_en": "The two dumbbells load both hands and forearms while the fixed upper arms transfer extension force through the shoulders, braced torso, hips, and grounded feet.",
+  "must_show_en": [
+    "two distinct dumbbells with both hand contacts visible",
+    "a flat bent-over torso and both knees softly bent",
+    "both forearms extended behind with both elbows held in place",
+    "both feet and both symmetrical working arms"
+  ],
+  "must_not_show_en": [
+    "a bent-over row with elbows driving upward",
+    "one missing dumbbell or a single-arm pose",
+    "a reverse fly with arms moving sideways",
+    "an upright curl, rounded back, or swinging shoulders"
+  ],
+  "confusion_set_en": [
+    "a bent-over two-dumbbell row",
+    "a bent-over dumbbell reverse fly",
+    "a standing two-dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Depict two simultaneous triceps kickbacks: the torso is nearly horizontal, both upper arms stay pinned beside it, and both forearms extend straight behind with one dumbbell in each hand. Do not pull the elbows up or fan the arms sideways."
+}

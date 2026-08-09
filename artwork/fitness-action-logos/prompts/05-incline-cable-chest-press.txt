@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline cable chest press, specifically the seated incline cable chest press with converging handles.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the full elbow extension with both handles pressed together straight in front of the upper chest from a three-quarter front view that shows the supported seated torso, both handles, both forward cable paths, and the feet on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits against an inclined back support with the head and chest lifted, both elbows start around ninety degrees and extend straight forward, and both feet stay planted while the shoulder blades remain retracted. Equipment geometry: two separate cables enter from behind the seat and remain connected to both handles, the handles converge together in front of the upper chest at full extension, and the inclined seat and back support hold the torso in the press path. Load and contact path: Each rear cable tensions one handle into a straight forward press, transferring resistance through both hands and extended elbows while the back support and planted feet stabilize the seated body.
+
+Identity cues that must remain visible: both handles together in front of the upper chest, continuous cable paths behind the seated body to both hands, and a back-supported incline seat with both feet planted. The icon must be recognizable as a incline cable chest press within three seconds and must not be confused with an incline cable flye, a chest press machine, and an incline dumbbell press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an arcing flye path with wide separated arms, disconnected cables, a flat unsupported bench, or an overhead press, and a barbell or a handle passing through the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the two cables visibly originate behind the incline seat and keep both handles converged straight ahead; the motion is a press, not a wide arc.

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bodyweight_Squat",
+  "id": "02-bodyweight-squat",
+  "slug": "bodyweight-squat",
+  "display_name_zh": "徒手-深蹲",
+  "exercise_en": "bodyweight squat",
+  "variant_en": "deep bodyweight squat",
+  "phase_en": "bottom position at full comfortable squat depth",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view of an unloaded squat stance",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are deeply flexed with the hips sitting back",
+    "both knees track outward over the planted feet",
+    "the chest and head stay lifted with the torso braced",
+    "both feet remain shoulder-width apart and fully planted"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the empty hands may rest behind the head or remain visible beside the torso"
+  ],
+  "load_path_en": "Bodyweight transfers through the braced torso, flexed hips and knees, and both planted feet into the floor with no external load.",
+  "must_show_en": [
+    "a deep two-legged squat with both hips and knees flexed",
+    "both planted feet in a shoulder-width stance",
+    "empty hands and no external weight"
+  ],
+  "must_not_show_en": [
+    "a barbell on the back or in a front-rack position",
+    "a split stance, one-legged squat, or missing foot",
+    "an upright torso with only a shallow knee bend",
+    "a chair or box supporting the hips"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a barbell front squat",
+    "a chair squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the icon clearly unloaded: both hands are empty and both feet share one stable squat stance; do not add a bar, box, chair, or split-leg variation."
+}

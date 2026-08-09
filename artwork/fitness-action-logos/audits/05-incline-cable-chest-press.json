@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-cable-chest-press.png",
+  "image_sha256": "d5eae6fc2e8eb9d7cf68138fec83b9ed8972e0bd65323e24c6dcb5bbbe31f531",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a seated athlete against an incline pad with both elbows extended and two converging handles pressed straight forward at upper-chest height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso, two arms and hands, two legs, and two floor feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and upper arms project forward from the supported torso, both elbows are extended in the press, and the wrists remain aligned with the separate handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low pulley tower on each side feeds a separate visible cable continuously into one handle and hand; the two handles meet forward without a barbell or crossed cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated athlete, incline pad, symmetric low towers, two cable paths, handles, and planted feet share one three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each cable terminates at its own hand-held handle, resistance travels through the extended arms, the back contacts the incline pad, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The final pixels leave both cable lines visible from pulley to handle and use white separation to preserve the two hands, handles, incline pad, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG is a centered black monochrome pictogram on white with the same rounded silhouette language and restrained separation as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the incline seat, two low pulley towers, two cable-to-handle paths, forward handles, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, color, malformed glyphs, or cable lines ending in empty space or inside the body."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The supported incline seat, two low pulley paths, and handles together in front distinguish this from a wide-arm flye, chest press machine, or incline dumbbell press."
+    }
+  }
+}

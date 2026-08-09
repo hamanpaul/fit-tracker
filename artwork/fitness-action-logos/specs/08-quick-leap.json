@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-quick-leap",
+  "source_exercise_id": "Quick_Leap",
+  "slug": "quick-leap",
+  "display_name_zh": "跳躍(快速)",
+  "exercise_en": "quick leap",
+  "variant_en": "box jump with an immediate rebound",
+  "phase_en": "landing on top of the box with both knees flexed and both feet flat before the rebound",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the box top, both feet landing on it, bent knees, and the forward-facing torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces the box with both knees flexed to absorb the landing",
+    "both feet land flat on the box top with the hips above the feet",
+    "the torso stays balanced over the box while the arms begin an overhead swing"
+  ],
+  "equipment_cues_en": [
+    "a solid rectangular plyometric box has a visible top surface and vertical front face",
+    "both feet contact the same box top without passing through its edge",
+    "the box stands on the floor in front of the takeoff space"
+  ],
+  "load_path_en": "Both feet receive the landing force through the box top, the knees and hips flex to absorb it, and the box transfers the load to the floor.",
+  "must_show_en": [
+    "both feet flat on the box top with bent landing knees",
+    "a clear box with a solid top and vertical side face",
+    "a forward-facing athlete poised to rebound rather than a floor-only jump"
+  ],
+  "must_not_show_en": [
+    "a split landing with one foot missing the box",
+    "a step-up with one leg fully straight and no jump posture",
+    "a floor-only tuck jump or a box passing through the feet"
+  ],
+  "confusion_set_en": [
+    "a step-up",
+    "a tuck jump",
+    "a depth jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the compact landing phase on top of the box with both flat feet and flexed knees; the box must be a load-bearing object, not a decorative platform."
+}

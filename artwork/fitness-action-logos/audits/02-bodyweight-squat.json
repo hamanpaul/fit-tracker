@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bodyweight-squat.png",
+  "image_sha256": "dab94d6a59ff4c9990c115216c04ccea64c57278d9d7e3af25c32367d57bfacd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an unloaded deep two-legged squat with hips back, knees flexed outward, and hands resting behind the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two arms/hands, two deeply flexed legs, and two fully planted feet are visible without external load."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed, the knees track outward over the feet, and the lifted chest remains braced."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or support object is present; both feet are the only load-bearing contacts with the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-biased three-quarter human silhouette presents both knees, feet, hands, and torso in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight visibly transfers through the braced torso, flexed hips/knees, and both planted feet into the floor with empty hands."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve both arms behind the head, both knees, the hip crease, and both planted feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established smooth black silhouette, featureless head, restrained white cuts, plain white background, and no equipment detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The deep squat depth, outward knees, shoulder-width feet, and hands-behind-head cue remain legible at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No barbell, chair, box, text, watermark, color, shadow, malformed glyph, or missing foot is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Empty hands, absent equipment, deep two-foot stance, and hands-behind-head cue distinguish this from back squat, front squat, and chair squat."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-alternating-dumbbell-press.png",
+  "image_sha256": "1d01e57edb64c752e100abdb794f7258c661eb91c8cc692cb230f9da2a409285",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one dumbbell in a full overhead lockout and the other held beside the opposite shoulder with a bent elbow; the alternating press remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, upright torso, two distinct arms with two hand contacts, two legs, and two grounded feet are all visible without limb duplication or omission."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One shoulder and elbow form a straight overhead arm while the opposite elbow stays flexed at shoulder height; hips, knees, ankles, and feet remain in a stable strict stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two dumbbells are present, each with a continuous handle and attached end plates; one is connected to the overhead hand and one to the racked hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, two dumbbells, arm angles, and grounded feet share one centered three-quarter-front projection with consistent scale and margins."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact their dumbbell handles, the overhead load stacks over one shoulder, the second load rests at the opposite shoulder, and both feet carry the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the overhead dumbbell clear of the head, the racked dumbbell separate from the torso, and both arms, hands, knees, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image matches the owner style's bold rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the asymmetric one-overhead/one-shoulder dumbbell arrangement, upright body, and two planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, floating dumbbell, or disconnected handle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single overhead dumbbell and contralateral shoulder-racked dumbbell distinguish this from a simultaneous two-dumbbell press, lateral raise, or Arnold press."
+    }
+  }
+}

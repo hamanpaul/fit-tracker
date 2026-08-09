@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-barbell-calf-raise.png",
+  "image_sha256": "6c1363ea5a030cdc1df418476dda098656ef8162152a8cfa15129d7d10e53b92",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing barbell across the upper back, both forefeet on one block, and both heels raised together; the calf-raise endpoint remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and torso connect to two arms and bar hand contacts, two legs with separate knees and ankles, and two distinct feet on the block."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright, knees remain nearly stationary, both ankles are extended, and both heels visibly rise beyond the block edge without a squat or lunge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar connects both matching plate stacks and both hands across the upper back; the narrow calf block is a separate support directly beneath both forefeet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The transverse bar, paired plates, body, rectangular calf block, forefeet, and elevated heels share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly contacts the upper back and both hands stabilize it, while both forefeet contact the block and the ankle extension lifts both heels."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands and bar ends distinct, separates both lower legs, and leaves both heels visibly clear above the block."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px icon uses the owner style's heavy rounded monochrome silhouette, featureless head, minimal white cuts, plain background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upper-back bar, two plate stacks, raised heels, and block support remain readable as a calf raise rather than a squat."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, floating plates, or disconnected block."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight stationary knees, both heels elevated on the block, and the free barbell setup distinguish this from a back squat, machine calf raise, or leg-press calf raise."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-torso-rotation",
+  "source_exercise_id": "Torso_Rotation",
+  "slug": "torso-rotation",
+  "display_name_zh": "抗力球-軀幹旋轉",
+  "exercise_en": "torso rotation",
+  "variant_en": "standing exercise-ball torso rotation",
+  "phase_en": "rotated hold with both arms extended and the exercise ball carried to one side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing planted feet facing forward, the pelvis stable, and the extended arms and ball rotated away from the hips",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and shoulders rotate to one side while the pelvis and both feet remain forward",
+    "both arms stay straight together at chest height and the head follows the ball",
+    "both knees remain softly unlocked with a stable upright stance"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one round exercise ball at the end of the extended arms",
+    "the ball stays centered between the palms with no cable, plate, or handle",
+    "the ball and arms rotate as one unit around the stable lower body"
+  ],
+  "load_path_en": "Both hands support the ball while the shoulders and trunk rotate it around the stable pelvis; both feet transfer the resisting torque into the floor.",
+  "must_show_en": [
+    "one round ball held by both extended hands away from the forward-facing hips",
+    "a visible shoulder and ribcage rotation with the pelvis and feet remaining stable",
+    "an upright standing body with a clear sideward reach"
+  ],
+  "must_not_show_en": [
+    "a standing press, lateral raise, or ball held overhead",
+    "feet and pelvis turning together with no torso rotation",
+    "a second ball, cable, or seated machine rotation"
+  ],
+  "confusion_set_en": [
+    "a standing medicine-ball press",
+    "a cable woodchop",
+    "a lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the lower body face forward while the shoulders, straight arms, and single ball visibly rotate to one side; the trunk twist is the identity cue."
+}

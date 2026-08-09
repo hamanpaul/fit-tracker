@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-alternating-dumbbell-press",
+  "source_exercise_id": "Standing_Alternating_Dumbbell_Press",
+  "slug": "standing-alternating-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(站姿交替)",
+  "exercise_en": "standing alternating dumbbell press",
+  "variant_en": "strict alternating shoulder press",
+  "phase_en": "one-arm overhead lockout with the other dumbbell racked at the shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both dumbbells, one straight arm overhead, and the other elbow bent with its dumbbell at shoulder height",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with feet planted about shoulder-width apart",
+    "one arm is straight overhead with the dumbbell stacked over that shoulder",
+    "the opposite elbow stays bent near ninety degrees with its dumbbell beside the shoulder",
+    "both knees remain quiet and the ribs stay down without leaning or leg drive"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both hand contacts visible",
+    "the working dumbbell is overhead while the opposite dumbbell remains at shoulder level",
+    "the two dumbbells are distinct and parallel to the body's vertical press path"
+  ],
+  "load_path_en": "The overhead dumbbell loads one shoulder through the straight arm while the second dumbbell is supported at the opposite shoulder; both loads pass through the braced trunk into the planted feet.",
+  "must_show_en": [
+    "exactly one dumbbell overhead and one dumbbell parked at the opposite shoulder",
+    "both hands, both elbows, and both dumbbells",
+    "an upright strict stance with both feet grounded",
+    "a clear alternating asymmetry rather than a simultaneous press"
+  ],
+  "must_not_show_en": [
+    "two dumbbells at the same height overhead",
+    "a lateral raise, front raise, or Arnold rotation",
+    "a seated posture, torso lean, knee dip, or split stance",
+    "a barbell or a missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a standing two-dumbbell shoulder press",
+    "a single-arm dumbbell lateral raise",
+    "a standing Arnold press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The alternating state must read immediately: place one dumbbell in a full overhead lockout and the other at the opposite shoulder with its elbow bent. Keep both feet planted, torso vertical, and both dumbbells visible; do not depict a simultaneous press or lateral raise."
+}

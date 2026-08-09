@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rack-pull-with-bands.png",
+  "image_sha256": "892f1d1072412bc3f0172abe9ef832267a18e1d4d365c2b5d0c28b69fedbf7bb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "892f1d1072412bc3f0172abe9ef832267a18e1d4d365c2b5d0c28b69fedbf7bb",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the locked-out bar, two bands, low anchors, elevated pins, rack frame, hands, and feet are all connected and readable."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "f97a084e403b73e9eb4cbe7bda35cde9ac4d2331d440d711a77d4a33623f0acf",
+      "status": "PASS",
+      "evidence": "Viewed as a 128px thumbnail: the rack silhouette, barbell, diagonal bands, and standing lockout remain distinguishable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a banded barbell rack pull at top lockout: the bar is above the pins, arms are straight, shoulders are back, and hips and knees are extended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has one connected head-neck-torso, two separate straight arms and hands, two legs with readable knees and ankles, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain straight beneath the shoulders, hips and knees are fully extended at lockout, and the spine is tall without a rounded hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One barbell spans both hands above two elevated pins; two distinct bands run continuously from the bar ends to low anchors on the rack base, and the uprights frame the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter-front athlete, bar, plates, pins, uprights, bands, anchors, and floor bases share one coherent rack perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands transmit the bar load through the extended hips and knees into both planted feet, while band tension follows the visible bar-to-base paths and the rack stands on its bases."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, arms, feet, pins, bar ends, and both band paths remain separately traceable without bands disappearing into plates or the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG keeps the established black silhouette, restrained white separation cuts, plain white square background, and monochrome simplified equipment language."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel review preserves the rack frame, elevated bar, diagonal bands, and standing lockout well enough to distinguish the banded rack pull."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, floating bands, broken anchors, or malformed equipment fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two continuous bands and elevated pins distinguish this from an unbanded rack pull and conventional deadlift, while the tall lockout excludes a good morning."
+    }
+  }
+}

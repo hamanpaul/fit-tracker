@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-floor-press.png",
+  "image_sha256": "44c29b1667161998e61272940eab940ec26e00584fb72582f9b2ed1539cfc424",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a side-view supine body on the floor, one kettlebell held directly above the chest by one raised arm, both knees bent with both feet planted, and a separate low free arm; it reads as a one-arm kettlebell floor press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, continuous torso, two arms (one vertical loaded arm and one low separate free arm), two bent legs, and two distinct feet are readable without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded shoulder-to-elbow-to-wrist chain is straight above the chest, the free arm lies in a separate bent path, and both hips and knees form plausible floor-press geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One rounded kettlebell body and loop handle connect continuously to the loaded hand; no bench appears, and the body is visibly supported by the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-profile body, vertical kettlebell load, floor contacts, and separated limbs share one coherent side projection without a conflicting bench or second weight."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell visibly loads the raised hand, wrist, elbow, and shoulder over the chest while the back, hips, and both feet transfer support to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the free arm from the torso and distinguish the nearer and farther bent legs and feet despite the side-on overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered black rounded silhouette, featureless circular head, restrained white cuts, plain white background, square canvas, and generous margins matching the owner style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine floor contact, single overhead kettlebell, vertical pressing arm, bent-leg silhouette, and two-foot support remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, border, detached weight, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-supported supine body, single kettlebell directly over the chest, and raised upper arm distinguish this from a standing overhead press, bench press, dumbbell floor press, and floor flye."
+    }
+  }
+}

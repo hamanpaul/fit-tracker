@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-linear-depth-jump",
+  "slug": "linear-depth-jump",
+  "source_exercise_id": "Linear_Depth_Jump",
+  "display_name_zh": "直線深跳",
+  "exercise_en": "linear depth jump",
+  "variant_en": "drop-and-jump depth jump between two platforms",
+  "phase_en": "soft landing on the forward target platform after dropping from the rear platform and rebounding across the gap",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view aligned with the forward travel showing a rear takeoff platform, a separated target platform, and the athlete landing on the target",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees flex to absorb the landing on the forward target platform",
+    "the torso leans slightly forward with both arms reaching forward for balance",
+    "both feet land on the target platform while the rear takeoff platform remains visibly separated behind"
+  ],
+  "equipment_cues_en": [
+    "two solid platforms are aligned along one forward path with a clear gap between them",
+    "the rear platform is the takeoff surface and the forward platform is the landing target",
+    "the target platform supports both feet without adding rails, steps, or side obstacles"
+  ],
+  "load_path_en": "The visible gap establishes the drop from the rear platform; at the shown landing phase both feet load the forward platform and the force travels through the flexed ankles, knees, and hips.",
+  "must_show_en": [
+    "two separated platforms aligned in a straight forward path",
+    "a soft bent-knee landing on the forward target platform",
+    "the rear takeoff platform clearly behind the athlete"
+  ],
+  "must_not_show_en": [
+    "a single-box jump or a simple step-up",
+    "a lateral jump across the side of the platforms",
+    "both feet remaining on the rear platform",
+    "rails, hurdles, or a third platform"
+  ],
+  "confusion_set_en": [
+    "a box jump",
+    "a broad jump",
+    "a lateral box jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two platforms low, solid, and clearly separated along the same sagittal travel line; the rear platform must remain visible behind the target landing."
+}

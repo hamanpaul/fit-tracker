@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-quick-leap.png",
+  "image_sha256": "8868fb5dd52965615b85ea2728838d9bdf57c02a1c78ce1fd81d3fd67d1af2eb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "8868fb5dd52965615b85ea2728838d9bdf57c02a1c78ce1fd81d3fd67d1af2eb",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both flat shoes sit on the box top, both knees are flexed, and the box has a clear top and vertical front face."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "d469df0877131e6d09c7ffd622cda6301e7f1650e9ac8c0321f78032bf77289f",
+      "status": "PASS",
+      "evidence": "Viewed as a 128px thumbnail: the compact athlete, two feet on the box, flexed landing stance, and box silhouette remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the compact landing phase of a quick box leap: both feet are on the box, both knees absorb the landing, and the arms begin the rebound swing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has one connected head-neck-torso, two separate arms, two legs with readable knees and ankles, and two distinct feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are visibly flexed over the feet in a balanced landing, with coherent ankles and no split or straight-legged step-up posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One solid rectangular box has a distinct top plane and vertical front faces; both shoe soles contact the same top plane without passing through its edge."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, two shoes, box top, front face, and floor-facing box geometry share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly receive the landing on the load-bearing box top, with flexed knees and hips transferring force through the box to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms, both legs, both shoes, the box edge, and the top contact plane remain separated by clear silhouette boundaries and restrained white cuts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white separation lines, plain white square background, and simplified box geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel review preserves the box, two feet on top, flexed landing knees, and upward arm swing as a quick leap."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, floating feet, or box-through-foot artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet on a load-bearing box with flexed landing knees distinguishes this from a step-up, a floor-only tuck jump, and a depth jump."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-front-lat-pulldown.png",
+  "image_sha256": "b3ef5e5e6805e91db9eb4183d3114082f989598c14da799d2245f9856909ea6c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the bottom contraction of a seated close-grip front lat pulldown: the straight bar is in front of the face at the upper chest while both elbows pull down."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and seated torso, two arms with two hands on the bar, two legs, and two distinct feet are visible; the machine does not create extra body parts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed down beside the torso, the chest is lifted in a slight lean, hips sit on the seat, knees bend under the pad, and ankles/feet rest on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous cable runs from the top pulley through its connector to the center of the straight bar; the seat, thigh pad, and machine frame form one connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, front bar, cable, pulley, thigh pad, seat, and machine frame share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension passes from the top pulley to the bar, through both hands to the upper chest, while the seat and thigh pad anchor the lower body and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms from the torso, keep the close hand spacing visible on the bar, and expose the pad, seat, cable, and both legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The machine and person use the same bold rounded black pictogram treatment, restrained white lines, plain background, and square margins as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the seated figure, front bar, top pulley, vertical cable, thigh pad, and close-grip pull remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, arrows, color, gradient, shadow, disconnected cable, bar behind the head, or malformed machine fragment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated thigh-pad anchor, continuous top-pulley cable, and bar in front of the upper chest distinguish this from a wide-grip pulldown, a pull-up, and a seated shoulder press."
+    }
+  }
+}

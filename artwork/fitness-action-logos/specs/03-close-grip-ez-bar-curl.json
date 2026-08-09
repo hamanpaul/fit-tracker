@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-ez-bar-curl",
+  "source_exercise_id": "Close-Grip_EZ_Bar_Curl",
+  "slug": "close-grip-ez-bar-curl",
+  "display_name_zh": "EZ槓-彎舉(窄握)",
+  "exercise_en": "close-grip EZ-bar curl",
+  "variant_en": "standing narrow-inner-handle EZ-bar biceps curl",
+  "phase_en": "peak curl with the EZ bar at shoulder level and the forearms touching the biceps",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the bent EZ bar, close palms-forward grip, elbows at the ribs, and both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright without leaning or swinging",
+    "both upper arms and elbows stay close to the torso while only the forearms move",
+    "both feet are planted about shoulder width"
+  ],
+  "equipment_cues_en": [
+    "both hands hold the inner handles of one bent EZ curl bar with palms forward and slightly inward",
+    "the bar reaches shoulder level at the top of the curl",
+    "the two bar ends remain aligned across the front of the body"
+  ],
+  "load_path_en": "Both hands lift the EZ bar through the forearms and biceps while the fixed upper arms, braced torso, and planted feet prevent swinging.",
+  "must_show_en": [
+    "the EZ bar at shoulder level with a close grip",
+    "both elbows pinned beside the torso and both forearms flexed",
+    "both hands, both feet, and the upright no-swing posture"
+  ],
+  "must_not_show_en": [
+    "resistance bands or a straight wide-grip barbell",
+    "a swinging back, drifting elbows, or shoulder raise",
+    "a bar path that crosses the neck or face"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "a hammer curl",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the inner-handle EZ-bar shape and close palms-forward grip legible; keep the upper arms immobile and the bar at the shoulders."
+}

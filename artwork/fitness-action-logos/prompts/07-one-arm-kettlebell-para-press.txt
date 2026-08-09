@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell press, specifically the one-arm kettlebell para press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead lockout with the kettlebell pressed up and out from an elbow-out shoulder position from a three-quarter front standing view that keeps the loaded elbow flared and the kettlebell above and outside the shoulder. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted and the torso, hips, and knees remain stable, the loaded elbow starts visibly out to the side before the arm reaches lockout, and the arm presses up and out without a knee dip or split stance. Equipment geometry: one kettlebell is held by one hand with the palm facing forward, the kettlebell sits above and outside the loaded shoulder at lockout, and the handle, hand, forearm, and shoulder form a continuous path clear of the head. Load and contact path: The kettlebell load travels from the handle through the forward-facing hand, flared elbow, and shoulder into the braced torso and both planted feet during a strict press.
+
+Identity cues that must remain visible: one kettlebell held overhead and slightly outward, the loaded elbow flared to the side and the palm facing forward, and a stable standing torso with no leg drive. The icon must be recognizable as a kettlebell press within three seconds and must not be confused with a one-arm kettlebell military press to the side, a one-arm kettlebell push press, a one-arm kettlebell jerk, and a dumbbell shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an inward-facing palm with the elbow tucked like a military press, a knee dip, split jerk, or push press, and a kettlebell behind the head or a second hand touching the weight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve the para-press geometry: palm forward, elbow clearly out to the side, and kettlebell finishing above and outside the shoulder with a stable no-dip stance.

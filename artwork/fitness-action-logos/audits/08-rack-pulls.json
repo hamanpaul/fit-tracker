@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rack-pulls.png",
+  "image_sha256": "1791e89323f8603139121cd8c068ac227fdb3fac8b57b3db68eb401b1df98c6d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "1791e89323f8603139121cd8c068ac227fdb3fac8b57b3db68eb401b1df98c6d",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the unbanded barbell is held above visible elevated pins between coherent rack uprights, with both hands and feet readable."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "fe60bc49a67d752c8dbbbbd0d2130fd212b4f2797f845793e31852eea6efdc88",
+      "status": "PASS",
+      "evidence": "Viewed as a 128px thumbnail: the rack, bar, plates, elevated pin line, and unbanded lockout remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a barbell rack pull at top lockout with straight arms, fully extended hips and knees, and the bar close to the upper thighs above the pins."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The icon has one connected head-neck-torso, two separate arms and hands, two legs with readable joints, and two distinct planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders are back, both elbows and wrists hang straight to the bar, hips and knees are extended, and the spine remains tall without a rounded hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell spans both hands with matching plates; two elevated pins sit visibly below it and the rack uprights frame the bar without intersecting the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter-front body, bar, plate stacks, pins, uprights, and floor bases share one coherent power-rack projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands suspend the bar, the extended hips and knees transfer its load through both planted feet, and the rack defines the elevated starting height below."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, straight arms, both feet, plate stacks, pin bars, and upright rack members remain distinct without hidden contacts or fused limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG keeps the established black silhouette, restrained white separation cuts, plain white square background, and monochrome simplified barbell/rack treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel review preserves the unbanded barbell, elevated rack pins, upright frame, and tall lockout as a rack pull."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, attached bands, disconnected pins, or malformed equipment fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The elevated pins and absence of bands distinguish this from a banded rack pull; the rack height and tall lockout distinguish it from a conventional deadlift and an RDL."
+    }
+  }
+}

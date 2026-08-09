@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-barbell-press-behind-neck.png",
+  "image_sha256": "af5310083abcfa68f885a3566d90751011296e36e392dcfc208423e92d85e1e6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a strict rear-view standing lockout with a moderate-width bar held just behind the crown, both arms straight, and both feet parallel; the behind-neck press silhouette remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rear-view head and torso connect to two symmetric arms and hand contacts, two legs with readable knees and ankles, and two grounded feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, shoulders remain level, hips and knees stay extended, and the body line shows no dip, split, backward lean, or catch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar joins both moderate-width hand contacts and matching plate stacks at both ends; the shaft is clear above and slightly behind the head rather than through the neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear-view body, overhead transverse bar, paired plates, hands, and parallel feet share one consistent three-quarter-rear projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands support the overhead shaft through straight arms and shoulders into the upright trunk, while both feet visibly transfer the load to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White clearance separates the bar from the head and neck, preserves both hand contacts and arms, and keeps both legs and feet distinct in the rear view."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px asset matches the owner style's bold rounded black silhouette, featureless head, restrained white separation, plain background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead bar, paired plate stacks, straight arms, vertical stance, and clear head-bar gap remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, bar through the head, or missing plate stack."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear-plane overhead bar, strict feet-together stance, and absence of a dip or split catch distinguish this from a front overhead press, snatch balance, or pulldown."
+    }
+  }
+}

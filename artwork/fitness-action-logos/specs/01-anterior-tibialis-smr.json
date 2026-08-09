@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-anterior-tibialis-smr",
+  "source_exercise_id": "Anterior_Tibialis-SMR",
+  "slug": "anterior-tibialis-smr",
+  "display_name_zh": "前側脛前肌肌筋膜放鬆",
+  "exercise_en": "anterior tibialis self-myofascial release",
+  "variant_en": "seated outer-shin muscle-roller release",
+  "phase_en": "the seated pressure hold with a compact roller pressing along the outside of one shin",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view showing the seated bent-leg base, the outer shin, and the hand-controlled roller",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person sits on the floor with both knees bent and both feet supported",
+    "one lower leg is turned so its outer shin faces the roller",
+    "the upper body stays balanced while the hands guide pressure through the roller"
+  ],
+  "equipment_cues_en": [
+    "a short muscle roller or rolling pin contacts the outside of the shin between the knee and ankle",
+    "both hands control the roller at its ends without placing it across the knee joint",
+    "the roller remains a separate cylinder aligned with the working shin"
+  ],
+  "load_path_en": "The seated body is supported by the floor while the hands press the roller into the outer shin and control its short release path.",
+  "must_show_en": [
+    "a seated floor position with both knees bent",
+    "the roller visibly contacting the outside of one shin",
+    "at least one hand holding the roller at its end"
+  ],
+  "must_not_show_en": [
+    "the roller under the spine or behind the calf",
+    "a standing calf stretch or a full-leg foam roll",
+    "the roller pressing directly across the knee or ankle joint"
+  ],
+  "confusion_set_en": [
+    "a calf foam roll",
+    "a seated tibialis raise",
+    "an outer-thigh foam roll"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a compact, simple roller and a clear outer-shin contact patch; avoid turning the pose into a generic seated stretch."
+}

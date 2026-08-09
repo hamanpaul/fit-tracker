@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-linear-acceleration-wall-drill",
+  "slug": "linear-acceleration-wall-drill",
+  "source_exercise_id": "Linear_Acceleration_Wall_Drill",
+  "display_name_zh": "直線加速牆訓練",
+  "exercise_en": "linear acceleration wall drill",
+  "variant_en": "wall-supported alternating high-knee acceleration drill",
+  "phase_en": "single-leg knee-drive hold with one foot planted and the body leaning into the wall",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a side bias that shows a vertical wall, both palms pressing it, and one knee lifted",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body forms one straight diagonal line from the planted ankle through the hips to the head at roughly a forty-five-degree lean",
+    "both palms press the wall at shoulder height with both arms extended",
+    "one knee drives upward while the opposite foot stays planted and the second leg remains clearly separated"
+  ],
+  "equipment_cues_en": [
+    "a single plain vertical wall provides the upper-body support for both hands"
+  ],
+  "load_path_en": "Both hands press into the wall, the planted foot drives into the floor, and the lifted knee counterbalances the diagonal acceleration posture.",
+  "must_show_en": [
+    "the diagonal body lean into one vertical wall",
+    "both hand contacts on the wall",
+    "one raised knee and one clearly planted foot"
+  ],
+  "must_not_show_en": [
+    "a seated wall squat with the back against the wall",
+    "both feet airborne or both knees on the floor",
+    "free-running high knees without wall contact",
+    "a second wall or a background scene"
+  ],
+  "confusion_set_en": [
+    "a wall sit",
+    "a mountain climber",
+    "standing high knees"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use only one simple vertical wall as support; keep the hands separated, the torso diagonal, and the raised knee visibly opposite the planted foot."
+}

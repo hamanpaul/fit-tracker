@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell floor press, specifically the one-arm kettlebell floor press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top press with the kettlebell held above the chest and the loaded upper arm lifted from the floor from a clean side view of a supine body on the floor with one kettlebell pressing vertically above the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and hips lie on the floor with both knees bent and both feet planted, the loaded upper arm is lifted from the floor while the elbow remains over the chest, and the free arm stays separate beside the body and the torso remains grounded. Equipment geometry: one kettlebell is gripped in a neutral hand position above the chest, the kettlebell handle and forearm align over the shoulder at the top position, and the floor visibly supports the loaded upper arm at the lower range without a bench. Load and contact path: The kettlebell load travels from the handle through the loaded hand, wrist, elbow, and shoulder into the upper torso while the back, hips, and feet transfer support to the floor.
+
+Identity cues that must remain visible: a supine body with the upper arm lifted just clear of the floor, one kettlebell directly above the chest in one straight pressing arm, and both bent knees and both planted feet on the floor. The icon must be recognizable as a kettlebell floor press within three seconds and must not be confused with a one-arm kettlebell overhead press, a one-arm dumbbell floor press, a kettlebell bench press, and a floor flye.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bench beneath the body, a kettlebell racked at the shoulder or held with two hands, and an overhead standing press or a weight floating away from the hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the floor contact and lifted upper arm visible in the side view; show one neutral-grip kettlebell directly above the chest, not at the shoulder or above a bench.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-ez-bar-curl-with-band.png",
+  "image_sha256": "1623137206777203b412cc20400a57f1a60d46d69031a056133f4d6988937e10",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show an upright peak close-grip EZ-bar curl with the bar at shoulder level, elbows held near the ribs, and two resistance bands descending to a foot anchor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two arms with two hands gripping the bar, two legs, and two distinct planted feet are visible; the bands do not create extra limb-like shapes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay close to the torso, both elbows are flexed with the forearms raised, the torso remains upright, and both ankles support a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bent EZ bar has two visible ends, each end has its own continuous taut band path, and both paths converge directly beneath the foreground right shoe; the strands enter under the sole rather than ending in a loop beside it, without crossing the legs or torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, EZ bar, band paths, foot anchor, and floor contacts share one centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The foreground right shoe visibly presses over the band midpoint, with one strand entering from each side and disappearing beneath the sole; each strand reaches its EZ-bar end and both feet remain grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms and hands from the torso and keep the two thin strands visible on either side down to the shoe-occluded anchor, with no strand crossing a leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the approved monochrome filled silhouette, rounded head and limbs, restrained white cuts, plain background, and square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the shoulder-height bar, upright curl, two sloping bands, and the right shoe visibly sitting on their midpoint remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, arrows, color, gradient, shadow, disconnected band ends, or malformed equipment fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The narrow EZ-bar bends plus two continuous bands terminating at one foot distinguish this from an unbanded close-grip EZ curl, a standing barbell curl, and a generic resistance-band curl."
+    }
+  }
+}

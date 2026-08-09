@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-dumbbell-press.png",
+  "image_sha256": "a93e575034ada00f10b1944aabf077f65f8d6649874e8b16ce83b2c87c17c5dd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the bottom of a two-hand single-dumbbell press: the lifter lies perpendicular across a flat bench, with the vertical dumbbell lowered to the chest and the hips below the bench edge."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head and torso, two separately outlined bent arms ending in two distinct palm blocks, two bent legs, and two floor-planted feet are visible; no duplicated limb or extra hand appears."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beside the chest, shoulders and upper back are supported, both knees are bent, and the hips hang below the bench without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One vertical dumbbell has two aligned weight heads and one central handle shared by both palms; the flat bench has a continuous seat, upright, and base, with no second dumbbell or barbell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, perpendicular bench, vertical dumbbell, limb contacts, and floor feet are rendered in one consistent three-quarter side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palm-and-forearm paths meet the single dumbbell at the chest, the shoulders and upper back meet the bench, and both feet contact the floor to stabilize the hips below the bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both forearms and palm blocks distinct around the dumbbell and separate both legs and feet from the bench and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved bold rounded black silhouette, restrained white cuts, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the perpendicular bench, single vertical dumbbell, bent-leg posture, and low press position remain recognizable without text."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, numbers, arrows, color, gradient, shadow, border, scene, or malformed disconnected equipment; the dumbbell and bench edges are clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one vertical implement held by two palms plus the perpendicular bench and hips-below-edge setup distinguish this from a standard dumbbell bench press, dumbbell pullover, and close-grip barbell bench press."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elevated-cable-rows",
+  "slug": "elevated-cable-rows",
+  "display_name_zh": "纜繩-划船(墊高)",
+  "exercise_en": "elevated cable rows",
+  "variant_en": "seated cable row from an elevated seat with a close V-handle",
+  "phase_en": "top contraction with the V-handle at the abdomen",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side view that keeps the elevated seat platform, seated hips, bent knees, both braced feet, low pulley, cable, V-handle, and both elbows readable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis is seated on a clearly elevated platform and the torso is upright with a slight controlled lean back",
+    "both elbows are flexed and pulled behind the torso while both shoulders remain down and back",
+    "both knees are slightly bent and both feet press against the front footplate",
+    "both hands hold the two ends of the close V-handle at the lower abdomen with the wrists neutral"
+  ],
+  "equipment_cues_en": [
+    "a low front pulley anchors the cable at floor level in front of the athlete",
+    "one continuous cable runs from the pulley to the V-handle without a gap or crossing through the body",
+    "the close V-handle is connected to both hands at the abdomen and the seat is visibly raised by a short platform",
+    "a front footplate or crossbar supports both feet while the machine frame stays behind the cable path"
+  ],
+  "load_path_en": "The cable tension runs from the low pulley through one continuous cable into the V-handle, both hands, forearms, elbows, and upper back; the elevated seat supports the pelvis and both feet brace against the front footplate.",
+  "must_show_en": [
+    "the low pulley to cable to V-handle to both hands connection",
+    "the V-handle touching the lower abdomen with both elbows behind the torso",
+    "the elevated seat platform, bent knees, and both feet on the footplate"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable, floating handle, missing pulley, or cable passing through the torso",
+    "a sliding rowing-ergometer seat, a high pulldown bar, or a chest press frame",
+    "straight arms at the claimed contraction phase or unbraced feet"
+  ],
+  "confusion_set_en": [
+    "a standard seated cable row",
+    "a rowing ergometer",
+    "a lat pulldown",
+    "a seated cable chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The elevated seat is an identity cue: show a short riser directly under the seat while the feet stay on the lower front footplate. Keep the complete low-pulley to cable to V-handle path visible and put the handle at the abdomen in one top-contraction phase.",
+  "source_exercise_id": "Elevated_Cable_Rows"
+}
