@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 5,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Kneeling_Hip_Flexor",
     "Kneeling_Jump_Squat",
     "Kneeling_Single-Arm_High_Pulley_Row"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "05-heaving-snatch-balance",
+      "source_exercise_id": "Heaving_Snatch_Balance"
+    },
+    {
+      "logo_id": "05-heavy-bag-thrust",
+      "source_exercise_id": "Heavy_Bag_Thrust"
+    },
+    {
+      "logo_id": "05-high-cable-curls",
+      "source_exercise_id": "High_Cable_Curls"
+    },
+    {
+      "logo_id": "05-hip-circles-prone",
+      "source_exercise_id": "Hip_Circles_prone"
+    },
+    {
+      "logo_id": "05-hip-extension-with-bands",
+      "source_exercise_id": "Hip_Extension_with_Bands"
+    },
+    {
+      "logo_id": "05-hip-flexion-with-band",
+      "source_exercise_id": "Hip_Flexion_with_Band"
+    },
+    {
+      "logo_id": "05-hip-lift-with-band",
+      "source_exercise_id": "Hip_Lift_with_Band"
+    },
+    {
+      "logo_id": "05-hug-a-ball",
+      "source_exercise_id": "Hug_A_Ball"
+    },
+    {
+      "logo_id": "05-hug-knees-to-chest",
+      "source_exercise_id": "Hug_Knees_To_Chest"
+    },
+    {
+      "logo_id": "05-hurdle-hops",
+      "source_exercise_id": "Hurdle_Hops"
+    },
+    {
+      "logo_id": "05-hyperextensions-back-extensions",
+      "source_exercise_id": "Hyperextensions_Back_Extensions"
+    },
+    {
+      "logo_id": "05-hyperextensions-with-no-hyperextension-bench",
+      "source_exercise_id": "Hyperextensions_With_No_Hyperextension_Bench"
+    },
+    {
+      "logo_id": "05-iliotibial-tract-smr",
+      "source_exercise_id": "Iliotibial_Tract-SMR"
+    },
+    {
+      "logo_id": "05-inchworm",
+      "source_exercise_id": "Inchworm"
+    },
+    {
+      "logo_id": "05-incline-barbell-triceps-extension",
+      "source_exercise_id": "Incline_Barbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "05-incline-bench-pull",
+      "source_exercise_id": "Incline_Bench_Pull"
+    },
+    {
+      "logo_id": "05-incline-cable-chest-press",
+      "source_exercise_id": "Incline_Cable_Chest_Press"
+    },
+    {
+      "logo_id": "05-incline-cable-flye",
+      "source_exercise_id": "Incline_Cable_Flye"
+    },
+    {
+      "logo_id": "05-incline-dumbbell-bench-with-palms-facing-in",
+      "source_exercise_id": "Incline_Dumbbell_Bench_With_Palms_Facing_In"
+    },
+    {
+      "logo_id": "05-incline-dumbbell-curl",
+      "source_exercise_id": "Incline_Dumbbell_Curl"
+    },
+    {
+      "logo_id": "05-incline-dumbbell-flyes",
+      "source_exercise_id": "Incline_Dumbbell_Flyes"
+    },
+    {
+      "logo_id": "05-incline-dumbbell-flyes-with-a-twist",
+      "source_exercise_id": "Incline_Dumbbell_Flyes_-_With_A_Twist"
+    },
+    {
+      "logo_id": "05-incline-dumbbell-press",
+      "source_exercise_id": "Incline_Dumbbell_Press"
+    },
+    {
+      "logo_id": "05-incline-hammer-curls",
+      "source_exercise_id": "Incline_Hammer_Curls"
+    },
+    {
+      "logo_id": "05-incline-inner-biceps-curl",
+      "source_exercise_id": "Incline_Inner_Biceps_Curl"
+    },
+    {
+      "logo_id": "05-incline-push-up",
+      "source_exercise_id": "Incline_Push-Up"
+    },
+    {
+      "logo_id": "05-incline-push-up-close-grip",
+      "source_exercise_id": "Incline_Push-Up_Close-Grip"
+    },
+    {
+      "logo_id": "05-incline-push-up-depth-jump",
+      "source_exercise_id": "Incline_Push-Up_Depth_Jump"
+    },
+    {
+      "logo_id": "05-incline-push-up-medium",
+      "source_exercise_id": "Incline_Push-Up_Medium"
+    },
+    {
+      "logo_id": "05-incline-push-up-reverse-grip",
+      "source_exercise_id": "Incline_Push-Up_Reverse_Grip"
+    },
+    {
+      "logo_id": "05-incline-push-up-wide",
+      "source_exercise_id": "Incline_Push-Up_Wide"
+    },
+    {
+      "logo_id": "05-intermediate-groin-stretch",
+      "source_exercise_id": "Intermediate_Groin_Stretch"
+    },
+    {
+      "logo_id": "05-intermediate-hip-flexor-and-quad-stretch",
+      "source_exercise_id": "Intermediate_Hip_Flexor_and_Quad_Stretch"
+    },
+    {
+      "logo_id": "05-internal-rotation-with-band",
+      "source_exercise_id": "Internal_Rotation_with_Band"
+    },
+    {
+      "logo_id": "05-inverted-row",
+      "source_exercise_id": "Inverted_Row"
+    },
+    {
+      "logo_id": "05-inverted-row-with-straps",
+      "source_exercise_id": "Inverted_Row_with_Straps"
+    },
+    {
+      "logo_id": "05-iron-cross",
+      "source_exercise_id": "Iron_Cross"
+    },
+    {
+      "logo_id": "05-iron-crosses-stretch",
+      "source_exercise_id": "Iron_Crosses_stretch"
+    },
+    {
+      "logo_id": "05-isometric-chest-squeezes",
+      "source_exercise_id": "Isometric_Chest_Squeezes"
+    },
+    {
+      "logo_id": "05-isometric-neck-exercise-front-and-back",
+      "source_exercise_id": "Isometric_Neck_Exercise_-_Front_And_Back"
+    },
+    {
+      "logo_id": "05-isometric-neck-exercise-sides",
+      "source_exercise_id": "Isometric_Neck_Exercise_-_Sides"
+    },
+    {
+      "logo_id": "05-isometric-wipers",
+      "source_exercise_id": "Isometric_Wipers"
+    },
+    {
+      "logo_id": "05-it-band-and-glute-stretch",
+      "source_exercise_id": "IT_Band_and_Glute_Stretch"
+    },
+    {
+      "logo_id": "05-jackknife-sit-up",
+      "source_exercise_id": "Jackknife_Sit-Up"
+    },
+    {
+      "logo_id": "05-janda-sit-up",
+      "source_exercise_id": "Janda_Sit-Up"
+    },
+    {
+      "logo_id": "05-jefferson-squats",
+      "source_exercise_id": "Jefferson_Squats"
+    },
+    {
+      "logo_id": "05-jerk-balance",
+      "source_exercise_id": "Jerk_Balance"
+    },
+    {
+      "logo_id": "05-jerk-dip-squat",
+      "source_exercise_id": "Jerk_Dip_Squat"
+    },
+    {
+      "logo_id": "05-jm-press",
+      "source_exercise_id": "JM_Press"
+    },
+    {
+      "logo_id": "05-jogging-treadmill",
+      "source_exercise_id": "Jogging_Treadmill"
+    },
+    {
+      "logo_id": "05-keg-load",
+      "source_exercise_id": "Keg_Load"
+    },
+    {
+      "logo_id": "05-kettlebell-arnold-press",
+      "source_exercise_id": "Kettlebell_Arnold_Press"
+    },
+    {
+      "logo_id": "05-kettlebell-dead-clean",
+      "source_exercise_id": "Kettlebell_Dead_Clean"
+    },
+    {
+      "logo_id": "05-kettlebell-figure-8",
+      "source_exercise_id": "Kettlebell_Figure_8"
+    },
+    {
+      "logo_id": "05-kettlebell-hang-clean",
+      "source_exercise_id": "Kettlebell_Hang_Clean"
+    },
+    {
+      "logo_id": "05-kettlebell-one-legged-deadlift",
+      "source_exercise_id": "Kettlebell_One-Legged_Deadlift"
+    },
+    {
+      "logo_id": "05-kettlebell-pass-between-the-legs",
+      "source_exercise_id": "Kettlebell_Pass_Between_The_Legs"
+    },
+    {
+      "logo_id": "05-kettlebell-pirate-ships",
+      "source_exercise_id": "Kettlebell_Pirate_Ships"
+    },
+    {
+      "logo_id": "05-kettlebell-pistol-squat",
+      "source_exercise_id": "Kettlebell_Pistol_Squat"
+    },
+    {
+      "logo_id": "05-kettlebell-seated-press",
+      "source_exercise_id": "Kettlebell_Seated_Press"
+    },
+    {
+      "logo_id": "05-kettlebell-seesaw-press",
+      "source_exercise_id": "Kettlebell_Seesaw_Press"
+    },
+    {
+      "logo_id": "05-kettlebell-sumo-high-pull",
+      "source_exercise_id": "Kettlebell_Sumo_High_Pull"
+    },
+    {
+      "logo_id": "05-kettlebell-thruster",
+      "source_exercise_id": "Kettlebell_Thruster"
+    },
+    {
+      "logo_id": "05-kettlebell-turkish-get-up-lunge-style",
+      "source_exercise_id": "Kettlebell_Turkish_Get-Up_Lunge_style"
+    },
+    {
+      "logo_id": "05-kettlebell-turkish-get-up-squat-style",
+      "source_exercise_id": "Kettlebell_Turkish_Get-Up_Squat_style"
+    },
+    {
+      "logo_id": "05-kettlebell-windmill",
+      "source_exercise_id": "Kettlebell_Windmill"
+    },
+    {
+      "logo_id": "05-kipping-muscle-up",
+      "source_exercise_id": "Kipping_Muscle_Up"
+    },
+    {
+      "logo_id": "05-knee-across-the-body",
+      "source_exercise_id": "Knee_Across_The_Body"
+    },
+    {
+      "logo_id": "05-knee-circles",
+      "source_exercise_id": "Knee_Circles"
+    },
+    {
+      "logo_id": "05-knee-hip-raise-on-parallel-bars",
+      "source_exercise_id": "Knee_Hip_Raise_On_Parallel_Bars"
+    },
+    {
+      "logo_id": "05-knee-tuck-jump",
+      "source_exercise_id": "Knee_Tuck_Jump"
+    },
+    {
+      "logo_id": "05-kneeling-arm-drill",
+      "source_exercise_id": "Kneeling_Arm_Drill"
+    },
+    {
+      "logo_id": "05-kneeling-cable-crunch-with-alternating-oblique-twists",
+      "source_exercise_id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists"
+    },
+    {
+      "logo_id": "05-kneeling-cable-triceps-extension",
+      "source_exercise_id": "Kneeling_Cable_Triceps_Extension"
+    },
+    {
+      "logo_id": "05-kneeling-forearm-stretch",
+      "source_exercise_id": "Kneeling_Forearm_Stretch"
+    },
+    {
+      "logo_id": "05-kneeling-high-pulley-row",
+      "source_exercise_id": "Kneeling_High_Pulley_Row"
+    },
+    {
+      "logo_id": "05-kneeling-hip-flexor",
+      "source_exercise_id": "Kneeling_Hip_Flexor"
+    },
+    {
+      "logo_id": "05-kneeling-jump-squat",
+      "source_exercise_id": "Kneeling_Jump_Squat"
+    },
+    {
+      "logo_id": "05-kneeling-single-arm-high-pulley-row",
+      "source_exercise_id": "Kneeling_Single-Arm_High_Pulley_Row"
+    }
   ],
   "exercises": [
     {

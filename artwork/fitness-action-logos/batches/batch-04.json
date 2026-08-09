@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 4,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Hanging_Bar_Good_Morning",
     "Hanging_Leg_Raise",
     "Hanging_Pike"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "04-dumbbell-seated-box-jump",
+      "source_exercise_id": "Dumbbell_Seated_Box_Jump"
+    },
+    {
+      "logo_id": "04-dumbbell-seated-one-leg-calf-raise",
+      "source_exercise_id": "Dumbbell_Seated_One-Leg_Calf_Raise"
+    },
+    {
+      "logo_id": "04-dumbbell-shoulder-press",
+      "source_exercise_id": "Dumbbell_Shoulder_Press"
+    },
+    {
+      "logo_id": "04-dumbbell-shrug",
+      "source_exercise_id": "Dumbbell_Shrug"
+    },
+    {
+      "logo_id": "04-dumbbell-side-bend",
+      "source_exercise_id": "Dumbbell_Side_Bend"
+    },
+    {
+      "logo_id": "04-dumbbell-squat",
+      "source_exercise_id": "Dumbbell_Squat"
+    },
+    {
+      "logo_id": "04-dumbbell-squat-to-a-bench",
+      "source_exercise_id": "Dumbbell_Squat_To_A_Bench"
+    },
+    {
+      "logo_id": "04-dumbbell-step-ups",
+      "source_exercise_id": "Dumbbell_Step_Ups"
+    },
+    {
+      "logo_id": "04-dumbbell-tricep-extension-pronated-grip",
+      "source_exercise_id": "Dumbbell_Tricep_Extension_-Pronated_Grip"
+    },
+    {
+      "logo_id": "04-dynamic-back-stretch",
+      "source_exercise_id": "Dynamic_Back_Stretch"
+    },
+    {
+      "logo_id": "04-dynamic-chest-stretch",
+      "source_exercise_id": "Dynamic_Chest_Stretch"
+    },
+    {
+      "logo_id": "04-elbow-circles",
+      "source_exercise_id": "Elbow_Circles"
+    },
+    {
+      "logo_id": "04-elbow-to-knee",
+      "source_exercise_id": "Elbow_to_Knee"
+    },
+    {
+      "logo_id": "04-elbows-back",
+      "source_exercise_id": "Elbows_Back"
+    },
+    {
+      "logo_id": "04-elevated-back-lunge",
+      "source_exercise_id": "Elevated_Back_Lunge"
+    },
+    {
+      "logo_id": "04-elevated-cable-rows",
+      "source_exercise_id": "Elevated_Cable_Rows"
+    },
+    {
+      "logo_id": "04-elliptical-trainer",
+      "source_exercise_id": "Elliptical_Trainer"
+    },
+    {
+      "logo_id": "04-exercise-ball-crunch",
+      "source_exercise_id": "Exercise_Ball_Crunch"
+    },
+    {
+      "logo_id": "04-exercise-ball-pull-in",
+      "source_exercise_id": "Exercise_Ball_Pull-In"
+    },
+    {
+      "logo_id": "04-extended-range-one-arm-kettlebell-floor-press",
+      "source_exercise_id": "Extended_Range_One-Arm_Kettlebell_Floor_Press"
+    },
+    {
+      "logo_id": "04-external-rotation",
+      "source_exercise_id": "External_Rotation"
+    },
+    {
+      "logo_id": "04-external-rotation-with-band",
+      "source_exercise_id": "External_Rotation_with_Band"
+    },
+    {
+      "logo_id": "04-external-rotation-with-cable",
+      "source_exercise_id": "External_Rotation_with_Cable"
+    },
+    {
+      "logo_id": "04-ez-bar-curl",
+      "source_exercise_id": "EZ-Bar_Curl"
+    },
+    {
+      "logo_id": "04-ez-bar-skullcrusher",
+      "source_exercise_id": "EZ-Bar_Skullcrusher"
+    },
+    {
+      "logo_id": "04-face-pull",
+      "source_exercise_id": "Face_Pull"
+    },
+    {
+      "logo_id": "04-farmers-walk",
+      "source_exercise_id": "Farmers_Walk"
+    },
+    {
+      "logo_id": "04-fast-skipping",
+      "source_exercise_id": "Fast_Skipping"
+    },
+    {
+      "logo_id": "04-finger-curls",
+      "source_exercise_id": "Finger_Curls"
+    },
+    {
+      "logo_id": "04-flat-bench-cable-flyes",
+      "source_exercise_id": "Flat_Bench_Cable_Flyes"
+    },
+    {
+      "logo_id": "04-flat-bench-leg-pull-in",
+      "source_exercise_id": "Flat_Bench_Leg_Pull-In"
+    },
+    {
+      "logo_id": "04-flat-bench-lying-leg-raise",
+      "source_exercise_id": "Flat_Bench_Lying_Leg_Raise"
+    },
+    {
+      "logo_id": "04-flexor-incline-dumbbell-curls",
+      "source_exercise_id": "Flexor_Incline_Dumbbell_Curls"
+    },
+    {
+      "logo_id": "04-floor-glute-ham-raise",
+      "source_exercise_id": "Floor_Glute-Ham_Raise"
+    },
+    {
+      "logo_id": "04-floor-press",
+      "source_exercise_id": "Floor_Press"
+    },
+    {
+      "logo_id": "04-floor-press-with-chains",
+      "source_exercise_id": "Floor_Press_with_Chains"
+    },
+    {
+      "logo_id": "04-flutter-kicks",
+      "source_exercise_id": "Flutter_Kicks"
+    },
+    {
+      "logo_id": "04-foot-smr",
+      "source_exercise_id": "Foot-SMR"
+    },
+    {
+      "logo_id": "04-forward-drag-with-press",
+      "source_exercise_id": "Forward_Drag_with_Press"
+    },
+    {
+      "logo_id": "04-frankenstein-squat",
+      "source_exercise_id": "Frankenstein_Squat"
+    },
+    {
+      "logo_id": "04-freehand-jump-squat",
+      "source_exercise_id": "Freehand_Jump_Squat"
+    },
+    {
+      "logo_id": "04-frog-hops",
+      "source_exercise_id": "Frog_Hops"
+    },
+    {
+      "logo_id": "04-frog-sit-ups",
+      "source_exercise_id": "Frog_Sit-Ups"
+    },
+    {
+      "logo_id": "04-front-barbell-squat",
+      "source_exercise_id": "Front_Barbell_Squat"
+    },
+    {
+      "logo_id": "04-front-barbell-squat-to-a-bench",
+      "source_exercise_id": "Front_Barbell_Squat_To_A_Bench"
+    },
+    {
+      "logo_id": "04-front-box-jump",
+      "source_exercise_id": "Front_Box_Jump"
+    },
+    {
+      "logo_id": "04-front-cable-raise",
+      "source_exercise_id": "Front_Cable_Raise"
+    },
+    {
+      "logo_id": "04-front-cone-hops-or-hurdle-hops",
+      "source_exercise_id": "Front_Cone_Hops_or_hurdle_hops"
+    },
+    {
+      "logo_id": "04-front-dumbbell-raise",
+      "source_exercise_id": "Front_Dumbbell_Raise"
+    },
+    {
+      "logo_id": "04-front-incline-dumbbell-raise",
+      "source_exercise_id": "Front_Incline_Dumbbell_Raise"
+    },
+    {
+      "logo_id": "04-front-leg-raises",
+      "source_exercise_id": "Front_Leg_Raises"
+    },
+    {
+      "logo_id": "04-front-plate-raise",
+      "source_exercise_id": "Front_Plate_Raise"
+    },
+    {
+      "logo_id": "04-front-raise-and-pullover",
+      "source_exercise_id": "Front_Raise_And_Pullover"
+    },
+    {
+      "logo_id": "04-front-squat-clean-grip",
+      "source_exercise_id": "Front_Squat_Clean_Grip"
+    },
+    {
+      "logo_id": "04-front-squats-with-two-kettlebells",
+      "source_exercise_id": "Front_Squats_With_Two_Kettlebells"
+    },
+    {
+      "logo_id": "04-front-two-dumbbell-raise",
+      "source_exercise_id": "Front_Two-Dumbbell_Raise"
+    },
+    {
+      "logo_id": "04-full-range-of-motion-lat-pulldown",
+      "source_exercise_id": "Full_Range-Of-Motion_Lat_Pulldown"
+    },
+    {
+      "logo_id": "04-gironda-sternum-chins",
+      "source_exercise_id": "Gironda_Sternum_Chins"
+    },
+    {
+      "logo_id": "04-glute-ham-raise",
+      "source_exercise_id": "Glute_Ham_Raise"
+    },
+    {
+      "logo_id": "04-glute-kickback",
+      "source_exercise_id": "Glute_Kickback"
+    },
+    {
+      "logo_id": "04-goblet-squat",
+      "source_exercise_id": "Goblet_Squat"
+    },
+    {
+      "logo_id": "04-good-morning",
+      "source_exercise_id": "Good_Morning"
+    },
+    {
+      "logo_id": "04-good-morning-off-pins",
+      "source_exercise_id": "Good_Morning_off_Pins"
+    },
+    {
+      "logo_id": "04-gorilla-chin-crunch",
+      "source_exercise_id": "Gorilla_Chin_Crunch"
+    },
+    {
+      "logo_id": "04-groin-and-back-stretch",
+      "source_exercise_id": "Groin_and_Back_Stretch"
+    },
+    {
+      "logo_id": "04-groiners",
+      "source_exercise_id": "Groiners"
+    },
+    {
+      "logo_id": "04-hack-squat",
+      "source_exercise_id": "Hack_Squat"
+    },
+    {
+      "logo_id": "04-hammer-curls",
+      "source_exercise_id": "Hammer_Curls"
+    },
+    {
+      "logo_id": "04-hammer-grip-incline-db-bench-press",
+      "source_exercise_id": "Hammer_Grip_Incline_DB_Bench_Press"
+    },
+    {
+      "logo_id": "04-hamstring-smr",
+      "source_exercise_id": "Hamstring-SMR"
+    },
+    {
+      "logo_id": "04-hamstring-stretch",
+      "source_exercise_id": "Hamstring_Stretch"
+    },
+    {
+      "logo_id": "04-handstand-push-ups",
+      "source_exercise_id": "Handstand_Push-Ups"
+    },
+    {
+      "logo_id": "04-hang-clean",
+      "source_exercise_id": "Hang_Clean"
+    },
+    {
+      "logo_id": "04-hang-clean-below-the-knees",
+      "source_exercise_id": "Hang_Clean_-_Below_the_Knees"
+    },
+    {
+      "logo_id": "04-hang-snatch",
+      "source_exercise_id": "Hang_Snatch"
+    },
+    {
+      "logo_id": "04-hang-snatch-below-knees",
+      "source_exercise_id": "Hang_Snatch_-_Below_Knees"
+    },
+    {
+      "logo_id": "04-hanging-bar-good-morning",
+      "source_exercise_id": "Hanging_Bar_Good_Morning"
+    },
+    {
+      "logo_id": "04-hanging-leg-raise",
+      "source_exercise_id": "Hanging_Leg_Raise"
+    },
+    {
+      "logo_id": "04-hanging-pike",
+      "source_exercise_id": "Hanging_Pike"
+    }
   ],
   "exercises": [
     {

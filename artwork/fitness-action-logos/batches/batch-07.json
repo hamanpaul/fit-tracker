@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 7,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Preacher_Hammer_Dumbbell_Curl",
     "Press_Sit-Up",
     "Prone_Manual_Hamstring"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "07-oblique-crunches-on-the-floor",
+      "source_exercise_id": "Oblique_Crunches_-_On_The_Floor"
+    },
+    {
+      "logo_id": "07-olympic-squat",
+      "source_exercise_id": "Olympic_Squat"
+    },
+    {
+      "logo_id": "07-on-your-back-quad-stretch",
+      "source_exercise_id": "On-Your-Back_Quad_Stretch"
+    },
+    {
+      "logo_id": "07-on-your-side-quad-stretch",
+      "source_exercise_id": "On_Your_Side_Quad_Stretch"
+    },
+    {
+      "logo_id": "07-one-arm-dumbbell-row",
+      "source_exercise_id": "One-Arm_Dumbbell_Row"
+    },
+    {
+      "logo_id": "07-one-arm-flat-bench-dumbbell-flye",
+      "source_exercise_id": "One-Arm_Flat_Bench_Dumbbell_Flye"
+    },
+    {
+      "logo_id": "07-one-arm-high-pulley-cable-side-bends",
+      "source_exercise_id": "One-Arm_High-Pulley_Cable_Side_Bends"
+    },
+    {
+      "logo_id": "07-one-arm-incline-lateral-raise",
+      "source_exercise_id": "One-Arm_Incline_Lateral_Raise"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-clean",
+      "source_exercise_id": "One-Arm_Kettlebell_Clean"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-clean-and-jerk",
+      "source_exercise_id": "One-Arm_Kettlebell_Clean_and_Jerk"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-floor-press",
+      "source_exercise_id": "One-Arm_Kettlebell_Floor_Press"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-jerk",
+      "source_exercise_id": "One-Arm_Kettlebell_Jerk"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-military-press-to-the-side",
+      "source_exercise_id": "One-Arm_Kettlebell_Military_Press_To_The_Side"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-para-press",
+      "source_exercise_id": "One-Arm_Kettlebell_Para_Press"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-push-press",
+      "source_exercise_id": "One-Arm_Kettlebell_Push_Press"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-row",
+      "source_exercise_id": "One-Arm_Kettlebell_Row"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-snatch",
+      "source_exercise_id": "One-Arm_Kettlebell_Snatch"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-split-jerk",
+      "source_exercise_id": "One-Arm_Kettlebell_Split_Jerk"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-split-snatch",
+      "source_exercise_id": "One-Arm_Kettlebell_Split_Snatch"
+    },
+    {
+      "logo_id": "07-one-arm-kettlebell-swings",
+      "source_exercise_id": "One-Arm_Kettlebell_Swings"
+    },
+    {
+      "logo_id": "07-one-arm-long-bar-row",
+      "source_exercise_id": "One-Arm_Long_Bar_Row"
+    },
+    {
+      "logo_id": "07-one-arm-medicine-ball-slam",
+      "source_exercise_id": "One-Arm_Medicine_Ball_Slam"
+    },
+    {
+      "logo_id": "07-one-arm-open-palm-kettlebell-clean",
+      "source_exercise_id": "One-Arm_Open_Palm_Kettlebell_Clean"
+    },
+    {
+      "logo_id": "07-one-arm-overhead-kettlebell-squats",
+      "source_exercise_id": "One-Arm_Overhead_Kettlebell_Squats"
+    },
+    {
+      "logo_id": "07-one-arm-side-deadlift",
+      "source_exercise_id": "One-Arm_Side_Deadlift"
+    },
+    {
+      "logo_id": "07-one-arm-side-laterals",
+      "source_exercise_id": "One-Arm_Side_Laterals"
+    },
+    {
+      "logo_id": "07-one-legged-cable-kickback",
+      "source_exercise_id": "One-Legged_Cable_Kickback"
+    },
+    {
+      "logo_id": "07-one-arm-against-wall",
+      "source_exercise_id": "One_Arm_Against_Wall"
+    },
+    {
+      "logo_id": "07-one-arm-chin-up",
+      "source_exercise_id": "One_Arm_Chin-Up"
+    },
+    {
+      "logo_id": "07-one-arm-dumbbell-bench-press",
+      "source_exercise_id": "One_Arm_Dumbbell_Bench_Press"
+    },
+    {
+      "logo_id": "07-one-arm-dumbbell-preacher-curl",
+      "source_exercise_id": "One_Arm_Dumbbell_Preacher_Curl"
+    },
+    {
+      "logo_id": "07-one-arm-floor-press",
+      "source_exercise_id": "One_Arm_Floor_Press"
+    },
+    {
+      "logo_id": "07-one-arm-lat-pulldown",
+      "source_exercise_id": "One_Arm_Lat_Pulldown"
+    },
+    {
+      "logo_id": "07-one-arm-pronated-dumbbell-triceps-extension",
+      "source_exercise_id": "One_Arm_Pronated_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "07-one-arm-supinated-dumbbell-triceps-extension",
+      "source_exercise_id": "One_Arm_Supinated_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "07-one-half-locust",
+      "source_exercise_id": "One_Half_Locust"
+    },
+    {
+      "logo_id": "07-one-handed-hang",
+      "source_exercise_id": "One_Handed_Hang"
+    },
+    {
+      "logo_id": "07-one-knee-to-chest",
+      "source_exercise_id": "One_Knee_To_Chest"
+    },
+    {
+      "logo_id": "07-one-leg-barbell-squat",
+      "source_exercise_id": "One_Leg_Barbell_Squat"
+    },
+    {
+      "logo_id": "07-open-palm-kettlebell-clean",
+      "source_exercise_id": "Open_Palm_Kettlebell_Clean"
+    },
+    {
+      "logo_id": "07-otis-up",
+      "source_exercise_id": "Otis-Up"
+    },
+    {
+      "logo_id": "07-overhead-cable-curl",
+      "source_exercise_id": "Overhead_Cable_Curl"
+    },
+    {
+      "logo_id": "07-overhead-lat",
+      "source_exercise_id": "Overhead_Lat"
+    },
+    {
+      "logo_id": "07-overhead-slam",
+      "source_exercise_id": "Overhead_Slam"
+    },
+    {
+      "logo_id": "07-overhead-squat",
+      "source_exercise_id": "Overhead_Squat"
+    },
+    {
+      "logo_id": "07-overhead-stretch",
+      "source_exercise_id": "Overhead_Stretch"
+    },
+    {
+      "logo_id": "07-overhead-triceps",
+      "source_exercise_id": "Overhead_Triceps"
+    },
+    {
+      "logo_id": "07-pallof-press",
+      "source_exercise_id": "Pallof_Press"
+    },
+    {
+      "logo_id": "07-pallof-press-with-rotation",
+      "source_exercise_id": "Pallof_Press_With_Rotation"
+    },
+    {
+      "logo_id": "07-palms-down-dumbbell-wrist-curl-over-a-bench",
+      "source_exercise_id": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench"
+    },
+    {
+      "logo_id": "07-palms-down-wrist-curl-over-a-bench",
+      "source_exercise_id": "Palms-Down_Wrist_Curl_Over_A_Bench"
+    },
+    {
+      "logo_id": "07-palms-up-barbell-wrist-curl-over-a-bench",
+      "source_exercise_id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench"
+    },
+    {
+      "logo_id": "07-palms-up-dumbbell-wrist-curl-over-a-bench",
+      "source_exercise_id": "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench"
+    },
+    {
+      "logo_id": "07-parallel-bar-dip",
+      "source_exercise_id": "Parallel_Bar_Dip"
+    },
+    {
+      "logo_id": "07-pelvic-tilt-into-bridge",
+      "source_exercise_id": "Pelvic_Tilt_Into_Bridge"
+    },
+    {
+      "logo_id": "07-peroneals-smr",
+      "source_exercise_id": "Peroneals-SMR"
+    },
+    {
+      "logo_id": "07-peroneals-stretch",
+      "source_exercise_id": "Peroneals_Stretch"
+    },
+    {
+      "logo_id": "07-physioball-hip-bridge",
+      "source_exercise_id": "Physioball_Hip_Bridge"
+    },
+    {
+      "logo_id": "07-pin-presses",
+      "source_exercise_id": "Pin_Presses"
+    },
+    {
+      "logo_id": "07-piriformis-smr",
+      "source_exercise_id": "Piriformis-SMR"
+    },
+    {
+      "logo_id": "07-plank",
+      "source_exercise_id": "Plank"
+    },
+    {
+      "logo_id": "07-plate-pinch",
+      "source_exercise_id": "Plate_Pinch"
+    },
+    {
+      "logo_id": "07-plate-twist",
+      "source_exercise_id": "Plate_Twist"
+    },
+    {
+      "logo_id": "07-platform-hamstring-slides",
+      "source_exercise_id": "Platform_Hamstring_Slides"
+    },
+    {
+      "logo_id": "07-plie-dumbbell-squat",
+      "source_exercise_id": "Plie_Dumbbell_Squat"
+    },
+    {
+      "logo_id": "07-plyo-kettlebell-pushups",
+      "source_exercise_id": "Plyo_Kettlebell_Pushups"
+    },
+    {
+      "logo_id": "07-plyo-push-up",
+      "source_exercise_id": "Plyo_Push-up"
+    },
+    {
+      "logo_id": "07-posterior-tibialis-stretch",
+      "source_exercise_id": "Posterior_Tibialis_Stretch"
+    },
+    {
+      "logo_id": "07-power-clean",
+      "source_exercise_id": "Power_Clean"
+    },
+    {
+      "logo_id": "07-power-clean-from-blocks",
+      "source_exercise_id": "Power_Clean_from_Blocks"
+    },
+    {
+      "logo_id": "07-power-jerk",
+      "source_exercise_id": "Power_Jerk"
+    },
+    {
+      "logo_id": "07-power-partials",
+      "source_exercise_id": "Power_Partials"
+    },
+    {
+      "logo_id": "07-power-snatch",
+      "source_exercise_id": "Power_Snatch"
+    },
+    {
+      "logo_id": "07-power-snatch-from-blocks",
+      "source_exercise_id": "Power_Snatch_from_Blocks"
+    },
+    {
+      "logo_id": "07-power-stairs",
+      "source_exercise_id": "Power_Stairs"
+    },
+    {
+      "logo_id": "07-preacher-curl",
+      "source_exercise_id": "Preacher_Curl"
+    },
+    {
+      "logo_id": "07-preacher-hammer-dumbbell-curl",
+      "source_exercise_id": "Preacher_Hammer_Dumbbell_Curl"
+    },
+    {
+      "logo_id": "07-press-sit-up",
+      "source_exercise_id": "Press_Sit-Up"
+    },
+    {
+      "logo_id": "07-prone-manual-hamstring",
+      "source_exercise_id": "Prone_Manual_Hamstring"
+    }
   ],
   "exercises": [
     {

@@ -37,4 +37,5 @@ M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀
 
 ## 資料來源
 
-- 動作庫：[free-exercise-db](https://github.com/yuhonas/free-exercise-db)（The Unlicense / public domain）。M2 內建其 metadata 快照於 `app/src/main/assets/exercises.json`（873 動作）；示範圖打包 256px WebP 縮圖於 `app/src/main/assets/exercise_images/`（每動作 1 張、共 873 張約 4.4 MB，`tools/fetch_exercise_images.py` 產生），點開動作卡縮圖時以線上原圖（0.jpg 起始 / 1.jpg 結束姿勢）顯示全尺寸。
+- 動作 metadata：[free-exercise-db](https://github.com/yuhonas/free-exercise-db) revision `b0eed061e1c832b3ed815fbaa4b45b3cdc14df49` 的 `dist/exercises.json`（The Unlicense），內建 873 筆於 `app/src/main/assets/exercises.json`。來源 bytes、revision、license 與 checksum 詳見 [`docs/exercise-asset-provenance.md`](docs/exercise-asset-provenance.md)；metadata 的 `images` 欄位不會觸發下載或顯示上游照片。
+- 動作圖示：每個動作各一張專案生成的黑白火柴人／pictogram，僅離線打包為 256×256 lossless WebP；不包含或載入 free-exercise-db 照片。movement contracts、英文 prompts、actual-pixel audits、來源 PNG 與 APK assets 由 `exercise_logo_manifest.json` 以 SHA-256 綁定。

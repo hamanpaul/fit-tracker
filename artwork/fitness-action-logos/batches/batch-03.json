@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 3,
   "exercise_count": 80,
   "exercise_ids": [
@@ -83,6 +83,328 @@
     "Dumbbell_Raise",
     "Dumbbell_Rear_Lunge",
     "Dumbbell_Scaption"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "03-circus-bell",
+      "source_exercise_id": "Circus_Bell"
+    },
+    {
+      "logo_id": "03-clean",
+      "source_exercise_id": "Clean"
+    },
+    {
+      "logo_id": "03-clean-and-jerk",
+      "source_exercise_id": "Clean_and_Jerk"
+    },
+    {
+      "logo_id": "03-clean-and-press",
+      "source_exercise_id": "Clean_and_Press"
+    },
+    {
+      "logo_id": "03-clean-deadlift",
+      "source_exercise_id": "Clean_Deadlift"
+    },
+    {
+      "logo_id": "03-clean-from-blocks",
+      "source_exercise_id": "Clean_from_Blocks"
+    },
+    {
+      "logo_id": "03-clean-pull",
+      "source_exercise_id": "Clean_Pull"
+    },
+    {
+      "logo_id": "03-clean-shrug",
+      "source_exercise_id": "Clean_Shrug"
+    },
+    {
+      "logo_id": "03-clock-push-up",
+      "source_exercise_id": "Clock_Push-Up"
+    },
+    {
+      "logo_id": "03-close-grip-barbell-bench-press",
+      "source_exercise_id": "Close-Grip_Barbell_Bench_Press"
+    },
+    {
+      "logo_id": "03-close-grip-dumbbell-press",
+      "source_exercise_id": "Close-Grip_Dumbbell_Press"
+    },
+    {
+      "logo_id": "03-close-grip-ez-bar-curl-with-band",
+      "source_exercise_id": "Close-Grip_EZ-Bar_Curl_with_Band"
+    },
+    {
+      "logo_id": "03-close-grip-ez-bar-press",
+      "source_exercise_id": "Close-Grip_EZ-Bar_Press"
+    },
+    {
+      "logo_id": "03-close-grip-ez-bar-curl",
+      "source_exercise_id": "Close-Grip_EZ_Bar_Curl"
+    },
+    {
+      "logo_id": "03-close-grip-front-lat-pulldown",
+      "source_exercise_id": "Close-Grip_Front_Lat_Pulldown"
+    },
+    {
+      "logo_id": "03-close-grip-push-up-off-of-a-dumbbell",
+      "source_exercise_id": "Close-Grip_Push-Up_off_of_a_Dumbbell"
+    },
+    {
+      "logo_id": "03-close-grip-standing-barbell-curl",
+      "source_exercise_id": "Close-Grip_Standing_Barbell_Curl"
+    },
+    {
+      "logo_id": "03-cocoons",
+      "source_exercise_id": "Cocoons"
+    },
+    {
+      "logo_id": "03-conans-wheel",
+      "source_exercise_id": "Conans_Wheel"
+    },
+    {
+      "logo_id": "03-concentration-curls",
+      "source_exercise_id": "Concentration_Curls"
+    },
+    {
+      "logo_id": "03-cross-body-crunch",
+      "source_exercise_id": "Cross-Body_Crunch"
+    },
+    {
+      "logo_id": "03-cross-body-hammer-curl",
+      "source_exercise_id": "Cross_Body_Hammer_Curl"
+    },
+    {
+      "logo_id": "03-cross-over-with-bands",
+      "source_exercise_id": "Cross_Over_-_With_Bands"
+    },
+    {
+      "logo_id": "03-crossover-reverse-lunge",
+      "source_exercise_id": "Crossover_Reverse_Lunge"
+    },
+    {
+      "logo_id": "03-crucifix",
+      "source_exercise_id": "Crucifix"
+    },
+    {
+      "logo_id": "03-crunch-hands-overhead",
+      "source_exercise_id": "Crunch_-_Hands_Overhead"
+    },
+    {
+      "logo_id": "03-crunch-legs-on-exercise-ball",
+      "source_exercise_id": "Crunch_-_Legs_On_Exercise_Ball"
+    },
+    {
+      "logo_id": "03-crunches",
+      "source_exercise_id": "Crunches"
+    },
+    {
+      "logo_id": "03-cuban-press",
+      "source_exercise_id": "Cuban_Press"
+    },
+    {
+      "logo_id": "03-dancers-stretch",
+      "source_exercise_id": "Dancers_Stretch"
+    },
+    {
+      "logo_id": "03-dead-bug",
+      "source_exercise_id": "Dead_Bug"
+    },
+    {
+      "logo_id": "03-deadlift-with-bands",
+      "source_exercise_id": "Deadlift_with_Bands"
+    },
+    {
+      "logo_id": "03-deadlift-with-chains",
+      "source_exercise_id": "Deadlift_with_Chains"
+    },
+    {
+      "logo_id": "03-decline-barbell-bench-press",
+      "source_exercise_id": "Decline_Barbell_Bench_Press"
+    },
+    {
+      "logo_id": "03-decline-close-grip-bench-to-skull-crusher",
+      "source_exercise_id": "Decline_Close-Grip_Bench_To_Skull_Crusher"
+    },
+    {
+      "logo_id": "03-decline-crunch",
+      "source_exercise_id": "Decline_Crunch"
+    },
+    {
+      "logo_id": "03-decline-dumbbell-bench-press",
+      "source_exercise_id": "Decline_Dumbbell_Bench_Press"
+    },
+    {
+      "logo_id": "03-decline-dumbbell-flyes",
+      "source_exercise_id": "Decline_Dumbbell_Flyes"
+    },
+    {
+      "logo_id": "03-decline-dumbbell-triceps-extension",
+      "source_exercise_id": "Decline_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "03-decline-ez-bar-triceps-extension",
+      "source_exercise_id": "Decline_EZ_Bar_Triceps_Extension"
+    },
+    {
+      "logo_id": "03-decline-oblique-crunch",
+      "source_exercise_id": "Decline_Oblique_Crunch"
+    },
+    {
+      "logo_id": "03-decline-push-up",
+      "source_exercise_id": "Decline_Push-Up"
+    },
+    {
+      "logo_id": "03-decline-reverse-crunch",
+      "source_exercise_id": "Decline_Reverse_Crunch"
+    },
+    {
+      "logo_id": "03-decline-smith-press",
+      "source_exercise_id": "Decline_Smith_Press"
+    },
+    {
+      "logo_id": "03-deficit-deadlift",
+      "source_exercise_id": "Deficit_Deadlift"
+    },
+    {
+      "logo_id": "03-depth-jump-leap",
+      "source_exercise_id": "Depth_Jump_Leap"
+    },
+    {
+      "logo_id": "03-dip-machine",
+      "source_exercise_id": "Dip_Machine"
+    },
+    {
+      "logo_id": "03-dips-chest-version",
+      "source_exercise_id": "Dips_-_Chest_Version"
+    },
+    {
+      "logo_id": "03-dips-triceps-version",
+      "source_exercise_id": "Dips_-_Triceps_Version"
+    },
+    {
+      "logo_id": "03-donkey-calf-raises",
+      "source_exercise_id": "Donkey_Calf_Raises"
+    },
+    {
+      "logo_id": "03-double-kettlebell-alternating-hang-clean",
+      "source_exercise_id": "Double_Kettlebell_Alternating_Hang_Clean"
+    },
+    {
+      "logo_id": "03-double-kettlebell-jerk",
+      "source_exercise_id": "Double_Kettlebell_Jerk"
+    },
+    {
+      "logo_id": "03-double-kettlebell-push-press",
+      "source_exercise_id": "Double_Kettlebell_Push_Press"
+    },
+    {
+      "logo_id": "03-double-kettlebell-snatch",
+      "source_exercise_id": "Double_Kettlebell_Snatch"
+    },
+    {
+      "logo_id": "03-double-kettlebell-windmill",
+      "source_exercise_id": "Double_Kettlebell_Windmill"
+    },
+    {
+      "logo_id": "03-double-leg-butt-kick",
+      "source_exercise_id": "Double_Leg_Butt_Kick"
+    },
+    {
+      "logo_id": "03-downward-facing-balance",
+      "source_exercise_id": "Downward_Facing_Balance"
+    },
+    {
+      "logo_id": "03-drag-curl",
+      "source_exercise_id": "Drag_Curl"
+    },
+    {
+      "logo_id": "03-drop-push",
+      "source_exercise_id": "Drop_Push"
+    },
+    {
+      "logo_id": "03-dumbbell-alternate-bicep-curl",
+      "source_exercise_id": "Dumbbell_Alternate_Bicep_Curl"
+    },
+    {
+      "logo_id": "03-dumbbell-bench-press",
+      "source_exercise_id": "Dumbbell_Bench_Press"
+    },
+    {
+      "logo_id": "03-dumbbell-bench-press-with-neutral-grip",
+      "source_exercise_id": "Dumbbell_Bench_Press_with_Neutral_Grip"
+    },
+    {
+      "logo_id": "03-dumbbell-bicep-curl",
+      "source_exercise_id": "Dumbbell_Bicep_Curl"
+    },
+    {
+      "logo_id": "03-dumbbell-clean",
+      "source_exercise_id": "Dumbbell_Clean"
+    },
+    {
+      "logo_id": "03-dumbbell-floor-press",
+      "source_exercise_id": "Dumbbell_Floor_Press"
+    },
+    {
+      "logo_id": "03-dumbbell-flyes",
+      "source_exercise_id": "Dumbbell_Flyes"
+    },
+    {
+      "logo_id": "03-dumbbell-incline-row",
+      "source_exercise_id": "Dumbbell_Incline_Row"
+    },
+    {
+      "logo_id": "03-dumbbell-incline-shoulder-raise",
+      "source_exercise_id": "Dumbbell_Incline_Shoulder_Raise"
+    },
+    {
+      "logo_id": "03-dumbbell-lunges",
+      "source_exercise_id": "Dumbbell_Lunges"
+    },
+    {
+      "logo_id": "03-dumbbell-lying-one-arm-rear-lateral-raise",
+      "source_exercise_id": "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise"
+    },
+    {
+      "logo_id": "03-dumbbell-lying-pronation",
+      "source_exercise_id": "Dumbbell_Lying_Pronation"
+    },
+    {
+      "logo_id": "03-dumbbell-lying-rear-lateral-raise",
+      "source_exercise_id": "Dumbbell_Lying_Rear_Lateral_Raise"
+    },
+    {
+      "logo_id": "03-dumbbell-lying-supination",
+      "source_exercise_id": "Dumbbell_Lying_Supination"
+    },
+    {
+      "logo_id": "03-dumbbell-one-arm-shoulder-press",
+      "source_exercise_id": "Dumbbell_One-Arm_Shoulder_Press"
+    },
+    {
+      "logo_id": "03-dumbbell-one-arm-triceps-extension",
+      "source_exercise_id": "Dumbbell_One-Arm_Triceps_Extension"
+    },
+    {
+      "logo_id": "03-dumbbell-one-arm-upright-row",
+      "source_exercise_id": "Dumbbell_One-Arm_Upright_Row"
+    },
+    {
+      "logo_id": "03-dumbbell-prone-incline-curl",
+      "source_exercise_id": "Dumbbell_Prone_Incline_Curl"
+    },
+    {
+      "logo_id": "03-dumbbell-raise",
+      "source_exercise_id": "Dumbbell_Raise"
+    },
+    {
+      "logo_id": "03-dumbbell-rear-lunge",
+      "source_exercise_id": "Dumbbell_Rear_Lunge"
+    },
+    {
+      "logo_id": "03-dumbbell-scaption",
+      "source_exercise_id": "Dumbbell_Scaption"
+    }
   ],
   "exercises": [
     {

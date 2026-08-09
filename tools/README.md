@@ -11,12 +11,36 @@
   白名單與 `ExerciseNameZhTest`（JVM，直接驗 assets）同步。
 - `family` 不在 JSON，由 app 端 `FamilyClassifier`（runtime，可單測）依 `primaryMuscles` 算。
 
-`fetch_exercise_images.py`：由 `exercises.src.json` 的 id 清單下載 free-exercise-db 每動作
-`<id>/0.jpg`（起始姿勢），縮成長邊 256px 的 WebP q70，寫入
-`app/src/main/assets/exercise_images/<id>.webp`（873 張，約 4.4 MB，打包進 APK 供離線縮圖）。
+`prepare_fitness_logo_batches.py`：將 `Barbell_Squat` 保留為 pilot，其他 872 個動作 ID
+穩定切成 11 個互斥批次，輸出至 `artwork/fitness-action-logos/batches/`；每筆同時
+記錄原始 `source_exercise_id` 與符合原始 fitness-logo gate 的 `NN-<slug>` logo ID。
 
-執行：`python3 tools/fetch_exercise_images.py`（依賴 Pillow、requests）
+重建：`python3 tools/prepare_fitness_logo_batches.py`
 
-- 續傳：目標 `.webp` 已存在即跳過，可中斷重跑。
-- 緩速：每張間隔 0.2s；HTTP 失敗指數退避重試 3 次；結束報告缺漏 id（有缺漏 exit 1）。
-- 全尺寸原圖不打包：app 內點開 dialog 時由 GitHub raw 線上載入（`ExerciseImages.remoteUrl`）。
+`build_fitness_logo_series.py`：依 batch mapping 與 873 份 movement specs 產生全系列
+`series.json`。`--check` 以 byte-for-byte comparison 防止 mapping 或路徑 drift。
+
+```bash
+python3 tools/build_fitness_logo_series.py --write
+python3 tools/build_fitness_logo_series.py --check
+```
+
+`build_exercise_logo_assets.py`：只接受 `fitness-action-logo-pipeline` gate 通過的
+873 張 PNG，驗證 movement spec／prompt／actual-pixel audit 與 SHA 後，轉成
+256×256 lossless WebP，原子替換 `app/src/main/assets/exercise_images/` 並建立
+`exercise_logo_manifest.json`。工具不下載任何圖片。
+
+建置（明確替換既有 assets）：
+
+```bash
+python3 tools/build_exercise_logo_assets.py --build --replace
+```
+
+驗證既有 assets、manifest、所有 source hashes 與單色像素契約：
+
+```bash
+python3 tools/build_exercise_logo_assets.py --check
+```
+
+依賴：Pillow。缺少任一 ID、orphan WebP、audit 非 actual-pixel PASS、hash drift、
+非 256×256／非單色／前景比例或角落不合約都會 fail closed。

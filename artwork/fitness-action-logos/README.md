@@ -13,6 +13,12 @@ The working contract follows `fitness-action-logo-pipeline`:
 6. Accepted PNGs are converted to the app's 256 px WebP assets; the generated
    asset manifest binds every APK image to its source PNG and contract.
 
+The pipeline's immutable logo ID is deliberately separate from the app's
+historical exercise ID. A batch logo uses `NN-<normalized-source-slug>` and
+each spec/series item retains the exact app key as `source_exercise_id`. This
+keeps every artifact compatible with the original fitness-logo gate without
+renaming Android assets or metadata IDs.
+
 `Barbell_Squat` is the pilot and is deliberately excluded from the parallel
 batches. Batch rendering must not begin until that pilot passes review.
 

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "batch": 8,
   "exercise_count": 79,
   "exercise_ids": [
@@ -82,6 +82,324 @@
     "Seated_Dumbbell_Palms-Up_Wrist_Curl",
     "Seated_Dumbbell_Press",
     "Seated_Flat_Bench_Leg_Pull-In"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "08-prowler-sprint",
+      "source_exercise_id": "Prowler_Sprint"
+    },
+    {
+      "logo_id": "08-pull-through",
+      "source_exercise_id": "Pull_Through"
+    },
+    {
+      "logo_id": "08-pullups",
+      "source_exercise_id": "Pullups"
+    },
+    {
+      "logo_id": "08-push-up-wide",
+      "source_exercise_id": "Push-Up_Wide"
+    },
+    {
+      "logo_id": "08-push-ups-close-triceps-position",
+      "source_exercise_id": "Push-Ups_-_Close_Triceps_Position"
+    },
+    {
+      "logo_id": "08-push-ups-with-feet-elevated",
+      "source_exercise_id": "Push-Ups_With_Feet_Elevated"
+    },
+    {
+      "logo_id": "08-push-ups-with-feet-on-an-exercise-ball",
+      "source_exercise_id": "Push-Ups_With_Feet_On_An_Exercise_Ball"
+    },
+    {
+      "logo_id": "08-push-press",
+      "source_exercise_id": "Push_Press"
+    },
+    {
+      "logo_id": "08-push-press-behind-the-neck",
+      "source_exercise_id": "Push_Press_-_Behind_the_Neck"
+    },
+    {
+      "logo_id": "08-push-up-to-side-plank",
+      "source_exercise_id": "Push_Up_to_Side_Plank"
+    },
+    {
+      "logo_id": "08-pushups",
+      "source_exercise_id": "Pushups"
+    },
+    {
+      "logo_id": "08-pushups-close-and-wide-hand-positions",
+      "source_exercise_id": "Pushups_Close_and_Wide_Hand_Positions"
+    },
+    {
+      "logo_id": "08-pyramid",
+      "source_exercise_id": "Pyramid"
+    },
+    {
+      "logo_id": "08-quad-stretch",
+      "source_exercise_id": "Quad_Stretch"
+    },
+    {
+      "logo_id": "08-quadriceps-smr",
+      "source_exercise_id": "Quadriceps-SMR"
+    },
+    {
+      "logo_id": "08-quick-leap",
+      "source_exercise_id": "Quick_Leap"
+    },
+    {
+      "logo_id": "08-rack-delivery",
+      "source_exercise_id": "Rack_Delivery"
+    },
+    {
+      "logo_id": "08-rack-pull-with-bands",
+      "source_exercise_id": "Rack_Pull_with_Bands"
+    },
+    {
+      "logo_id": "08-rack-pulls",
+      "source_exercise_id": "Rack_Pulls"
+    },
+    {
+      "logo_id": "08-rear-leg-raises",
+      "source_exercise_id": "Rear_Leg_Raises"
+    },
+    {
+      "logo_id": "08-recumbent-bike",
+      "source_exercise_id": "Recumbent_Bike"
+    },
+    {
+      "logo_id": "08-return-push-from-stance",
+      "source_exercise_id": "Return_Push_from_Stance"
+    },
+    {
+      "logo_id": "08-reverse-band-bench-press",
+      "source_exercise_id": "Reverse_Band_Bench_Press"
+    },
+    {
+      "logo_id": "08-reverse-band-box-squat",
+      "source_exercise_id": "Reverse_Band_Box_Squat"
+    },
+    {
+      "logo_id": "08-reverse-band-deadlift",
+      "source_exercise_id": "Reverse_Band_Deadlift"
+    },
+    {
+      "logo_id": "08-reverse-band-power-squat",
+      "source_exercise_id": "Reverse_Band_Power_Squat"
+    },
+    {
+      "logo_id": "08-reverse-band-sumo-deadlift",
+      "source_exercise_id": "Reverse_Band_Sumo_Deadlift"
+    },
+    {
+      "logo_id": "08-reverse-barbell-curl",
+      "source_exercise_id": "Reverse_Barbell_Curl"
+    },
+    {
+      "logo_id": "08-reverse-barbell-preacher-curls",
+      "source_exercise_id": "Reverse_Barbell_Preacher_Curls"
+    },
+    {
+      "logo_id": "08-reverse-cable-curl",
+      "source_exercise_id": "Reverse_Cable_Curl"
+    },
+    {
+      "logo_id": "08-reverse-crunch",
+      "source_exercise_id": "Reverse_Crunch"
+    },
+    {
+      "logo_id": "08-reverse-flyes",
+      "source_exercise_id": "Reverse_Flyes"
+    },
+    {
+      "logo_id": "08-reverse-flyes-with-external-rotation",
+      "source_exercise_id": "Reverse_Flyes_With_External_Rotation"
+    },
+    {
+      "logo_id": "08-reverse-grip-bent-over-rows",
+      "source_exercise_id": "Reverse_Grip_Bent-Over_Rows"
+    },
+    {
+      "logo_id": "08-reverse-grip-triceps-pushdown",
+      "source_exercise_id": "Reverse_Grip_Triceps_Pushdown"
+    },
+    {
+      "logo_id": "08-reverse-hyperextension",
+      "source_exercise_id": "Reverse_Hyperextension"
+    },
+    {
+      "logo_id": "08-reverse-machine-flyes",
+      "source_exercise_id": "Reverse_Machine_Flyes"
+    },
+    {
+      "logo_id": "08-reverse-plate-curls",
+      "source_exercise_id": "Reverse_Plate_Curls"
+    },
+    {
+      "logo_id": "08-reverse-triceps-bench-press",
+      "source_exercise_id": "Reverse_Triceps_Bench_Press"
+    },
+    {
+      "logo_id": "08-rhomboids-smr",
+      "source_exercise_id": "Rhomboids-SMR"
+    },
+    {
+      "logo_id": "08-rickshaw-carry",
+      "source_exercise_id": "Rickshaw_Carry"
+    },
+    {
+      "logo_id": "08-rickshaw-deadlift",
+      "source_exercise_id": "Rickshaw_Deadlift"
+    },
+    {
+      "logo_id": "08-ring-dips",
+      "source_exercise_id": "Ring_Dips"
+    },
+    {
+      "logo_id": "08-rocket-jump",
+      "source_exercise_id": "Rocket_Jump"
+    },
+    {
+      "logo_id": "08-rocking-standing-calf-raise",
+      "source_exercise_id": "Rocking_Standing_Calf_Raise"
+    },
+    {
+      "logo_id": "08-rocky-pull-ups-pulldowns",
+      "source_exercise_id": "Rocky_Pull-Ups_Pulldowns"
+    },
+    {
+      "logo_id": "08-romanian-deadlift",
+      "source_exercise_id": "Romanian_Deadlift"
+    },
+    {
+      "logo_id": "08-romanian-deadlift-from-deficit",
+      "source_exercise_id": "Romanian_Deadlift_from_Deficit"
+    },
+    {
+      "logo_id": "08-rope-climb",
+      "source_exercise_id": "Rope_Climb"
+    },
+    {
+      "logo_id": "08-rope-crunch",
+      "source_exercise_id": "Rope_Crunch"
+    },
+    {
+      "logo_id": "08-rope-jumping",
+      "source_exercise_id": "Rope_Jumping"
+    },
+    {
+      "logo_id": "08-rope-straight-arm-pulldown",
+      "source_exercise_id": "Rope_Straight-Arm_Pulldown"
+    },
+    {
+      "logo_id": "08-round-the-world-shoulder-stretch",
+      "source_exercise_id": "Round_The_World_Shoulder_Stretch"
+    },
+    {
+      "logo_id": "08-rowing-stationary",
+      "source_exercise_id": "Rowing_Stationary"
+    },
+    {
+      "logo_id": "08-runners-stretch",
+      "source_exercise_id": "Runners_Stretch"
+    },
+    {
+      "logo_id": "08-running-treadmill",
+      "source_exercise_id": "Running_Treadmill"
+    },
+    {
+      "logo_id": "08-russian-twist",
+      "source_exercise_id": "Russian_Twist"
+    },
+    {
+      "logo_id": "08-sandbag-load",
+      "source_exercise_id": "Sandbag_Load"
+    },
+    {
+      "logo_id": "08-scapular-pull-up",
+      "source_exercise_id": "Scapular_Pull-Up"
+    },
+    {
+      "logo_id": "08-scissor-kick",
+      "source_exercise_id": "Scissor_Kick"
+    },
+    {
+      "logo_id": "08-scissors-jump",
+      "source_exercise_id": "Scissors_Jump"
+    },
+    {
+      "logo_id": "08-seated-band-hamstring-curl",
+      "source_exercise_id": "Seated_Band_Hamstring_Curl"
+    },
+    {
+      "logo_id": "08-seated-barbell-military-press",
+      "source_exercise_id": "Seated_Barbell_Military_Press"
+    },
+    {
+      "logo_id": "08-seated-barbell-twist",
+      "source_exercise_id": "Seated_Barbell_Twist"
+    },
+    {
+      "logo_id": "08-seated-bent-over-one-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "08-seated-bent-over-rear-delt-raise",
+      "source_exercise_id": "Seated_Bent-Over_Rear_Delt_Raise"
+    },
+    {
+      "logo_id": "08-seated-bent-over-two-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "08-seated-biceps",
+      "source_exercise_id": "Seated_Biceps"
+    },
+    {
+      "logo_id": "08-seated-cable-rows",
+      "source_exercise_id": "Seated_Cable_Rows"
+    },
+    {
+      "logo_id": "08-seated-cable-shoulder-press",
+      "source_exercise_id": "Seated_Cable_Shoulder_Press"
+    },
+    {
+      "logo_id": "08-seated-calf-raise",
+      "source_exercise_id": "Seated_Calf_Raise"
+    },
+    {
+      "logo_id": "08-seated-calf-stretch",
+      "source_exercise_id": "Seated_Calf_Stretch"
+    },
+    {
+      "logo_id": "08-seated-close-grip-concentration-barbell-curl",
+      "source_exercise_id": "Seated_Close-Grip_Concentration_Barbell_Curl"
+    },
+    {
+      "logo_id": "08-seated-dumbbell-curl",
+      "source_exercise_id": "Seated_Dumbbell_Curl"
+    },
+    {
+      "logo_id": "08-seated-dumbbell-inner-biceps-curl",
+      "source_exercise_id": "Seated_Dumbbell_Inner_Biceps_Curl"
+    },
+    {
+      "logo_id": "08-seated-dumbbell-palms-down-wrist-curl",
+      "source_exercise_id": "Seated_Dumbbell_Palms-Down_Wrist_Curl"
+    },
+    {
+      "logo_id": "08-seated-dumbbell-palms-up-wrist-curl",
+      "source_exercise_id": "Seated_Dumbbell_Palms-Up_Wrist_Curl"
+    },
+    {
+      "logo_id": "08-seated-dumbbell-press",
+      "source_exercise_id": "Seated_Dumbbell_Press"
+    },
+    {
+      "logo_id": "08-seated-flat-bench-leg-pull-in",
+      "source_exercise_id": "Seated_Flat_Bench_Leg_Pull-In"
+    }
   ],
   "exercises": [
     {
