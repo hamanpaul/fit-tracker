@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-neck-press.png",
+  "image_sha256": "6fa00519e49424a2680dcd76eb961569094ec591d9fb8cfac634d82055b4e59f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:55:49+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現平板臥推架、雙手握槓、槓位於下頸/上胸上方且雙肘屈曲的 neck press bottom phase；128px仍可辨 bar、bench、rack 與屈肘。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，頭部與槓之間有白色安全分隔。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "背部貼平板、雙肩在槓下、雙肘約九十度屈曲、雙腳穩定落地，沒有前臂穿過槓或頸部。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一張 flat bench、兩側 rack uprights、一根直槓與兩端 matching plate stacks 形成完整拓撲，雙手各接觸同一槓。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、bench、rack、槓軸與兩端片在同一三分之四前視角，槓橫向且不穿頭臉。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "槓經雙手、屈肘與肩胸承載，bench 支撐背部，雙腳接地穩定；槓停在下頸/上胸上方而未壓喉。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手與槓、雙肘與軀幹、頭與槓及 bench 邊緣由白色間隙分開，兩端片未被 rack 吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色槓鈴、bench、rack 與人體平面剪影、白色結構線符合 batch-06 器械系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨平板、槓鈴兩端片、雙手握槓、下頸槓位與雙腳支撐。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或斷裂 rack/bar；槓與頭頸保持清楚間隙。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "槓位低於臉且在下頸/上胸、平板與雙肘屈曲區別 standard flat bench press、skullcrusher 與 incline press。"
+    }
+  }
+}
