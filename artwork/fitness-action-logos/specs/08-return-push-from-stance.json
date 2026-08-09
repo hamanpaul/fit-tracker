@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "08-return-push-from-stance",
+  "source_exercise_id": "Return_Push_from_Stance",
+  "slug": "return-push-from-stance",
+  "display_name_zh": "藥球-站姿回推",
+  "exercise_en": "medicine-ball return push from an athletic stance",
+  "variant_en": "two-hand return pass from a low staggered stance",
+  "phase_en": "the ball leaving both hands as the athlete drives forward from a low athletic stance",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the staggered feet, hinged torso, both hands, and the medicine ball just in front of the hands",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans forward from the hips with the spine braced and the head connected",
+    "both knees are flexed in a low two-point athletic stance with one foot staggered",
+    "both arms extend together from the chest toward the forward ball"
+  ],
+  "equipment_cues_en": [
+    "one solid medicine ball is centered between the two hands"
+  ],
+  "load_path_en": "The medicine ball travels forward from both hands as force transfers through the braced torso, bent hips and knees, and both planted feet.",
+  "must_show_en": [
+    "one medicine ball held and pushed with both hands",
+    "a low staggered athletic stance",
+    "both arms extending forward without a second person"
+  ],
+  "must_not_show_en": [
+    "a standing chest pass with parallel feet",
+    "a second partner figure, a ball merged into the torso, or a missing hand",
+    "a squat jump, push-up, or overhead throw"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball chest pass",
+    "a medicine-ball squat throw",
+    "a push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the ball just ahead of the two hands and preserve the low staggered stance so the return-from-stance action reads in three seconds."
+}

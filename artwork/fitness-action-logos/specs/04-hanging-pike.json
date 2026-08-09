@@ -1,0 +1,43 @@
+{
+  "id": "04-hanging-pike",
+  "slug": "hanging-pike",
+  "display_name_zh": "徒手-懸垂屈體抬腿",
+  "exercise_en": "hanging pike",
+  "variant_en": "straight-leg hanging pike with the feet raised toward the bar",
+  "phase_en": "top pike position with both straight feet lifted high toward the overhead bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front suspended view that shows both hands on an overhead bar, a vertical torso, a sharply folded hip angle, both straight legs raised high, and both feet near the bar without touching it",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands grip the overhead bar while the torso hangs vertically and both elbows remain straight or softly unlocked",
+    "both hips flex deeply so the straight legs rise above horizontal toward the bar and the feet approach the hands",
+    "both knees stay locked or nearly locked and the pelvis folds into a clear pike rather than a knee tuck",
+    "both feet remain airborne with a visible gap from the bar and the head and neck clear of the shaft"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar connects continuously to both hands with both ends visible",
+    "the bar remains overhead and the raised feet approach it without contacting the shaft",
+    "no floor, bench, strap, cable, or foot support is present"
+  ],
+  "load_path_en": "Bodyweight hangs through both hands and shoulders while the strong hip-flexion path lifts both straight legs toward the bar and the trunk remains suspended.",
+  "must_show_en": [
+    "both hands on one overhead bar and a suspended vertical torso",
+    "both knees straight with both legs raised high into a sharp pike",
+    "both feet near but clearly separated from the bar"
+  ],
+  "must_not_show_en": [
+    "a hip-height hanging leg raise, bent-knee crunch, toes-to-bar contact, pull-up, or seated pike",
+    "bent knees, feet touching the bar, floor support, a cable, or missing hands",
+    "a swinging arch, bar through the neck, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a hanging leg raise",
+    "a toes-to-bar",
+    "a hanging knee raise",
+    "a pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the hanging pike top: both hands stay on the overhead bar, both legs remain straight, the hips fold sharply, and both feet rise near but do not touch the bar. Keep a clear gap and do not bend the knees.",
+  "source_exercise_id": "Hanging_Pike"
+}

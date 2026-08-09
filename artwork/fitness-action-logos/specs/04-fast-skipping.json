@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-fast-skipping",
+  "slug": "fast-skipping",
+  "display_name_zh": "徒手-快速跳步",
+  "exercise_en": "fast skipping",
+  "variant_en": "quick alternating step-hop with the left knee lifted",
+  "phase_en": "single step-hop with the right foot contacting and the left knee lifted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the right landing foot, lifted left knee and foot, both relaxed running arms, upright torso, and close-to-floor step-hop geometry visible",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the right foot makes a light floor contact under the hips while the left knee lifts forward and the left foot stays airborne",
+    "the torso remains upright with the head aligned over the pelvis and only a slight forward running lean",
+    "the right arm swings back and the left arm swings forward with both elbows softly bent",
+    "both legs remain fully readable with the lifted left ankle and foot separated from the planted right leg"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; the identity comes from a low-air-time alternating step-hop pattern"
+  ],
+  "load_path_en": "The right foot briefly transfers body weight into the floor, the left knee and foot are lifted for the next alternating hop, and both bent arms counterbalance the rapid stride while the torso stays upright.",
+  "must_show_en": [
+    "one foot lightly contacting the floor while the opposite knee and foot are lifted",
+    "both bent arms in opposite running-swing positions",
+    "an upright torso and a compact low-air-time step-hop posture"
+  ],
+  "must_not_show_en": [
+    "a jump rope, rope handles, both feet high in the air, or a static two-foot jump",
+    "a sprint with both legs extended, a high-knee march, or a deep squat",
+    "missing arms, merged feet, motion arrows, or decorative speed lines"
+  ],
+  "confusion_set_en": [
+    "running in place",
+    "jumping rope",
+    "high knees",
+    "a jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render one low-air-time step-hop only: right foot down, left knee lifted, left foot off the floor, and arms counter-swinging. Do not draw a rope, repeated figures, arrows, or speed marks.",
+  "source_exercise_id": "Fast_Skipping"
+}

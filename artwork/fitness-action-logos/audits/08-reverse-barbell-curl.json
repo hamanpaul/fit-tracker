@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-barbell-curl.png",
+  "image_sha256": "52d276cbbb7caae6377546d9652a3fe8e3c2818ed0041765989ef687094f361b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "52d276cbbb7caae6377546d9652a3fe8e3c2818ed0041765989ef687094f361b",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the straight bar is at shoulder height, both elbows are bent beside the torso, and both feet are planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "1e532a7223780a887e130e1a8de8b2c28cbfc91ea08cacb5cecf773699ba6ef8",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the standing figure, bent forearms, shoulder-height bar, and balanced plates remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The top two-arm bar curl with elbows held beside the torso reads as a reverse barbell curl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head-neck-torso, both upper and lower arms, both legs, and both planted feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay close while both elbows flex and the forearms rise symmetrically to the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell spans both hands with balanced plate stacks and no disconnected equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, bar axis, plates, hands, and floor contacts share one three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the bar through the flexed forearms while the upright body remains supported by both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both elbows, hands, bar ends, plates, and feet remain separated from the torso and each other."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses bold black silhouette geometry, restrained white cuts, and a plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bent-arm curl silhouette and shoulder-height bar remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, malformed hands, floating plates, bar collision, or decorative artifacts appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The stationary upper arms and reverse-grip curl posture distinguish this from a front raise, regular curl, and triceps extension."
+    }
+  }
+}

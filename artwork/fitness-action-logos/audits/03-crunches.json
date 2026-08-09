@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-crunches.png",
+  "image_sha256": "ffa8ff09ac36872ee03599fff1e3a4b73eb0b82ec522a18b18c93a29e9a9ad8d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The compact top contraction with both feet flat, knees bent, and hands beside the head reads as a standard floor crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands beside it, two bent legs, and two flat feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders lift a short distance, the lumbar back remains grounded, both knees and hips are flexed, and both elbows stay near the ribs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor supports the back and both feet and there is no bench or ball."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter floor projection keeps the head, torso, arms, knees, feet, and floor contact in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor anchors the lower back and both feet while the abdominals curl the shoulders; hands and legs do not falsely drive the movement."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands beside the head, the knees, both lower legs, feet, and the curled torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The solid black rounded silhouette, featureless head, restrained white separation, plain white background, square framing, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the compact curl, bent knees, two flat feet, and hands beside the head remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The short shoulder-blade lift with both feet flat and the pelvis grounded distinguishes this from a sit-up, reverse crunch, or hollow-body hold."
+    }
+  }
+}

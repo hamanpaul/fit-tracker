@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-band-power-squat",
+  "source_exercise_id": "Reverse_Band_Power_Squat",
+  "slug": "reverse-band-power-squat",
+  "display_name_zh": "槓鈴-彈力帶爆發深蹲(反向)",
+  "exercise_en": "reverse-band barbell power squat",
+  "variant_en": "wide-stance below-parallel low-bar squat with assistance bands",
+  "phase_en": "the bottom position below parallel before driving upward with the bar across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the wide squat stance, low-bar back position, deep hip crease, rack uprights, and two bands from the top frame to the bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests behind the neck across the upper back with the head and neck continuous",
+    "both hips sit below the knee line with both knees tracking over the wide feet",
+    "the torso leans forward under a braced spine while both heels stay planted"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans both hands across the upper back inside a power rack",
+    "two bands run continuously from high rack anchors to the bar sleeves",
+    "rack uprights and safety pins remain visible but do not support the bar or hips"
+  ],
+  "load_path_en": "The upper-back bar load and upward band assistance transfer through the braced torso, deep hips and knees, and both wide planted feet.",
+  "must_show_en": [
+    "a deep below-parallel squat without a box",
+    "the bar behind the neck and two high-to-bar bands",
+    "both wide feet, knees, and rack uprights"
+  ],
+  "must_not_show_en": [
+    "a box or bench under the hips",
+    "the bar passing through the head or neck or a front-rack bar",
+    "bands ending in mid-air or heels lifted off the floor"
+  ],
+  "confusion_set_en": [
+    "a reverse-band box squat",
+    "a conventional back squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the deep below-parallel hip position and wide planted stance; keep the box absent and both bands visibly anchored overhead."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-snatch.png",
+  "image_sha256": "0b31c194466d3b54f7a34914a7e330f23f2ffdc669dbbdfcd95c7e9fbb0f9810",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one wide-grip barbell locked overhead while the subject receives it in a partial squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two overhead arms and hands, both bent legs, and both planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows lock out, the hips and knees are partially flexed, the torso stays braced, and the head remains between the arms."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight wide-grip shaft connects both hands and matching plate stacks, with the bar centered over the receiving base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, wide bar axis, plates, hands, and feet agree in one perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load visibly transfers through both wide-grip hands and locked shoulders into the braced torso, hips, knees, and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the wide arms, clear head gap, knees, feet, shaft, and plate stacks distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the established black rounded silhouette, featureless circular head, restrained separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the wide overhead grip, partial squat, planted feet, and two plate stacks remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating bar, head intersection, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visibly wide grip and partial rather than deep receiving squat distinguish this from an overhead squat, power clean, squat snatch, and power jerk."
+    }
+  }
+}

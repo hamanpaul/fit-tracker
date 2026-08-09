@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-hammer-curls.png",
+  "image_sha256": "2976cf30aa7e3faa2485d010b9ba9720ff96fe8faea80ee93472cf51f9c28c47",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show both dumbbells curled near the shoulders while the athlete sits firmly against an incline bench in the top hammer-curl phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso, two upper arms and forearms with hands, two dumbbells, two legs, and two separate feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay behind the torso, both elbows flex, and the forearms rise with mechanically coherent neutral wrists."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand grips one distinct dumbbell with no bar or merged weight, and the incline back pad, seat, and support frame are connected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bench, paired dumbbells, bent arms, legs, and feet share one three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The two hands load the dumbbells through fixed elbows and biceps while the incline pad supports the back and the feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both neutral-grip dumbbells, hand contacts, elbow bends, bench pad, and feet distinct from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses the series monochrome rounded silhouette with centered white-square framing and restrained internal cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline pad, two shoulder-height dumbbells, bent curl paths, and grounded feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, color, duplicated weight, or malformed limb artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The neutral palms and stationary upper arms behind the torso distinguish this from an incline curl, inner-biceps curl, or shoulder raise."
+    }
+  }
+}

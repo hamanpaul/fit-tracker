@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-recumbent-bike",
+  "source_exercise_id": "Recumbent_Bike",
+  "slug": "recumbent-bike",
+  "display_name_zh": "機械-臥式自行車",
+  "exercise_en": "recumbent exercise bike",
+  "variant_en": "seated pedaling on a recumbent bike",
+  "phase_en": "mid-pedal stroke with one crank arm forward and the opposite crank arm back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the reclined seat, backrest, pedal crank, front console, and both feet readable",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head stays connected to an upright neck above a reclined torso",
+    "the back and pelvis remain supported against the angled seat back",
+    "both knees show opposite phases of the pedal stroke with both feet planted on pedals"
+  ],
+  "equipment_cues_en": [
+    "a long low recumbent-bike frame connects the rear seat to the front console",
+    "a bucket seat with a broad backrest supports the pelvis and torso",
+    "a visible crank circle has two pedal arms and a front console handlebar"
+  ],
+  "load_path_en": "Both feet press through the pedal arms and crank while the seat and backrest support the pelvis and torso on the machine base.",
+  "must_show_en": [
+    "the reclined seat and backrest",
+    "both pedal arms with both feet contacting the pedals",
+    "the low bike frame and front console"
+  ],
+  "must_not_show_en": [
+    "an upright bicycle seat or a standing rider",
+    "missing pedals, a disconnected crank, or feet floating beside the machine",
+    "a treadmill, rowing handle, or elliptical stride"
+  ],
+  "confusion_set_en": [
+    "an upright stationary bike",
+    "a rowing machine",
+    "an elliptical trainer"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the reclined seat, backrest, crank circle, and two pedal contacts unmistakable while keeping the whole machine inside generous white margins."
+}

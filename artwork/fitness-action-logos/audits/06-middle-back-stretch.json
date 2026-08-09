@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-middle-back-stretch.png",
+  "image_sha256": "287f4a2ca95f1ed6c4a0ab2c180f5444be988518992298901a28db64d035dbad",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現單一站姿運動員雙手扶髖、肩線與軀幹呈輕微旋轉的 mid-back stretch；128px 仍保留扶髖與旋轉輪廓。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、頸、軀幹、雙臂雙手、雙腿與雙腳完整，未見多肢或缺肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘自然屈曲置於髖側，肩胛、腰與髖的輕微軸向旋轉連續，膝踝與雙腳站立合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "此動作為無器械伸展；原尺寸與128px均無器械、道具或虛構接點。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "頭、肩、軀幹、髖與四肢皆以同一略三分之四人體投影呈現，沒有視角拼接。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳是唯一地面接觸，雙手各自接觸髖側，旋轉由足底經腿、骨盆至胸椎的身體鏈可讀。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙臂與軀幹以白色內部分隔線分開，雙手與髖、雙腳與小腿未被吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色平面人體剪影、圓頭、白底與受控白分隔線符合 batch-06 系列語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨直立軀幹、雙手扶髖、旋轉肩線與雙腳站立。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或場景；輪廓與白線連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙手扶髖與軀幹旋轉區別站姿 side bend、前屈伸展及一般靜態站姿。"
+    }
+  }
+}

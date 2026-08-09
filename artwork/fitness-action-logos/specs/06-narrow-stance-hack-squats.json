@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-narrow-stance-hack-squats",
+  "slug": "narrow-stance-hack-squats",
+  "source_exercise_id": "Narrow_Stance_Hack_Squats",
+  "display_name_zh": "機械-哈克深蹲(窄站距)",
+  "exercise_en": "narrow stance hack squat",
+  "variant_en": "machine hack squat with a narrow toe-out stance",
+  "phase_en": "bottom position below parallel with the back supported, shoulders under pads, and both narrow feet on the platform",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear machine view showing the sled back pad, shoulder pads, both side handles, narrow feet on one platform, and deeply flexed hips and knees",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete's back and pelvis press into the angled sled pad with both shoulders under the shoulder pads",
+    "both feet stand close together on the platform with toes turned slightly outward and both knees deeply flexed",
+    "both hands hold the side handles while the torso follows the supported sled line"
+  ],
+  "equipment_cues_en": [
+    "a hack-squat sled has one angled back pad, two shoulder pads, and a single foot platform on rails",
+    "both hands contact separate safety or side handles beside the shoulders",
+    "the platform, sled rails, and pad share one machine perspective and carry the leg load"
+  ],
+  "load_path_en": "The shoulders and back load the sled, both feet press the platform through the flexed hips and knees, and the rails constrain the sled along its squat path",
+  "must_show_en": [
+    "the sled back pad with both shoulder pads and both side handles",
+    "both feet visibly narrow on one platform with toes slightly out",
+    "a below-parallel squat depth with both hips and knees flexed"
+  ],
+  "must_not_show_en": [
+    "a seated leg-press seat with no shoulder pads",
+    "a wide stance or feet on two separate platforms",
+    "a barbell across the back or a free-weight squat",
+    "rails, pads, or handles passing through the athlete"
+  ],
+  "confusion_set_en": [
+    "a narrow stance leg press",
+    "a barbell narrow stance squat",
+    "a machine belt squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Expose the hack-squat topology: angled sled back pad, two shoulder pads, side handles, one platform, and narrow close feet in a deep below-parallel position."
+}

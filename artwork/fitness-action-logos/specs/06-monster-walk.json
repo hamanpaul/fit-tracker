@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-monster-walk",
+  "slug": "monster-walk",
+  "source_exercise_id": "Monster_Walk",
+  "display_name_zh": "彈力帶-怪獸行走",
+  "exercise_en": "monster walk",
+  "variant_en": "forward monster walk with resistance bands at the knees and ankles",
+  "phase_en": "mid-step with one foot advancing diagonally while both knees and ankles push the bands outward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the crouched torso, one wide advancing step, both feet, and two distinct bands around the knees and ankles",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stays in a shallow athletic crouch with the torso braced and hips slightly back",
+    "one foot steps forward and outward while the other foot remains planted and both knees stay flexed",
+    "both knees and ankles remain pushed apart rather than collapsing inward"
+  ],
+  "equipment_cues_en": [
+    "one loop band encircles both knees and a second loop band encircles both ankles",
+    "both bands visibly stretch between the two legs and remain outside the skin contours",
+    "both feet contact the floor and the forward step follows the band resistance path"
+  ],
+  "load_path_en": "Both feet push against the floor and the two loop bands resist outward knee and ankle motion while the hips stabilize the forward step",
+  "must_show_en": [
+    "both feet with one foot advancing in a wide forward-diagonal step",
+    "two separate bands, one at knee height and one at ankle height",
+    "a flexed-knee crouch with the knees held apart"
+  ],
+  "must_not_show_en": [
+    "only one band or a band around the thighs alone",
+    "a tall straight-leg walk or a seated exercise",
+    "a purely lateral band walk with no forward step",
+    "a band crossing through the knees, feet, or torso"
+  ],
+  "confusion_set_en": [
+    "a lateral band walk",
+    "a bodyweight walking lunge",
+    "a resistance-band squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two loop bands at separate heights—knees and ankles—and a broad forward-diagonal step in a low crouch; keep both feet and both band paths outside the body silhouette."
+}

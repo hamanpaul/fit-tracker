@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing figure at peak curl with a straight barbell near shoulder height, a narrow palms-up grip, and both elbows held close to the ribs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands on the bar, two legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain flexed beside the torso while the forearms curl upward, the torso stays vertical without swing, and both knees and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar with two connected plate stacks spans both close hand contacts on a single transverse axis; the shaft does not pass through the head or neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, straight bar, matching plate stacks, hands, shoes, and floor share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands transmit the bar load through the curling forearms while the stationary upper arms, upright torso, and planted feet resist swing."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep both hands and close grip, bent elbows, bar shaft, both plate stacks, legs, and feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black pictogram, featureless head, restrained white cuts, plain white square background, centered stance, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the straight bar, two end plates, narrow hands, bent elbows, and upright planted stance remain immediately readable as a curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, disconnected shaft, or extra bar."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visibly straight bar and close palms-up grip distinguish this from a standard-width curl, an EZ-bar curl, and a hammer curl."
+    }
+  },
+  "image": "03-close-grip-standing-barbell-curl.png",
+  "image_sha256": "55e7521c2eb0e9984c4213b09a6495e066fc0b31a7c2e105446c6138d3669825",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bent-knee-hip-raise",
+  "source_exercise_id": "Bent-Knee_Hip_Raise",
+  "slug": "bent-knee-hip-raise",
+  "display_name_zh": "徒手-抬臀(屈膝)",
+  "exercise_en": "bent-knee hip raise",
+  "variant_en": "supine floor bent-knee hip raise with a controlled pelvic curl",
+  "phase_en": "the top curl with both knees over the chest, knees bent near 75 degrees, and the pelvis lifted from the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view showing the upper back and arms grounded, both bent knees over the chest, and the pelvis visibly curled upward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and arms remain on the floor while the pelvis rolls backward",
+    "both knees stay bent near 75 degrees and travel together over the chest",
+    "both feet remain lifted off the floor and the hip raise comes from abdominal pelvic curl rather than a bridge"
+  ],
+  "equipment_cues_en": [
+    "no equipment is present; the plain floor is the only support surface"
+  ],
+  "load_path_en": "The floor supports the upper back and arms while the abdominals curl the pelvis upward and the bent legs remain suspended over the chest.",
+  "must_show_en": [
+    "both bent knees together over the chest with both feet off the floor",
+    "the pelvis visibly lifted and curled while the upper back stays grounded",
+    "straight arms resting beside the torso on the floor"
+  ],
+  "must_not_show_en": [
+    "straight-leg raises, a sit-up, or a glute bridge with the feet planted",
+    "a hanging knee raise, bench support, or any bar, handle, or machine",
+    "knees collapsing apart, a flat pelvis, or the lower back and shoulders leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a reverse crunch",
+    "a bent-knee leg raise",
+    "a bodyweight glute bridge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the pelvic curl the identity cue: both bent knees are over the chest, both feet are airborne, the upper back stays on the floor, and the pelvis is visibly lifted rather than a planted-foot bridge."
+}

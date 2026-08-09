@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-band-sumo-deadlift.png",
+  "image_sha256": "566e9b70d0fb22a68193ac2b9818a31430cc5f9798888f7dcc73c128eb46408e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "566e9b70d0fb22a68193ac2b9818a31430cc5f9798888f7dcc73c128eb46408e",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the very wide stance, bar between the feet, inside-leg hands, full rack, and two overhead bands are clear."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "b6e301142fb48330367c7b5a57ae08fae627141dcdc01eadcd05fc0cd6df3ed2",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the wide sumo stance, low bar, rack uprights, and two bands remain distinguishable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The low wide sumo deadlift with the bar between the feet and high assistance bands is unmistakable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head-neck-torso, both inside-leg arms and hands, wide legs, knees, ankles, and feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees track outward under the wide hips, arms hang vertically, and the low start is mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar, balanced plates, rack uprights, and two continuous bands from top anchors to sleeves form one topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Wide feet, bar, bands, athlete, rack, and bases share one consistent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull the low bar, the bands assist upward, and both wide planted feet carry the force through the knees and hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar remains in front of the shins, hands stay inside the legs, and both diagonal bands avoid the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black silhouette, white separation cuts, and clean monochrome background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low wide stance, bar, rack, plates, and dual bands remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, floating bar, disconnected band, missing limb, or malformed plate is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The very wide feet and inside-leg grip distinguish this from a conventional reverse-band deadlift and rack pull."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-straight-arm-dumbbell-pullover",
+  "source_exercise_id": "Straight-Arm_Dumbbell_Pullover",
+  "slug": "straight-arm-dumbbell-pullover",
+  "display_name_zh": "啞鈴-仰臥拉舉(直臂)",
+  "exercise_en": "straight-arm dumbbell pullover",
+  "variant_en": "cross-bench straight-arm dumbbell pullover",
+  "phase_en": "bottom arc with one dumbbell held behind the head by two straight arms while the shoulders rest on a flat bench and the hips hang below it",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter side-front view from the foot side showing the short bench width crossing perpendicular beneath the shoulders, the head and hips extending beyond opposite bench edges, two separated bent legs with both feet on the floor, and the dumbbell behind the head",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso lies crosswise over the flat bench with only the shoulders supported on the short bench width and the bench axis perpendicular to the body axis",
+    "the hips hang below the bench while both knees are bent and both feet stay firmly on the floor",
+    "both arms remain straight from the chest over the head to the dumbbell at the bottom of its arc",
+    "the head extends beyond the bench end and stays clear of the weight"
+  ],
+  "equipment_cues_en": [
+    "one short-width flat bench crosses beneath the shoulders at a right angle to the body and remains separate from the head, hips, and feet",
+    "exactly one dumbbell is held by both hands with both palms pressing against the underside of one dumbbell head",
+    "the single dumbbell is connected to both straight hands and is positioned behind the head without touching the bench or floor"
+  ],
+  "load_path_en": "The dumbbell loads both hand contacts through the straight arms and shoulders while the shoulders press into the flat bench; the bent legs and both planted feet stabilize the hanging hips against the floor.",
+  "must_show_en": [
+    "one flat bench supporting only the shoulders of a crosswise body",
+    "exactly one dumbbell held by both hands behind the head on straight arms",
+    "both bent legs with both feet firmly planted on the floor and hips visibly below the bench",
+    "the head beyond the bench end and a clear bottom-of-arc relationship"
+  ],
+  "must_not_show_en": [
+    "a flat-on-bench press, fly, bent-arm pullover, or triceps extension",
+    "two dumbbells, a barbell, cable, or a dumbbell resting on the bench or floor",
+    "a bench aligned lengthwise with the body, a fully supported torso, straight legs, floating feet, or hips level with the bench",
+    "arms bent, weight touching the face or neck, missing hand, or a bench crossing through the body"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a dumbbell fly",
+    "a bent-arm dumbbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the cross-bench topology unmistakable from a slight three-quarter side-front foot-side angle: the short bench width crosses under the shoulders at a right angle to the torso, only the shoulders touch it, the hips and head extend beyond opposite bench edges, and both bent knees and both separate feet are visibly planted on the floor. Show two distinct straight arm silhouettes meeting one suspended dumbbell behind the head. Do not align the bench lengthwise with the body or make a press, fly, bent-arm pullover, or fully supported bench pose."
+}

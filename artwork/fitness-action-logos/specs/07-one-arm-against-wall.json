@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-against-wall",
+  "slug": "one-arm-against-wall",
+  "source_exercise_id": "One_Arm_Against_Wall",
+  "display_name_zh": "單手靠牆背闊肌伸展",
+  "exercise_en": "standing lat stretch",
+  "variant_en": "one-arm against wall lat stretch",
+  "phase_en": "held lateral stretch with one bent forearm braced against a wall and the torso leaning toward that arm",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a standing athlete leaning toward a vertical wall with one bent arm pressed against it",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet remain planted while the torso leans laterally toward the braced arm",
+    "one elbow and bent forearm contact the wall at shoulder height",
+    "the free arm stays separate and the neck and spine remain elongated"
+  ],
+  "equipment_cues_en": [
+    "a simple vertical wall or doorway plane provides the only support",
+    "the bent forearm and elbow visibly contact the wall outside the torso",
+    "no weight, cable, or separate gym apparatus is present"
+  ],
+  "load_path_en": "The stretch force runs from the leaning torso through the bent arm and forearm into the wall while both planted feet provide the opposing floor support.",
+  "must_show_en": [
+    "one bent arm and forearm clearly braced against a vertical wall",
+    "a lateral torso lean toward the arm with both feet on the floor",
+    "a separate free arm and an elongated standing silhouette"
+  ],
+  "must_not_show_en": [
+    "a two-arm overhead stretch, wall push-up, or cable exercise",
+    "a straight locked arm with no forearm contact",
+    "a floating wall, floating foot, or exercise equipment not in the source instructions"
+  ],
+  "confusion_set_en": [
+    "a standing side bend",
+    "a wall triceps stretch",
+    "a wall push-up",
+    "a standing lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the wall as a simple vertical support plane and make the bent forearm contact and lateral lean obvious; this is a held lat stretch, not a push-up or a weighted side bend."
+}

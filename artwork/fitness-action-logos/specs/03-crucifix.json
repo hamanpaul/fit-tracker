@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-crucifix",
+  "source_exercise_id": "Crucifix",
+  "slug": "crucifix",
+  "display_name_zh": "十字支撐",
+  "exercise_en": "crucifix hold",
+  "variant_en": "static strongman lateral hold with one short heavy implement in each hand",
+  "phase_en": "the sustained hold with both loaded arms extended horizontally at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the symmetric cross shape, both hands gripping short heavy implements, the level shoulders, and both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright and braced with the shoulders level and the head centered",
+    "both arms extend straight out to the sides parallel to the ground with elbows locked or softly extended",
+    "both feet stay planted under the hips while the knees remain controlled during the static hold"
+  ],
+  "equipment_cues_en": [
+    "one short-handled heavy strongman implement is held in each hand at the ends of the horizontal arms",
+    "the implements stay aligned with the forearms and do not hang below the hands",
+    "both grips and both implement heads remain separated from the torso by clear negative space"
+  ],
+  "load_path_en": "Each implement pulls down through its hand and shoulder while the braced torso, hips, and both planted feet resist the symmetric lateral torque during the static hold.",
+  "must_show_en": [
+    "a symmetric crucifix cross silhouette with both arms level at shoulder height",
+    "one visible heavy implement in each hand and two clear grips",
+    "an upright braced torso and both planted feet"
+  ],
+  "must_not_show_en": [
+    "empty hands, a barbell held in front, or a two-arm overhead press",
+    "arms below shoulder level or one arm higher than the other",
+    "a lateral raise in motion, a farmer carry, or crossed wrists"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "an iron cross on rings",
+    "a farmer's carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the static level-arm cross shape and show one distinct short heavy implement in each hand; keep the torso vertical and the feet planted."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a narrow stance hack squat, specifically the machine hack squat with a narrow toe-out stance.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position below parallel with the back supported, shoulders under pads, and both narrow feet on the platform from a three-quarter rear machine view showing the sled back pad, shoulder pads, both side handles, narrow feet on one platform, and deeply flexed hips and knees. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete's back and pelvis press into the angled sled pad with both shoulders under the shoulder pads, both feet stand close together on the platform with toes turned slightly outward and both knees deeply flexed, and both hands hold the side handles while the torso follows the supported sled line. Equipment geometry: a hack-squat sled has one angled back pad, two shoulder pads, and a single foot platform on rails, both hands contact separate safety or side handles beside the shoulders, and the platform, sled rails, and pad share one machine perspective and carry the leg load. Load and contact path: The shoulders and back load the sled, both feet press the platform through the flexed hips and knees, and the rails constrain the sled along its squat path.
+
+Identity cues that must remain visible: the sled back pad with both shoulder pads and both side handles, both feet visibly narrow on one platform with toes slightly out, and a below-parallel squat depth with both hips and knees flexed. The icon must be recognizable as a narrow stance hack squat within three seconds and must not be confused with a narrow stance leg press, a barbell narrow stance squat, and a machine belt squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated leg-press seat with no shoulder pads, a wide stance or feet on two separate platforms, a barbell across the back or a free-weight squat, and rails, pads, or handles passing through the athlete; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Expose the hack-squat topology: angled sled back pad, two shoulder pads, side handles, one platform, and narrow close feet in a deep below-parallel position.

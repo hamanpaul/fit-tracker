@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-recumbent-bike.png",
+  "image_sha256": "54d44899e8bdb76ac9d7036418dc5b39f4c0552f06a9e9a78fa62f4dd9f39d18",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "54d44899e8bdb76ac9d7036418dc5b39f4c0552f06a9e9a78fa62f4dd9f39d18",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the reclined seat, backrest, crank circle, two pedal arms, both feet, console, and low frame are clear."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "ae3bf6b41f81d2624659d3e83666063248fe5dbe6fee02b5b88d3ceddddb6ae2",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the seated reclined rider, pedal crank, front console, and low recumbent frame remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The reclined seated rider and alternating pedal contacts identify a recumbent bike rather than an upright cycle."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms, both bent legs, and both feet are present and connected to the seat-supported body."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips form opposite pedal-stroke phases with coherent ankle-to-pedal contacts."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The seat back, long frame, crank circle, pedal arms, front console, and handlebar form one connected bike."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, reclined pad, crank, frame, console, and floor feet share one readable three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact separate pedals while the pelvis and back contact the seat and the frame rests on its floor rails."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The seat support does not hide the knees, pedals, crank, or both foot contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the established bold black silhouette, restrained white separation, and plain white square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the reclined posture, crank, pedals, console, and low bike base remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradients, shadows, scenery, malformed glyphs, or disconnected machine parts are visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The reclined backrest and forward crank distinguish the icon from an upright bike, rower, and elliptical."
+    }
+  }
+}

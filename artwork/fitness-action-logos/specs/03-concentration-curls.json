@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-concentration-curls",
+  "source_exercise_id": "Concentration_Curls",
+  "slug": "concentration-curls",
+  "display_name_zh": "啞鈴-集中彎舉",
+  "exercise_en": "concentration curls",
+  "variant_en": "seated unilateral dumbbell concentration curl",
+  "phase_en": "peak curl with one dumbbell near the shoulder and the working upper arm braced against the inner thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that shows the wide planted feet, bench, braced working arm, and one dumbbell",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on a flat bench with both knees bent and both feet planted wide",
+    "one upper arm rests on the inner thigh while the working elbow stays fixed",
+    "the working forearm curls upward with the torso leaning slightly forward and the opposite arm relaxed"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in a supinated working hand with the small-finger side slightly higher at the top",
+    "the working upper arm visibly contacts the inner thigh for support",
+    "the flat bench supports the seated pelvis while the dumbbell remains above the floor"
+  ],
+  "load_path_en": "The dumbbell loads the working hand and forearm while the braced upper arm and inner thigh stabilize the curl; the bench and both feet support the seated body.",
+  "must_show_en": [
+    "one dumbbell at shoulder level in the working hand",
+    "the working upper arm anchored on the inner thigh with the elbow fixed",
+    "both bent knees, both planted feet, and the bench"
+  ],
+  "must_not_show_en": [
+    "a standing or two-arm curl",
+    "a swinging torso or an upper arm floating away from the thigh",
+    "the dumbbell touching the floor or a hammer-grip orientation"
+  ],
+  "confusion_set_en": [
+    "a preacher curl",
+    "a seated dumbbell curl",
+    "an incline dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one clearly active arm and one relaxed opposite arm, with the active upper arm pressed to the inner thigh; keep both feet and the bench visible."
+}

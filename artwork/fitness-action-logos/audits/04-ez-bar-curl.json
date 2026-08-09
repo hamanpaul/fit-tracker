@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-ez-bar-curl.png",
+  "image_sha256": "0d4b0728d55b290728e2f8958c78601b383c9eb1e30cdd2d569c5ab0502ebff0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing wide-grip EZ-bar curl at top contraction: the curved bar is at shoulder level, both forearms are raised, and both elbows stay near the sides."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both upper arms, both flexed forearms and hands, both legs, and both planted feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain close to the torso, both elbows are flexed below the shoulders, both forearms rise symmetrically, and both wrists follow the angled EZ handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous zig-zag EZ bar spans both separate hands on a transverse axis, with matching plate stacks and collars attached at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, curved shaft, wide grips, matching plate ends, and floor contacts share one coherent perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The matching plates load the curved bar, the bar loads both hands and wrists, force travels through both flexed elbows into the shoulders and braced torso, and both feet stabilize the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the curved shaft from the torso and forearms, preserve both hand grips, and keep both plate stacks and both feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the standing figure, raised curved bar, two plate ends, bent arms, and planted feet remain clearly recognizable as an EZ-bar curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The curved EZ shaft, wide outer grips, elbows close to the torso, and shoulder-level top position distinguish this from a straight-bar curl, hammer curl, upright row, or dumbbell raise."
+    }
+  }
+}

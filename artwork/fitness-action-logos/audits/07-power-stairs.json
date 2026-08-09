@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-stairs.png",
+  "image_sha256": "6252b412734e211c5eb631acc69bfbf447d95dd6b09d8ae3a89bae582766f5f0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a strongman driving one large tire onto the next step of a visible staircase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The featureless head, torso, two bent arms with separate hands, both legs, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The wide stance, braced elbows, slightly leaned-back torso, one higher foot, and one lower foot form a mechanically coherent drive."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One tire is visibly contacted by the left and right hands and its lower edge contacts the higher stair; the stair run is continuous."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, tire, tire opening, stair blocks, hand contacts, and feet share one consistent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands press the tire's outer edges, the tire bears on the next stair, and both feet remain connected to separate stair treads."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The final redraw keeps both hands visibly separated on opposite tire edges, with white cuts separating arms, tire tread, stairs, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the established bold rounded black silhouette, circular head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the tire, two hand contacts, staircase, high and low feet, and driving posture remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating tire, detached foot, extra tire, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The tire visibly contacts a stair while one foot is higher and both hands drive the implement, distinguishing this from a flat-floor tire flip, box step-up, farmer carry, and clean and jerk."
+    }
+  }
+}

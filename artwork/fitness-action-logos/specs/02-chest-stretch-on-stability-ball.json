@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_Stretch_on_Stability_Ball",
+  "id": "02-chest-stretch-on-stability-ball",
+  "slug": "chest-stretch-on-stability-ball",
+  "display_name_zh": "抗力球-胸伸展(抗力球上)",
+  "exercise_en": "chest stretch on stability ball",
+  "variant_en": "one-sided quadruped chest stretch with the elbow supported on a stability ball",
+  "phase_en": "lowered stretch position with one elbow resting on the ball out to the side and the torso moving toward the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the quadruped base, large stability ball, one supported elbow, and lowered chest",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete begins on both hands and both knees beside the stability ball",
+    "one elbow and forearm rest on top of the ball with that arm opened out to the side",
+    "the torso lowers toward the floor while the opposite hand and both knees remain grounded",
+    "the pelvis stays controlled rather than sitting back on the heels"
+  ],
+  "equipment_cues_en": [
+    "one large round stability ball sits beside the athlete and supports one elbow",
+    "the supported elbow visibly contacts the top of the ball while the arm remains lateral",
+    "the opposite palm and both knees contact the floor as the other support points",
+    "no bench, cable, bar, or second ball is present"
+  ],
+  "load_path_en": "The opposite palm and both knees brace the floor while one elbow loads the stability ball, allowing the chest and front shoulder to lengthen as the torso lowers.",
+  "must_show_en": [
+    "one elbow or forearm clearly supported on top of one stability ball",
+    "the opposite hand and both knees grounded in a quadruped base",
+    "a lowered torso that creates the chest stretch",
+    "one coherent ball separate from the head, neck, and torso"
+  ],
+  "must_not_show_en": [
+    "both elbows on the floor, a push-up, or a chest press over the ball",
+    "the ball under the abdomen, hips, or knees instead of the elbow",
+    "a floating palm, missing knee, ball passing through the body, or a second ball",
+    "standing posture, barbell, cable, bench, or machine"
+  ],
+  "confusion_set_en": [
+    "a stability-ball push-up",
+    "a quadruped shoulder tap",
+    "a floor chest stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the unilateral support explicit: one elbow and forearm rest on the side-top of one large stability ball, while the opposite palm and both knees stay on the floor as the chest lowers."
+}

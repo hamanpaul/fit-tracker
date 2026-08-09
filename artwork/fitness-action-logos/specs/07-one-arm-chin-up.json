@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-chin-up",
+  "slug": "one-arm-chin-up",
+  "source_exercise_id": "One_Arm_Chin-Up",
+  "display_name_zh": "反握引體向上(單手)",
+  "exercise_en": "towel-assisted one-arm chin-up",
+  "variant_en": "one-arm chin-up with towel assistance",
+  "phase_en": "top contraction with the chin above the bar and the chest drawn toward it",
+  "view_family": "front",
+  "view_description_en": "a clear front view of a suspended athlete with one supinated hand on the chin-up bar and the other hand gripping a towel over the bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the body is suspended with a slight backward torso curve and the chest lifted",
+    "one elbow draws down and back from a supinated bar grip while the towel arm assists",
+    "both legs hang together without touching the floor and the head stays below the bar"
+  ],
+  "equipment_cues_en": [
+    "one hand grips the chin-up bar with the palm facing the athlete",
+    "the opposite hand grips a towel looped over the same bar for assistance",
+    "the bar spans two supports and remains clear above the head and neck"
+  ],
+  "load_path_en": "The bar and towel transfer the suspended body load through one supinated hand and the assisting towel hand into both shoulders and the torso while the legs hang free.",
+  "must_show_en": [
+    "the chin above the bar in the top pull position",
+    "one direct supinated bar grip and one distinct towel-assisted hand grip",
+    "both suspended legs and the bar spanning above the head"
+  ],
+  "must_not_show_en": [
+    "two hands gripping the bar directly without a towel",
+    "an overhand pull-up, feet on the floor, or a seated lat pulldown",
+    "the bar passing through the head or a missing assisting towel"
+  ],
+  "confusion_set_en": [
+    "a one-arm hang",
+    "a standard chin-up",
+    "a pull-up",
+    "a one-arm lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the assisted one-arm topology explicitly: one underhand hand grips the bar, the other hand grips a towel looped over that same bar, and the chin reaches above the bar without any foot support."
+}

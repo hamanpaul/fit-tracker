@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-push-with-run-release.png",
+  "image_sha256": "272da97208a6401b26b25e9da0c6c01e0e1a48d3aabc1a796421ee32b3557f0c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original pixels read as a two-step running medicine-ball chest push: one ball is held at the chest while the body leans forward into a staggered stride."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, and both feet are present with coherent silhouette separation and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are loaded in a forward-driving stance, the torso leans in the run direction, the lead leg is planted, and the rear heel is lifted for the next step."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One single round medicine ball is held by both hands at chest height; there is no second ball, wall, cable, bar, partner, or unrelated equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, ball, hands, feet, and floor contacts share one coherent projection and forward direction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the same ball, the ball is braced against the chest before release, the lead foot is planted, and the rear forefoot drives from the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the two hands around the ball, both elbows, and the staggered legs readable despite the forward lean."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold rounded black silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed actual 128px raster, the chest-level ball, forward lean, lead foot, and lifted rear foot remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The staggered running posture, forward lean, and ball held at the chest distinguish this from a static chest pass, medicine-ball slam, and sprint start without a ball."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:46:16Z"
+}

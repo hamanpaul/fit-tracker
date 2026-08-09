@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the unusual cross-bench shoulder support, head beyond the bench, hips below it, and one suspended dumbbell behind the head; the identity remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, connected cross-bench torso, both bent arms/hands, both legs, and both planted feet are complete with white separation."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders brace across the bench, elbows stay flexed toward the single dumbbell, hips hang below bench height, and both knees/ankles form a stable planted stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one horizontal dumbbell with two end weights and a central handle is held by both hands and remains suspended behind the head; no barbell or second dumbbell is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The cross-bench body, dumbbell, bench supports, and planted feet share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports only the shoulder line, both hands load the single dumbbell, the head and hips extend beyond the bench, and both feet stabilize on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the head from the bench, both bent arms converge on one dumbbell handle, and both feet remain visible below the bench."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the bold rounded monochrome pictogram treatment, plain white square field, restrained cuts, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the cross-bench support, head/hip overhang, one dumbbell, bent arms, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, barbell, second dumbbell, dumbbell touching the floor, missing hand, or bench-through-body artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single dumbbell held by both hands with shoulders-only cross-bench support distinguishes this from a barbell pullover, dumbbell bench press, or skull crusher."
+    }
+  },
+  "image": "01-bent-arm-dumbbell-pullover.png",
+  "image_sha256": "63a03c8246c25b680a94b5359ea84793d3999ab347aaf03f067a307c3c906765",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels"
+}

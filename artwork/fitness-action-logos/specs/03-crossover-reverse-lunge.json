@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-crossover-reverse-lunge",
+  "source_exercise_id": "Crossover_Reverse_Lunge",
+  "slug": "crossover-reverse-lunge",
+  "display_name_zh": "交叉弓步蹲(反向)",
+  "exercise_en": "crossover reverse lunge",
+  "variant_en": "alternating rear cross-step lunge with torso rotation across the front leg",
+  "phase_en": "the bottom of a right crossover reverse lunge with the rear foot crossing behind and the torso rotated across the front leg",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that clearly separates the bent front knee, the rear foot crossing behind it, the rotated torso, and both floor contacts",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front leg bends under the hips while the opposite leg steps backward and across the midline",
+    "the torso rotates across the front thigh while the pelvis stays controlled rather than collapsing sideways",
+    "both feet remain in contact with the floor with the rear heel lifted and the front foot planted"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and both hands are held clear of the legs to expose the rotation",
+    "the floor supports the front foot and the ball of the crossed rear foot",
+    "the legs form a visible crossed lunge topology rather than a straight staggered stance"
+  ],
+  "load_path_en": "Body weight travels through the planted front foot and the ball of the crossed rear foot while the bent front hip and knee absorb the lunge and the trunk resists rotation.",
+  "must_show_en": [
+    "one rear foot visibly crossing behind and across the planted front leg",
+    "a bent front knee with the torso rotated across that leg",
+    "both feet contacting the floor and no external load"
+  ],
+  "must_not_show_en": [
+    "a straight-back conventional reverse lunge",
+    "a side lunge with the feet parallel or a single-leg balance",
+    "knees collapsing together, floating feet, or a barbell"
+  ],
+  "confusion_set_en": [
+    "a curtsy lunge",
+    "a conventional reverse lunge",
+    "a Bulgarian split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rear foot cross behind the front leg and pair that crossed stance with a visible torso rotation across the front thigh; keep both floor contacts distinct."
+}

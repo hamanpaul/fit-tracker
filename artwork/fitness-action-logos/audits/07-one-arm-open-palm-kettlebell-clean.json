@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-open-palm-kettlebell-clean.png",
+  "image_sha256": "94167c6397c1fdb629e05a2acbfc87d8f2de0093a5ef5b5bbb6991570434ca6d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the open-palm kettlebell clean catch: one rounded kettlebell body rests above a single open palm at shoulder height while the athlete stands upright."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The catch arm is bent naturally at the elbow with the palm under the load; hips and knees are extended in the upright catch phase."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell body and loop handle are visibly connected and supported by the open palm; the free arm is separate and does not touch the load."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright three-quarter body, shoulder-height kettlebell, open-palm contact, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path is visible from the kettlebell body through the open palm, wrist, forearm, elbow, shoulder, and stable torso into both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the kettlebell loop, open hand, free arm, head, legs, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, featureless head, simplified kettlebell, white cuts, plain background, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the open palm under the kettlebell, loop handle, upright stance, and free arm remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, detached weight, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The load visibly resting on an open palm at shoulder height distinguishes this from a closed-grip clean, rack, press, and overhead catch."
+    }
+  }
+}

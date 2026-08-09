@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-crunch-legs-on-exercise-ball.png",
+  "image_sha256": "7af934c885bc14131a38d04a785523e8e5d0fb274a1200647506098808d83ebe",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Both lower legs rest on one large exercise ball while the shoulders perform a small crunch, giving the ball-supported crunch a clear identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands beside it, two legs and feet on the ball, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are bent near ninety degrees, the lower back stays on the floor, the shoulders lift slightly, and both ankles rest plausibly on the ball."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round exercise ball supports both lower legs; both feet visibly contact its upper surface and the ball remains separate from the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The ball, legs, torso, head, arms, and floor use one low three-quarter projection with coherent overlap and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back contacts the floor and both feet/shins contact the ball; the abdominal contraction lifts the shoulders without a false foot-driven push."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the two feet and legs above the ball, the two arms near the head, the knees, and the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series with bold rounded black shapes, featureless head, restrained white lines, white background, centered subject, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single ball, both feet on top, bent knees, supine body, and small crunch remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating ball or limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet and lower legs supported on the same ball during a small floor crunch distinguish this from a standard crunch, reverse crunch, or V-up."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-external-rotation.png",
+  "image_sha256": "6d5c745d2f374a5b091b3c67822f445791182b1e77961542e37ddb7ce61933a8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one side-lying dumbbell external-rotation top phase on a flat bench: the right forearm is vertical with the dumbbell raised while the elbow stays at the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, folded supporting left arm and hand, working right arm and hand, both stacked thighs and lower legs, and both foot ends are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left side lies along the bench, the right upper arm stays parallel to the torso, the right elbow is flexed at the side, and the right forearm rises nearly vertical with a neutral wrist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the side-lying body and one compact dumbbell is continuously connected to the right hand above the fixed elbow; no second weight or machine appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slightly elevated side view keeps the bench, supported head, pinned elbow, vertical dumbbell, stacked legs, and bench legs in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the right hand, wrist, forearm, fixed elbow, and shoulder; the left side of the torso, folded arm, and stacked legs contact the bench for support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the supporting head and arm, the working elbow from the torso, the dumbbell handle from the hand, and the two stacked leg contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the side-lying bench, vertical working dumbbell, pinned-arm silhouette, and stacked legs remain identifiable as external rotation."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-lying bench contact, fixed elbow, vertical forearm, and single dumbbell distinguish this from a side-lying lateral raise, dumbbell curl, shoulder abduction, or cable rotation."
+    }
+  }
+}

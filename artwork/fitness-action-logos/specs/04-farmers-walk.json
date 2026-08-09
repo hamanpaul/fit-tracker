@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-farmers-walk",
+  "slug": "farmers-walk",
+  "display_name_zh": "農夫走路",
+  "exercise_en": "farmer's walk",
+  "variant_en": "standing forward carry with two heavy farmer handles",
+  "phase_en": "mid-stride with the right foot forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front walking view that separates the right forward foot, left trailing foot, both straight arms, two matching implements at the sides, and the braced upright torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays tall and braced with the shoulders level and the head aligned over the hips",
+    "the right foot is forward in a short step while the left foot trails behind with both feet still near the floor",
+    "both arms hang straight from the shoulders with both elbows extended and the wrists neutral",
+    "both knees are softly bent to absorb the walking stride without a squat or torso lean"
+  ],
+  "equipment_cues_en": [
+    "one heavy farmer handle or compact loaded implement is held in each hand beside the thighs",
+    "both matching implements remain vertical, parallel to the legs, and visibly connected to both hands",
+    "the implements do not touch the floor and remain clear of the knees and feet"
+  ],
+  "load_path_en": "Each implement loads one hand and straight arm, transfers through the shoulders and braced torso into the pelvis, and is countered by the alternating right and left foot contacts during the short forward stride.",
+  "must_show_en": [
+    "two matching heavy implements held at both sides with both hands connected",
+    "a clear right-forward, left-trailing walking stride with both feet readable",
+    "an upright braced torso and straight arms without a shrug or curl"
+  ],
+  "must_not_show_en": [
+    "one implement, a suitcase carry, a barbell across the shoulders, or empty hands",
+    "both feet in a static stance, a running jump, or a deep lunge",
+    "bent elbows, lifted shoulders, floating weights, or weights touching the floor"
+  ],
+  "confusion_set_en": [
+    "a static farmer carry",
+    "a single-arm suitcase carry",
+    "a dumbbell shrug",
+    "a barbell walking lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one compact walking stride: right foot forward, left foot trailing, two equal loaded handles hanging vertically at the sides. Keep the shoulders down and arms straight so the icon reads as a farmer's walk rather than a shrug.",
+  "source_exercise_id": "Farmers_Walk"
+}

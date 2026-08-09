@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-preacher-hammer-dumbbell-curl",
+  "slug": "preacher-hammer-dumbbell-curl",
+  "source_exercise_id": "Preacher_Hammer_Dumbbell_Curl",
+  "display_name_zh": "啞鈴-牧師椅錘式彎舉",
+  "exercise_en": "preacher hammer dumbbell curl",
+  "variant_en": "two-dumbbell neutral-grip preacher curl",
+  "phase_en": "the top contraction with both neutral-grip dumbbells curled toward the shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject braced behind a preacher pad with two separate dumbbells raised",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest rests against the angled preacher pad while both upper arms lie along its top surface",
+    "both elbows remain supported near the lower edge of the pad and the torso stays still",
+    "both palms face each other in a neutral hammer grip as both elbows flex"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand with both handles vertical and the weight heads paired",
+    "the two dumbbells rise independently toward the shoulders in front of the preacher pad",
+    "there is no continuous barbell or EZ-bar shaft"
+  ],
+  "load_path_en": "Each dumbbell load travels through a neutral hand and flexing elbow while both upper arms press into the preacher pad and the seated bench stabilizes the torso.",
+  "must_show_en": [
+    "two distinct dumbbells with palms facing each other",
+    "both upper arms supported on the angled preacher pad",
+    "the chest and torso braced against the preacher bench"
+  ],
+  "must_not_show_en": [
+    "an EZ bar, one dumbbell, or palms-forward barbell grip",
+    "a standing hammer curl without a preacher pad",
+    "a missing arm, floating weight, or swinging torso"
+  ],
+  "confusion_set_en": [
+    "a preacher curl",
+    "an alternating hammer curl",
+    "a concentration curl",
+    "an incline dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both identity distinctions visible: two separate dumbbells with neutral palms facing each other, and both upper arms supported on the preacher pad rather than a barbell or standing curl."
+}

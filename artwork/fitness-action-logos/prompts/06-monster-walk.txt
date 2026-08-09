@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a monster walk, specifically the forward monster walk with resistance bands at the knees and ankles.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-step with one foot advancing diagonally while both knees and ankles push the bands outward from a three-quarter front view showing the crouched torso, one wide advancing step, both feet, and two distinct bands around the knees and ankles. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stays in a shallow athletic crouch with the torso braced and hips slightly back, one foot steps forward and outward while the other foot remains planted and both knees stay flexed, and both knees and ankles remain pushed apart rather than collapsing inward. Equipment geometry: one loop band encircles both knees and a second loop band encircles both ankles, both bands visibly stretch between the two legs and remain outside the skin contours, and both feet contact the floor and the forward step follows the band resistance path. Load and contact path: Both feet push against the floor and the two loop bands resist outward knee and ankle motion while the hips stabilize the forward step.
+
+Identity cues that must remain visible: both feet with one foot advancing in a wide forward-diagonal step, two separate bands, one at knee height and one at ankle height, and a flexed-knee crouch with the knees held apart. The icon must be recognizable as a monster walk within three seconds and must not be confused with a lateral band walk, a bodyweight walking lunge, and a resistance-band squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: only one band or a band around the thighs alone, a tall straight-leg walk or a seated exercise, a purely lateral band walk with no forward step, and a band crossing through the knees, feet, or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show exactly two loop bands at separate heights—knees and ankles—and a broad forward-diagonal step in a low crouch; keep both feet and both band paths outside the body silhouette.

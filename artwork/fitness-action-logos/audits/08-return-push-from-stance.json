@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-return-push-from-stance.png",
+  "image_sha256": "e1f9e66de960bde30031cf349559268d5307c4aefb744219e9b218a65fc7aa7c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e1f9e66de960bde30031cf349559268d5307c4aefb744219e9b218a65fc7aa7c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both hands push the medicine ball forward from a low staggered stance with both feet visible."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "abf2bc676ec19bba10a3c26d385e749cb17ca65106e6409e5379178706232ecb",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the low staggered athlete, two-arm ball push, and single medicine ball remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The forward two-hand medicine-ball push from a low staggered stance reads as the return push drill."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head-neck-torso, both arms and hands, both legs, and both feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed coherently with one rear leg staggered and both arms extending from the chest."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round medicine ball sits just ahead of both hands without a second person or disconnected equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, ball, hands, and floor contacts share one consistent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Force visibly travels from both planted feet through the braced low stance and both hands into the forward ball."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The ball remains separated from the fingers and both arms remain individually traceable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the black pictogram silhouette, white separation lines, and plain white background of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the athletic stance, extended arms, and ball remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, malformed limbs, duplicated ball, or stray decorative marks appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low staggered stance and ball ahead of both hands distinguish this from a standing chest pass, squat throw, and push-up."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-jerk.png",
+  "image_sha256": "8c425d64d05ea4cf7252304dd7920892c01139b08eb345c1a2f204a84538db0f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one barbell in an overhead lockout, a slightly widened parallel receiving stance, and a shallow knee bend."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The featureless head, torso, two arms with hands, both legs, and both grounded feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are locked overhead, the torso is upright, both knees are slightly flexed, and the head remains between the arms."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight bar connects both hand contacts and matching plate stacks on both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bar axis, plate stacks, head gap, and receiving feet use one coherent front three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar remains connected through both hands and locked arms to the upright torso, hips, knees, and planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arms, the head gap, both legs, feet, bar shaft, and plate stacks distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the established bold rounded black silhouette, circular head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the overhead bar, head gap, parallel receiving stance, shallow bend, and plate stacks remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating load, disconnected plate, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The overhead lockout with shallow parallel receiving bend and no split stance distinguishes this from a push press, strict press, split jerk, and front-rack power snatch."
+    }
+  }
+}

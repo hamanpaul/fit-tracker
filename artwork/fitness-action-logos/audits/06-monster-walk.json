@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-monster-walk.png",
+  "image_sha256": "653965e13f445dad9fcd03ca1badca79296e88f1fccb2ba8e7074cc0eb75ee09",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現低髖屈曲、寬步幅、膝與踝各一圈彈力帶且一腳向前側移的 monster walk；128px仍保留兩條帶與低姿勢。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "單一圓頭人體的軀幹、雙臂、雙手、雙腿與雙腳完整，四肢未重複。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖與膝持續屈曲、踝穩定，雙腳寬距承重且手臂自然前伸，姿勢鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一條膝上帶與一條踝上帶各自環繞腿部，兩帶不互連、不穿身且沒有其他器械。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、雙帶與地面接觸在同一略側前投影，帶的環繞位置與腿軸一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳接地承受低姿勢，膝上與踝上帶分別對抗腿部外展/步行負荷，帶與腿的接觸點連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條帶以獨立白色分隔線環繞膝與踝，雙腿、雙腳和手臂未被帶或軀幹吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與彈力帶平面剪影、白底及圓角線條符合 batch-06 無器械/帶類圖示。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨低髖姿勢、雙腿分開、膝帶與踝帶。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或場景；兩帶輪廓與人體輪廓無斷裂。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "同時存在膝上與踝上彈力帶及持續低位側步，區別 bodyweight squat、lateral walk 與 banded leg curl。"
+    }
+  }
+}

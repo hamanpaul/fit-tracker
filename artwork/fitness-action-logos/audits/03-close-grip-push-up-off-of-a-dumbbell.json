@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a low rigid plank with the chest lowered toward one upright dumbbell, both elbows tucked close, and both rear toes supporting the body."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands converging on the same implement, two extended legs, and two distinct rear feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head, torso, hips, and heels form a straight plank, both elbows flex beside the ribs, and the hips neither sag nor pike."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell stands vertically under the chest with its lower end on the floor and both hand contacts on its upper section; no second weight or bar is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter floor view keeps the plank body, vertical dumbbell, hand contacts, toes, and floor base in one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight travels through the rigid torso and both hands into the upright dumbbell and floor, while both toes provide the rear support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both hand contacts, the dumbbell shaft and plates, tucked elbows, rigid torso line, and both rear feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch rounded black silhouette, featureless head, restrained white separation, plain white square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low plank, centered upright dumbbell, close elbows, and two rear toe contacts remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, floating weight, or extra dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single vertical dumbbell carrying both hand contacts distinguishes this from a floor close-grip push-up, a deficit push-up, or a dumbbell floor press."
+    }
+  },
+  "image": "03-close-grip-push-up-off-of-a-dumbbell.png",
+  "image_sha256": "4a6a7bab037d043ac2bb7df80262e4eef7362ba690a6a416f0c975ba1a471742",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

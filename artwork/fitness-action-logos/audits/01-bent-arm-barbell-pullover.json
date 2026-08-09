@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supine body on a flat bench, bent upper arms near the ears, and the bar at the bottom arc behind the head; the same pullover silhouette remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The complete round head, connected torso, both bent arms/hands, both legs, and both planted feet are visible with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain flexed, upper arms point toward the ears, shoulders and hips stay supported, and the bar path does not force an impossible neck or wrist angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands visibly wrap one continuous barbell shaft, both plate stacks attach to the two ends, and the shaft stays behind the head at the bottom arc."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench, body, bar, plates, and floor feet share one three-quarter-front projection with both bar ends readable."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports head, shoulders, and pelvis, both feet brace the floor, and both hands guide the bar through the behind-head pullover arc."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both bent arms from the head and torso, expose both hand contacts, and keep both legs and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the bold rounded black silhouette, restrained white separation, plain white background, and square safe margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, supine body, bent arms, behind-head bar, and two feet remain readable as a bent-arm barbell pullover."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, shadow, broken shaft, floating plate, bar through face/neck, duplicated limb, or second bar is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent elbows and bar behind the head distinguish this from a straight-arm pullover, barbell bench press, or skull crusher."
+    }
+  },
+  "image": "01-bent-arm-barbell-pullover.png",
+  "image_sha256": "9e0f8be75889f03735b8966b8a92e22ada468f5ee4ded98ce20b87ac5cdf2524",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels"
+}

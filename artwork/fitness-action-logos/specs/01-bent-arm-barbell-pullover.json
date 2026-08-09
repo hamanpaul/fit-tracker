@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bent-arm-barbell-pullover",
+  "source_exercise_id": "Bent-Arm_Barbell_Pullover",
+  "slug": "bent-arm-barbell-pullover",
+  "display_name_zh": "槓鈴-仰臥拉舉(屈臂)",
+  "exercise_en": "bent-arm barbell pullover",
+  "variant_en": "supine flat-bench barbell pullover with the elbows kept bent",
+  "phase_en": "the bottom stretch with the bar behind the head, upper arms near the ears, and elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing a supine body on a flat bench and the bar held behind the head on a controlled sagittal arc",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, and pelvis remain supported by a flat bench in a supine position",
+    "both elbows stay flexed while the upper arms remain close to the ears as the bar travels behind the head",
+    "both feet stay planted on the floor and the ribs remain controlled rather than lifting off the bench"
+  ],
+  "equipment_cues_en": [
+    "both hands hold the same barbell at shoulder width with both plate ends visible outside the arms",
+    "the bar is behind the head but remains clear of the floor, neck, and face",
+    "the bar path forms one smooth sagittal arc from the chest over and behind the head"
+  ],
+  "load_path_en": "Both hands guide the bar through a controlled arc behind the head while the flat bench supports the supine body and the bent elbows preserve the pullover leverage.",
+  "must_show_en": [
+    "a flat bench and a supine body with both feet grounded",
+    "both elbows visibly bent with the bar behind the head rather than over the chest",
+    "both hands connected to one barbell with both ends kept outside the body"
+  ],
+  "must_not_show_en": [
+    "straight elbows, a barbell bench press, a skull crusher, or the bar resting on the face",
+    "the bar crossing the neck, head, or bench without a coherent arc",
+    "a standing pullover, missing hands, floating feet, or a second bar"
+  ],
+  "confusion_set_en": [
+    "a straight-arm barbell pullover",
+    "a barbell bench press",
+    "a barbell skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bent elbows and the bar behind the head unmistakable: show the hands on one bar, upper arms near the ears, and a clear arc that never crosses the face or neck."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a preacher hammer dumbbell curl, specifically the two-dumbbell neutral-grip preacher curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with both neutral-grip dumbbells curled toward the shoulders from a three-quarter front view of a subject braced behind a preacher pad with two separate dumbbells raised. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest rests against the angled preacher pad while both upper arms lie along its top surface, both elbows remain supported near the lower edge of the pad and the torso stays still, and both palms face each other in a neutral hammer grip as both elbows flex. Equipment geometry: one separate dumbbell is held in each hand with both handles vertical and the weight heads paired, the two dumbbells rise independently toward the shoulders in front of the preacher pad, and there is no continuous barbell or EZ-bar shaft. Load and contact path: Each dumbbell load travels through a neutral hand and flexing elbow while both upper arms press into the preacher pad and the seated bench stabilizes the torso.
+
+Identity cues that must remain visible: two distinct dumbbells with palms facing each other, both upper arms supported on the angled preacher pad, and the chest and torso braced against the preacher bench. The icon must be recognizable as a preacher hammer dumbbell curl within three seconds and must not be confused with a preacher curl, an alternating hammer curl, a concentration curl, and an incline dumbbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an EZ bar, one dumbbell, or palms-forward barbell grip, a standing hammer curl without a preacher pad, and a missing arm, floating weight, or swinging torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both identity distinctions visible: two separate dumbbells with neutral palms facing each other, and both upper arms supported on the preacher pad rather than a barbell or standing curl.

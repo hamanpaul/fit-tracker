@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline dumbbell reverse fly, specifically the prone rear-delt fly on an incline bench with a neutral grip.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top raise with both arms out to the sides at shoulder height from a three-quarter front view that shows the chest and stomach supported on the incline bench, both dumbbells, and the arms opening laterally. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and neck extend naturally from the prone torso on the incline, both elbows stay slightly bent as both shoulders abduct the arms, and both toes press into the floor or bench foot support while the legs remain quiet. Equipment geometry: a distinct incline bench supports the chest and stomach, one dumbbell is held in each hand with the two weights separated laterally, and the bench has a stable back pad and base aligned to the athlete. Load and contact path: Both dumbbells load the hands and shoulders while the chest and stomach press into the incline pad and the toes stabilize the bench contact.
+
+Identity cues that must remain visible: the prone chest-on-incline support, two separate dumbbells held at shoulder height out to the sides, and both slightly bent elbows and both feet or toes supported. The icon must be recognizable as a incline dumbbell reverse fly within three seconds and must not be confused with a dumbbell chest fly, a reverse machine fly, and a standing bent-over reverse fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat bench, seated posture, or standing bent-over posture, dumbbells merged with the hands, a barbell, or a cable machine, and a chest press with the arms moving forward; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the incline pad and two independent dumbbells prominent; the lateral arm raise must read as a rear-delt reverse fly.

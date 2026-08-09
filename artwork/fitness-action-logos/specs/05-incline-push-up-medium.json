@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-push-up-medium",
+  "source_exercise_id": "Incline_Push-Up_Medium",
+  "slug": "incline-push-up-medium",
+  "display_name_zh": "徒手-伏地挺身中等(上斜)",
+  "exercise_en": "incline push-up medium grip",
+  "variant_en": "medium-grip incline push-up against an elevated bar or platform",
+  "phase_en": "bottom position with the straight body lowered toward the elevated support and the hands at shoulder width",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view that shows the elevated support, medium hand spacing, bent elbows, straight body, and floor feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands press on one elevated bar or platform edge at approximately shoulder width",
+    "the head, torso, hips, knees, and heels remain aligned in one straight incline",
+    "both elbows bend as the chest approaches the support while both feet stay planted on the floor"
+  ],
+  "equipment_cues_en": [
+    "a single connected elevated edge receives both medium-width hand contacts",
+    "the elevated support is between the hands and the lower floor under both feet",
+    "no weights, cable, or machine frame enters the push-up path"
+  ],
+  "load_path_en": "Both hands load the elevated edge through the bent elbows and chest, with the straight body transferring force back to both planted feet.",
+  "must_show_en": [
+    "both hands at shoulder width on the elevated support",
+    "both elbows bent and the straight body lowered at the bottom",
+    "both floor feet behind the support"
+  ],
+  "must_not_show_en": [
+    "hands together in a close grip or far wider than the shoulders",
+    "kneeling, sagging hips, or feet on the elevated support",
+    "a floor push-up, bench press, or one-handed balance"
+  ],
+  "confusion_set_en": [
+    "an incline push-up",
+    "an incline close-grip push-up",
+    "an incline wide push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use visibly shoulder-width hand spacing on one elevated support with a straight body and planted feet; the medium grip must not read as close or wide."
+}

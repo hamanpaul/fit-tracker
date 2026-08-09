@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-narrow-stance-leg-press",
+  "slug": "narrow-stance-leg-press",
+  "source_exercise_id": "Narrow_Stance_Leg_Press",
+  "display_name_zh": "機械-腿推(窄站距)",
+  "exercise_en": "narrow stance leg press",
+  "variant_en": "seated sled leg press with both feet close together on the platform",
+  "phase_en": "bottom position with the platform lowered toward the torso, both knees near ninety degrees, and both narrow feet planted on the platform",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the reclined seat and head pad, both close-set feet on one front platform, bent knees, and the sled rails",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits reclined with the head, back, and pelvis against the seat pads",
+    "both feet are placed close together below shoulder width on the front platform with toes slightly out",
+    "both knees bend toward the chest to about ninety degrees while the heels stay on the platform"
+  ],
+  "equipment_cues_en": [
+    "a leg-press machine has one reclined seat with a head pad, a large foot platform, and two sled rails",
+    "both feet contact the same platform at a narrow spacing and the platform remains in front of the torso",
+    "the seat frame and side handles support the athlete while the sled moves along the rails"
+  ],
+  "load_path_en": "Both feet press the front platform through the bent hips and knees, the sled carries that force along its rails, and the reclined seat supports the back and pelvis",
+  "must_show_en": [
+    "a reclined seat and head pad with the torso supported",
+    "both close-set feet on one platform with both knees visibly bent",
+    "the platform, sled rails, and side frame in one coherent machine path"
+  ],
+  "must_not_show_en": [
+    "shoulder pads or a vertical hack-squat sled",
+    "a wide stance with feet at opposite platform edges",
+    "a barbell squat or free-weight leg exercise",
+    "the platform or rails crossing through the knees or torso"
+  ],
+  "confusion_set_en": [
+    "a narrow stance hack squat",
+    "a wide stance leg press",
+    "a seated machine squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the seated leg-press topology explicit: reclined head-and-back pad, one front platform on rails, and both feet close together with knees near ninety degrees; do not add shoulder pads."
+}

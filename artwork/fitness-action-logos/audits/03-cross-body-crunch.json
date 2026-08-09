@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-cross-body-crunch.png",
+  "image_sha256": "63d8a9083a02a926fec5cfe156cbf957fa8b6e2c89a13f1b0fcce9be7225655a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The curled right shoulder crosses toward the raised left knee while the opposite foot stays planted, giving the diagonal cross-body crunch a distinct three-second read."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one round head, two arms with both hands behind the head, two bent legs, one raised knee, one planted foot, and no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulder and elbow rotate across the trunk, the raised hip and knee are flexed, the opposite knee is bent over its planted foot, and the lower back remains supported."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor contact under the back and planted foot is continuous and the body silhouette has no disconnected object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter floor projection keeps the torso, both legs, head, hands, and floor contacts in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and one foot visibly meet the floor while the abdominal curl carries the shoulder toward the opposite knee; no hand or limb falsely carries external load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arms behind the head, the raised knee, the planted lower leg, and the curled torso distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses a solid rounded black silhouette, featureless head, restrained white separation, white background, centered square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the diagonal shoulder-to-raised-knee relationship, both hands, one planted foot, and the floor-based curl remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG is monochrome with no text, border, watermark, scenery, color, gradient, shadow, malformed glyph, or detached artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The crossed shoulder-to-opposite-knee relationship and one raised versus one planted leg separate this from a straight standard crunch, a bicycle kick without a curl, and a full sit-up."
+    }
+  }
+}

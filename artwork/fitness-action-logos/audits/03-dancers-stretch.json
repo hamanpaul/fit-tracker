@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dancers-stretch.png",
+  "image_sha256": "9e6d1df43d027e396418d43c2a80705cc3547db9e91a69a51bb54bd628d06717",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The seated figure holds a rightward twist with one straight leg, the other leg crossed over it, one forearm on the thigh, and one hand braced behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, one straight leg, one crossed bent leg, and two feet with no duplicate or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The crossed knee is flexed over the straight leg, the pelvis is seated, the guiding forearm meets the thigh, and the rear hand supports the rotated trunk."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the pelvis, straight leg, crossed foot, and rear hand visibly meet the floor or thigh as required."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter seated projection keeps the rotated torso, crossed legs, hands, and floor contacts in one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the pelvis, straight leg, and planted rear hand while the forearm-to-thigh contact guides the twist; no limb floats."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed knee and foot, straight leg and foot, guiding forearm, rear hand, and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series black rounded silhouette, featureless head, restrained white cuts, plain background, centered square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the straight leg, crossed knee, rear hand, and rotated seated posture remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached body fragment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-straight/one-crossed leg arrangement plus forearm-to-thigh brace distinguishes this from a simple cross-legged seat, forward fold, or standing stretch."
+    }
+  }
+}

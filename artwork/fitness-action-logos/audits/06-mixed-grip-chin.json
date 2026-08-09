@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-mixed-grip-chin.png",
+  "image_sha256": "2283c0ccb059209ca1789a4e2557d0ac11da782af62c8c9ef3194754e67d49e8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現下巴高於單一直槓、雙肘向下後拉、雙腿懸空的 mixed-grip chin-up；原尺寸可辨左右相反腕向，128px仍保留頂端懸垂姿勢。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，雙手各接觸槓，沒有多肢或腳部支撐。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘屈曲向後、肩帶承重、軀幹垂直且雙踝自然交疊懸垂，關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一根水平槓連接兩側支架，左右手在分開位置接觸同一槓，沒有環、平行握把或座椅。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、水平槓、兩端支架與手部接觸在同一略三分之四前視角；槓未穿過頭或手。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "水平槓承受雙手負荷，雙手經屈肘與肩背傳入軀幹，雙腳完全離地且無其他支撐。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手、槓與雙前臂以白色分隔線可分辨，槓在下巴上方清楚，雙腿未與支架融合。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與單槓剪影、白色輪廓分隔、白底符合 batch-06 懸垂器械圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨水平槓、下巴越槓、雙肘屈曲與雙腳懸空。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或背景；槓、支架與人體輪廓完整。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "原尺寸相反腕向與左右手分離區別標準 pull-up、標準 chin-up 及 neutral-grip pull-up。"
+    }
+  }
+}

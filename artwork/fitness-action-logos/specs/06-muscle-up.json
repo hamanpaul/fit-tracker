@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-muscle-up",
+  "slug": "muscle-up",
+  "source_exercise_id": "Muscle_Up",
+  "display_name_zh": "暴力上槓",
+  "exercise_en": "muscle up",
+  "variant_en": "gymnastic-ring muscle-up at the top dip finish",
+  "phase_en": "top dip finish with the chest above both rings, elbows nearly extended, and the rings beside the hips",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing both hanging straps, two separate rings, the torso above the rings, both hands inside the rings, and legs suspended below",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete is suspended with the chest above the rings and both elbows nearly straight in the finishing dip",
+    "both hands hold separate rings in a turned-out support while the shoulders are above the wrists",
+    "both legs hang below the torso with the feet off the ground and the body braced"
+  ],
+  "equipment_cues_en": [
+    "two independent gymnastic rings hang from two vertical straps above the athlete",
+    "each hand contacts one ring and each strap remains connected to its own ring without merging",
+    "the rings sit beside the hips at the top while the straps carry the suspended load"
+  ],
+  "load_path_en": "The straps carry the two rings, both hands load the rings, and force travels through the nearly extended elbows and shoulders into the torso while the legs remain suspended",
+  "must_show_en": [
+    "two separate rings with two separate straps and both hand contacts",
+    "the chest and shoulders clearly above ring level in the top support",
+    "both feet hanging free below the torso"
+  ],
+  "must_not_show_en": [
+    "a straight pull-up bar or one merged ring",
+    "the chest below the rings as an ordinary pull-up",
+    "feet on a platform or a supported dip machine",
+    "straps or rings passing through the hands, shoulders, or torso"
+  ],
+  "confusion_set_en": [
+    "a ring pull-up",
+    "a parallel-bar dip",
+    "a straight-bar muscle-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the transition's result, not a pull-up: both rings and straps must be separate, both hands inside the rings, chest above ring height, elbows near lockout, and feet fully suspended."
+}

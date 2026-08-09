@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-finger-curls",
+  "slug": "finger-curls",
+  "display_name_zh": "槓鈴-手指彎舉",
+  "exercise_en": "finger curls",
+  "variant_en": "standing underhand barbell finger curl with the bar rolling toward the fingertips",
+  "phase_en": "bottom finger-extension position with the bar resting across the fingertips",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows both underhand hands, the straight bar and both plate ends, the extended wrists and fingers, upright torso, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso is upright and still with the head over the hips and shoulders relaxed",
+    "both arms hang down with both elbows extended and both forearms aligned below the shoulders",
+    "both wrists are extended slightly as the fingers open to let the bar roll toward the fingertips",
+    "both feet are planted slightly wider than shoulder width with the knees softly extended"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell spans both hands at upper-thigh height with matching plates on both ends",
+    "both palms face upward under the bar at approximately shoulder width",
+    "the bar rests across the distal fingers rather than being held in a tight closed fist"
+  ],
+  "load_path_en": "The bar and matching plates load both supinated hands, roll toward the fingertips through the extended finger joints and wrists, and hang from the straight arms while both feet stabilize the upright body on the floor.",
+  "must_show_en": [
+    "both underhand hands visibly opening around the bar near the fingertips",
+    "the straight barbell with both plate ends on one transverse axis",
+    "both extended arms and both planted feet in an upright stance"
+  ],
+  "must_not_show_en": [
+    "closed fists with the bar high at the shoulders like a bicep curl",
+    "a wrist curl on a bench, a reverse grip, or a bar held overhead",
+    "a floating plate, missing hand, bar through the legs, or a one-sided grip"
+  ],
+  "confusion_set_en": [
+    "a barbell bicep curl",
+    "a barbell wrist curl",
+    "a reverse barbell curl",
+    "a barbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the finger action legible at the single bottom phase: both palms face upward and the bar rolls onto the open fingertips at thigh height. Keep both plate stacks coherent and do not turn the pose into a bicep or wrist curl.",
+  "source_exercise_id": "Finger_Curls"
+}

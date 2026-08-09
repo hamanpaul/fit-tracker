@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-barbell-curl",
+  "source_exercise_id": "Reverse_Barbell_Curl",
+  "slug": "reverse-barbell-curl",
+  "display_name_zh": "槓鈴-彎舉(反向)",
+  "exercise_en": "reverse barbell curl",
+  "variant_en": "standing pronated-grip barbell curl",
+  "phase_en": "the top contraction with the bar at shoulder level and the elbows kept beside the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright torso, both bent elbows, the bar at shoulder height, and both hands with palms-down geometry",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with the head and neck connected",
+    "both upper arms remain close to the torso while both elbows flex",
+    "both feet stay shoulder-width and planted while only the forearms curl"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans both hands at shoulder height with balanced plates"
+  ],
+  "load_path_en": "Both hands support the bar through the flexed forearms while the upper arms stay fixed and the load transfers through the upright torso into both planted feet.",
+  "must_show_en": [
+    "the bar at shoulder level",
+    "both elbows pinned near the torso with both forearms flexed",
+    "a straight barbell and both planted feet"
+  ],
+  "must_not_show_en": [
+    "palms-up supinated grip or elbows swinging forward",
+    "a bar passing through the hands, arms, or neck",
+    "a shoulder raise, front raise, or missing forearm"
+  ],
+  "confusion_set_en": [
+    "a regular supinated barbell curl",
+    "a reverse triceps extension",
+    "a barbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a readable palms-down reverse grip and keep both upper arms stationary beside the torso so the curl is not mistaken for a front raise."
+}

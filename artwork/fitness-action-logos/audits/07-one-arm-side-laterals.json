@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-side-laterals.png",
+  "image_sha256": "d953efb768d7f9c4fca92132eced223f19c5dc91ff08e8837805b9d3b6cac6b6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-arm dumbbell side lateral at shoulder height with the opposite hand braced on an incline bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm has a slight elbow bend and reaches laterally parallel to the floor; the torso leans subtly away from the support without swinging."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell is connected to the raised hand, while the other hand visibly grips the distinct incline bench."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing three-quarter body, bench support, horizontal dumbbell path, and planted feet share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the hand, wrist, soft elbow, and shoulder while the support hand and feet stabilize against the bench and floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the raised arm, dumbbell, support hand, bench, torso, and feet individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simple dumbbell, bench geometry, white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single lateral dumbbell, support bench, planted stance, and separate arms remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, second weight, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder-height lateral path and bench brace distinguish this from a front raise, upright row, two-arm lateral, and shoulder press."
+    }
+  }
+}

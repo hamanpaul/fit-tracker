@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-dumbbell-bench-press.png",
+  "image_sha256": "f05f8b74f12d371cd6609f343807f492885cc2a9506f55693fc4ae74bf8a635b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-arm dumbbell bench press at top lockout: one dumbbell is directly above the chest while the athlete lies supine on a flat bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable; the free arm is separate and empty."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded shoulder, elbow, wrist, and hand form one nearly straight vertical press path, while the head, back, hips, knees, and ankles remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell is connected to the loaded hand, the flat bench supports the head, back, and hips, and no second weight or rack appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, flat bench, vertical dumbbell path, and two floor contacts share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path runs from the dumbbell through the loaded hand, wrist, nearly straight elbow, and shoulder into the supported torso, bench, and planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the dumbbell, loaded arm, free arm, bench, head, body, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, dumbbell, flat bench, restrained white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single dumbbell over the chest, flat bench, supine body, free arm, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradients, shadows, watermark, border, second dumbbell, floor-only pose, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-dumbbell vertical press over a flat bench distinguishes this from a two-arm press, floor press, flye, and standing overhead press."
+    }
+  }
+}
