@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-isometric-neck-exercise-front-and-back.png",
+  "image_sha256": "f7740e6c9cc6c0887a63cabe418948e31beff943d8b670a13f0102d4a0fcca34",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The selected front-resistance phase is shown at 1254px: an upright figure with both hands symmetrically pressing the front forehead and a neutral head; the hand-to-head cue remains at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, neck transition, torso, both arms/hands, both legs, and both feet are complete; bilateral symmetry remains readable in the small-size review."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Head stays level and centered, neck is neutral, both elbows bend outward, wrists meet the forehead, and shoulders remain relaxed without a side bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both palms are the only resistance contacts on the forehead."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing head, symmetric hands, shoulders, torso, and planted stance share one consistent frontal perspective at original and 128px sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms visibly contact the forehead symmetrically while elbows and forearms oppose the head; both feet ground the stationary posture."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White finger and palm contours identify two separate hand contacts at the head, and white shoulder gaps prevent arm/neck merging in both reviews."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Round featureless head, bold black silhouette, restrained white separators, and plain white square canvas match the batch style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the paired forehead contacts, outward elbows, neutral upright body, and planted feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither pixel review contains text, color, gradient, shadow, malformed glyph, split scene, or extraneous equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Symmetric front forehead contact and neutral head distinguish this front phase from side press, hands-behind-head, neck flexion, or the separate rear-resistance phase."
+    }
+  }
+}

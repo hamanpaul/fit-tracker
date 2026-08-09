@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up-wide.png",
+  "image_sha256": "b5cb5382bcc6e6eedb4297c4f66821aa29f2cf7c87134034041c3bb2177e390f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the athlete is lowered toward the same elevated platform with both hands visibly wide on its top edge and both feet on the lower floor; the 128px review preserves the wide incline push-up read."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms, both hands, both legs, and both feet are separately readable in the original and remain complete in the 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and flared, shoulders are below the platform edge, and the trunk-to-feet line stays straight without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The rectangular bench/platform has one continuous top contact edge and two visible front planes; both hands touch that same edge."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The platform top and front face, body axis, and hand contacts share one coherent three-quarter view at original size and at 128px."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Load contacts are explicit at both hands on the elevated edge and both planted feet on the floor; no hand or foot floats."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the near arm, far arm, torso, hands, and platform edge legible with no limb merging at either review size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold smooth black silhouette, round featureless head, restrained white separators, and plain white square canvas match the accepted batch series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the elevated edge, wide hand placement, lowered chest, straight body, and floor feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show only a clean black-and-white icon; no text, glyphs, color, gradient, shadow, or malformed artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The elevated hand edge plus floor feet and markedly wide grip separate this icon from floor push-up, incline bench dip, kneeling push-up, and close-grip variants."
+    }
+  }
+}

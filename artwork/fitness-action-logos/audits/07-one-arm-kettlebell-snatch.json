@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-snatch.png",
+  "image_sha256": "cae3aa43977c96210ecce91186645fecbb18122a742d47de1878cf866a99fa90",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a final one-arm kettlebell snatch lockout: a fully extended standing body with exactly one kettlebell directly overhead in one straight arm."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded elbow is straight, hips and knees are extended, both feet are side by side, and the torso stays tall without a split or dip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell body and loop handle are continuously connected to the overhead hand; it is above the shoulder rather than at the rack."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front standing body, vertical arm, outside-shoulder load, head gap, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path runs from the kettlebell through the wrist, locked elbow, shoulder, tall torso, hips, and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the overhead forearm clear of the head and kettlebell and separate the free arm and legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simple kettlebell, white separation, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead kettlebell, straight arm, head gap, feet-together stance, and free arm remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, rack pause, detached weight, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The non-split full-extension overhead lockout distinguishes this from a clean, swing, jerk, push press, and shoulder-rack catch."
+    }
+  }
+}

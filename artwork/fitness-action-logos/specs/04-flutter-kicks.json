@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-flutter-kicks",
+  "slug": "flutter-kicks",
+  "display_name_zh": "徒手-打水踢腿",
+  "exercise_en": "flutter kicks",
+  "variant_en": "prone flat-bench alternating flutter kick with the right leg raised",
+  "phase_en": "single alternating kick with the right leg raised and the left leg lowered",
+  "view_family": "side",
+  "view_description_en": "a side view that shows the hips at the edge of the flat bench, both hands gripping the front edge, the right leg lifted above hip level, and the left leg lowered below it with both feet visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and lower abdomen rest at the edge of the flat bench while the torso stays prone and supported by both arms",
+    "the right leg is straight and lifted above the hip line while the left leg is straight and lowered below it",
+    "both knees remain extended with both ankles and feet separated in the alternating kick",
+    "both hands grip the front edge of the bench with the elbows softly bent and the head aligned with the spine"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the prone torso and ends beneath the hips",
+    "both hands visibly hold the front edge of the bench while the legs extend beyond the end",
+    "no weight, cable, or pool object is present; the bench is the only support"
+  ],
+  "load_path_en": "The bench and both hands support the prone torso at the hip edge, while the glutes and hamstrings alternate the straight right and left legs through a small flutter range with both feet unsupported.",
+  "must_show_en": [
+    "the right straight leg raised and the left straight leg lowered in one alternating phase",
+    "both feet and ankles visible beyond the bench end",
+    "both hands gripping the bench edge with the prone hips supported"
+  ],
+  "must_not_show_en": [
+    "both legs moving together like a bilateral leg raise or a bent-knee kick",
+    "a swimming pool, kickboard, resistance band, or a standing movement",
+    "feet touching the floor, a missing hand, a bench under the legs, or motion lines"
+  ],
+  "confusion_set_en": [
+    "a prone straight-leg raise",
+    "a reverse hyperextension",
+    "a swimming flutter kick",
+    "a bench leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one small alternating kick only: right straight leg high, left straight leg low, both feet beyond the bench, and both hands gripping the edge. Do not add water, motion lines, or a second figure.",
+  "source_exercise_id": "Flutter_Kicks"
+}

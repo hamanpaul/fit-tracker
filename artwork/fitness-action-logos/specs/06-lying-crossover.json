@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-crossover",
+  "slug": "lying-crossover",
+  "source_exercise_id": "Lying_Crossover",
+  "display_name_zh": "徒手-交叉(臥姿)",
+  "exercise_en": "partner-assisted lying crossover",
+  "variant_en": "supine crossed-leg hip crossover isometric with partner resistance",
+  "phase_en": "isometric hold with one bent leg crossed over the body and the crossed knee near the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter top-front floor view centered on the supine athlete, the one bent crossed leg, the straight supporting leg, and two minimal external partner contacts",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the main athlete lies supine with the torso and pelvis supported on the floor and both arms resting beside the body",
+    "one leg stays extended along the floor while the other hip crosses inward with the knee bent toward the opposite side",
+    "one helper hand steadies the athlete's shoulder and a second helper hand controls the crossed knee without showing a second full body"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the athlete's back, pelvis, and extended leg",
+    "two simplified partner hand contacts provide resistance at the shoulder and crossed knee with no machine, strap, or other equipment"
+  ],
+  "load_path_en": "The athlete attempts to lift the crossed knee against the partner's knee contact while the partner's shoulder contact and the floor stabilize the supine trunk",
+  "must_show_en": [
+    "both of the athlete's arms and both legs",
+    "one clearly bent leg crossed over the body with its knee near the floor",
+    "one distinct helper hand at the shoulder and one distinct helper hand at the crossed knee"
+  ],
+  "must_not_show_en": [
+    "a second complete person or extra legs",
+    "both knees bent in a butterfly stretch",
+    "a seated twist, a prone twist, or a cable rotation",
+    "helper hands gripping the ankle instead of the shoulder and knee contacts"
+  ],
+  "confusion_set_en": [
+    "a supine figure-four stretch",
+    "a lying bent-leg groin stretch",
+    "a seated spinal twist"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one main athlete only; use exactly two small external helper hand contacts, one on the shoulder and one on the crossed knee, while keeping the straight leg and both athlete arms visible."
+}

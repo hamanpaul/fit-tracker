@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-dumbbell-triceps-extension.png",
+  "image_sha256": "fb57ce108b466ff2220b2c8c6b2d50a980e098bc520b785404e3116631787596",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Two neutral dumbbells are held beside the ears with tucked elbows while the figure lies head-low on a decline bench, identifying the decline dumbbell triceps extension."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands at the dumbbell handles, two complete dumbbells, two legs, and secured feet with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay close and vertical, both elbows point forward, both forearms fold beside the ears, and the decline-supported body is coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand meets one complete dumbbell handle and both dumbbell heads remain connected; the decline bench and foot restraint support the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The dumbbells, arms, head, decline pad, roller, and frame use one consistent three-quarter elevated projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both dumbbells connect through the hands and triceps while the back meets the pad and both lower legs meet the elevated restraint."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two dumbbells, hands, tucked elbows, head, bench, roller, and both legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the series black rounded silhouette, featureless head, restrained white cuts, plain white background, centered square canvas, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the pair of dumbbells beside the ears, tucked arms, decline angle, and secured foot end remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or dumbbell resting on the forehead."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two neutral dumbbells beside the ears with fixed tucked elbows distinguish this from a decline press, EZ-bar extension, or shoulder press."
+    }
+  }
+}

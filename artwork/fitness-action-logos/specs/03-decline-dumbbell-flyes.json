@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-dumbbell-flyes",
+  "source_exercise_id": "Decline_Dumbbell_Flyes",
+  "slug": "decline-dumbbell-flyes",
+  "display_name_zh": "啞鈴-飛鳥(下斜)",
+  "exercise_en": "decline dumbbell flyes",
+  "variant_en": "double-dumbbell chest fly on a declined bench with a slight elbow bend",
+  "phase_en": "the bottom stretch with both arms opened wide in one shoulder arc and both dumbbells lowered to the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front elevated view that shows the declined bench, both dumbbells separated wide, slightly bent elbows, and the secured legs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head remains lower than the secured feet on the decline bench",
+    "both arms open symmetrically from the shoulders with only a small fixed bend in each elbow",
+    "the upper back and pelvis stay supported while the feet remain held at the bench foot end"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the palms facing each other",
+    "the two dumbbells travel on a wide arc to opposite sides of the chest and stay separate",
+    "the declined bench and leg restraint are visible below the body"
+  ],
+  "load_path_en": "The dumbbells load both hands and shoulders through the open arc while the upper back is supported by the decline bench and the secured legs prevent sliding toward the head.",
+  "must_show_en": [
+    "two dumbbells far apart at the bottom of a wide chest-fly arc",
+    "slightly bent elbows that remain consistent rather than pressing",
+    "a clear decline bench angle and both legs secured"
+  ],
+  "must_not_show_en": [
+    "elbows deeply bent in a dumbbell press",
+    "straight locked elbows, dumbbells touching together, or palms facing forward",
+    "a flat or incline bench, a cable crossover, or one missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a decline dumbbell bench press",
+    "an incline dumbbell fly",
+    "a standing cable crossover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the wide symmetric arc and the palms-facing-in dumbbells clearly; keep the elbows slightly bent, the weights apart, and the decline foot restraint in frame."
+}

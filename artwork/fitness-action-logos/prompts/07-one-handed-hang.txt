@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a supported one-arm hang, specifically the one-handed hang with feet supported.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static partial hang with one pronated hand overhead on the bar and both feet lightly supported on a step from a clear front view of an elongated athlete holding a chin-up bar with one overhead hand while both feet rest lightly on a low step. The body must be anatomically coherent and mechanically believable. Body mechanics: the body lengthens below the bar with one shoulder elevated toward the gripping hand, the free arm hangs separately and does not touch the bar, and both feet remain on a floor step to provide the source-described partial assistance. Equipment geometry: one hand grips a horizontal chin-up bar with a pronated palm, the bar spans two supports above the head and remains clear of the neck, and a low step or floor contact supports both feet beneath the hanging body. Load and contact path: Most body weight transfers from the bar through one pronated hand, wrist, elbow, and shoulder into the torso while the step and both feet provide the remaining assisted support.
+
+Identity cues that must remain visible: one overhead pronated hand gripping the bar, an elongated body with a distinct free arm and both feet lightly on a step, and the complete horizontal bar above the head and the assisted contact below. The icon must be recognizable as a supported one-arm hang within three seconds and must not be confused with a one-arm chin-up, a standard pull-up, a dead hang with both hands, and a one-arm lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two hands on the bar, a towel-assisted chin-up, or a fully unsupported flying body, an overhand row, seated pulldown, or bar passing through the head, and a missing step or one foot floating without source-supported contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep this as the source-described assisted hang: one pronated hand bears most of the load, the free arm is separate, and both feet visibly rest on a low step rather than floating.

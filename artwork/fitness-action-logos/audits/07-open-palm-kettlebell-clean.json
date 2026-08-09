@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-open-palm-kettlebell-clean.png",
+  "image_sha256": "82aeb8de1bfcccc278bba96e63709c3cc443ec365f2dfdefa89725bfe164042d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an open-palm kettlebell clean catch: one kettlebell ball is supported at chest height across two open palms with the handle released above it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are extended, torso upright, forearms are held separately in front of the chest, and both palms are visibly open beneath the ball."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell ball and its single loop handle remain one connected object; the ball contacts both open palms while neither hand encloses the handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front upright body, chest-height ball, released handle, separate forearms, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell load transfers from the ball through both open palms, wrists, forearms, elbows, shoulders, upright torso, and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the head, handle, ball, both open palms, separate forearms, torso, and legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simplified kettlebell, restrained white cuts, plain background, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two open palms, chest-height ball, handle above it, upright torso, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, closed grip, detached ball, second weight, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball-across-two-open-palms catch distinguishes this from a conventional closed-grip clean, one-arm open-palm clean, front raise, swing, and snatch."
+    }
+  }
+}

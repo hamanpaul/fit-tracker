@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-floor-press",
+  "slug": "one-arm-floor-press",
+  "source_exercise_id": "One_Arm_Floor_Press",
+  "display_name_zh": "槓鈴-地板臥推(單手)",
+  "exercise_en": "barbell floor press",
+  "variant_en": "one-arm barbell floor press",
+  "phase_en": "bottom press position with one neutral-grip barbell held above the chest and the loaded elbow touching the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a supine body on the floor with one hand holding a transverse barbell above the chest and one elbow grounded",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the back and hips lie on the floor with both knees bent and both feet planted",
+    "the loaded upper arm is near the floor with the elbow contacting the ground at the bottom range",
+    "the free hand rests separately beside the body without touching the bar"
+  ],
+  "equipment_cues_en": [
+    "one hand holds the center of a straight barbell in a neutral grip above the chest",
+    "matching plate stacks remain aligned at both bar ends in the three-quarter view",
+    "the floor visibly supports the loaded elbow and there is no bench beneath the body"
+  ],
+  "load_path_en": "The barbell load travels from both plate stacks through the shaft and one neutral hand, wrist, elbow, and shoulder into the upper torso while the back, hips, and feet transfer support to the floor.",
+  "must_show_en": [
+    "one transverse barbell above the chest with one hand gripping it",
+    "the loaded elbow touching the floor and both knees bent with feet planted",
+    "the free hand separated beside the body and both plate ends aligned"
+  ],
+  "must_not_show_en": [
+    "a bench beneath the body or a two-handed bench press",
+    "a dumbbell, flye, or bar passing through the head and neck",
+    "a barbell floating away from the hand or a missing floor contact"
+  ],
+  "confusion_set_en": [
+    "a one-arm dumbbell floor press",
+    "a barbell bench press",
+    "a one-arm dumbbell flye",
+    "a floor pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the unusual one-arm barbell contract coherent: show one hand at the bar center, both bar ends on the same transverse shaft, one elbow grounded on the floor, and no bench."
+}

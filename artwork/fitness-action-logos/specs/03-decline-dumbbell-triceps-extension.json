@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-dumbbell-triceps-extension",
+  "source_exercise_id": "Decline_Dumbbell_Triceps_Extension",
+  "slug": "decline-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(下斜)",
+  "exercise_en": "decline dumbbell triceps extension",
+  "variant_en": "lying double-dumbbell triceps extension on a declined bench with elbows tucked",
+  "phase_en": "the bottom extension position with both neutral dumbbells beside the ears and the upper arms held vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front elevated view that shows the head-low decline bench, both tucked elbows, two dumbbells near the ears, and the secured legs",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper arms stay vertical and close to the head while only the forearms fold",
+    "both elbows point forward and remain fixed as the dumbbells descend beside the ears",
+    "the back and pelvis stay supported by the decline bench with both legs secured"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the palms facing each other",
+    "both dumbbells descend in parallel toward the ears without touching the head",
+    "the declined bench and foot-end restraint are visible and connected to the body"
+  ],
+  "load_path_en": "The two dumbbells load the hands and triceps as the forearms fold; the fixed upper arms and shoulders transfer the force into the decline bench while the secured feet resist sliding.",
+  "must_show_en": [
+    "two separate dumbbells beside the ears with both elbows tucked",
+    "vertical upper arms and bent forearms in a triceps-extension topology",
+    "a head-low decline bench with both legs secured"
+  ],
+  "must_not_show_en": [
+    "a dumbbell press with elbows moving out to the sides",
+    "one dumbbell, a hammer curl, or weights resting on the forehead",
+    "a flat bench, standing extension, or unsecured lower body"
+  ],
+  "confusion_set_en": [
+    "a decline close-grip bench press",
+    "a decline EZ-bar triceps extension",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both dumbbells parallel beside the ears, with the upper arms vertical and elbows tucked; the decline angle and secured feet must be unmistakable."
+}

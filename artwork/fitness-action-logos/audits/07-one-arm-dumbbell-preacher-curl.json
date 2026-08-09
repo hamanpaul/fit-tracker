@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-dumbbell-preacher-curl.png",
+  "image_sha256": "e96402f5716021132d5e13073d200dafbd1e79502fbbb02a1dcdb4d109600466",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-arm dumbbell preacher curl at top contraction with the loaded forearm curled toward the shoulder over a preacher pad."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded upper arm and elbow lie along the angled pad while the forearm flexes upward; the free arm remains relaxed and separate."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One connected dumbbell is held in the loaded hand at shoulder height; the pad and support frame form a continuous stable structure beneath the arm."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front seated body, angled pad, dumbbell, support frame, and feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path runs from the dumbbell through the gripping hand, wrist, flexed elbow, supported upper arm, and shoulder into the stable torso and seat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the dumbbell, loaded arm, pad, free arm, knees, and support frame readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, dumbbell, preacher pad, white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single dumbbell, curled arm, angled pad, free arm, and support frame remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, second dumbbell, detached pad, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The elbow-on-preacher-pad topology and shoulder-height curl distinguish this from a concentration curl, incline curl, hammer curl, press, and triceps extension."
+    }
+  }
+}

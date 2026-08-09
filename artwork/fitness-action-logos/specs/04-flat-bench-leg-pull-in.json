@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-flat-bench-leg-pull-in",
+  "slug": "flat-bench-leg-pull-in",
+  "display_name_zh": "徒手-收腿(平凳)",
+  "exercise_en": "flat bench leg pull-in",
+  "variant_en": "supine bent-knee pull-in from the end of a flat bench",
+  "phase_en": "top contraction with both knees drawn near the chest",
+  "view_family": "side",
+  "view_description_en": "a side view that shows the flat bench under the head and upper back, the pelvis near the bench end, both hands gripping the bench, both thighs folded toward the chest, and both feet airborne",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and pelvis remain supported by the flat bench while the legs extend beyond its end",
+    "both hips and knees are flexed so both thighs draw toward the abdomen and both shins fold back",
+    "both hands grip the bench edges or rest under the glutes to stabilize the pelvis",
+    "both feet remain off the floor with the knees and ankles clearly separated"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the torso and ends beneath the pelvis while both legs project beyond the end",
+    "both hands visibly contact the bench or the floor-level support under the glutes rather than a hanging bar"
+  ],
+  "load_path_en": "The bench and both hands stabilize the pelvis and upper body, while the abdominal and hip-flexor contraction draws both thighs and knees toward the chest with both feet unsupported in the air.",
+  "must_show_en": [
+    "both knees near the chest with both hips and knees flexed",
+    "both hands stabilizing against the flat bench and both feet off the floor",
+    "the legs extending beyond the bench end and the torso supported by the bench"
+  ],
+  "must_not_show_en": [
+    "straight-leg elevation like a lying leg raise",
+    "a hanging knee raise, exercise-ball pull-in, or a seated tuck on the bench",
+    "feet touching the floor, missing hand support, a bench under the knees, or a rounded neck pull"
+  ],
+  "confusion_set_en": [
+    "a flat bench lying leg raise",
+    "a reverse crunch on the floor",
+    "a hanging knee raise",
+    "an exercise ball pull-in"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bent-knee top contraction only: both knees approach the chest while both feet stay airborne beyond the bench. Keep both hands and the bench contact visible so the pose cannot read as a floor crunch or leg raise.",
+  "source_exercise_id": "Flat_Bench_Leg_Pull-In"
+}

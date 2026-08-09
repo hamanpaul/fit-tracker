@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-wrist-pull",
+  "slug": "side-wrist-pull",
+  "source_exercise_id": "Side_Wrist_Pull",
+  "source_index": 36,
+  "batch": 9,
+  "display_name_zh": "側手腕拉",
+  "exercise_en": "side wrist pull",
+  "variant_en": "standing assisted left-arm cross-body wrist pull",
+  "phase_en": "end-range left-arm cross-body stretch with the left elbow straight and the right hand holding the left wrist at shoulder height",
+  "view_family": "front",
+  "view_description_en": "a direct front view of an upright subject with the straight left arm crossing the body at shoulder height and the right hand visibly gripping the left wrist",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands with both feet planted and the shoulders relaxed",
+    "the left arm crosses the midline and gradually lifts to shoulder height with the left elbow straight",
+    "the right hand holds the left wrist from below and draws the left arm across the body",
+    "the torso remains square without a side bend or shoulder shrug"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; the right hand-to-left wrist grip is the only load/contact interface"
+  ],
+  "load_path_en": "The right hand applies a controlled pull to the straight left wrist, transmitting stretch through the left forearm and shoulder while both feet stabilize the square torso.",
+  "must_show_en": [
+    "the left arm straight and crossing the body at shoulder height",
+    "the right hand visibly holding the left wrist",
+    "relaxed shoulders and a square upright torso",
+    "both planted feet and the two-arm contact geometry"
+  ],
+  "must_not_show_en": [
+    "a bent left elbow or a wrist curl with a weight",
+    "a free left wrist with no right-hand grip",
+    "a head tilt or side-neck pull",
+    "a torso side bend replacing the cross-body wrist pull"
+  ],
+  "confusion_set_en": [
+    "a cross-body shoulder stretch",
+    "a side neck stretch",
+    "a standing biceps stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the right hand clasping the straight left wrist explicit at shoulder height; keep the torso square and shoulders down so the wrist-assisted cross-body pull is distinct from a generic shoulder stretch or neck stretch."
+}

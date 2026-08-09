@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-face-up-plate-neck-resistance.png",
+  "image_sha256": "b3bdf98221286396ba2cd1ab8c0a82c871360660239b97743435c0b1eb1b643d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥於 flat bench、頭與頸伸出端部、單一 plate 位於額頭，三秒內可辨 face-up plate neck resistance；128px 仍保留 forehead plate。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂、雙腿與雙腳完整，頭頸在 bench end 外，未見多肢或多餘重量。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "背部、骨盆與腿貼 bench，頭頸小幅向下伸展；plate 接觸前額而非後腦，身體鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "單一 round plate 位於額頭並與頭部接觸，flat bench 支撐背/骨盆/腿，沒有 cable、槓或機架穿過臉頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰臥人體、bench、頭頸與 plate 在同一三分之四前側投影，plate 位於額頭前方而非背後。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "plate 對額頭施加負荷，頸部控制小幅 extension，bench 承載穩定身體；接觸點清楚。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "額頭 plate、頭、bench edge 與雙臂用白色輪廓分開，沒有遮住整個面部輪廓。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色 flat bench/plate 剪影、白底與 face-down 配對圖示一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨仰臥直體、頭出端部與額頭 plate。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層或陰影；plate ring、bench legs 與輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "仰臥方向與 plate 在額頭而非後腦，區別 face-down plate neck resistance、supine crunch 與 barbell bench press。"
+    }
+  }
+}

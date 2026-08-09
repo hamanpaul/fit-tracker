@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-neck-stretch.png",
+  "image_sha256": "e4d943151dc36225221573c71994f9aea6944dac40ee4ffaa5a170f39e9d038f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure with the right arm bent over the head to contact its right side, the opposite arm hanging, and the head tipped toward that shoulder, reading as an assisted lateral neck stretch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and both planted feet are visible; the assisting hand and hanging arm are not duplicated or missing."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right elbow flexes above the head to reach the head side, the shoulders remain low, and the neck tilt is lateral without a torso bend or impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only head contact is the subject's right hand and both feet provide floor support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body, head, arm-to-head contact, and planted feet share one frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right hand visibly contacts the right side of the head while both feet stabilize the vertical torso and the left arm hangs free."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White neck and arm separation leaves the head, assisting forearm, hand contact, hanging arm, legs, and feet distinguishable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image maintains the established rounded black silhouette, featureless head, white cuts, plain background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the hand-over-head contact, lateral head offset, relaxed hanging arm, upright torso, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome anatomy with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The head-side hand contact with level shoulders and vertical torso distinguishes this from a shoulder stretch, shoulder raise, or standing side bend."
+    }
+  }
+}

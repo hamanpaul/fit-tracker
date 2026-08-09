@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a intermediate hip flexor and quad stretch, specifically the prone strap-assisted unilateral hip flexor and quadriceps stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held end range with one knee flexed, the working thigh lifted off the floor, and both hands pulling the foot strap from a three-quarter rear floor-level view that separates the prone torso, grounded opposite leg, lifted bent knee, and strap held by both hands. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies prone with the chest and opposite leg grounded on the floor, the working knee bends while the hip extends so the thigh and knee lift visibly off the floor, and both hands reach back to hold the strap while the spine stays controlled rather than arching. Equipment geometry: a belt, rope, or band loops continuously around the working foot, both hands pull the strap toward the shoulders and the strap stays taut, and the floor supports the prone torso and the opposite leg. Load and contact path: Both hands tension the strap around the bent working foot to draw the heel toward the body, stretching the hip flexor and quadriceps while the floor supports the torso and opposite leg.
+
+Identity cues that must remain visible: one bent knee and thigh lifted off the floor, both hands holding a taut strap connected to the working foot, and the prone torso and opposite leg grounded on the floor. The icon must be recognizable as a intermediate hip flexor and quad stretch within three seconds and must not be confused with a prone quadriceps stretch, a quadruped donkey kick, and a prone hip extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a donkey kick, straight-leg rear raise, or both knees grounded, a supine position, standing lunge, or disconnected strap, and a fully flat working thigh with no hip extension; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the working knee bent and lifted with the thigh off the floor while both hands pull the taut foot strap; keep the opposite leg and prone torso grounded.

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell split jerk, specifically the one-arm kettlebell split jerk.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead split catch with one leg forward and one leg back beneath the locked kettlebell from a three-quarter front view that clearly separates the forward and rear legs beneath one overhead kettlebell. The body must be anatomically coherent and mechanically believable. Body mechanics: the loaded arm is locked overhead while the torso stays upright, one knee is bent forward and the other leg reaches back in a clear split stance, and both feet remain planted on separate front-to-back contact points and the free arm stays separate. Equipment geometry: one kettlebell is held in one hand at full overhead lockout, the handle, hand, forearm, and shoulder align above the split stance, and the kettlebell remains clear of the head and does not touch the free hand. Load and contact path: The kettlebell is driven from the shoulder rack through the loaded arm to overhead while the body receives the load by splitting front-to-back and transferring support through both planted feet.
+
+Identity cues that must remain visible: one kettlebell overhead in a locked arm, one clearly forward leg and one clearly rear leg with bent knees, and an upright torso, two separate feet, and a clear head-to-weight gap. The icon must be recognizable as a kettlebell split jerk within three seconds and must not be confused with a one-arm kettlebell split snatch, a one-arm kettlebell jerk, a one-arm kettlebell push press, and an overhead lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: feet together or a side-to-side lateral stance, a kettlebell held at the shoulder or a straight no-catch press, and a two-handed weight, a barbell, or a weight passing through the head; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one compact split-jerk receiving phase only: front and rear feet must be visibly separated, knees bent under an upright torso, and the kettlebell locked overhead from a shoulder drive.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-deadlift-with-bands",
+  "source_exercise_id": "Deadlift_with_Bands",
+  "slug": "deadlift-with-bands",
+  "display_name_zh": "槓鈴-硬舉(彈力帶)",
+  "exercise_en": "deadlift with bands",
+  "variant_en": "conventional barbell deadlift with short bands looped over the bar and trapped under both feet",
+  "phase_en": "the bar just below the knees during the upward pull with the hips driving forward and both bands stretched vertically",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows both hands on one barbell, the hinged torso, both shins, the bar ends, and two taut bands descending beneath the feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the back stays braced and flat while the hips and knees extend together",
+    "both shins remain behind the bar path as the shoulders stay slightly ahead of the bar",
+    "both feet are planted under the hips and the bar rises close to the legs"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans both hands with both sleeves and plates on a coherent transverse axis",
+    "a short band loops over each side of the bar and each band strand visibly passes beneath the corresponding planted foot",
+    "the two bands remain taut from the bar toward the floor with no strand crossing through either leg or the torso"
+  ],
+  "load_path_en": "The bar and bands load both hands, shoulders, hips, and spine; band tension travels from the bar through two foot anchors into the floor as the legs and hips drive the deadlift.",
+  "must_show_en": [
+    "both hands gripping one barbell just below the knees",
+    "two separate taut bands attached to the bar and visibly trapped beneath both feet",
+    "a close bar path, braced hinge, both feet, and both bar ends"
+  ],
+  "must_not_show_en": [
+    "a band-only deadlift with no barbell",
+    "bands floating beside the feet or passing through the legs",
+    "a rounded back, a squat with the bar in front, or an unanchored band"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a rack pull",
+    "a banded good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The band identity is mandatory: show two continuous strands attached to the bar and visibly entering beneath the left and right soles; keep the bar close to the shins and preserve both bar ends."
+}

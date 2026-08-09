@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-close-grip-bench-to-skull-crusher.png",
+  "image_sha256": "dd24b0b4f0f5b804ae49b6c92abeec1c7383f1b6499b4b510a43e97badd793d9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure lies head-low on a decline bench with both hands close on one bar and the bar folded toward the forehead in the tucked-elbow extension phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two legs secured at the foot end, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay vertical and close, the elbows tuck forward, the forearms fold toward the forehead, and the decline-supported hips and knees are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell remains connected to both close hands and both loaded ends; the bench back and foot roller support the same body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, head, body, decline pad, plate ends, and foot restraint share one elevated three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar sits just above the forehead in the extension path, the shoulders and back meet the bench, and both legs meet the elevated restraint."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the close hands, both forearms, forehead clearance, bar ends, bench edge, and secured legs distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series black rounded pictogram treatment, featureless head, white cuts, white background, centered square composition, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-low bench, close bar grip near the head, tucked elbows, plate ends, and secured feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or bar-through-head artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The close grip plus bar-near-forehead skull-crusher phase on a decline bench separates this from a flat skull crusher or decline close-grip press."
+    }
+  }
+}

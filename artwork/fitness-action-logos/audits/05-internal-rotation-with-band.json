@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-internal-rotation-with-band.png",
+  "image_sha256": "0f6ac447a6cf0eba2b318007a49e9a672de9ede5a305662509735ec8dfa35bad",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px icon shows a standing one-arm band internal rotation with the working hand drawn across the abdomen; the post, band, and cross-body forearm still read at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Upright head, torso, both legs, the working arm, its hand, and the relaxed opposite arm are complete and separately readable in both pixel reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is flexed near 90 degrees and held at the rib line while the forearm travels inward across the abdomen; feet and knees remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight elastic band runs continuously from the post's elbow-height anchor to the working hand, with no second band or disconnected handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Post, anchor, band axis, body, and hand share one coherent standing/front three-quarter perspective; the band stays outside the body silhouette."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Band tension is visibly carried from the post through the continuous line to the hand while both feet remain planted and the elbow contact stays at the side."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines show the upper arm, forearm, hand, torso edge, and band without merging; 128px retains the elbow-to-rib relationship."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold monochrome figure, smooth post geometry, round head, restrained white separators, and white square background match the batch style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the post, one band, pinned elbow, inward forearm, and standing stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, malformed glyph, or stray equipment appears at original or 128px review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The fixed elbow and hand across the abdomen distinguish internal rotation from external rotation, a band curl, a row, and an unsupported arm swing."
+    }
+  }
+}

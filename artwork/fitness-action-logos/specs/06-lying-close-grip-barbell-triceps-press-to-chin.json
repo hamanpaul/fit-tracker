@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-close-grip-barbell-triceps-press-to-chin",
+  "slug": "lying-close-grip-barbell-triceps-press-to-chin",
+  "source_exercise_id": "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin",
+  "display_name_zh": "EZ槓-臥姿窄握三頭伸展至下巴",
+  "exercise_en": "lying close-grip barbell triceps press to chin",
+  "variant_en": "supine close-grip barbell triceps press with the bar lowered to the chin",
+  "phase_en": "bottom position with the narrow bar at chin level, elbows flexed, and upper arms stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the flat bench, the face and chin, the close bar grip, tucked elbows, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete lies supine on a flat bench with the head just beyond the bench end and both feet planted on the floor",
+    "both upper arms stay nearly vertical and close to the torso while both elbows remain tucked",
+    "both forearms bend down so the close-grip bar reaches chin level without crossing the face"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell or EZ bar with matching outer plates is held by both hands at a narrow shoulder-width grip",
+    "the bar has two visible ends on one transverse axis and remains in front of the chin with a clear face and neck gap",
+    "the flat bench supports the back and shoulders while the bar is free above the chest"
+  ],
+  "load_path_en": "Both hands control the bar through the flexed elbows and triceps, the bench and planted feet stabilize the body, and the bar load stays on the common transverse axis at chin level",
+  "must_show_en": [
+    "a close-grip bar lowered to chin level with both hands visibly contacting it",
+    "both tucked elbows and stationary vertical upper arms",
+    "the flat bench, the head beyond its end, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "the bar behind the head or touching the forehead",
+    "wide-grip elbows flaring outward",
+    "a cable, dumbbell, or overhead shoulder press",
+    "the bar crossing through the face, throat, or neck"
+  ],
+  "confusion_set_en": [
+    "a lying close-grip barbell triceps extension behind the head",
+    "a skullcrusher to the forehead",
+    "a lying cable curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar at the front of the chin rather than behind the crown, use a narrow grip with both elbows tucked, show both bar ends on one axis, and leave the face unobstructed."
+}

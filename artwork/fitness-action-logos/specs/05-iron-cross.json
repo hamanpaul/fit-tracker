@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-iron-cross",
+  "source_exercise_id": "Iron_Cross",
+  "slug": "iron-cross",
+  "display_name_zh": "啞鈴-鐵十字",
+  "exercise_en": "iron cross",
+  "variant_en": "standing dumbbell iron cross shoulder raise",
+  "phase_en": "top position with both arms extended horizontally at shoulder height and the dumbbells forming a cross with the upright body",
+  "view_family": "front",
+  "view_description_en": "a front view that shows the upright body, symmetric horizontal arms, both dumbbells, and both planted feet in a clear cross silhouette",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with the head over the torso and both feet planted",
+    "both shoulders abduct the arms straight out to shoulder height with elbows extended",
+    "the torso stays vertical without leaning or rotating as the arms form a cross"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand at the ends of the horizontal arms",
+    "the dumbbells align with the hands and remain level with the shoulders",
+    "no bench, cable, barbell, or support touches the standing body"
+  ],
+  "load_path_en": "Each dumbbell loads one hand through the straight arm and shoulder while the feet and upright torso stabilize the bilateral lateral raise.",
+  "must_show_en": [
+    "a clear cross silhouette with both arms horizontal and both dumbbells visible",
+    "both hands gripping separate dumbbells at shoulder height",
+    "an upright torso and both planted feet"
+  ],
+  "must_not_show_en": [
+    "arms raised overhead like a press or angled forward like a front raise",
+    "a seated flye, cable crossover, or barbell",
+    "one missing dumbbell, bent elbows, or a leaning torso"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a dumbbell front raise",
+    "a standing dumbbell flye"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the iron-cross silhouette literal: both straight arms extend horizontally from an upright torso at shoulder height with one dumbbell in each hand; do not angle the arms overhead or forward."
+}

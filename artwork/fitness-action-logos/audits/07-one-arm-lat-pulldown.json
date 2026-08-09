@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-lat-pulldown.png",
+  "image_sha256": "15bb497ff0374a5df9f8be47fa87d7b5f53a72ba54236abbc8524ca4195b6563",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated one-arm lat pulldown at bottom contraction: one handle is beside the upper chest and one loaded elbow is down beside the ribs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The athlete sits upright with a braced torso, loaded elbow pulled down, free hand separate on the thigh, and both thighs secured."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley, continuous cable, single handle, seat, and paired knee pad form one connected machine topology; the handle is held in one hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front seated body, vertical frame, pulley, cable, handle, seat, knee pad, and floor share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The stack drives the high pulley and cable, the cable pulls the handle into the loaded hand, and force travels through the elbow, shoulder, torso, pad, and seat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the cable, handle, loaded arm, free hand, thigh pad, machine frame, and legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, machine geometry, restrained white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the machine frame, high pulley, cable, single handle, seated body, and knee pad remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, disconnected cable, second handle, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single pronated handle at the upper chest and visible knee-pad machine distinguish this from a bilateral pulldown, cable row, pull-up, and high-pulley side bend."
+    }
+  }
+}

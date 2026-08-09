@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-floor-press",
+  "slug": "floor-press",
+  "display_name_zh": "槓鈴-地板臥推",
+  "exercise_en": "floor press",
+  "variant_en": "supine barbell floor press with tucked elbows",
+  "phase_en": "bottom pause with both upper arms contacting the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view from the foot end that shows the flat floor under the head and back, both elbows on the floor, both hands on one bar, both bar ends, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, and upper back rest directly on the floor with the torso braced",
+    "both elbows and upper arms contact the floor at the bottom while both elbows remain tucked toward the ribs",
+    "both hands grip the same bar above the lower chest or upper abdomen with both wrists stacked",
+    "both knees are bent and both feet are planted on the floor beyond the hips"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell spans both hands with matching plate stacks on both ends",
+    "the bar travels vertically above the lower chest or upper abdomen and does not need a bench",
+    "both hands remain visibly connected to the same bar while the plates share one transverse axis"
+  ],
+  "load_path_en": "The plates load the bar, the bar loads both hands and wrists, force travels through both tucked elbows and shoulders into the torso and floor, while both feet stabilize the pelvis on the same floor plane.",
+  "must_show_en": [
+    "both upper arms and elbows resting on the floor at the bottom pause",
+    "both hands gripping one bar above the lower chest or upper abdomen",
+    "both bar ends with matching plates and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a bench supporting the back, an overhead press, or a bar over the throat or face",
+    "elbows flared wide, one hand missing, or the bar floating without both grips",
+    "a bar through the neck, asymmetrical plate geometry, or feet lifting off the floor"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a dumbbell floor press",
+    "an overhead press",
+    "a close-grip floor press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the floor-press identity explicit: no bench, both upper arms paused on the floor, elbows tucked, and the loaded bar above the lower chest. Keep both plate stacks coherent in the three-quarter perspective.",
+  "source_exercise_id": "Floor_Press"
+}

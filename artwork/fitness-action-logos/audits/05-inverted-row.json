@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-inverted-row.png",
+  "image_sha256": "72f462cbcc6f42a3a7a5129575041c7312c917bb229aecf04b346fcfbb21e251",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the chest is pulled close to a waist-high fixed bar with a straight body and feet on the floor; wide hand placement and top contraction remain clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet are complete; white separators preserve the two legs in the small-size review."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and pulled behind the torso, shoulders are below the bar, trunk is straight, and heels remain aligned on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous horizontal bar is mounted between two rack uprights with visible brackets and feet; both hands contact that same bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, rack uprights, body line, hands, and floor feet use a coherent three-quarter-front perspective without a mixed equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Hand grips on the bar and heel contacts on the floor are explicit; the chest-to-bar pull path is visible through both flexed elbows."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contour gaps keep each hand, forearm, elbow, bar, torso, and leg distinct; the bar remains readable across the original and 128px icon."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, round head, sparse white anatomy lines, simple rack geometry, and clean white background match accepted series assets."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack pair, horizontal bar, wide grip, chest-up position, straight body, and floor feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both pixel views are clean black-and-white artwork with no text, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low fixed bar, horizontal body, wide overhand grip, and grounded heels separate this from pull-up, lat pulldown, seated row, and bent-over row."
+    }
+  }
+}

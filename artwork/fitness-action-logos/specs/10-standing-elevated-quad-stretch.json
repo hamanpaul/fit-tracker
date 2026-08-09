@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-elevated-quad-stretch",
+  "source_exercise_id": "Standing_Elevated_Quad_Stretch",
+  "slug": "standing-elevated-quad-stretch",
+  "display_name_zh": "股四頭肌伸展(站姿墊高)",
+  "exercise_en": "standing elevated quad stretch",
+  "variant_en": "rear-foot-on-step standing quad stretch",
+  "phase_en": "static hold with one bent leg resting behind on an elevated step",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing one planted support foot, the opposite knee bent behind with its foot on a low step, and the upright pelvis and torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the pelvis squared and the supporting foot planted",
+    "one knee remains slightly bent under the body while the opposite leg bends behind",
+    "the rear foot rests on the step by its instep or ball while the thigh points backward",
+    "both hips stay level without a lunge, kneel, or forward fold"
+  ],
+  "equipment_cues_en": [
+    "one low bench or step supports the elevated rear foot",
+    "the step has a clear top surface and stable base behind the standing body",
+    "the rear foot contacts the step while the support foot contacts the floor"
+  ],
+  "load_path_en": "Body weight travels through the planted support leg into the floor while the elevated rear foot transfers its contact into the step and the bent knee lengthens the quadriceps.",
+  "must_show_en": [
+    "one planted support foot and one bent rear leg",
+    "the rear foot visibly resting on a low step or bench",
+    "an upright torso with both legs and the elevated contact readable",
+    "a static stretch stance rather than a loaded leg curl"
+  ],
+  "must_not_show_en": [
+    "a machine leg curl, cable, dumbbell, or barbell",
+    "a forward lunge or kneeling quad stretch",
+    "both feet on the floor or the rear foot floating without support",
+    "a deep squat, torso fold, or seated posture"
+  ],
+  "confusion_set_en": [
+    "a standing leg curl",
+    "a standing hip flexor stretch",
+    "a split lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the elevated-quad cue unmistakable: one rear foot is visibly supported on a low step behind the body, the other foot is planted, the rear knee is bent, and the torso stays upright. Do not replace the step with a machine or lunge."
+}

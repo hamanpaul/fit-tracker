@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-press",
+  "source_exercise_id": "Standing_Dumbbell_Press",
+  "slug": "standing-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(站姿)",
+  "exercise_en": "standing dumbbell press",
+  "variant_en": "strict two-dumbbell overhead press",
+  "phase_en": "top lockout of a strict two-dumbbell overhead press",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both dumbbells overhead, both straight elbows, the upright torso, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains vertical with feet about shoulder-width apart",
+    "both arms reach straight overhead with the dumbbells stacked over the shoulders",
+    "both elbows are locked or nearly locked while the head stays between the arms",
+    "the knees and hips remain extended without a dip, lean, or split stance"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both hand contacts visible",
+    "both dumbbells finish overhead at matching height and remain separate",
+    "the two dumbbells follow parallel vertical press paths rather than moving sideways"
+  ],
+  "load_path_en": "Both dumbbell loads travel through the hands, straight arms, shoulders, and braced trunk into the evenly grounded feet.",
+  "must_show_en": [
+    "two distinct dumbbells held overhead",
+    "both hands, both straight elbows, and both shoulders",
+    "an upright strict stance with both feet grounded",
+    "parallel overhead lockout without leg drive"
+  ],
+  "must_not_show_en": [
+    "one dumbbell at the shoulder in an alternating press",
+    "a lateral raise, Arnold rotation, or front raise",
+    "a seated pose, torso lean, knee dip, or split stance",
+    "a barbell or a missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a standing alternating dumbbell press",
+    "a standing dumbbell lateral raise",
+    "a standing Arnold press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze a strict symmetrical lockout: both dumbbells are overhead at equal height, both elbows are straight, feet stay planted shoulder-width, and the torso remains vertical. Do not alternate arms, rotate into an Arnold press, or use leg drive."
+}

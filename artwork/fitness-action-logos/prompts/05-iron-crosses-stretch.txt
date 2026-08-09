@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a iron crosses stretch, specifically the prone alternating cross-body quadriceps and hip stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held cross-body position with one knee bent and the lower leg sweeping across the back toward the opposite hand from a three-quarter rear floor view that shows the prone torso, both arms extended to the sides, one bent leg crossing behind, and the opposite hand. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face down with both arms extended sideways and palms pressed into the floor, one knee flexes and the lower leg crosses behind the body toward the opposite hand, and the opposite leg stays extended on the floor while the chest and pelvis remain grounded. Equipment geometry: no external equipment is present; the floor is the only support, both palms and the extended leg maintain clear floor contact, and the crossing leg moves freely without a strap, bench, or cable. Load and contact path: The palms, chest, pelvis, and straight leg support the prone body against the floor while the bent leg rotates across the back to stretch the quadriceps and hip.
+
+Identity cues that must remain visible: both arms extended sideways with both palms on the floor, one clearly bent leg crossing behind toward the opposite hand, and the opposite leg, chest, and pelvis grounded. The icon must be recognizable as a iron crosses stretch within three seconds and must not be confused with a prone quadriceps stretch, a scorpion stretch, and a seated pigeon stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a supine twist, standing lunge, or seated pigeon stretch, both legs straight with no cross-body action, and a donkey kick, strap, or raised torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the prone torso and both palms grounded while one bent knee crosses behind the body toward the opposite hand; show the cross-body leg sweep, not a rear kick.

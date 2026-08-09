@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-bent-leg-groin.png",
+  "image_sha256": "44026f062d633719a13c6dbf264a36444a77565cef53a3b035319c92ecf0097f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素清楚呈現仰臥、雙膝外開、雙腳底在中線相貼與兩個外部膝部支撐手，三秒內可辨 partner-assisted lying bent-leg groin stretch；128px 仍保留蝴蝶腿形。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、軀幹、雙腿與雙腳可分辨；主體雙臂低位置於軀幹兩側，兩個 helper hands 以白色切線與主體分開，未見第二完整身體或多餘腿。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙髖外展、雙膝屈曲外開、雙踝與足底相對接觸；骨盆與背部貼地，helper contacts 位於膝外側而非拉扯踝部。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "此動作無器械；地面是背部與骨盆的唯一支撐，兩個外部手部接觸各自落在左右膝外側。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰臥三分之四俯視投影一致，雙腿、足底、骨盆與地面同一平面，helper hands 沒有改用另一視角。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "主體雙膝向內施力對抗兩個膝部手接觸，雙足底相貼並由地面穩定骨盆；接觸點連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "左右膝、相貼足底、兩隻 helper hands 與主體手臂有白色分隔，沒有把雙腿或手融合成單肢。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角剪影、白色分隔線、白底與安全留白與既有 batch-06 圖示一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨雙膝外開、足底相貼與兩側 helper contacts。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、顏色、陰影或場景；手指與輪廓沒有異常 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "足底相貼加雙膝外開及 helper knee resistance 足以區別 lying hip adduction、frog stretch 與單純 butterfly stretch。"
+    }
+  }
+}

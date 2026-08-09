@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a knee-to-chest stretch, specifically the one-knee-to-chest stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held stretch with one knee pulled to the chest while the opposite leg stays straight on the floor from a clean side view of a supine athlete holding one bent knee close to the chest with both hands. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and hips lie on the floor while one hip and knee flex toward the chest, both hands hold beneath the bent knee joint without pressing on the kneecap, and the opposite leg extends straight along the floor with the foot relaxed. Equipment geometry: no external equipment is used and the floor supports the back and straight leg, the two hands and bent knee form the only active contact used to create the stretch, and the extended leg remains separate from the pulled knee and torso. Load and contact path: The stretch force runs from both hands beneath the bent knee into the hip while the back, pelvis, and opposite straight leg transfer support to the floor.
+
+Identity cues that must remain visible: one knee clearly drawn toward the chest and held by both hands, the opposite leg fully extended along the floor, and a supine back and hips resting on the floor with no equipment. The icon must be recognizable as a knee-to-chest stretch within three seconds and must not be confused with a double knee-to-chest stretch, a lying straight-leg raise, a figure-four stretch, and a supine crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both knees pulled in, a seated knee hug, or a standing balance pose, a straight leg raise, figure-four shape, or abdominal crunch, and hands pressing directly on the kneecap or a floating pelvis; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one held stretch phase only: both hands support one bent knee under the joint, the opposite leg is long on the floor, and the back and pelvis remain grounded.

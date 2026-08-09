@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-leg-raises.png",
+  "image_sha256": "5db47077165ac9fc69ba56a6e3b92511dc8da0736fc540f3f195a54bedf3f4f8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing subject holding a chair with the left hand while the straight right leg is lifted laterally at hip height, clearly reading as a supported side leg raise."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with a visible chair hand contact, two legs, and both feet are present without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted left hip, knee, and ankle form a vertical support chain; the raised right leg is straight from hip through knee to foot, and the chair arm contact is anatomically reachable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single simple chair has a connected back, seat, and four legs; the subject's left hand visibly contacts the chair back while the raised leg remains separate from it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The chair seat, back, feet, and three-quarter body use one coherent floor-facing projection with no mismatched bar or machine geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted left foot and left hand on the chair visibly stabilize the upright pelvis while the right hip abducts the unsupported leg."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The chair hand, planted leg, raised leg, and both feet remain separated by white gaps at full size; the key contacts remain discernible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black pictogram, featureless head, white background, and restrained separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the chair, support hand, one planted leg, and one straight laterally raised leg remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The rendered pixels contain clean monochrome silhouette geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight side-raised leg, level pelvis, and explicit chair support distinguish this from a side kick, lateral lunge, or cable hip abduction."
+    }
+  }
+}

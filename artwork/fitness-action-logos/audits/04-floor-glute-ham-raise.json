@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-floor-glute-ham-raise.png",
+  "image_sha256": "d5f059b9eba46fe9e1c922e4b899c51dd1d33ffea0b996635bccaa96ea2e006a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom forward-lean phase of a floor glute-ham raise: both knees are down, the torso and thighs form one long diagonal line, and the ankles are secured behind the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two separate reaching arms and hands, paired bent thighs/knees, paired lower legs, and two anchored feet are represented without duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips remain extended rather than seated, both knees stay planted, the torso-thigh line leans forward, and both elbows bend only enough to reach the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low horizontal ankle anchor with two visible foot contact points secures both heels; the floor supports the knees and hands, and no bench or sliding platform appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side view keeps the anchor, paired ankles, knees, long body line, hands, and floor contacts in one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The low anchor and both knees define the base while the hamstrings and glutes resist forward rotation of the extended torso-thigh line; both hands approach the floor for balance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish both arms, the two knee/lower-leg paths, both ankle contacts under the anchor, and the torso from the floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white cuts, monochrome treatment, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the long forward-lean line, kneeling base, low ankle anchor, and two floor-reaching hands remain readable without becoming a push-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels contain no text, watermark, color, gradient, shadow, arrows, floating equipment, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The knees-down base, paired heel anchor, extended hips, and hand balance contact distinguish this from a Nordic curl, kneeling push-up, body saw, or floor hinge."
+    }
+  }
+}

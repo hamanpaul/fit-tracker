@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-deadlift-with-chains",
+  "source_exercise_id": "Deadlift_with_Chains",
+  "slug": "deadlift-with-chains",
+  "display_name_zh": "槓鈴-硬舉(附鐵鏈)",
+  "exercise_en": "deadlift with chains",
+  "variant_en": "conventional barbell deadlift with chain loops attached to both sleeves",
+  "phase_en": "the bar just past the knees while both chain loops lift from the floor and remain connected to the bar sleeves",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows the close bar path, both hands, both feet, both bar sleeves, and chain loops rising from the floor at each side",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains braced and hinged while the hips drive forward after the bar clears the knees",
+    "both knees and hips extend without the shoulders drifting behind the bar",
+    "both feet stay planted about hip width with the bar centered over the midfoot"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell spans both hands with clearly visible sleeves and loaded ends",
+    "one continuous heavy chain loop is attached to each bar sleeve and hangs in linked segments toward the floor",
+    "the chain segments partly lift and partly rest on the floor, showing variable load without detached chains"
+  ],
+  "load_path_en": "The barbell loads both hands and the posterior chain while the chain loops add rising resistance from each sleeve; the feet transmit the combined bar and chain load into the floor.",
+  "must_show_en": [
+    "both hands on one barbell with both bar ends visible",
+    "two distinct chain loops continuously attached to the left and right sleeves",
+    "a close deadlift bar path, braced hinge, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "chains hanging from the athlete's wrists or detached from the bar",
+    "a clean, shrug, or front-rack position",
+    "a rounded back, a bar behind the legs, or only one chain"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a rack pull",
+    "a barbell clean from the floor"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both chain-to-sleeve connections explicit: linked loops must rise from the floor at the two bar ends while the bar stays close to the legs and the hands remain on the bar."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-reverse-curl",
+  "source_exercise_id": "Standing_Dumbbell_Reverse_Curl",
+  "slug": "standing-dumbbell-reverse-curl",
+  "display_name_zh": "啞鈴-彎舉(站姿反向)",
+  "exercise_en": "standing dumbbell reverse curl",
+  "variant_en": "top pronated two-dumbbell curl",
+  "phase_en": "top contraction with both dumbbells at shoulder level and the palms facing down",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upright body, both pronated hands, both dumbbells at the shoulders, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "both upper arms remain close to the torso and stationary",
+    "both elbows are flexed with the forearms raised toward the shoulders",
+    "both wrists stay pronated so the palms face down at the top"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both hand contacts visible",
+    "the two dumbbells reach matching shoulder height with their handles horizontal",
+    "the pair remains separate and no barbell or cable connects the weights"
+  ],
+  "load_path_en": "Each dumbbell loads its pronated hand and forearm through a fixed elbow into the shoulder and braced upright trunk, while both feet transfer the body weight to the floor.",
+  "must_show_en": [
+    "two distinct dumbbells at shoulder level",
+    "both pronated hand contacts and forearms raised",
+    "both upper arms fixed close to the ribs",
+    "the upright torso and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a supinated regular dumbbell curl or a hammer curl",
+    "a barbell, cable, or single-weight setup",
+    "alternating arms, swinging shoulders, or elbows drifting forward",
+    "a seated pose, lunge, or overhead press"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell curl",
+    "a standing hammer curl",
+    "a standing barbell reverse curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the reverse-grip identity explicit: both dumbbells finish at the shoulders with palms facing down, elbows fixed near the torso, and no barbell or hammer grip. Keep the pair symmetrical and the feet grounded."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-standing-long-jump",
+  "slug": "side-standing-long-jump",
+  "source_exercise_id": "Side_Standing_Long_Jump",
+  "source_index": 33,
+  "batch": 9,
+  "display_name_zh": "側立定跳遠(站姿)",
+  "exercise_en": "side standing long jump",
+  "variant_en": "airborne rightward standing lateral long jump",
+  "phase_en": "airborne rightward long-jump flight with both feet off the floor and the arms driving forward",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows an athletic subject traveling to the right with the body extended in flight and no floor contact under either foot",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject leans right from an athletic takeoff line with the chest lifted",
+    "the hips, knees, and ankles extend into a long lateral flight",
+    "both arms swing forward/right to lead the jump",
+    "both feet are airborne and separated in the direction of travel before the landing"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or obstacle is present; the floor is below the airborne landing path"
+  ],
+  "load_path_en": "A bilateral push through the hips, knees, and ankles creates rightward momentum, while the arms and extended body carry the athlete through the air before both feet absorb the landing.",
+  "must_show_en": [
+    "both feet clearly airborne",
+    "a rightward body lean and extended lateral flight",
+    "arms driving in the direction of travel",
+    "an athletic long-jump body line with both legs separated"
+  ],
+  "must_not_show_en": [
+    "a single-leg hop over a cone or hurdle",
+    "a vertical jump with knees tucked under the torso",
+    "one foot already planted in a landing or sprint stride",
+    "a barbell, box, or other obstacle"
+  ],
+  "confusion_set_en": [
+    "a side hop-sprint",
+    "a skater jump",
+    "a forward standing broad jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the rightward long-jump flight rather than a hop: both feet must be off the floor, the body should be extended horizontally with both arms driving right, and no cone or hurdle should appear."
+}

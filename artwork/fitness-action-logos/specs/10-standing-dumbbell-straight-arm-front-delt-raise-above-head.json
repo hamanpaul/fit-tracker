@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-straight-arm-front-delt-raise-above-head",
+  "source_exercise_id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+  "slug": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
+  "display_name_zh": "啞鈴-站姿直臂前平舉過頭",
+  "exercise_en": "standing dumbbell straight-arm front delt raise above head",
+  "variant_en": "two-dumbbell straight-arm overhead front raise",
+  "phase_en": "top overhead position with both nearly straight arms finishing above the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both dumbbells overhead, the straight forward-raising arms, the head between them, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the feet shoulder-width apart",
+    "both arms travel in front of the body and finish overhead with only a slight elbow softness",
+    "both shoulders raise the dumbbells while the elbows stay nearly locked",
+    "the hips, knees, and ankles remain stacked without a press dip or backward lean"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both hand contacts visible",
+    "the two dumbbells finish separately above the head at matching height",
+    "the weights follow parallel front-to-overhead paths rather than lateral paths"
+  ],
+  "load_path_en": "Each dumbbell travels from the hand through a nearly straight arm and front shoulder into the braced trunk, while both feet remain the stable ground contacts.",
+  "must_show_en": [
+    "two separate dumbbells directly above the head",
+    "both nearly straight arms and visible hand contacts",
+    "the head centered between the raised arms",
+    "an upright stance with both feet grounded and no leg drive"
+  ],
+  "must_not_show_en": [
+    "bent elbows driving a dumbbell shoulder press",
+    "arms opening sideways as a lateral raise",
+    "one dumbbell, a barbell, or an alternating arm position",
+    "a seated pose, torso lean, jump, or knee dip"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell press",
+    "a standing dumbbell lateral raise",
+    "a standing barbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the straight-arm front-raise endpoint: both dumbbells are separate above the head, both elbows remain nearly locked, and the path is in front of the body. Do not turn it into a bent-elbow press or lateral raise."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-crunch",
+  "source_exercise_id": "Decline_Crunch",
+  "slug": "decline-crunch",
+  "display_name_zh": "徒手-捲腹(下斜)",
+  "exercise_en": "decline crunch",
+  "variant_en": "short-range abdominal crunch on a declined bench with legs secured",
+  "phase_en": "the top contraction with the shoulder blades lifted only a few inches from the declined bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view from the foot end that shows the declined bench angle, secured legs, hands beside the head, and the compact upper-body curl",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains supported by the declined bench with the lower back pressed into its surface",
+    "both shoulders lift a short distance while the pelvis and hips remain anchored",
+    "both knees stay bent and the legs are held by the foot-end restraint rather than pushing from the floor"
+  ],
+  "equipment_cues_en": [
+    "one declined bench slopes head-down toward the secured feet",
+    "the foot-end roller or brace visibly holds both lower legs",
+    "both hands rest lightly beside the head with elbows kept in and no other equipment"
+  ],
+  "load_path_en": "The decline bench and leg restraint support the body while the abdominal contraction lifts the shoulders; the lower back stays in contact and the legs do not drive the motion.",
+  "must_show_en": [
+    "a visibly declined bench with both legs secured at the lower end",
+    "a small crunch with hands beside the head and the lower back on the bench",
+    "both bent knees and both feet or ankles in the restraint"
+  ],
+  "must_not_show_en": [
+    "a flat bench or a standing floor crunch",
+    "a full sit-up with the torso upright, a raised pelvis, or feet pushing on the floor",
+    "a bench press bar, dumbbells, or hands pulling the neck"
+  ],
+  "confusion_set_en": [
+    "a standard floor crunch",
+    "a full decline sit-up",
+    "a decline barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the declined bench and foot restraint as the identity cues; keep the movement compact with only the shoulder blades lifting and both hands light beside the head."
+}

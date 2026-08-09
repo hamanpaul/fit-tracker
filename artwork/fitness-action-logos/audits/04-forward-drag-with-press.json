@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-forward-drag-with-press.png",
+  "image_sha256": "ba607e6c421b8d322dc9c10ddd8d68550d1fa797dbfc0f3cdb1a9dd5992f68fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a three-quarter rear forward drag with press: a sled remains behind the athlete while both arms press two handles forward and the feet stagger in a forward lean."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands on separate handles, two legs, and two planted feet are visible without missing or duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended forward, shoulders protract toward the handles, the trunk leans slightly forward, the right foot leads, and the left foot trails."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The weighted sled sits behind on the floor and two distinct continuous drag lines run from its sides to the two separate forward handles outside the body silhouette."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter view aligns the sled, paired lines, handles, arms, torso, and staggered feet in one consistent projection without crossing through the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each sled drag force travels through its line, handle, hand, straight arm, and shoulder while both feet contact the floor and the body leans against the pull."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both arms from the torso, both handles from the hands, both drag lines from the silhouette, and both feet from the floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference bold black silhouette, featureless head, restrained white cuts, monochrome palette, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rear sled, two drag lines, forward handles, straight pressing arms, forward lean, and staggered feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels contain no lettering, watermark, color, gradient, shadow, arrows, detached lines, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sled behind, two lines trailing backward, and straight arms pressing forward distinguish this from a prowler push, sled pull facing backward, cable row, or farmer walk."
+    }
+  }
+}

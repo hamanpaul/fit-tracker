@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-lat-pulldown",
+  "slug": "one-arm-lat-pulldown",
+  "source_exercise_id": "One_Arm_Lat_Pulldown",
+  "display_name_zh": "纜繩-高位下拉(單手)",
+  "exercise_en": "lat pulldown",
+  "variant_en": "one-arm lat pulldown",
+  "phase_en": "bottom contraction with one handle pulled beside the upper chest and the loaded elbow close to the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view showing one high pulley, one handle at the upper chest, and a thigh pad securing the athlete",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with both thighs secured beneath the knee pad",
+    "one loaded elbow pulls down and toward the side while the torso remains braced",
+    "the free hand stays separate on the thigh or beside the body"
+  ],
+  "equipment_cues_en": [
+    "one high pulley connects through one continuous cable to a single handle",
+    "the handle is held in a pronated grip beside the upper chest rather than behind the neck",
+    "the seat and knee pad visibly support the hips and thighs below the cable path"
+  ],
+  "load_path_en": "The weight stack transfers through the high pulley, external cable, handle, pronated hand, elbow, and shoulder into the back while the seat and knee pad resist upward body motion.",
+  "must_show_en": [
+    "one handle at the upper chest with the elbow pulled beside the ribs",
+    "the high pulley and cable visibly connected to that handle",
+    "a seated torso with the knee pad securing the thighs and a separate free hand"
+  ],
+  "must_not_show_en": [
+    "a wide two-arm bar, behind-neck pulldown, or unsupported pull-up",
+    "a disconnected cable, handle passing through the torso, or missing knee pad",
+    "a seated row with the handle at the abdomen"
+  ],
+  "confusion_set_en": [
+    "a bilateral lat pulldown",
+    "a one-arm cable row",
+    "a one-arm pull-up",
+    "a one-arm high-pulley side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the one-arm machine topology clearly: one high pulley and cable lead to one pronated handle at the upper chest, one elbow tracks down beside the ribs, and the knee pad holds the seated athlete."
+}

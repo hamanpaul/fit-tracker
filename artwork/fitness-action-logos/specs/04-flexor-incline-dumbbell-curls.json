@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-flexor-incline-dumbbell-curls",
+  "slug": "flexor-incline-dumbbell-curls",
+  "display_name_zh": "啞鈴-屈肌彎舉(上斜)",
+  "exercise_en": "flexor incline dumbbell curls",
+  "variant_en": "seated 45-degree incline bilateral dumbbell curl with extended wrists",
+  "phase_en": "top contraction with both dumbbells near the shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the 45-degree incline bench backrest, both shoulders and arms, both dumbbells, extended wrists, bent knees, and both feet on the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain supported by a 45-degree incline bench with the torso reclined and stable",
+    "both upper arms stay close to the sides while both elbows flex to bring both forearms upward",
+    "both wrists remain extended backward with the palms facing forward and the thumbs angled away from the torso",
+    "both knees are bent and both feet are planted on the floor below the bench"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both weight bodies near the shoulders at the top curl",
+    "the two dumbbell handles remain separate and aligned with the wrists without crossing the face",
+    "a 45-degree incline bench supports the back and pelvis with its seat and feet sharing one floor perspective"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and extended wrist, force travels through the flexed elbow into the stationary upper arm and shoulder, and the incline bench and both feet stabilize the reclined body.",
+  "must_show_en": [
+    "both dumbbells connected to both hands near the shoulders",
+    "both elbows flexed with the upper arms stationary and both wrists visibly extended",
+    "the reclined incline backrest, bent knees, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a flat bench, standing curl, hammer-neutral grip, or wrists bent forward",
+    "one-arm curling, shoulder swinging, dumbbells touching each other, or weights behind the head",
+    "a missing foot, floating bench, or unsupported reclined torso"
+  ],
+  "confusion_set_en": [
+    "a standard seated dumbbell curl",
+    "an incline hammer curl",
+    "a dumbbell wrist curl",
+    "a seated dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one top curl phase on a clearly 45-degree incline bench. Keep both palms forward, both wrists extended backward, both elbows close to the sides, and both feet grounded; do not turn the dumbbells into a shoulder press.",
+  "source_exercise_id": "Flexor_Incline_Dumbbell_Curls"
+}

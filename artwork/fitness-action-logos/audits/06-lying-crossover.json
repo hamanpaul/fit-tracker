@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-crossover.png",
+  "image_sha256": "bc86031e07aa5bc6d960fac8959da5ca37879903cc3b9473953f268ddbb1e04f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素清楚呈現仰臥主體、一腿伸直、一腿屈曲交叉越過身體、肩與膝各一個 helper hand；128px 仍可辨交叉腿與雙外部 contacts。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、軀幹、雙臂、雙腿與雙腳完整；左下與右側是主體兩隻分離手臂，helper arms 只在肩與交叉膝形成兩個外部接觸，無第二完整身體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "一側髖膝屈曲並跨向對側，另一腿伸直；主體肩背貼地，helper contact 對準肩與膝，沒有不可能扭轉。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "無器械；地面支撐主體背骨盆與伸直腿，兩個 helper hands 各自與肩/膝連續接觸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰臥三分之四俯視投影一致，交叉腿在軀幹上方、伸直腿在地面，helper hands 沒有異視角。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "主體嘗試抬起交叉膝對抗膝部手，肩部手固定上身，地面穩定骨盆；接觸路徑清楚。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩隻主體手臂、交叉膝、伸直腿與兩個 helper hands 均以黑白輪廓分開。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色粗剪影、少量白色 separation、白底與既有 partner-assisted pictograms 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨一腿交叉、一腿伸直與兩個外部手部接觸。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色或陰影；手指、腿線與輪廓沒有 glyph-like 破碎。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "交叉屈膝、另一腿伸直及肩/膝 partner contacts 區別 figure-four、groin stretch 與 seated spinal twist。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-to-side-chins.png",
+  "image_sha256": "9311f6d056cbb478b6bfdb34b421f53bf563b05b167042bd2887bed64bb1a531",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide-grip suspended chin-up with both hands on one bar, the chest near the bar, a clear left-side lean, and both feet airborne."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two gripping arms with bent elbows, two legs, and two feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hands sit at the wide bar ends, both elbows flex down and back, and the left-leading shoulder-to-elbow path matches the suspended contraction without a joint crossing the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous horizontal pull-up bar has two visible end caps/supports and two distinct wide hand contacts; no bench, cable, or second handle appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, bar shaft, end caps, hands, and hanging legs share one coherent transverse projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The body is visibly suspended from both hands on the bar with no foot support, and the bent elbows transmit the pull toward the upper chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation leaves both hands, both elbows, the bar, torso lean, and both airborne feet readable at full size and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon maintains the series bold rounded silhouette, featureless head, simple bar geometry, white background, and restrained white cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the wide bar with both ends, two hands, asymmetric lean, and dangling feet remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and bar geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The transverse bar, wide overhand contacts, airborne feet, and leftward contraction distinguish this from a standard centered chin-up, lat pulldown, or single-arm pull-up."
+    }
+  }
+}

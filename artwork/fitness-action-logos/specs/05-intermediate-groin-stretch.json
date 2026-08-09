@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-intermediate-groin-stretch",
+  "source_exercise_id": "Intermediate_Groin_Stretch",
+  "slug": "intermediate-groin-stretch",
+  "display_name_zh": "鼠蹊伸展(中階)",
+  "exercise_en": "intermediate groin stretch",
+  "variant_en": "supine strap-assisted unilateral groin stretch",
+  "phase_en": "held end range with one straight leg abducted wide and the strap pulling that foot outward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view from the feet that separates the supine torso, centered leg, wide abducted leg, and strap path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine on the floor with the pelvis and opposite leg grounded",
+    "one leg stays extended along the center line while the working leg opens wide to the side with the knee straight",
+    "the upper body remains relaxed while the hands hold the strap and the neck stays neutral"
+  ],
+  "equipment_cues_en": [
+    "a belt, rope, or band loops continuously around the wide foot",
+    "both hands hold the free strap near the torso and pull along the abducted leg path",
+    "the floor supports the back, pelvis, and centered leg"
+  ],
+  "load_path_en": "Strap tension travels from the hands through the loop around the abducted foot to the inner thigh, while the floor supports the supine pelvis and opposite leg.",
+  "must_show_en": [
+    "one straight leg opened wide to the side and one straight leg centered",
+    "the strap loop around the wide foot with a visible hand-held tension path",
+    "the supine torso and grounded pelvis on the floor"
+  ],
+  "must_not_show_en": [
+    "a seated straddle, standing leg raise, or bent working knee",
+    "both legs together in a hamstring stretch",
+    "a disconnected strap, pulley, or equipment-assisted machine"
+  ],
+  "confusion_set_en": [
+    "a seated straddle groin stretch",
+    "a supine hamstring stretch",
+    "a lateral leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the working leg straight and clearly abducted to one side with the strap around its foot; preserve the supine floor contact and centered opposite leg."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-floor-press-with-chains.png",
+  "image_sha256": "3cd204c7726aa134612ae6b2c30efb3b37fb65cc8eb08689c6c41fc0719299f9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bottom-pause barbell floor press with chains: both upper arms and elbows contact the floor while the loaded bar rests above the lower chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and two planted feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are tucked and grounded, both forearms rise to the bar, both knees are bent, and both feet are planted on the same floor plane."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar has matching plate stacks and two continuous chain attachments near its ends; each chain descends in visible links to a separate slack loop on the floor, with no bench."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The foot-end three-quarter projection keeps the bar, plates, chain links, floor loops, body, and floor contacts coherent and outside the body silhouette."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bar and chain loads travel through the two hands, wrists, forearms, tucked elbows, and shoulders; head, back, upper arms, feet, and both chain loops contact the floor as shown."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands from the bar, both elbows from the torso, both legs from the body, and the chain links from the athlete."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference heavy black silhouette, featureless round head, restrained white cuts, monochrome treatment, and square white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded bar, two chain strands and floor loops, grounded elbows, bent knees, and feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels contain no text, watermark, color, gradient, shadow, arrows, disconnected chain, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-contact elbows and paired chains visibly attached to both bar ends distinguish this from a plain floor press, bench press, cable press, or dumbbell press."
+    }
+  }
+}
