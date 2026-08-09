@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a all-fours quadriceps stretch, specifically the quadruped single-leg quad and hip-flexor stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held stretch with one knee fully flexed and the same-side hand holding the foot from a three-quarter front view with a strong side angle of a quadruped body with one thigh lifted and the foot drawn toward the hand. The body must be anatomically coherent and mechanically believable. Body mechanics: both hands and the supporting knee remain on the floor, the working knee is fully flexed with the thigh lifted behind the hip, and the same-side hand reaches back to hold the working foot or ankle. Equipment geometry: no external equipment is present, and the floor supports both hands and the non-working knee. Load and contact path: The hands and supporting knee stabilize the pelvis on the floor while the same-side hand draws the flexed working foot toward the hip.
+
+Identity cues that must remain visible: a clear hands-and-knee quadruped base, one fully bent knee with the foot visibly held by the same-side hand, and the working thigh lifted behind the body without twisting the torso. The icon must be recognizable as a all-fours quadriceps stretch within three seconds and must not be confused with a donkey kick, a kneeling quadriceps stretch, and a quadruped hip extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing quadriceps stretch, the hand holding the opposite foot across the body, and both knees lifted or the working leg straight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the hand-to-foot connection explicit and anatomically same-sided; retain a stable two-hands-and-one-knee floor tripod.

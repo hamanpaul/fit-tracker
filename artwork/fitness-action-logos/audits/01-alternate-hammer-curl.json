@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternate-hammer-curl.png",
+  "image_sha256": "235f31680c1eb64e1b81bdc0fe0242970e59d3381b42d2bca41be33d9ff5766f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright standing figure with one dumbbell curled to shoulder height and the opposite dumbbell hanging by the thigh."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms, both hands, and both planted legs are readable with no extra limbs; each hand has a separate dumbbell cue."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The curled elbow stays close to the torso with the forearm flexed, the opposite elbow remains softly extended, and the shoulders and knees stay stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are visibly aligned with their respective hands: one at shoulder level and one beside the opposite thigh, with no floating attachment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, both arms, hands, dumbbells, and floor contacts share one consistent three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The curled hand transfers force through the forearm to the raised dumbbell while both feet support the upright torso and the opposite arm remains unloaded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the curled forearm from the torso and both dumbbells from the hands and thighs, preserving the alternating pattern."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the bold rounded black silhouette, featureless head, simplified dumbbells, white background, and centered margins of the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction clearly preserves one raised dumbbell, one lowered dumbbell, and the upright standing body."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white pictogram with no text, glyphs, scenery, watermark, or malformed weight artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric top-versus-bottom dumbbell positions and neutral inward palms distinguish the movement from simultaneous curls, supinated curls, or shoulder raises."
+    }
+  }
+}

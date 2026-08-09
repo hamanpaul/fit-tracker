@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-adductor-groin",
+  "source_exercise_id": "Adductor_Groin",
+  "slug": "adductor-groin",
+  "display_name_zh": "內收肌鼠蹊",
+  "exercise_en": "adductor groin stretch",
+  "variant_en": "supine partner-assisted wide-leg groin stretch",
+  "phase_en": "the held wide-leg stretch with both legs raised and abducted",
+  "view_family": "front",
+  "view_description_en": "a front view from the feet toward a supine person with both legs raised in a wide V",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain flat on the floor",
+    "both hips are flexed with both legs raised toward the ceiling",
+    "the legs are abducted into a wide symmetrical V while the knees stay extended"
+  ],
+  "equipment_cues_en": [
+    "a partner's hands gently support the outer ankles or feet",
+    "the partner contact is limited to the two feet and does not obscure the legs",
+    "no machine, bar, or cable is present"
+  ],
+  "load_path_en": "The floor supports the supine pelvis while the partner controls the outward stretch through both ankle contact points.",
+  "must_show_en": [
+    "both straight legs raised and clearly separated in a wide V",
+    "both feet or ankles held by a distinct partner hand on each side",
+    "the supine torso and pelvis supported on the floor"
+  ],
+  "must_not_show_en": [
+    "a seated straddle stretch",
+    "knees collapsing inward or legs crossing",
+    "a partner pulling from the knees or a missing support contact"
+  ],
+  "confusion_set_en": [
+    "a supine leg raise",
+    "a seated groin stretch",
+    "a butterfly stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the partner hands small but readable at both ankles; the wide elevated V and flat supine pelvis are the primary identity cues."
+}

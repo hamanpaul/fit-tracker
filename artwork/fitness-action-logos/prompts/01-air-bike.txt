@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a air bike bicycle crunch, specifically the supine alternating bicycle crunch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the cross-body contraction with one elbow approaching the opposite knee while the other leg extends from a three-quarter front floor view that keeps the shoulders lifted and shows the opposing bent knee and extended leg. The body must be anatomically coherent and mechanically believable. Body mechanics: the lower back remains pressed to the floor while the shoulders lift into a crunch, one knee is drawn toward the chest and the opposite leg extends low and straight, and the opposite elbow rotates toward the raised knee with both hands beside the head. Equipment geometry: no external equipment is present, and the floor supports the pelvis and lower back while the legs cycle in the air. Load and contact path: The abdominal brace holds the pelvis against the floor while the torso rotates cross-body and the legs alternate through the air.
+
+Identity cues that must remain visible: one bent knee and one extended leg in a bicycle pattern, a clear opposite elbow-to-knee cross-body approach, and both shoulders lifted with hands beside the head. The icon must be recognizable as a air bike bicycle crunch within three seconds and must not be confused with a standard crunch, a lying leg raise, and a mountain climber.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted on the floor, same-side elbow and knee moving together, and an actual stationary bicycle or exercise machine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one frozen alternating side of the cycle; the extended leg must be clearly airborne and the opposite elbow must approach the raised knee without neck pulling.
