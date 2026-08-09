@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-overhead-stretch.png",
+  "image_sha256": "f98882df82b24543e5fca901a0d3ae40ad7545edce00f0583f0ea29c74ad9afe",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated butterfly-base subject with the left hand planted on the floor, the right hand behind the head, the right elbow raised, and the torso bending left."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two bent/open legs, and two touching feet are visible without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right elbow is lifted above the head with the hand behind it, the left shoulder-elbow-wrist chain reaches the floor, and both hips/knees stay open in the butterfly posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous mat supports the pelvis, grounded left hand, and touching feet; no external weight, cable, bench, or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, floor hand, butterfly feet, and mat share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and touching soles contact the mat, the left hand adds floor support, and the raised right arm creates the side-bend stretch path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the hand-behind-head arm, floor-support arm, both open knees, touching feet, torso, and mat at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the raised elbow, hand-behind-head asymmetry, floor hand, open knees, touching soles, and leftward bend remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black and white exercise geometry with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The butterfly feet, one floor hand, one hand behind head, and raised right elbow distinguish this from front-deltoid stretch, floor hamstring stretch, and standing side bend."
+    }
+  }
+}

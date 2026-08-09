@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-barbell-bench-press.png",
+  "image_sha256": "039b6fe76b79789030d2780600ecab33dd4cfb4f8521d90a83ea0de8afbe5765",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a supine lifter on a flat bench, a straight bar lowered over the middle chest, close hand spacing, tucked elbows, rack uprights, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head at the head-end, torso supported on the bench, two arms and hands, two bent legs, and two feet are complete with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex toward the torso, wrists stay aligned with the shaft, the back lies along the bench, and both hips and knees bend naturally toward planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight bar connects both matching plate stacks and both hands; rack hooks/uprights, bench cushion, and support legs form a connected coherent setup."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plates, bench, rack, supine body, and floor feet share one side-biased three-quarter projection; the shaft does not switch to an incompatible front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar is supported by both close-grip hands over the middle chest, the upper back and head rest on the bench, and both feet stabilize the body on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two hands are separated on the shaft, both tucked forearms remain visible, the head has a white gap from the bar, and both lower legs and feet remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image keeps the approved bold rounded black silhouette, restrained white cuts, simplified equipment, plain background, and centered safe-margin treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the bench, rack, bar with two plate stacks, close hands, supine body, and planted feet remain readable as a bench press icon."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, label, border, color, gradient, shadow, or malformed glyph appears in the actual pixels; equipment edges and white separations are clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Narrow hand spacing and tucked elbows identify the close-grip variant, while the flat bench and straight bar distinguish it from an EZ-bar press or floor press."
+    }
+  }
+}

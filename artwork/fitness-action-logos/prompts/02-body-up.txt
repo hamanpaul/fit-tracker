@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a body-up, specifically the forearm-to-palm body-up.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with the elbows extended after pressing up from the forearms from a clean side view of a rigid plank body supported by palms and toes. The body must be anatomically coherent and mechanically believable. Body mechanics: the body forms one rigid straight line from head through hips to heels, both elbows are extended with the shoulders stacked over the palms, both palms press into the floor under the shoulders, and both legs stay straight with both toes planted. Equipment geometry: the floor is the only support under both palms and both toes, and no external equipment is present. Load and contact path: Bodyweight transfers from the rigid torso through both shoulders and palms into the floor, with both planted toes providing the opposite support.
+
+Identity cues that must remain visible: both palms planted under the shoulders with extended elbows, a rigid plank line through the torso and hips, and both straight legs ending in planted toes. The icon must be recognizable as a body-up within three seconds and must not be confused with a forearm plank, a standard push-up, and a parallel-bar triceps dip.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: knees resting on the floor or a sagging torso, forearms still supporting the top position, a push-up with a large chest dip or a triceps dip on bars, and extra limbs or floating hands and toes; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Render the top palm-supported plank after the forearms have left the floor; show both palms, both toes, and a straight uninterrupted body line.

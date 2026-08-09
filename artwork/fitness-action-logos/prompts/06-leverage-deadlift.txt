@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plate-loaded leverage deadlift, specifically the standing bilateral leverage deadlift machine.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom start with hips and knees flexed, chest lifted, and hands on the low handles from a three-quarter front view that shows the athlete between the low handles and both plate-loaded lever arms. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted shoulder-width apart between the machine handles, the hips and knees flex while the chest stays lifted and the spine remains neutral, and both arms hang straight down to the low handles with the head facing forward. Equipment geometry: two low handles attach to separate plate-loaded lever arms beside the athlete, the lever arms pivot near the floor and carry visible plates outside the legs, and the athlete stands between the handles with clear floor contact and no barbell crossing the shins. Load and contact path: Both hands load the low handles and lever arms into the plates and machine frame, while both planted feet drive against the floor through the hips and knees.
+
+Identity cues that must remain visible: both low handles gripped beside the legs, two pivoting lever arms with visible plates outside the body, and the hip-hinge start posture with both feet grounded. The icon must be recognizable as a plate-loaded leverage deadlift within three seconds and must not be confused with a barbell deadlift, a trap-bar deadlift, and a leverage squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell or trap bar lying on the floor, a rounded spine or collapsed chest, handles high overhead or a seated machine, and a lever arm passing through either leg; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Place the athlete between two low handles, keep both plate-loaded levers outside the legs, and make the lifted-chest hip hinge distinct from a barbell floor pull.

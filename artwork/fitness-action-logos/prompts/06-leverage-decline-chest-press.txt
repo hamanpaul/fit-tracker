@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plate-loaded leverage decline chest press, specifically the seated decline bilateral leverage chest press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top press with both handles pushed forward from the lower chest on a downward-sloping back pad from a three-quarter front view that makes the decline pad angle, lower-chest handles, and separate lever arms visible. The body must be anatomically coherent and mechanically believable. Body mechanics: the back pad slopes downward from the hips toward the head so the head is lower than the hips, both hands grip independent handles at the lower-chest line, and both elbows extend forward while the feet brace the floor or machine foot support. Equipment geometry: a clearly declined seat and back pad support the pelvis, back, and head, two independent lever arms pivot beside the shoulders and carry separate handles, and visible plates sit on the lever arms outside the declined body path. Load and contact path: Both hands transmit force through the lower-chest handles into the independent levers and plates, while the declined pad and feet support the body.
+
+Identity cues that must remain visible: the head-lower-than-hips decline angle of the back pad, both lower-chest handles with both hands gripping them, and the separate plate-loaded lever arms outside the torso. The icon must be recognizable as a plate-loaded leverage decline chest press within three seconds and must not be confused with a flat leverage chest press, a leverage incline chest press, and a barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat or upward-sloping back pad, an upright shoulder-press seat, a barbell crossing the chest, and handles or levers passing through the ribs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the decline unmistakable by placing the head lower than the hips, keep the handles at the lower chest, and preserve two separate lever-and-plate paths.

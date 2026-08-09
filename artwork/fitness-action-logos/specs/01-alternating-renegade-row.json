@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-renegade-row",
+  "source_exercise_id": "Alternating_Renegade_Row",
+  "slug": "alternating-renegade-row",
+  "display_name_zh": "壺鈴-叛逆划船(交替)",
+  "exercise_en": "alternating renegade row",
+  "variant_en": "high-plank alternating kettlebell row",
+  "phase_en": "one kettlebell rowed to the side of the torso while the other supports the opposite hand",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view with a strong side angle showing a straight toe-supported plank, wide feet, one raised kettlebell, and one planted kettlebell",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body forms a straight line from head through hips to heels in a high plank",
+    "both feet stay on the floor in a wide stabilizing stance",
+    "one arm rows with the elbow close to the torso while the opposite arm stays straight"
+  ],
+  "equipment_cues_en": [
+    "two kettlebells sit shoulder-width apart on the floor under the hands",
+    "one kettlebell is lifted beside the ribs by the rowing hand",
+    "the other kettlebell remains planted under the supporting hand as a stable handle"
+  ],
+  "load_path_en": "The toes and supporting hand stabilize the straight plank while the rowing hand pulls one kettlebell toward the ribs and the planted kettlebell bears the opposite hand.",
+  "must_show_en": [
+    "a toe-supported straight high plank",
+    "one kettlebell raised beside the torso and one visibly planted on the floor",
+    "wide feet and a non-rotated pelvis supporting the unilateral row"
+  ],
+  "must_not_show_en": [
+    "knees on the floor or a kneeling row",
+    "both kettlebells lifted together",
+    "a sagging or twisted torso that reads as a side plank"
+  ],
+  "confusion_set_en": [
+    "a standing bent-over kettlebell row",
+    "a push-up",
+    "a dumbbell renegade row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one kettlebell firmly planted under the straight supporting hand and the other at the ribs; use wide feet to make the anti-rotation plank support legible."
+}

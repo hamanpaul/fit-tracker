@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-palm-up-barbell-wrist-curl.png",
+  "image_sha256": "42eb964f914da1d3a45b57f1ada98662aaf20c51c19d64a3b0272c72dc381761",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one forward-leaning seated subject with both hands on one transverse bar, both forearms anchored at the thighs, and the wrists raised at the top contraction."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms and hands, two legs, and two planted feet are visible without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms remain anchored over the thighs while the wrist/hand chains meet the bar; hips, knees, ankles, and feet form a plausible seated posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar shaft passes continuously through both hands with matching loaded ends aligned in one transverse perspective; the bench supports the hips and thighs support both forearms."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, bench, anchored forearms, bar shaft, matching ends, and feet share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands load the bar, both forearms transfer the bar load into the thighs, and the bench, pelvis, and planted feet provide the support path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands, forearms, wrists, bar shaft, both loaded ends, knees, and feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the two-hand bar grip, matching bar ends, seated forward lean, thigh support, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black and white exercise geometry with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The anchored forearms, both wrists over the knees, transverse bar, and supinated grip distinguish this from a palms-down wrist curl, barbell biceps curl, and dumbbell wrist curl."
+    }
+  }
+}

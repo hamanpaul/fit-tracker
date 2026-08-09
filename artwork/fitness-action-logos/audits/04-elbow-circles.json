@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-elbow-circles.png",
+  "image_sha256": "503637675739d9b6bfb24f87580fe8136210c9f49693d1d8e975093a1bd75e97",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing mid-circle phase with both bent elbows held high and wide, both hands resting at the shoulders, an upright trunk, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two upper arms, two bent forearms, two hand contacts, two legs, and two feet are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and abducted near shoulder height, one elbow is subtly higher to imply the circular path, the head is centered, and the legs remain relaxed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the defining contact topology is the pair of hands resting on the shoulders while the elbows trace the mobility circle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front view keeps both shoulder contacts, bent arms, elbows, torso, legs, and feet in one coherent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the still body on the floor, both hands stay connected to the shoulder landmarks, and no external load or unsupported joint is shown."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts visibly outline the two hand-to-shoulder contacts and separate each bent forearm from the torso while keeping both elbows distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the owner-reference filled silhouette, featureless round head, rounded limbs, restrained white cuts, monochrome treatment, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the hands-on-shoulders landmark, high outward elbows, upright body, and planted feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Hands fixed on shoulders with bent, high, outward elbows distinguish this from a standing arm circle, shoulder press, lateral raise, or chest stretch."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bicycling-stationary.png",
+  "image_sha256": "2e1cb3b9f76bf79650581e6ab648d68e8298a5ea7030358540bfb3d33c76dedc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright seated rider pedaling a fixed exercise bicycle, with a broad floor base, compact flywheel housing, front handlebar, and console."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rider has one head, torso, two separated arms and hands at the handlebar, two legs, and two feet connected to separate pedals; no extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis is seated, elbows remain slightly bent toward the handlebar, and the two knees and ankles follow opposing pedal positions without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The saddle, frame stem, handlebar, console, crank/flywheel housing, two pedals, and broad floor base form one connected fixed-bike topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rider and machine share a clean side projection; the frame, flywheel housing, base, pedal axle, saddle, and handlebar do not mix incompatible views."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the machine handlebar, the pelvis contacts the saddle, both feet contact the two pedals, and the crank housing transfers the pedal path into the floor-supported frame."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts preserve the two arms, two pedal contacts, both feet, saddle, crank, and flywheel boundary despite the compact machine silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, featureless head, restrained white cuts, plain white background, and simplified equipment treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The fixed base, large crank housing, seated rider, console/handlebar, and pedal stance remain readable at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, numbers, watermark, color, gradient, shadow, malformed glyph, free-wheel artifact, or photographic detail is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The broad floor base and compact flywheel housing make the icon read as stationary bicycling rather than outdoor bicycling, an elliptical trainer, or a motorcycle."
+    }
+  }
+}

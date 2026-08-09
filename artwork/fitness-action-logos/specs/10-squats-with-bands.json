@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-squats-with-bands",
+  "source_exercise_id": "Squats_-_With_Bands",
+  "slug": "squats-with-bands",
+  "display_name_zh": "彈力帶-深蹲(彈力帶)",
+  "exercise_en": "resistance-band squat",
+  "variant_en": "standing band squat with handles beside the face",
+  "phase_en": "bottom position of a standing resistance-band squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both feet on the band, both handles beside the face, and the complete band paths on both sides",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "thighs reach approximately parallel to the floor with hips back and knees tracking over the feet",
+    "both feet stay shoulder-width and press down on the middle of one continuous band",
+    "the torso remains controlled with the chest lifted and heels grounded",
+    "both elbows are bent and both hands hold the handles beside the face"
+  ],
+  "equipment_cues_en": [
+    "one continuous resistance band runs under both shoes and rises evenly to both hand-held handles",
+    "both handles sit beside the face with a pronated grip and no barbell is present",
+    "the band is visibly taut on both sides from the foot contacts to the hands"
+  ],
+  "load_path_en": "The band is tensioned between both grounded feet and both hands, with resistance traveling through the elbows and shoulders while the hips and knees support the squat.",
+  "must_show_en": [
+    "both shoes pinning the same band to the floor",
+    "both handles and the two continuous taut band legs",
+    "controlled squat depth near parallel with heels grounded",
+    "both hands, both feet, knees, hips, and torso"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbells, or a band disconnected from a hand or foot",
+    "an overhead press, front raise, or split stance",
+    "a jump or a fully upright rest position",
+    "only one visible band leg or one missing handle"
+  ],
+  "confusion_set_en": [
+    "a bodyweight squat",
+    "a barbell squat with bands",
+    "a resistance-band overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the continuous band topology readable from both shoes to both handles beside the face. Freeze the near-parallel squat with both heels down; do not add a barbell, turn the handles into dumbbells, or show an overhead press."
+}

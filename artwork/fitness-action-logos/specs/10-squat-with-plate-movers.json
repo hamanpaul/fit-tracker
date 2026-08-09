@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-squat-with-plate-movers",
+  "source_exercise_id": "Squat_with_Plate_Movers",
+  "slug": "squat-with-plate-movers",
+  "display_name_zh": "槓鈴-深蹲接推槓片",
+  "exercise_en": "barbell squat with plate movers",
+  "variant_en": "wide-stance back squat with a floor-plate push transition",
+  "phase_en": "side-step transition with the inside foot pushing a floor plate after a wide-stance barbell squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upper-back bar, the planted outside foot, the inside foot contacting one floor plate, and the plate's lateral travel path",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the trunk stays braced under the upper-back bar as the hips and knees extend from the squat",
+    "the outside foot remains planted while the inside foot presses the floor plate sideways",
+    "feet stay wide and knees track in line with the toes during the side step",
+    "both hands keep the bar stable and the head stays forward"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back behind the neck with both plate stacks visible",
+    "one single flat weight plate sits on the floor beside the inside foot rather than on the bar",
+    "the inside shoe has clear contact with the plate edge and the plate has a short lateral slide path"
+  ],
+  "load_path_en": "The bar load stays supported through the braced trunk and planted legs while the inside foot transfers a lateral push into the separate floor plate.",
+  "must_show_en": [
+    "one clear side-step phase after the squat, not two separate poses",
+    "the bar across the upper back with both ends and both hands visible",
+    "one floor plate distinct from the bar plates and directly contacted by the inside foot",
+    "the outside foot planted and the floor plate's lateral movement direction"
+  ],
+  "must_not_show_en": [
+    "the floor plate mounted on the bar or a second barbell",
+    "a box, split stance, lunge, or unweighted side step",
+    "a disconnected foot that does not touch the plate",
+    "bands, chains, or an overhead/front-rack bar"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a barbell lateral lunge",
+    "a weighted side step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the exercise identity through one coherent transition: a loaded upper-back bar remains stable while the inside foot visibly pushes one separate flat floor plate sideways. Keep the floor plate off the bar, preserve both hand and foot contacts, and avoid depicting multiple sequential poses."
+}

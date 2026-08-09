@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elbows-back",
+  "slug": "elbows-back",
+  "display_name_zh": "手肘後拉",
+  "exercise_en": "elbows back",
+  "variant_en": "standing chest-opening isometric elbow squeeze with hands on the lower back",
+  "phase_en": "end position with both elbows drawn toward each other behind the torso",
+  "view_family": "rear",
+  "view_description_en": "a direct rear view that keeps both hands on the lower back, both elbows flared and approaching each other, the upright spine, both legs, and both feet visible",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with the shoulder blades retracted and the head aligned over the spine",
+    "both hands rest on the lower back with the fingers pointing downward",
+    "both elbows are bent and flared outward while drawing backward and inward toward one another",
+    "both knees remain softly extended and both feet are planted at hip width"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; the lower back and both hands provide the only hand contact landmarks"
+  ],
+  "load_path_en": "Both feet support the upright body on the floor while the shoulder blades and upper-back muscles hold the isometric backward elbow draw; both hands remain lightly supported on the lower back.",
+  "must_show_en": [
+    "the rear silhouette of both hands on the lower back with downward fingers",
+    "both elbows visibly pulled backward and toward each other",
+    "the full upright torso, both legs, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "hands behind the head, arms overhead, or hands clasped in front",
+    "a bent-forward torso, side bend, or one-arm rear pull",
+    "a resistance band, cable, weights, missing arm, or added motion lines"
+  ],
+  "confusion_set_en": [
+    "a standing reverse fly",
+    "a behind-the-neck shoulder stretch",
+    "a cable face pull",
+    "a standing chest fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a rear view so the hand-on-lower-back and elbow-squeeze geometry is unmistakable. Freeze one static end position; both hands stay low and both elbows move back without equipment or motion graphics.",
+  "source_exercise_id": "Elbows_Back"
+}

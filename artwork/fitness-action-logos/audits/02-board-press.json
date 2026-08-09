@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-board-press.png",
+  "image_sha256": "83d3d697bf39a7862fe692fe918e58155c460c5a3263d125c2fe773528106138",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a lifter on a flat bench with the bar stopped on a clearly visible three-board stack centered over the mid-chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, supported upper back, two arms with distinct bar contacts, two legs, and two planted feet; no missing or duplicated limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are tucked under the bar, the wrists and bar remain aligned, the upper back and head rest on the bench, and both knees and feet form a plausible braced setup."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar shaft, matching plate stacks, three-board stack, flat bench, rack uprights, hooks, and bench supports are visibly connected in one coherent setup."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The lifter, bench, rack, foreshortened bar, plates, and board stack share a consistent side projection without a front-view bar pasted onto a side-view body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the bar, the bar contacts the board stack, the board stack contacts the mid-chest, and the bench and planted feet support the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hand contacts, the board layers, head/neck, torso/bench, both knees, and both feet from adjacent equipment."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, featureless head, restrained white separation, plain white background, and simplified rack/bench geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The rack, bar with plates, board stack over the chest, bench, and two-foot braced posture remain recognizable when reduced to icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, glyphs, watermark, color, gradient, shadow, duplicate person, malformed plates, or stray generation artifact is visible in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar visibly stops on the board stack over the mid-chest, distinguishing the icon from a standard hovering bench press, floor press, and overhead press."
+    }
+  }
+}

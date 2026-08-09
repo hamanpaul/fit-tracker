@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-body-up.png",
+  "image_sha256": "9945883b3c44ced38f0701be3d66a50c1cfd62166cd72783ef0ec046f20b7aec",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top palm-supported body-up: a rigid plank with both elbows extended, both palms under the shoulders, and both toes at the far end."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, one torso, two separate straight arms with two palms, and two separate legs ending in two feet/toe contacts; no knees or extra limbs are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders stack over straight elbows and planted palms, the hips stay in line with the torso, and both legs remain straight to the toe contacts without sagging or excessive flexion."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The floor is the only support surface and no external equipment, bars, pads, or disconnected objects appear."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, rigid body line, arms, palms, legs, and floor contacts share one coherent side projection with no mixed equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight visibly transfers through both shoulders and extended arms into two planted palms, while both straight legs terminate in planted toe contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the two palms and forearms under the shoulders and split both toe/foot contacts at the far end of the plank."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, featureless round head, restrained white cuts, plain white square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The straight plank, raised shoulder position, paired palms, and paired toe contacts remain clear at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, glyphs, watermark, color, gradient, shadow, duplicate body, extra limb, or stray object is visible in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both palms are planted with elbows extended and the body is straight, distinguishing this top body-up from a forearm plank, a dipped standard push-up, and a parallel-bar triceps dip."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-elbow-to-knee",
+  "slug": "elbow-to-knee",
+  "display_name_zh": "徒手-手肘碰膝",
+  "exercise_en": "elbow to knee",
+  "variant_en": "supine cross-body crunch with the left elbow reaching the right knee",
+  "phase_en": "top contraction with the left elbow touching the right knee",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view from the right that clearly shows the crossed right ankle over the bent left knee, the left elbow contact, both hands behind the head, and both legs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulder blades are lifted from the floor by spinal flexion and rotation toward the right",
+    "the right thigh is flexed with the right ankle crossed over the bent left knee",
+    "the left elbow reaches across the torso to contact the outside of the right knee while the right elbow stays open",
+    "both hands are clasped behind the head without pulling the neck, and the left foot remains planted"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; the defining contact is between the left elbow and the right knee on the floor"
+  ],
+  "load_path_en": "The floor supports the pelvis and left foot, the left leg stabilizes the crossed right leg, and the abdominal contraction rotates and flexes the torso so the left elbow reaches the right knee while both hands stay behind the head.",
+  "must_show_en": [
+    "left elbow visibly touching or nearly touching the right knee",
+    "right ankle crossed over the bent left knee with the left foot planted",
+    "both hands behind the head and both elbows readable"
+  ],
+  "must_not_show_en": [
+    "both legs extended like a bicycle crunch or a straight-leg sit-up",
+    "the hands pulling the head, the neck leading the movement, or a full upright sit-up",
+    "a missing crossed ankle, fused knees, or any equipment"
+  ],
+  "confusion_set_en": [
+    "a bicycle crunch",
+    "a standard crunch",
+    "a Russian twist",
+    "a full sit-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one cross-body top contraction only: left elbow to right knee, right ankle crossed over the bent left knee, and left foot planted. Keep the opposite elbow open and both hands behind the head.",
+  "source_exercise_id": "Elbow_to_Knee"
+}

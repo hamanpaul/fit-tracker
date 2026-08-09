@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clean-pull",
+  "source_exercise_id": "Clean_Pull",
+  "slug": "clean-pull",
+  "display_name_zh": "槓鈴-上膊拉",
+  "exercise_en": "clean pull",
+  "variant_en": "barbell clean pull without a catch",
+  "phase_en": "the peak second pull with hips, knees, and ankles fully extended and the bar at upper-thigh height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows triple extension, a close bar path, straight arms, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips, knees, and ankles reach a tall explosive triple extension",
+    "both arms remain straight while the shoulders shrug upward under the bar",
+    "both feet stay grounded or show only a small natural heel rise without a receiving step"
+  ],
+  "equipment_cues_en": [
+    "the straight barbell stays close to the thighs at the end of the second pull",
+    "both hands use an overhand or hook grip outside the legs",
+    "matching plate stacks align with the transverse shaft"
+  ],
+  "load_path_en": "The planted feet drive through the legs and hips into the straight arms and bar, with the bar accelerating close to the body but never entering a front-rack catch.",
+  "must_show_en": [
+    "a tall triple-extension posture with an active shrug",
+    "the bar near the upper thighs and both arms straight",
+    "both hands on the bar and both feet readable"
+  ],
+  "must_not_show_en": [
+    "bent elbows or a front-rack catch",
+    "the bar resting on the floor or far in front of the legs",
+    "a split stance or overhead receiving position"
+  ],
+  "confusion_set_en": [
+    "a clean",
+    "a barbell high pull",
+    "a barbell shrug"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the straight-arm second pull and close upper-thigh bar path the dominant silhouette; stop before the elbows rotate under the bar."
+}

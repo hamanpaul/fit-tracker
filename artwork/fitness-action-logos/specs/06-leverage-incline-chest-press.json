@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-incline-chest-press",
+  "slug": "leverage-incline-chest-press",
+  "source_exercise_id": "Leverage_Incline_Chest_Press",
+  "display_name_zh": "機械-槓桿式胸推(上斜)",
+  "exercise_en": "plate-loaded leverage incline chest press",
+  "variant_en": "seated incline bilateral leverage chest press",
+  "phase_en": "top press with both handles pushed forward and slightly upward from the upper chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that makes the upward-sloping back pad and upper-chest handle path clear",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the backrest slopes upward from the hips so the head is above the hips",
+    "both hands grip separate handles at the upper-chest line",
+    "both elbows extend along a forward-and-upward path while both feet stay planted"
+  ],
+  "equipment_cues_en": [
+    "an inclined seat and backrest support the pelvis, back, and head",
+    "two independent lever arms pivot beside the shoulders and carry handles at the upper chest",
+    "visible plates load the lever arms outside the body and remain aligned with their pivots"
+  ],
+  "load_path_en": "Both hands drive the upper-chest handles through separate lever pivots into the plates and frame, with the incline backrest and feet supporting the athlete.",
+  "must_show_en": [
+    "the head-above-hips incline angle of the seat and backrest",
+    "both upper-chest handles and both hands",
+    "two separate plate-loaded lever arms outside the torso"
+  ],
+  "must_not_show_en": [
+    "a declined or flat back pad",
+    "handles pressing straight overhead like a shoulder press",
+    "a barbell crossing the chest",
+    "a lever arm passing through the neck or shoulder"
+  ],
+  "confusion_set_en": [
+    "a flat leverage chest press",
+    "a leverage decline chest press",
+    "a machine shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the head higher than the hips and angle both handles forward and slightly upward from the upper chest, with the independent plates outside the body."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clean-shrug",
+  "source_exercise_id": "Clean_Shrug",
+  "slug": "clean-shrug",
+  "display_name_zh": "槓鈴-上膊聳肩",
+  "exercise_en": "clean shrug",
+  "variant_en": "barbell clean shrug from the hang",
+  "phase_en": "peak shrug with the bar hanging at mid-thigh and the shoulders pulled toward the ears",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the slight forward torso angle, straight arms, bar at mid-thigh, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso is straight and only slightly inclined forward from the hips",
+    "both shoulders visibly elevate toward the ears while both elbows stay straight",
+    "both feet are planted in a shoulder-width stance"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell hangs at mid-thigh below the hands",
+    "both hands use a double-overhand or hook grip",
+    "matching plate stacks share one transverse axis without a floor contact"
+  ],
+  "load_path_en": "Both hands suspend the hanging bar while the shoulder shrug elevates the upper body over the planted feet without an elbow-driven pull.",
+  "must_show_en": [
+    "shoulders visibly raised toward the ears",
+    "the bar hanging at mid-thigh with both arms straight",
+    "both hands, both feet, and the slight forward torso angle"
+  ],
+  "must_not_show_en": [
+    "bent elbows or a high-pull catch",
+    "the bar starting on the floor",
+    "an upright curl posture or a bar touching the neck"
+  ],
+  "confusion_set_en": [
+    "a barbell shrug",
+    "a clean pull",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar at mid-thigh and the elbows fully straight; show the shoulder elevation as the only active pull so it cannot be mistaken for a high pull."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-overhead-stretch",
+  "slug": "seated-overhead-stretch",
+  "source_exercise_id": "Seated_Overhead_Stretch",
+  "source_index": 12,
+  "batch": 9,
+  "display_name_zh": "過頭伸展(坐姿)",
+  "exercise_en": "seated overhead stretch",
+  "variant_en": "right-side seated overhead side-bend stretch",
+  "phase_en": "held side bend with the right elbow lifted toward the ceiling",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the soles together, open knees, left floor hand, and right elbow above the head",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits upright on a mat with the soles of both feet touching and the knees open",
+    "the left hand plants on the floor beside the left hip",
+    "the right hand rests behind the head with the right elbow lifted toward the ceiling",
+    "the torso inclines to the left while the pelvis and both feet stay grounded"
+  ],
+  "equipment_cues_en": [
+    "an exercise mat supports the seated pelvis and the touching soles",
+    "no weight, cable, bench, or machine is used"
+  ],
+  "load_path_en": "The seated pelvis and touching feet transfer bodyweight into the mat, with the left hand adding floor support as the right arm and side body create the overhead side-bend stretch.",
+  "must_show_en": [
+    "both soles touching with both knees open",
+    "the left hand planted beside the hip",
+    "the right hand behind the head and right elbow pointing upward",
+    "a clear leftward torso side bend"
+  ],
+  "must_not_show_en": [
+    "a forward hamstring fold",
+    "one straight leg or a figure-four ankle cross",
+    "both hands overhead or both hands on the floor",
+    "a standing side bend"
+  ],
+  "confusion_set_en": [
+    "a seated front deltoid stretch",
+    "a seated floor hamstring stretch",
+    "a standing side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hand-behind-head and opposite-hand-on-floor asymmetry explicit; the raised right elbow must sit above the head while the soles remain together."
+}

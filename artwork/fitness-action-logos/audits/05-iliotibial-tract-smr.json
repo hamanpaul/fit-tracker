@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-iliotibial-tract-smr.png",
+  "image_sha256": "7bfff9aae964cae66bb7e82be965c460267881136f745f106c48c5ae49d6533e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view pixels show a side-supported body with the bottom lateral thigh resting on one foam roller and the top leg crossing in front to a planted foot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso, supporting forearm, bottom leg on the roller, and crossed top leg with a floor foot are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lower hip stays lifted, the bottom leg extends over the roller, and the top hip and knee cross forward with the foot placed for balance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One cylindrical foam roller runs lengthwise directly under the outer bottom thigh between the hip and knee, with a visible circular end."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side body, roller axis, support forearm, crossed foot, and floor contact share one side projection without the roller floating under the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The supporting forearm and crossed top foot stabilize the body while the lateral bottom thigh visibly transfers weight into the roller."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the crossed thigh, roller, lower leg, support arm, and planted top foot so the release position remains readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded pictogram on white with no shading; foreground ratio is 0.1315 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the side support, horizontal roller under the thigh, crossed top leg, and floor foot."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no color, no watermark, and no malformed cylindrical edges; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The roller under the lateral thigh plus crossed planted foot distinguishes this from a side plank, adductor roll, or side-lying leg raise."
+    }
+  }
+}

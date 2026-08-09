@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-incline-lateral-raise.png",
+  "image_sha256": "c79e6605c8cda8c278e6ae99d1eca7858cef3f6259c2b9956937726ff6c5fd45",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a clear side-facing body lying along a sloped incline bench, with the lower shoulder and side of the torso pressed into the pad and one upper arm raised vertically with one dumbbell; it reads as a one-arm incline lateral raise."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The figure has one head, a continuous side-lying torso, two separated arms, two legs aligned along the bench slope, and readable feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper shoulder-to-elbow chain rises vertically with a controlled soft bend, the lower arm rests across the torso, and the supported side, hips, knees, and ankles form plausible side-lying geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single dumbbell is connected to the raised upper hand, and the sloped bench has a continuous pad and support frame under the lower shoulder, torso, pelvis, and legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-facing body, sloped incline bench, raised dumbbell, and support frame share one consistent three-quarter-side perspective; the chest is not turned upward for a press."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the upper hand, vertical arm, and upper shoulder while the lower shoulder, ribs, waist, and side of the body visibly transfer support into the inclined bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the lower arm across the torso, raised arm, bench pad, side-contact silhouette, pelvis, and aligned legs without fused limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered black rounded human pictogram, featureless circular head, simple equipment, restrained white cuts, and generous white margins matching the owner style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain the incline bench slope, unmistakable side-lying profile, raised one-arm dumbbell, lower-shoulder contact, and supported legs."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed detached equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-facing body pressed along the incline and vertical upper-arm dumbbell distinguish this icon from a supine or seated incline press, standing two-arm lateral raise, incline front raise, and unsupported abduction."
+    }
+  }
+}

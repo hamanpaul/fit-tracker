@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-barbell-bench-press",
+  "source_exercise_id": "Close-Grip_Barbell_Bench_Press",
+  "slug": "close-grip-barbell-bench-press",
+  "display_name_zh": "槓鈴-臥推(窄握)",
+  "exercise_en": "close-grip barbell bench press",
+  "variant_en": "flat barbell bench press with a shoulder-width close grip",
+  "phase_en": "the bottom position with the bar touching or just above the middle chest and the elbows tucked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view that shows the flat bench, rack, close hand spacing, both feet, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and upper back remain supported by the flat bench",
+    "both elbows stay close to the torso as the bar reaches the middle chest",
+    "both feet are planted firmly on the floor below the bench"
+  ],
+  "equipment_cues_en": [
+    "both hands grip one straight barbell at about shoulder width rather than a wide grip",
+    "the bar lowers over the middle chest with matching plate stacks on one axis",
+    "a simple flat bench and rack hooks sit coherently near the head end"
+  ],
+  "load_path_en": "Both hands lower and press the bar over the middle chest while the upper back bears on the bench and both planted feet stabilize the body against the floor.",
+  "must_show_en": [
+    "narrow hand spacing on the same bar",
+    "the bar at the middle chest with both elbows tucked",
+    "the bench, rack, both hands, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a wide-grip bar path or elbows flared away from the torso",
+    "the bar above the throat or face",
+    "a missing hand, floating bench, or incompatible rack perspective"
+  ],
+  "confusion_set_en": [
+    "a regular barbell bench press",
+    "a close-grip EZ-bar press",
+    "a floor press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the close grip visibly about shoulder width and keep both elbows tight to the torso; place the bar over the middle chest, not the throat."
+}

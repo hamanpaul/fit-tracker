@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a quadriceps stretch, specifically the side-lying quadriceps stretch assisted by a strap.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held end range with the top knee bent and the top hip extended behind the body from a side view that separates the side-lying torso, bent top knee, foot behind the hip, and strap running to both hands. The body must be anatomically coherent and mechanically believable. Body mechanics: the lower side of the body rests on the floor for balance, the top knee bends deeply while the top hip extends so the foot approaches the glutes, and the spine stays long and the pelvis remains stacked instead of rolling backward. Equipment geometry: a strap or belt loops around the top foot, both hands hold the strap as it passes over or beside the shoulder, and the strap stays taut between the foot and hands without crossing the torso. Load and contact path: The floor supports the side-lying torso while strap tension from both hands draws the top foot toward the glutes and creates the quadriceps stretch.
+
+Identity cues that must remain visible: one side-lying body with the top knee bent behind the hip, the top foot visibly captured by a strap held in both hands, and the lower leg and lower-side contact stabilizing the pose. The icon must be recognizable as a quadriceps stretch within three seconds and must not be confused with a standing quadriceps stretch, a side-lying hamstring stretch, and a prone leg curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing quad stretch with no floor support, a straight knee and foot reaching toward the head like a hamstring stretch, and a loose strap, unsupported foot, or twisted pelvis; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the strap line visibly connected from both hands to the top foot and preserve a compact side-lying silhouette with the foot behind the hip.

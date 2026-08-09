@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bicycling_Stationary",
+  "id": "02-bicycling-stationary",
+  "slug": "bicycling-stationary",
+  "display_name_zh": "機械-騎自行車(固定式)",
+  "exercise_en": "stationary bicycling",
+  "variant_en": "upright stationary exercise bike",
+  "phase_en": "seated mid-pedal position with one crank forward",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a fixed exercise bicycle and rider",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the rider sits upright on the saddle",
+    "both hands hold the exercise-bike handlebar",
+    "one knee is bent over a forward pedal and the other leg extends toward the opposite pedal",
+    "both feet stay connected to the two pedals"
+  ],
+  "equipment_cues_en": [
+    "a fixed exercise-bike frame rests on a broad floor base",
+    "the saddle supports the rider above a compact flywheel or crank housing",
+    "a handlebar and small console rise in front of the rider",
+    "both pedals connect to the crank housing and the rider's feet"
+  ],
+  "load_path_en": "The rider's hands and pelvis contact the fixed bicycle while both feet transfer pedaling force through the pedals and crank housing into the floor-supported frame.",
+  "must_show_en": [
+    "the rider seated on the saddle with both hands on the machine handlebar",
+    "the fixed floor base and compact crank or flywheel housing",
+    "both feet on the pedals with one crank in a forward position"
+  ],
+  "must_not_show_en": [
+    "two free bicycle wheels or a road-bike frame",
+    "a motorcycle or a runner",
+    "a disconnected pedal, handlebar, saddle, or rider",
+    "a rowing machine or elliptical footpath"
+  ],
+  "confusion_set_en": [
+    "outdoor bicycling",
+    "an elliptical trainer",
+    "a spin-bike sprint"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the fixed floor base, crank housing, saddle, handlebar, and compact console unmistakable; do not render two free wheels or an outdoor bicycle."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bicycling",
+  "id": "02-bicycling",
+  "slug": "bicycling",
+  "display_name_zh": "騎自行車",
+  "exercise_en": "bicycling",
+  "variant_en": "upright bicycle riding",
+  "phase_en": "seated mid-pedal position with one crank forward",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a conventional bicycle and rider",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the rider sits upright on the saddle",
+    "both hands hold the handlebar while the elbows remain slightly bent",
+    "one knee is bent over a forward pedal and the other leg extends toward the opposite pedal",
+    "both feet stay connected to the two pedals"
+  ],
+  "equipment_cues_en": [
+    "a conventional bicycle has two aligned wheels and a simple frame",
+    "the saddle supports the rider's pelvis",
+    "the handlebar is connected to the front fork",
+    "both pedals connect to one crank and the rider's feet"
+  ],
+  "load_path_en": "The rider's hands and pelvis contact the bicycle while both feet transfer pedaling force through the pedals and crank to the bicycle frame and wheels.",
+  "must_show_en": [
+    "the rider seated on a saddle with both hands on the handlebar",
+    "two bicycle wheels and the frame connecting them",
+    "both feet on the pedals with one crank in a forward position"
+  ],
+  "must_not_show_en": [
+    "a fixed indoor-bike base, console, or flywheel housing",
+    "a motorcycle or a three-wheeled vehicle",
+    "a runner with no bicycle contact",
+    "floating hands, feet, or pedals"
+  ],
+  "confusion_set_en": [
+    "stationary bicycling",
+    "a motorcycle ride",
+    "an elliptical trainer"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a simple conventional bicycle with two free wheels and no indoor-bike base or console; keep both hands, both feet, saddle, handlebar, crank, and frame contacts readable."
+}

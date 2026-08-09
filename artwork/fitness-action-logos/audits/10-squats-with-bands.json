@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-squats-with-bands.png",
+  "image_sha256": "6f2aabe51a3da4fd955da6e4005827f527413083269f69ffc5de20a63030652f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a standing resistance-band squat with both handles beside the face and one band loop pinned beneath both feet; the pose remains identifiable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and torso connect to two bent arms with separate hand contacts, two flexed legs, and two distinct feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed near parallel depth, both knees track over the feet, the torso stays controlled, and both ankles meet grounded shoes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous band path runs under both shoes and rises along both sides to the two hand-held handles beside the face; both foot and hand contacts are visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, band loop, handles, feet, and floor line share one coherent three-quarter-front projection with no barbell or incompatible equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both shoes pin the band to the floor while both hands pull the handles beside the face; the band tension path is continuous through the arms and squat trunk."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both band legs distinct from the torso and legs, both handles separate at the face, and both feet readable on the lower band."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px icon matches the owner series with a heavy rounded black pictogram, featureless head, restrained white cuts, plain background, and centered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the squat depth, two handles beside the face, and the continuous band loop under both feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, disconnected band, or floating handle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two handles and continuous under-foot band distinguish this from a bodyweight squat, while the absence of a bar distinguishes it from a barbell squat with bands."
+    }
+  }
+}

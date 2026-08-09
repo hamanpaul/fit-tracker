@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-squat-with-bands.png",
+  "image_sha256": "500b2097ac0e9fef2345c112d8a91685b40cfbdf764a6b1dc1e9c4c549d7ffb7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide, below-parallel back squat with a transverse bar across the upper back and two taut bands descending to separate floor anchors; the banded squat identity remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with hand contacts, two bent legs, and two separate feet are all present without extra limbs, fused hands, or missing endpoints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips sit below the knees, both knees open over the wide feet, the torso inclines as a braced squat trunk, and both ankles connect to grounded heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar joins both visible plate stacks and hand contacts; a separate black band path meets each outer sleeve area and runs continuously to its own round floor anchor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, horizontal bar, paired plate stacks, band anchors, and floor contacts share one centered three-quarter-front projection with matching margins."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly rests across the upper back and is stabilized by both hands, both feet carry the squat on the floor, and each band is tensioned from a sleeve to its anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands below the shaft, the head clear of the bar, both knees distinct, and both band lines separated from the legs and floor anchors."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image uses the owner series language: heavy rounded black silhouette, featureless round head, restrained white cuts, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide squat, upper-back bar, two plate stacks, and two symmetric band-to-anchor paths remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, border, shadow, gradient, color, stray marks, malformed glyphs, disconnected bands, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two visible sleeve-to-floor bands distinguish this from a plain back squat, while the grounded wide squat and absent box or hinge avoid the listed box-squat and good-morning confusions."
+    }
+  }
+}

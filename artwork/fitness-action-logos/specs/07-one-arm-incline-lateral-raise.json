@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-incline-lateral-raise",
+  "slug": "one-arm-incline-lateral-raise",
+  "source_exercise_id": "One-Arm_Incline_Lateral_Raise",
+  "display_name_zh": "啞鈴-側平舉(單手上斜)",
+  "exercise_en": "dumbbell lateral raise",
+  "variant_en": "one-arm incline lateral raise",
+  "phase_en": "top position with the upper arm raised vertically toward the ceiling",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view of a side-lying body pressed against an incline bench, with the loaded arm rising clear of the bench",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body lies sideways against the incline bench with the lower shoulder pressed into the pad",
+    "the loaded upper arm rises from across the torso to point toward the ceiling",
+    "the loaded elbow remains softly extended and the pelvis and legs stay supported by the bench"
+  ],
+  "equipment_cues_en": [
+    "an inclined bench supports the lower shoulder, side of the torso, and legs",
+    "the upper hand grips one dumbbell with the weight aligned to the raised arm",
+    "the dumbbell stays in the same vertical plane as the arm rather than drifting forward"
+  ],
+  "load_path_en": "The dumbbell load travels from the upper hand through the raised arm and shoulder while the lower shoulder and side of the body transfer support into the incline bench.",
+  "must_show_en": [
+    "the incline bench and lower shoulder contact",
+    "one dumbbell in the upper hand with the arm raised toward the ceiling",
+    "the side-lying body and a controlled slight elbow bend"
+  ],
+  "must_not_show_en": [
+    "a standing two-arm lateral raise",
+    "a flat bench or a front shoulder raise",
+    "a dumbbell floating away from the hand or an unsupported shoulder"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell lateral raise",
+    "a one-arm incline front raise",
+    "a side-lying shoulder abduction without a dumbbell",
+    "a dumbbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one representative side only: the lower shoulder presses into the incline bench while the upper arm finishes vertical toward the ceiling, with the dumbbell parallel to the floor as specified."
+}

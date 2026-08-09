@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-squat-with-bands",
+  "source_exercise_id": "Squat_with_Bands",
+  "slug": "squat-with-bands",
+  "display_name_zh": "槓鈴-深蹲(彈力帶)",
+  "exercise_en": "barbell squat with bands",
+  "variant_en": "wide-stance banded back squat",
+  "phase_en": "below-parallel bottom position of a wide-stance banded back squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upper-back bar, both bar ends, both feet, and two separate sleeve-to-floor band paths",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "hips sit clearly below the knees with knees tracking over the toes",
+    "feet are planted wide with toes slightly turned out and both heels grounded",
+    "torso is braced and inclined over the heels while the head stays forward",
+    "both shoulder blades support the bar and both hands keep the shaft balanced"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back behind the neck",
+    "one taut resistance band attaches to each bar sleeve and descends to a distinct floor anchor",
+    "both matching plate stacks, both sleeve connections, and both hands on the shaft are visible"
+  ],
+  "load_path_en": "The bar load transfers from the upper back through the braced trunk, hips, knees, and grounded feet while each band adds upward sleeve tension down to its floor anchor.",
+  "must_show_en": [
+    "below-parallel hip depth with a wide, grounded stance",
+    "the bar balanced across the upper back with both ends visible",
+    "two continuous taut bands from the sleeves to separate floor anchors",
+    "both hands, both feet, and both bar plate stacks"
+  ],
+  "must_not_show_en": [
+    "a loose, disconnected, or single resistance band",
+    "a front-rack or overhead bar position",
+    "a box, split stance, or good-morning hinge",
+    "knees collapsing inward or heels lifting"
+  ],
+  "confusion_set_en": [
+    "a plain barbell back squat",
+    "a box squat with bands",
+    "a barbell good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the band topology unmistakable: show two matching bands visibly attached to the bar sleeves and pulled taut to separate low anchors. Freeze the below-parallel squat, not a jump, press, or box touch. Keep the upper-back bar and both band paths readable in the clean monochrome logo silhouette."
+}
