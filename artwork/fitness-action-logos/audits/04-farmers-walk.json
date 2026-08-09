@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-farmers-walk.png",
+  "image_sha256": "17b096a263f144efb91bd7153c14c15f3cce93590fdeccc7cbc2708b0ae0e1ea",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one forward farmer's-walk stride: the right foot is ahead, the left foot trails, both arms hang straight, and two heavy matching handles are carried at the sides."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both straight arms and hands, both thighs and lower legs, and both separated feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso remains tall, shoulders level and down, both elbows stay extended, the right leg steps forward, and the left leg trails with a softly bent knee."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two equal farmer handles are each continuously connected to one hand, hang vertically beside the thighs, and carry matching plate stacks that remain clear of the feet and floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front walking body, alternating feet, parallel implements, handles, plates, and floor contacts share one coherent perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each implement loads one hand and straight arm into the shoulders and braced torso; the alternating right-forward and left-trailing foot contacts counter the carry during the stride."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both hands inside separate handles, keep the two implements away from the legs, and separate the crossing stride and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the upright figure, two matching hanging weights, forward/trailing foot relationship, and straight arms remain recognizable as a farmer's walk."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two matching loaded handles, straight arms, and a short alternating stride distinguish this from a static carry, suitcase carry, dumbbell shrug, or walking lunge with a bar."
+    }
+  }
+}

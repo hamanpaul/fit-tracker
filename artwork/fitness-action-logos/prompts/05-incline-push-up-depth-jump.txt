@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline push-up depth jump, specifically the incline plyometric push-up transfer from a center box to side steps.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the catch phase with the feet on the center box and both hands transferred onto the two side steps as the elbows absorb impact from a three-quarter front view that clearly separates the center foot box, the two outer hand steps, both hand contacts, and the airborne incline body. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet stay on top of a raised center box while the torso forms a straight incline push-up line, both hands land on separate steps outside the shoulders with the elbows bent to absorb the catch, and the hips remain aligned with the shoulders and feet rather than folding into a jump squat. Equipment geometry: one center box supports both feet and is visibly separated from the two outer hand steps, the two side steps sit outside the shoulders and each receives one hand, and the three elevated supports form a clear depth-transfer layout with open gaps between them. Load and contact path: The center box carries both feet while each outer step receives one hand during the rapid transfer, and the bent elbows absorb the body load before the next push.
+
+Identity cues that must remain visible: three distinct elevated supports: one center box and two side steps, both hands on the outer steps with bent impact-absorbing elbows, and both feet on the center box and a straight inclined body. The icon must be recognizable as a incline push-up depth jump within three seconds and must not be confused with an incline push-up, a depth push-up, and a burpee box jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a single ordinary incline push-up platform, a box jump with hands absent or feet on the side steps, and a kneeling pose, collapsed hips, or disconnected floating blocks; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The identity depends on the three-support transfer: show both feet on the center box and one hand on each outer step with elbows bent on landing; do not collapse the blocks into one platform.

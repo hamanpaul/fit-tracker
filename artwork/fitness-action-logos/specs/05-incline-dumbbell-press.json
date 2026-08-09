@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-dumbbell-press",
+  "source_exercise_id": "Incline_Dumbbell_Press",
+  "slug": "incline-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(上斜)",
+  "exercise_en": "incline dumbbell press",
+  "variant_en": "pronated-grip incline dumbbell bench press",
+  "phase_en": "top lockout with two separate dumbbells above the upper chest and both elbows extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the inclined bench, two parallel dumbbells above the chest, both elbows, and planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips remain supported on an inclined bench with both feet planted",
+    "both upper arms press upward from the shoulders and both elbows reach full extension",
+    "the torso stays braced against the pad with the weights centered over the upper chest"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand with palms facing away from the athlete",
+    "the two dumbbells remain parallel and do not merge into a bar",
+    "the incline bench supports the back and hips throughout the press"
+  ],
+  "load_path_en": "Each dumbbell loads one hand through the wrist, elbow, shoulder, and chest as the elbows extend overhead, while the incline bench and planted feet stabilize the press.",
+  "must_show_en": [
+    "two separate dumbbells locked out above the upper chest",
+    "both hands, extended elbows, and palms facing away",
+    "the inclined bench, supported back, and both floor feet"
+  ],
+  "must_not_show_en": [
+    "a barbell spanning both hands or a single merged weight",
+    "nearly straight flye arms, neutral palms, or a seated shoulder press",
+    "a flat bench, unsupported torso, or floating feet"
+  ],
+  "confusion_set_en": [
+    "an incline neutral-grip dumbbell press",
+    "an incline dumbbell flye",
+    "a seated dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep exactly two separate dumbbells parallel above the upper chest at lockout with pronated palms facing away; preserve the incline bench and planted feet so this reads as a press, not a flye."
+}

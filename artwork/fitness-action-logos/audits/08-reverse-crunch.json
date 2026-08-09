@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-crunch.png",
+  "image_sha256": "be57bb93b78e3e7d6a761ee97071add2a8c4d0c8d7d5ad436d0ff14430877a82",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "be57bb93b78e3e7d6a761ee97071add2a8c4d0c8d7d5ad436d0ff14430877a82",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the side silhouette shows the compact knees-to-chest curl, lifted pelvis, connected head and torso, and grounded arms on the plain floor."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "19d95853710d060fffc607e0d371ce9929f0c4ac81bc520393822397da16dc17",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the curled bent legs, raised pelvic arc, low supine body, and long grounded arm silhouette remain recognizable as a reverse crunch."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top reverse-crunch phase: both bent knees are drawn toward the chest while the pelvis curls upward and the upper back stays low."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The featureless head connects through a visible neck to the torso; two bent legs and two compact feet are separated by white cuts, with both arms extending to grounded palms."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are visibly flexed and curled, knees stay bent toward the chest, ankles remain compact, and the neck and upper back avoid a sharp fold."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the plain floor is the sole support surface and no bar, cable, handle, pad, or machine frame appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The clean side-view body, floor contact line, limbs, and lifted pelvic arc share one consistent silhouette perspective without a mismatched equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvic curl is supported by the upper back and both palms on the floor while the compact bent legs remain together toward the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the torso, bent thighs, lower legs, feet, and grounded arm despite the intentionally overlapping side silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established heavy black silhouette, restrained white anatomy separations, centered square composition, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the elevated pelvic curl and knees-to-chest shape remain distinct from a straight-leg raise, conventional crunch, or V-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, decorative object, duplicated limb, malformed glyph, or disconnected equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded palms, low head and upper back, knees-to-chest compactness, and lifted pelvis distinguish the icon from a sit-up, leg raise, and V-up."
+    }
+  }
+}

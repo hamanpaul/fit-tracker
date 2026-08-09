@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-crunch-legs-on-exercise-ball",
+  "source_exercise_id": "Crunch_-_Legs_On_Exercise_Ball",
+  "slug": "crunch-legs-on-exercise-ball",
+  "display_name_zh": "徒手-捲腹(腿置抗力球)",
+  "exercise_en": "crunch with legs on an exercise ball",
+  "variant_en": "supine short-range crunch with both lower legs supported on a stability ball",
+  "phase_en": "the contracted shoulder lift with both knees at ninety degrees and the feet close together on top of the exercise ball",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor view from the feet side that shows both feet and shins on the ball, the bent knees, both hands beside the head, and the small crunch",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are bent to about ninety degrees with the lower legs supported rather than hanging",
+    "the shoulder blades lift only a few inches while the lower back stays pressed into the floor",
+    "both feet are three to four inches apart with the toes angled inward to touch"
+  ],
+  "equipment_cues_en": [
+    "one large exercise ball supports both lower legs beneath the calves and ankles",
+    "both feet remain visibly on the upper surface of the same ball with no foot on the floor",
+    "the ball is separate from the torso and its round outline is unobstructed below the knees"
+  ],
+  "load_path_en": "The floor supports the back while the exercise ball supports both lower legs; the abdominal contraction lifts the shoulders without rolling the ball or driving through the feet.",
+  "must_show_en": [
+    "one exercise ball with both lower legs and both feet resting on it",
+    "both knees bent near ninety degrees and toes touching inward",
+    "a small crunch with hands beside the head and the lower back on the floor"
+  ],
+  "must_not_show_en": [
+    "feet flat on the floor or only one foot on the ball",
+    "a reverse crunch that rolls the ball toward the torso",
+    "a large sit-up, locked fingers behind the head, or a missing ball"
+  ],
+  "confusion_set_en": [
+    "a standard crunch",
+    "a stability-ball reverse crunch",
+    "a V-up on an exercise ball"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single round exercise ball and both foot contacts unmistakable; show only the small shoulder lift while both lower legs stay supported at ninety-degree knees."
+}

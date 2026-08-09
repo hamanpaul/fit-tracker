@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-chin-up.png",
+  "image_sha256": "268cf60eeeec9508fe12b45372be8ad43a5ca4f3ffa1c9a3e27a7d87c7b8bd0a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top position of an assisted one-arm chin-up: one hand directly grips the bar while the other grips a visible cloth loop over the same bar, with the body lifted and knees together."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The body is pulled close to the bar with asymmetrical bent elbows; the direct grip and towel arm form mechanically plausible shoulder and elbow angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar spans two posts, one hand grips it directly, and the opposite hand grips a distinct towel looped over the same bar; no foot or other apparatus contacts the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front view, horizontal bar, two posts, raised torso, lifted legs, and towel path share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar and towel visibly transfer the supported body load through the two hand contacts, shoulders, torso, hips, and lifted legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the bar below the head, direct hand, towel loop, assisting hand, torso, legs, and posts readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, featureless head, bar/post geometry, cloth loop, white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar, two posts, direct grip, towel grip, raised body, and lifted legs remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, detached towel, extra grip, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single direct grip plus distinct towel assistance distinguish this from a standard chin-up, pull-up, one-arm hang, and lat pulldown."
+    }
+  }
+}

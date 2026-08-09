@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline hammer curls, specifically the seated incline neutral-grip dumbbell hammer curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the contracted top position with both neutral-grip dumbbells near the shoulders and the upper arms stationary behind the torso from a three-quarter front view that shows the inclined back pad, both hanging upper arms, neutral palms, and dumbbells near the shoulders. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits firmly against an incline bench with both feet together on the floor, both upper arms hang behind the torso and remain stationary while the elbows flex, and the forearms rise toward the shoulders with the wrists kept neutral. Equipment geometry: one dumbbell is held in each hand with the palms facing each other, both dumbbells finish near shoulder height without touching the torso, and the incline bench supports the back and leaves both arms hanging freely. Load and contact path: Each dumbbell loads one hand and forearm through a fixed elbow and biceps contraction, while the incline pad supports the back and the feet stabilize the curl.
+
+Identity cues that must remain visible: both dumbbells near shoulder height with neutral palms facing each other, both upper arms visibly behind the torso against the incline support, and the supported incline bench and both feet together on the floor. The icon must be recognizable as a incline hammer curls within three seconds and must not be confused with an incline dumbbell curl, an incline inner biceps curl, and a seated dumbbell shoulder raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: palms turned fully upward in a supinated inner-biceps curl, upper arms drifting forward, shoulder raises, or a standing curl, and a barbell, one missing dumbbell, or an unsupported upright torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve the neutral hammer grip: both palms face each other, both upper arms stay behind the torso on the incline pad, and only the forearms curl the dumbbells toward the shoulders.

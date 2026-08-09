@@ -1,0 +1,43 @@
+{
+  "id": "04-handstand-push-ups",
+  "slug": "handstand-push-ups",
+  "display_name_zh": "徒手-倒立伏地挺身",
+  "exercise_en": "handstand push-ups",
+  "variant_en": "wall-supported handstand push-up at the bottom position",
+  "phase_en": "bottom position with both elbows bent and the head approaching the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front inverted view that shows both hands on the floor, the head below the shoulders, both elbows bent, both feet against a vertical wall, and the straight stacked body",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are shoulder-width on the floor with wrists under the shoulders and elbows bent outward but controlled",
+    "the head lowers between the hands while the torso remains stacked vertically with the hips over the shoulders",
+    "both legs stay together and extended upward with both feet contacting the wall for balance",
+    "the spine remains braced without a banana arch and the shoulders carry the bodyweight"
+  ],
+  "equipment_cues_en": [
+    "one vertical wall supports both feet and remains behind the straight inverted body",
+    "the floor supports both hands and the head approaches a small clear space between the hands",
+    "no bench, parallettes, bar, or machine supports the hands or torso"
+  ],
+  "load_path_en": "The floor reaction travels through both hands, wrists, elbows, and shoulders while the wall stabilizes both feet and the rigid trunk controls the inverted press.",
+  "must_show_en": [
+    "both hands planted on the floor with the head descending between them",
+    "both elbows bent and both legs stacked upward together",
+    "both feet visibly contacting one vertical wall"
+  ],
+  "must_not_show_en": [
+    "a pike push-up, downward dog, handstand hold with locked elbows, headstand, or shoulder press",
+    "feet floating away from the wall, one hand missing, a banana torso, or knees bending",
+    "a bench, dumbbell, barbell, cable, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a pike push-up",
+    "a handstand hold",
+    "a headstand",
+    "an overhead shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the wall-supported handstand push-up bottom: both hands and bent elbows are on the floor, the head approaches between the hands, both legs stay straight together, and both feet contact one vertical wall. Do not draw a pike push-up.",
+  "source_exercise_id": "Handstand_Push-Ups"
+}

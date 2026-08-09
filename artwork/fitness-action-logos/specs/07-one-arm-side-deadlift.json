@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-side-deadlift",
+  "slug": "one-arm-side-deadlift",
+  "source_exercise_id": "One-Arm_Side_Deadlift",
+  "display_name_zh": "槓鈴-側硬舉(單手)",
+  "exercise_en": "barbell side deadlift",
+  "variant_en": "one-arm side deadlift",
+  "phase_en": "bottom setup with the barbell beside the body and one hand reaching a briefcase grip before the upward pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a barbell beside one foot, a bent-knee setup, and one hand reaching sideways to the shaft",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees and hips are flexed in a deadlift setup with the torso braced",
+    "the feet remain planted while the body stands to the side of the bar rather than behind it",
+    "one arm reaches down to the bar and the free arm stays separate"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell lies beside the athlete's center with matching plate stacks on one shaft",
+    "one hand takes a briefcase-style grip on the sideways bar while the other hand does not touch it",
+    "the bar and plates stay outside the legs and share the athlete's three-quarter perspective"
+  ],
+  "load_path_en": "The floor supports the plate stacks and bar, and the lifted load travels through the one-handed shaft grip, shoulder, and braced torso while both planted feet drive the side deadlift.",
+  "must_show_en": [
+    "the barbell clearly positioned beside one foot rather than between the legs",
+    "one hand gripping the shaft with both knees flexed in the setup",
+    "both plate ends, both feet, and the separate free arm readable"
+  ],
+  "must_not_show_en": [
+    "a conventional two-handed deadlift with the bar in front of both shins",
+    "a barbell row, side bend, or dumbbell substitute",
+    "the bar passing through the legs or a disconnected plate stack"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a one-arm suitcase deadlift",
+    "a standing side bend",
+    "a bent-over barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the side-deadlift topology explicit: the full barbell is beside the athlete's center, the single briefcase grip is lateral, and the bar does not run between both legs as in a conventional deadlift."
+}

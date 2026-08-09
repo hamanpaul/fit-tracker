@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-external-rotation-with-band",
+  "slug": "external-rotation-with-band",
+  "display_name_zh": "彈力帶-外旋(彈力帶)",
+  "exercise_en": "external rotation with band",
+  "variant_en": "standing right-arm band external rotation with the elbow pinned to the side",
+  "phase_en": "top contraction with the right forearm rotated away from the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the right that keeps the left anchor post, continuous band, right working hand and elbow, upright torso, and both planted feet visible",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stands upright with the shoulders level and the head aligned over the hips",
+    "the right upper arm stays against the right side with the elbow flexed to 90 degrees",
+    "the right forearm rotates outward away from the abdomen while the wrist remains neutral",
+    "both feet are planted shoulder-width apart and the left arm hangs relaxed away from the band"
+  ],
+  "equipment_cues_en": [
+    "a vertical anchor post stands to the left of the athlete at right-elbow height",
+    "one continuous resistance band runs from the post to the right hand without a gap or crossing the neck",
+    "the right hand grips the band end and the band pulls laterally from the fixed post",
+    "a small pad or foam roll may be shown between the right elbow and torso only as an elbow-position cue"
+  ],
+  "load_path_en": "Band tension travels from the left anchor post through one continuous band into the right hand and forearm, rotates the right shoulder around the fixed elbow, and is countered by both feet and the upright torso on the floor.",
+  "must_show_en": [
+    "the post-to-band-to-right-hand connection at elbow height",
+    "the right elbow fixed against the side with the forearm rotated outward",
+    "both feet planted and the full upright body separated from the band path"
+  ],
+  "must_not_show_en": [
+    "the band crossing the head, neck, chest, or a joint other than the working hand",
+    "the right elbow drifting away from the torso or the arm becoming a lateral raise",
+    "a cable stack, dumbbell, missing anchor, disconnected band, or a seated posture"
+  ],
+  "confusion_set_en": [
+    "external rotation with a cable",
+    "a standing band row",
+    "a band chest fly",
+    "a standing dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the band topology explicit: left anchor post to continuous band to right hand at elbow height. Freeze the outward-rotated forearm with the right elbow pinned to the torso and both feet on the floor.",
+  "source_exercise_id": "External_Rotation_with_Band"
+}

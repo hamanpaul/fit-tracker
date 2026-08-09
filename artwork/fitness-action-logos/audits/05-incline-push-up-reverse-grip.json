@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up-reverse-grip.png",
+  "image_sha256": "7871d9cbf188cbfd17f953e476aae90562b1fca956b579a9adb808d21c90d3d6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a reverse-grip incline push-up on the floor side of a thick elevated platform, with the chest approaching its front edge."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, straight torso and hips, two bent arms and hands, two legs, and two floor feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend near the ribs, both wrists contact the underside of the edge, and the body remains a straight incline toward the planted heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The thick platform is one connected support and both palms visibly wrap upward beneath its front edge; no rack bar or cable path is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, platform edge, hands, legs, and feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upward-facing hands load the edge through the tucked elbows and chest, while the straight body transfers force to both floor feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the two under-edge palm contacts, forearms, elbows, head, platform face, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses the centered black rounded series treatment on white with simplified connected equipment and no scene clutter."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the thick elevated platform, underhand palm shapes, bent elbows, straight body, and floor feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, color, malformed hand or platform artifacts, and no rack or rower scene."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The under-edge palms, floor-side diagonal body, and thick platform distinguish this from an overhand incline push-up or underhand inverted row."
+    }
+  }
+}

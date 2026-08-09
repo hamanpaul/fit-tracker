@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-plate-curls.png",
+  "image_sha256": "e525a315f0702ba0dec02e72eedb76c3f4c560c9b5435f7db33b590a733028a0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e525a315f0702ba0dec02e72eedb76c3f4c560c9b5435f7db33b590a733028a0",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: one broad round plate is centered at lower-chest height between both hands, with a tall connected athlete and both feet planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "95138ae22c993dc7211503881bd145f1f1e1c43883b83d61dab7f9ad18fe18c3",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the single circular plate, tucked arms, upright stance, and two planted feet remain clear as a plate curl."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top two-hand pronated plate curl with the plate raised to the lower chest and elbows held close."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, neck, torso, two arms, two hands at the plate edges, two legs, and distinct planted feet form one complete standing figure."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays upright, upper arms remain near the ribs, elbows flex symmetrically, and wrists meet the plate without an impossible bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one round weight plate with a central hole is held at both upper edges; no barbell, dumbbell pair, or machine component appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, broad plate face, hands, vertical midline, and floor stance share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands lift the centered plate through the flexed forearms while the upright torso transfers the load into both shoulder-width feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The plate remains separate from the torso, both hands grip its 11-and-1 o'clock edges, and elbows and feet remain visibly distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon keeps the established black silhouette, white grip and plate-hole cuts, plain white square canvas, and no decorative treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px one centered broad plate and the compact raised-arm posture remain recognizable without merging into a barbell."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, extra plates, barbell shaft, malformed ring, duplicated hand, or background object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single broad plate at lower-chest height with tucked elbows distinguishes this from a barbell curl, front raise, and upright row."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse-band barbell box squat, specifically the wide-stance low-bar box squat with assistance bands.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the paused bottom position seated back on the box with the bar across the upper back from a three-quarter front view that shows the low-bar athlete seated on the box, the power rack, and both bands descending from the top frame to the bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the bar rests across the upper back behind the neck with the head and neck connected, both hips are seated back on the box while both knees stay flexed and shins near vertical, and both feet remain wide and planted with the torso braced in a controlled forward lean. Equipment geometry: one loaded barbell spans both hands across the upper back inside a power rack, a sturdy box supports the hips directly behind the athlete, and two bands run continuously from high rack anchors to the bar while rack uprights frame the scene. Load and contact path: The bar loads the upper back, the bands assist upward from the rack top, and force transfers through the seated hips, flexed knees, planted feet, and box support.
+
+Identity cues that must remain visible: the hips visibly contacting the box at the bottom, the bar behind the neck with two high-to-bar bands, and both wide planted feet and both bent knees. The icon must be recognizable as a reverse-band barbell box squat within three seconds and must not be confused with a conventional box squat, a reverse-band back squat without a box, and a front squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a missing box or bouncing off the box, the bar passing through the head or neck or sitting in a front rack, and bands ending in mid-air or a pure free-standing squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the box-to-hips contact explicit and keep both assistance bands continuous from the rack top to the bar.

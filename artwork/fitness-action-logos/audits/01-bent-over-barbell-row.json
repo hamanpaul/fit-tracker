@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a deep hip hinge with a nearly horizontal torso, elbows behind the body, and the bar tight to the lower ribs; this row silhouette remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head follows the connected torso, both arms and hands grip the bar, both legs and feet are complete, and no extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips hinge above slightly bent knees, the back remains flat, both elbows pull behind the torso, and wrists/forearms align with the bar without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands contact one continuous barbell shaft, both plate stacks are attached outside the legs, and the bar is held near the lower ribs rather than on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bar, plates, feet, and floor share one three-quarter-front projection with both bar ends coherent."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the floor, the hip hinge stabilizes the torso, and both hands pull the bar toward the lower ribs through the tucked elbows."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both elbows behind the torso, both hands on the bar, both knees, and both feet without fused limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset follows the established bold rounded black style, plain white background, restrained white cuts, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the horizontal torso, close lower-rib bar, tucked elbows, two plate ends, and planted feet remain readable as a bent-over row."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, bench, floating plate, bar through the legs, missing hand, or malformed silhouette is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The near-parallel torso, tucked elbows, and bar at the lower ribs distinguish this from an RDL, upright row, or barbell curl."
+    }
+  },
+  "image": "01-bent-over-barbell-row.png",
+  "image_sha256": "62431d5bc0dba707d96aff668b5b80ea8251361de0f3c3bec5ccb9da2b374856",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels"
+}

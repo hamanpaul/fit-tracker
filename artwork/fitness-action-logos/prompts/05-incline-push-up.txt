@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline push-up, specifically the wide-hand incline push-up against an elevated platform.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the straight body lowered toward the elevated edge and elbows bent from a three-quarter side view that shows the elevated hand support, straight head-to-heel line, bent elbows, and both floor feet. The body must be anatomically coherent and mechanically believable. Body mechanics: both hands press on the near edge of a sturdy elevated bench or platform, the head, shoulders, hips, knees, and heels form one straight inclined line, and both elbows bend outward from a grip slightly wider than shoulder width while the feet stay on the floor. Equipment geometry: the elevated platform has a connected top edge under both hands, both hands contact the same edge while the feet contact the lower floor, and no external weight or machine cable is present. Load and contact path: The hands load the elevated platform through both arms and chest while the straight body transfers force to both planted feet on the floor.
+
+Identity cues that must remain visible: both hands on the elevated edge with a slightly wide grip, a straight body line and both elbows bent at the bottom, and both feet planted on the floor behind the platform. The icon must be recognizable as a incline push-up within three seconds and must not be confused with a standard floor push-up, an incline bench press, and an incline close-grip push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands on the floor in a standard push-up, a bent hip, kneeling posture, or elevated feet, and a barbell, bench press, or one-handed support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the hands clearly on the elevated edge and keep the head-to-heel line straight with both feet on the floor; the bottom incline push-up must not become a kneeling or floor push-up.

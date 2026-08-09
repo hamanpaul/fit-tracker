@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-legged-cable-kickback.png",
+  "image_sha256": "2ba8fff8335f973103279a5074eb174e7ad7c2b91c5929c5a254952e2a89faa4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-legged cable glute kickback: one cuffed leg extends backward and slightly upward while the other foot supports the body."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and two feet are readable; one hand holds the frame and the other arm remains separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support knee is slightly bent, the pelvis stays stable, and the working hip extends backward without a collapsed spine or torso twist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low pulley and weight stack connect through one continuous external cable to a visible ankle cuff on the working leg; the cable does not pass through the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear body, machine frame, low pulley, external cable, cuff, and planted support foot share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The stack drives the pulley and cable, the cable pulls the ankle cuff, and the force path continues through the working hip while the hand and support foot stabilize."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the hand/frame contact, cable, cuff, legs, feet, and machine parts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, machine geometry, restrained white cuts, plain white background, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the frame, stack, cable, ankle cuff, one extended leg, and support foot remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradients, shadows, watermark, border, disconnected cable, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The external cable-to-cuff path and single backward leg distinguish this from a donkey kick, seated curl, hip abduction, and cable pull-through."
+    }
+  }
+}

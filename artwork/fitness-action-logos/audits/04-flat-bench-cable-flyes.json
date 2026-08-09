@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-flat-bench-cable-flyes.png",
+  "image_sha256": "ff18adfb707774b10a702c93f92f5215cd0ba6f55d2417d10c0fea3febca4b15",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one supine flat-bench cable-fly top contraction: two mirrored handles meet above the sternum while both elbows display the same soft bend."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, supported torso, two mirrored arms and hands, two equally flexed elbows, both thighs and lower legs, and both planted feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head, upper back, and pelvis rest on the flat bench, both shoulders adduct symmetrically, both elbows retain the same small soft bend, both forearms angle inward equally, and both knees stay bent over planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two low pulleys flank the bench, each feeds one distinct symmetric continuous cable to one hand handle, and the two same-height handles meet directly above the sternum while the bench sits between the pulleys."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter foot-end view keeps both symmetric pulley stations, cable diagonals, bench, supine body, raised handles, and floor feet in one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each symmetric pulley cable loads one handle, hand, wrist, equally softly flexed elbow, and shoulder toward the chest center; the bench supports the torso and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both symmetric cables separate from the neck and face, preserve the two same-height handles where they meet, distinguish both equally bent arms and elbows, and keep the bench and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the flat bench, two low pulley stations, symmetric cables, same-height meeting handles, mirrored bent arms, supine body, and planted feet remain identifiable as cable flyes."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two symmetric low pulley-to-handle paths, same-height handles meeting above the chest, and mirrored softly bent fly arms distinguish this from a dumbbell fly, barbell press, standing crossover, or cable chest press."
+    }
+  }
+}

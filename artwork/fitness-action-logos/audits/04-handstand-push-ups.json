@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-handstand-push-ups.png",
+  "image_sha256": "72612c7b236a5d8750a3ad0fa246013a117a84d0a3de2888e8000132b163456d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a bottom wall-supported handstand push-up with the head between planted hands and elbows bent."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both straight legs, and both feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend outward under the shoulders, the torso stacks vertically, both knees stay straight, and the head descends between the hands."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One vertical wall sits behind the straight inverted body and supports both feet; no bench, bar, or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front inverted body, floor, wall panel, and contacts share consistent scale and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms contact the floor, the head approaches the floor, both shoulders carry the press, and both feet visibly press the wall."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the two legs from the wall and preserve both hands, bent elbows, head, and two foot ends."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with a simple wall plane and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wall-supported inverted stack, two floor hands, bent elbows, head clearance, and wall contacts remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain crisp black and white shapes only, with no text, watermark, color, gradient, or malformed limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Bent elbows with the head descending between floor hands and both feet on a wall distinguish this from a pike push-up, hold, headstand, or shoulder press."
+    }
+  }
+}

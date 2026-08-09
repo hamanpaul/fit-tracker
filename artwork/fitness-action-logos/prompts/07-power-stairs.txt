@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a power stairs, specifically the strongman tire drive up a staircase.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the mid-drive as one heavy tire is moved onto the next stair from a three-quarter front view of a wide-stance subject leaning back and driving one large tire up a short staircase. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject takes a wide stance with the chest and head up and one foot placed on the higher stair, both knees and hips extend as the torso leans back slightly against the implement, and both hands grip the tire at its side edges and the feet remain connected to the stairs. Equipment geometry: one large heavy tire is held with both hands at the front edge of the staircase, the tire contacts the next stair as it is driven upward and remains separate from the head and torso, and the staircase has multiple solid steps that support the feet and tire. Load and contact path: The tire load travels through both hand contacts into the braced torso and extended hips and knees, then through both feet and the stair edges as the implement rises.
+
+Identity cues that must remain visible: one large tire held by both hands, a visible staircase with one foot higher and the tire moving onto the next step, and a wide strongman drive posture with the chest up. The icon must be recognizable as a power stairs within three seconds and must not be confused with a box step-up, a tire flip, a farmer carry, and a clean and jerk.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat-floor tire flip, barbell lift, or overhead carry, a box step-up with no implement or a seated stair machine, and a floating tire, one-handed grip, or feet detached from the stairs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Choose and preserve one implement: depict a single large tire being driven onto the next stair by both hands, with multiple steps, one higher foot, wide stance, and a strongman lean-back.

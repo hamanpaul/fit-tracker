@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-prone-manual-hamstring",
+  "slug": "prone-manual-hamstring",
+  "source_exercise_id": "Prone_Manual_Hamstring",
+  "display_name_zh": "俯臥同伴阻力腿後彎舉",
+  "exercise_en": "prone manual hamstring curl",
+  "variant_en": "partner-resisted prone knee flexion",
+  "phase_en": "the top pause with one knee flexed and a partner hand resisting at the heel",
+  "view_family": "side",
+  "view_description_en": "a side view of a prone subject with one heel curled toward the glutes while a supporting partner hand contacts it",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the primary subject lies face down with the pelvis and torso grounded",
+    "one leg stays straight on the floor while the other knee flexes and the heel curls toward the glutes",
+    "the knee remains aligned with the hip and the lower back stays quiet"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; one partial partner forearm and hand presses against the curled heel",
+    "the partner hand remains in direct contact with the heel and does not pull the foot through the ankle",
+    "the supporting hand is shown only as a simple assisting contact, not as a second full exercise figure"
+  ],
+  "load_path_en": "The partner hand provides manual resistance at the heel, the hamstrings flex the knee against it, and the grounded pelvis and straight opposite leg stabilize the primary subject.",
+  "must_show_en": [
+    "a prone grounded body with one leg straight and the other knee bent",
+    "a clearly visible partner hand pressing at the curled heel",
+    "the heel moving toward the glutes without a machine pad or strap"
+  ],
+  "must_not_show_en": [
+    "a prone leg-curl machine, Nordic curl, or glute kickback",
+    "both knees flexed, the pelvis lifting, or the partner hand floating away",
+    "a partner pulling the foot into a passive stretch instead of resisting knee flexion"
+  ],
+  "confusion_set_en": [
+    "a prone leg curl",
+    "a Nordic hamstring curl",
+    "a prone glute kickback",
+    "an assisted quadriceps stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one primary featureless subject and only a partial supporting partner hand: the hand must visibly press the curled heel while the pelvis stays grounded and the opposite leg remains straight."
+}

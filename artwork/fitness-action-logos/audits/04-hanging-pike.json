@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hanging-pike.png",
+  "image_sha256": "7c0baed2773c512c06f342e3615c34edb5d977f5ef44738e858fabcf750ac860",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a hanging pike with a vertical torso, sharply folded hips, straight raised legs, and feet near the bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both straight legs, ankles, and separate airborne feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms hang from the bar, hips flex sharply, knees remain straight, and the feet approach the bar without contact."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One horizontal overhead bar connects continuously to both hands with both ends visible and no support apparatus."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front suspended body and bar share coherent scale, depth, and orientation."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar, the trunk remains suspended, and both straight feet stay airborne with a visible bar gap."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both grips, arms, torso, sharply folded hips, two straight legs, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette language with a rounded bar and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead bar, vertical trunk, high straight legs, near-bar feet, and clear gap remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sharply folded hips, straight legs, and feet near but not touching the bar distinguish this from a leg raise, toes-to-bar, knee raise, or pull-up."
+    }
+  }
+}

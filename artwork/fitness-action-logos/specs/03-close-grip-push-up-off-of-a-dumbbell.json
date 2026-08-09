@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-push-up-off-of-a-dumbbell",
+  "source_exercise_id": "Close-Grip_Push-Up_off_of_a_Dumbbell",
+  "slug": "close-grip-push-up-off-of-a-dumbbell",
+  "display_name_zh": "徒手-伏地挺身(窄握啞鈴上)",
+  "exercise_en": "close-grip push-up off of a dumbbell",
+  "variant_en": "close-elbow push-up with both hands supported on one upright dumbbell",
+  "phase_en": "the bottom position with the chest lowered toward the upright dumbbell",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor view that shows both hands on the vertical dumbbell, tucked elbows, rigid hips, and both toes",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, torso, and hips form one rigid plank from shoulders to heels",
+    "both elbows flex close to the ribs as the chest lowers",
+    "both feet remain on the toes with the legs extended and the hips neither sagging nor piking"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell stands upright under the chest and both hands support the body on it",
+    "both palms contact the same vertical implement rather than the floor",
+    "the dumbbell remains stable and centered between the narrow hands"
+  ],
+  "load_path_en": "Body weight transfers from the rigid torso through both hands into the upright dumbbell and floor while both toes provide the rear support.",
+  "must_show_en": [
+    "both hands contacting one upright dumbbell",
+    "the chest lowered close to that dumbbell with elbows tucked",
+    "both toes, a rigid plank, and the stable vertical implement"
+  ],
+  "must_not_show_en": [
+    "hands spread on the floor with no dumbbell support",
+    "a dumbbell lying flat or two separate dumbbells",
+    "knees touching the floor, a sagging hip, or a pike"
+  ],
+  "confusion_set_en": [
+    "a close-grip push-up",
+    "a deficit push-up",
+    "a dumbbell floor press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the upright dumbbell clearly between and under both hands; use the low chest position and tucked elbows to show the supported close-grip push-up."
+}

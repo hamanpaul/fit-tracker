@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "06-medicine-ball-full-twist",
+  "slug": "medicine-ball-full-twist",
+  "source_exercise_id": "Medicine_Ball_Full_Twist",
+  "display_name_zh": "藥球-全程轉體",
+  "exercise_en": "medicine ball full twist",
+  "variant_en": "back-to-back partner medicine-ball full twist and pass",
+  "phase_en": "mid-rotation with two back-to-back partners turning together and the ball held at the side between their hands",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing exactly two complete back-to-back standing athletes with their upper backs nearly touching, one clearly back-facing and the other partly turned, four planted feet, opposite-facing rotated trunks, and one shared ball at the same outer waist-to-chest side between their hands",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "exactly two athletes stand back-to-back with their upper backs nearly touching and both sets of feet planted",
+    "the two trunks and shoulders rotate away from each other around braced hips, creating opposite-facing torsos",
+    "the nearer athlete presents the ball at one outer waist-to-chest side and the partner reaches around the same side with both hands to receive it"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is shared between the two partners at the same outer waist-to-chest side of their nearly touching backs",
+    "the ball has distinct hand contacts from the passing and receiving athletes without merging into either torso",
+    "the partner spacing leaves the rotational path and both bodies visible"
+  ],
+  "load_path_en": "The planted feet resist rotation, each trunk transfers force through the hips and obliques, and the ball moves from one partner's hands to the other's across the transverse path",
+  "must_show_en": [
+    "exactly two back-to-back full athletes with four planted feet readable",
+    "one medicine ball with clear hand-to-ball contacts between the partners",
+    "opposite-facing trunk rotation rather than a straight standing pass"
+  ],
+  "must_not_show_en": [
+    "a third person or an extra ball",
+    "two athletes facing front or side-by-side without back contact",
+    "a seated Russian twist, chest pass, or overhead throw",
+    "two partners facing each other or standing side by side without back-to-back contact",
+    "the ball or hands passing through either torso"
+  ],
+  "confusion_set_en": [
+    "a standing medicine-ball chest pass",
+    "a Russian twist",
+    "a cable torso rotation"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two complete athletes standing back-to-back with their upper backs nearly touching, not separated by a visible gap; use a three-quarter rear view with one athlete clearly back-facing and the other partly turned in the opposite direction. Place the single shared medicine ball at one outer waist-to-chest side of the pair, beside the nearly touching upper backs, with both passing and receiving hands visibly contacting that same ball; never place it in the central front space between faces. Keep all four planted feet, both rotated trunks, and both complete bodies readable. Do not make them face each other, stand side by side, or add any third figure or extra ball."
+}

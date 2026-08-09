@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chain_Press",
+  "id": "02-chain-press",
+  "slug": "chain-press",
+  "display_name_zh": "鐵鏈推舉",
+  "exercise_en": "chain press",
+  "variant_en": "supine two-hand chain chest press on a flat bench",
+  "phase_en": "bottom press position with both elbows near ninety degrees and chain lengths partly resting on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent near-horizontal three-quarter-front view of one supine athlete on a clearly flat bench, with the front and rear of the bench seat at the same height, two hands at the chest, and separate chains unloading onto the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the head, upper back, and hips supported by one flat bench",
+    "both hands hold separate handles above the mid-chest with the wrists pronated",
+    "both elbows bend outward to about ninety degrees in the lowered press position",
+    "both feet stay planted while the shoulders and hips remain on the bench"
+  ],
+  "equipment_cues_en": [
+    "one clearly horizontal flat bench with a single level seat supports the supine body; the front and rear seat edges are at the same height with no backrest or incline board",
+    "two separate handles are held at the same chest height with one hand on each",
+    "one chain is clipped to each handle and the lower chain lengths visibly pool on the floor",
+    "the chains remain continuous to the handles and do not pass through the bench or body"
+  ],
+  "load_path_en": "The two hand contacts load the bent elbows and chest press path while the chains transfer resistance down to the floor and the bench and feet stabilize the athlete.",
+  "must_show_en": [
+    "one clearly horizontal flat bench with both feet planted and the athlete lying supine; the front and rear seat edges are at the same height with no backrest or incline board",
+    "both hands holding separate handles over the chest with bent elbows",
+    "two distinct chain paths attached to the handles with visible floor contact",
+    "a chest-press path rather than vertical elbows tucked beside the head"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell, or single chain replacing the two chain handles",
+    "chains floating without floor contact in the lowered phase",
+    "a triceps extension with elbows pointing straight up or a pullover behind the head",
+    "an inclined bench, raised backrest, or any bench whose front and rear seat heights differ",
+    "a handle, chain, or weight passing through the neck, torso, or bench"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a chain handle triceps extension",
+    "a dumbbell chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a lowered chain chest press on one unmistakably horizontal flat bench: the front and rear seat edges must be at the same height, with no backrest, incline board, or sloped support. The athlete is supine with both feet flat on the floor, both elbows near ninety degrees, and two short independent handles above the mid-chest. Each handle has exactly one separate continuous chain that descends beside the body and visibly touches or pools on the floor. Do not draw a barbell, connecting rod, single chain, or chain through the body."
+}

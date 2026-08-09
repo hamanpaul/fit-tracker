@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-press-sit-up.png",
+  "image_sha256": "e041d555604fffa158d66a323658d95ddca792066d424a774a0b066ced9269e9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a torso curled upright on an abdominal bench while one barbell reaches a true overhead lockout."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two overhead arms and hands, both legs, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright from the bench, both elbows lock overhead, the head sits between the arms, and the legs extend into the lower brace."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell connects both hands and matching plate stacks, while the distinct abdominal bench connects to a lower-leg securing roller."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, overhead bar, plates, abdominal bench, foot roller, and feet share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load remains connected through both locked hands and shoulders, while the hips contact the bench and both lower legs contact the securing extension."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head gap, both arms, bar shaft, legs, bench pad, roller, and support frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, circular head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the overhead bar, seated torso, abdominal bench, lower-leg roller, and grounded supports remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating plates, bar-head intersection, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright torso on an abdominal bench with secured legs and the same barbell overhead distinguishes this from a standard sit-up, standing overhead press, bench press, and pullover."
+    }
+  }
+}

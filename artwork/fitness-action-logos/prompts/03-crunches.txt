@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a crunches, specifically the standard supine short-range abdominal crunch with feet flat on the floor.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with both shoulder blades lifted a few inches and the lower back pressed down from a low three-quarter front floor view from the feet side that separates both hands beside the head, bent knees, flat feet, and the small upper-body curl. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees stay bent with both feet flat on the floor and the pelvis stable, the shoulder blades lift only about four inches while the lumbar back remains pressed down, and both elbows stay in line with the ribs and the neck remains neutral. Equipment geometry: no external equipment is used and the floor supports the back and feet, both hands rest lightly beside the head without interlocking the fingers, and the body remains a simple floor-based silhouette with no bench or ball. Load and contact path: The floor anchors the lower back and both feet while the abdominal muscles curl the shoulders upward in a short controlled range without momentum from the arms or legs.
+
+Identity cues that must remain visible: both flat feet, bent knees, and a stable supine floor contact, both hands beside the head with elbows kept in, and a small shoulder-blade lift and visibly flat lower back. The icon must be recognizable as a crunches within three seconds and must not be confused with a full sit-up, a reverse crunch, and a hollow-body hold.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a full sit-up with the torso upright, straight legs, a raised pelvis, or a bench or exercise ball, and hands pulling the head, flared elbows, or a swinging motion; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the movement compact and floor-based: both feet flat, hands light beside the head, shoulder blades only slightly lifted, and lower back visibly grounded.

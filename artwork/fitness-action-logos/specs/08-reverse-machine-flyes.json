@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-machine-flyes",
+  "source_exercise_id": "Reverse_Machine_Flyes",
+  "slug": "reverse-machine-flyes",
+  "display_name_zh": "機械-飛鳥(反向)",
+  "exercise_en": "reverse machine fly",
+  "variant_en": "seated rear-delt fly with the machine handles pulled outward and back",
+  "phase_en": "the rear contraction with both handles level with the shoulders and the arms opened",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the seated back, shoulder-level handles, pivot arms, seat, and weight-machine housing",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the head and neck connected against or just in front of the back pad",
+    "both elbows remain slightly bent while both shoulders move the arms outward and back",
+    "both feet stay planted below the seat as the shoulder blades retract"
+  ],
+  "equipment_cues_en": [
+    "a seated machine has a back pad and seat supporting the athlete",
+    "two independent pivot arms end in inward-facing handles at shoulder height",
+    "the machine frame and weight housing remain connected behind the seat"
+  ],
+  "load_path_en": "The machine pivots resist both shoulder movements through the handles while the back pad, seat, and planted feet stabilize the upright torso.",
+  "must_show_en": [
+    "both handles pulled wide and behind the shoulders",
+    "the seat and back pad with two separate pivot arms",
+    "both bent elbows, feet, and the machine housing"
+  ],
+  "must_not_show_en": [
+    "dumbbells, a cable line, or a flat bench",
+    "handles moving forward in a chest fly or elbows locked straight",
+    "a handle passing through the shoulders or a floating seated body"
+  ],
+  "confusion_set_en": [
+    "a machine chest fly",
+    "an incline dumbbell reverse fly",
+    "a cable rear-delt fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a rear three-quarter view to make the paired pivot arms, shoulder-level handles, seat, and back pad unmistakable."
+}

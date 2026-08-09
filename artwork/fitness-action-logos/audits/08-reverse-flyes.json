@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-flyes.png",
+  "image_sha256": "fd0b4aa03f93a58b902c59fef488a39e87090a155bd24830e33c6349d2a84233",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "fd0b4aa03f93a58b902c59fef488a39e87090a155bd24830e33c6349d2a84233",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both dumbbells are raised laterally from a connected prone athlete supported chest-down on a visibly sloped incline bench."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "be1d60aa98870a33f976066fc3b42cc704e5deaee19ecba8973505c1a4964f49",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the incline support, wide paired dumbbells, and lateral rear-delt arm position stay legible without becoming a chest fly or standing row."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top prone incline reverse-fly phase with both arms abducted to shoulder height and both dumbbells separated wide."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, neck, torso, two arms with hands, and two legs with supported feet form one connected readable human on the bench."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows retain a slight bend, shoulders open laterally, the neck follows the incline torso, and the legs stay quiet without impossible folding."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single sloped bench pad has a connected support base, and one distinct dumbbell is held in each hand with no barbell or cable attachment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter incline body, bench pad, feet, support legs, and laterally separated dumbbells share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads a hand and slightly bent arm while the chest and stomach press into the incline pad and the toes stabilize below."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both dumbbells, hands, elbows, incline pad, lower legs, and bench frame remain separated by white gaps and do not fuse at the joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series with black rounded silhouettes, minimal white separation lines, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench and two wide independent dumbbells preserve the rear-delt fly identity and supported prone posture."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, scenery, shadows, duplicated dumbbell, malformed plate, or disconnected bench member."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-down incline support, outward dumbbells, and bent elbows distinguish this from a dumbbell chest fly, reverse machine fly, and standing bent-over fly."
+    }
+  }
+}

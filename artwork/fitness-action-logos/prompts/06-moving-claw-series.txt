@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a moving claw series, specifically the running-form moving claw drill with a heel-to-glute reload.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-stride claw phase with one heel driven toward the glute, the opposite hip extended, and one arm blocking forward while the other reloads from a clean side view of one athlete in a dynamic running stance with one planted foot, one bent heel near the glute, and asymmetric one-two blocking arms. The body must be anatomically coherent and mechanically believable. Body mechanics: one foot is planted under the body while the opposite knee is flexed and the heel kicks toward the glute, the hips extend through the planted leg and the torso remains tall with a slight forward running lean, and the arms are asymmetric in a rapid one-two block, with one forearm forward and the other hand reloading near the ribs. Equipment geometry: no equipment or props are used; the movement is defined by the body-only running and blocking pattern. Load and contact path: The planted foot drives the extended hip while the opposite leg reloads and the alternating arms counterbalance the stride.
+
+Identity cues that must remain visible: one clear ground contact and one bent leg with the heel near the glute, a tall running-form torso with the hips extending through the planted leg, and two readable arms in an asymmetric one-two block position. The icon must be recognizable as a moving claw series within three seconds and must not be confused with a butt-kick run, a high-knee sprint, and a shadow-boxing stance.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a static standing pose or a two-foot jump, both legs straight or both feet floating, boxing gloves, claws, weapons, or any prop, and a generic high-knee sprint with no heel-to-glute reload; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one side-view athlete only; emphasize one planted foot, the opposite heel near the glute, and the asymmetric one-two blocking arms. Do not add literal claws or boxing props.

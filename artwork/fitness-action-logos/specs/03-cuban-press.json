@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-cuban-press",
+  "source_exercise_id": "Cuban_Press",
+  "slug": "cuban-press",
+  "display_name_zh": "啞鈴-古巴推舉",
+  "exercise_en": "Cuban press",
+  "variant_en": "standing double-dumbbell external rotation from the scarecrow position into an overhead press",
+  "phase_en": "the external-rotation transition immediately before the overhead press, with both upper arms horizontal and both forearms vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that exposes the scarecrow elbows at shoulder height, the vertical forearms, two dumbbells above the hands, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both upper arms remain horizontal at shoulder height while the shoulders rotate externally",
+    "both elbows stay bent near ninety degrees and the forearms rotate upright before pressing",
+    "the torso stays tall and braced with both feet planted about shoulder width"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the two weights above the vertical forearms",
+    "both dumbbell handles align with the hands and remain separate on the left and right sides",
+    "the weights are in the scarecrow transition rather than already locked overhead"
+  ],
+  "load_path_en": "Each dumbbell loads the hand and forearm through the externally rotating shoulder while the fixed upper arms, braced torso, hips, and planted feet stabilize before the press.",
+  "must_show_en": [
+    "both elbows at shoulder height with upper arms horizontal",
+    "both forearms vertical and two separate dumbbells above the hands",
+    "an upright braced stance with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a plain dumbbell shoulder press with arms already straight overhead",
+    "an upright row with elbows above the wrists",
+    "a reverse fly, torso lean, or only one dumbbell"
+  ],
+  "confusion_set_en": [
+    "a dumbbell shoulder press",
+    "an upright row",
+    "a dumbbell reverse fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the Cuban identity depend on the scarecrow transition: both upper arms horizontal, both elbows bent, and both forearms rotating vertical with the dumbbells above the hands before the press."
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-ez-bar-curl",
+  "slug": "ez-bar-curl",
+  "display_name_zh": "EZ槓-彎舉",
+  "exercise_en": "EZ-bar curl",
+  "variant_en": "standing wide-grip EZ-bar bicep curl",
+  "phase_en": "top contraction with the EZ bar at shoulder level",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that keeps both hands on the wide outer handles, both flexed elbows, the curved bar and both plate ends, upright torso, and both feet visible",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso is upright and braced with the head centered over the hips",
+    "both upper arms remain close to the sides while both elbows are flexed and both forearms rise toward the shoulders",
+    "both wrists stay neutral within the angled EZ-bar handles and both hands remain separate",
+    "both feet are planted at hip width with the knees softly extended"
+  ],
+  "equipment_cues_en": [
+    "a single curved EZ bar spans both hands with the wide outer handles held at shoulder width",
+    "both hands grip the same bar with palms facing forward and slightly inward to match the angled handles",
+    "matching weight plates are attached to both bar ends on one transverse axis"
+  ],
+  "load_path_en": "The plates load the EZ bar, the bar loads both supinated hands and wrists, force travels through both flexed elbows into the stationary upper arms and shoulders, and both feet stabilize the body on the floor.",
+  "must_show_en": [
+    "the curved EZ bar at shoulder level with both hands gripping its wide outer handles",
+    "both elbows close to the torso and both forearms flexed upward",
+    "both bar ends with matching plates and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a straight barbell, one-arm curl, hammer grip, or a bar held at the forehead",
+    "shoulder swinging, elbows drifting forward, or an upright row with elbows high",
+    "a missing hand, floating plate, bar through the torso, or a one-sided stance"
+  ],
+  "confusion_set_en": [
+    "a straight-bar barbell curl",
+    "a hammer curl",
+    "an EZ-bar upright row",
+    "a dumbbell shoulder raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the distinctive curved EZ-bar and wide outer-hand grip while showing one top curl phase. Keep both elbows close to the torso and both plate stacks on one coherent transverse bar axis.",
+  "source_exercise_id": "EZ-Bar_Curl"
+}

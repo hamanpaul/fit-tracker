@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-dumbbell-flyes.png",
+  "image_sha256": "44be507a705879c54ca0fc05c8d779b8c727159abfbd8977e4ccf02c39676733",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a back-supported athlete at the wide bottom stretch of an incline dumbbell flye, with both arms open beside the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, supported torso, two arms with hands, two separate dumbbells, two legs, and two planted feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders abduct the arms, the elbows retain a small bend, and the wrists continue to the dumbbell handles without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The inclined bench is one connected support and each hand holds its own dumbbell outside the shoulder; no bar or cable replaces the paired weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench, torso, arms, dumbbells, legs, and floor feet use one consistent three-quarter-front projection with matching depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads one hand through the slightly bent arm and shoulder, while the bench supports the back and hips and the feet stabilize the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head, bench pad, wide arms, hand contacts, dumbbell heads, legs, and feet distinct at full size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses the established centered black rounded pictogram on white with restrained white separation and no scene detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the incline bench, wide symmetric arms, two side dumbbells, and planted feet as a flye stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, colored pixels, or malformed dumbbell, bench, limb, or background artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide bottom arms, slight elbow bend, paired dumbbells, and incline support distinguish this from an incline press, cable flye, or reverse fly."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hang-clean.png",
+  "image_sha256": "dc5630cb03ba09c40b96c704625fdab1b1128cb34828b521a5b74959838f5ee0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show the mid-thigh hang-clean start with a hinged torso, soft knees, straight arms, and a close bar path."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips hinge back, knees stay softly bent, both elbows remain straight, and both feet are planted beneath the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous loaded bar crosses the mid-thigh with both hands on the shaft and matching plate stacks at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, bar, plates, and floor contacts share coherent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the airborne bar, the shaft stays close to the thighs, and both feet carry the pre-pull load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms, hands, bar shaft, plate stacks, knees, ankles, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette series with rounded barbell plates and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shoulder-width grip, mid-thigh bar, hip hinge, paired plates, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder-width clean grip and mid-thigh hinged start distinguish this from a snatch, row, curl, deadlift, or front-rack catch."
+    }
+  }
+}

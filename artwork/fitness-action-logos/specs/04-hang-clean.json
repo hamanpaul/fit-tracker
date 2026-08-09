@@ -1,0 +1,43 @@
+{
+  "id": "04-hang-clean",
+  "slug": "hang-clean",
+  "display_name_zh": "槓鈴-懸垂翻舉",
+  "exercise_en": "hang clean",
+  "variant_en": "barbell hang clean from the mid-thigh hang position",
+  "phase_en": "mid-thigh hang start immediately before the explosive clean pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the bar at mid-thigh, a shoulder-width overhand grip, soft knees, hips hinged back, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands use a shoulder-width double-overhand grip with straight arms and the bar close to the mid-thighs",
+    "the hips are hinged back with knees softly bent, shins near vertical, and the torso long and neutral",
+    "both feet stay flat under the bar with the shoulders slightly in front of the shaft before the pull",
+    "the head and neck stay aligned while the athlete is clearly loaded to extend through the hips and knees"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell crosses continuously in front of the thighs with both end plates visible in the same three-quarter view",
+    "both hands contact the shaft and the bar stays close to the body without touching the knees or floor",
+    "the bar path is vertical from the mid-thigh hang toward the front rack rather than a curl or row"
+  ],
+  "load_path_en": "The bar load travels through both hands and straight arms into the shoulders while the floor reaction loads both feet, knees, and hips for the upcoming clean extension.",
+  "must_show_en": [
+    "one loaded bar at mid-thigh with both hands in a double-overhand grip",
+    "a hinged hang position with soft knees, neutral spine, and both feet planted",
+    "a close vertical bar path that clearly prepares a clean"
+  ],
+  "must_not_show_en": [
+    "a below-knee start, a bar on the floor, a deadlift lockout, a snatch-wide grip, or a front-rack catch",
+    "bent curling elbows, a rounded back, floating plates, or a bar through the knees",
+    "a disconnected hand, cable, machine, or extra limb"
+  ],
+  "confusion_set_en": [
+    "a hang snatch",
+    "a Romanian deadlift",
+    "a barbell row",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the mid-thigh hang clean start: use a shoulder-width double-overhand grip, keep the bar close at mid-thigh, hips hinged, knees softly bent, arms straight, and both feet planted. Do not lower the bar below the knees or use a snatch grip.",
+  "source_exercise_id": "Hang_Clean"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-overhead-kettlebell-squats.png",
+  "image_sha256": "95f839594fb529ffddc37fe7c0a97f8c2f1e63e7ed306e819f5f45b8d04a1829",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep two-leg overhead kettlebell squat: one straight arm locks the single kettlebell overhead while both knees and hips are deeply flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two planted feet are readable with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded elbow is genuinely straight overhead, the hips are low, both knees are deeply flexed, and the free arm remains separate."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell with loop handle is continuously connected to the straight overhead hand; no rack, second weight, or second hand appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The wide planted squat stance, overhead load, clear head gap, and three-quarter body maintain one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path runs from the kettlebell through the locked wrist and elbow into the shoulder, braced torso, hips, knees, and both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the overhead arm from the head and torso and keep both legs, feet, and free arm readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simple kettlebell, white separation, plain white field, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead kettlebell, straight arm, deep squat, free arm, and two feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradients, shadows, watermark, border, detached load, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight overhead lockout plus deep bilateral squat distinguishes this from a kettlebell press, split squat, lunge, and two-arm squat."
+    }
+  }
+}

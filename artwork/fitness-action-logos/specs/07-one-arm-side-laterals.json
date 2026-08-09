@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-side-laterals",
+  "slug": "one-arm-side-laterals",
+  "source_exercise_id": "One-Arm_Side_Laterals",
+  "display_name_zh": "啞鈴-側平舉(單手)",
+  "exercise_en": "dumbbell lateral raise",
+  "variant_en": "one-arm side lateral with bench support",
+  "phase_en": "top position with the loaded dumbbell raised laterally to shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view with one hand braced on an incline bench and the opposite dumbbell arm parallel to the floor",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the support hand grips a stable incline bench while both feet remain planted",
+    "the torso leans slightly toward the lifting arm and away from the support hand without swinging",
+    "the loaded arm has a soft elbow bend and reaches sideways to shoulder height"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in the lifting hand with the hand slightly tilted forward",
+    "the dumbbell, wrist, elbow, and shoulder form one lateral raise path parallel to the floor",
+    "the incline bench remains a distinct support under the non-lifting hand"
+  ],
+  "load_path_en": "The dumbbell load travels through the loaded hand, wrist, elbow, and shoulder while the support hand transfers balance into the incline bench and both feet support the planted stance.",
+  "must_show_en": [
+    "one dumbbell raised laterally to shoulder height",
+    "the non-lifting hand gripping the incline bench and the torso leaning away from it",
+    "both planted feet, one slightly bent loaded elbow, and a separate free-side arm path"
+  ],
+  "must_not_show_en": [
+    "a two-arm lateral raise or a dumbbell front raise",
+    "an upright row, shoulder press, or unsupported balance pose",
+    "a straight locked elbow, swinging torso, or disconnected bench support"
+  ],
+  "confusion_set_en": [
+    "a one-arm incline lateral raise",
+    "a dumbbell front raise",
+    "a two-arm dumbbell lateral raise",
+    "a one-arm dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the support hand firmly on the incline bench and the opposite dumbbell arm parallel to the floor at shoulder height; preserve a slight elbow bend and a stationary torso so this is a side lateral, not a front raise or press."
+}

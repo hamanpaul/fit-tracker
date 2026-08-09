@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-band-deadlift.png",
+  "image_sha256": "9873560910861dbb6a7de8b50a6bf593d8b35761fef6cdd4b88532fc12926ce2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "9873560910861dbb6a7de8b50a6bf593d8b35761fef6cdd4b88532fc12926ce2",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the conventional stance, straight arms, mid-thigh bar, full rack, and two high bands are connected and readable."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "1530a6b35ab1f6bf8ff123d95bfbcc559aa51603d5430965075ba9f23ec100a0",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the standing deadlift, floor-level rack setup, barbell, and high bands remain distinct."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The conventional barbell deadlift lockout with bands from the rack top reads as reverse-band deadlift."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head-neck-torso, both straight arms and hands, both legs, ankles, and planted feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are extended at lockout, elbows are straight, and the spine remains tall and coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The loaded bar, both plates, full rack uprights, and two continuous top-to-bar bands are all connected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bar, athlete, bands, rack uprights, bases, and floor share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands hold the bar, both feet bear the extended body, and band tension follows each top-anchor-to-bar path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bands remain outside the plates and body, while both hands, bar ends, feet, and rack bases remain visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The monochrome black pictogram and restrained white cuts match the established equipment-logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the standing deadlift silhouette, bar, rack, and two band paths remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradients, shadows, elevated pins, broken bands, or malformed plates are visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-level no-pin rack setup distinguishes this from a banded rack pull, conventional deadlift, and sumo deadlift."
+    }
+  }
+}

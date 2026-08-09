@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-hammer-curls",
+  "source_exercise_id": "Incline_Hammer_Curls",
+  "slug": "incline-hammer-curls",
+  "display_name_zh": "啞鈴-錘式彎舉(上斜)",
+  "exercise_en": "incline hammer curls",
+  "variant_en": "seated incline neutral-grip dumbbell hammer curl",
+  "phase_en": "contracted top position with both neutral-grip dumbbells near the shoulders and the upper arms stationary behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the inclined back pad, both hanging upper arms, neutral palms, and dumbbells near the shoulders",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits firmly against an incline bench with both feet together on the floor",
+    "both upper arms hang behind the torso and remain stationary while the elbows flex",
+    "the forearms rise toward the shoulders with the wrists kept neutral"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the palms facing each other",
+    "both dumbbells finish near shoulder height without touching the torso",
+    "the incline bench supports the back and leaves both arms hanging freely"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and forearm through a fixed elbow and biceps contraction, while the incline pad supports the back and the feet stabilize the curl.",
+  "must_show_en": [
+    "both dumbbells near shoulder height with neutral palms facing each other",
+    "both upper arms visibly behind the torso against the incline support",
+    "the supported incline bench and both feet together on the floor"
+  ],
+  "must_not_show_en": [
+    "palms turned fully upward in a supinated inner-biceps curl",
+    "upper arms drifting forward, shoulder raises, or a standing curl",
+    "a barbell, one missing dumbbell, or an unsupported upright torso"
+  ],
+  "confusion_set_en": [
+    "an incline dumbbell curl",
+    "an incline inner biceps curl",
+    "a seated dumbbell shoulder raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the neutral hammer grip: both palms face each other, both upper arms stay behind the torso on the incline pad, and only the forearms curl the dumbbells toward the shoulders."
+}

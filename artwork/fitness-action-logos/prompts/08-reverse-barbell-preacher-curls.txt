@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse EZ-bar preacher curl, specifically the seated pronated-grip preacher curl on an angled pad.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top curl with the EZ bar at shoulder height and both upper arms supported on the preacher pad from a three-quarter front view that shows the seated body, angled preacher pad, both supported upper arms, and the EZ bar at the top. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and torso stay connected behind the angled pad, both upper arms rest along the pad while both elbows flex and the forearms rise, and both feet remain planted below the seat with the shoulders square. Equipment geometry: one visibly zig-zag EZ bar spans both hands at shoulder height, a sloped preacher pad supports both upper arms from the elbows toward the shoulders, and the pad joins a distinct seat and stable base in one perspective. Load and contact path: The EZ bar load passes through both hands and flexed elbows while the upper arms press into the preacher pad and the seated body transfers support through the seat and feet.
+
+Identity cues that must remain visible: both upper arms contacting the sloped preacher pad, the zig-zag EZ bar at the top curl with both hands, and the seat, pad, elbows, and planted feet. The icon must be recognizable as a reverse EZ-bar preacher curl within three seconds and must not be confused with a regular preacher curl, a standing reverse barbell curl, and a spider curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat bench or unsupported standing curl, an ordinary straight bar, a palms-up grip, or arms floating above the pad, and a bar passing through the head, pad, or forearms; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Draw the angled preacher support and zig-zag EZ bar prominently; keep both upper arms visibly planted on the pad.

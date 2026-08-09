@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-band-bench-press",
+  "source_exercise_id": "Reverse_Band_Bench_Press",
+  "slug": "reverse-band-bench-press",
+  "display_name_zh": "槓鈴-彈力帶臥推(反向)",
+  "exercise_en": "reverse-band barbell bench press",
+  "variant_en": "close-to-moderate grip press with assistance bands from the rack top",
+  "phase_en": "the bar touching the lower chest at the bottom of the press",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the flat bench, supine athlete, bar over the lower chest, rack uprights, and both overhead bands",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, and upper back stay supported on the flat bench",
+    "both elbows are tucked near the torso with both wrists stacked over the forearms",
+    "both knees are bent and both feet press into the floor for a stable arch"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans both hands above a flat bench inside a power rack",
+    "two separate bands run continuously from the high rack frame down to the bar sleeves",
+    "the rack uprights and bench legs support the bar and athlete in one perspective"
+  ],
+  "load_path_en": "The reverse bands assist the bar upward from the rack top while both hands transmit the bar load through the chest and upper back into the bench and planted feet.",
+  "must_show_en": [
+    "the bar contacting the lower chest above the flat bench",
+    "two continuous bands anchored high on the rack and connected to the bar",
+    "both tucked elbows, both hands, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "bands anchored to the floor or missing from the bar",
+    "a bar passing through the neck, torso, hands, or bench",
+    "an unassisted bench press, incline bench, or front-rack position"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell bench press",
+    "a reverse-band rack pull",
+    "an incline bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both high anchor-to-bar band paths clearly, with the bar at the lower chest and the flat bench fully readable."
+}

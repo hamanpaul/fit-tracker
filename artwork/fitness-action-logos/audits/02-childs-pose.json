@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-childs-pose.png",
+  "image_sha256": "ead26a1c3fd16e15f303441ef0fa0e3f8b540a5b0d686a29c8e849cd85f1ecc2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original pixels read as final child's pose: the hips sit back on the heels, the torso folds over the thighs, the arms reach forward, and the head lowers between them."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both forward arms, both bent legs, knees, shins, and feet are represented with deliberate overlap and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The knees remain flexed under the hips, the hips settle onto the heels, the spine forms a continuous resting curve, and the head lowers without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The floor is the only support surface; no bench, ball, bar, cable, machine, mat outline, or other equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The clear side-view body and all floor contacts share one consistent projection with no mixed equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both knees and shins, both hands, and the lowered forehead visibly contact or settle toward the floor while the hips rest on the heels."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines distinguish the two forward arms from the lowered head and the legs despite the compact side-view overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold rounded black silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed actual 128px raster, the rounded hips-on-heels shape, lowered head, and two forward arms remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hips-on-heels rest and long forward reach distinguish this from a cat stretch, quadruped plank, and kneeling forward fold."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:46:16Z"
+}

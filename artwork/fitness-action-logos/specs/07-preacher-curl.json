@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-preacher-curl",
+  "slug": "preacher-curl",
+  "source_exercise_id": "Preacher_Curl",
+  "display_name_zh": "牧師椅-彎舉",
+  "exercise_en": "preacher curl",
+  "variant_en": "EZ-bar preacher curl",
+  "phase_en": "the top contraction with the EZ bar curled to shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject seated behind a preacher pad with both upper arms supported and an EZ bar curled upward",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the chest rests against the angled preacher pad while both upper arms lie along its top surface",
+    "both elbows stay anchored near the lower edge of the pad and the torso remains still",
+    "both palms face forward in a slightly inward-tilted grip as the elbows flex"
+  ],
+  "equipment_cues_en": [
+    "one EZ curl bar spans both hands and is raised toward the shoulders",
+    "the bar, hands, forearms, and elbows remain in front of the distinct angled preacher pad",
+    "the preacher bench includes a stable seat and a front bar rest without intersecting the body"
+  ],
+  "load_path_en": "The EZ bar load travels through both palms and flexing elbows while the upper arms press into the preacher pad and the seat stabilizes the torso.",
+  "must_show_en": [
+    "both upper arms visibly supported on an angled preacher pad",
+    "one continuous EZ bar held by both hands at the curled top position",
+    "the chest and torso braced against the preacher bench"
+  ],
+  "must_not_show_en": [
+    "a standing barbell curl without a preacher pad",
+    "a bar passing through the elbows, neck, or bench",
+    "a dumbbell, hammer grip, missing hand, or swinging torso"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "a preacher hammer dumbbell curl",
+    "a spider curl",
+    "an incline dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the preacher topology decisive: both upper arms must lie on the angled pad, the chest must contact the pad, and one EZ bar must be curled by both palms in front of it."
+}

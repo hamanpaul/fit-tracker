@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-grip-triceps-pushdown",
+  "source_exercise_id": "Reverse_Grip_Triceps_Pushdown",
+  "slug": "reverse-grip-triceps-pushdown",
+  "display_name_zh": "纜繩-三頭下壓(反握)",
+  "exercise_en": "reverse-grip cable triceps pushdown",
+  "variant_en": "standing supinated-grip straight-bar pushdown from a high pulley",
+  "phase_en": "the bottom lockout with the bar beside the thighs and the elbows fixed at the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the high pulley above, continuous cable, bar attachment near the thighs, and both planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright with the head and neck connected",
+    "both upper arms stay against the sides while both elbows extend",
+    "both feet remain shoulder-width and planted under the cable line"
+  ],
+  "equipment_cues_en": [
+    "a high pulley housing sits above the athlete",
+    "one continuous cable runs down from the pulley to the center of a straight bar attachment",
+    "both hands hold the bar with the palms facing up at the bottom"
+  ],
+  "load_path_en": "The high pulley tensions the cable into the bar and both supinated hands while the fixed upper arms transmit the push through the torso into both planted feet.",
+  "must_show_en": [
+    "the bar locked out beside the thighs",
+    "a continuous cable from the high pulley to the bar center",
+    "both elbows pinned to the torso and both palms-up hands"
+  ],
+  "must_not_show_en": [
+    "a low pulley, rope attachment, or disconnected cable",
+    "palms-down grip, elbows drifting forward, or an overhead arm position",
+    "a free barbell with no pulley housing"
+  ],
+  "confusion_set_en": [
+    "a standard overhand cable pushdown",
+    "a reverse cable curl",
+    "an overhead triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the high pulley and taut cable unmistakable, with the palms-up bar held at thigh level and both elbows fixed at the sides."
+}

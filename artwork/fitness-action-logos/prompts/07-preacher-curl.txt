@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a preacher curl, specifically the EZ-bar preacher curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the EZ bar curled to shoulder height from a three-quarter front view of a subject seated behind a preacher pad with both upper arms supported and an EZ bar curled upward. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest rests against the angled preacher pad while both upper arms lie along its top surface, both elbows stay anchored near the lower edge of the pad and the torso remains still, and both palms face forward in a slightly inward-tilted grip as the elbows flex. Equipment geometry: one EZ curl bar spans both hands and is raised toward the shoulders, the bar, hands, forearms, and elbows remain in front of the distinct angled preacher pad, and the preacher bench includes a stable seat and a front bar rest without intersecting the body. Load and contact path: The EZ bar load travels through both palms and flexing elbows while the upper arms press into the preacher pad and the seat stabilizes the torso.
+
+Identity cues that must remain visible: both upper arms visibly supported on an angled preacher pad, one continuous EZ bar held by both hands at the curled top position, and the chest and torso braced against the preacher bench. The icon must be recognizable as a preacher curl within three seconds and must not be confused with a standing barbell curl, a preacher hammer dumbbell curl, a spider curl, and an incline dumbbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing barbell curl without a preacher pad, a bar passing through the elbows, neck, or bench, and a dumbbell, hammer grip, missing hand, or swinging torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the preacher topology decisive: both upper arms must lie on the angled pad, the chest must contact the pad, and one EZ bar must be curled by both palms in front of it.

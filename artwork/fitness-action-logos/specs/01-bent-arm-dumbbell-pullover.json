@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bent-arm-dumbbell-pullover",
+  "source_exercise_id": "Bent-Arm_Dumbbell_Pullover",
+  "slug": "bent-arm-dumbbell-pullover",
+  "display_name_zh": "啞鈴-仰臥拉舉(屈臂)",
+  "exercise_en": "bent-arm dumbbell pullover",
+  "variant_en": "cross-bench bent-arm single-dumbbell pullover with the shoulders supported and hips below the bench",
+  "phase_en": "the bottom stretch with one dumbbell behind the head and both elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the torso crosswise over a flat bench, head beyond the bench, feet planted, and one dumbbell behind the head",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "only the shoulders and upper back cross the flat bench while the hips hang below its level",
+    "the head extends beyond the bench edge and both knees stay bent with both feet firmly planted",
+    "both elbows remain flexed as both hands keep one dumbbell aligned over the chest-to-head arc"
+  ],
+  "equipment_cues_en": [
+    "one single dumbbell is held by both hands at its inner handle or underside rather than two separate dumbbells",
+    "the dumbbell travels behind the head in a controlled sagittal arc without touching the floor or face",
+    "the flat bench supports the shoulder line while leaving the head and hips beyond its edges"
+  ],
+  "load_path_en": "Both hands guide one dumbbell through the bent-arm arc while the shoulders brace on the cross-bench and the planted feet stabilize the hips below the bench.",
+  "must_show_en": [
+    "a cross-bench shoulder support with the head beyond the bench and hips below it",
+    "one dumbbell visibly held by both hands behind the head with bent elbows",
+    "both feet planted and both knees bent below the bench"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, straight arms, or a conventional fully supine flat-bench press",
+    "the head or hips resting on top of the bench, or the dumbbell touching the face or floor",
+    "a skull crusher, standing lift, missing hand contact, or a bench passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a barbell pullover",
+    "a dumbbell bench press",
+    "a dumbbell skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Honor the source cross-bench setup: only the shoulders cross the bench, the head and hips are beyond its edges, both feet are planted, and exactly one dumbbell is held by both bent arms behind the head."
+}

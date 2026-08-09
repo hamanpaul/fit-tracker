@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-preacher-curl.png",
+  "image_sha256": "bdec112e8b26ae898f6b6cac8e84e9cf30c5c9441708552e20063941934c5158",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both arms supported on an angled preacher pad while one continuous EZ bar is curled toward shoulder height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two supported upper arms, two forearms and hands, both legs, and both feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay anchored near the pad edge, both forearms flex upward, and the chest and torso remain braced against the bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous slightly angled EZ bar connects both hands in front of the distinct preacher pad, seat, and stable bench frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, pad, seat, bar axis, hands, and bench supports use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load is connected through both palms and flexing elbows while both upper arms press into the pad and the seat supports the torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the pad, both hands from the bar, the chest contact, seat, and bench supports."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded black silhouette, circular head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the angled preacher pad, two flexed arms, continuous bar, seated body, and bench frame remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating bar, missing hand, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both upper arms visibly rest on the preacher pad and one continuous EZ bar is used, distinguishing this from a standing curl, hammer dumbbell curl, spider curl, and incline curl."
+    }
+  }
+}

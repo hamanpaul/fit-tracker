@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a concentration curls, specifically the seated unilateral dumbbell concentration curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak curl with one dumbbell near the shoulder and the working upper arm braced against the inner thigh from a three-quarter front seated view that shows the wide planted feet, bench, braced working arm, and one dumbbell. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits on a flat bench with both knees bent and both feet planted wide, one upper arm rests on the inner thigh while the working elbow stays fixed, and the working forearm curls upward with the torso leaning slightly forward and the opposite arm relaxed. Equipment geometry: one dumbbell is held in a supinated working hand with the small-finger side slightly higher at the top, the working upper arm visibly contacts the inner thigh for support, and the flat bench supports the seated pelvis while the dumbbell remains above the floor. Load and contact path: The dumbbell loads the working hand and forearm while the braced upper arm and inner thigh stabilize the curl; the bench and both feet support the seated body.
+
+Identity cues that must remain visible: one dumbbell at shoulder level in the working hand, the working upper arm anchored on the inner thigh with the elbow fixed, and both bent knees, both planted feet, and the bench. The icon must be recognizable as a concentration curls within three seconds and must not be confused with a preacher curl, a seated dumbbell curl, and an incline dumbbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing or two-arm curl, a swinging torso or an upper arm floating away from the thigh, and the dumbbell touching the floor or a hammer-grip orientation; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one clearly active arm and one relaxed opposite arm, with the active upper arm pressed to the inner thigh; keep both feet and the bench visible.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-band-deadlift",
+  "source_exercise_id": "Reverse_Band_Deadlift",
+  "slug": "reverse-band-deadlift",
+  "display_name_zh": "槓鈴-彈力帶硬舉(反向)",
+  "exercise_en": "reverse-band barbell deadlift",
+  "variant_en": "conventional deadlift with bands anchored to the top of a power rack",
+  "phase_en": "the bar passing the knees during the upward pull with the hips and knees extending",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the floor-level bar, both shins, the full rack uprights, and two bands descending from the top frame to the bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the spine stays braced with the head and neck connected and the chest lifted",
+    "both arms hang straight with both hands gripping just outside the legs",
+    "both knees and hips extend as both feet remain hip-width and planted"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell rises from the floor in front of both shins",
+    "two continuous bands run from the high rack frame to the bar sleeves",
+    "the power-rack uprights are visible without elevated pins supporting the bar"
+  ],
+  "load_path_en": "The hands pull the floor-level bar while the bands assist upward from the rack top; force travels through the braced back, extending hips and knees, and both planted feet.",
+  "must_show_en": [
+    "the bar at shin-to-knee height with both arms straight",
+    "two bands anchored high above the bar",
+    "a floor-level setup with both feet and full rack uprights"
+  ],
+  "must_not_show_en": [
+    "elevated rack pins supporting the bar",
+    "bands disconnected from the top rack or bar, or a bar passing through the shins",
+    "a rounded-back good morning or a wide sumo stance"
+  ],
+  "confusion_set_en": [
+    "a banded rack pull",
+    "a conventional deadlift",
+    "a reverse-band sumo deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar visibly floor-level with no pins, and draw both high-anchor bands continuously to the bar sleeves."
+}

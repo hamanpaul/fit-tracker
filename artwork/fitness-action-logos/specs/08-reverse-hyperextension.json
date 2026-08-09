@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-hyperextension",
+  "source_exercise_id": "Reverse_Hyperextension",
+  "slug": "reverse-hyperextension",
+  "display_name_zh": "機械-背屈伸(反向)",
+  "exercise_en": "reverse hyperextension machine",
+  "variant_en": "prone reverse hip extension with the legs raised behind the hip pad",
+  "phase_en": "the controlled top extension with both legs lifted slightly behind the torso",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the prone torso on the top pad, both hands on handles, the leg carriage, and both feet between the rollers",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and abdomen rest on the top pad with the hips near its rear edge",
+    "the head and neck stay neutral while both arms hold the machine handles",
+    "both legs move together from the hips with the knees softly extended and feet elevated"
+  ],
+  "equipment_cues_en": [
+    "a reverse-hyper machine has a broad horizontal torso pad and rear handles",
+    "both lower legs sit between a connected pair of carriage pads or rollers",
+    "the machine base and swinging leg carriage share one sagittal perspective"
+  ],
+  "load_path_en": "The machine carriage resists hip extension while the torso and hands stabilize on the pad and handles and the machine base carries the support load.",
+  "must_show_en": [
+    "the prone torso supported on the top pad with hips near the edge",
+    "both hands gripping the rear handles",
+    "both legs together raised behind the pad between the machine rollers"
+  ],
+  "must_not_show_en": [
+    "a flat bench back extension or a standing good morning",
+    "a disconnected leg carriage, feet floating outside the rollers, or knees sharply folded",
+    "overextended hips, a missing handle, or the head passing through the pad"
+  ],
+  "confusion_set_en": [
+    "a back extension",
+    "a glute kickback",
+    "a prone leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the distinctive reverse-hyper top pad, rear handles, connected leg rollers, and both legs moving together just above horizontal."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-external-rotation-with-cable",
+  "slug": "external-rotation-with-cable",
+  "display_name_zh": "纜繩-外旋",
+  "exercise_en": "external rotation with cable",
+  "variant_en": "standing right-arm cable external rotation with the elbow pinned to the side",
+  "phase_en": "top contraction with the right forearm rotated away from the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the right that shows the cable machine pulley at elbow height, continuous cable, right handle and hand, fixed elbow, upright torso, and both feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with the left side toward the machine and the head centered over the hips",
+    "the right upper arm remains against the right side while the right elbow stays flexed at 90 degrees",
+    "the right forearm rotates outward from across the abdomen to the right with the wrist neutral",
+    "both feet are planted and the left arm remains relaxed without touching the cable"
+  ],
+  "equipment_cues_en": [
+    "a cable machine side pulley is positioned exactly at the right elbow height",
+    "one continuous cable runs from the pulley to a single right-hand handle without a gap",
+    "the right hand grips the handle and the cable pulls laterally from the machine toward the fixed elbow",
+    "the machine frame stays behind the pulley and does not intersect the athlete's torso or arm"
+  ],
+  "load_path_en": "The cable tension travels from the machine pulley through the continuous cable into the right handle and hand, rotates the right forearm around the fixed elbow, and is resisted by the right shoulder, upright trunk, and both planted feet.",
+  "must_show_en": [
+    "the machine pulley to cable to handle to right-hand connection",
+    "the right elbow fixed at the side with the right forearm rotated outward",
+    "both feet planted and a clear separation between the cable and the torso"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable, floating handle, cable through the neck, or pulley at shoulder height",
+    "the elbow leaving the torso, a straight-arm cable raise, or a bilateral cable movement",
+    "a resistance band anchor, dumbbell, missing foot, or seated body"
+  ],
+  "confusion_set_en": [
+    "external rotation with a resistance band",
+    "a one-arm cable row",
+    "a cable lateral raise",
+    "a cable face pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the complete cable topology readable at one elbow-height pulley. The right elbow must stay pinned to the side while the right forearm rotates outward; keep the cable and machine frame clear of the body.",
+  "source_exercise_id": "External_Rotation_with_Cable"
+}

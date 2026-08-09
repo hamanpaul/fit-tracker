@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-legged-cable-kickback",
+  "slug": "one-legged-cable-kickback",
+  "source_exercise_id": "One-Legged_Cable_Kickback",
+  "display_name_zh": "纜繩-後踢(單腿)",
+  "exercise_en": "cable glute kickback",
+  "variant_en": "one-legged cable kickback",
+  "phase_en": "full glute contraction with the cuffed working leg extended backward and slightly upward",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view of an athlete holding a cable frame while one cuffed leg extends behind the support leg",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the support knee and hip remain slightly bent while the pelvis stays stable",
+    "the working leg extends backward in a controlled semicircular kick without twisting the torso",
+    "one hand holds the steel frame and the free arm remains separate"
+  ],
+  "equipment_cues_en": [
+    "a low pulley connects through one continuous cable to an ankle cuff on the working leg",
+    "the cuff sits at the working ankle and the cable remains outside the body silhouette",
+    "the weight stack and steel frame are visible in front of the athlete as the support contact"
+  ],
+  "load_path_en": "The low weight stack transfers through the pulley, external cable, and ankle cuff into the working hip while the support hand and planted foot stabilize the body against the frame and floor.",
+  "must_show_en": [
+    "one working leg extended backward with the ankle cuff and cable visible",
+    "a low pulley, weight stack, and hand-held frame forming one connected cable path",
+    "one planted support foot, a stable pelvis, and a separate free arm"
+  ],
+  "must_not_show_en": [
+    "a seated leg curl, cable abduction, or two-leg kick",
+    "a cable passing through the torso, knee, or ankle without a cuff",
+    "a floating working foot, rounded collapsed back, or disconnected pulley"
+  ],
+  "confusion_set_en": [
+    "a cable leg curl",
+    "a bodyweight donkey kick",
+    "a cable hip abduction",
+    "a cable pull-through"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the external topology unmistakable: show the low pulley and stack in front, the cable outside the body, the cuff at one ankle, and one leg extending backward while the hand holds the frame."
+}

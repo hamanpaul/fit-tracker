@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-band-box-squat.png",
+  "image_sha256": "965235bdf00f0544f93ee2883779b58e3c57fe3897d56ba809899a319dd36458",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "965235bdf00f0544f93ee2883779b58e3c57fe3897d56ba809899a319dd36458",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: hips visibly contact the box, the low-back bar stays below the head, both high bands are continuous, and both feet are planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "aa500adf44a3975e023316e43dde83fd0dc9efe46ff996b83308b7587ce8c461",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the box contact, wide squat, rack, barbell, and two bands remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The seated-bottom box squat with a back bar and high assistance bands reads as reverse-band box squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and neck, torso, both arms and hands, both knees and legs, and both feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips sit back on the box, knees are flexed with near-vertical shins, and the stance is stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The power rack, bar, balanced plates, box, and two high-to-bar bands form connected equipment topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Athlete, box, bar, rack uprights, bands, and floor bases share one three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar loads the upper back, the bands pull upward, hips contact the box, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The box remains visible under the hips and both bands, hands, plates, knees, and feet stay separate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset keeps the series monochrome silhouette, white separation lines, and uncluttered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated hips, box, rack, bar, and dual bands remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, duplicated limbs, broken bands, impossible plate geometry, or stray artifacts appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The explicit box contact and high bands distinguish this from a free squat, ordinary box squat, and front squat."
+    }
+  }
+}

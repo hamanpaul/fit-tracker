@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-machine-flyes.png",
+  "image_sha256": "b9245f6a7cb40fe908f2e6f40bec55099f6d4032a8e7d9726f3fff899444dc86",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "b9245f6a7cb40fe908f2e6f40bec55099f6d4032a8e7d9726f3fff899444dc86",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the rear three-quarter seated athlete pulls two shoulder-height handles outward and behind from a connected rear-delt machine."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "0bae60730d46f88683278482cc78b98f2737d87340f282b1dff4658ab03ece1d",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the seat, back pad, paired outward handles, rear machine housing, and planted lower body remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated reverse machine fly at peak rear contraction with both handles level with the shoulders and pulled wide."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head connects to the torso against the back pad; two arms and hands reach separate handles, and both legs end in planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright, elbows remain slightly bent, shoulder motion opens outward and back, and knees and ankles stay in a stable seated stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A seat and back pad connect to two independent pivot arms, shoulder-level handles, frame rails, and a visible weight-stack housing."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter athlete, pad, seat, pivot arms, handles, weight housing, and feet share one coherent machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull the pivot handles against machine resistance while the back pad, seat, and planted feet stabilize the upright torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both handles and hands sit outside the shoulders, pivot arms stay separate from the body, and seat, feet, pad, and weight plates do not fuse."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG preserves the series black silhouette, restrained white topology cuts, no-color treatment, white square canvas, and simple machine geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the paired shoulder-height handles, seat/back pad, and machine housing distinguish the rear-delt machine fly from a free-weight fly."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, cable, dumbbells, disconnected pivot, floating seat, duplicated limb, or malformed frame."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seat-backed machine, two pivot arms, and handles pulled behind the shoulders distinguish this from a chest fly, incline dumbbell fly, and cable fly."
+    }
+  }
+}
