@@ -9,7 +9,7 @@
 - [x] 2.1 生成、actual-pixel audit 並 gate `Barbell_Squat` pilot
 - [x] 2.2 Pilot PASS 後讓 11 個批次逐動作生成 1:1 黑白 PNG
 - [x] 2.3 Root 逐張檢視 actual pixels、退修缺陷並重新 stamp 最終 SHA
-- [ ] 2.4 執行全系列 prompt check 與 `fitness_logo_gate.py --fail-on major --detail`
+- [x] 2.4 執行全系列 prompt check 與 `fitness_logo_gate.py --fail-on major --detail`
 
 ## 3. Asset 建置與 Provenance
 
@@ -33,6 +33,6 @@
 
 ## 6. Debug APK 交付
 
-- [ ] 6.1 從通過 gate 的 feature tree 建置 dated debug APK 並計算 SHA-256
-- [ ] 6.2 僅更新 `test-apks` branch 的 APK 與 `APKS.md`，不得建立 GitHub Release
-- [ ] 6.3 Push 後由遠端 blob 回讀並核對 APK checksum 與 branch HEAD
+- [x] 6.1 從通過 gate 的 feature tree 建置 dated debug APK 並計算 SHA-256
+- [x] 6.2 僅更新 `test-apks` branch 的 APK 與 `APKS.md`，不得建立 GitHub Release
+- [x] 6.3 Push 後由遠端 blob 回讀並核對 APK checksum 與 branch HEAD
