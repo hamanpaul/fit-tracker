@@ -4,7 +4,7 @@
   "image_sha256": "e97f51ccb2cf8ce1c6c0afeee11f71afe2acfb7a76f9031032436b05b5861d11",
   "evidence_source": "actual-pixels",
   "reviewer": "Codex root",
-  "reviewer_type": "human+vision",
+  "reviewer_type": "vision-audit",
   "reviewed_at": "2026-08-09T17:48:28+00:00",
   "overall": "PASS",
   "checks": {
