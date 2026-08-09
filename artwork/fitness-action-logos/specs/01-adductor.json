@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-adductor",
+  "source_exercise_id": "Adductor",
+  "slug": "adductor",
+  "display_name_zh": "滾筒-內收肌",
+  "exercise_en": "adductor foam roll",
+  "variant_en": "prone single-leg inner-thigh foam rolling",
+  "phase_en": "the supported rolling position with one inner thigh resting on the foam roller",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view of a prone person with one hip opened and the foam roller under the inner thigh",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person lies face down with the forearms or hands supporting the upper body",
+    "one hip is opened outward so the bent leg exposes its inner thigh",
+    "the opposite leg stays extended on the floor for balance"
+  ],
+  "equipment_cues_en": [
+    "one short cylindrical foam roller lies across the floor under the inner thigh",
+    "the inner thigh bears weight on the roller rather than the knee or shin",
+    "the roller remains separate from the torso and aligned under the working thigh"
+  ],
+  "load_path_en": "Body weight transfers from the supported torso and opposite leg through the opened hip into the inner thigh resting on the foam roller.",
+  "must_show_en": [
+    "a prone body with one leg opened to expose the inner thigh",
+    "the foam roller visibly contacting the inner thigh",
+    "the opposite leg and the upper-body support remaining on the floor"
+  ],
+  "must_not_show_en": [
+    "the roller under the spine, knee, or outer thigh",
+    "a standing adductor stretch",
+    "a seated leg press or a loose roller not touching the body"
+  ],
+  "confusion_set_en": [
+    "a quadriceps foam roll",
+    "an outer-thigh foam roll",
+    "a side lunge stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clear inner-thigh contact patch and an opened-leg silhouette; keep the foam roller simple and cylindrical with no fitness-room scene."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-over-two-dumbbell-row.png",
+  "image_sha256": "a66d671bad37369b850da361f8486e5dd69d9c5496b491e0df8b150a66c98fa9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a nearly parallel straight-back hinge, two independent dumbbells held at the lower ribs, both elbows pulled back, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, torso, two arms with separate hand contacts, two legs, and two feet are visible; rear-arm occlusion remains readable and there are no extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge, knees remain slightly flexed, both elbows bend toward the ribs, and the wrists/forearms connect naturally to the two weights."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbell bodies and handles are each connected to one hand; neither weight connects to the other or floats at the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The two dumbbells, hands, elbows, torso hinge, legs, and floor contacts share the same three-quarter depth; no barbell axis is introduced."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand contacts its own dumbbell, both weights sit beside the lower ribs, and both feet visibly transfer support to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The front and rear dumbbells remain separate, with white cuts preserving both hands/forearms and the two independent load paths."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the owner style reference's bold rounded black pictogram, featureless head, white cuts, plain white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The hip hinge, paired lower-rib dumbbells, two bent arms, and two-foot stance remain distinct when read as a small high-contrast icon."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, duplicated weight, stray glyph, or malformed limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two independent weights and two elbow-back paths make this read as a two-dumbbell row rather than a barbell row, RDL, or one-arm dumbbell row."
+    }
+  }
+}

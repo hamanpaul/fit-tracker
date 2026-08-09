@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-dumbbell-row.png",
+  "image_sha256": "d6a9fe8a2fc1938479c8c96b7cf1eae5e02e6b30c16e2b69d96da6813c1e4d06",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a forward hip hinge, one hand braced on a flat bench, one knee on the bench, the other foot on the floor, and one elbow pulling a dumbbell toward the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable; the support hand and loaded hand are distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso hinge, bent support knee, planted leg, loaded elbow, and wrist-to-dumbbell chain form plausible row geometry without impossible limb angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench is continuous under the support knee and hand, and the single dumbbell has a continuous shaft connecting its two aligned end plates."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bench, dumbbell shaft, and plate ends share one coherent three-quarter/front projection with no incompatible bar or equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The loaded hand contacts the dumbbell, the elbow stays close to the torso, the support hand and knee contact the bench, and the opposite foot contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the loaded arm, support arm, support knee, planted leg, and single dumbbell readable despite the hinged torso overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the owner-reference black rounded silhouette, featureless round head, restrained white cuts, square canvas, centered occupancy, and clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench-supported hinge, one loaded dumbbell, pulling elbow, and asymmetric leg support remain legible as a one-arm row."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, malformed glyph, detached plate, or disconnected bench component."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bench support, single loaded arm, dumbbell at the chest, and fixed hip hinge distinguish this from a bent-over barbell row, kettlebell row, or Romanian deadlift."
+    }
+  }
+}

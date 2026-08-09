@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell snatch shrug, specifically the wide-grip mid-thigh shrug.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top of the shrug with the bar hanging at mid-thigh from a three-quarter front view that keeps both hands, the raised shoulders, the hanging bar, and both plate stacks distinct. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted with the torso straight and inclined slightly forward, both shoulders are visibly elevated toward the ears, both arms hang straight from the shoulders with the elbows locked, and the hips and knees remain only slightly flexed rather than dropping into a squat. Equipment geometry: a loaded barbell hangs in front of the mid-thigh with a wide overhand or hook grip, both hands contact the same shaft outside the hips, and matching plate stacks remain aligned on one transverse bar axis. Load and contact path: The hanging bar loads both hands and straight arms, the elevated shoulders and upper back carry the shrug, and both planted feet transfer the body force into the ground.
+
+Identity cues that must remain visible: the bar hanging at mid-thigh, both shoulders visibly raised toward the ears, both straight arms and the wide grip, and both feet and both plate stacks. The icon must be recognizable as a barbell snatch shrug within three seconds and must not be confused with a conventional barbell shrug, a snatch pull, and a barbell high pull.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows or elbows pulled high like a high pull, a deep squat or a full snatch catch, the bar overhead or behind the back, and a disconnected bar or missing hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Emphasize shoulder elevation only: keep both elbows straight, the bar at mid-thigh, and the torso in a slight forward Olympic-lifting setup rather than a jump or pull.

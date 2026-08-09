@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a stride jump crossover, specifically the lateral box stride-jump crossover.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the takeoff with one foot pressing on the box and the opposite knee driving across the box from a three-quarter front view exposing the box top, one planted takeoff foot, and the lateral crossover path. The body must be anatomically coherent and mechanically believable. Body mechanics: the inside foot is planted near the edge of the box top while the opposite knee lifts across the body, the hips and torso rise from a single-leg drive with both arms swinging upward, and the trailing foot leaves the floor and remains clearly separated from the box. Equipment geometry: a sturdy rectangular plyometric box has a readable top surface and near side, one shoe contacts the top surface close to its lateral edge, and an open floor gap on the opposite side shows the intended crossover travel. Load and contact path: The planted foot drives into the box top to launch the body laterally; the free leg and both arms counterbalance while the box supports only the takeoff foot.
+
+Identity cues that must remain visible: the box with one foot planted on its top, the opposite knee driving upward and across the box, and a clear airborne or takeoff gap between the trailing foot and floor. The icon must be recognizable as a stride jump crossover within three seconds and must not be confused with a lateral box step-up, a skater jump, and a split squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted on the floor in a static stance, a simple step-up with no crossover knee drive, and a foot passing through the box or a box hidden behind the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one crisp takeoff frame: one foot presses the box, the opposite knee crosses upward, and the open side of the box makes the lateral jump direction obvious.

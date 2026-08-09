@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Over_Low-Pulley_Side_Lateral",
+  "id": "02-bent-over-low-pulley-side-lateral",
+  "slug": "bent-over-low-pulley-side-lateral",
+  "display_name_zh": "纜繩-側平舉(俯身低滑輪)",
+  "exercise_en": "bent-over low-pulley side lateral",
+  "variant_en": "single-arm cable side lateral raise",
+  "phase_en": "top contraction with the right arm raised to shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view with a side-facing hinge",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is hinged until it is nearly parallel to the floor",
+    "the knees are slightly bent and both feet are planted",
+    "the right arm is raised laterally from the shoulder with only a slight elbow bend",
+    "the left hand braces on the lower left thigh"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits on the floor on the right side",
+    "a taut cable runs from the low pulley to the right hand handle",
+    "the right hand holds the single cable handle",
+    "the cable stays clear of the torso and legs"
+  ],
+  "load_path_en": "The low pulley pulls through the taut cable and right-hand handle into the raised arm, while the hinged torso, planted feet, and bracing left hand stabilize the body against the floor.",
+  "must_show_en": [
+    "the right arm raised sideways in line with the right ear",
+    "the taut low-pulley cable connected to the right hand",
+    "the left hand braced on the thigh and both planted feet"
+  ],
+  "must_not_show_en": [
+    "an upright standing lateral raise",
+    "a front raise or a bent elbow row",
+    "a disconnected cable or a cable passing through the body",
+    "a missing working arm or a missing foot"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell lateral raise",
+    "a bent-over reverse fly",
+    "a one-arm cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the right-hand handle and cable visibly taut while the right arm reaches shoulder height; preserve the nearly parallel torso and do not mirror the action into a two-arm raise."
+}

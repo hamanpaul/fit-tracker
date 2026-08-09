@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lateral cone hops, specifically the single-leg lateral cone hop.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-flight over one cone with the takeoff leg tucked and the landing leg reaching from a clean side view along the row of cones that preserves the sideward hop trajectory. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso leans slightly toward the lateral landing direction, one knee is bent and lifted while the other leg reaches toward the next landing, and both arms counterbalance the one-foot hop without touching a cone. Equipment geometry: a low solid training cone is directly below the flight path, a short row of matching cones recedes along the lateral travel line, and each cone stays on the floor as a clearance marker rather than a support. Load and contact path: The takeoff foot has just pushed the floor and the reaching foot will absorb force beyond the cone; the cones mark clearance and do not carry body weight.
+
+Identity cues that must remain visible: one cone directly below the airborne feet, both legs separated with one tucked and one reaching, and at least a short row of cones continuing in the sideward direction. The icon must be recognizable as a lateral cone hops within three seconds and must not be confused with a lateral bound, a lateral box jump, and a single-leg jump rope hop.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a box or elevated platform, a two-foot landing or a stationary stance, a foot planted on top of a cone, and a jump rope or extra training equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the cones small, solid, and evenly spaced on the floor, with one clean airborne hop over the nearest cone and no contact between foot and cone.

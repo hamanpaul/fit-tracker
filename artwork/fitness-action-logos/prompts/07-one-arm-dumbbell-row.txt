@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell row, specifically the one-arm supported dumbbell row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the dumbbell pulled beside the chest from a three-quarter front view that shows the flat bench support, both legs, and the loaded arm beside the torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is hinged forward nearly parallel to the floor with a straight lower-back line, the right knee and right hand support the body on the bench while the left foot stays planted, and the left elbow is flexed and drawn close behind the torso while the trunk remains still. Equipment geometry: a flat bench supports the right knee and the right hand, the left hand grips one dumbbell beside the lower ribs, and the dumbbell hangs below the hand with a compact single-weight silhouette. Load and contact path: The dumbbell load travels through the left hand, wrist, and elbow into the back and shoulder while the right knee and right hand transfer body support to the bench and the left foot transfers remaining support to the floor.
+
+Identity cues that must remain visible: the right knee and right hand on the bench with the left foot on the floor, the left hand gripping a dumbbell beside the chest, and the left elbow pulled behind the torso while the back stays flat. The icon must be recognizable as a dumbbell row within three seconds and must not be confused with a bent-over barbell row, a one-arm kettlebell row, a Romanian deadlift, and a dumbbell pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two simultaneously rowing arms, an unsupported standing row or a seated row machine, and a rounded spine, floating support hand, or disconnected dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the right-knee-on-bench and right-hand-on-bench setup with the left arm loaded; show the top contraction as one stable representative side, not a two-arm sequence.

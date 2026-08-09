@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-on-your-back-quad-stretch",
+  "slug": "on-your-back-quad-stretch",
+  "source_exercise_id": "On-Your-Back_Quad_Stretch",
+  "display_name_zh": "股四頭肌伸展(仰臥)",
+  "exercise_en": "quadriceps stretch",
+  "variant_en": "supine bench-edge quadriceps stretch",
+  "phase_en": "held stretch with one knee bent and the top of that foot held by the same-side hand",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a supine body supported on a flat bench with one limb hanging beyond the edge",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and one leg lie supported on a flat bench or step",
+    "the hanging knee is bent while the lower back stays neutral rather than arched",
+    "the same-side hand reaches down to hold the top of the hanging foot"
+  ],
+  "equipment_cues_en": [
+    "a simple flat bench or step supports the torso and the straight leg",
+    "the bent hanging foot and the same-side hand maintain a clear stretch contact"
+  ],
+  "load_path_en": "The bench supports the back and one leg, while the hand holds the hanging foot and the bent knee creates the quadriceps stretch without lifting the lower back from the support.",
+  "must_show_en": [
+    "a flat bench edge beneath the supine torso",
+    "one leg hanging past the edge with its knee bent",
+    "the hand-to-top-of-foot hold and a neutral lower-back line"
+  ],
+  "must_not_show_en": [
+    "a standing quad stretch",
+    "both legs fully supported on top of the bench",
+    "a strongly arched lower back or a knee forced straight"
+  ],
+  "confusion_set_en": [
+    "a prone quadriceps stretch",
+    "a side-lying quadriceps stretch",
+    "a seated hamstring stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one representative hanging side only; keep the bench edge, bent knee, and hand-to-foot contact readable as a held stretch rather than a dynamic leg raise."
+}

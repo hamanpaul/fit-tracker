@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell spell caster, specifically the standing two-dumbbell rotational swing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end of one lateral swing with the torso rotated toward one hip from a three-quarter front view that reveals the wide stance, torso rotation, and both dumbbells together at one side. The body must be anatomically coherent and mechanically believable. Body mechanics: both hips and knees are extended in a wide stable stance, the torso rotates as one unit toward one hip while the pelvis stays grounded, both arms remain straight as they swing to the same side, and both feet stay planted with the shoulders and head aligned over the stance. Equipment geometry: one dumbbell is held in each hand with a pronated grip, both dumbbells are together beside one hip and parallel to the floor, and the two dumbbells remain separate objects with both handles connected to the hands. Load and contact path: The dumbbells load both hands and straight arms, the rotational force passes through the braced torso and hips, and both planted feet resist the swing against the ground.
+
+Identity cues that must remain visible: both dumbbells together at one hip, both straight arms and both hand contacts, a clear torso rotation from a wide standing stance, and both planted feet and both distinct dumbbell bodies. The icon must be recognizable as a dumbbell spell caster within three seconds and must not be confused with a standing dumbbell wood chop, a dumbbell Russian twist, and a dumbbell side bend.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a one-arm swing or a dumbbell curl, a squat, lunge, or overhead raise, dumbbells crossing through the torso or merging into one object, and a disconnected hand or floating weight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both dumbbells together at one hip and parallel to the floor; show an upright standing torso rotating as one unit rather than a diagonal chop or a curl.

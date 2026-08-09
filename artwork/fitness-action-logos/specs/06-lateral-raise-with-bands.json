@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lateral-raise-with-bands",
+  "slug": "lateral-raise-with-bands",
+  "source_exercise_id": "Lateral_Raise_-_With_Bands",
+  "display_name_zh": "彈力帶-側平舉(彈力帶)",
+  "exercise_en": "band lateral raise",
+  "variant_en": "standing bilateral resistance-band lateral raise",
+  "phase_en": "top position with both handles lifted slightly above shoulder height",
+  "view_family": "front",
+  "view_description_en": "a centered front view that shows both arms, both feet, and the two taut band paths symmetrically",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright and stationary with a neutral spine",
+    "both arms abduct to the sides with a small, readable bend at each elbow",
+    "both feet stand shoulder-width apart and pin the bands to the floor"
+  ],
+  "equipment_cues_en": [
+    "a resistance band runs continuously from under each foot to one handle in each hand",
+    "both handles are visible outside the shoulders at the top of the raise",
+    "the two band segments are taut, separate, and connected from feet to hands"
+  ],
+  "load_path_en": "Both feet anchor the bands to the floor, tension travels through each band to its handle and hand, and the force continues through both arms into the shoulders.",
+  "must_show_en": [
+    "both feet pinning the bands",
+    "both taut bands connected to both hands",
+    "both arms raised laterally slightly above shoulder height"
+  ],
+  "must_not_show_en": [
+    "dumbbells or a barbell replacing the bands",
+    "a front raise with both hands in front of the body",
+    "disconnected, slack, or crossing band segments",
+    "one missing arm or a shrug-like upright row"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a cable lateral raise",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use exactly two continuous elastic band paths anchored beneath the feet, keep the handles outside the shoulders, and keep the torso still while both arms form a shallow lateral V."
+}

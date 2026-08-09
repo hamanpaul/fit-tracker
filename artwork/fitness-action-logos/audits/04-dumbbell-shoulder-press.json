@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-shoulder-press.png",
+  "image_sha256": "21af0820f8731f2b05edec13833e1375fe75f3586ce0a3465e9154e70a122f51",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated back-supported athlete pressing two separate dumbbells overhead with both arms extended and both feet grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, backrest-separated body, two arms, two hands, two legs, and two feet are all present with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows extend upward in a believable lockout, wrists stack under the dumbbells, knees are bent, and ankles meet the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each dumbbell has a shaft and matching end weights connected to one hand, while the utility bench has a distinct backrest and seat behind the pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The symmetrical three-quarter front projection keeps both dumbbells, arms, bench backrest, seat, and feet in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip separate dumbbell handles, the weights align over the shoulders, and the pelvis and upper back contact the supported bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and preserve the two hands and dumbbell outlines without head or neck intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black rounded silhouette, featureless circular head, restrained white separation, and clean square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the two overhead dumbbells, seated backrest, and grounded feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are black and white only with a clean background; no lettering, watermark, color, gradient, shadow, malformed glyph, or stray object appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The back-supported seat, two separate overhead dumbbells, and symmetric lockout distinguish the movement from a standing press, lateral raise, Arnold press, or machine press."
+    }
+  }
+}

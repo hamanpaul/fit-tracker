@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-speed-band-overhead-triceps.png",
+  "image_sha256": "403dd84549bf9c4ed000914a076a39ab36467beaac5a8b001289187ec9caf084",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a standing overhead triceps lockout: both hands meet the band above the head, both elbows are straight beside the ears, and the band descends to a low anchor between the feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two distinct raised arms with two hand contacts, two legs, and two visible feet; no duplicated, missing, or fused limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain vertical beside the ears, both elbows are extended, wrists meet the overhead band, and the upright torso and ankles connect continuously to planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The same taut band visibly connects both hand contacts above the head through two descending legs to one low ground anchor centered between the feet; it is not loose or disconnected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, overhead grip, paired band legs, and low anchor share one frontal three-quarter projection with no incompatible equipment depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Band tension has a readable path from the low anchor through both band legs and hand contacts into the straight forearms and upper arms, while both feet brace the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The band remains visible on both sides of the head and again between the legs; white cuts separate the arms, head, torso, knees, shins, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black pictogram, featureless round head, sparse white separation, plain white background, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the two overhead hands, locked elbows, twin band lines, central low anchor, and planted stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean monochrome icon with no text, border, gradient, shadow, stray marks, malformed glyphs, or band breaks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible band runs from a ground anchor behind the head to both overhead hands, distinguishing the movement from a pushdown, dumbbell extension, or lateral pull-apart."
+    }
+  }
+}

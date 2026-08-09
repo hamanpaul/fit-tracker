@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-pullups",
+  "source_exercise_id": "Pullups",
+  "slug": "pullups",
+  "display_name_zh": "徒手-引體向上",
+  "exercise_en": "pull-up",
+  "variant_en": "overhand-grip bodyweight pull-up",
+  "phase_en": "top position with the upper chest close to the bar and the chin above it",
+  "view_family": "front",
+  "view_description_en": "a centered front view with both overhand grips, bent elbows, suspended legs, and a clear gap around the head",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body hangs freely with no foot or platform support",
+    "both elbows are flexed down and back beside the torso",
+    "the chest rises toward the bar while the legs hang together with a small natural bend"
+  ],
+  "equipment_cues_en": [
+    "both hands use a visibly overhand grip on one straight pull-up bar",
+    "the bar remains above and separate from the head and neck",
+    "a minimal support frame may appear only as a coherent continuation of the bar"
+  ],
+  "load_path_en": "Body weight hangs from the bar through both hands, forearms, elbows, and shoulders while the torso rises and the unsupported legs trail below.",
+  "must_show_en": [
+    "both hands contacting the bar in an overhand grip",
+    "bent elbows and an elevated upper chest",
+    "both feet suspended clear of the floor and the chin above the bar"
+  ],
+  "must_not_show_en": [
+    "feet touching the floor, a box, or a support platform",
+    "the bar passing through the head or neck",
+    "straight elbows that read as a passive dead hang"
+  ],
+  "confusion_set_en": [
+    "a dead hang",
+    "a chin-up",
+    "a lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve a clean empty gap between the straight bar and the skull while keeping both overhand grips and the chin-above-bar position unmistakable."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-speed-squats",
+  "source_exercise_id": "Speed_Squats",
+  "slug": "speed-squats",
+  "display_name_zh": "槓鈴-速度深蹲",
+  "exercise_en": "barbell speed squat",
+  "variant_en": "explosive medium-stance back squat",
+  "phase_en": "explosive early ascent immediately after a below-parallel squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the upper-back bar, both knees, both feet, and both plate stacks in one projection",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are extending from a below-parallel depth",
+    "the torso stays braced with the head up and the back straight",
+    "both feet remain planted in a medium shoulder-width stance with toes slightly out",
+    "both arms and hands stabilize the bar as the body accelerates upward"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell rests across the upper back slightly below the neck",
+    "both hands grip the shaft outside the shoulders",
+    "matching plate stacks align on the same transverse bar axis with no bands or box"
+  ],
+  "load_path_en": "The bar loads the upper back and both hands, the braced torso transmits force through the extending hips and knees, and both heels and feet drive into the ground for the ascent.",
+  "must_show_en": [
+    "the bar behind the neck on the upper back",
+    "the below-parallel squat depth transitioning into ascent",
+    "both hands, both legs, and both planted feet",
+    "both plate stacks on one shaft"
+  ],
+  "must_not_show_en": [
+    "a box, resistance bands, or a seated pause",
+    "a front-rack or overhead bar position",
+    "a rounded good-morning hinge or a missing foot",
+    "a bar passing through the head or neck"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a speed box squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a dynamic but single early-ascent snapshot: keep the bar on the upper back, show the below-parallel depth being driven upward, and include no box or bands."
+}

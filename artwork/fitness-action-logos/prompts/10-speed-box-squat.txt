@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell speed box squat, specifically the banded box squat with a brief seated pause.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the brief seated pause at the bottom of a speed box squat from a three-quarter front view that clearly shows the bar behind the neck, the box under the hips, both bands, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips are pushed back until the pelvis lightly contacts the box, both knees are flexed with the shins angled forward and both feet planted, the torso remains braced and inclined just enough to balance over the feet, and both hands stabilize the bar outside the shoulders. Equipment geometry: a loaded barbell rests across the upper back behind the neck, two taut resistance bands run from the bar ends down to separate ground anchors, and a solid box supports the pelvis directly behind the planted feet. Load and contact path: The bar contacts the upper back and both hands, its load transfers through the braced torso, hips, knees, and both feet, while the bands pull both bar ends toward their ground anchors and the box supports the brief pause.
+
+Identity cues that must remain visible: the upper-back bar position with both hands gripping, the pelvis visibly touching the box, both bands continuously connected from the bar to floor anchors, and both knees, both feet, and both plate stacks. The icon must be recognizable as a barbell speed box squat within three seconds and must not be confused with a barbell back squat, a banded squat without a box, and a good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a front-rack or neck-crossing bar position, a floating box or a box placed under the feet, loose, missing, or disconnected bands, and a one-legged squat or a good-morning hinge; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show a controlled pause with the hips contacting the box while both feet stay planted; keep two bands taut from the bar ends to floor anchors and do not let the box or bands disappear.

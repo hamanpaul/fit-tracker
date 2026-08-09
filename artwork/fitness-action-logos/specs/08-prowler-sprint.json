@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-prowler-sprint",
+  "source_exercise_id": "Prowler_Sprint",
+  "slug": "prowler-sprint",
+  "display_name_zh": "雪橇衝刺",
+  "exercise_en": "prowler sprint",
+  "variant_en": "loaded prowler sled sprint",
+  "phase_en": "mid-drive with one foot pushing against the ground and the opposite leg recovering",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a low three-quarter rear view that separates both hands on the sled handles, both feet, and the sled runners",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans forward in a strong straight line from head through hips",
+    "both arms stay extended into the handles while the shoulders drive forward",
+    "one leg pushes long against the ground and the other knee lifts for a short recovering step"
+  ],
+  "equipment_cues_en": [
+    "a compact loaded prowler sled has two upright handles and low runners on the floor",
+    "both hands contact separate handles at the same height",
+    "the sled remains directly in front of the athlete and aligned with the forward travel path"
+  ],
+  "load_path_en": "The planted foot drives into the ground, the straight arms transfer that force through both hands into the handles, and the handles move the loaded sled through its runners across the floor.",
+  "must_show_en": [
+    "both hands gripping the two sled handles",
+    "a forward-driving lean with one clear pushing foot and one recovering foot",
+    "the sled runners contacting the floor in front of the athlete"
+  ],
+  "must_not_show_en": [
+    "an upright free sprint with no sled contact",
+    "a disconnected handle or a sled floating above the floor",
+    "a backward sled drag or a seated sled position"
+  ],
+  "confusion_set_en": [
+    "a free sprint",
+    "a backward sled drag",
+    "a farmer carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the sled clearly in front of the athlete and make the diagonal drive line from the rear foot through the hands unmistakable."
+}

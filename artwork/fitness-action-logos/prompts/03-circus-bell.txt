@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a circus bell, specifically the single-arm circus bell overhead press after the clean.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead lockout after the bell has been cleaned to one shoulder from a three-quarter front view that shows the oversized bell at one shoulder and both feet in a stable stance. The body must be anatomically coherent and mechanically believable. Body mechanics: one arm is locked overhead while the torso braces under the offset load, the knees are softly extended after a shallow dip and the feet stay planted apart, and the free arm hangs clear after releasing the second hand from the clean. Equipment geometry: one oversized dumbbell has a thick central handle and two large heads, the rear bell head sits behind the pressing shoulder to counterbalance the load, and one hand grips the handle while the other hand is visibly released. Load and contact path: The bell presses through one hand and shoulder into the braced torso, hips, and both planted feet while the rear bell head stays behind the shoulder for balance.
+
+Identity cues that must remain visible: one oversized bell locked overhead on one side, the rear bell head behind the pressing shoulder, and one active hand on the handle, one released hand, and both planted feet. The icon must be recognizable as a circus bell within three seconds and must not be confused with a one-arm dumbbell shoulder press, a kettlebell press, and a barbell clean and press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two dumbbells or a two-handed overhead press, the bell floating in front of the face without shoulder counterbalance, and a barbell, a front-rack catch, or a disconnected handle; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bell visibly oversized with one head behind the shoulder, keep the non-pressing hand free, and preserve a slight lean away from the bell without turning it into a side bend.

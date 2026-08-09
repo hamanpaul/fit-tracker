@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-olympic-squat",
+  "slug": "olympic-squat",
+  "source_exercise_id": "Olympic_Squat",
+  "display_name_zh": "槓鈴-深蹲(奧林匹克)",
+  "exercise_en": "barbell squat",
+  "variant_en": "Olympic squat with an upright high-bar stance",
+  "phase_en": "bottom position with the upper legs contacting the lower legs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view that shows the upright torso, both feet, and both barbell ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees are deeply flexed and travel in line with the turned-out feet",
+    "the hips are lowered between the heels with limited backward hip travel",
+    "the chest stays lifted and the torso remains as upright as the deep squat allows"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the top of the traps behind the neck",
+    "both hands grip the same bar outside the shoulders",
+    "matching plate stacks and short sleeves share one transverse bar axis"
+  ],
+  "load_path_en": "The bar contacts the traps, both hands stabilize the shaft, and the load transfers through the braced torso, hips, knees, and both planted feet to the ground.",
+  "must_show_en": [
+    "the bar resting on the traps behind the neck",
+    "both hands gripping the bar and both feet planted at hip width",
+    "deep knee flexion with an upright chest and knees aligned with the feet"
+  ],
+  "must_not_show_en": [
+    "a front-rack bar position",
+    "a wide powerlifting hip hinge or good-morning torso",
+    "a bar passing through the head or neck"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a front squat",
+    "a bodyweight squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both plate stacks visually balanced while preserving the upright Olympic-squat torso and a believable three-quarter bar perspective."
+}

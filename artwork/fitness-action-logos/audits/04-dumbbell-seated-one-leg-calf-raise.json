@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-seated-one-leg-calf-raise.png",
+  "image_sha256": "31333d78c51035563457fc2dd52eff8beaa2c908b96c985d95b26675cec41e08",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated athlete, one compact dumbbell resting on one upper thigh, one forefoot on a block with the heel raised, and the opposite foot flat on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two relaxed arms, two separate bent legs, and two distinct feet are readable without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are plausibly flexed in the seated position; the working ankle is plantar-flexed over the block and the opposite ankle remains neutral on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bench supports the pelvis, the low block supports only the working forefoot, and the dumbbell rests lengthwise on the working thigh rather than floating or hanging from a hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, block, both feet, thigh load, and body share one three-quarter projection with consistent floor and support edges."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell-to-working-thigh contact is visible, the working forefoot meets the block, the opposite foot meets the floor, and the pelvis meets the bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the dumbbell, thigh, two lower legs, raised working foot, and flat opposite foot distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the owner-reference filled black silhouette, round featureless head, rounded bench/block geometry, white cuts, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the bench, thigh dumbbell, elevated working heel, block, and separate floor foot remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black shapes on white; no text, watermark, color, gradient, shadow, malformed glyph, or decorative object is present."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unilateral forefoot-on-block setup, thigh-loaded dumbbell, and seated bench distinguish this from a standing or bilateral calf raise, leg press, or step-up."
+    }
+  }
+}

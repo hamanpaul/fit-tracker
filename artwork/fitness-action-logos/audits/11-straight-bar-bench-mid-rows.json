@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-straight-bar-bench-mid-rows.png",
+  "image_sha256": "ee53e0f7c1254d5b98e3be832c08287824ed9fe8fdd657d911da91e91c3c7837",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a hip-hinged row with both elbows bent behind the torso, bar at mid-abdomen, and both feet on the bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms and hands, and two legs with feet are complete and separated; no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips hinge forward, knees are softly flexed, elbows pull back, and shoulders and torso form a mechanically coherent row."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands grip one loaded straight bar with matching plates, while the flat bench visibly supports both feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Barbell, lifter, and bench top and legs use one consistent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar and both soles contact the bench; the bench visibly carries the lower-body support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the elbows, hands, legs, and bench edge from the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference monochrome silhouette, rounded head, white separation cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains feet-on-bench support, barbell plates, and the bent-over row silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The feet-on-bench support plus bar-at-abdomen row differentiates it from a floor row or deadlift."
+    }
+  }
+}

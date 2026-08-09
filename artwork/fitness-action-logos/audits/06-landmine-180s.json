@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-landmine-180s.png",
+  "image_sha256": "d69495023646f8c9fb78452d989575676f99d37f8a9e49a17b5bec450745c26e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示寬站旋轉軀幹、雙臂伸直將槓鈴自由端壓向髖側，地雷管 180 度跳轉識別明確。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂與雙手、雙腿與雙腳均可讀，未見重複或缺失肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙膝保持柔軟屈曲，髖與軀幹共同旋轉，雙肘維持伸直；關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "槓鈴由左下地面 pivot 連續延伸至自由端與雙手，配重片套在槓身，沒有斷線。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "pivot、斜向槓身、配重片與人體採同一三分之四前視角，沒有側身人體拼正面槓。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手接觸自由端、槓身連至地面 pivot，雙腳落地提供旋轉反力，負重路徑閉合。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙前臂以白色分隔線區分，雙腿與腳分離，槓身不穿過軀幹或關節。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角剪影、簡化槓片與白底留白，符合 owner reference 的線條重量。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍能辨識地面 pivot、斜槓、雙手與寬站旋轉姿勢。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "像素乾淨單色，無文字、場景、陰影、漸層、彩色像素或生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "自由端向髖側下壓且保留地面 pivot，未讀成地雷管推舉、纜繩木劈或前平舉。"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-latissimus-dorsi-smr",
+  "slug": "latissimus-dorsi-smr",
+  "source_exercise_id": "Latissimus_Dorsi-SMR",
+  "display_name_zh": "滾筒-背闊肌肌筋膜放鬆",
+  "exercise_en": "latissimus dorsi self-myofascial release",
+  "variant_en": "side-lying foam-roller lat release",
+  "phase_en": "supported side-lying stretch with the roller under the lateral ribs just behind the armpit",
+  "view_family": "side",
+  "view_description_en": "a clean side view with a slight top-down angle that separates the roller, torso, arms, and stacked legs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lateral torso rests on the foam roller while the upper ribs and shoulder are elevated",
+    "the arm on the stretched side reaches overhead and slightly behind the body",
+    "the other hand supports the floor and both legs remain stacked with a small bend"
+  ],
+  "equipment_cues_en": [
+    "one cylindrical foam roller lies on the floor perpendicular to the torso",
+    "the roller contacts the lateral ribs behind the armpit rather than the neck or spine",
+    "the supporting hand and stacked legs share the floor as stable contact points"
+  ],
+  "load_path_en": "Body weight transfers from the supporting hand and stacked legs through the lateral torso onto the foam roller and floor while the upper body stays lifted.",
+  "must_show_en": [
+    "the single roller directly under the side ribs behind the armpit",
+    "the stretched arm reaching overhead and the other hand bracing the floor",
+    "both stacked legs and a visible gap under the lifted torso"
+  ],
+  "must_not_show_en": [
+    "the roller under the neck, spine, or lower back",
+    "a flat supine position or a front plank",
+    "multiple rollers or a massage gun",
+    "the torso fully resting on the floor without side-rib contact"
+  ],
+  "confusion_set_en": [
+    "a side plank",
+    "a thoracic spine foam roll",
+    "a lower-back self-myofascial release"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the roller a simple solid cylinder under the lateral ribs, preserve the side-lying support triangle, and leave the armpit and neck free of equipment."
+}

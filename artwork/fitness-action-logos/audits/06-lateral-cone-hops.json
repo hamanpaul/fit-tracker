@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lateral-cone-hops.png",
+  "image_sha256": "2d853071d464ca23b9a94761e7d373a553f37bfaf8d43cd8bcf747f68be9c5c4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示人體在低角錐上方離地側跳，一膝收起、另一腿伸向側向落點，地面另有短列角錐，動作辨識清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右手臂、左右腿與兩隻腳均有完整黑色輪廓，四肢彼此可分辨，未見缺肢或重複肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹向側向落地方向傾斜，左側膝關節明顯屈曲收腿、另一側髖膝延伸，雙臂以合理屈肘角度平衡。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "像素可見三個獨立的低實心角錐沿地面側向排列，最近角錐位於飛行腳下，角錐均未與腳或人體連接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體以一致的側向三分之四投影呈現，角錐由近至遠沿同一水平移動軸排列，沒有互相衝突的視角。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳均在角錐上方保持離地，輪廓表達剛完成推地並準備在角錐外側落地；角錐只作清除標記，不承受人體重量。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線清楚分開收起膝腿、伸展腿、頸部與軀幹，雙臂和雙腳沒有被角錐或其他肢體遮成不可讀。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與角錐、白底、無場景和寬留白均符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小觀察仍保留一腿收起、一腿伸展、離地間隙與角錐列等核心識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、標籤、邊框、影子、漸層、彩色雜訊或不規則生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "角錐列與單腳收腿越障的離地姿勢明確，未讀成無器械側向跨跳、跳箱或單腳跳繩。"
+    }
+  }
+}

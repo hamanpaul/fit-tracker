@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-glute",
+  "slug": "seated-glute",
+  "source_exercise_id": "Seated_Glute",
+  "source_index": 2,
+  "batch": 9,
+  "display_name_zh": "徒手-臀(坐姿)",
+  "exercise_en": "seated glute stretch",
+  "variant_en": "seated figure-four forward-lean stretch",
+  "phase_en": "the held forward-lean stretch with one ankle crossed over the opposite knee",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the crossed ankle, open knee, seated pelvis, and both lower legs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits on the floor with both knees bent and the support foot planted",
+    "the right ankle rests across the left knee with the right knee opened outward",
+    "the torso leans forward from the hips over the crossed right leg",
+    "both arms remain visibly separate alongside the torso without hiding the crossed-leg outline"
+  ],
+  "equipment_cues_en": [
+    "a thin mat supports the seated pelvis and the planted support foot",
+    "no external weight, bench, cable, or machine is present"
+  ],
+  "load_path_en": "Bodyweight is supported by the seated pelvis and planted left foot through the mat, while the crossed right ankle and open knee create the glute stretch and the source's partner would brace the shoulders.",
+  "must_show_en": [
+    "the right ankle visibly crossed over the left knee",
+    "the open right knee and planted left support foot",
+    "a forward hip hinge over the crossed leg",
+    "a single seated subject with both arms readable"
+  ],
+  "must_not_show_en": [
+    "both feet flat with symmetrical knees like an ordinary seated pose",
+    "legs crossed only at the shins or ankles without the ankle-over-knee figure-four",
+    "a standing or lying glute stretch",
+    "a second full person or extra arms for the partner"
+  ],
+  "confusion_set_en": [
+    "a seated floor hamstring stretch",
+    "a seated hamstring stretch with both legs extended",
+    "a seated hip adductor stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the ankle-over-opposite-knee figure-four silhouette unmistakable; represent the source's partner brace only by the subject's held forward posture, with no second person or extra hands."
+}

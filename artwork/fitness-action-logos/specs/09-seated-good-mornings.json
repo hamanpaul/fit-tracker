@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-good-mornings",
+  "slug": "seated-good-mornings",
+  "source_exercise_id": "Seated_Good_Mornings",
+  "source_index": 3,
+  "batch": 9,
+  "display_name_zh": "槓鈴-坐姿早安式",
+  "exercise_en": "seated good morning",
+  "variant_en": "barbell seated box good morning",
+  "phase_en": "the bottom seated-on-box hip hinge just above the safety pins",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view with a slight side angle so the rear-shoulder bar, box, rack, and both feet share one depth system",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the pelvis contacts a box while both knees are bent and both feet are planted slightly wider than the shoulders",
+    "the torso folds forward from the hips while the back stays braced with a controlled arch",
+    "the head faces forward and the shins remain stable rather than collapsing into a squat",
+    "both hands grip the bar outside the shoulders with the elbows angled forward"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the back of the shoulders behind the neck, not in front of the body",
+    "a sturdy box supports the seated pelvis inside a power rack",
+    "rack uprights and safety pins sit coherently beside and just below the box",
+    "matching plate stacks remain aligned on both ends of the transverse bar"
+  ],
+  "load_path_en": "The bar contacts the rear shoulders and is stabilized by both hands; force transfers through the braced torso and hips into the box, while both planted feet transfer the remaining support into the floor.",
+  "must_show_en": [
+    "the bar behind the neck on the rear shoulders with both hands gripping it",
+    "the pelvis clearly touching the box inside the rack",
+    "a forward hip hinge with a braced back rather than a deep squat",
+    "both feet planted and both bar ends aligned in the same perspective"
+  ],
+  "must_not_show_en": [
+    "a front-rack bar position or a bar passing through the neck",
+    "a standing good morning with no box contact",
+    "a deep squat with the torso upright",
+    "a rack, plate, or bar floating disconnected from the body"
+  ],
+  "confusion_set_en": [
+    "a standing barbell good morning",
+    "a barbell box squat",
+    "a seated barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the pelvis visibly seated on the box while the torso hinges forward; simplify the rack and pins but preserve the rear-shoulder bar contact and balanced three-quarter plate perspective."
+}

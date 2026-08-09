@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-and-press.png",
+  "image_sha256": "8988d053a0a9019fe713bfc8b5a96acd49635c7ff10692a08dc3a09c780aa3b7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px silhouette shows a standing overhead lockout after the clean with both hands on one bar and fixed parallel feet; the selected no-split press phase is clear."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one round head, two separate locked arms and hands, two legs, and two planted feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulder-to-elbow-to-wrist chains are straight and overhead, the torso is upright, hips and knees are extended, and both ankles align with the stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar is continuous through both matching plate stacks and both hand contacts; it stays centered above the head with a clear neck gap."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plates, hands, head, torso, legs, and feet use one coherent frontal three-quarter projection with balanced left/right depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands meet the bar, locked arms transmit force into the upright torso, and both fixed feet visibly carry the load into the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the neck and arms preserves both hand/forearm contours; the straight legs and feet remain individually readable below the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the owner style with a black filled silhouette, rounded corners and plates, featureless head, plain white background, and generous safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the inspected 128px reduction the overhead bar, two hands, upright body, parallel feet, and plate stacks remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scene, watermark, malformed glyph, or stray disconnected equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The parallel fixed feet and the barbell-after-clean contract distinguish this from the split-foot jerk; the image intentionally represents the shared overhead press phase rather than a split receiving phase."
+    }
+  }
+}

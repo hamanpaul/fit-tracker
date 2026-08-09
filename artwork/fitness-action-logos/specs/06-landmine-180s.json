@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-landmine-180s",
+  "slug": "landmine-180s",
+  "source_exercise_id": "Landmine_180s",
+  "display_name_zh": "槓鈴-地雷管180度跳轉",
+  "exercise_en": "landmine 180s",
+  "variant_en": "alternating two-hand landmine 180 rotation",
+  "phase_en": "end of a rotation with the free bar end lowered beside the left hip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the pivot side that shows the diagonal bar and the rotated stance",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the feet stand in a wide stable stance with both knees softly flexed",
+    "the hips and torso rotate together toward the lowered bar end",
+    "both arms stay straight as the shoulders turn away from the bar pivot"
+  ],
+  "equipment_cues_en": [
+    "one bar is anchored at a visible floor landmine pivot",
+    "both hands clasp the free bar end or its handle attachment",
+    "the bar runs continuously from the floor pivot to the hands with any plates aligned on that bar"
+  ],
+  "load_path_en": "Both hands transmit the load through the continuous bar to the fixed floor pivot, while trunk rotation is grounded by both planted feet.",
+  "must_show_en": [
+    "the visible floor pivot anchoring one end of the bar",
+    "both hands holding the free end with straight arms",
+    "the free end lowered outside one hip in a rotated wide stance"
+  ],
+  "must_not_show_en": [
+    "a free-floating bar with no floor anchor",
+    "bent elbows pulling like a row",
+    "the bar crossing the neck or upper back",
+    "a narrow upright overhead press stance"
+  ],
+  "confusion_set_en": [
+    "a landmine press",
+    "a cable wood-chop",
+    "a barbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one anchored bar with a single visible free end, keep the pivot on the floor, and make the bar sweep diagonally down beside the hip rather than straight overhead."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-good-mornings.png",
+  "image_sha256": "f846df845b6e92b4fadcc1b6023ca4e3132aa3bea7b679619b37c5a73fdbc420",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a barbell across the rear shoulders, a pelvis seated on a box, and a forward hip hinge inside a rack, identifying the seated good morning."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette has one head, torso, two hands on the bar, two arms, two bent legs, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge forward over bent knees, the feet remain planted, and the torso/back line is coherent with a supported box hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both rack uprights connect to bases, safety pins project coherently, the box is under the pelvis, and the loaded bar passes continuously through both plate stacks."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, transverse bar, plate stacks, rack, box, and floor bases share a consistent depth projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly contacts the rear shoulders and both hands; the pelvis contacts the box and both feet contact the floor bases."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands from the bar, the head from the bar, both knees, and the box from the thighs; the hinge remains readable in the thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render keeps the owner reference's black rounded pictogram language, featureless head, white cuts, and centered square margins while simplifying the rack."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the rear-shoulder bar, rack, box, seated hips, forward torso, and planted feet remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white with no text, watermark, gradient, shadow, malformed glyph, or colored artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible box contact plus forward hip hinge distinguishes this from a standing good morning, upright box squat, and seated barbell squat."
+    }
+  }
+}

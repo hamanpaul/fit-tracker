@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-pullups.png",
+  "image_sha256": "c153a1eb2106e19393a410a7bd5845a3b3b4fe1da9feedefaf373f57ed6980e0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top pull-up: the chin projects clearly above the straight bar, both hands grip overhand, both elbows are bent down and back, and both feet hang free."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The front silhouette contains one connected head-neck-shoulder-upper-chest mass, one torso, two arms with separate hand grips, and two legs separated by a white center cut."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed symmetrically, shoulders rise toward the bar, the torso is vertical, and the hanging legs have a natural slight bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact one continuous horizontal bar; the bar is visible on both sides of the connected neck/upper chest with a clean white safety gap and no segment through the head or neck, while the minimal uprights connect to its ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front body, horizontal bar, hands, support uprights, and the deliberate central bar occlusion share a single front projection; the bar never intersects the neck axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands are the only external contacts; the body hangs freely below the bar through the forearms, bent elbows, and shoulders, with a visible neck clearance and both feet clear of support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both bent arms, overhand hands, connected neck, chin-above-bar clearance, legs, and suspended feet remain readable with no fused grip or hidden support foot."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG is a centered black rounded pictogram on white with a featureless circular head and minimal white separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The separated chin-above-bar silhouette, connected neck, two bent elbows, overhand grips, and suspended two-leg shape remain legible when reduced to icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, facial detail, or malformed generation artifacts appear; the corners are clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The explicit overhand grips, clear chin-above-bar position, bent elbows, neck-safe bar geometry, and unsupported feet distinguish this from a dead hang, chin-up, or lat pulldown."
+    }
+  }
+}

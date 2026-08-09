@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a clean deadlift, specifically the barbell clean deadlift with shoulders ahead of the bar.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the mid-pull just above the knees before hip lockout from a three-quarter front view that shows the close bar path, upright back angle, shoulders ahead of the bar, and both plate stacks. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are extending while the shoulders remain slightly ahead of the bar, the spine stays extended with a comparatively upright clean-pull back angle, and both feet stay hip-width and planted as the bar passes the knees. Equipment geometry: a straight barbell travels close to the shins and just above the knees, both hands use a shoulder-width double-overhand or hook grip, and matching plate stacks remain on one coherent transverse axis. Load and contact path: Both hands keep the close bar moving from the planted feet through the extended legs and hips while the shoulders stay ahead of the shaft during the clean-deadlift pull.
+
+Identity cues that must remain visible: the bar just above both knees and close to the legs, shoulders visibly ahead of the bar with a flat extended back, and both straight arms, hands, and planted feet. The icon must be recognizable as a clean deadlift within three seconds and must not be confused with a conventional deadlift, a clean pull, and a Romanian deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a rounded spine or bar drifting away from the shins, a Romanian-deadlift hip hinge with nearly straight knees, and a fully upright lockout with the bar at the hips; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the back more upright and the shoulders slightly in front of the bar than a conventional deadlift; show the shaft clearing the knees without bending the elbows.

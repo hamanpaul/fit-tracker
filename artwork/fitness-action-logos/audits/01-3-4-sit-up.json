@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-3-4-sit-up.png",
+  "image_sha256": "890c6ddc07e1e903e664107504cb365bd6dfab9116db575c1bb867e30f2a4803",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a raised torso, bent knees with planted feet, and hands beside the head; the silhouette reads as a partial sit-up."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, torso, two separate arms and hands, two legs, and two feet are visible with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are flexed, elbows bend beside the head, and the neck transitions cleanly into the torso without impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both feet visibly meet the implied floor support under the lower-body silhouette."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The torso, legs, feet, and floor contact share one consistent three-quarter floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor while the torso lifts from the pelvis; the hands remain behind the head without pulling the head."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish both thighs and lower legs and keep the elbows readable beside the head."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, featureless round head, white background, and generous margins consistent with the canonical series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the raised-torso, bent-knee, hands-at-head silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white silhouette; no glyphs, text, scenery, watermark, or generation artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The combination of raised torso, bent knees, planted feet, and hands at the head distinguishes a partial sit-up from a flat crunch or leg raise."
+    }
+  }
+}

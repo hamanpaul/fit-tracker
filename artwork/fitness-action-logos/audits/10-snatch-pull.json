@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch-pull.png",
+  "image_sha256": "0817a63a7e03bed4f4fe6bdb6dd724a7779fd815240d1f1e8445caf593111276",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a tall end-of-pull stance with the bar held close at upper-thigh height, both arms straight, and a pronounced wide grip; it is distinct from the lower hinged deadlift image."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso, two separate arms with hand contacts, and two legs ending in distinct feet are visible with no extra or fused limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright, hips and knees are extended, elbows remain straight, and both ankles and feet connect continuously below the legs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar shaft is continuous through both hand contacts into matching plates and end caps; there are no floating or disconnected equipment pieces."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The near-three-quarter body, bar, and both plate stacks share one coherent projection with paired plate thickness and no incompatible side/front composition."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar at the upper thighs, straight arms connect to the shoulders and torso, and both feet remain grounded beneath the extended body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation at the neck, arms, thighs, and lower legs keeps both hands, both arms, both knees, and both feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner reference's rounded black silhouette, featureless round head, restrained white cuts, plain white background, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the tall body, close upper-thigh bar, wide grip, two feet, and paired plate stacks remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only a clean black-and-white pictogram with white corners and no text, border, gradient, shadow, stray object, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The image has no overhead catch, deep start squat, or bent rowing elbows; the close bar and very wide straight-arm grip identify the snatch-pull finish."
+    }
+  }
+}

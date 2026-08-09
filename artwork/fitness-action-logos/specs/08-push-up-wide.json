@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-up-wide",
+  "source_exercise_id": "Push-Up_Wide",
+  "slug": "push-up-wide",
+  "display_name_zh": "徒手-伏地挺身(寬距)",
+  "exercise_en": "wide-hand push-up",
+  "variant_en": "bodyweight push-up with hands wider than the shoulders",
+  "phase_en": "bottom position with the chest close to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor-level view that separates the wide hands, both elbows, both feet, and the straight body line",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, shoulders, hips, and heels form one braced plank line",
+    "both hands are placed distinctly wider than shoulder width",
+    "both elbows bend outward as the chest lowers close to the floor"
+  ],
+  "equipment_cues_en": [
+    "both palms press directly into the floor at the wide hand positions",
+    "both toes contact the floor behind the hips with no raised support",
+    "the floor is the only support surface and contains no bench or machine"
+  ],
+  "load_path_en": "The body is supported between both palms and both toes, with the flexed arms carrying the upper-body load as the chest approaches the floor.",
+  "must_show_en": [
+    "two clearly separated hands wider than the shoulders",
+    "both elbows flexed and the chest just above the floor",
+    "both feet and a straight unbroken plank from shoulders to hips"
+  ],
+  "must_not_show_en": [
+    "narrow or close hand placement under the shoulders",
+    "sagging hips, bent knees, or a kneeling support",
+    "a bench, elevated feet, or a second set of arms"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a close-grip triceps push-up",
+    "a plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the wide palm spacing visible at the small icon size while retaining a single straight plank body and two distinct elbows."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a landmine 180s, specifically the alternating two-hand landmine 180 rotation.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end of a rotation with the free bar end lowered beside the left hip from a three-quarter front view from the pivot side that shows the diagonal bar and the rotated stance. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet stand in a wide stable stance with both knees softly flexed, the hips and torso rotate together toward the lowered bar end, and both arms stay straight as the shoulders turn away from the bar pivot. Equipment geometry: one bar is anchored at a visible floor landmine pivot, both hands clasp the free bar end or its handle attachment, and the bar runs continuously from the floor pivot to the hands with any plates aligned on that bar. Load and contact path: Both hands transmit the load through the continuous bar to the fixed floor pivot, while trunk rotation is grounded by both planted feet.
+
+Identity cues that must remain visible: the visible floor pivot anchoring one end of the bar, both hands holding the free end with straight arms, and the free end lowered outside one hip in a rotated wide stance. The icon must be recognizable as a landmine 180s within three seconds and must not be confused with a landmine press, a cable wood-chop, and a barbell front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free-floating bar with no floor anchor, bent elbows pulling like a row, the bar crossing the neck or upper back, and a narrow upright overhead press stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one anchored bar with a single visible free end, keep the pivot on the floor, and make the bar sweep diagonally down beside the hip rather than straight overhead.

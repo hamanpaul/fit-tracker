@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lateral bound, specifically the single lateral bound.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-flight immediately after pushing off the right foot and before landing on the left from a clean side view aligned with the horizontal direction of travel. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso leans slightly into the lateral travel direction, the left leg reaches toward the landing while the right leg is tucked behind it, and both arms counterbalance the airborne body without touching the ground. Equipment geometry: no external equipment is present; the floor is the only support below the airborne athlete. Load and contact path: The right foot has just driven against the floor, and the left foot is preparing to absorb the landing force; no equipment carries load.
+
+Identity cues that must remain visible: both separated legs with one foot reaching and the other knee tucked, both arms visibly counterbalancing the sideward flight, and a clear airborne gap between the body and the floor. The icon must be recognizable as a lateral bound within three seconds and must not be confused with a lateral lunge, a skater squat, and a lateral box jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted at the same time, a forward lunge or vertical tuck jump, a box, cone, or other landing object, and a missing or fused trailing leg; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the body traveling horizontally with one distinct reaching foot and one distinct tucked leg, using only the clean silhouette and floor gap to show the bound.

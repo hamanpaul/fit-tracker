@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch.png",
+  "image_sha256": "cc056d7a05209b93790a55dfc3cf29a81898d4ab6eec42746dcc47493f5c815c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show one loaded bar caught overhead in a very wide grip above a deep bilateral squat; the low receiving catch is legible within three seconds."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, one torso, two arms ending at distinct hands, and two separate legs ending in two feet are visible; no extra or fused limbs appear."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows extend overhead, both hips and knees are deeply flexed, and each knee tracks toward a visible planted foot without an impossible bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight shaft is continuous through both hand contacts and terminates in matching plate stacks with collars and end caps; no bar segment is disconnected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, horizontal shaft, and both plate stacks share one coherent near-three-quarter projection; the plate faces and thicknesses remain paired rather than mixing side and front views."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly meet the shaft above the shoulders, the bar is supported by the locked arms, and both feet visibly contact the ground beneath the squat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the head, arms, hips, and knees keeps both hands, both arms, both knees, and both feet readable despite the filled silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The pixel image uses the owner reference language: bold rounded black silhouette, featureless round head, restrained white cuts, white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the bar, wide grip, deep squat, two feet, and two plate stacks remain distinct as a single readable silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only a clean black-and-white pictogram; corners are white and there is no text, lettering, border, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The very wide grip, overhead catch, deep receiving squat, and bilateral planted feet are visible; no front-rack, split-stance, or floor-pull substitution appears."
+    }
+  }
+}

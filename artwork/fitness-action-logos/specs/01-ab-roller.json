@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "01-ab-roller",
+  "source_exercise_id": "Ab_Roller",
+  "slug": "ab-roller",
+  "display_name_zh": "健腹輪",
+  "exercise_en": "kneeling ab roller rollout",
+  "variant_en": "extended kneeling wheel rollout",
+  "phase_en": "the held stretched position after rolling forward, with both knees grounded and the body in one low braced line",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view with a strong side angle showing a nearly straight body line from the grounded knees through the hips and shoulders to the wheel far ahead",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees remain grounded behind the hips while the hips stay low rather than sharply piked",
+    "the shoulders, hips, and knees form one long low braced line without the chest or abdomen touching the floor",
+    "both arms reach straight forward with both hands visibly on the same wheel axle"
+  ],
+  "equipment_cues_en": [
+    "a single ab wheel rests on the floor far in front of the knees",
+    "both hands visibly grip the two ends of the same central wheel axle",
+    "the wheel is the only moving contact point ahead of the grounded kneeling base"
+  ],
+  "load_path_en": "Both hands push through the same wheel axle while both knees support the rear of the body and the low braced trunk resists extension toward the floor without chest or abdomen contact.",
+  "must_show_en": [
+    "both hands visibly gripping the two ends of one wheel axle while the wheel touches the floor far ahead",
+    "both knees planted behind the wheel with the hips kept low",
+    "a long nearly straight shoulder-to-hip-to-knee line with the chest and abdomen visibly above the floor"
+  ],
+  "must_not_show_en": [
+    "a push-up with no wheel",
+    "the abdomen or chest resting on the floor",
+    "a standing rollout or a disconnected hand from the wheel",
+    "sharply piked or high hips that break the straight rollout line",
+    "one hand missing from the central axle"
+  ],
+  "confusion_set_en": [
+    "a kneeling push-up",
+    "a plank",
+    "a barbell rollout"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hips low and the shoulders, hips, and knees in one long nearly straight braced line; the wheel must be far ahead of the grounded knees, both hands must be visibly attached to the same central axle, and the chest and abdomen must remain off the floor. Do not depict a sharply piked high-hip kneeling pose, a push-up, or a disconnected hand."
+}

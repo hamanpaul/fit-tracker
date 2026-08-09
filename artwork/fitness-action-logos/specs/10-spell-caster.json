@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-spell-caster",
+  "source_exercise_id": "Spell_Caster",
+  "slug": "spell-caster",
+  "display_name_zh": "啞鈴-施法者轉體",
+  "exercise_en": "dumbbell spell caster",
+  "variant_en": "standing two-dumbbell rotational swing",
+  "phase_en": "end of one lateral swing with the torso rotated toward one hip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that reveals the wide stance, torso rotation, and both dumbbells together at one side",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are extended in a wide stable stance",
+    "the torso rotates as one unit toward one hip while the pelvis stays grounded",
+    "both arms remain straight as they swing to the same side",
+    "both feet stay planted with the shoulders and head aligned over the stance"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with a pronated grip",
+    "both dumbbells are together beside one hip and parallel to the floor",
+    "the two dumbbells remain separate objects with both handles connected to the hands"
+  ],
+  "load_path_en": "The dumbbells load both hands and straight arms, the rotational force passes through the braced torso and hips, and both planted feet resist the swing against the ground.",
+  "must_show_en": [
+    "both dumbbells together at one hip",
+    "both straight arms and both hand contacts",
+    "a clear torso rotation from a wide standing stance",
+    "both planted feet and both distinct dumbbell bodies"
+  ],
+  "must_not_show_en": [
+    "a one-arm swing or a dumbbell curl",
+    "a squat, lunge, or overhead raise",
+    "dumbbells crossing through the torso or merging into one object",
+    "a disconnected hand or floating weight"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell wood chop",
+    "a dumbbell Russian twist",
+    "a dumbbell side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both dumbbells together at one hip and parallel to the floor; show an upright standing torso rotating as one unit rather than a diagonal chop or a curl."
+}

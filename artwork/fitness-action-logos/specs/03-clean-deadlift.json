@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clean-deadlift",
+  "source_exercise_id": "Clean_Deadlift",
+  "slug": "clean-deadlift",
+  "display_name_zh": "槓鈴-上膊硬舉",
+  "exercise_en": "clean deadlift",
+  "variant_en": "barbell clean deadlift with shoulders ahead of the bar",
+  "phase_en": "the mid-pull just above the knees before hip lockout",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the close bar path, upright back angle, shoulders ahead of the bar, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are extending while the shoulders remain slightly ahead of the bar",
+    "the spine stays extended with a comparatively upright clean-pull back angle",
+    "both feet stay hip-width and planted as the bar passes the knees"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell travels close to the shins and just above the knees",
+    "both hands use a shoulder-width double-overhand or hook grip",
+    "matching plate stacks remain on one coherent transverse axis"
+  ],
+  "load_path_en": "Both hands keep the close bar moving from the planted feet through the extended legs and hips while the shoulders stay ahead of the shaft during the clean-deadlift pull.",
+  "must_show_en": [
+    "the bar just above both knees and close to the legs",
+    "shoulders visibly ahead of the bar with a flat extended back",
+    "both straight arms, hands, and planted feet"
+  ],
+  "must_not_show_en": [
+    "a rounded spine or bar drifting away from the shins",
+    "a Romanian-deadlift hip hinge with nearly straight knees",
+    "a fully upright lockout with the bar at the hips"
+  ],
+  "confusion_set_en": [
+    "a conventional deadlift",
+    "a clean pull",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the back more upright and the shoulders slightly in front of the bar than a conventional deadlift; show the shaft clearing the knees without bending the elbows."
+}

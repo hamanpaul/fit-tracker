@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a pull-up, specifically the overhand-grip bodyweight pull-up.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with the upper chest close to the bar and the chin above it from a centered front view with both overhand grips, bent elbows, suspended legs, and a clear gap around the head. The body must be anatomically coherent and mechanically believable. Body mechanics: the body hangs freely with no foot or platform support, both elbows are flexed down and back beside the torso, and the chest rises toward the bar while the legs hang together with a small natural bend. Equipment geometry: both hands use a visibly overhand grip on one straight pull-up bar, the bar remains above and separate from the head and neck, and a minimal support frame may appear only as a coherent continuation of the bar. Load and contact path: Body weight hangs from the bar through both hands, forearms, elbows, and shoulders while the torso rises and the unsupported legs trail below.
+
+Identity cues that must remain visible: both hands contacting the bar in an overhand grip, bent elbows and an elevated upper chest, and both feet suspended clear of the floor and the chin above the bar. The icon must be recognizable as a pull-up within three seconds and must not be confused with a dead hang, a chin-up, and a lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: feet touching the floor, a box, or a support platform, the bar passing through the head or neck, and straight elbows that read as a passive dead hang; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve a clean empty gap between the straight bar and the skull while keeping both overhand grips and the chin-above-bar position unmistakable.

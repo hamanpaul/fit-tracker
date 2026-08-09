@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bent-over low-pulley side lateral, specifically the single-arm cable side lateral raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the right arm raised to shoulder height from a clear three-quarter front view with a side-facing hinge. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is hinged until it is nearly parallel to the floor, the knees are slightly bent and both feet are planted, the right arm is raised laterally from the shoulder with only a slight elbow bend, and the left hand braces on the lower left thigh. Equipment geometry: a low pulley sits on the floor on the right side, a taut cable runs from the low pulley to the right hand handle, the right hand holds the single cable handle, and the cable stays clear of the torso and legs. Load and contact path: The low pulley pulls through the taut cable and right-hand handle into the raised arm, while the hinged torso, planted feet, and bracing left hand stabilize the body against the floor.
+
+Identity cues that must remain visible: the right arm raised sideways in line with the right ear, the taut low-pulley cable connected to the right hand, and the left hand braced on the thigh and both planted feet. The icon must be recognizable as a bent-over low-pulley side lateral within three seconds and must not be confused with a standing dumbbell lateral raise, a bent-over reverse fly, and a one-arm cable row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an upright standing lateral raise, a front raise or a bent elbow row, a disconnected cable or a cable passing through the body, and a missing working arm or a missing foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the right-hand handle and cable visibly taut while the right arm reaches shoulder height; preserve the nearly parallel torso and do not mirror the action into a two-arm raise.
