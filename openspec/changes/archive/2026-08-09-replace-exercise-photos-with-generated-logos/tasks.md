@@ -28,8 +28,8 @@
 
 - [x] 5.1 新增 873 IDs／manifest／實際 WebP SHA 全等 gate
 - [x] 5.2 新增解碼全部 WebP 的尺寸、單色、對比、前景與乾淨角落 gate
-- [ ] 5.3 更新 `CHANGELOG.md [Unreleased]` 並封存本 OpenSpec change
-- [ ] 5.4 通過 logo gate、OpenSpec strict、unit、instrumented、assemble、policy 與 preflight
+- [x] 5.3 更新 `CHANGELOG.md [Unreleased]` 並封存本 OpenSpec change
+- [x] 5.4 通過 logo gate、OpenSpec strict、unit、instrumented、assemble、policy 與 preflight
 
 ## 6. Debug APK 交付
 
