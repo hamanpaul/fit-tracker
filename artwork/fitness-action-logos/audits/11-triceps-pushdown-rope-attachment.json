@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-triceps-pushdown-rope-attachment.png",
+  "image_sha256": "22fa4d28c39b60f4d0c88e5d7a812cfa3125e7ccc961b934f0ac1cca5d4c9196",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete presses two separated rope ends down beside the thighs with the elbows fixed near the ribs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail show one head, torso, two arms with distinct hands, two legs, and two feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain close to the torso, elbows extend downward, and the wrists align with the separated rope ends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high-pulley cable meets a central rope junction, then splits into two continuous rope strands ending at the hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front figure, pulley, vertical cable, V-shaped rope, and floor contacts share one projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension travels from the high pulley through the cable and split rope into both hands while both feet stabilize on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White rope coils and limb seams keep the two strands, two hands, and cable junction distinct in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded silhouette, monochrome rope coils, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail preserves the high pulley line, split rope shape, two downward hand contacts, and stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, detached cable, extra rope end, or malformed glyph appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The separated rope ends and V-shaped rope topology distinguish this from straight-bar, V-bar, and overhead cable variants."
+    }
+  }
+}

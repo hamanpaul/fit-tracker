@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-ball-leg-curl.png",
+  "image_sha256": "170f326a1a40df278d4337529d75b3555e094b35ecfe828ff355d2c17f6e237c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine body with hips lifted, both knees flexed, and both feet contacting one large stability ball rolled toward the hips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso are connected, both legs and feet reach the same ball, and both arms rest along the floor without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders and upper back support the bridge, hips are elevated, knees flex toward the ball, and both ankles press down on the ball with coherent hamstring-curl geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous round exercise ball sits beneath both feet, with both foot contacts visible and no slider, bench, or second ball."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine bridge, bent legs, ball, feet, and floor contacts share one strong three-quarter floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The shoulders and upper back support the lifted hips while both feet transfer force into the ball and the knees draw it toward the pelvis."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation makes both foot-to-ball contacts, bent knees, elevated hip line, and the separate ball contour readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black pictogram, white separation accents, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine bridge, bent knees, two feet on one ball, and rolled-toward-hips position remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed sphere, duplicate ball, or detached feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The elevated bridge with both feet on a rolled stability ball distinguishes this from a slider curl, glute bridge, or stability-ball plank."
+    }
+  }
+}

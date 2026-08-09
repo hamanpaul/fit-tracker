@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-trail-running-walking.png",
+  "image_sha256": "5aa99bc58851468aab5a927060fe3b29f86bab10cca6543dec77bb1a5056dde7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the side-view runner has one planted foot on a broken uphill contour, the opposite knee lifted, and opposite arm swing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "At both sizes, one head, connected torso, two arms, two legs, and two feet are distinct with no extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead knee is lifted, the stance leg is extended into the uneven ground, and hip, knee, and ankle angles form a believable stride."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only support is the small irregular ground contour under the planted foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side silhouette, uphill contour, limbs, and contact points remain in one coherent profile projection at both reviewed sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted shoe visibly contacts the raised ground edge while the other leg is unsupported in swing and the arms counterbalance the stride."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the swinging arms, lifted knee, stance leg, and ground contact readable in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The pixels use the owner-reference rounded black silhouette, restrained white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the uphill foot contact, lifted knee, stride direction, and counter-swing."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both reviewed sizes contain no text, watermark, color, gradient, shadow, duplicate body part, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single-support uphill stride and lifted opposite knee distinguish trail running from walking, a lunge, and a jumping jack."
+    }
+  }
+}

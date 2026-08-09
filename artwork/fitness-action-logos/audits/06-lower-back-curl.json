@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lower-back-curl.png",
+  "image_sha256": "2f353f3af7f4d5dc19a2417b52a9c7ecc4110776419fe821729583d32ab1a5e1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示俯臥、骨盆和雙腿接地、胸口與頭部抬起、雙臂向兩側張開，三秒內可辨 lower-back curl；128px 仍保留胸抬與下身接地。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右伸展手臂與雙手、骨盆、雙腿和雙腳，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "脊椎由下背伸展抬胸，髖部與腿部保持地面、雙臂側伸不支撐，頭頸抬起但沒有折斷或不自然旋轉。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "唯一支撐是連續地面，骨盆、腿與腳與地面接觸；沒有手掌推地、長椅或外部器材。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "俯臥人體與地面採一致側偏 3/4 投影，胸部抬起的高度和雙腿地面方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "下背肌透過脊柱伸展抬起胸部，骨盆與雙腿把下半身固定在地面，側伸雙臂只作平衡而不承重。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開軀幹、雙臂、骨盆和雙腿，胸抬的懸空輪廓清楚；128px 仍可辨不是 push-up。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角人體、白底與少量白色關節線，沒有器材與場景，和系列徒手地面 Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨俯臥、胸口抬起、雙臂側伸與雙腿貼地。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；手指簡化但輪廓平滑，未見多餘肢體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "骨盆和腿接地、手臂側伸且不推地，區別 prone cobra、superman 和 push-up；雙臂沒有移到頭頂。"
+    }
+  }
+}

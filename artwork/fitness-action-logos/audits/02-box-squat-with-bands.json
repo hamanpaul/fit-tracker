@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-box-squat-with-bands.png",
+  "image_sha256": "708cf58838a84672d866d0aeed0fc5085b2e98a36f79bdf36b45711ab914ae8e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a back-loaded paused squat with the hips on a box and two taut bands running down to floor anchors, identifying the banded box-squat variant."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms/hands, two flexed legs, and two planted feet are visible with no extra or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are flexed at the box, both shins are near vertical, feet are flat, and both elbows/wrists hold the bar in a stable position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar spans matching plates and both hands; each outer bar sleeve has one continuous taut band to its own grounded anchor; the box supports the hips."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, bar, plates, box, bands, anchors, and feet use one coherent three-quarter-front perspective with no path through the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Upper-back bar contact, both hand grips, hip-to-box contact, both floor foot contacts, and both band-to-anchor contacts are visible and continuous."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two band lines remain outside the legs, both anchors are exposed, and white separation lines preserve both hands, feet, box, and bar details."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series monochrome rounded pictogram, plain white background, restrained separation lines, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the box, back bar, two diagonal bands, two anchors, and two planted feet remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, chain links, floating band, color, shadow, malformed glyph, or disconnected band is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two anchored elastic paths and hip-to-box contact distinguish this from an unbanded box squat, a banded free back squat, and a good morning."
+    }
+  }
+}

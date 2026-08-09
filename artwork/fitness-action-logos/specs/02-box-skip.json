@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Box_Skip",
+  "id": "02-box-skip",
+  "slug": "box-skip",
+  "display_name_zh": "跳箱跳步",
+  "exercise_en": "box skip",
+  "variant_en": "single-leg box skip with a high-knee drive",
+  "phase_en": "single-foot landing on the box with the opposite knee driving upward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows one foot on the box, the high-knee drive, and the next box path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one foot lands on the box while the other knee drives forward and upward",
+    "the landing leg is bent to absorb the step and prepare the next leap",
+    "the torso remains upright with the hips rising over the box",
+    "both arms counterbalance the alternating single-leg movement"
+  ],
+  "equipment_cues_en": [
+    "several sturdy boxes are aligned with visible gaps between them",
+    "one foot contacts the top of the nearest box",
+    "the opposite foot is off the box during the high-knee drive",
+    "each box has a stable floor contact and a readable top surface"
+  ],
+  "load_path_en": "The landing foot transfers force into the nearest box and its floor-supported base while the opposite knee and free leg drive the body toward the next box.",
+  "must_show_en": [
+    "one foot clearly contacting the box top",
+    "the opposite knee lifted high with the other foot off the box",
+    "multiple spaced boxes showing a forward alternating path"
+  ],
+  "must_not_show_en": [
+    "both feet landing together like a box jump",
+    "a static two-foot step-up with no high-knee drive",
+    "both feet resting on one box",
+    "a missing box, a floating landing foot, or a barbell load"
+  ],
+  "confusion_set_en": [
+    "a two-foot box jump",
+    "a box step-up",
+    "a running hurdle jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the single-leg box-skip moment: one foot on the nearest box and the opposite knee high, with additional boxes spaced ahead; do not use the two-foot box-jump silhouette."
+}

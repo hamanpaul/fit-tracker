@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a strongman log lift, specifically the standing log press to overhead lockout.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top press with the log held overhead and both elbows extended from a three-quarter front view that shows the thick transverse log, both hand openings, both arms, and the upright athlete below it. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with both feet planted and the torso braced under the overhead load, both hands use the log's neutral handles while both elbows extend overhead, and the head stays clear below and between the log handles without the log touching the neck. Equipment geometry: a thick cylindrical strongman log spans horizontally with two distinct neutral-grip hand openings, both hands contact the separate openings and the two rounded log ends share one transverse axis, and the log is held overhead as one rigid object rather than a thin barbell. Load and contact path: Both hands push through the two log handles into the rigid log, while the braced torso and both planted feet transfer the overhead load to the ground.
+
+Identity cues that must remain visible: the thick cylindrical log with two distinct hand openings, both hands and both extended arms under the overhead log, and both planted feet and a clear head-to-log separation. The icon must be recognizable as a strongman log lift within three seconds and must not be confused with a barbell overhead press, a log clean, and a front squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a thin barbell or dumbbell replacing the log, the log resting at the chest in a clean or front squat, a one-handed lift or a split support stance, and the log passing through the head, neck, or shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the log visibly thick and cylindrical with two neutral hand openings and rounded ends; keep the head clear below it and avoid a thin-bar overhead press silhouette.

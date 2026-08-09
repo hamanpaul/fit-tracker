@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-triceps-pushdown",
+  "source_exercise_id": "Triceps_Pushdown",
+  "slug": "triceps-pushdown",
+  "display_name_zh": "纜繩-三頭下壓",
+  "exercise_en": "triceps pushdown",
+  "variant_en": "standing high-pulley straight-bar triceps pushdown",
+  "phase_en": "bottom lockout with the straight bar touching the front of the thighs and both elbows fully extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the high pulley, straight bar, close upper arms, and bar-to-thigh contact readable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with only a slight forward inclination and both feet planted",
+    "both upper arms stay close to the ribs and nearly perpendicular to the floor",
+    "both elbows are straight at the bottom while the shoulders remain down and still"
+  ],
+  "equipment_cues_en": [
+    "a high pulley feeds one continuous cable into a straight or slightly angled bar",
+    "both hands use an overhand shoulder-width grip on the single bar",
+    "the bar is horizontal at the front of the thighs with no rope or V-shaped attachment"
+  ],
+  "load_path_en": "High-pulley tension travels through the single cable and straight bar into both hands and extending elbows; the planted feet and upright torso stabilize the force.",
+  "must_show_en": [
+    "one straight bar held at the front of both thighs",
+    "both elbows locked below close, stationary upper arms",
+    "a continuous cable rising from the bar to a visible high pulley"
+  ],
+  "must_not_show_en": [
+    "a rope with two separated ends or a V-shaped handle",
+    "the bar pulled away from the thighs by a row or a straight-arm pulldown",
+    "a cable that disappears through the body or a disconnected bar"
+  ],
+  "confusion_set_en": [
+    "a rope triceps pushdown",
+    "a V-bar triceps pushdown",
+    "a straight-arm cable pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single straight bar and its overhand hands unmistakable; keep the cable taut and visibly connected to the high pulley above the frame."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-jackknife",
+  "slug": "side-jackknife",
+  "source_exercise_id": "Side_Jackknife",
+  "source_index": 27,
+  "batch": 9,
+  "display_name_zh": "徒手-側折刀捲腹",
+  "exercise_en": "side jackknife",
+  "variant_en": "side-supported top-knee-to-top-elbow jackknife",
+  "phase_en": "top jackknife contraction with the upper knee drawn toward the upper elbow",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows one hand or forearm supporting the floor, the lower side body elevated, and the upper knee curling toward the upper elbow",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject supports the lower side of the body on one planted hand or forearm",
+    "the upper shoulder and hip stay elevated while the top knee and top elbow move toward each other",
+    "the lower leg remains extended as the upper thigh folds into the side crunch",
+    "the trunk visibly shortens laterally at the top contraction without lying flat"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; the single planted hand or forearm and lower foot provide the floor contacts"
+  ],
+  "load_path_en": "Bodyweight transfers through the planted hand/forearm and lower foot while the lateral abdominal contraction draws the elevated top knee toward the top elbow.",
+  "must_show_en": [
+    "one clear floor support under the lower shoulder",
+    "the elevated side body and lower leg forming a side-plank base",
+    "the upper knee and upper elbow visibly closing together",
+    "the lower leg remaining extended and separate from the tucked upper leg"
+  ],
+  "must_not_show_en": [
+    "a straight static side bridge with no knee-to-elbow crunch",
+    "both hands or both knees supporting a conventional plank",
+    "a supine bicycle crunch or ordinary V-up",
+    "a bench, cable, or weight"
+  ],
+  "confusion_set_en": [
+    "a side bridge",
+    "a side plank hip lift",
+    "a seated side knee raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Expose the side-plank support and make the top knee visibly touch or nearly touch the same-side top elbow in a tight jackknife closure; the upper thigh must fold sharply toward that elbow, while one extended lower leg remains separate so the pose cannot read as a static side bridge."
+}

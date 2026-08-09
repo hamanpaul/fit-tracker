@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-bradford-press",
+  "source_exercise_id": "Standing_Bradford_Press",
+  "slug": "standing-bradford-press",
+  "display_name_zh": "槓鈴-布拉德福德推舉(站姿)",
+  "exercise_en": "standing Bradford press",
+  "variant_en": "shoulder-width no-lockout front-to-behind press",
+  "phase_en": "mid-transition with the bar just behind the head and both elbows still bent",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the bar passing just behind the head, both partially bent elbows, both hands, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with feet planted shoulder-width apart",
+    "both elbows remain partially bent as the bar passes behind the crown",
+    "the head stays centered under the bar path and the ribs remain stacked",
+    "hips, knees, and ankles stay still without a dip, split, or leg drive"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell is held at shoulder width and travels from the front shoulder line to just behind the head",
+    "both hands, both bar ends, and both plate stacks remain visible during the no-lockout transition",
+    "the bar clears the head without touching the neck or becoming a pulldown"
+  ],
+  "load_path_en": "Both hands guide the bar over the crown between the front and rear shoulder lines while the upright trunk and planted feet resist the transverse shoulder load.",
+  "must_show_en": [
+    "one barbell in the overhead transition just behind the head",
+    "both elbows visibly bent rather than locked",
+    "both hands, both plate stacks, both feet, and the upright stance",
+    "a single continuous path over the crown from front to behind"
+  ],
+  "must_not_show_en": [
+    "a full overhead lockout or a static behind-neck press",
+    "a push-press dip, squat, jerk, or split catch",
+    "a wide snatch grip or bar touching the neck",
+    "a missing plate stack or a cable attachment"
+  ],
+  "confusion_set_en": [
+    "a standing barbell overhead press",
+    "a standing barbell press behind neck",
+    "a standing barbell push press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Bradford identity depends on the transition: show one loaded bar just behind the head with both elbows still bent, as if moving from the front shoulder line toward the rear shoulder line. Keep feet and hips still, avoid lockout or leg drive, and never place the bar on the neck."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-around-the-worlds.png",
+  "image_sha256": "598058d0c7b144d539cd868deccf35353ab96cd6d824b6eb57e7c157bd613ea7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine body on a flat bench with slightly bent arms held low and nearly parallel to the floor, one dumbbell beside the head and the other beside the thigh on the wide synchronized arc."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is joined to the torso, both arms and hands connect to separate dumbbells, and both legs end in planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back stays supported on the flat bench, both elbows are only slightly bent, the arms sit low as they sweep around the body, and knees and ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct dumbbells align with the two hands at opposite ends of the perimeter path, while thin curved traces mark the path and the flat bench remains a separate continuous support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, bench, arms, dumbbell axes, legs, and floor supports share one consistent three-quarter floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports the back and pelvis while the slightly bent arms control both dumbbells through a horizontal semicircular path from beside the thighs toward overhead."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contour breaks distinguish the arms and dumbbell handles from the bench and torso, and both weights remain visibly separate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series rounded black silhouette, white separation accents, plain white square background, and centered composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, supine profile, wide lateral arm span, and two dumbbell endpoints remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, duplicated dumbbells, or floating limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide low perimeter arc with one dumbbell at the thigh, one beside the head, and restrained curved traces distinguishes this from a flat dumbbell fly, pullover, or vertical bench press."
+    }
+  }
+}

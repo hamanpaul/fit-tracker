@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bottoms-up clean from the hang position, specifically the single-arm bottoms-up kettlebell clean from the hang.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top rack position with the inverted kettlebell balanced at the shoulder from a three-quarter front view that shows one working arm, the inverted kettlebell, and the upright stance. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright with both feet planted, the working elbow is flexed near the ribs at the rack position, the non-working arm hangs relaxed away from the kettlebell, and the wrist stays stacked and controlled beneath the inverted kettlebell. Equipment geometry: one kettlebell is held in one hand at shoulder height, the kettlebell body is inverted with its flat bottom above the handle, the hand grips the handle below the elevated kettlebell body, and the kettlebell remains clear of the head and torso. Load and contact path: The inverted kettlebell loads the working hand and wrist into the flexed elbow and shoulder, then through the upright torso and both planted feet to the floor.
+
+Identity cues that must remain visible: one inverted bottoms-up kettlebell balanced at the shoulder, the working hand under the handle with a flexed elbow, and the upright stance with both feet planted. The icon must be recognizable as a bottoms-up clean from the hang position within three seconds and must not be confused with a standard kettlebell clean, a bottoms-up kettlebell press, and a kettlebell waiter carry.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a normal bottoms-down kettlebell rack position, an overhead press or a two-arm clean, the kettlebell body resting on the wrist or passing through the head, and a swing with the kettlebell hanging between the legs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the kettlebell unmistakably inverted at shoulder height with its flat bottom above the handle; show a controlled rack position after a hang clean, not a swing or overhead press.

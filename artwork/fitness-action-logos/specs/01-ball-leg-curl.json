@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-ball-leg-curl",
+  "source_exercise_id": "Ball_Leg_Curl",
+  "slug": "ball-leg-curl",
+  "display_name_zh": "抗力球-腿彎舉",
+  "exercise_en": "stability-ball leg curl",
+  "variant_en": "supine hip-bridge stability-ball hamstring curl",
+  "phase_en": "the contracted bridge with both knees flexed and the exercise ball rolled toward the hips",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view with a strong side angle showing the shoulders on the floor, raised hips, bent knees, and ball under both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulder blades and upper back stay on the floor while the hips lift into a bridge",
+    "both knees flex as the heels draw the ball toward the glutes",
+    "the pelvis remains elevated without arching into a loose back bend"
+  ],
+  "equipment_cues_en": [
+    "one large exercise ball contacts both feet or heels beneath the lower legs",
+    "the ball rolls along the floor toward the hips while remaining under the feet",
+    "the ball stays separate from the spine and supports the leg curl rather than the back"
+  ],
+  "load_path_en": "The shoulders and upper back support the elevated body while both feet pull the exercise ball inward and the hamstrings transmit force through the raised hips.",
+  "must_show_en": [
+    "a supine bridge with hips clearly lifted",
+    "both feet on one exercise ball with both knees flexed",
+    "the ball visibly rolled toward the hips"
+  ],
+  "must_not_show_en": [
+    "the ball under the back or beneath only one foot",
+    "both hips resting flat on the floor",
+    "a floor leg curl with no ball or a straight-leg bridge"
+  ],
+  "confusion_set_en": [
+    "a slider hamstring curl",
+    "a glute bridge",
+    "a stability-ball plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the shoulder-blade support, raised hips, and ball-to-both-feet contact as separate readable layers; do not let the ball merge into the pelvis."
+}

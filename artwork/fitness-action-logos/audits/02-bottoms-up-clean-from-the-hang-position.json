@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bottoms-up-clean-from-the-hang-position.png",
+  "image_sha256": "14944ce15e1d550cb86bf6dbdc58f4af6215167c0f7e55bf1d01df6d52ecafbd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one upright athlete holding a single inverted kettlebell at one shoulder in the clean catch/rack phase, with the free arm relaxed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms, one hand on the kettlebell, two legs, and two planted feet are visible without duplicate or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is flexed near the ribs, wrist is under the kettlebell handle, and both hips, knees, and ankles form a natural standing stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single kettlebell has one continuous handle, one hand encloses that handle, and its broad flat-bottomed bell is visibly above the handle in the bottoms-up orientation."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body and kettlebell share a consistent near-front three-quarter silhouette; the bell and handle do not intersect the head or shoulder."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hand visibly supports the handle from below, the elbow/arm carries the bell to the shoulder rack position, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The kettlebell handle, working hand, bent forearm, free arm, and both legs remain separated by white gaps and clean contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved monochrome rounded-pictogram treatment, white background, square crop, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the single inverted kettlebell at shoulder height and the upright one-arm silhouette remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, shadow, stray equipment, malformed glyph, disconnected hand, or background scene appears in the original pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat-bottom-up bell above a single bent elbow distinguishes the icon from a normal kettlebell clean, overhead press, snatch, or two-kettlebell lift."
+    }
+  }
+}

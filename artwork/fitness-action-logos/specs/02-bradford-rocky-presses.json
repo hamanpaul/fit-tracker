@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bradford_Rocky_Presses",
+  "id": "02-bradford-rocky-presses",
+  "slug": "bradford-rocky-presses",
+  "display_name_zh": "槓鈴-布拉德福德推舉(頸前後交替)",
+  "exercise_en": "Bradford/Rocky presses",
+  "variant_en": "seated wide-grip barbell press behind the head",
+  "phase_en": "bottom position with the bar behind the head at shoulder level",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view of the seated athlete, military press bench, and bar lowered behind the head",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits upright with the back supported by a military press bench",
+    "both elbows point outward with both forearms nearly vertical",
+    "both feet are planted on the floor and the torso stays braced",
+    "both shoulders remain below the bar while the head stays clear of its path"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held with a wide pronated grip",
+    "the bar is lowered behind the head at shoulder level without touching the neck",
+    "the military press bench backrest supports the upright torso",
+    "both plate stacks share one transverse bar axis"
+  ],
+  "load_path_en": "The bar loads both hands and vertical forearms into the shoulders and braced torso, while the bench supports the back and both planted feet stabilize the seated press.",
+  "must_show_en": [
+    "the seated upright body and military press backrest",
+    "both hands on one wide-grip bar with the bar behind the head",
+    "both elbows out and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a standing press or a narrow-grip curl",
+    "the bar passing through the head or neck",
+    "a front-only press with no behind-head phase",
+    "a missing bench, hand, plate stack, or foot"
+  ],
+  "confusion_set_en": [
+    "a standard seated barbell shoulder press",
+    "a behind-neck barbell press",
+    "a barbell lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one safe readable behind-the-head bottom phase only; show the seated bench and clear neck gap, with no simultaneous front bar or duplicated bar path."
+}

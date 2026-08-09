@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-box-squat.png",
+  "image_sha256": "66cc73cbf2c81b9aa701e4d6cb8088c82d1fd00f88b782e476d382890339b7e6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a back-loaded barbell squat paused with the hips on a box and both feet planted; the box-squat variant is identifiable immediately."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms/hands, two flexed legs, and two feet are visible without duplicate or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are flexed, the shins are close to vertical, the feet are flat, and the torso is braced below the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar spans both matching plate stacks, both hands grip it, and the rectangular box is directly under the seated hips with stable faces."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bar, plates, body, box top, box faces, and feet share the same three-quarter-front perspective; the bar remains behind the neck rather than crossing the skull."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests on the upper back, both hands stabilize it, the hips contact the box, and both feet contact the floor beneath flexed knees."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the bar, both hands, both shins, both feet, hip-to-box contact, and plate rims readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the approved bold black silhouette, rounded head, white separation lines, plain white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the back bar, box beneath the hips, flexed legs, and two floor contacts remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, bands, chains, color, shadow, malformed glyph, or bar-through-head artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Visible hip-to-box contact distinguishes this from a free barbell back squat, a bench squat without the specified bar position, and a deadlift."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lunge-sprint.png",
+  "image_sha256": "cba0a1be1f07e72f15519a1e9d9794278e1c0f47f80187f14358ac91d973cfa1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示雙腳離地、前後分腿交換、雙手握住背後槓鈴，槓鈴連接兩條垂直 Smith rail，三秒內可辨 lunge sprint；128px 仍保留空中分腿與 rails。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右手臂與雙手、前後雙腿和雙腳，空中雙腳彼此分離，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹直立、雙髖膝屈曲呈前後 split、肩肘腕沿背後槓路徑，雙踝準備交換落地，關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "槓鈴橫向連續並接觸上背，左右槓端各有配重且槓身連到兩條垂直 Smith rail；rails 不穿過頭頸或身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、橫槓、兩端配重與左右 Smith rail 採同一 3/4 正面投影，槓軸和導軌平行關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手穩定上背槓鈴，槓鈴負荷沿導軌傳至機架；雙腿在空中交換，落地前無虛浮的槓或 disconnected rail。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出雙臂、雙手、前後雙腿與槓鈴；左右 rails 和配重不被身體吞沒，128px 仍可讀 Smith topology。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角人體與幾何 Smith 機架、白色切線、白底，設備簡化程度與系列器械 Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨空中 split lunge、背後槓鈴、兩條垂直 rails 與雙端配重。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；rails、槓片與肢體輪廓連續，未見額外腿或槓穿頸。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "空中前後換腿與 Smith 導軌區別靜態 split squat、自由 jumping lunge 和 barbell back squat；不是雙腳接地或自由槓。"
+    }
+  }
+}

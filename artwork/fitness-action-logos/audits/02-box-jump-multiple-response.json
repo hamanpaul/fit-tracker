@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-box-jump-multiple-response.png",
+  "image_sha256": "1139ca4342f5241863fa7f89c3da19701af08902ca857134c9cbcb69f16d8043",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The redrawn original pixels show a single athlete in a flexed landing position with both feet simultaneously planted on one box top; the box-jump action reads without an arrow or caption."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms, two flexed legs, and two distinct feet are visible with no extra or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are flexed to absorb a landing, the feet are parallel on the box top, and the arms counterbalance with believable elbow angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One rectangular box has a continuous top plane, two front faces, and a stable floor-supported base; both feet contact that top plane."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete and box share one three-quarter-front perspective; the top plane, front faces, feet, and body have coherent depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly transfer load into the box top, with flexed knees and hips above the box; no floating foot or unsupported box appears."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both shins, feet, arms, and box edges readable despite the crouched landing posture."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The redrawn asset uses the approved black rounded pictogram, white separation lines, white background, centered 1:1 crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the crouched person, two feet on the single box, and box top/base remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The final redraw contains no arrow, motion line, text, label, border, color, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Simultaneous two-foot contact and the flexed landing posture distinguish this from a single-leg box skip, step-up, or unloaded squat."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-backward-drag.png",
+  "image_sha256": "a2ededefe4b07962a6b138287fa03eae70a457b688f4822e5337aeeebade3018",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a backward-leaning figure taking a short staggered step away from a loaded sled positioned behind, with two separate straps pulled taut toward the sled."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso connect, both arms reach to the rope system, and both legs and feet are complete in the staggered stepping stance."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso leans away from the sled, hips and knees flex under the pull, both elbows stay extended toward the sled, and the stepping ankle remains grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A distinct loaded sled with a base, upright posts, and stacked plates sits behind the person; two separate straps run continuously from the two visible hand grips to the sled with no waist or pelvis attachment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear sled, taut straps, backward-leaning body, legs, and floor contacts share one coherent three-quarter rear perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The feet push against the floor while the backward lean tensions both straps and transfers the sled load through the arms, hips, and legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both dark strap lines remain visible from separate hand grips to the sled, and white separation keeps the hands, thighs, sled rails, and plates distinct without a pelvic strap origin."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold black silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the backward lean, short staggered step, two strap lines, and loaded sled behind remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed sled, duplicated straps, or floating body parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sled behind the leaning person with taut rearward straps distinguishes this from a forward sled push, farmer carry, or cable row."
+    }
+  }
+}

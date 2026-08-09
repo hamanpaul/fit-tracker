@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "01-arnold-dumbbell-press",
+  "source_exercise_id": "Arnold_Dumbbell_Press",
+  "slug": "arnold-dumbbell-press",
+  "display_name_zh": "啞鈴-阿諾推舉",
+  "exercise_en": "Arnold dumbbell press",
+  "variant_en": "seated back-supported two-dumbbell rotational shoulder press",
+  "phase_en": "the mid-press as both dumbbells rise from the upper chest while the palms rotate forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that exposes the back support, forward elbows, and two dumbbells moving upward",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and back rest against an upright-supported exercise bench",
+    "both elbows stay clearly in front of the chest rather than flaring laterally while the forearms press upward",
+    "both dumbbells remain in front of the shoulders or face as the forearms visibly rotate from palms-in toward forward-facing palms during the press"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held close in front of the shoulders or face at upper-chest level during the rotation",
+    "the dumbbells rise along each shoulder line rather than together as a bar",
+    "the bench back support remains visibly connected to the seated torso"
+  ],
+  "load_path_en": "The bench supports the seated torso while both hands drive their dumbbells from the upper chest through rotating shoulders and extending elbows.",
+  "must_show_en": [
+    "a seated torso against a back-supported bench",
+    "two distinct dumbbells at shoulder or upper-chest height",
+    "elbows forward with forearms angled in front of the chest and palms visibly partway rotated toward forward"
+  ],
+  "must_not_show_en": [
+    "a standing curl or unsupported torso",
+    "a single barbell connecting both hands",
+    "both arms already fully locked overhead with no rotational start geometry",
+    "elbows flared wide at the sides like a standard seated dumbbell shoulder press"
+  ],
+  "confusion_set_en": [
+    "a seated dumbbell shoulder press",
+    "a dumbbell curl",
+    "a dumbbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Edit the supplied current logo into an unmistakable Arnold mid-transition: keep both elbows visibly forward in front of the chest, keep both dumbbells close in front of the shoulders or face, angle the forearms inward with palms visibly rotating from in toward forward, and avoid elbows flared laterally like a standard seated press; preserve the supported seated back and two independent dumbbells."
+}

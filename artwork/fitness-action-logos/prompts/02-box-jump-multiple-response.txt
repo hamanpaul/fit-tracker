@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a box jump multiple response, specifically the two-foot box jump landing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the landing on top of the box with both feet after a forward jump from a three-quarter front view that shows the athlete, the box top, and the forward jump direction. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet land simultaneously on top of the box, the hips and knees flex to absorb the landing, the torso stays braced and slightly forward over the box, and both arms counterbalance the forward jump. Equipment geometry: one sturdy rectangular box or platform has a clearly visible top surface, both feet contact the same top surface without passing through it, the box has a stable base on the floor, and the landing edge and the floor below remain readable. Load and contact path: Impact transfers from both feet into the stable box top while the flexed hips and knees absorb the jump and the box base transfers support to the floor.
+
+Identity cues that must remain visible: both feet simultaneously on the box top, flexed hips and knees in a controlled landing, and a single stable box with a clear jump-up direction. The icon must be recognizable as a box jump multiple response within three seconds and must not be confused with a box step-up, a jump squat, and a box skip.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a one-foot step-up or single-leg landing, a depth jump starting from the box, a box skip with one knee driving upward, and a missing box top, floating feet, or a floor-only jump squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze one readable repetition at the two-foot landing on top of a sturdy box; show simultaneous foot contact and bent knees, with no single-leg step-up or second box required.

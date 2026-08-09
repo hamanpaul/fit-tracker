@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lunge-sprint",
+  "slug": "lunge-sprint",
+  "source_exercise_id": "Lunge_Sprint",
+  "display_name_zh": "機械-弓步蹲衝刺",
+  "exercise_en": "Smith machine lunge sprint",
+  "variant_en": "Smith-machine barbell split-jump switch",
+  "phase_en": "airborne leg-switch with the bar racked across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the airborne split stance, both hands on the bar, and the bar attached to two vertical Smith rails",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete is briefly airborne with both legs split front-to-back and both knees flexed",
+    "the torso stays upright while the front and rear feet remain clearly separated for the leg switch",
+    "both hands grip the bar outside the shoulders and the head faces forward"
+  ],
+  "equipment_cues_en": [
+    "a straight bar rests across the upper back behind the neck and is attached to two vertical Smith-machine rails",
+    "both bar ends and matching plates stay on one transverse axis in the three-quarter view",
+    "the rails guide the bar vertically without crossing the head, neck, or body"
+  ],
+  "load_path_en": "The Smith bar loads the upper back through both hands and the rails, while the split legs prepare to absorb the next landing and drive the jump switch.",
+  "must_show_en": [
+    "the airborne front-to-back split-leg switch",
+    "the bar contacting the upper back behind the neck with both hands gripping it",
+    "two vertical Smith rails and both readable bar ends"
+  ],
+  "must_not_show_en": [
+    "a static split squat with both feet planted",
+    "a front-rack bar position or an overhead press",
+    "a free barbell with no Smith rails",
+    "a missing leg or a bar passing through the neck"
+  ],
+  "confusion_set_en": [
+    "a jumping lunge",
+    "a Bulgarian split squat",
+    "a barbell back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the Smith rails visibly attached to the bar and show the athlete airborne in a front-to-back split; keep the bar behind the neck with both ends in one consistent perspective."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a balance board, specifically the standing bilateral balance-board hold.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the stable centered hold with both feet on the wobble board and the knees slightly flexed from a straight front view that clearly shows both feet on the board, the curved base, and the balancing arm position. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright over both feet with a small controlled knee bend, both feet are planted on the top surface of the board at a stable width, and both arms extend slightly to the sides for balance without touching the floor. Equipment geometry: a single balance board sits directly under both feet, the board has a simple curved or rounded underside that visibly rocks on the floor, and both feet remain in contact with the top platform and the board is not a flat step. Load and contact path: Body weight passes through both planted feet into the top platform and curved base while the arms counterbalance the board on the floor.
+
+Identity cues that must remain visible: both feet contacting one balance board, a curved rocking base beneath the board, and an upright centered body with arms used for balance. The icon must be recognizable as a balance board within three seconds and must not be confused with a single-leg balance, a step-up, and a wobble-board squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one foot floating or a single-leg balance, a flat step, bench, or BOSU-style ball replacing the board, and the person holding a rack or using a wall for support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one simple bold board with a visibly curved underside; keep both feet centered and the arm balance quiet so the equipment carries the identity.

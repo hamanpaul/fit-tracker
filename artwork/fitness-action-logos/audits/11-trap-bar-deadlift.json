@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-trap-bar-deadlift.png",
+  "image_sha256": "01b00c1591ed9884300772926d38ef8353a9d3b007d95853a6b2afe5c1f934ef",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the three-quarter figure is in a deadlift setup inside a hexagonal trap frame with knees bent and hips hinged."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail show one head, connected torso, two arms reaching to side handles, two legs, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips sit behind the shoulders, knees bend over the feet, and both arms descend naturally to the neutral handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The closed trap frame surrounds the stance, side handles meet the hands, and compact plates sit on both ends without floating hardware."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, hex frame, handles, plates, and floor share a consistent three-quarter projection at full size and 128px."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the side handles, the frame transfers force toward the loaded plates, and both feet brace against the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the torso, both arms, frame rails, and plates so the trap-bar enclosure remains visible at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference black silhouette, rounded geometry, white separation, and plain white canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the hex frame, side-handle stance, bent setup, and paired loaded ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, malformed plate, duplicate limb, or stray glyph appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The body inside a closed hex frame with neutral side grips distinguishes this from a straight-bar deadlift, squat, and barbell row."
+    }
+  }
+}

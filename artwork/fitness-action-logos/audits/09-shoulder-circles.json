@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-shoulder-circles.png",
+  "image_sha256": "31c76770bae405a962b08f23516997201687345b285ea5dff93396ed03171ce4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright subject with both shoulders lifted toward the ears, both arms loose and low at the sides, and one short bold curved path stroke immediately outside each shoulder cap; the bilateral cap-level strokes make the roll read as shoulder circles rather than a static shrug."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with hands, two legs, and two planted feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulder caps are elevated beneath the paired curved path strokes, both elbows and wrists stay below the shoulders, and the neck remains centered without an arm-abduction angle or drawn arm circle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or load appears; the two feet provide the only floor support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct frontal body and symmetric shoulder line use one coherent projection with no object or limb crossing another joint."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight raises the shoulder girdle while the relaxed arms hang from the shoulders and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head, elevated shoulder line, two cap-level curved strokes, both hanging arms, legs, and feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, white background, and centered square frame."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the paired shoulder-cap curves remain visible beside the raised shoulder line while the low relaxed hands, upright torso, and two feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black-and-white geometry, including two intentional short shoulder-cap curves, with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rounded elevated shoulder line plus paired cap-level curved path strokes, with elbows and hands still low, distinguishes this from an arm circle, lateral raise, or static shoulder shrug."
+    }
+  }
+}

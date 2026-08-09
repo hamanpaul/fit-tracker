@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-triceps-pushdown-v-bar-attachment",
+  "source_exercise_id": "Triceps_Pushdown_-_V-Bar_Attachment",
+  "slug": "triceps-pushdown-v-bar-attachment",
+  "display_name_zh": "纜繩-三頭下壓V槓",
+  "exercise_en": "triceps pushdown V-bar attachment",
+  "variant_en": "standing high-pulley V-bar triceps pushdown",
+  "phase_en": "bottom lockout with the V-shaped handle at the front of the thighs and the elbows fully extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that makes the V-shaped handle, overhand grip, close elbows, and high-pulley connection distinct",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with a slight forward inclination and both feet planted",
+    "both upper arms stay close to the torso and perpendicular to the floor",
+    "both elbows are straight at the bottom with the shoulders held down"
+  ],
+  "equipment_cues_en": [
+    "a high pulley feeds one continuous cable into a compact V-shaped handle",
+    "both hands use an overhand grip with the thumbs higher than the little fingers",
+    "the V-bar is centered and touches the front of the thighs without a rope attachment"
+  ],
+  "load_path_en": "High-pulley tension passes through the cable and V-shaped handle into both hands and extending elbows; the planted stance stabilizes the torso.",
+  "must_show_en": [
+    "a centered V-shaped handle at the front of the thighs",
+    "both hands on the two arms of the V and both elbows extended",
+    "a taut continuous cable from the handle to the high pulley"
+  ],
+  "must_not_show_en": [
+    "a straight horizontal bar or two loose rope ends",
+    "a close-grip bench press or a bar held at the chest",
+    "an unattached V-handle or cable passing through the head"
+  ],
+  "confusion_set_en": [
+    "a straight-bar triceps pushdown",
+    "a rope triceps pushdown",
+    "a close-grip barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Draw a short, unmistakable V-shaped handle centered between the hands and thighs; preserve the high-pulley cable connection and omit all rope fibers."
+}

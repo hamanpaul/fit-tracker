@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a London bridges rope drill, specifically the rope-assisted bodyline descent from a fixed support.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-descent with both feet on a fixed low support and both hands alternating on a high rope from a three-quarter front view that shows a high rope anchor, both hand contacts, the straight leaning bodyline, and the fixed support under both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the body remains straight from shoulders through hips to both feet while leaning away from the rope, both hands grip separate heights on the same taut rope with the elbows slightly flexed, and both feet stay planted on the fixed low support as the torso descends. Equipment geometry: one taut climbing rope descends continuously from a high crossmember to both hand contacts, the high anchor is visible above the athlete and the rope never disappears behind the body, and a locked low horizontal bar or box supports both feet without sliding. Load and contact path: Both hands carry the athlete's body weight into the taut rope and high anchor, while both feet press the locked low support to control the straight-body descent.
+
+Identity cues that must remain visible: the continuous high-anchor-to-rope path, both hands gripping the same rope at separate heights, and both feet on a fixed low support with a straight leaning bodyline. The icon must be recognizable as a London bridges rope drill within three seconds and must not be confused with a rope climb, an incline plank, and a pull-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a hanging pull-up with both feet off the support, a slack or disconnected rope, a seated row or a swinging one-hand climb, and a rope passing through the head, torso, or hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the composition to one high rope anchor and one low foot support; show the body as a straight diagonal bridge with both feet still contacting the support.

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-looking-at-ceiling",
+  "slug": "looking-at-ceiling",
+  "source_exercise_id": "Looking_At_Ceiling",
+  "display_name_zh": "看向天花板",
+  "exercise_en": "kneeling looking-at-ceiling stretch",
+  "variant_en": "kneeling heel-hold spinal extension stretch",
+  "phase_en": "end-range kneeling stretch with the hips pushed forward and the head tilted back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly shows both knees on the floor, both hands holding the heels, and the extended torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees and shins contact the floor while both lower legs fold behind the hips",
+    "both hands reach back to hold the heels as the hips press forward",
+    "the chest opens into spinal extension and the head tilts back to look upward"
+  ],
+  "equipment_cues_en": [
+    "the floor supports both knees and shins while the folded heels provide the two hand contacts"
+  ],
+  "load_path_en": "The floor carries the kneeling body through both knees and shins, while both hands hold the heels and the forward hip position creates the controlled spinal extension.",
+  "must_show_en": [
+    "both hands visibly holding the two heels",
+    "both knees and shins grounded in a kneeling position",
+    "the forward hips, open chest, and head tilted upward"
+  ],
+  "must_not_show_en": [
+    "hands planted on the floor instead of holding the heels",
+    "a seated kneeling posture with the hips on the heels",
+    "one knee, one hand, or one heel disappearing",
+    "a collapsed neck or a prone cobra position"
+  ],
+  "confusion_set_en": [
+    "a kneeling quad stretch",
+    "a camel pose",
+    "a cobra stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both hand-to-heel contacts explicit and keep the knees grounded; use a controlled modest back extension rather than a deep acrobatic backbend."
+}

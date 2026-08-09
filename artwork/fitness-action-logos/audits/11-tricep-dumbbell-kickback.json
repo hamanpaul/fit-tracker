@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-tricep-dumbbell-kickback.png",
+  "image_sha256": "134a6de77cb6c2e04c16724307ca746618c0633a0a7eae82fea96d787478e172",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, a hinged figure holds both elbows beside the ribs with two dumbbells kicked straight behind the hips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final redraw shows one connected head and torso, two separate arms and hands, two legs, and two planted feet without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge forward, knees stay softly bent, upper arms remain tucked, and both elbows extend into straight rear forearms."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two complete dumbbells are visible, each with a gripped continuous handle and two compact plates, with no third weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, separated arms, dumbbell axes, and planted feet maintain one coherent projection at both reviewed sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the dumbbell handles, the arms extend the weights behind the hips, and both shoes brace the hinged body on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The redraw separates the two arms and dumbbells vertically; original and 128px pixels retain both complete weights and hands."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final redraw uses the owner-reference rounded black silhouette, white limb cuts, featureless head, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the hip hinge, tucked arms, two rearward dumbbells, and two-foot base."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, watermark, color, gradient, shadow, floating plate, third weight, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The locked elbows and two dumbbells behind the hips distinguish this from a bent-over row, rear-delt fly, and standing extension."
+    }
+  }
+}

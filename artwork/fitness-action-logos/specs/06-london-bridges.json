@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-london-bridges",
+  "slug": "london-bridges",
+  "source_exercise_id": "London_Bridges",
+  "display_name_zh": "倫敦橋互拉",
+  "exercise_en": "London bridges rope drill",
+  "variant_en": "rope-assisted bodyline descent from a fixed support",
+  "phase_en": "mid-descent with both feet on a fixed low support and both hands alternating on a high rope",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows a high rope anchor, both hand contacts, the straight leaning bodyline, and the fixed support under both feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body remains straight from shoulders through hips to both feet while leaning away from the rope",
+    "both hands grip separate heights on the same taut rope with the elbows slightly flexed",
+    "both feet stay planted on the fixed low support as the torso descends"
+  ],
+  "equipment_cues_en": [
+    "one taut climbing rope descends continuously from a high crossmember to both hand contacts",
+    "the high anchor is visible above the athlete and the rope never disappears behind the body",
+    "a locked low horizontal bar or box supports both feet without sliding"
+  ],
+  "load_path_en": "Both hands carry the athlete's body weight into the taut rope and high anchor, while both feet press the locked low support to control the straight-body descent.",
+  "must_show_en": [
+    "the continuous high-anchor-to-rope path",
+    "both hands gripping the same rope at separate heights",
+    "both feet on a fixed low support with a straight leaning bodyline"
+  ],
+  "must_not_show_en": [
+    "a hanging pull-up with both feet off the support",
+    "a slack or disconnected rope",
+    "a seated row or a swinging one-hand climb",
+    "a rope passing through the head, torso, or hands"
+  ],
+  "confusion_set_en": [
+    "a rope climb",
+    "an incline plank",
+    "a pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the composition to one high rope anchor and one low foot support; show the body as a straight diagonal bridge with both feet still contacting the support."
+}
