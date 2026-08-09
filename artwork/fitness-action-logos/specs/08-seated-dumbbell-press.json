@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-dumbbell-press",
+  "source_exercise_id": "Seated_Dumbbell_Press",
+  "slug": "seated-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(坐姿)",
+  "exercise_en": "seated dumbbell press",
+  "variant_en": "seated bilateral neutral-to-forward dumbbell overhead press",
+  "phase_en": "the top press with both dumbbells meeting above the head while the athlete remains back-supported",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench back, two dumbbells above the shoulders, straight arms, head gap, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright against the bench back with the head and neck aligned",
+    "both elbows and wrists extend overhead as the two palms face forward",
+    "both feet stay planted while the pelvis remains on the supported seat"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with two separate compact weights",
+    "the dumbbells rise above the shoulders and nearly meet without touching the head",
+    "a military-press bench back supports the torso and stays distinct from the weights"
+  ],
+  "load_path_en": "Both dumbbell loads travel through the hands, wrists, elbows, and shoulders into the braced back-supported torso and planted feet.",
+  "must_show_en": [
+    "two separate dumbbells locked overhead",
+    "a seated back-supported posture with both arms straight",
+    "a clear white gap between the weights and the head"
+  ],
+  "must_not_show_en": [
+    "a barbell, standing press, behind-neck press, or incline bench press",
+    "dumbbells touching the skull, merging together, or passing through the hands",
+    "a missing weight, floating pelvis, or unsupported back"
+  ],
+  "confusion_set_en": [
+    "seated barbell military press",
+    "standing dumbbell press",
+    "seated lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two dumbbells above the shoulders with both arms straight, a visible bench back, and a clean head-to-weight gap; do not add a barbell."
+}

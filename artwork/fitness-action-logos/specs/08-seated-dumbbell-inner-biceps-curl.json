@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-dumbbell-inner-biceps-curl",
+  "source_exercise_id": "Seated_Dumbbell_Inner_Biceps_Curl",
+  "slug": "seated-dumbbell-inner-biceps-curl",
+  "display_name_zh": "啞鈴-內側二頭彎舉(坐姿)",
+  "exercise_en": "seated dumbbell inner biceps curl",
+  "variant_en": "seated bilateral outward inner-biceps dumbbell curl",
+  "phase_en": "the top curl with both dumbbells raised toward the shoulders and the forearms angled outward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench, both close elbows, outward-curving forearms, two dumbbells beside the shoulders, and both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with both upper arms close to the torso",
+    "both forearms curl outward toward the shoulders while the wrists rotate from neutral",
+    "both feet remain planted and the pelvis stays seated"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with two separate compact weights",
+    "the dumbbells travel outward beside the shoulders rather than straight together in front",
+    "a flat bench provides the seated support and remains clear of the weights"
+  ],
+  "load_path_en": "Both dumbbell loads travel through close upper arms and outward-curving forearms while the seated bench and planted feet stabilize the torso.",
+  "must_show_en": [
+    "two dumbbells raised beside the shoulders on outward paths",
+    "both elbows close to the torso with forearms angled outward",
+    "a stable upright seated base with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a straight-forward standard curl, hammer curl, or standing curl",
+    "dumbbells crossing in front of the chest or touching each other",
+    "one missing weight, flared upper arms, or a floating seated body"
+  ],
+  "confusion_set_en": [
+    "seated dumbbell curl",
+    "hammer curl",
+    "seated lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two dumbbells arc outward toward the shoulders while the upper arms stay close; use the outward forearm geometry to separate this from a standard curl."
+}

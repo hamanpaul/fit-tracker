@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated dumbbell palms-up wrist curl, specifically the seated bilateral underhand wrist flexion with forearms braced on thighs.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top wrist curl with both dumbbells raised slightly while the forearms remain flat on the thighs and palms face up from a three-quarter front seated view that separates the bench edge, both forearms on the thighs, underhand hands at the knees, two dumbbells, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits with both feet planted and both forearms resting along the thighs, both wrists extend over the knees while the palms face up and only the hands lift, and both elbows and forearms remain stationary against the thighs. Equipment geometry: one dumbbell is held in each underhand hand with two separate weights, the dumbbells hang just beyond the knees and rise through small wrist motion only, and the bench supports the seated pelvis while the forearms use the thighs as a brace. Load and contact path: The two dumbbells load the underhand wrists while both forearms stay braced on the thighs and the feet stabilize the seated base.
+
+Identity cues that must remain visible: two dumbbells held palms up beyond the knees, both forearms resting on the thighs with stationary elbows, and a small raised-wrist top position and both feet planted. The icon must be recognizable as a seated dumbbell palms-up wrist curl within three seconds and must not be confused with seated palms-down wrist curl, seated dumbbell curl, and barbell wrist curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a biceps curl, palms-down wrist curl, or standing wrist exercise, forearms lifting off the thighs or dumbbells rising from the elbows, and one missing dumbbell, merged wrists, or feet off the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both forearms visibly braced on the thighs and both palms facing up; show only the small wrist lift at the knee edge, not an elbow curl.

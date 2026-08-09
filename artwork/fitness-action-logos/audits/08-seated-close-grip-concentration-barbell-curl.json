@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-close-grip-concentration-barbell-curl.png",
+  "image_sha256": "29d6f2f542c5f1db90254050071d865c3a865b8bb0f5a425d6b49c07a4ad5ff1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "29d6f2f542c5f1db90254050071d865c3a865b8bb0f5a425d6b49c07a4ad5ff1",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Seated athlete sits at a bench edge with wide planted feet and knees spread, both upper arms brace inward against the thighs, and both hands hold a short loaded barbell near the top curl."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "c9c9887f0788046598437264a315f8845540f31a27b08112abc65974462cc62f",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Close barbell, symmetric plate stacks, wide knees/feet, bench, and paired curling arms remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show top seated close-grip concentration curl with a short barbell held between spread thighs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show connected head, torso, two arms and hands on the bar, two bent legs, and two planted feet without missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both elbows stay fixed near the inner thighs, forearms curl upward together, wrists remain supinated, and torso hinges naturally at bench edge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one short straight bar with two visible plate stacks is held between the thighs, and the flat bench supports the pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show barbell, hands, thighs, feet, and bench share a coherent three-quarter-front perspective with symmetric loading."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show barbell loads pass through both close supinated hand contacts and fixed elbows while upper arms brace inner thighs and feet anchor the base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show close bar remains in front of the knees, both plate stacks and both hands are separate, and no bar segment crosses a joint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black seated silhouette, restrained white separators, simple bench/bar topology, plain square canvas, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show short loaded bar, close hands, spread knees, bench, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, extra bar, missing plate stack, malformed hand, floating foot, or stray mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show short bar between wide thighs with both upper arms braced distinguishes this from standing barbell curl, dumbbell concentration curl, and seated dumbbell curl."
+    }
+  }
+}

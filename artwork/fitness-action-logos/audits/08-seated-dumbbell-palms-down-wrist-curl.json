@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-dumbbell-palms-down-wrist-curl.png",
+  "image_sha256": "7b4bc5d581a9f7ccdd96ed47dd17b01215b41b955fa8a7220d97c8d012a6af50",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "7b4bc5d581a9f7ccdd96ed47dd17b01215b41b955fa8a7220d97c8d012a6af50",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Seated athlete braces both forearms along the thighs, hands hold two separate dumbbells beyond the knees in an overhand/palms-down orientation, and both feet are planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "c3d2b93971f0ed59c862201bc7ec9aa1908522ea81ec91a20036c681482ecf36",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Forearms-on-thighs brace, two weights beyond knees, overhand wrist position, bench, and planted feet remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated bilateral palms-down wrist curl with only the hands/wrists raised slightly beyond the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated figure has connected head and torso, two forearms and hands, two thighs/lower legs, two feet, and two separate dumbbells."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both elbows and forearms stay braced along thighs while wrists extend over knee edge; hips and knees remain seated/stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one dumbbell is held in each overhand hand, both weights are separate, and bench supports pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show athlete, bench, forearms, knees, feet, and dumbbells share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two loads hang beyond knees through overhand hand contacts while forearms remain braced on thighs and feet anchor the base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both forearms and hands remain distinguishable from thighs, two dumbbells do not merge, and no limb crosses torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black seated silhouette, restrained white separators, simple bench, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show thigh brace, two beyond-knee dumbbells, palms-down hand orientation, bench, and feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, missing weight, fused wrist, elbow lift, floating foot, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show forearms fixed on thighs with two overhand weights beyond knees distinguishes this from palms-up wrist curl, biceps curl, and barbell wrist curl."
+    }
+  }
+}

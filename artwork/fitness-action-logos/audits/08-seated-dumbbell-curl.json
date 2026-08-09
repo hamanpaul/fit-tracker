@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-dumbbell-curl.png",
+  "image_sha256": "a5ae74d2f0cd112b5956d4b171dc8505ba8bbdc0a71d7e06b670ed2698be62d6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "a5ae74d2f0cd112b5956d4b171dc8505ba8bbdc0a71d7e06b670ed2698be62d6",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Seated athlete is supported by a backrest with both feet planted, elbows close, and two separate dumbbells raised beside the shoulders in a standard bilateral curl."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "d1d2eca203eb645e412e139a0beb86e54a584c872a8eb76709949b9e198cb289",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Back-supported seat, two distinct dumbbells, bent elbows, and planted feet remain clear."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show top of a standard seated bilateral dumbbell curl with both weights near the shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one connected seated athlete has a head, torso, two arms and hands, two bent legs, and two separate feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show back is supported, elbows stay near the torso, forearms flex toward shoulders, and knees/ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two separate compact dumbbells are held one per hand and a simple back-supported bench provides seated support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show athlete, bench back, two dumbbells, and planted feet share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show each dumbbell load travels through its hand, wrist, flexed forearm, and elbow while bench and feet stabilize torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both dumbbells, hands, elbows, legs, and bench back remain distinct without weights touching or limbs merging."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black human/bench silhouette, restrained white separators, plain square canvas, and centered spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show supported seated base, two weights, paired curl arms, and feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, missing dumbbell, malformed limb, floating bench, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show symmetric two-dumbbell seated curl with elbows close and back support distinguishes this from inner-biceps, hammer, concentration, and standing curls."
+    }
+  }
+}
