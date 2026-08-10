@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-cable-curl",
+  "source_exercise_id": "Reverse_Cable_Curl",
+  "slug": "reverse-cable-curl",
+  "display_name_zh": "纜繩-彎舉(反向)",
+  "exercise_en": "reverse cable curl",
+  "variant_en": "standing pronated-grip low-pulley bar curl",
+  "phase_en": "the top curl with the cable bar at shoulder height and both elbows tight to the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright athlete, low pulley, continuous cable, straight bar attachment, and both planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso remains upright with the head and neck connected",
+    "both upper arms stay beside the torso while both elbows flex",
+    "both feet stay planted in front of the low pulley with the forearms raised"
+  ],
+  "equipment_cues_en": [
+    "a low pulley housing sits behind or below the athlete",
+    "one continuous cable runs from the low pulley to the center of a straight bar attachment",
+    "both hands hold the bar with the cable visibly tensioned"
+  ],
+  "load_path_en": "Cable tension travels from the low pulley through the continuous cable and bar attachment into both hands, while the fixed upper arms and planted feet stabilize the curl.",
+  "must_show_en": [
+    "the straight bar at shoulder level with both hands",
+    "a continuous cable from the bar center to a low pulley",
+    "both elbows close to the torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a high pulley, rope attachment, or disconnected cable",
+    "a palms-up grip or elbows drifting away from the torso",
+    "a free barbell with no pulley housing"
+  ],
+  "confusion_set_en": [
+    "a reverse barbell curl",
+    "a standard cable curl",
+    "a cable triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low pulley, continuous cable, and straight bar in one clear path; show the palms-down curl at shoulder height."
+}

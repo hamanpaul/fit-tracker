@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-speed-box-squat.png",
+  "image_sha256": "603322a17900d847e0112666798c1e2e433e02a61b84ebc1628723be8e02bfab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a loaded upper-back bar, a seated squat pause with the pelvis contacting a box, and two taut bar-end bands descending to floor anchors; the banded box squat is unmistakable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two arms with separate hand contacts, two bent legs, and two feet planted in front of the box; no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are flexed back onto the box, both knees are flexed over planted feet, the torso is braced, and both shoulder-to-elbow-to-hand chains remain mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar joins both plate stacks and hands, each bar end has a continuous separate band to its own floor anchor, and the solid box supports the pelvis rather than the feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, transverse bar, paired plates, box, two band paths, and anchors share one consistent three-quarter-front projection with coherent depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back and both hands, both bands pull from the bar ends to the ground anchors, the pelvis contacts the box, and both feet brace the squat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both arms, knees, shins, feet, box edges, and both slender band paths despite the seated body overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels retain the owner style's heavy rounded black silhouette, featureless head, restrained white cuts, plain background, and safe square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the upper-back bar, seated hip-on-box contact, two bands, two anchors, bent knees, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome equipment and body shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or broken band segments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible box under the pelvis plus two bar-to-floor bands separates this pose from a plain back squat, band-only squat, and unsupported good-morning hinge."
+    }
+  }
+}

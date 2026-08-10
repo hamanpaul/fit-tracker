@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "05-inchworm",
+  "source_exercise_id": "Inchworm",
+  "slug": "inchworm",
+  "display_name_zh": "徒手-毛毛蟲爬行",
+  "exercise_en": "inchworm",
+  "variant_en": "straight-leg walkout to a high-plank position",
+  "phase_en": "forward walkout endpoint with both hands planted ahead and the body nearly parallel to the floor",
+  "view_family": "side",
+  "view_description_en": "a side view that separates the hands under the shoulders, straight legs together, feet, and slightly elevated hips in the walkout",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are planted on the floor ahead of the shoulders",
+    "both legs stay straight with the feet close together",
+    "the hips are slightly higher than the shoulders while the torso approaches a high plank"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the hands and feet contact the floor"
+  ],
+  "load_path_en": "The hands and both feet support the body on the floor while the hip hinge lengthens the straight-leg body into the forward walkout position.",
+  "must_show_en": [
+    "both hands far ahead of the feet on the floor",
+    "straight legs and close-together feet",
+    "a long nearly parallel body line that signals the walkout endpoint"
+  ],
+  "must_not_show_en": [
+    "bent knees or a seated crawl",
+    "a static push-up with no long straight-leg walkout silhouette",
+    "a downward-dog-only pose with the hips high and shoulders back"
+  ],
+  "confusion_set_en": [
+    "a high plank",
+    "a downward-facing dog",
+    "a bear crawl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the long straight-leg reach from close feet to hands placed well forward; retain a slight hip lift so the walkout is not a generic push-up."
+}

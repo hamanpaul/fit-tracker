@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-side-lateral-raise",
+  "slug": "seated-side-lateral-raise",
+  "source_exercise_id": "Seated_Side_Lateral_Raise",
+  "source_index": 15,
+  "batch": 9,
+  "display_name_zh": "啞鈴-側平舉(坐姿)",
+  "exercise_en": "seated dumbbell side lateral raise",
+  "variant_en": "bilateral seated dumbbell lateral raise",
+  "phase_en": "top position with both dumbbells at shoulder height",
+  "view_family": "front",
+  "view_description_en": "a direct front view of the seated subject with both arms spread to shoulder height, both dumbbells visible, and the bench and feet below",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits upright at the end of a flat bench with both feet firmly planted",
+    "both arms abduct to shoulder height with a small bend at each elbow",
+    "both hands tilt slightly forward as if pouring water from a glass",
+    "the torso stays stationary and upright without swinging or shrugging"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the seated hips and both planted feet",
+    "one dumbbell is held in each hand with the two loads separated at the sides",
+    "no cable, barbell, or machine attachment connects the dumbbells"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and shoulder through the slightly bent arm; the seated pelvis and both feet transfer the stabilizing support into the bench and floor while the torso stays fixed.",
+  "must_show_en": [
+    "two separate dumbbells, one in each hand",
+    "both arms extended laterally at shoulder height",
+    "slightly bent elbows and hands tilted forward",
+    "the seated bench and both planted feet"
+  ],
+  "must_not_show_en": [
+    "both arms reaching forward like a front raise",
+    "one dumbbell missing or one arm hanging down",
+    "bent elbows pulling the weights into a shoulder press",
+    "a standing or swinging torso"
+  ],
+  "confusion_set_en": [
+    "a seated dumbbell front raise",
+    "a seated dumbbell shoulder press",
+    "a standing dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two dumbbells and both shoulder-height arm paths separate; use the slight pouring-hand tilt to distinguish a lateral raise from a front raise or shoulder press."
+}

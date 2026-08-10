@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-lunges",
+  "source_exercise_id": "Dumbbell_Lunges",
+  "slug": "dumbbell-lunges",
+  "display_name_zh": "啞鈴-弓步蹲",
+  "exercise_en": "dumbbell lunges",
+  "variant_en": "a forward lunge with two dumbbells held at the sides",
+  "phase_en": "the bottom of a forward lunge with the front knee bent over the ankle, the rear knee lowered, and the torso upright",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells beside the hips, one foot clearly forward, the rear knee near the floor, and an upright torso",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front shin stays nearly vertical with the front knee over the ankle while the rear knee descends toward the floor",
+    "the pelvis lowers between the split feet and the torso remains upright rather than folding forward",
+    "both arms hang straight beside the hips without swinging the dumbbells"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells hang vertically from the two hands beside the thighs",
+    "each handle connects to one hand and the weights clear both legs and the floor",
+    "no bench, platform, or barbell supports the split stance"
+  ],
+  "load_path_en": "The front heel and rear forefoot share the floor load while the hips and knees absorb the descent; both hands carry the dumbbells at the sides.",
+  "must_show_en": [
+    "two dumbbells beside the hips",
+    "one foot forward with its shin upright and the other knee lowered behind",
+    "an upright torso and both feet contacting the floor"
+  ],
+  "must_not_show_en": [
+    "the rear leg stepping backward as the primary cue",
+    "a squat with feet parallel, a step-up, or one knee on a bench",
+    "dumbbells held at the shoulders or one missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a dumbbell rear lunge",
+    "a dumbbell split squat",
+    "a dumbbell step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the forward foot and lowered rear knee unmistakable, with two dumbbells hanging at the sides and the torso upright; do not reverse the lunge direction."
+}

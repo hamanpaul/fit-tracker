@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a jackknife sit-up, specifically the mid-range straight-leg jackknife.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-repetition folded position with the upper torso and straight legs lifted to meet above the abdomen from a clear three-quarter side floor view showing the supine base, lifted upper torso, straight raised legs, and parallel reaching arms. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper torso curls off the floor from a supine start, both legs remain straight and lift together at a moderate angle above the floor, and both arms stay straight and reach parallel to the raised legs toward the feet. Equipment geometry: no external equipment is present, the floor or mat supports only the lower back and hips during the fold, and the arms and legs meet in open space without a prop or bench. Load and contact path: The abdominal fold lifts the upper torso and straight legs together while the lower body remains the floor-based reference, with no external load.
+
+Identity cues that must remain visible: a pronounced V or jackknife shape with torso and legs converging, both legs straight and lifted together, and both arms straight and parallel to the legs. The icon must be recognizable as a jackknife sit-up within three seconds and must not be confused with a bent-knee sit-up, a V-up, and a seated toe touch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent knees or one leg missing, a flat crunch with the legs grounded, and a seated toe touch, hanging leg raise, or equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the straight legs and straight arms converge with the lifted torso in one clean jackknife V; keep the lower-body floor relationship visible.

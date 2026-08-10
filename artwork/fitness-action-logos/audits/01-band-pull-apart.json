@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-pull-apart.png",
+  "image_sha256": "689d9711fcacb3ba024eb80ed6f23d68184fbafbe2c81eec179e6ce70d227799",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure with both straight arms extended laterally at shoulder height and one taut elastic band spanning directly from the left hand to the right hand across the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head joins the torso, both arms end in separate hands at the band ends, and both planted legs and feet are complete without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain extended, shoulders are level, the torso is upright, and the hips, knees, and ankles form a stable shoulder-width stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one continuous band line spans between the two hand contacts with no wall anchor, pulley, handle substitution, or disconnected segment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, equal shoulder-height hands, horizontal band, and planted feet share one consistent front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull laterally against the same band while the planted feet stabilize the upright torso and the shoulder line retracts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white band separation clearly distinguishes the horizontal elastic from the black arms and chest, with both hand endpoints visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the bold rounded black silhouette, restrained white separation, white background, and centered square framing of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single horizontal band, paired straight arms, hand endpoints, and upright stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, external anchor, duplicate band, broken endpoints, or malformed limb artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single unanchored hand-to-hand band across the chest and straight lateral arms distinguish this from a band back fly, cable row, or dumbbell lateral raise."
+    }
+  }
+}

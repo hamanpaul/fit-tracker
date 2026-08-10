@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch-shrug.png",
+  "image_sha256": "85a26f2ffe244d1a055021abdac2f86a01336d9d7d9895572cc379dba0048e58",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a loaded bar hanging at mid-thigh while both shoulder masses are visibly elevated toward the ears; straight arms and a slight forward Olympic-lifting stance make the snatch shrug readable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head and torso connect to two separate arms, two hand-to-bar contacts, two legs, and two visible planted feet; no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders rise without a high-pull elbow bend, both elbows and wrists stay in a straight hanging chain, and the lightly flexed hips, knees, and ankles connect continuously to the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous transverse bar passes through both hand contacts and terminates in matching attached plate stacks with collars and end caps; no plate or shaft segment floats."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, horizontal bar, paired plate stacks, and hand contacts use one consistent near three-quarter-front projection without a side-view body/front-view shaft conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly carry the mid-thigh bar through straight arms into the elevated shoulders and upper torso, while both feet visibly transfer the load to the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arms distinct from the torso and expose the bar beneath the hands; both thighs, shins, and feet remain individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner style's bold rounded black silhouette, featureless round head, restrained white cuts, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the mid-thigh bar, wide hand spacing, raised shoulders, straight arms, paired plates, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or disconnected equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar stays at mid-thigh with straight arms and elevated shoulders, with no elbow-driven high pull, jump, overhead catch, or behind-back bar path; the snatch-grip shrug reads distinctly."
+    }
+  }
+}

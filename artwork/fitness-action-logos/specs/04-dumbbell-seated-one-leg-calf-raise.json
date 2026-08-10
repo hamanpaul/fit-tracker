@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-seated-one-leg-calf-raise",
+  "slug": "dumbbell-seated-one-leg-calf-raise",
+  "display_name_zh": "啞鈴-提踵(坐姿單腿)",
+  "exercise_en": "dumbbell seated one-leg calf raise",
+  "variant_en": "single-leg seated calf raise with a dumbbell on the working thigh",
+  "phase_en": "top contraction with the working heel raised",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the working side that keeps the bench, raised heel, block, non-working foot, and dumbbell contact readable",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright on the flat bench with the pelvis supported and the spine neutral",
+    "the working knee is bent with the ball of the working foot planted on a low block and the working heel lifted high",
+    "the non-working leg remains visibly separate with its foot supported on the floor beside the block",
+    "both arms remain relaxed while the shoulders and head stay centered over the seated torso"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the seated pelvis and thighs",
+    "a low rectangular block supports only the ball of the working foot",
+    "one dumbbell rests lengthwise across the upper working thigh just above the knee"
+  ],
+  "load_path_en": "The dumbbell presses down through the working thigh, the working forefoot presses into the block, and the calf raises the heel through the ankle while the bench supports the pelvis; the other foot remains a separate floor contact.",
+  "must_show_en": [
+    "the dumbbell visibly resting on the upper working thigh above the knee",
+    "the working forefoot contacting the block with the heel raised",
+    "the seated bench and the separate non-working foot remaining readable"
+  ],
+  "must_not_show_en": [
+    "both feet standing on the floor or both heels rising together",
+    "the dumbbell hanging from the hand instead of loading the working thigh",
+    "a standing calf raise, leg press, or missing block under the working forefoot"
+  ],
+  "confusion_set_en": [
+    "a standing calf raise",
+    "a seated bilateral calf raise",
+    "a leg press calf press",
+    "a dumbbell step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the unilateral setup unmistakable: one heel is high over the block, the opposite foot is visibly separate on the floor, and the single dumbbell sits on the working thigh. Use no labels, arrows, or mirrored second exercise.",
+  "source_exercise_id": "Dumbbell_Seated_One-Leg_Calf_Raise"
+}

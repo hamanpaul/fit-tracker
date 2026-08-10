@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Cuban press, specifically the standing double-dumbbell external rotation from the scarecrow position into an overhead press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the external-rotation transition immediately before the overhead press, with both upper arms horizontal and both forearms vertical from a three-quarter front standing view that exposes the scarecrow elbows at shoulder height, the vertical forearms, two dumbbells above the hands, and both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: both upper arms remain horizontal at shoulder height while the shoulders rotate externally, both elbows stay bent near ninety degrees and the forearms rotate upright before pressing, and the torso stays tall and braced with both feet planted about shoulder width. Equipment geometry: one dumbbell is held in each hand with the two weights above the vertical forearms, both dumbbell handles align with the hands and remain separate on the left and right sides, and the weights are in the scarecrow transition rather than already locked overhead. Load and contact path: Each dumbbell loads the hand and forearm through the externally rotating shoulder while the fixed upper arms, braced torso, hips, and planted feet stabilize before the press.
+
+Identity cues that must remain visible: both elbows at shoulder height with upper arms horizontal, both forearms vertical and two separate dumbbells above the hands, and an upright braced stance with both feet planted. The icon must be recognizable as a Cuban press within three seconds and must not be confused with a dumbbell shoulder press, an upright row, and a dumbbell reverse fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a plain dumbbell shoulder press with arms already straight overhead, an upright row with elbows above the wrists, and a reverse fly, torso lean, or only one dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the Cuban identity depend on the scarecrow transition: both upper arms horizontal, both elbows bent, and both forearms rotating vertical with the dumbbells above the hands before the press.

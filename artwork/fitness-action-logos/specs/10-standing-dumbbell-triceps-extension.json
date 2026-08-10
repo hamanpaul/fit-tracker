@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-triceps-extension",
+  "source_exercise_id": "Standing_Dumbbell_Triceps_Extension",
+  "slug": "standing-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(站姿)",
+  "exercise_en": "standing dumbbell triceps extension",
+  "variant_en": "two-hand single-dumbbell overhead extension",
+  "phase_en": "top lockout with one dumbbell held overhead by both hands",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing one shared dumbbell above the crown, both hands on it, elbows close to the head, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet shoulder-width apart",
+    "both upper arms stay close to the head and point vertically upward",
+    "both elbows are extended at the top while the head remains between the arms",
+    "the hips, knees, and ankles remain still without a press or leg drive"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is held by both hands above the head",
+    "both hand contacts share the same dumbbell rather than holding separate weights",
+    "the dumbbell sits on one vertical two-arm load path with no cable or barbell"
+  ],
+  "load_path_en": "The single dumbbell loads both hand contacts through the extended elbows and triceps into the shoulders and upright trunk, with both feet supporting the body on the floor.",
+  "must_show_en": [
+    "one dumbbell only held by both hands overhead",
+    "both upper arms close to the head and both elbows straight",
+    "the head clear between the arms and the shared implement",
+    "both feet and the upright standing posture"
+  ],
+  "must_not_show_en": [
+    "two separate dumbbells or a barbell",
+    "a standing dumbbell shoulder press with elbows flared",
+    "one-arm overhead extension or a cable path",
+    "a seated, kneeling, split, or leaning stance"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell press",
+    "a standing one-arm dumbbell triceps extension",
+    "a two-arm cable triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one shared dumbbell held by both hands at the top of an overhead triceps extension; keep both upper arms beside the head and elbows straight. Do not duplicate the weight or turn it into a shoulder press."
+}

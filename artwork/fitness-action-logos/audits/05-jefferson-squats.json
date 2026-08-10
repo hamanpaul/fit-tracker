@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jefferson-squats.png",
+  "image_sha256": "5852bf8fca09aa56e18e95e3385d512ea0f3216df89425060e13178c669b4290",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original 1254px icon clearly shows a deep upright Jefferson squat straddling a lengthwise bar, with one hand forward and one behind on that bar; the unusual topology remains visible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, upright torso, both arms/hands, both bent legs, and both planted feet are complete and separated in both pixel reviews."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are deeply flexed with the torso upright, toes turned out, and the hands hanging from the bar without an impossible shoulder position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell runs diagonally front-to-back between the legs with visible ends; the near front and far rear hand grips are distinct on the same shaft."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The diagonal bar depth, body straddle, plates, hand contacts, and feet share one coherent three-quarter oblique perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the shaft while the bar hangs between the legs, and both feet ground the deep squat; no bar or hand floats."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the near and far hands, shaft, plates, knees, and legs readable despite the bar passing between the limbs; the identity survives 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Heavy black figure and barbell silhouettes, minimal white separators, and plain white square canvas match the accepted series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the diagonal lengthwise bar, two separated grips, straddled stance, and deep squat remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and reduced pixels contain no text, color, gradient, shadow, malformed glyph, or unrelated equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar between the legs with front/rear neutral grips distinguishes this from a shoulder squat, front squat, conventional deadlift, and Zercher squat."
+    }
+  }
+}

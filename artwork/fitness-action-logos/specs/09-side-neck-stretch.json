@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-neck-stretch",
+  "slug": "side-neck-stretch",
+  "source_exercise_id": "Side_Neck_Stretch",
+  "source_index": 32,
+  "batch": 9,
+  "display_name_zh": "側頸伸展",
+  "exercise_en": "side neck stretch",
+  "variant_en": "standing assisted right lateral neck stretch",
+  "phase_en": "held right lateral neck stretch with the head tipped toward the right shoulder and the right hand assisting",
+  "view_family": "front",
+  "view_description_en": "a direct front view of an upright subject with relaxed shoulders, the head tilted toward the right shoulder, and the right hand resting on the right side of the head",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands upright with both feet planted and both shoulders relaxed",
+    "the head tilts laterally toward the right shoulder without rotating the face",
+    "the right hand gently contacts the right side of the head to assist the stretch",
+    "the left arm hangs at the side and the torso remains vertical"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; the right hand provides the only head contact"
+  ],
+  "load_path_en": "The right hand applies a light lateral pull to the head while the neck lengthens toward the left side and both feet stabilize the vertical torso on the floor.",
+  "must_show_en": [
+    "the head visibly tipped toward the right shoulder",
+    "the right hand touching the right side of the head",
+    "relaxed level shoulders and a vertical torso",
+    "both planted feet and the left arm hanging free"
+  ],
+  "must_not_show_en": [
+    "a shoulder shrug or raised shoulders",
+    "a head rotation, chin tuck, or forward neck flexion",
+    "the arm crossing the chest like a shoulder stretch",
+    "a seated or leaning torso"
+  ],
+  "confusion_set_en": [
+    "a shoulder stretch",
+    "a shoulder raise",
+    "a standing side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the shoulders down and torso vertical while only the head tilts right and the right hand assists at the side of the head; do not let the hand pull the shoulder upward or rotate the neck."
+}

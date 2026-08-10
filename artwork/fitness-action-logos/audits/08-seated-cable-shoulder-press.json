@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-cable-shoulder-press.png",
+  "image_sha256": "08c2fa4b4ebc336a2dfb9d4cbf116bc25ce16280e2313527a623381297cd4605",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "08c2fa4b4ebc336a2dfb9d4cbf116bc25ce16280e2313527a623381297cd4605",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete presses two separate cable handles overhead, with independent cables descending to two low pulleys, a back-supported seat, and both feet planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "1940d97e06a9d25c3843e7dd9eccc85b22e09a8cefb8dc4830b7d8f1166228f3",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: two overhead handles, two sloping cables, low pulleys, seated back pad, and planted feet remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top of a seated dual-cable shoulder press with both handles locked overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected seated head/torso has two arms, two hand contacts, two legs, and two feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows extend overhead, wrists align with the handles, the back is supported, and knees/ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent continuous cables run from separate low pulleys to separate handles; the pulley bases connect to one seat machine frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Seated body, handles, cables, low pulleys, seat back, and floor frame share one coherent front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each cable tension travels through its own handle, wrist, elbow, and shoulder into the braced seat while both feet anchor the athlete."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both cables stay lateral to the head and arms without crossing the neck, torso, hands, or joints; both handles remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette and simplified cable machine, restrained white separators, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two cable paths, low pulleys, overhead hands, seat back, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, disconnected cable, malformed pulley, extra limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two independent low-to-overhead cable paths distinguish this from a seated dumbbell press, lat pulldown, or standing cable shoulder press."
+    }
+  }
+}

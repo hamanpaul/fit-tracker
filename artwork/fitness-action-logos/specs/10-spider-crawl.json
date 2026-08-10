@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-spider-crawl",
+  "source_exercise_id": "Spider_Crawl",
+  "slug": "spider-crawl",
+  "display_name_zh": "徒手-蜘蛛爬行",
+  "exercise_en": "spider crawl",
+  "variant_en": "low prone crawl with a knee-to-elbow step",
+  "phase_en": "a crawling step with one knee driven toward the same-side elbow",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front-side view that separates both hands, both feet, and the forward knee-to-elbow pathway",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body stays nearly horizontal in a low prone plank",
+    "both arms support the torso with the elbows bent near ninety degrees",
+    "one knee externally rotates forward toward its same-side elbow while the opposite leg stays long",
+    "both hands and both feet remain readable even though one foot is lifted"
+  ],
+  "equipment_cues_en": [
+    "both hands and the grounded toes are the only support contacts on the floor",
+    "the forward knee approaches the elbow without resting on the floor",
+    "no external equipment interrupts the continuous body silhouette"
+  ],
+  "load_path_en": "Body weight is carried through both hands and the toes of the grounded foot into the floor, while the lifted leg moves toward its elbow without becoming a support.",
+  "must_show_en": [
+    "both hands planted under the shoulders",
+    "the same-side knee approaching its elbow",
+    "the opposite leg extended and both feet visible",
+    "a low straight torso with hips near the floor"
+  ],
+  "must_not_show_en": [
+    "both knees resting on the floor",
+    "a high pike, hips lifted, or a kneeling crawl",
+    "a disconnected hand, foot, or knee-to-elbow path",
+    "equipment or an upright standing posture"
+  ],
+  "confusion_set_en": [
+    "a mountain climber",
+    "a bear crawl",
+    "a plank knee-to-elbow"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the crawling body nearly horizontal and low, with one knee opened toward its same-side elbow and the opposite leg long; show four limb endpoints clearly."
+}

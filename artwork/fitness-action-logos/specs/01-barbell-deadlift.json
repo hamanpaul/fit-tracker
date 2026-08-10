@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-deadlift",
+  "source_exercise_id": "Barbell_Deadlift",
+  "slug": "barbell-deadlift",
+  "display_name_zh": "槓鈴-硬舉",
+  "exercise_en": "barbell deadlift",
+  "variant_en": "conventional barbell deadlift from the floor with a medium overhand grip",
+  "phase_en": "the instruction-defined bottom setup with the bar on the floor, hips hinged back, and hands gripping just outside the knees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the floor-level bar, shins close to the bar, hip hinge, flat back, and both hands at a medium grip",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet are planted beneath the bar with knees flexed but not collapsed inward",
+    "the hips sit back while the torso inclines forward with a long neutral spine",
+    "both arms hang straight to the bar and the shoulders stay slightly in front of it"
+  ],
+  "equipment_cues_en": [
+    "a loaded Olympic barbell rests on the floor directly in front of both shins",
+    "both hands use a medium shoulder-width overhand grip just outside the knees",
+    "the plates and bar sleeves remain level on the same ground plane"
+  ],
+  "load_path_en": "The floor-supported bar loads both hands while the planted feet, hinged hips, and neutral spine prepare to transfer force through the straight arms.",
+  "must_show_en": [
+    "a loaded barbell touching the floor in front of the shins",
+    "a clear hip hinge with flat back, flexed knees, and straight hanging arms",
+    "both hands gripping the bar at a medium overhand width"
+  ],
+  "must_not_show_en": [
+    "a rounded back, squat with the hips below the knees, or a bar held behind the body",
+    "a barbell row or shrug with the bar lifted away from the floor",
+    "a mixed grip, missing plate end, or bar passing through the shins"
+  ],
+  "confusion_set_en": [
+    "a barbell Romanian deadlift",
+    "a barbell squat",
+    "a barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the floor-level conventional deadlift setup: bar touching the ground at the shins, hips hinged back, flat spine, medium overhand hands, and shoulders just ahead of the bar; do not turn it into a squat or row."
+}

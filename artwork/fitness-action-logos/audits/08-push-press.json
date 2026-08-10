@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-press.png",
+  "image_sha256": "e449f7540597b5665deebe8f5fcbdb81a15b7c2ed5367e631ca1d372c739138b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a barbell already driven above the forehead, both hands overhead, bent elbows, and a shallow knee-and-hip dip under the braced torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has one connected head-neck-torso, two separate arms and hands, two legs with readable knees and ankles, and two distinct planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain flexed under the raised hands, the neck and shoulders are continuous, and both knees show a shallow athletic dip without a deep squat or split stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous horizontal bar passes through both hand contacts and carries matching plate stacks on both ends with coherent collars and sleeves."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, transverse bar, matching plate stacks, hands, and planted feet share one consistent projection and bar axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, the shallow leg drive feeds the upright torso and shoulders, and both hands visibly transfer force into the elevated barbell."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, forearms, elbows, knees, feet, plate stacks, and the generous bar-to-head clearance remain distinct without fused limbs or hidden contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG keeps the established bold rounded black silhouette, featureless circular head, restrained white joint cuts, plain white square background, and simplified barbell treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the bar above the forehead, two overhead grips, shallow bent-knee stance, and matching plates remain recognizable as a push press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, or disconnected plate fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible shallow dip with heels grounded and the bar already rising past the forehead distinguish this from a strict press, push jerk, and front squat."
+    }
+  }
+}

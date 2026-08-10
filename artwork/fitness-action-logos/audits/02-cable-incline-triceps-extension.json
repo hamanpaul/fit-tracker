@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-incline-triceps-extension.png",
+  "image_sha256": "fa600e53d15a091f1a224f7eb70c44eb9a6da83e9bcf2f56ac7b790b1223177f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supported incline-bench body with both arms extended overhead to one straight bar and a high-pulley cable; the 128px view preserves the incline extension silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original render shows a round head, torso on the incline bench, two arms and hands at the bar, two legs, and planted feet without extra or missing major segments; the 128px silhouette remains complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead with the upper arms aligned above the shoulders, the torso follows the incline bench, and both knees and ankles form plausible planted leg support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley feeds one taut diagonal cable through a connector into one horizontal straight bar held by both hands; the incline bench and its support remain separate from the cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body, incline bench, bar, high pulley, and cable share one coherent perspective with the bar foreshortened only by the view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly meet the same overhead bar, the cable is continuous from pulley to bar, the back and hips contact the incline bench, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar, both extended arm silhouettes, face gap, bench edge, and cable are separated enough to read in the original and remain distinguishable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved rounded black pictogram, restrained white separation, white background, square crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, overhead bar, high pulley, extended arms, and supported body remain recognizable as an incline cable triceps extension."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show no text, labels, color, gradients, shadows, watermark, malformed glyphs, or disconnected cable."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline bench, high pulley, narrow straight bar, and tucked overhead extension distinguish this from a standing pressdown, cable pullover, and barbell skull crusher."
+    }
+  }
+}

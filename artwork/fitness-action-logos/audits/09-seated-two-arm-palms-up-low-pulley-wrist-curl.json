@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-two-arm-palms-up-low-pulley-wrist-curl.png",
+  "image_sha256": "35ab3c32bbc0048f3d920cb1f8ebc08c206ef3585ed662e674ec766beddf43df",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated subject leaning forward with both forearms on the thighs, both hands on one bar near the knees, and a low pulley driving the bar through a cable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The three-quarter silhouette contains one head, torso, two forearms/hands, two legs, and two planted feet, with the supported arms and knees kept separate by white cuts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms stay anchored on the upper thighs while the wrists curl the bar upward; hips and knees remain in the seated forward-lean configuration."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A straight bar spans both hands, a center ring connects to one continuous cable, and the cable terminates at a low pulley behind/below the bench; no free bar or second attachment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, bench top, bar, center cable, low pulley, thighs, and feet share one coherent depth projection without the cable passing through the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The visible path runs from the low pulley through the taut cable and bar center into both hands/wrists; forearms contact the thighs while pelvis, bench, and feet stabilize the load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines preserve the two hands, full bar and plate ends, center cable ring, both forearms over the thighs, bench, pulley, and both feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner reference's rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the forward-lean seat, bar across both hands, center cable, low pulley, and two planted feet remain readable as a low-pulley wrist curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual render is clean black and white with no text, watermark, color, gradient, shadow, or malformed disconnected equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley and taut center cable, bilateral bar grip, forearms fixed on thighs, and palms-up wrist-only contraction distinguish this from a free barbell wrist curl, palms-down pulley curl, and low-pulley biceps curl."
+    }
+  }
+}

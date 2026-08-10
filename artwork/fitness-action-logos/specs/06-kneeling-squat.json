@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-kneeling-squat",
+  "slug": "kneeling-squat",
+  "source_exercise_id": "Kneeling_Squat",
+  "display_name_zh": "槓鈴-深蹲(跪姿)",
+  "exercise_en": "barbell kneeling squat",
+  "variant_en": "barbell kneeling squat with the bar across the upper back",
+  "phase_en": "bottom position with the hips resting close to the heels",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a clear three-quarter rear view that shows both knees on the floor and both ends of the bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees and shins contact the floor",
+    "the hips sit back toward the heels while the torso stays upright",
+    "both feet remain folded behind the knees and both shoulders stay square to the bar"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the upper back behind the neck",
+    "both hands grip the bar outside the shoulders",
+    "matching plate stacks sit on the same transverse bar axis"
+  ],
+  "load_path_en": "The bar presses into the upper back, both hands stabilize the shaft, and force travels through the braced torso into both knees and shins contacting the floor.",
+  "must_show_en": [
+    "the bar contacting the upper back behind the neck",
+    "both hands gripping the same bar",
+    "both knees, shins, and folded feet clearly readable"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the head or neck",
+    "a front-rack bar position",
+    "a standing squat with either knee lifted from the floor",
+    "a missing leg or a fused pair of legs"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a tall-kneeling bodyweight squat",
+    "a good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hips visibly seated back toward the heels and leave a clear gap between the bar and the head while both bar ends remain in one perspective."
+}

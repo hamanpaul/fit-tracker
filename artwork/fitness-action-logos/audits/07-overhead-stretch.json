@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-stretch.png",
+  "image_sha256": "ae0f316b8d025748361213538e983c7ae01cf595004db81dfe59a2c9226ace66",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing no-equipment stretch with both arms overhead and visibly interlaced hands rather than a weighted press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One featureless head, torso, two joined arms, two legs, and two feet are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright, both shoulders extend overhead, elbows remain coherent, and both ankles support a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only upper contact is the two hands joined by interlaced fingers above the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, joined hands, vertical arms, and symmetric planted feet use one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upward stretch travels through the joined hands, both arms, shoulders, and stabilized torso into both feet on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the interlaced hands, two arms, round head, torso, and both legs distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series monochrome rounded silhouette, plain white background, restrained cuts, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the upright body, paired overhead arms, joined hands, and two-foot stance remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, equipment, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Joined hands and no external load distinguish this from an overhead press, side bend, and one-arm overhead triceps stretch."
+    }
+  }
+}

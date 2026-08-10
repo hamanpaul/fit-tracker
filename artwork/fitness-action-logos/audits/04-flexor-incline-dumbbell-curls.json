@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-flexor-incline-dumbbell-curls.png",
+  "image_sha256": "e675f7e55ff97b69bc8aa4b4388630e001dcb01b0815592c855a3b8af32c77cd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated reclined bilateral incline dumbbell curl: the athlete is supported by a clear incline bench with both elbows flexed and both dumbbells raised beside the shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with hands, two forearms, two legs, and both planted feet are separately readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso reclines on the incline, both upper arms hang beside the trunk, both elbows flex, and both wrists remain aligned under the dumbbell handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One 45-degree incline bench supports the back; each hand connects continuously to one compact dumbbell and no cable, bar, or extra weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The incline pad, seated body, paired dumbbells, legs, and floor feet share one coherent three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell load travels through a hand, wrist, forearm, flexed elbow, and upper arm while the back contacts the incline pad and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso, both dumbbells from the hands, and both legs from the bench and floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference heavy black silhouette, featureless round head, minimal white separations, monochrome palette, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, paired dumbbells beside the shoulders, flexed elbows, and seated feet remain identifiable as incline curls."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The reclined incline contact and two dumbbells curling beside the shoulders distinguish this from a standing curl, hammer curl, shoulder press, or row."
+    }
+  }
+}

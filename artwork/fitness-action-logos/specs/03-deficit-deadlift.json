@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-deficit-deadlift",
+  "source_exercise_id": "Deficit_Deadlift",
+  "slug": "deficit-deadlift",
+  "display_name_zh": "槓鈴-硬舉(赤字)",
+  "exercise_en": "deficit deadlift",
+  "variant_en": "a conventional barbell deadlift started from a low platform with the lifter standing above the bar",
+  "phase_en": "the initial pull from the deficit with hips and knees flexed, shins close to the bar, and the bar still below the platform level",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front hinge view showing both feet on a raised platform, the barbell below that platform, and the bar close to both shins",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet stand on one clearly raised platform while the bar rests on the floor below the platform surface",
+    "the hips sit lower than in an RDL, the knees bend forward until the shins approach the bar, and the chest stays lifted",
+    "both arms hang straight to a shoulder-width grip with the back held long as the pull begins"
+  ],
+  "equipment_cues_en": [
+    "one low platform or paired thick plates supports both feet and leaves a visible height gap down to the bar",
+    "one barbell runs across the shins with plates aligned on both ends",
+    "both hands contact the shaft below the knees rather than floating above the platform"
+  ],
+  "load_path_en": "The hands transfer the barbell load through straight arms and the extended hips and knees into both feet, which are grounded on the raised deficit platform.",
+  "must_show_en": [
+    "a visible raised platform beneath both feet",
+    "the bar and both plate stacks below the platform level and close to the shins",
+    "both hands gripping the same bar with a conventional deadlift setup"
+  ],
+  "must_not_show_en": [
+    "feet on the same floor plane as the bar in a conventional deadlift",
+    "a stiff-legged RDL with nearly straight knees",
+    "a squat, a bar floating in front of the legs, or a block pull from above the hands"
+  ],
+  "confusion_set_en": [
+    "a conventional deadlift",
+    "a Romanian deadlift",
+    "a block pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the platform-to-bar height difference visible at 128px; the bar must remain below the feet throughout the setup and initial pull."
+}

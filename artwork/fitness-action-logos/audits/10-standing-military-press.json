@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-military-press.png",
+  "image_sha256": "07e0452a3577b6f77eeb03ded9b4fac14b54bf8811017829689de5d5709afa41",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a strict bilateral barbell overhead lockout with the bar in front of the head and feet planted; the 128px view keeps that press identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, two feet, and both hand contacts are visible in the original and retained in the 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms extend upward from the shoulders with elbows straight, the torso stays upright, and there is no knee dip or split in either inspected size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One barbell has one shaft and symmetric plate stacks at both ends; no second implement appears in the original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front three-quarter body and transverse barbell maintain a consistent perspective, with the bar clearly separated from the head in both views."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the same shaft, the arms stack beneath the bar, and both feet contact the floor in the original and compact view."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate head, forearms, hands, shaft, plates, and feet; the defining bar/head clearance survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved monochrome bold-silhouette style, white background, round head, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two plate stacks, bilateral overhead arms, and front bar path remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show no text, color, gradients, scenery, malformed glyphs, or stray objects."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar is visibly in front of the head with straight arms and no dip, distinguishing military press from behind-neck, Bradford, and push press."
+    }
+  }
+}

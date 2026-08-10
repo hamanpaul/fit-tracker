@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-crucifix.png",
+  "image_sha256": "c6d546f52d1165ef3d02ff2848ff5fa1775754199343018e476f927aceb8fbca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Both loaded arms are held level at shoulder height in a symmetric cross shape, making the static crucifix hold immediately recognizable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one round head, two straight arms, two hands, two implements, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form level lateral lines, the torso stays upright, both hips and knees are planted under the load, and both ankles end in grounded feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One short heavy implement is continuously gripped in each hand; each handle connects to a vertical shaft and a large lower head without floating parts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The symmetric equipment and body use one coherent front-biased three-quarter projection, with matched left and right arm and implement axes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each implement meets its hand and arm, the shoulders connect to the braced torso, and both feet visibly meet the floor under the static load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the two arms, two hands, handles, and torso edges separate while preserving the cross silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series black rounded silhouette, featureless head, white separation, plain white background, square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the level-arm cross, two implement heads, upright torso, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, color, gradient, shadow, scenery, border, watermark, malformed glyph, or disconnected implement."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The symmetric static arm-level hold with one heavy implement in each hand distinguishes this from a moving lateral raise, iron cross on rings, or farmer carry."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell squat, specifically the standing bilateral dumbbell squat with weights at the sides.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the thighs near parallel to the floor from a three-quarter front view that keeps both side-hanging dumbbells, both knees, both feet, and the forward-facing torso in one coherent perspective. The body must be anatomically coherent and mechanically believable. Body mechanics: both hips and knees are flexed deeply with the knees tracking over the toes, both feet are planted in a medium shoulder-width stance with the toes slightly turned outward, the torso is braced and inclined only slightly forward while the head remains upright, and both arms hang straight down from the shoulders with the elbows extended. Equipment geometry: one dumbbell hangs from each hand outside the corresponding thigh, and both palms face the sides of the legs and the dumbbell bodies remain clear of the knees. Load and contact path: Each dumbbell loads one hand and straight arm, the external load is carried through both shoulders, the braced torso, flexed hips and knees, and both planted feet into the floor.
+
+Identity cues that must remain visible: two separate dumbbells hanging at the outer sides of both thighs, both hips and knees flexed in a stable squat with both feet planted, and the upright head, braced torso, and full left and right limb chains. The icon must be recognizable as a dumbbell squat within three seconds and must not be confused with a bodyweight squat, a goblet squat, a dumbbell suitcase deadlift, and a front squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a dumbbell held at the chest like a goblet squat, a forward hip hinge with nearly straight knees like a deadlift, and a missing dumbbell, missing leg, floating heel, or one-sided stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two dumbbells low at the sides throughout the single bottom phase. The knees and hips must clearly flex like a squat while both heels stay on the same floor plane.

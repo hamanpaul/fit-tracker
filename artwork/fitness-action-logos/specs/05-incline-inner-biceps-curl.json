@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-inner-biceps-curl",
+  "source_exercise_id": "Incline_Inner_Biceps_Curl",
+  "slug": "incline-inner-biceps-curl",
+  "display_name_zh": "啞鈴-內側二頭彎舉(上斜)",
+  "exercise_en": "incline inner biceps curl",
+  "variant_en": "supine incline dumbbell curl to a double-biceps top position",
+  "phase_en": "contracted top position with both elbows flexed outward and the dumbbells beside the shoulders in a double-biceps shape",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the incline bench, both outward elbows, side-deltoid forearms, and dumbbells at shoulder height",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips lie supported on an incline bench with both feet planted",
+    "both upper arms stay near the torso while the elbows point outward and flex",
+    "the forearms rise in line with the side deltoids to create a symmetric double-biceps shape"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with palms facing outward or forward at the top",
+    "the dumbbells finish to the sides of the shoulders rather than in front of the face",
+    "the incline bench supports the torso and leaves both arms free"
+  ],
+  "load_path_en": "Each dumbbell loads a hand and forearm through a fixed elbow and biceps contraction toward the side deltoid, while the bench supports the body and feet stabilize it.",
+  "must_show_en": [
+    "both dumbbells beside the shoulders at the same height",
+    "outward elbows and forearms aligned with the side deltoids",
+    "the incline bench, supported torso, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "neutral palms and dumbbells directly in front like a hammer curl",
+    "elbows pinned straight down, a shoulder raise, or a standing curl",
+    "a barbell, single-arm pose, or missing bench support"
+  ],
+  "confusion_set_en": [
+    "an incline hammer curl",
+    "an incline dumbbell curl",
+    "a seated lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the double-biceps identity explicit: curl both dumbbells outward to shoulder height with elbows flared and forearms aligned with the side deltoids; do not place the weights in front of the face."
+}

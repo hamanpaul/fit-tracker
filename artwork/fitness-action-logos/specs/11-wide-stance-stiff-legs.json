@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-stance-stiff-legs",
+  "source_exercise_id": "Wide_Stance_Stiff_Legs",
+  "slug": "wide-stance-stiff-legs",
+  "display_name_zh": "槓鈴-直腿硬舉(寬站距)",
+  "exercise_en": "wide stance stiff-leg deadlift",
+  "variant_en": "wide-stance barbell stiff-leg hip hinge",
+  "phase_en": "bottom hinge with the bar close to the shins, hips pushed far back, legs nearly straight, and the back held neutral",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-leaning front view that shows the wide planted feet, nearly straight knees, hip hinge, straight arms, close bar path, and both plate ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete folds from the hips with the pelvis pushed back and both knees only softly unlocked",
+    "the torso forms a long neutral line while both arms hang straight from the shoulders",
+    "both feet remain planted in a wide stance and the shins stay close to vertical beneath the bar"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell hangs close along the shins with both hands contacting the shaft",
+    "matching plate ends remain aligned on the same bar axis and stay clear of the floor",
+    "the bar travels in front of the legs without a rack, bench, cable, or shoulder contact"
+  ],
+  "load_path_en": "Both feet load the floor, the hips hinge backward under a neutral torso, and the bar load travels through the straight arms and hands close to the shins.",
+  "must_show_en": [
+    "a wide stance with both feet planted and knees nearly straight",
+    "a pronounced hip hinge with the hips behind the heels and the torso angled forward",
+    "a straight bar close to both shins with both hands and both plate ends visible"
+  ],
+  "must_not_show_en": [
+    "a deep squat, sharply bent knees, or a conventional floor deadlift setup",
+    "bent elbows rowing the bar, a rounded back, or the bar floating far from the legs",
+    "a bar across the shoulders, a rack, a bench, or one foot leaving the ground"
+  ],
+  "confusion_set_en": [
+    "a sumo deadlift",
+    "a wide stance barbell squat",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the knees almost straight and the hips visibly pushed back; the close bar-to-shin path must read as a wide-stance stiff-leg hinge rather than a squat or row."
+}

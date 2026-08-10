@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-stiff-leg-barbell-good-morning",
+  "source_exercise_id": "Stiff_Leg_Barbell_Good_Morning",
+  "slug": "stiff-leg-barbell-good-morning",
+  "display_name_zh": "槓鈴-早安式(直腿)",
+  "exercise_en": "stiff-leg barbell good morning",
+  "variant_en": "straight-leg behind-the-neck barbell hip hinge",
+  "phase_en": "bottom good-morning hinge with the torso near parallel to the floor, the barbell across the upper back below the neck, and the legs kept nearly straight",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the barbell resting across the upper back behind the neck, both hands gripping outward, the forward hinge, both plate stacks, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips hinge backward while both legs remain stationary with only a slight knee bend",
+    "the torso lowers forward until it is close to parallel with the floor and the back stays straight",
+    "the head stays lifted in line with the spine rather than collapsing toward the floor",
+    "both feet remain planted at a medium shoulder-width stance"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell rests across the back of the upper shoulders slightly below the neck",
+    "both hands grip the same shaft out to the sides while the bar remains behind the neck and clear of the head",
+    "both visible plate stacks share one transverse bar axis and are not supported by a rack during the hinge"
+  ],
+  "load_path_en": "The barbell loads the upper-back and shoulder contact and both hand contacts while the hip hinge transfers force through both planted feet into the floor; the legs remain fixed as the hips and trunk move.",
+  "must_show_en": [
+    "one barbell visibly resting across the upper back behind the neck with a clear neck gap",
+    "both hands gripping the shaft and both visible plate stacks on the same bar",
+    "a forward hinge with the torso near parallel to the floor and both legs nearly straight",
+    "both planted feet and the stable shoulder-width stance"
+  ],
+  "must_not_show_en": [
+    "a barbell in front-rack position, overhead, across the neck, or supported by a rack",
+    "a deep squat, lunge, split stance, or conventional barbell deadlift from the floor",
+    "elbows pulling the bar toward the ribs like a bent-over row",
+    "a rounded spine, floating feet, missing hand, or missing plate stack"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a stiff-legged barbell deadlift",
+    "a bent-over barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the bottom good-morning phase only: the bar must rest across the upper back below the neck, both hands must grip the shaft, the torso must hinge nearly parallel to the floor, and both nearly straight legs must stay planted and stationary. Omit the setup rack; do not turn this into a squat, deadlift, or row."
+}

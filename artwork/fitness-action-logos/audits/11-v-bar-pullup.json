@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-v-bar-pullup.png",
+  "image_sha256": "d0dd91c020f87e22fafb5bb2cfcab45c203811ef15d18576f17f988b7e13261d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the suspended figure pulls toward a hanging V-handle with both elbows flexed and both feet airborne."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two shoulder-to-arm paths, two hands on the V grips, two legs, and two feet are all visible and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows flex toward the handle, the torso reclines in suspension, and the legs hang together without ground support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A centered V attachment hangs from one overhead pull-up bar and both V arms terminate in readable hand contacts with no seat or pulley."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead bar, center attachment, V handle, suspended body, and airborne feet remain in one coherent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pull-up bar carries the V attachment, both hands and elbows carry the body load, and neither foot contacts the floor or equipment."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the two grips, hands, bent arms, torso, two legs, feet, and center attachment in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the canonical rounded black silhouette, minimal white anatomy cuts, featureless head, and clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the overhead bar, V attachment, two hands, suspended torso, and feet clear of the ground remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected attachment, malformed glyph, or extra limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The airborne body and hanging V-handle distinguish this from a seated V-bar pulldown, standard pullup, and chin-up."
+    }
+  }
+}

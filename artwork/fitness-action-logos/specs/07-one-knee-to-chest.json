@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-knee-to-chest",
+  "slug": "one-knee-to-chest",
+  "source_exercise_id": "One_Knee_To_Chest",
+  "display_name_zh": "單膝抱胸伸展",
+  "exercise_en": "knee-to-chest stretch",
+  "variant_en": "one-knee-to-chest stretch",
+  "phase_en": "held stretch with one knee pulled to the chest while the opposite leg stays straight on the floor",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a supine athlete holding one bent knee close to the chest with both hands",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips lie on the floor while one hip and knee flex toward the chest",
+    "both hands hold beneath the bent knee joint without pressing on the kneecap",
+    "the opposite leg extends straight along the floor with the foot relaxed"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor supports the back and straight leg",
+    "the two hands and bent knee form the only active contact used to create the stretch",
+    "the extended leg remains separate from the pulled knee and torso"
+  ],
+  "load_path_en": "The stretch force runs from both hands beneath the bent knee into the hip while the back, pelvis, and opposite straight leg transfer support to the floor.",
+  "must_show_en": [
+    "one knee clearly drawn toward the chest and held by both hands",
+    "the opposite leg fully extended along the floor",
+    "a supine back and hips resting on the floor with no equipment"
+  ],
+  "must_not_show_en": [
+    "both knees pulled in, a seated knee hug, or a standing balance pose",
+    "a straight leg raise, figure-four shape, or abdominal crunch",
+    "hands pressing directly on the kneecap or a floating pelvis"
+  ],
+  "confusion_set_en": [
+    "a double knee-to-chest stretch",
+    "a lying straight-leg raise",
+    "a figure-four stretch",
+    "a supine crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one held stretch phase only: both hands support one bent knee under the joint, the opposite leg is long on the floor, and the back and pelvis remain grounded."
+}

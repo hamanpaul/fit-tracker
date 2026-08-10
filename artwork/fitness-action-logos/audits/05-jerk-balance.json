@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jerk-balance.png",
+  "image_sha256": "b79ece723fdc679f63fd170274d8f014f911d09c10d47b86bb62c8f56b4724d0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the athlete receives a barbell overhead in a long front-back split with a bent front knee and upright torso; the split and overhead lockout remain clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both locked arms/hands, both split legs, and both feet are complete in the original and reduced image."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee bends over the planted front foot, the rear leg extends back with a soft knee, torso stays vertical, and elbows remain locked overhead."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell with balanced plate stacks spans both hands continuously above the head and remains clear of the neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bar axis, shoulder stack, torso, and front-back foot split share one coherent frontal weightlifting perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the overhead bar, arms transmit the load through the upright torso, and both split feet make stable ground contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines preserve the two locked arms, head clearance, front knee, rear leg, and bar plates; 128px still reads as a split receive."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette, rounded head, simple balanced plates, restrained white separators, and plain white field match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead bar, long split, bent front knee, and upright torso remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, malformed glyph, or extra object appears in either pixel review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The overhead locked bar and extended front-back receiving split distinguish this from front-rack jerk dip, overhead lunge, and parallel-foot squat."
+    }
+  }
+}

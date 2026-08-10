@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-stiff-legged-dumbbell-deadlift",
+  "source_exercise_id": "Stiff-Legged_Dumbbell_Deadlift",
+  "slug": "stiff-legged-dumbbell-deadlift",
+  "display_name_zh": "啞鈴-硬舉(直腿)",
+  "exercise_en": "stiff-legged dumbbell deadlift",
+  "variant_en": "straight-leg dumbbell hip hinge",
+  "phase_en": "bottom hinge with two dumbbells over the tops of the feet, knees only slightly bent, and the back held straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the forward hip hinge, nearly straight legs, two separate dumbbells hanging close over the feet, and both visible feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips hinge backward while both knees stay slightly bent and nearly stationary",
+    "the torso lowers with a long straight back and the head remains aligned with the spine",
+    "both arms hang straight from the shoulders with each hand beside its own leg",
+    "both feet stay planted at a shoulder-width or narrower stance"
+  ],
+  "equipment_cues_en": [
+    "exactly two separate dumbbells hang from the two hands at arm's length",
+    "the dumbbells travel close to the shins and finish over the tops of the feet without touching the floor",
+    "each dumbbell has a visible handle connected to one hand and remains separate from the other dumbbell"
+  ],
+  "load_path_en": "Each dumbbell loads its hand through a straight arm into the hinged shoulder and hip, while both planted feet transfer body weight to the floor and the hamstrings control the descent.",
+  "must_show_en": [
+    "exactly two distinct dumbbells, one in each hand, close over the tops of the feet",
+    "both straight arms and both hand contacts",
+    "a deep hip hinge with only slight knee bend and a long straight back",
+    "both planted feet and both separate leg chains"
+  ],
+  "must_not_show_en": [
+    "a barbell, a single dumbbell, or a dumbbell touching or resting on the floor",
+    "a deep squat, lunge, rounded back, or upright curl posture",
+    "bent elbows pulling the dumbbells toward the torso like a row",
+    "a missing dumbbell, merged hands, floating foot, or unsupported body"
+  ],
+  "confusion_set_en": [
+    "a Romanian dumbbell deadlift",
+    "a conventional dumbbell deadlift",
+    "a bent-over dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the stiff-legged identity unmistakable: show exactly two separate dumbbells hanging close over the tops of the feet, high hips traveling back, nearly straight stationary knees, a long straight back, and straight arms. Do not add a barbell, floor contact, squat depth, or rowing elbows."
+}

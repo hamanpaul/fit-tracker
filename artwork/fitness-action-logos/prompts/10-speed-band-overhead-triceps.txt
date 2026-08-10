@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a resistance-band overhead triceps extension, specifically the standing fast lockout from behind the head.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the lockout of the overhead extension with both elbows straight from a three-quarter front view that shows both hands above the head and the taut band descending to its low anchor. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet braced on or beside the anchor, both upper arms remain close to the ears while both elbows extend fully, both forearms and hands meet above and slightly behind the head, and the neck and shoulders stay clear of the band path. Equipment geometry: one resistance band runs taut from both hands behind the head down to a low ground anchor, both hands hold the same band with a pronated grip, and the low anchor is visible between the feet or at the base of a stable bench. Load and contact path: Band tension pulls from the low anchor through both hands and forearms to the elbows and fixed upper arms, while both feet brace the body against the ground.
+
+Identity cues that must remain visible: both hands gripping the band above the head, both elbows locked with upper arms beside the ears, a continuous taut band from the hands to the low anchor, and both feet bracing the anchor. The icon must be recognizable as a resistance-band overhead triceps extension within three seconds and must not be confused with a band triceps pushdown, a dumbbell overhead triceps extension, and a band pull-apart.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a loose or disconnected band, the band wrapped around the neck or crossing the torso, arms moving sideways like a pull-apart, and a cable pushdown or a missing hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the band behind the head at lockout; both upper arms remain vertical and both elbows point forward, with the low anchor visible between the feet.

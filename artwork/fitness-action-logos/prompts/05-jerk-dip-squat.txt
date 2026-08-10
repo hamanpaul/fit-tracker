@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a jerk dip squat, specifically the barbell front-rack vertical dip for the jerk.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom of the shallow jerk dip with the feet under the hips, knees forward, and the torso vertical from a three-quarter front view that shows the front-rack bar shelf, short knee dip, feet under hips, and nearly vertical trunk. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees bend forward in a short shallow dip while the hips stay nearly under the shoulders, the torso remains vertical and the feet stay parallel under the hips with toes comfortably turned out, and both elbows point forward under the bar shelf and the head stays neutral. Equipment geometry: one barbell rests lightly across the front shoulders in a jerk front rack, both hands grip the bar just outside the shoulders while the elbows stay high, and the bar spans horizontally and remains in front of the neck without pressing overhead. Load and contact path: The front-rack bar loads the shoulders and upright trunk while the short vertical dip stores force through both forward-bending knees and planted feet.
+
+Identity cues that must remain visible: a shallow synchronized knee dip with hips nearly under the torso, a high-elbow front-rack bar position, and both feet directly under the hips and a vertical torso. The icon must be recognizable as a jerk dip squat within three seconds and must not be confused with a front squat, a push press dip, and a barbell quarter squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a deep back squat or hips pushed far behind the heels, the bar on the upper back or locked overhead, and a split stance, jumping jerk, or one-handed press; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the dip shallow and vertical: the front-rack bar, high elbows, feet under hips, and knees traveling forward must be more prominent than the squat depth.

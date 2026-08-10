@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-all-fours-quad-stretch.png",
+  "image_sha256": "f975c2fa968611d5b6a343486b0ffc48559ad445be28997d4ceff6c0b85581da",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a quadruped base with both hands and one knee grounded, while the opposite thigh lifts and the same-side hand holds the flexed foot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, two arms, the supporting leg, and the bent working leg with its foot are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The supporting elbow and knee remain stable, the working knee is deeply flexed, and the same-side hand-to-foot connection follows a continuous safe limb chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both hands and the supporting knee visibly contact the implied floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, torso, hands, knees, raised thigh, and floor contacts share one three-quarter side/front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and the non-working knee support the pelvis while the same-side hand draws the flexed working foot toward the hip."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the working thigh, bent lower leg, hand-to-foot grip, supporting arm, and floor knee without fusing limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, featureless head, white background, restrained separation, and generous margins consistent with the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the hands-and-knee tripod, raised thigh, and explicit same-side hand-to-foot grip."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white bodyweight pictogram with no text, glyphs, scenery, watermark, or malformed limb artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded two-hands-and-one-knee base plus a hand holding a fully flexed same-side foot distinguishes this from a donkey kick, kneeling quad stretch, or quadruped hip extension."
+    }
+  }
+}

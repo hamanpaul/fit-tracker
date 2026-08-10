@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-hip-flexor.png",
+  "image_sha256": "f7d1852c8dd600dffdaac92f9d6c941ad7aa5782f9379c44a997548c71b006b8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one flat forward foot, the opposite knee and instep grounded behind, upright trunk, and hands resting on thigh/hip; the half-kneeling stretch remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms/hands, torso, front leg/foot, and rear leg/knee/instep are represented as distinct coherent regions with no extra limbs in either size."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee and ankle, rear knee, hip angle, and upright trunk form a plausible half-kneeling geometry; the rear instep is visibly grounded at original and 128px."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment, support, cable, bar, or mat marking is present in the original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter half-kneeling body and all floor contacts share one coherent projection with no conflicting object perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front foot and opposite knee/instep visibly establish the base while hands rest without bearing floor load, and the pelvis is shifted forward in the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the rear lower leg and instep from the front thigh, and both hand-on-thigh/hip contacts remain visible in original and 128px views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The filled rounded black body, featureless head, restrained white cuts, plain white canvas, and safe margins match the series at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the single front foot, rear grounded knee/instep, upright trunk, and half-kneeling silhouette remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, labels, gradients, shadows, scenery, stray marks, or malformed silhouette fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear grounded instep, one flat front foot, upright torso, and hands on the thigh/hips distinguish this from a standing lunge, kneeling arm drill, or kneeling quadriceps stretch."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-dumbbell-flyes-with-a-twist",
+  "source_exercise_id": "Incline_Dumbbell_Flyes_-_With_A_Twist",
+  "slug": "incline-dumbbell-flyes-with-a-twist",
+  "display_name_zh": "啞鈴-飛鳥轉體(上斜)",
+  "exercise_en": "incline dumbbell flyes with a twist",
+  "variant_en": "incline dumbbell flye with top-position wrist rotation",
+  "phase_en": "contracted top position with both dumbbells together above the upper chest, slight elbow bend, and palms turned toward the face",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end that shows the incline bench, paired dumbbells touching near the top, and the rotated wrist orientation",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips lie supported on an incline bench set no higher than thirty degrees",
+    "both arms rise from the shoulders with a small fixed elbow bend and no pressing lockout",
+    "the torso stays stable with both feet planted while the wrists rotate at the contracted top"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand and the two weights meet above the upper chest",
+    "the palms turn toward the face with the pinky sides close together at the top",
+    "the incline bench supports the torso and keeps both hands free to rotate"
+  ],
+  "load_path_en": "Both hands control separate dumbbells through the shoulder flye arc and wrist rotation, while the incline bench supports the torso and the feet stabilize the end position.",
+  "must_show_en": [
+    "two distinct dumbbells and both hand contacts together above the upper chest",
+    "slightly bent elbows with the arms moving from the shoulders",
+    "the incline bench, supported back, and rotated palms toward the face"
+  ],
+  "must_not_show_en": [
+    "a wide bottom stretch used as the only phase cue",
+    "locked elbows, a barbell, or a conventional pronated dumbbell press",
+    "a flat bench, standing curl, or missing wrist rotation"
+  ],
+  "confusion_set_en": [
+    "an ordinary incline dumbbell flye",
+    "an incline dumbbell press",
+    "a neutral-grip dumbbell flye"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the twist at the contracted top: bring the two dumbbells together above the chest with a slight elbow bend, palms facing the athlete and pinky sides close; avoid a press lockout."
+}

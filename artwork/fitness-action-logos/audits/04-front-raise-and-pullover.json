@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-raise-and-pullover.png",
+  "image_sha256": "7519adeac73db9b9641af18db3c435a8ce21b77e1acd4441156183c43066f83d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine athlete on a flat bench with nearly straight arms reaching a single bar behind the head at the pullover end range."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, supine torso, both arms and hands on the bar, both bent legs, and both separate feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders are in a long overhead arc, elbows are softly unlocked, knees are bent, and both ankles meet the floor in a believable stabilizing position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the body and one continuous straight bar joins both hands with visible matching end weights; the bar remains beyond the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, body, bar shaft, end weights, and floor feet share a consistent depth direction and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the bar, the shoulders carry the pullover load, the torso contacts the bench, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the two arms, bar, bench edge, legs, and feet; the bar stays clear of the face and throat."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference monochrome silhouette language with rounded equipment, restrained white cuts, and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, supine body, continuous bar, behind-head end position, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only crisp black and white shapes; no text, watermark, color, gradient, shadow, malformed glyph, or decorative object appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The nearly straight arms and bar beyond the head on a flat bench distinguish this from a bench press, skullcrusher, standing raise, or disconnected pullover load."
+    }
+  }
+}

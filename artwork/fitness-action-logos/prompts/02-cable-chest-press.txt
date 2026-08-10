@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable chest press, specifically the seated double-cable chest press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the full-extension contraction with both cable handles together in front of the chest from a three-quarter front view that shows the seated body, both cable paths, and the forward handle convergence. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright with the back supported by a pad, both feet are planted and the chest stays lifted, both elbows extend forward from roughly forty-five-degree upper arms, and both shoulders remain retracted while the hands meet at chest height. Equipment geometry: two pulleys sit behind the seat at chest height, two taut cables run from the pulleys to one handle in each hand, the handles converge together straight in front of the chest, and the seat and back pad support the athlete without cable intersections. Load and contact path: Each rear pulley loads a taut cable and handle through an extending elbow into the chest, while the seat and back pad support the torso and both feet brace on the floor.
+
+Identity cues that must remain visible: both hands holding two separate cable handles, the two cables visibly connected from rear pulleys to the hands, and the seated back-supported body with both feet planted. The icon must be recognizable as a cable chest press within three seconds and must not be confused with a standing cable crossover, a seated chest press machine, and a barbell bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell, dumbbell, or machine lever replacing the cables, standing crossover geometry with no seat or back pad, one cable disconnected or a cable passing through the torso, and overhead pressing or missing hands and feet; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both rear pulleys, taut cables, handles, seat, and back pad visible; the handles must meet directly in front of the chest in a seated press rather than a standing crossover.

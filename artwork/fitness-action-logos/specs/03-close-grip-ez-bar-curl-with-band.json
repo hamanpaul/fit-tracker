@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-ez-bar-curl-with-band",
+  "source_exercise_id": "Close-Grip_EZ-Bar_Curl_with_Band",
+  "slug": "close-grip-ez-bar-curl-with-band",
+  "display_name_zh": "EZ槓-彎舉(窄握彈力帶)",
+  "exercise_en": "close-grip EZ-bar curl with band",
+  "variant_en": "narrow supinated EZ-bar curl with two anchored resistance bands",
+  "phase_en": "peak curl with the EZ bar at shoulder level and the biceps fully contracted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the narrow grip, upright body, both bands, and the single foot anchoring their midpoint",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with both upper arms close to the ribs",
+    "both elbows remain stationary while the forearms flex the bar upward",
+    "both feet are planted, with one foot visibly pinning the band midpoint"
+  ],
+  "equipment_cues_en": [
+    "a narrow EZ bar is held with both palms supinated and its two ends visibly separated",
+    "one resistance band attaches to each bar end and both bands run continuously down to the midpoint under one foot",
+    "the bands remain taut without crossing through the legs or torso"
+  ],
+  "load_path_en": "The anchored foot tensions both bands, each band pulls its EZ-bar end, and both hands transmit that resistance through the forearms and biceps while the planted feet stabilize the stance.",
+  "must_show_en": [
+    "the EZ bar at shoulder level with both elbows pinned near the torso",
+    "two continuous bands from the bar ends to one foot anchor",
+    "both hands and both planted feet clearly readable"
+  ],
+  "must_not_show_en": [
+    "disconnected or missing bands",
+    "a swinging torso or moving upper arms",
+    "a bar passing through the body or an unanchored floating foot"
+  ],
+  "confusion_set_en": [
+    "a close-grip EZ-bar curl",
+    "a standing barbell curl",
+    "a resistance-band biceps curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the two separate band paths and the single foot anchor; keep the close EZ-bar grip and upright no-swing posture visible at the peak."
+}

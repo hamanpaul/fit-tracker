@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse machine fly, specifically the seated rear-delt fly with the machine handles pulled outward and back.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the rear contraction with both handles level with the shoulders and the arms opened from a three-quarter rear view that shows the seated back, shoulder-level handles, pivot arms, seat, and weight-machine housing. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the head and neck connected against or just in front of the back pad, both elbows remain slightly bent while both shoulders move the arms outward and back, and both feet stay planted below the seat as the shoulder blades retract. Equipment geometry: a seated machine has a back pad and seat supporting the athlete, two independent pivot arms end in inward-facing handles at shoulder height, and the machine frame and weight housing remain connected behind the seat. Load and contact path: The machine pivots resist both shoulder movements through the handles while the back pad, seat, and planted feet stabilize the upright torso.
+
+Identity cues that must remain visible: both handles pulled wide and behind the shoulders, the seat and back pad with two separate pivot arms, and both bent elbows, feet, and the machine housing. The icon must be recognizable as a reverse machine fly within three seconds and must not be confused with a machine chest fly, an incline dumbbell reverse fly, and a cable rear-delt fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells, a cable line, or a flat bench, handles moving forward in a chest fly or elbows locked straight, and a handle passing through the shoulders or a floating seated body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a rear three-quarter view to make the paired pivot arms, shoulder-level handles, seat, and back pad unmistakable.

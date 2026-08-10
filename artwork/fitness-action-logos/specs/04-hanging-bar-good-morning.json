@@ -1,0 +1,43 @@
+{
+  "id": "04-hanging-bar-good-morning",
+  "slug": "hanging-bar-good-morning",
+  "display_name_zh": "槓鈴-懸吊槓早安式",
+  "exercise_en": "hanging bar good morning",
+  "variant_en": "barbell hanging good morning with the bar supported by chains at the bottom hinge",
+  "phase_en": "bottom hip-hinge position with the suspended barbell across the rear shoulders and the torso near parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front floor view that shows a barbell across the rear shoulder shelf, two chains or suspension straps from a rack to both bar ends, a near-horizontal hinged torso, slightly bent knees, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands on both feet with the knees slightly bent and the hips pushed back into a deep good-morning hinge",
+    "the torso is near parallel to the floor with a tight slight back arch, pinched shoulder blades, and the cervical spine aligned",
+    "the bar rests across the rear shoulder shelf behind the neck as in a power squat, not on top of the trapezius or in front of the chest",
+    "both hands stabilize the bar outside the shoulders while both feet remain flat and carry the floor reaction"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans continuously behind the upper back with matching plates and visible ends on both sides",
+    "two separate chains or suspension straps run from a rack or overhead support down to the two bar ends and visibly support the bar",
+    "the bar is suspended around stomach height in the hinge, with no overhead pull-up grip and no bar resting on the floor"
+  ],
+  "load_path_en": "The rack transfers the hanging load through two chains or straps into both ends of the barbell, the bar presses into the rear shoulder shelf, and the floor reaction travels through both planted feet, knees, hips, and back.",
+  "must_show_en": [
+    "a near-horizontal good-morning hinge with slightly bent knees and both feet flat on the floor",
+    "one loaded barbell resting across the rear shoulders behind the neck rather than on top of the traps",
+    "two visible chains or suspension straps connecting a rack or overhead support to both bar ends"
+  ],
+  "must_not_show_en": [
+    "a body hanging from the hands, an overhead pull-up bar, airborne feet, or a bodyweight hanging good morning",
+    "a free unsupported barbell, bar on the floor, bar in front-rack position, or bar perched on top of the traps",
+    "a bench, cable pulley, dumbbells, missing chains, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a free barbell good morning",
+    "a Romanian deadlift",
+    "a banded good morning",
+    "a hanging bodyweight good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the raw suspended-barbell good morning: show both feet planted, knees slightly bent, a near-horizontal tight back hinge, and one loaded barbell racked across the rear shoulder shelf behind the neck. Add two separate chains or suspension straps from a rack or overhead support to both bar ends; the chains support the bar. Do not draw a hanging bodyweight pose or a free barbell.",
+  "source_exercise_id": "Hanging_Bar_Good_Morning"
+}

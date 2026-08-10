@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-shrug",
+  "slug": "leverage-shrug",
+  "source_exercise_id": "Leverage_Shrug",
+  "display_name_zh": "機械-槓桿式聳肩",
+  "exercise_en": "plate-loaded leverage shrug",
+  "variant_en": "standing bilateral leverage shrug machine",
+  "phase_en": "top shrug with both shoulders elevated toward the ears while both arms remain straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright athlete between two high grips and the separate plate-loaded lever arms",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted between the machine handles",
+    "both arms hang straight down with both elbows locked rather than pressing",
+    "both shoulders visibly elevate toward the ears while the head faces forward"
+  ],
+  "equipment_cues_en": [
+    "two high hand grips descend beside the shoulders and connect to separate pivoting lever arms",
+    "the lever arms carry visible plates outside the legs and move vertically with the shoulders",
+    "the machine frame and floor support remain behind and below the athlete"
+  ],
+  "load_path_en": "Both hands lift the separate grips through the lever pivots into the plates and frame, while the shoulders and both planted feet transfer force to the machine and floor.",
+  "must_show_en": [
+    "both hands gripping separate high handles beside the shoulders",
+    "straight arms with both shoulders elevated toward the ears",
+    "two independent lever arms and plates outside the legs"
+  ],
+  "must_not_show_en": [
+    "bent elbows pressing the handles overhead",
+    "a deep hip hinge or squat start like a deadlift",
+    "a barbell across the shoulders",
+    "a lever arm passing through the torso or either leg"
+  ],
+  "confusion_set_en": [
+    "a farmer carry",
+    "a leverage deadlift",
+    "a leverage shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the elevated shoulders and straight hanging arms the dominant cue; keep both grips beside the body and keep the two loaded levers visibly outside the legs."
+}

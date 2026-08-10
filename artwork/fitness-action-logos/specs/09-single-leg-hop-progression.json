@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-hop-progression",
+  "slug": "single-leg-hop-progression",
+  "source_exercise_id": "Single-Leg_Hop_Progression",
+  "source_index": 42,
+  "batch": 9,
+  "display_name_zh": "單腿跳進階",
+  "exercise_en": "single-leg hop progression",
+  "variant_en": "forward single-leg hop over a cone line",
+  "phase_en": "landing after a forward hop over the nearest cone with the left foot contacting the floor and the right knee lifted",
+  "view_family": "side",
+  "view_description_en": "a pure side view showing a forward-moving subject landing on the left leg just beyond the nearest low cone while the right knee stays raised and a short line of cones extends ahead",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the left foot accepts the forward landing beneath the pelvis while the left knee stays softly bent",
+    "the right knee is lifted in front of the torso and the right foot remains off the floor",
+    "the arms counterbalance the forward hop with one arm reaching ahead and the other behind",
+    "the head and chest face the forward path without a lateral body lean"
+  ],
+  "equipment_cues_en": [
+    "two or three small cones form one straight forward line on the floor ahead of the landing foot"
+  ],
+  "load_path_en": "The forward hop lands through the left foot and ankle into the flexed left knee while the raised right leg and opposing arms prepare the next cone-to-cone hop.",
+  "must_show_en": [
+    "a single left-foot landing with the right knee lifted and right foot off the floor",
+    "a short straight line of low cones in the forward direction",
+    "forward travel and arm counterbalance",
+    "a controlled athletic landing rather than a static one-leg stance"
+  ],
+  "must_not_show_en": [
+    "a lateral hop over the cones or a side-facing rebound",
+    "both feet planted or a two-foot box jump",
+    "a hurdle, box, ladder, or weighted obstacle replacing the cone line",
+    "a stationary high-knee drill with no forward landing"
+  ],
+  "confusion_set_en": [
+    "a single-leg lateral hop",
+    "a side hop-sprint",
+    "a forward two-foot box jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the landing phase over a forward line of cones: the left foot is the only floor contact, the right knee is lifted, and the cones recede straight ahead. Preserve forward direction and a soft landing knee so this is not a lateral hop or stationary high-knee pose."
+}

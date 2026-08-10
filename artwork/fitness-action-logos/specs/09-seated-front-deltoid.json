@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-front-deltoid",
+  "slug": "seated-front-deltoid",
+  "source_exercise_id": "Seated_Front_Deltoid",
+  "source_index": 1,
+  "batch": 9,
+  "display_name_zh": "徒手-前三角肌(坐姿)",
+  "exercise_en": "seated front deltoid stretch",
+  "variant_en": "seated resisted arms-back shoulder stretch",
+  "phase_en": "held isometric stretch with both arms extended behind the torso",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear-side view from behind the seated subject, showing both straight elbows and both arms reaching backward behind the torso in a shallow V, with both knees and feet visible",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits upright on the floor with both knees bent and both feet planted",
+    "both elbows stay straight as both arms extend backward behind the torso in a shallow V",
+    "from the rear-side camera, both wrists sit clearly behind the shoulder line and slightly apart rather than directly lateral in a T-pose",
+    "both palms face down or slightly toward the floor while the chest opens and the torso remains vertical during the resisted hold"
+  ],
+  "equipment_cues_en": [
+    "the floor or a thin mat supports the pelvis and both planted feet",
+    "no barbell, dumbbell, cable, bench, or machine is used"
+  ],
+  "load_path_en": "The subject's bodyweight transfers through the seated pelvis and bent feet into the floor; the source exercise supplies manual partner resistance at both wrists while the shoulder and chest stretch is held.",
+  "must_show_en": [
+    "both elbows visibly straight with both arms reaching behind the torso",
+    "both wrists positioned behind the shoulder line in a shallow rearward V, not a horizontal T",
+    "an upright seated torso with both bent knees and planted feet"
+  ],
+  "must_not_show_en": [
+    "bent elbows or arms raised overhead",
+    "a lying, kneeling, or standing posture",
+    "a pure horizontal T-pose with the arms directly lateral",
+    "a second full person or extra arms representing the partner",
+    "a dumbbell or cable shoulder raise"
+  ],
+  "confusion_set_en": [
+    "a seated overhead stretch",
+    "shoulder circles",
+    "a seated dumbbell lateral raise",
+    "a seated arm lateral hold without weights"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the three-quarter rear-side camera to make shoulder extension unmistakable: keep both elbows straight, place both wrists clearly behind the shoulder line in a shallow V, and do not render a horizontal T-pose. Depict only the seated subject; express the source's partner assistance through the held wrist position and arms-back stretch, without adding a second body or extra hands."
+}

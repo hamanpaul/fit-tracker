@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sled-row",
+  "slug": "sled-row",
+  "source_exercise_id": "Sled_Row",
+  "source_index": 58,
+  "batch": 9,
+  "display_name_zh": "雪橇划船",
+  "exercise_en": "sled row",
+  "variant_en": "standing bilateral sled-handle row",
+  "phase_en": "top row contraction with both handles at the lower ribs and both elbows pulled behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of the subject facing the sled, with both knees slightly bent, chest up, both handles pulled to the lower ribs, both elbows visibly behind the torso, and two taut lines extending forward to the sled",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands with both knees slightly bent and the head and chest lifted",
+    "both elbows flex and travel behind the torso while the shoulder blades retract",
+    "both hands hold the handles close to the lower ribs in the contracted position",
+    "the torso remains upright rather than sitting or folding into a hip hinge"
+  ],
+  "equipment_cues_en": [
+    "one compact sled with a connected base or runners remains in front of the subject",
+    "one handle is held in each hand at the lower ribs",
+    "two continuous taut ropes or chains run from both handles forward to separate sled attachment points"
+  ],
+  "load_path_en": "Sled resistance travels through two taut lines into the handles and hands, through both flexed elbows and retracted shoulders, and into the braced torso and planted feet.",
+  "must_show_en": [
+    "both handles at the lower ribs with both elbows behind the torso",
+    "two separate taut lines connected from the handles to the sled",
+    "both feet grounded and both knees slightly bent",
+    "an upright standing row rather than a seated machine or rowing-ergometer posture"
+  ],
+  "must_not_show_en": [
+    "straight arms at the claimed top contraction",
+    "a seated bench, sliding rowing seat, or footplate",
+    "arms lifted outward like a reverse flye or pulled overhead like a pulldown",
+    "a disconnected cable, one missing handle, or a barbell"
+  ],
+  "confusion_set_en": [
+    "a seated cable row",
+    "a sled reverse flye",
+    "a standing cable row without a sled",
+    "a cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the row finish and the sled topology: both handles must touch the lower ribs, both elbows must be behind the torso, and two taut lines must connect forward to one sled. Keep both feet grounded and the torso upright so this cannot read as a reverse flye, pulldown, or seated row."
+}

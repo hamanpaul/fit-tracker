@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-triceps-press",
+  "slug": "lying-triceps-press",
+  "source_exercise_id": "Lying_Triceps_Press",
+  "display_name_zh": "EZ槓-三頭推舉(臥姿)",
+  "exercise_en": "lying triceps press",
+  "variant_en": "supine EZ-bar triceps press from behind the head to over the chest",
+  "phase_en": "bottom eccentric position with the EZ bar lightly touching or hovering just above the forehead, upper arms vertical, and elbows flexed",
+  "view_family": "side",
+  "view_description_en": "a clean side profile of one supine athlete on a flat bench, with the head at the right bench end, both feet at the left end, and the foreshortened EZ bar immediately above the forehead",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete lies supine on a flat bench with both feet planted and the head near the bench end",
+    "both upper arms stay nearly vertical and close to the torso while both elbows remain tucked and flexed",
+    "both forearms angle down toward the forehead as the hands control the bar without moving the upper arms"
+  ],
+  "equipment_cues_en": [
+    "one straight or EZ bar is held by both hands at a medium overhand grip with a near plate and a foreshortened far end",
+    "the bar enters the side-view depth above the forehead and stays separate from the face and neck",
+    "the flat bench supports the back and shoulders while the bar path is free above the body"
+  ],
+  "load_path_en": "Both hands control the bar through the flexed elbows and triceps toward the forehead, while the bench and planted feet stabilize the body",
+  "must_show_en": [
+    "the bar lightly touching or hovering above the forehead with both elbows flexed",
+    "both hands on one bar with both tucked elbows and vertical upper arms",
+    "the flat bench, both planted feet, and the foreshortened bar with its near plate"
+  ],
+  "must_not_show_en": [
+    "the bar remaining behind the crown as a behind-head extension",
+    "the bar resting on the chest like a bench press",
+    "a cable, dumbbell, or chest press machine",
+    "the bar crossing through the face or neck"
+  ],
+  "confusion_set_en": [
+    "a close-grip barbell triceps extension behind the head",
+    "a skullcrusher",
+    "a lying barbell chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clean side silhouette and do not invert the person: head and shoulders are at the right bench end, hips are centered, and two distinct bent legs finish in two separated planted feet at the left end. Place the foreshortened EZ bar immediately above the forehead, with both visible hands and flexed elbows; never place the bar at the chest, hips, or behind the head."
+}

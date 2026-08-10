@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "06-narrow-stance-squats",
+  "slug": "narrow-stance-squats",
+  "source_exercise_id": "Narrow_Stance_Squats",
+  "display_name_zh": "槓鈴-深蹲(窄站距)",
+  "exercise_en": "narrow stance barbell squat",
+  "variant_en": "barbell back squat with a three-to-six-inch toe-out stance",
+  "phase_en": "bottom position below parallel with the bar across the upper back and both hands gripping it",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the bar across the upper back, both hand contacts, close-set feet with toes out, and deeply flexed hips and knees",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete squats below parallel with both hips and knees flexed and the torso braced slightly forward",
+    "both feet remain only a few inches apart with toes turned slightly outward and both heels planted",
+    "both hands grip the bar outside the shoulders while the bar rests across the upper back behind the neck"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell rests across the upper back with both hands on the same bar",
+    "matching plate stacks are visible on both bar ends along one transverse axis",
+    "the bar stays behind the neck and follows the torso without passing through the head or spine"
+  ],
+  "load_path_en": "The bar loads the upper back, both hands stabilize it, and force travels through the braced torso, flexed hips and knees, and both narrow planted feet",
+  "must_show_en": [
+    "both hands on the bar across the upper back behind the neck",
+    "both feet visibly close together with toes slightly out and heels planted",
+    "a below-parallel squat with both hips and knees readable",
+    "both bar ends with balanced plate stacks"
+  ],
+  "must_not_show_en": [
+    "a front-rack bar position or a bar through the neck",
+    "a wide powerlifting stance or a split squat",
+    "a machine hack squat or leg press",
+    "a missing leg, hand, or plate stack"
+  ],
+  "confusion_set_en": [
+    "a wide stance back squat",
+    "a front squat",
+    "a narrow stance hack squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the narrow stance: both heels close together, toes slightly out, both knees and hips below parallel, bar behind the neck on the upper back, and balanced plates on both visible bar ends."
+}

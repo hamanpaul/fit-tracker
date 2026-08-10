@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-downward-facing-balance.png",
+  "image_sha256": "f269845658a4b358851ded3aab1ae828cd32cd3671f59bc60c885261c1a65867",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The prone figure balances with its abdomen on one round exercise ball, both hands forward on the floor, and both legs lifted behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two straight arms and hands, one continuous torso, two extended legs, and two raised feet with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders brace over straight elbows, the abdomen rests on the ball, the hips and knees stay extended, and the head faces down."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One large round ball visibly supports the abdomen; both palms contact the floor ahead and no second ball, bench, or platform appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low side view keeps the head, hands, ball, horizontal torso, lifted legs, and floor in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The abdomen and pelvis contact the ball while both hands and shoulders brace on the floor; both feet remain unsupported and elevated."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes both arms and hands, the ball-to-abdomen contact, both legs, and the two raised feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, plain background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the round ball, two forward hands, horizontal body, and both elevated feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached ball."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The abdomen-on-ball contact with both hands forward and both legs raised separates this from a ball plank, floor Superman, or rollout."
+    }
+  }
+}

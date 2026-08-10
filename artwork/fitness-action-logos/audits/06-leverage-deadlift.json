@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-deadlift.png",
+  "image_sha256": "111eb147d4d868c5473e6448d8ae37658e71fe97e94063318c2eb0fad64f23ed",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示胸口抬起的髖鉸鏈起始姿勢，雙手在腿旁低握把、雙腳落地，左右外側各有槓桿配重，三秒內可辨識槓桿式硬舉。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂與兩個握把接觸、雙腿和雙腳均完整可讀；兩膝與兩髖的左右輪廓未見缺肢或重複肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖膝同時屈曲、胸線保持抬起、脊柱輪廓沒有塌腰圓背；雙臂向下伸至低握把，肩肘腕排列合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右低握把各自連到外側獨立槓桿、近地樞軸與圓形配重，兩條路徑都在雙腿外側且沒有穿過小腿。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、兩個握把、槓桿樞軸、配重片和地面採一致三分之四正面投影，左右設備深度與角度互相匹配。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素可追蹤雙手至低握把、握把至槓桿和配重機架的兩條負重路徑；雙腳清楚接觸地面並承受髖膝驅動。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開雙臂、軀幹、左右腿與兩側槓桿，握把接觸點和雙腳沒有被配重或機架遮成不可讀。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器械、白底、無陰影和寬留白符合 owner reference 的單色動作圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留髖鉸鏈、雙低握把、兩側圓片與雙腳落地等硬舉識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素均無文字、槓鈴橫桿、彩色像素、漸層、影子或不規則生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "左右獨立低握把和外側槓桿配重清楚區別槓鈴或陷阱槓地面硬舉；直立設備支撐也不似槓桿深蹲。"
+    }
+  }
+}

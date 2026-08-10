@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-linear-acceleration-wall-drill.png",
+  "image_sha256": "a60cc7d7f53b3335a7e88cdb12455a428f4d918e9a9e6aac83bd66504b10a091",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示身體約 45 度斜靠單一垂直牆、雙手按牆、單膝抬高且另一腳落地，三秒內可辨識牆式直線加速訓練；128px 仍保留牆與膝驅動。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可辨兩個分開的手臂與牆面接觸點、軀幹、抬起的腿與承重腿，未見缺肢、多肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "承重腳、髖與頭形成斜直線，抬膝腿在髖膝屈曲，雙肘伸展向牆，接觸方向符合加速牆訓練。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "單一垂直牆是唯一支撐，兩個手掌接觸牆面且牆線連續到底；沒有第二面牆、機械或斷裂支撐。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體與垂直牆採同一側向略 3/4 投影，雙手和牆的接觸方向一致，無互相衝突的深度。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手向牆按壓，承重腳向地面施力，抬膝腿提供反平衡；兩個掌牆與一個足地接觸點在原尺寸可追溯。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條手臂在軀幹前方上下分離，抬膝與承重腿由白色切線分開，128px 仍可讀雙手、單膝與單腳。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角剪影、白底與節制白線；牆只保留一條簡化黑色支撐線，與徒手系列風格一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨斜靠牆、雙手按牆、一膝抬高與另一腳落地。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或背景雜物；牆線連續，人體輪廓無破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "斜直身體與雙手牆接觸區別背靠牆坐、登山者和自由高抬腿；沒有臀部貼牆或雙腳離地。"
+    }
+  }
+}

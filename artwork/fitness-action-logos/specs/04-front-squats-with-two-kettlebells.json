@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-squats-with-two-kettlebells",
+  "slug": "front-squats-with-two-kettlebells",
+  "display_name_zh": "壺鈴-前深蹲(雙壺)",
+  "exercise_en": "front squats with two kettlebells",
+  "variant_en": "deep front squat with two kettlebells racked at the shoulders",
+  "phase_en": "bottom position with both kettlebells resting in the front rack",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows two separate kettlebells at the shoulders, both elbows down, an upright torso, deep knee flexion, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the head and chest lifted between the two racked weights",
+    "both elbows point down and slightly forward while both hands hold the kettlebell handles near the shoulders",
+    "both hips and knees flex deeply with the knees pressing outward and the thighs below parallel",
+    "both feet are planted shoulder-width apart with the heels carrying the floor contact"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells have visible handles and rounded bodies, one continuously connected to each hand",
+    "both kettlebell bodies rest outside the upper chest at matching shoulder height and no barbell appears"
+  ],
+  "load_path_en": "Each kettlebell load travels through its hand, wrist, and forearm into the shoulder rack while the upright trunk transfers both loads through the hips, knees, and planted feet.",
+  "must_show_en": [
+    "two distinct racked kettlebells at the shoulders with both handles visible",
+    "an upright deep squat with knees out and both feet planted",
+    "both elbows and both hands kept separate from the torso"
+  ],
+  "must_not_show_en": [
+    "one kettlebell, dumbbells, a barbell, or a suitcase carry",
+    "weights hanging at the sides, overhead lockout, or a bent-over swing",
+    "a missing handle, merged kettlebells, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a barbell front squat",
+    "a single-kettlebell goblet squat",
+    "a double-kettlebell swing",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two kettlebells in a clear front rack: one rounded bell and handle at each shoulder, elbows down, upright below-parallel squat, and both heels planted. Do not replace them with a bar or dumbbells.",
+  "source_exercise_id": "Front_Squats_With_Two_Kettlebells"
+}

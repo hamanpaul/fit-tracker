@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-ez-bar-curl.png",
+  "image_sha256": "e3add4ad098744766876ab5ecae08150f7ed0913511e60048f7912992887b849",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a standing peak close-grip EZ-bar curl with the bent bar at shoulder level, forearms raised, elbows beside the ribs, and an upright no-swing torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head and torso, two distinct arms with two hands on the inner handles, two legs, and two separate planted feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain stationary and close to the torso while both elbows flex and the forearms curl upward; hips, knees, ankles, and feet form a stable upright chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous EZ-bar shaft runs through the two inner hand contacts to two aligned plate stacks; no band, cable, or disconnected implement is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, transverse bent bar, both plate stacks, and floor feet use one centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands lift the single bar through the flexed forearms and biceps, with the torso braced and both feet continuously contacting the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the two forearms and elbows distinct from the torso and leave both inner grips readable between the bar bends."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the approved bold rounded monochrome silhouette, featureless head, restrained white cuts, and generous square whitespace."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the upright body, shoulder-height bent bar, close grip, flexed arms, and planted stance remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no bands, text, numbers, arrows, color, gradient, shadow, bar through the face or neck, or malformed fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inner-handle bent EZ bar and pinned elbows distinguish this from a straight-bar curl, a hammer curl, and an upright row."
+    }
+  }
+}

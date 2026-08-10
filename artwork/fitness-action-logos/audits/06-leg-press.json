@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-press.png",
+  "image_sha256": "8b9442a0c17916b2aa040d04430097e370740d3decfc865dbcfde3a8a8ed0be7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示人體半躺在斜向靠背上，雙膝屈曲、雙腳同時踩在前方大腳踏板，踏板連接斜向滑軌，三秒內可辨識腿推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂、左右大腿、左右小腿與兩隻腳均能由白色間隔分開讀取，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙髖膝向胸口屈曲接近直角，雙踝抵住腳踏板；背部沿斜靠背支撐，沒有肩扛槓鈴或不可能的膝扭轉。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "大腳踏板與上方負重滑架連續，滑架沿兩條平行斜軌移動；座椅、靠背、底座與安全止擋均在人體路徑外。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "斜靠背、腳踏板、雙滑軌、配重圓片與人體採一致三分之四側偏正面透視，腳底接觸面方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "兩腳清楚接觸大腳踏板，推力由腳經膝髖傳至骨盆和背部，再由斜座椅承托；踏板未跨過膝部或漂浮。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開雙大腿、雙小腿、腳踏板和靠背，左右腳底與踏板的接觸輪廓均可辨識。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器材、白底、無陰影和寬留白符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留斜躺座椅、雙膝屈曲、雙腳踏板、大滑架與兩條斜軌等核心識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、槓鈴、腳踝滾輪、彩色像素、漸層、影子或不規則斷裂。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "斜靠背加雙軌滑架和大腳踏板明確區別站姿哈克深蹲；無脛墊接觸小腿，也不像腿屈伸或坐姿提踵。"
+    }
+  }
+}

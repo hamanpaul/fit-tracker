@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-squat-jerk.png",
+  "image_sha256": "65687c32858fd0445934336afd12bb3e70d72427605ba67d4ef43cf586c02046",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a shoulder-width bar locked overhead, both elbows extended, the head between the arms, and a deep symmetrical full squat with both feet planted on one line."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two locked arms and hand contacts, two deeply flexed legs with separate knees, and two distinct planted feet; no limb duplication or omission is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are straight overhead, both hips sit below the knees in the catch, both knees track over the feet, and both ankles connect coherently to the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar joins both shoulder-width hand contacts and matching plate stacks at both ends, centered over the mid-foot with no floating equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead transverse bar, paired plates, locked arms, symmetrical torso, and same-line feet share one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the overhead shaft through locked arms into the upright torso, and the deeply flexed hips and knees transfer the load through both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White clearance keeps the head between the arms and below the shaft, while separate knee, shin, and foot contours preserve the symmetric squat."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner style's heavy rounded black silhouette, featureless head, restrained white cuts, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the shoulder-width overhead bar, locked arms, deep symmetric squat, same-line feet, and paired plates remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome barbell and body shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or disconnected plates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder-width grip and same-line symmetric full squat distinguish this overhead catch from a split jerk, a wide-grip overhead squat, or a full snatch."
+    }
+  }
+}

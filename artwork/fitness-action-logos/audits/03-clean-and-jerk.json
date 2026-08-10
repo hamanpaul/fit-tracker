@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-and-jerk.png",
+  "image_sha256": "624005c26c1009a75513fd87e4bc61aace9c4cc6f86b27b1b6659f85ded4164c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px silhouette clearly shows an overhead bar with locked arms and a split receiving stance, the defining jerk phase after the clean."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two extended arms with two hand contacts, two legs in front/rear positions, and two separate feet without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form a locked overhead chain, the front knee flexes over the front foot, the rear leg extends back, and the torso stays braced between them."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The single straight bar connects continuously to both matching plate stacks and both hands; it stays above and separate from the head and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead shaft and plate stacks use one coherent frontal three-quarter treatment, aligned with the body's split stance and both hand positions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly support the overhead bar, the locked arms continue into the torso, and the front and rear feet provide the two-point receiving base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The head remains clear below the shaft, white gaps distinguish both arms, and the staggered legs retain separate knee, shin, and foot contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual image uses solid black rounded geometry, featureless head, restrained white cuts, clean white field, and centered margins consistent with the supplied owner style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the inspected 128px reduction the overhead bar, split feet, raised arms, and bent front knee remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, caption, border, color, gradient, shadow, scenery, watermark, malformed glyph, or broken plate edge appears in the actual PNG."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clearly split front/rear feet separate this from a parallel-foot strict press or push press, while the bar overhead separates it from a clean-only front-rack catch."
+    }
+  }
+}

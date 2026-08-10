@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-jerk.png",
+  "image_sha256": "4dafbccfee9ae30231ebaab851e7e9ba657a7b5656c6af96250f54f94e97ef1a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one kettlebell locked overhead, a pronounced receiving squat beneath it, both feet planted without a split, an upright torso, and a separate free arm; it reads as a one-arm kettlebell jerk."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two deeply bent legs, and two feet are visible with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm reaches a vertical lockout beside the head, the hips and knees are deeply flexed in a compact receiving squat, and both ankles remain aligned over planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The single rounded kettlebell body and loop handle connect to the locked loaded hand; the weight stays above and outside the head with no second kettlebell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, vertical kettlebell path, head clearance, and planted feet use one consistent projection with no split-stance depth contradiction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The overhead load path is continuous from kettlebell through the loaded hand, wrist, elbow, and shoulder while the receiving dip transfers force through both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the locked arm, round head, free arm, two knees, and two feet distinct in the compact squat silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the series black rounded silhouette, featureless round head, simplified kettlebell, restrained white separations, plain white field, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead kettlebell, deep two-knee receiving squat, two planted feet, and separate free arm remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, border, disconnected weight, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The deeper receiving squat and no-split overhead catch distinguish this from a strict military press, shallow push press, clean and jerk, and snatch."
+    }
+  }
+}

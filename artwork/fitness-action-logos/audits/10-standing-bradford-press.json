@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-bradford-press.png",
+  "image_sha256": "8b34416417aed6b91444e13a00503079060ed3e4a0fd4b3fee64bfc7c00b6f25",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing barbell Bradford transition: the loaded bar is visibly above and just behind the crown with a clear white gap, both elbows bent, and no lockout; the above-crown transition remains visible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two upper arms, two bent forearms, both hand contacts, two legs, and two feet are complete without extra or fused anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain visibly partially bent below the elevated shaft, the bar stays clear of the head and neck, and hips, knees, and ankles remain stacked without dip, squat, or split."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse bar joins symmetric left and right plate stacks and both hand contacts; the shaft sits behind the head rather than becoming a cable or separate implements."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, paired plate stacks, centered body, head clearance, and bilateral floor contacts share a consistent rear-oriented frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands guide the loaded shaft above the crown through the transition, with a visible white clearance from the neck/head; both feet provide the stationary base without leg drive."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white gap separates the head and neck from the elevated shaft, both bent elbows and hands are outlined, and both plate stacks remain fully readable without bar-through-head or neck contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px icon uses the owner series silhouette weight, rounded plates, featureless head, minimal white separations, white background, and safe square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded bar, symmetric plates, bent elbows, head clearance, and static stance remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, stray marks, malformed plates, floating bar, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar above the crown with clear clearance and bent elbows distinguishes the Bradford transition from a locked-out overhead press or static behind-neck press; the upright legs and absent dip avoid push-press, jerk, and split confusions."
+    }
+  }
+}

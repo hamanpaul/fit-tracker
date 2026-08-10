@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-clean-and-jerk",
+  "slug": "one-arm-kettlebell-clean-and-jerk",
+  "source_exercise_id": "One-Arm_Kettlebell_Clean_and_Jerk",
+  "display_name_zh": "壺鈴-挺舉(單手)",
+  "exercise_en": "kettlebell clean and jerk",
+  "variant_en": "one-arm kettlebell clean and jerk",
+  "phase_en": "overhead receiving position after the kettlebell has been cleaned to the shoulder and driven overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with one kettlebell locked overhead, an upright torso, and a shallow receiving dip",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the kettlebell arm is fully extended overhead while the torso stays upright",
+    "both knees are softly flexed in the receiving dip and both feet remain planted",
+    "the free arm stays separate from the loaded arm and the head remains clear of the weight"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held by one hand in a firm overhead lockout",
+    "the kettlebell handle, hand, forearm, and shoulder form a continuous vertical load line",
+    "the weight is overhead in front of the head rather than resting at the shoulder"
+  ],
+  "load_path_en": "The kettlebell is received from a shoulder rack and driven through the loaded hand, wrist, elbow, and shoulder to an overhead lockout, while the dip and drive transfer force through both planted feet.",
+  "must_show_en": [
+    "one kettlebell locked overhead in one straight arm",
+    "a shallow receiving knee dip under the weight with an upright torso",
+    "both feet planted and the head clear behind the forearm"
+  ],
+  "must_not_show_en": [
+    "a kettlebell remaining only in the shoulder rack",
+    "a strict no-leg press or a two-arm overhead press",
+    "a split stance, a barbell, or a weight passing through the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell jerk",
+    "a one-arm kettlebell push press",
+    "a one-arm kettlebell snatch",
+    "a one-arm kettlebell military press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show only the single overhead receiving phase, with a slight knee dip and an implied shoulder-rack-to-overhead drive; keep the kettlebell, arm, and body load path continuous and do not add motion arrows or a second pose."
+}

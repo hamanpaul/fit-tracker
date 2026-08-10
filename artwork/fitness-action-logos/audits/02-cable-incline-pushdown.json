@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-incline-pushdown.png",
+  "image_sha256": "8415821dc8aa9f5bb78462f19af54ae86332570690cd330266e35bed01f24cf1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a person supported along an incline bench with both straight arms overhead holding one bar attachment connected to a high pulley."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two straight arms/hands, two bent legs, and two anchored feet are visible without extra or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms remain extended overhead, the shoulders follow the bench line, hips/back contact the incline support, and both knees/ankles are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley behind the bench connects through one taut cable to a single straight bar held by both hands; the incline bench has a stable frame and support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The coherent side view keeps bench, body, overhead bar, high pulley, cable, and feet in one perspective; the cable stays clear of the face."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the same bar, the bar connects to the high-pulley cable, upper back/hips contact the incline bench, and both feet remain anchored."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The side silhouette preserves both hands on the bar, both straight arms, bench contact line, cable, pulley, and both foot contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the approved monochrome rounded pictogram, white background, restrained white separations, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the incline bench, overhead bar, straight-arm silhouette, high pulley, and cable remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, low pulley, barbell plates, bent-elbow pressdown, color, shadow, arrow, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline-supported straight-arm overhead bar and high cable distinguish this from cable pullover, incline triceps extension, and standing straight-arm pulldown."
+    }
+  }
+}

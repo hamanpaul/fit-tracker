@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-palm-up-barbell-wrist-curl",
+  "slug": "seated-palm-up-barbell-wrist-curl",
+  "source_exercise_id": "Seated_Palm-Up_Barbell_Wrist_Curl",
+  "source_index": 13,
+  "batch": 9,
+  "display_name_zh": "槓鈴-腕彎舉(坐姿掌心朝上)",
+  "exercise_en": "seated palms-up barbell wrist curl",
+  "variant_en": "bilateral supinated barbell wrist curl",
+  "phase_en": "top wrist-curl contraction with both palms facing up",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a slight side angle so both palms, forearms on thighs, knees, and both ends of the transverse bar are visible",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the subject sits on a flat bench with both feet planted slightly wider than the shoulders",
+    "both forearms rest along the upper thighs with both palms facing up",
+    "the front of both wrists extends over the knee edges while the elbows and forearms stay anchored",
+    "only the wrists flex to raise the bar while the torso remains leaned forward and still"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held with both hands at a shoulder-width palms-up grip",
+    "the bar spans both hands transversely with matching ends or plates aligned on one shaft",
+    "the flat bench supports the hips and the thighs support both forearms"
+  ],
+  "load_path_en": "The transverse barbell loads both supinated hands and wrists; both forearms transfer the load into the supported thighs, while the bench, pelvis, and planted feet stabilize the seated position.",
+  "must_show_en": [
+    "both hands gripping the same bar with palms facing up",
+    "both forearms supported on the upper thighs",
+    "both front wrists over the knees at the raised contraction",
+    "both bar ends aligned in the same three-quarter perspective"
+  ],
+  "must_not_show_en": [
+    "palms facing down or a reverse-grip mismatch",
+    "elbows lifting like a barbell biceps curl",
+    "one hand missing or a single dumbbell replacing the bar",
+    "a floating bar that does not contact both hands"
+  ],
+  "confusion_set_en": [
+    "a seated palms-down barbell wrist curl",
+    "a barbell biceps curl",
+    "a seated dumbbell wrist curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both hands and both bar ends visible while preserving the 3/4 projection; keep the forearms anchored to the thighs so the movement is isolated at the wrists."
+}

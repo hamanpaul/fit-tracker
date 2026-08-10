@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing hip circles, specifically the single-leg supported hip-circle position.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-circle hold with the unsupported knee lifted to hip height and opened to the side from three-quarter front view showing one hand on a vertical support, one planted balance foot, and the opposite knee lifted at roughly ninety degrees and opened outward. The body must be anatomically coherent and mechanically believable. Body mechanics: the support hand contacts a vertical post while the torso remains upright, one support foot stays planted under the hip, the opposite knee is lifted near hip height at about ninety degrees, and the lifted thigh opens outward to show the hip-circle path without a squat or jump. Equipment geometry: one simple vertical support post is held by one hand, the support is separate from the body and reaches the floor, and no weights, cable, bench, or second support are present. Load and contact path: Body weight travels through the single planted foot and the supporting hand stabilizes balance on the post while the raised hip moves the free leg through its circle.
+
+Identity cues that must remain visible: one planted foot and one lifted knee at hip height, the outward-opened thigh and ninety-degree knee position, one hand visibly holding a vertical support, and an upright body with no external load. The icon must be recognizable as a standing hip circles within three seconds and must not be confused with a standing hip flexor stretch, a standing side leg raise, and a standing high-knee balance.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted in a squat or lunge, a side leg raise with a straight knee, a cable, dumbbell, barbell, or bench, and a high-knee jump or a seated hip exercise; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the hip-circle phase readable: one hand holds a vertical post, one foot balances on the floor, and the opposite knee is raised near hip height and opened outward. Keep the knee bent and the torso upright; do not draw a straight-leg side raise.

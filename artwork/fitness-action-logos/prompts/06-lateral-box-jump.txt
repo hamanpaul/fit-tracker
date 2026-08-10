@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lateral box jump, specifically the two-foot lateral box jump.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-flight with both feet clearing the box before a two-foot landing from a three-quarter front side angle with the box directly beside the athlete's lateral travel path. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays braced while traveling sideways toward the box, both knees are tucked and both feet descend together toward the box top, and both arms balance the jump and remain clear of the box. Equipment geometry: a solid rectangular plyometric box sits directly beside the lateral travel path, the box has one clear flat top landing surface and four stable sides, and both feet pass over the box toward its center without intersecting its edges. Load and contact path: The athlete pushes from the floor and will receive landing force through both feet into the stable box top; the box remains grounded beneath the landing.
+
+Identity cues that must remain visible: the rectangular box and its flat top surface, both feet visibly clearing the box in the same jump, and a horizontal sideward trajectory toward the box. The icon must be recognizable as a lateral box jump within three seconds and must not be confused with a vertical box jump, a lateral bound, and a step-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a vertical box jump with the box directly in front, a one-foot step-up or a seated pose, feet or knees drawn through the box, and a box replaced by a cone or platform fragment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the box a single solid obstacle beside the athlete, keep both feet above its top on the same lateral jump, and omit every extra prop.

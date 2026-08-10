@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-sumo-deadlift-with-bands.png",
+  "image_sha256": "3eaff73d2360841f5c6a94b8bee38eaa1819e543ded0a73c4bc4369b7eb4bfd1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a very wide turned-out sumo setup, a grounded loaded bar, hands inside the knees, and two diagonal resistance bands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with hands, two bent legs, and two separate feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are low, knees track outward over the turned-out feet, and straight arms hang beneath the shoulders in a coherent setup."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar carries matching plate stacks, both hands grip its shaft inside the knees, and one band path runs from each sleeve toward a foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, transverse bar, plates, feet, and both bands share one centered three-quarter-front pictogram projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are planted, both hands contact the grounded bar, and the two taut bands visibly terminate at the rear halves of the feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arms, hands, knees, feet, plate edges, and the two band segments readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white cuts, and plain monochrome background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the wide stance, grounded bar, matching plates, and two diagonal bands."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, speed marks, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two visible bar-to-foot bands distinguish this setup from a standard sumo deadlift, chain-loaded sumo deadlift, and banded squat."
+    }
+  }
+}

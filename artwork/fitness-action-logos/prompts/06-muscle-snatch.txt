@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell muscle snatch, specifically the wide-grip barbell muscle snatch from mid-thigh to overhead without a rebend.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the overhead lockout after the pull, with the legs straight and the bar balanced over the crown from a three-quarter front view showing the wide barbell grip, straight legs, upright torso, both extended arms, and matching plates on one transverse axis. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands tall after hip, knee, and ankle extension with both feet planted at a stable stance, both arms are fully extended overhead with a wide grip and the elbows remain locked without a catch squat, and the bar sits above the crown while the torso stays vertical and the knees do not rebend. Equipment geometry: one straight barbell is held with both hands in a wide overhand grip above the head, matching plate stacks are visible on both bar ends along one transverse axis, and the bar remains above and clear of the skull with no cable or machine connection. Load and contact path: The bar transfers through both hands and locked elbows into the shoulders and braced torso, while the earlier leg and hip drive terminates through both feet.
+
+Identity cues that must remain visible: both hands on one wide barbell with both arms locked overhead, straight legs and a tall torso rather than a receiving squat, and both bar ends with balanced plate stacks above a clear head. The icon must be recognizable as a barbell muscle snatch within three seconds and must not be confused with a full squat snatch, a barbell overhead press, and a barbell high pull.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a deep catch squat or rebent knees of a squat snatch, a narrow-grip overhead press with no pull phase, the bar passing through the head or neck, and unequal plate stacks or a missing arm; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make this a muscle snatch lockout: wide grip, both arms straight overhead, both legs straight, no catch squat, and balanced plates on both bar ends above the clear head.

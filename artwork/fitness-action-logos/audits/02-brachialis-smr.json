@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-brachialis-smr.png",
+  "image_sha256": "45ba1848d81a672d85528311a24419e87023af642948fc17046de92ea7da98b4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a side-plank-like body elevated over a cylindrical roller positioned under the outer upper arm, identifying the brachialis self-myofascial release."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, side-lying trunk, supporting arm, the release-side upper-arm contour, and two aligned legs/feet are visible without extra or missing major body segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The supporting elbow/shoulder stack is plausible, the hips are lifted in a straight trunk-to-leg line, and both feet are aligned with natural ankle angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One cylindrical foam roller lies horizontally on the floor and its visible end sits directly beneath the outer upper arm; no dumbbell or other equipment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, floor, and roller share a coherent side perspective; the roller does not pass through the elbow, forearm, or torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The supporting forearm/hand and both feet contact the floor while the outer upper arm loads onto the roller and the hips remain slightly elevated."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The roller end, supporting arm, head, torso, two feet, and the upper-arm contact zone remain readable despite side-view overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved black rounded silhouette, restrained white separation lines, white background, square crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the side-plank-like body and the distinct circular roller end under the upper arm remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, shadow, decorative object, malformed glyph, or floating roller appears in the original pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible roller under the outer upper arm distinguishes this from a normal side plank, biceps curl, or generic floor stretch."
+    }
+  }
+}

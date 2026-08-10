@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-rear-delt-row",
+  "source_exercise_id": "Barbell_Rear_Delt_Row",
+  "slug": "barbell-rear-delt-row",
+  "display_name_zh": "槓鈴-後三角划船",
+  "exercise_en": "barbell rear delt row",
+  "variant_en": "wide-grip bent-over barbell rear-delt row with flared elbows",
+  "phase_en": "the contracted top position with the torso near parallel to the floor and the bar pulled toward the upper chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the wide bar grip, near-parallel torso, flared elbows, and bar at the upper chest",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet are planted with knees only slightly bent and the torso hinged near parallel to the floor",
+    "both elbows flare outward perpendicular to the torso as the upper arms pull back",
+    "the spine keeps its natural arch and the arms act as hooks without a biceps curl"
+  ],
+  "equipment_cues_en": [
+    "a straight loaded barbell spans both hands in a wide overhand grip",
+    "the bar travels toward the upper chest with both plate ends level",
+    "the hands remain wide and the bar stays below the shoulder line until the pull"
+  ],
+  "load_path_en": "The bar loads both hands while the hinged hips and planted feet stabilize the torso and the flared elbows drive the rear-delt row.",
+  "must_show_en": [
+    "a near-parallel bent-over torso with a flat back",
+    "wide hands and elbows flared out to form a rear-delt T shape",
+    "a loaded barbell pulled toward the upper chest"
+  ],
+  "must_not_show_en": [
+    "a narrow elbow row, upright row, shrug, or standing curl",
+    "the torso upright or the elbows tucked tightly to the ribs",
+    "a rounded back, bar through the torso, or missing plate end"
+  ],
+  "confusion_set_en": [
+    "a barbell bent-over row",
+    "a barbell upright row",
+    "a dumbbell rear-delt raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the wide-grip rear-delt identity: torso near parallel, elbows flared outward into a T, bar drawn to the upper chest, and no tucked cable-row or upright-row geometry."
+}

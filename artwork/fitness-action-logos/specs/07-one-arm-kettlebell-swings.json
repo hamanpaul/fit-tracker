@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-swings",
+  "slug": "one-arm-kettlebell-swings",
+  "source_exercise_id": "One-Arm_Kettlebell_Swings",
+  "display_name_zh": "壺鈴-擺盪(單手)",
+  "exercise_en": "kettlebell swing",
+  "variant_en": "one-arm kettlebell swing",
+  "phase_en": "forward swing at chest height with the hips extended and the loaded arm reaching forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a single kettlebell in front of the chest, a tall hip extension, and both feet planted",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips are extended after a hinge while the knees remain softly unlocked",
+    "the torso is tall and braced with both feet planted at a stable stance",
+    "the loaded arm reaches forward with a relaxed elbow while the free arm stays separate"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is gripped by one hand in front of the chest",
+    "the kettlebell follows a forward pendulum path from between the legs to chest height",
+    "the handle, hand, and shoulder remain connected without an overhead lockout"
+  ],
+  "load_path_en": "The kettlebell swings from the backswing between the legs through the loaded hand and shoulder as hip extension transfers force from both planted feet; the weight floats forward at chest height without an arm press.",
+  "must_show_en": [
+    "one kettlebell in a forward chest-height swing",
+    "hip extension with a tall torso and both planted feet",
+    "one reaching loaded arm and a clearly separate free arm"
+  ],
+  "must_not_show_en": [
+    "an overhead snatch or a shoulder-rack clean",
+    "a deep squat, a static front raise, or a two-handed kettlebell",
+    "a kettlebell disconnected from the hand or a rounded collapsed torso"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell clean",
+    "a one-arm kettlebell snatch",
+    "a one-arm kettlebell row",
+    "a dumbbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Because the source record provides no exercise instructions, use the conventional one-arm swing contract: one chest-height forward pendulum, hip-driven extension, both feet planted, and no rack or overhead phase."
+}

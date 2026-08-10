@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing Olympic plate hand squeeze, specifically the two-plate rim-pinch hold at the sides.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top grip hold with one weight plate pinched by the rim in each hand from three-quarter front view showing one plate hanging from each hand by its rim, both arms extended at the sides, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the feet shoulder-width apart, both arms hang at the sides with the elbows extended, both shoulders remain level while the fingers pinch the plate rims, and the hips, knees, ankles, and feet stay stable during the static grip. Equipment geometry: one round Olympic weight plate is held by its outer ridge in each hand, the two plates hang separately at the sides with the fingers visibly contacting their rims, and neither plate has a bar through it and no dumbbell handle replaces the rim grip. Load and contact path: Each plate loads the pinching fingers and hand through the extended arm into the shoulder while the upright trunk and both feet provide the stable base.
+
+Identity cues that must remain visible: two distinct weight plates held by their rims, both hand and finger contacts at the plate edges, straight arms at the sides and an upright torso, and both planted feet and no other equipment. The icon must be recognizable as a standing Olympic plate hand squeeze within three seconds and must not be confused with a standing dumbbell farmer hold, a standing dumbbell lateral raise, and a barbell plate front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells held by handles or a barbell through the plates, plates pressed overhead or raised in a lateral raise, one missing plate or a plate floating away from the hand, and a curl, shrug, lunge, or seated grip; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the Olympic-plate identity: one round plate in each hand, fingers pinching the outer rims, plates hanging at the sides, and no handles or bar through them. Keep the elbows straight and the hold static.

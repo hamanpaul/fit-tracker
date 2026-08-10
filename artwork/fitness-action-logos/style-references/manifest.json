@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "provided_by": "project-owner",
+  "provided_at": "2026-08-09",
+  "source_directory": "/mnt/d/Health-PIC",
+  "role": "style-only",
+  "files": [
+    {
+      "file": "01-deadlift.png",
+      "sha256": "df521f883ab3fe4b06049f4fe5e79ffc95b05d377ac15591a51f7934523aed0c"
+    },
+    {
+      "file": "02-bent-over-row.png",
+      "sha256": "7bec4e1d748fa9f6f264171b5de63bf8f378d3ffbd792c71bb9f6ba37e30bff5"
+    },
+    {
+      "file": "03-pull-up.png",
+      "sha256": "6c29470e1bd56d7c8bb5b7151a44ede77976ef53e2807f58bbf4d5abd8e91cfa"
+    },
+    {
+      "file": "04-lat-pulldown.png",
+      "sha256": "75a87f0662878294798aba198ae27e4652ff45d769f69e720e5cf41880112d29"
+    },
+    {
+      "file": "05-seated-row.png",
+      "sha256": "b05cb3abd6c7bd197c569d77e04658cfc12abf44d507a2eecd3080338cee1d46"
+    },
+    {
+      "file": "06-bench-press.png",
+      "sha256": "a2cc72fe5de32ed57a853aae378b11705f3330fe4ca39960a1a0b724be6083d4"
+    },
+    {
+      "file": "07-back-squat.png",
+      "sha256": "fc68055f6e30940bc645a4fd44be1b5ba6175f7dabbb69c4dc769c0e2d9222e9"
+    }
+  ],
+  "known_counterexample": {
+    "file": "04-lat-pulldown.png",
+    "defect": "The bar is behind the neck; do not copy this movement geometry."
+  }
+}

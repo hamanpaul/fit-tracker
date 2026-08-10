@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upright-barbell-row.png",
+  "image_sha256": "d8abb346b31e32526f5c0705532a7c9f73dbce319ae9b3dcf1ffc7c14135c1b9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the standing figure pulls one loaded barbell close to the upper chest with both elbows visibly higher than the hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two shoulders and arms, two hands, both bar ends with plates, two legs, and two feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows rise outward above the forearms, wrists stay below the bar, the torso remains upright, and both knees and feet stay stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands connect to one continuous horizontal bar with symmetric plates and collars at both ends; no cable or support is attached."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front three-quarter body, bar, symmetric plates, high elbows, and planted feet remain in one coherent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The barbell load travels through both overhand hands and raised elbows into the shoulders while both feet stabilize the upright stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and both hands from the bar; bar shaft, collars, plates, and elbows stay readable in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the canonical rounded black silhouette, restrained white anatomy lines, featureless head, and white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the loaded bar, both plates, high-elbow pull, upright torso, and planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected plate, malformed glyph, or extra limb appears at either resolution."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high elbows and barbell near the upper chest distinguish this from an overhead press, front raise, curl, and bent-over row."
+    }
+  }
+}

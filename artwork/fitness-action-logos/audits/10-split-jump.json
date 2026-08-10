@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-jump.png",
+  "image_sha256": "22344503ea30eb6257b3ac447bf783ea8bea425a1b00cb8d6d8012591a5f95af",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show an upright body airborne above a clear white gap, both knees bent, both feet together beneath the hips, and both arms swinging; this is the split-jump transition."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head and torso connect to two distinct swinging arms, two bent legs, and two separate foot contours touching together in the air; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed in a compact airborne tuck, both shoulders and elbows form readable arm-swing chains, and both ankles connect to the paired feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or floor mark is present; only the human body appears against a plain white background with a visible airborne gap below the feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, paired legs, arms, and airborne placement share one coherent three-quarter-front projection with no inserted equipment or incompatible depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly clear of the floor during the transition, so no foot carries current load; the bent legs show the preceding two-leg takeoff and preparation to land."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white cut separates both lower legs and feet, while the arm silhouettes and knee bends remain distinct despite the compact airborne pose."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black pictogram, featureless head, restrained white separation, plain background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the upright torso, swinging arms, paired bent legs, together feet, and white airborne gap remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only clean monochrome human shapes with no text, floor line, shadow, border, gradient, stray mark, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet are together and airborne beneath the upright torso, distinguishing this transition from a static split squat, separated-feet jumping lunge, or jump squat landing."
+    }
+  }
+}

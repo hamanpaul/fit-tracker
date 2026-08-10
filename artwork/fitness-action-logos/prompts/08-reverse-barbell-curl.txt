@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse barbell curl, specifically the standing pronated-grip barbell curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the bar at shoulder level and the elbows kept beside the torso from a three-quarter front view that shows the upright torso, both bent elbows, the bar at shoulder height, and both hands with palms-down geometry. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the head and neck connected, both upper arms remain close to the torso while both elbows flex, and both feet stay shoulder-width and planted while only the forearms curl. Equipment geometry: one straight barbell spans both hands at shoulder height with balanced plates. Load and contact path: Both hands support the bar through the flexed forearms while the upper arms stay fixed and the load transfers through the upright torso into both planted feet.
+
+Identity cues that must remain visible: the bar at shoulder level, both elbows pinned near the torso with both forearms flexed, and a straight barbell and both planted feet. The icon must be recognizable as a reverse barbell curl within three seconds and must not be confused with a regular supinated barbell curl, a reverse triceps extension, and a barbell front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: palms-up supinated grip or elbows swinging forward, a bar passing through the hands, arms, or neck, and a shoulder raise, front raise, or missing forearm; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a readable palms-down reverse grip and keep both upper arms stationary beside the torso so the curl is not mistaken for a front raise.

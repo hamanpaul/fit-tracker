@@ -1,0 +1,43 @@
+{
+  "id": "04-groin-and-back-stretch",
+  "slug": "groin-and-back-stretch",
+  "display_name_zh": "徒手-腹股溝與背部伸展",
+  "exercise_en": "groin and back stretch",
+  "variant_en": "seated butterfly groin and back stretch with a forward curl",
+  "phase_en": "forward-curl position with the soles together and elbows touching the inner thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front seated view that shows the soles together, knees open, fingers interlocked behind the head, and elbows pressing the inner thighs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on the floor with both soles together and both knees open symmetrically",
+    "both fingers interlock behind the head while both elbows move to the inside of the thighs",
+    "the spine curls forward from the hips and the head stays aligned with the torso without collapsing sideways",
+    "the pelvis and both feet remain grounded while the inner thighs receive the stretch"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor is the only support surface",
+    "both hands remain behind the head with fingers interlocked rather than reaching for a prop",
+    "the soles, pelvis, and floor contact form one stable seated base"
+  ],
+  "load_path_en": "The floor supports the pelvis and both feet while the interlocked hands stabilize the head and the forward trunk curl brings both elbows into the inner-thigh stretch.",
+  "must_show_en": [
+    "a seated butterfly position with both soles touching and knees open",
+    "both hands interlocked behind the head and both elbows inside the thighs",
+    "a controlled forward back curl with the pelvis and feet on the floor"
+  ],
+  "must_not_show_en": [
+    "a standing groin stretch, wide straddle fold, lunge, frog stretch, or unsupported sit-up",
+    "hands on the floor, one knee missing, crossed legs, or a twisted torso",
+    "a bench, band, ball, cable, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a butterfly stretch",
+    "a seated hamstring stretch",
+    "a frog stretch",
+    "a sit-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the groin and back stretch curl: both soles touch, both knees open, fingers interlock behind the head, and both elbows press the inner thighs as the torso curls forward. Keep the pelvis grounded and do not add equipment.",
+  "source_exercise_id": "Groin_and_Back_Stretch"
+}

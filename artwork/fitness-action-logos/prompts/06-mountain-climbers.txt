@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a mountain climbers, specifically the alternating high-plank mountain climber.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-switch with one knee driven under the hip and the opposite leg extended back from a clean side view showing both hands under the shoulders, one knee tucked under the torso, the other leg long to the toes, and a level plank line. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete holds a high plank on both straight arms with both palms planted under the shoulders, one knee drives forward beneath the hip while the opposite leg extends straight back to a pointed toe, and the head, shoulders, hips, and extended leg form one braced line without a sagging pelvis. Equipment geometry: no external equipment is used; both hands and both toes are the visible floor contact points. Load and contact path: Both palms and the extended toe transfer bodyweight into the floor while the tucked knee cycles forward under the braced trunk.
+
+Identity cues that must remain visible: both palms planted under the shoulders, one knee clearly under the hip and the other leg extended back, and both toe contact or toe-point contours with a stable high-plank spine. The icon must be recognizable as a mountain climbers within three seconds and must not be confused with a high-plank hold, a burpee plank, and a quadruped bird-dog.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both knees tucked at once or a kneeling posture, a push-up bottom position with both legs straight, dumbbells, sliders, a bench, or a crawling animal shape, and a missing hand, arm, leg, or toe contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the side silhouette unmistakable while using a slightly elevated three-quarter side angle: both hands must be independently visible under the shoulders as two staggered planted palms and two separate straight arms, one knee compressed under the hip, the opposite leg fully extended to the toes, and a straight braced plank line; never hide the far hand behind the near arm or torso.

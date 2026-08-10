@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-lateral-raise",
+  "slug": "side-lateral-raise",
+  "source_exercise_id": "Side_Lateral_Raise",
+  "source_index": 28,
+  "batch": 9,
+  "display_name_zh": "啞鈴-側平舉",
+  "exercise_en": "side lateral raise",
+  "variant_en": "standing bilateral dumbbell lateral raise",
+  "phase_en": "top bilateral lateral raise with both dumbbells at shoulder height",
+  "view_family": "front",
+  "view_description_en": "a direct front view of the standing subject with both arms spread to shoulder height, both separate dumbbells visible, and both feet below",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands upright with both feet planted and the torso stationary",
+    "both arms abduct to shoulder height with a small bend at each elbow",
+    "both hands tilt slightly forward as if pouring water from a glass",
+    "the hips, knees, and torso stay still without swinging or shrugging"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the two loads separated at the sides",
+    "no bench, cable, barbell, or machine attachment connects the dumbbells"
+  ],
+  "load_path_en": "Each dumbbell loads one hand through its slightly bent arm into the corresponding shoulder, while both planted feet and the braced torso stabilize the standing base.",
+  "must_show_en": [
+    "two separate dumbbells, one in each hand",
+    "both arms extended laterally at shoulder height",
+    "slightly bent elbows and hands tilted forward",
+    "both planted feet and a clearly standing torso with no bench"
+  ],
+  "must_not_show_en": [
+    "a seated subject or a bench",
+    "both arms reaching forward like a front raise",
+    "bent elbows pulling the weights into a shoulder press",
+    "one dumbbell missing or a swinging torso"
+  ],
+  "confusion_set_en": [
+    "a seated dumbbell lateral raise",
+    "a standing dumbbell front raise",
+    "a standing dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the standing feet and full lower body visible with no bench; preserve two separate shoulder-height dumbbells, slight pouring-hand tilt, and a motionless torso to distinguish this from the seated variant and front raise."
+}

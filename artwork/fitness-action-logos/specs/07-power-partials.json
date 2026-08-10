@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-partials",
+  "slug": "power-partials",
+  "source_exercise_id": "Power_Partials",
+  "display_name_zh": "啞鈴-爆發半程",
+  "exercise_en": "dumbbell power partials",
+  "variant_en": "standing dumbbell lateral-raise partials",
+  "phase_en": "the top partial with both dumbbells raised laterally to shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of an upright subject holding two dumbbells out to the sides at shoulder height",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands upright with both feet planted about shoulder-width apart",
+    "both arms remain straight and lift laterally to shoulder height while the torso stays stationary",
+    "both palms face down with the little fingers slightly higher than the thumbs"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand with the handles aligned to the forearms",
+    "both dumbbells remain level with the shoulders and clear of the torso",
+    "there is no barbell or cable"
+  ],
+  "load_path_en": "Each dumbbell load travels through a straight hand, wrist, and arm into its shoulder while the stationary torso and planted feet resist trunk sway.",
+  "must_show_en": [
+    "two distinct dumbbells held at the sides at shoulder height",
+    "both arms straight and laterally abducted",
+    "an upright stable stance with the torso not swinging"
+  ],
+  "must_not_show_en": [
+    "a front raise, upright row, bent-elbow curl, or dumbbell fly on a bench",
+    "one missing dumbbell, alternating arms, or a barbell",
+    "shrugging, leaning, or weights hanging at the thighs"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a dumbbell front raise",
+    "an upright row",
+    "a dumbbell fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the source cue literal: two separate dumbbells, straight arms held out to shoulder height, palms down with slightly higher little fingers, and a completely stationary upright torso."
+}

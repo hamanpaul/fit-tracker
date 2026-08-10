@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing dumbbell triceps extension, specifically the two-hand single-dumbbell overhead extension.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top lockout with one dumbbell held overhead by both hands from three-quarter rear view showing one shared dumbbell above the crown, both hands on it, elbows close to the head, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet shoulder-width apart, both upper arms stay close to the head and point vertically upward, both elbows are extended at the top while the head remains between the arms, and the hips, knees, and ankles remain still without a press or leg drive. Equipment geometry: exactly one dumbbell is held by both hands above the head, both hand contacts share the same dumbbell rather than holding separate weights, and the dumbbell sits on one vertical two-arm load path with no cable or barbell. Load and contact path: The single dumbbell loads both hand contacts through the extended elbows and triceps into the shoulders and upright trunk, with both feet supporting the body on the floor.
+
+Identity cues that must remain visible: one dumbbell only held by both hands overhead, both upper arms close to the head and both elbows straight, the head clear between the arms and the shared implement, and both feet and the upright standing posture. The icon must be recognizable as a standing dumbbell triceps extension within three seconds and must not be confused with a standing dumbbell press, a standing one-arm dumbbell triceps extension, and a two-arm cable triceps extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two separate dumbbells or a barbell, a standing dumbbell shoulder press with elbows flared, one-arm overhead extension or a cable path, and a seated, kneeling, split, or leaning stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one shared dumbbell held by both hands at the top of an overhead triceps extension; keep both upper arms beside the head and elbows straight. Do not duplicate the weight or turn it into a shoulder press.

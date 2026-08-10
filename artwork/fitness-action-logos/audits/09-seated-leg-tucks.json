@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-leg-tucks.png",
+  "image_sha256": "4830170ece981207502e735c5f9d9378dc04899f4649966db8f81c0aa6f2671b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one bench-supported compact double-knee tuck in a side-biased three-quarter view, with the bench receding in depth, the pelvis anchored on the bench, the torso/head reclining backward about forty-five degrees, both knees drawn toward the chest, and both feet airborne."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two separate forearms ending in hands at opposite bench corners, two thighs, two flexed lower legs, and two feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders and head sit visibly behind the pelvis on the reclined diagonal; both hips and knees are tightly flexed, both shins and feet remain distinct, and both arms extend to separate near/far bench grips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The single flat bench has a readable receding top plane supporting the pelvis; the near and far hands brace opposite corners, with no external weight, cable, or machine attachment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter bench plane, backward-reclined body, near/far hand grips, tucked legs, airborne feet, and support posts share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and the seated pelvis contact the bench while the knees and reclined torso draw together; both feet remain visibly unsupported with white space below them."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the near and far arms/hands, both thighs, both shins, both feet, reclined torso, and receding bench; the double tuck remains readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's rounded black silhouette, featureless head, white separation cuts, plain background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the receding bench, backward torso diagonal, two opposite-corner hand grips, compact knees-to-chest tuck, and two airborne feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black and white exercise geometry with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The receding bench, pelvis anchor, approximately forty-five-degree backward torso, opposite-corner hand bracing, compact knees-to-chest shape, and airborne feet distinguish this from a hanging raise, vertical seated knee raise, and reverse crunch."
+    }
+  }
+}

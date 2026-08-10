@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sit-up.png",
+  "image_sha256": "c6eb663cb946d37f8e2a1d570d3ab8bd20046569ae358a6a438126f0044100fe",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show one subject lifting the torso from the floor toward bent thighs into a clear V-shaped top sit-up position."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two connected arms with elbows, two separate legs, and both feet are visible without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed, the torso is curled upward, and both elbows open behind the head with plausible joint chains."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The actual pixels show only the floor support and no floating equipment, partner, bench, weight, or disconnected apparatus."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter floor-level body, feet, and floor contact use one coherent projection with no conflicting equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and lower back stay near the floor, both feet contact the floor, and the hands remain behind the head rather than pulling it."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms behind the head, the bent thighs, shins, and both feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, featureless head, white cuts, centered square layout, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the lifted torso, bent knees, clasped-behind-head arm shape, and planted feet remain distinguishable as a sit-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels are clean black and white with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The large torso lift, bent knees, and hands behind the head distinguish this from a small crunch, straight-leg raise, plank, or V-up."
+    }
+  }
+}

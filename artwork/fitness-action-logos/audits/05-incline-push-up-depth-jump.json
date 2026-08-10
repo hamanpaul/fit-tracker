@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up-depth-jump.png",
+  "image_sha256": "4f95700154b2433d7a16e62f90716d7205d896b3dbccf1272888e5eb69895ddb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a plyometric incline push-up catch with hands on two outer steps and both feet on a separate center box."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, straight torso, two arms and hand contacts, two legs and feet are visible with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend to absorb the catch while the hips stay aligned and the legs extend to the center support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Three distinct connected boxes are visible: one center box under both feet and two outer steps receiving one hand each."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body and all three supports use one coherent three-quarter-front perspective with visible gaps between the boxes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The outer steps carry the hand load through both bent arms while the center box carries both feet during the transfer."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps each hand, step, center box, both feet, and the incline body distinct despite the crossing support layout."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses the series black rounded pictogram style with simplified block equipment, clean white space, and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the three-support arrangement, two hand steps, center foot box, and bent catch arms remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, colored pixels, malformed boxes, or disconnected hands and feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The three separated supports and foot-to-center/hand-to-side topology distinguish this from an ordinary incline push-up, depth push-up, or burpee."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plate-loaded leverage shoulder press, specifically the seated bilateral leverage shoulder press machine.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top press with both handles above shoulder level and both elbows nearly extended from a clear three-quarter front view of an upright seated athlete with both overhead handles and both independent lever arms visible. The body must be anatomically coherent and mechanically believable. Body mechanics: the upright back and head stay supported with the head above the hips, both hands grip separate handles starting beside the shoulders and pressing upward, and both elbows extend upward while both feet remain planted on the floor. Equipment geometry: an upright seat and backrest support the pelvis, spine, and head, two independent lever arms pivot beside the shoulders and carry separate handles above the head, and visible plates load the two lever arms outside the torso and stay aligned with their pivots. Load and contact path: Both hands drive the overhead handles through separate lever pivots into the plates and machine frame, while the backrest, seat, and both planted feet support the athlete.
+
+Identity cues that must remain visible: both separate handles above the shoulder line, the upright seat and backrest with the head above the hips, and two independent plate-loaded lever arms outside the torso. The icon must be recognizable as a plate-loaded leverage shoulder press within three seconds and must not be confused with a leverage chest press, an incline chest press, and a dumbbell shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: handles moving forward from the upper chest like a chest press, an incline or flat backrest, a barbell or a single shared handle, and a lever arm passing through the head, neck, or shoulder; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both handles moving vertically above the shoulders with a clearly upright backrest; leave a clean gap around the head and keep both plates outside the torso.

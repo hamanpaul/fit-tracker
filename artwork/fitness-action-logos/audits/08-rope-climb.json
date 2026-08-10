@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rope-climb.png",
+  "image_sha256": "2627b77edce335a72eb25f7435c2e135b052e07b702ad3bd2c5510065c65ce2d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "2627b77edce335a72eb25f7435c2e135b052e07b702ad3bd2c5510065c65ce2d",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a suspended figure climbs one continuous vertical rope with one hand high, one hand lower, knees raised, and both feet pinching/contacting the rope; the rope continues above and below the body."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "bbc323b12d7128fca615b0d1cf586a055f7827c980391ff86d97f3e1c5208821",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: continuous rope, staggered hand contacts, raised knees, and paired feet gripping the rope remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a mid-rope climbing phase with alternating hand height, bent elbows, raised knees, and the feet locking the rope."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head, torso, two arms with separate hand grips, two bent legs, and two feet are visible with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One elbow is high and bent, the other arm reaches to a lower grip, hips and knees flex toward the rope, and ankles/feet contact it coherently."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single braided vertical rope remains continuous above the high hand, between the hands and legs, and below the feet; no ladder or extra support appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-side suspended body and vertical rope share one consistent axis, with the rope drawn in front of the torso and between the feet."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight is suspended through both hand grips and the foot pinch around the rope; no foot or body part touches a floor or other object."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The rope is visibly in front/alongside the figure rather than through the head, neck, torso, or joints; both hands and both feet remain distinct contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses a bold black silhouette, restrained white anatomical separators, plain white square canvas, and centered spacing consistent with the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the vertical rope, staggered hands, raised knees, and paired feet still read as a rope climb."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra people, missing limbs, malformed rope breaks, or stray generation marks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The suspended full-body rope contact pattern distinguishes this from a rope crunch, towel pull-up, or standing rope exercise."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-barbell-twist",
+  "source_exercise_id": "Seated_Barbell_Twist",
+  "slug": "seated-barbell-twist",
+  "display_name_zh": "槓鈴-轉體(坐姿)",
+  "exercise_en": "seated barbell twist",
+  "variant_en": "seated behind-shoulder barbell torso rotation",
+  "phase_en": "the seated torso rotated to one side while the bar rests across the upper shoulders behind the neck",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates both barbell ends, the wide hand grips, the bar behind the upper shoulders, the rotated torso, bench, and planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the pelvis stays seated and both feet remain planted while the rib cage rotates to one side",
+    "the head stays aligned over the torso and the waist turns without a deep forward bend",
+    "both elbows point outward as the wide hands hold the bar behind the upper shoulders"
+  ],
+  "equipment_cues_en": [
+    "one straight loaded barbell spans both wide hand contacts with both plate stacks visible",
+    "the bar rests behind the upper shoulders and stays behind the head without crossing the throat",
+    "a flat bench supports the seated pelvis while the bar remains clear of the bench back"
+  ],
+  "load_path_en": "The bar rests across both upper shoulders while the planted feet and seated pelvis stabilize the torso as the waist rotates side to side.",
+  "must_show_en": [
+    "a seated body visibly rotated to one side",
+    "a wide-grip loaded barbell resting behind the upper shoulders",
+    "both feet planted and the pelvis remaining on a flat bench"
+  ],
+  "must_not_show_en": [
+    "a bar pressing overhead or resting across the throat",
+    "a standing twist, Russian twist without a bar, or moving feet",
+    "a bar passing through the skull, neck, torso, hands, or bench"
+  ],
+  "confusion_set_en": [
+    "seated Russian twist",
+    "barbell shoulder press",
+    "good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the side rotation and the bar's safe behind-shoulder placement unmistakable: show both plates, both wide hands, planted feet, and a clear gap between the bar and throat/head."
+}

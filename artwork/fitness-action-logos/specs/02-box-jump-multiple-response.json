@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Box_Jump_Multiple_Response",
+  "id": "02-box-jump-multiple-response",
+  "slug": "box-jump-multiple-response",
+  "display_name_zh": "跳箱多次反應",
+  "exercise_en": "box jump multiple response",
+  "variant_en": "two-foot box jump landing",
+  "phase_en": "landing on top of the box with both feet after a forward jump",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the athlete, the box top, and the forward jump direction",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet land simultaneously on top of the box",
+    "the hips and knees flex to absorb the landing",
+    "the torso stays braced and slightly forward over the box",
+    "both arms counterbalance the forward jump"
+  ],
+  "equipment_cues_en": [
+    "one sturdy rectangular box or platform has a clearly visible top surface",
+    "both feet contact the same top surface without passing through it",
+    "the box has a stable base on the floor",
+    "the landing edge and the floor below remain readable"
+  ],
+  "load_path_en": "Impact transfers from both feet into the stable box top while the flexed hips and knees absorb the jump and the box base transfers support to the floor.",
+  "must_show_en": [
+    "both feet simultaneously on the box top",
+    "flexed hips and knees in a controlled landing",
+    "a single stable box with a clear jump-up direction"
+  ],
+  "must_not_show_en": [
+    "a one-foot step-up or single-leg landing",
+    "a depth jump starting from the box",
+    "a box skip with one knee driving upward",
+    "a missing box top, floating feet, or a floor-only jump squat"
+  ],
+  "confusion_set_en": [
+    "a box step-up",
+    "a jump squat",
+    "a box skip"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one readable repetition at the two-foot landing on top of a sturdy box; show simultaneous foot contact and bent knees, with no single-leg step-up or second box required."
+}

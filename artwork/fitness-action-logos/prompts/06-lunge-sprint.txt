@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Smith machine lunge sprint, specifically the Smith-machine barbell split-jump switch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the airborne leg-switch with the bar racked across the upper back from a three-quarter front view that shows the airborne split stance, both hands on the bar, and the bar attached to two vertical Smith rails. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete is briefly airborne with both legs split front-to-back and both knees flexed, the torso stays upright while the front and rear feet remain clearly separated for the leg switch, and both hands grip the bar outside the shoulders and the head faces forward. Equipment geometry: a straight bar rests across the upper back behind the neck and is attached to two vertical Smith-machine rails, both bar ends and matching plates stay on one transverse axis in the three-quarter view, and the rails guide the bar vertically without crossing the head, neck, or body. Load and contact path: The Smith bar loads the upper back through both hands and the rails, while the split legs prepare to absorb the next landing and drive the jump switch.
+
+Identity cues that must remain visible: the airborne front-to-back split-leg switch, the bar contacting the upper back behind the neck with both hands gripping it, and two vertical Smith rails and both readable bar ends. The icon must be recognizable as a Smith machine lunge sprint within three seconds and must not be confused with a jumping lunge, a Bulgarian split squat, and a barbell back squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a static split squat with both feet planted, a front-rack bar position or an overhead press, a free barbell with no Smith rails, and a missing leg or a bar passing through the neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the Smith rails visibly attached to the bar and show the athlete airborne in a front-to-back split; keep the bar behind the neck with both ends in one consistent perspective.

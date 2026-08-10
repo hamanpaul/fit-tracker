@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-pushups-close-and-wide-hand-positions",
+  "source_exercise_id": "Pushups_Close_and_Wide_Hand_Positions",
+  "slug": "pushups-close-and-wide-hand-positions",
+  "display_name_zh": "徒手-伏地挺身(窄距與寬距)",
+  "exercise_en": "push-up",
+  "variant_en": "close-and-wide hand-position sequence, with the close-hand phase shown",
+  "phase_en": "bottom position of the close-hand phase, with the chest nearly touching the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows one close-hand phase with both palms, tucked elbows, toes, and a straight body",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body holds a straight plank from head to heels",
+    "both hands are close together under the shoulder line for the pictured phase",
+    "both elbows flex near the ribs as the chest lowers toward the floor"
+  ],
+  "equipment_cues_en": [
+    "both palms contact the floor in the close-hand support position",
+    "both toes remain on the same floor plane behind the hips",
+    "the movement uses body weight only and no object marks either hand position"
+  ],
+  "load_path_en": "The floor supports the body through both close-set palms and both toes while the elbows flex during the representative close-hand repetition in the alternating sequence.",
+  "must_show_en": [
+    "a single close-hand push-up phase with two distinct palms",
+    "both tucked elbows and the chest just above the floor",
+    "both toes grounded and the body held in one straight plank"
+  ],
+  "must_not_show_en": [
+    "two simultaneous poses, extra hands, or a contact-sheet sequence",
+    "a permanently wide hand position as the only identity cue",
+    "a bench dip, kneeling push-up, or external weight"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a wide-hand push-up",
+    "a close-grip triceps push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The exercise alternates close and wide hand positions over repetitions, but render only one close-hand phase with one pair of hands; never depict both positions at once."
+}

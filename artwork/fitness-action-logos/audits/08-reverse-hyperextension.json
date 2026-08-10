@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-hyperextension.png",
+  "image_sha256": "a2fdade17bbb9eee8f1f04b3000cdaf5cdc70ad0ebc46d40b85566ca6d70e913",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "a2fdade17bbb9eee8f1f04b3000cdaf5cdc70ad0ebc46d40b85566ca6d70e913",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the prone torso rests on a broad top pad with both hands on rear handles while the paired raised legs reach the connected roller carriage."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "4c3b36f2a4bc63af989c3ec631626c8161287f5f83eb18566bd7693d7df10753",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the reverse-hyper pad, rear handles, machine base, raised leg carriage, and roller pair remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the controlled reverse-hyper top phase with hips at the pad edge and the legs lifted together behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A connected head-neck-torso lies prone; both arms reach separate handles and the two leg contours travel together into the paired foot rollers."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head and neck stay neutral, hips extend without over-folding, knees remain softly extended, and the legs follow one controlled sagittal arc."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The top pad, rear handles, connected two-roller carriage, pivot arms, and base form one continuous reverse-hyper machine with no floating component."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter machine, horizontal pad, swinging carriage, base rails, hands, and feet share one coherent side-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The torso and hands stabilize on the pad and handles while the raised feet stay between the connected rollers and the machine base carries the support load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head, pad, torso, handles, leg carriage, two feet, and roller cylinders; no frame crosses the head, hands, or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same heavy black silhouette, white structural cuts, plain background, centered square crop, and simplified equipment vocabulary."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the distinctive elevated top pad, rear handles, connected rollers, and raised legs remain visible as a reverse hyperextension machine."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, scenery, disconnected carriage, floating feet, missing handle, or malformed machine fragment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The prone top pad, hand handles, and paired roller carriage distinguish this from a back extension, glute kickback, and prone leg curl."
+    }
+  }
+}

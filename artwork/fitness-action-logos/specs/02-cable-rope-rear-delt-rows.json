@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Rope_Rear-Delt_Rows",
+  "id": "02-cable-rope-rear-delt-rows",
+  "slug": "cable-rope-rear-delt-rows",
+  "display_name_zh": "纜繩-後三角划船(繩索)",
+  "exercise_en": "cable rope rear delt rows",
+  "variant_en": "seated low-pulley rope rear-delt row",
+  "phase_en": "top contraction with the rope pulled to the upper chest and both elbows behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the seated row station, upright torso, rope, and flared elbows",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits at a low-pulley row station with the lower back upright",
+    "both arms begin parallel to the floor and the elbows remain flared high",
+    "both elbows travel behind the back as the rope reaches the upper chest below the neck",
+    "both feet brace on the station while the hips stay seated"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits in front of the seated row station",
+    "one taut cable connects to one rope attachment held by both hands",
+    "the rope ends are separated in the hands while the rope center remains connected to the pulley",
+    "the rope path stays level with the upper chest without passing through the neck"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and rope through both hands and high flared elbows into the rear shoulders, while the seated pad and braced feet support the torso.",
+  "must_show_en": [
+    "a seated row station with both feet braced and an upright torso",
+    "both hands on one rope with the rope drawn to the upper chest",
+    "both elbows high and flared, traveling slightly behind the back",
+    "one continuous low-pulley cable and rope connection"
+  ],
+  "must_not_show_en": [
+    "a face pull with the rope at the forehead",
+    "a close-elbow seated lat row or a rear-delt fly with straight arms",
+    "the rope through the neck, slack cable, missing seat, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a cable face pull",
+    "a seated cable row",
+    "a cable rear-delt fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rope at the upper chest just below the neck, with both upper arms horizontal, elbows high and flared, and both elbows slightly behind the torso at the contraction."
+}

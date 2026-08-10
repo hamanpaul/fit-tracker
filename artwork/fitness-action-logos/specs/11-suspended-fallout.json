@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-suspended-fallout",
+  "source_exercise_id": "Suspended_Fallout",
+  "slug": "suspended-fallout",
+  "display_name_zh": "懸吊前倒支撐",
+  "exercise_en": "suspended fallout",
+  "variant_en": "standing suspension fallout at full shoulder extension",
+  "phase_en": "peak forward lean with straight arms overhead and the body held rigid",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the overhead anchor, two taut straps, straight arms beyond the head, and planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, torso, hips, and ankles form one rigid forward-leaning line",
+    "both elbows are straight and both shoulders extend so the arms reach overhead beyond the head",
+    "both feet remain planted with heels grounded while the body pivots from the ankles"
+  ],
+  "equipment_cues_en": [
+    "a single overhead rack anchor sits above and behind the athlete",
+    "two separate taut suspension straps run continuously from the anchor to two handles",
+    "both hands grip the handles beyond the head without any strap crossing the torso"
+  ],
+  "load_path_en": "The overhead anchor tensions both straps into the handles and hands, while the rigid body transfers that force through the shoulders and hips to both planted feet.",
+  "must_show_en": [
+    "two connected straps and two hand-held handles",
+    "straight arms reaching overhead beyond the head",
+    "a rigid diagonal body with both feet on the floor"
+  ],
+  "must_not_show_en": [
+    "bent elbows or a sagging hip line",
+    "feet hanging from the straps or hands touching the floor",
+    "a low suspended push-up or an ab-wheel with no straps"
+  ],
+  "confusion_set_en": [
+    "a suspended push-up",
+    "an ab wheel rollout",
+    "a standing incline push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The key identity cue is the straight-arm overhead reach at full fallout; keep both feet grounded and the two straps taut from one high anchor."
+}

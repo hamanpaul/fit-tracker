@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a suspended push-up, specifically the suspension-handle push-up.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with both elbows flexed near ninety degrees and the chest lowered from a three-quarter front view showing the overhead anchor, two handles beside the chest, and the rigid diagonal plank. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, hips, and heels stay aligned in a rigid diagonal plank, both elbows flex outward and back to roughly ninety degrees as the chest lowers, and both feet remain planted on the floor while the hands are elevated in suspension handles. Equipment geometry: two separate suspension straps run continuously from one overhead rack anchor, each strap ends in a handle held by one hand beside the lower chest, and the handles remain above the floor and do not merge into a bar or cable. Load and contact path: The anchor tensions both straps into the handles and hands, while the rigid body transfers the push through the shoulders, hips, and planted feet to the floor.
+
+Identity cues that must remain visible: both hands gripping separate suspended handles, bent elbows and a lowered chest in one rigid plank, and both feet planted with two continuous strap paths to the anchor. The icon must be recognizable as a suspended push-up within three seconds and must not be confused with a standard push-up, a suspended fallout, and a suspension row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a normal floor push-up with no handles, sagging hips, knees on the floor, or disconnected straps, and straight overhead arms that read as a suspended fallout; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both handles beside the lowered chest with elbows flexed, while the body stays one straight diagonal line from head to heels.

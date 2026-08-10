@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-incline-dumbbell-raise.png",
+  "image_sha256": "28d53a6c64a2a744f6ae8543130ab1b813f846b66f6ca1456b5df8e8de72ef4d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a reclined incline-bench bilateral front raise with the head and back on the angled pad, both dumbbells raised together, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two extended arms and hands, two legs, and two planted feet are separately readable without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders flex forward symmetrically, both elbows stay nearly locked, the torso reclines on the incline, and both knees remain bent below the bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One angled incline bench supports the head and back with visible pad and frame; one dumbbell connects to each hand at matching height and no cable or bar appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side projection keeps the incline pad, two dumbbells, extended arms, legs, and floor contacts in one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both dumbbell loads travel through the hands, wrists, nearly straight elbows, and shoulders while the bench supports the upper body and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms and dumbbells, the head/back from the incline pad, both legs, and the feet from the bench frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference black silhouette, featureless head, restrained white separation, monochrome treatment, and square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the angled bench, head/back contact, two matching forward dumbbells, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels contain no text, watermark, color, gradient, shadow, arrows, malformed bench, or disconnected dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline-bench contact and matching forward dumbbell positions distinguish this from a standing raise, shoulder press, incline curl, or flat-bench fly."
+    }
+  }
+}

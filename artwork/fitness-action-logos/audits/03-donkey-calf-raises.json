@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-donkey-calf-raises.png",
+  "image_sha256": "e63351bea2c4679a3aee9768ace979fb51c66fed21515b47ae8b19fe21ba3988",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a donkey calf raise at peak heel elevation with the torso braced under a hip pad and both forefeet on the calf block."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hand contacts, two legs, and two raised heels are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees stay nearly straight, both ankles extend upward, and the hips remain under the padded lever in a forward brace."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The hip pad, side handles, calf block, frame, and base are continuous and the feet contact the block rather than the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The braced body, pad, handles, block, and machine base share one coherent three-quarter side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hip pad loads the pelvis, both hands stabilize on handles, both forefeet contact the block, and ankle extension raises both heels."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the arms, pad, thighs, shins, feet, block, and support frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses bold rounded black geometry, a featureless head, restrained white cuts, clean background, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward brace, hip pad, handle, raised calf block, and both high heels remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, scenery, extra pad, or malformed machine artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hip pad plus forward handles and heels over the calf-block edge distinguish this from standing, seated, or leg-press calf raises."
+    }
+  }
+}

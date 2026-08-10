@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-squat-with-chains",
+  "source_exercise_id": "Squat_with_Chains",
+  "slug": "squat-with-chains",
+  "display_name_zh": "槓鈴-深蹲(附鐵鏈)",
+  "exercise_en": "barbell squat with chains",
+  "variant_en": "wide-stance chain-loaded back squat",
+  "phase_en": "below-parallel bottom position of a wide-stance chain-loaded back squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upper-back bar, both sleeve chains hanging to the floor, both feet, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "hips are below the knees with knees pushed out over the toes",
+    "feet are planted wide with toes slightly turned out and heels grounded",
+    "the trunk is braced and inclined over the heels without folding forward",
+    "both hands grip the bar evenly while the head remains forward"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back behind the neck",
+    "a visible leader chain is attached at each bar sleeve and each chain hangs in a heavy curtain to the floor",
+    "several chain links rest on the floor beneath each sleeve while both matching plate stacks remain on the bar"
+  ],
+  "load_path_en": "The bar load transfers from the upper back through the hips, knees, and feet, while the two attached chains progressively lift links from the floor as the sleeves rise.",
+  "must_show_en": [
+    "below-parallel depth in a wide, stable back-squat stance",
+    "both bar sleeves and both chain attachment points",
+    "two continuous hanging chain paths with links visibly reaching the floor",
+    "both hands, both feet, and both bar plate stacks"
+  ],
+  "must_not_show_en": [
+    "resistance bands instead of chains",
+    "chains floating free of the sleeves or hidden behind the body",
+    "a front-rack, overhead, box, or split position",
+    "a shallow quarter squat or inward-collapsing knees"
+  ],
+  "confusion_set_en": [
+    "a plain barbell back squat",
+    "a barbell squat with bands",
+    "a barbell good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the chain mechanics: two leader chains must be visibly connected to the bar sleeves, with linked segments hanging and several links resting on the floor. Freeze the below-parallel squat with the bar across the upper back; do not turn the chains into bands or loose decorative ropes."
+}

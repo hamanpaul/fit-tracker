@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-suspended-row.png",
+  "image_sha256": "4170da7f58f670a3554fc9a5fb8b3349f05273062eadece52d7051899784f6e5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rigid leaned-back body with heels on the floor, both handles pulled to the lower ribs, and elbows behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two bent arms and hands, two legs, and two planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex behind the torso while the head-to-hips-to-heels line remains rigid and mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two taut straps run continuously from one chest-height anchor to two handles gripped at the lower ribs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, straps, handles, leaned-back body, and floor feet share one side-biased three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the handles, the straps carry tension to the anchor, and both heels resist the backward lean on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both elbows, hands, handles, lower legs, heels, and strap paths readable against the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the diagonal leaned-back body, lower-rib handles, two straps, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, extra people, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Bent elbows with handles at the lower ribs and heels grounded distinguish suspension row from seated cable row, push-up, or upright row."
+    }
+  }
+}

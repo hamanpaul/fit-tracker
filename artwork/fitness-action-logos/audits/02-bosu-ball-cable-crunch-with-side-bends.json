@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bosu-ball-cable-crunch-with-side-bends.png",
+  "image_sha256": "b3908682ab4d90089d3e1bfd90d7c2eab9ee50701c3e12d5abdbb3a8d14e3a94",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a seated trunk curl over a BOSU with both low-pulley handles drawn toward the knees; the BOSU cable-crunch variant is recognizable without a caption."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two reaching arms/hands, two bent legs, and two planted feet are visible with no extra or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso flexes over the dome, elbows and wrists stay in believable reaching angles, and both knees and ankles form a stable wide base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One BOSU dome with base is under the lower back/pelvis; two separate low pulley housings connect continuously through two cables to two handles in the hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, BOSU base, pulley housings, handles, and cable lines share one coherent three-quarter-front construction with no impossible intersections."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, the lower back/pelvis contacts the BOSU, each hand contacts a handle, and each taut cable runs from its pulley toward that hand."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both arms, both handles, both legs, the dome rim, and both cable paths readable despite the curled torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the approved rounded black pictogram silhouette, restrained white separations, white background, centered square crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128x128 thumbnail, the dome, curled body, bilateral handles, and two diagonal cable paths remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and thumbnail pixels contain no text, labels, color, gradient, shadow, malformed glyph, disconnected cable, or stray symbol."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bilateral low cables plus visible BOSU and forward curl separate this icon from a floor crunch, a side bend, and an ordinary sit-up."
+    }
+  }
+}

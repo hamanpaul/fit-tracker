@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-preacher-curl.png",
+  "image_sha256": "62a3a8dac13bf3fae7f6de005cc5d8fbe1ddd8f09a6b92b2b7fdf605de82b00d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a seated preacher bench with both upper arms on the pad and one straight bar curled toward the shoulders from a low pulley; the 128px view preserves the preacher-curl identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms and hands on the bar, both legs, feet, preacher pad, and bench frame are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain on the angled pad, the forearms flex upward, the hips stay seated, and the knees and ankles provide stable foot support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one taut cable into one straight bar held by both hands; the bar and cable remain in front of the preacher bench."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, angled pad, bench frame, bar, low pulley, and cable share a coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the same straight bar, both upper arms contact the preacher pad, the cable is continuous to the low pulley, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The pad edge, both flexed arms, bar, cable, and seated legs remain distinct in the original and the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original pixels use the approved rounded black pictogram, restrained white separation, white background, square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the preacher pad, curled bar, seated body, and low pulley still read as a cable preacher curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, watermark, malformed bar, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The preacher pad supporting both upper arms and the low-pulley straight bar distinguish this from a standing curl, barbell preacher curl, and triceps pressdown."
+    }
+  }
+}

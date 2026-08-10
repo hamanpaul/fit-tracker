@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-step-up-with-knee-raise.png",
+  "image_sha256": "36e53a48894fc4c5b88ed64b5e849fe3001a9a2f8cefcaaf4d741a5765704fdf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top step-up endpoint with one support foot on a box and the opposite knee raised; the 128px view retains this balance phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms, both hands, torso, both leg chains, support foot, and raised free foot are readable in original and compact pixels."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support hip and knee extend over the box while the opposite hip and knee flex high in front, with an upright torso and no impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One stable box has a clear top, legs, and base; one foot contacts its top while the opposite foot is visibly airborne, with no second platform."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, raised knee, support foot, box top, and base share a consistent three-quarter front view in both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The support foot visibly transfers body weight into the box and floor while the raised leg has no ground contact; topology remains readable at 128px."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps support leg, raised knee/foot, box top, and both arm contours distinct in the original and compact view."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both resolutions use the approved monochrome rounded human silhouette, white background, and simplified connected equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px one box foot contact, one raised knee, and the stable box base remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, second box, weights, malformed glyphs, or floating box artifacts appear in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One foot on a box plus a high opposite knee distinguishes this from box jump, standing high knee, and forward lunge."
+    }
+  }
+}

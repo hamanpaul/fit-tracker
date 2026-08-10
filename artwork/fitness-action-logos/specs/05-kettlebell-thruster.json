@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-thruster",
+  "source_exercise_id": "Kettlebell_Thruster",
+  "slug": "kettlebell-thruster",
+  "display_name_zh": "壺鈴-推進器",
+  "exercise_en": "kettlebell thruster",
+  "variant_en": "double-kettlebell squat-to-overhead thruster",
+  "phase_en": "late drive from a front squat as both kettlebells travel overhead with the hips and knees extending",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front transition view that shows both kettlebells rising overhead from a shallow squat, both hands, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete drives upward from a shallow front squat with the chest upright and both heels planted",
+    "both arms press together toward overhead lockout while the hips and knees finish extending",
+    "the two elbows and shoulders remain symmetrical under their separate kettlebells"
+  ],
+  "equipment_cues_en": [
+    "exactly two kettlebells are held at separate hands and travel from the shoulders toward overhead",
+    "both rounded bell bodies and handles are visible without merging into one bar",
+    "no barbell, dumbbell, bench, or third weight is present"
+  ],
+  "load_path_en": "The planted feet drive the squat extension through the hips and knees into both shoulders, hands, and kettlebells rising on parallel vertical paths.",
+  "must_show_en": [
+    "two separate kettlebells in a simultaneous overhead drive",
+    "a shallow squat or rising leg-drive position beneath the press",
+    "both feet grounded and both hands connected to their own bells"
+  ],
+  "must_not_show_en": [
+    "a seated press, a single kettlebell, or one bell held at the side",
+    "a deep static goblet squat without an overhead drive",
+    "a barbell, dumbbells, crossed arms, or disconnected equipment"
+  ],
+  "confusion_set_en": [
+    "a double-kettlebell strict press",
+    "a kettlebell front squat",
+    "a kettlebell seesaw press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the squat-to-press linkage in one frozen late-drive moment: knees and hips are extending from a shallow squat while two distinct kettlebells rise together overhead."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cat-stretch.png",
+  "image_sha256": "30cc630821f6fc3a06c96699b839d8cb36264d657daf5b6af376541f9935d241",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front silhouette clearly shows the rounded-spine quadruped cat stretch with the head dropped."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, rounded torso, two arms, two hands, two legs, and two knee contacts are all readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay extended, hips remain over the knees, and the spine forms one continuous high flexion arch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The floor is the only support; no bar, bench, pad, machine, or other equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body and four floor contacts share one coherent pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forearms or palms and both knees visibly meet the floor in the quadruped base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The separated front arms, rear knee shapes, rounded back, and dropped head remain distinct without merged contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the rounded arch, dropped head, two hands, and two knees remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high rounded spine with hips over knees distinguishes this from cow stretch, child's pose, or a flat tabletop."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

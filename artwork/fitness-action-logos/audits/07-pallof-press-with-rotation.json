@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-pallof-press-with-rotation.png",
+  "image_sha256": "899fbc8636487f9eca12b716eb24e507c018bea465d93033591806005eef7a2b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rotation end position: both arms extend to one side handle while the shoulder and ribcage line turn away from the cable tower."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two legs, and two grounded feet remain complete with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay extended, the torso has a controlled three-quarter turn, and the hips and knees remain stable without a stepping pivot."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One taut cable runs continuously from the side pulley to one handle held by both hands; the cable stays outside the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The tower, cable, rotated upper body, handle, hips, and feet use one coherent three-quarter side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The handle contacts both hands, cable tension reaches the extended arms and rotated trunk, and both feet visibly resist the torque."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the turned shoulder line, both extended arms, handle, cable, torso, hips, knees, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rounded black silhouette, simplified cable station, plain background, and safe margins match the series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the side tower, taut cable, two-hand handle, turned torso, and planted stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, detached cable, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The angled shoulder and ribcage line with square planted hips distinguishes this from a neutral Pallof press, wood chop, and one-arm row."
+    }
+  }
+}

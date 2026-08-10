@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-backward-drag",
+  "source_exercise_id": "Backward_Drag",
+  "slug": "backward-drag",
+  "display_name_zh": "後退拖行",
+  "exercise_en": "backward drag",
+  "variant_en": "backward sled drag with rope or straps",
+  "phase_en": "a backward stepping phase with the torso leaning away from the sled and the rope held taut",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that keeps the backward-leaning body, hands, taut straps, and sled directly behind in one perspective",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans back slightly while both knees stay flexed for short backward steps",
+    "one foot is stepping backward and the other foot remains planted for traction",
+    "both hands are visibly separated at low hip level, each gripping its own strap without any strap attached to the waist or pelvis and without twisting the spine"
+  ],
+  "equipment_cues_en": [
+    "a loaded sled trails behind the person on the same ground plane",
+    "two separate continuous taut straps connect the sled directly to the two visibly separate hand grips",
+    "the sled remains separate from the heels and does not pass through the legs"
+  ],
+  "load_path_en": "Both hands transmit the backward pull through the taut rope into the sled while the leaning torso and planted feet drive the backward steps against the ground.",
+  "must_show_en": [
+    "a sled visibly behind the person",
+    "two taut straps visibly connecting the sled continuously to both separate hands",
+    "a backward-leaning stance with one short step moving away from the sled"
+  ],
+  "must_not_show_en": [
+    "the person walking forward while pulling the sled",
+    "a disconnected rope, a strap emerging from the waist or pelvis, or a sled floating off the ground",
+    "a cable-machine row or a barbell drag"
+  ],
+  "confusion_set_en": [
+    "a forward sled push",
+    "a farmer carry",
+    "a cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Edit the supplied current logo so two separate hands are clearly visible at low hip level, each gripping its own continuous taut strap; route both straps directly from the hands to the sled behind, with no strap emerging from the waist or pelvis; preserve the backward lean and short backward step away from the sled."
+}

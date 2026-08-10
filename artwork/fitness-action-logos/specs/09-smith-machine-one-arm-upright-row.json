@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-one-arm-upright-row",
+  "slug": "smith-machine-one-arm-upright-row",
+  "source_exercise_id": "Smith_Machine_One-Arm_Upright_Row",
+  "source_index": 71,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機直立划船(單手)",
+  "exercise_en": "smith machine one-arm upright row",
+  "variant_en": "standing single-arm Smith-machine upright row",
+  "phase_en": "top pull with one hand raising the bar while the working elbow points outward and the upper arm reaches roughly parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one upright subject inside two Smith rails, one hand gripping the bar near one side, the working elbow lifted outward above the forearm, the bar close to the lower chest, and the opposite arm clearly free from the bar",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright and stationary with both feet planted",
+    "only one hand grips the bar while the working elbow drives outward and upward",
+    "the working upper arm is near horizontal and the forearm remains below the elbow",
+    "the opposite arm is visibly relaxed away from the bar to prove the one-arm variant"
+  ],
+  "equipment_cues_en": [
+    "one transverse Smith bar with both ends and plates stays between two vertical rails",
+    "the working hand contacts one side of the bar while the off hand makes no contact",
+    "the bar travels close to the front of the torso without crossing the neck"
+  ],
+  "load_path_en": "The Smith-guided bar load enters the single working hand and forearm, transfers through the raised elbow into the shoulder and upper back, while the free arm and both feet stabilize the upright body.",
+  "must_show_en": [
+    "one and only one hand gripping the Smith bar",
+    "the working elbow higher than the forearm with the upper arm near parallel to the floor",
+    "the opposite arm visibly away from the bar",
+    "both Smith rails, both bar ends, upright torso, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "two hands gripping the bar or an ambiguous fused off hand",
+    "a lateral raise with a straight arm, front raise, curl, or shoulder press",
+    "the elbow below the wrist, a bar behind the neck, or a bar passing through the torso",
+    "a seated posture, torso lean, split stance, or missing working arm"
+  ],
+  "confusion_set_en": [
+    "a two-arm Smith upright row",
+    "a one-arm lateral raise",
+    "a one-arm front raise",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prove the single-arm identity: one hand alone must grip one side of the Smith bar, the working elbow must be high and pointed outward with the upper arm near horizontal, and the opposite arm must hang free away from the bar. Keep the torso upright and both feet planted."
+}

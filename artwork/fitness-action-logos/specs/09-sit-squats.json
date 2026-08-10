@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sit-squats",
+  "slug": "sit-squats",
+  "source_exercise_id": "Sit_Squats",
+  "source_index": 51,
+  "batch": 9,
+  "display_name_zh": "坐深蹲",
+  "exercise_en": "sit squats",
+  "variant_en": "above-parallel bodyweight sit-back squat",
+  "phase_en": "the partial-squat reversal just above parallel after sitting the hips back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a standing subject with feet shoulder-width apart, hips pushed back, knees bent above parallel, both feet planted, and the torso inclined forward in a controlled sit-back squat",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips travel backward as the knees and hips flex together",
+    "both knees stay bent but the thighs remain above parallel rather than reaching a deep squat",
+    "both feet remain shoulder-width apart and fully planted",
+    "the chest stays lifted with a modest forward torso inclination before reversing upward"
+  ],
+  "equipment_cues_en": [
+    "the floor is the only support under both planted feet; no chair, bench, wall, barbell, or other equipment is present"
+  ],
+  "load_path_en": "Bodyweight loads both planted feet and travels through the ankles, knees, and hips as the hips sit back and then reverse from the above-parallel position.",
+  "must_show_en": [
+    "a shoulder-width stance with both feet visibly planted",
+    "hips clearly behind the heels with both knees flexed",
+    "a partial squat depth above parallel rather than a full deep squat",
+    "a controlled sit-back torso line ready to reverse upward"
+  ],
+  "must_not_show_en": [
+    "a chair, bench, wall, or seated support receiving the pelvis",
+    "a deep below-parallel squat, jump, or split stance",
+    "heels lifted or one foot missing from the floor",
+    "a barbell, dumbbell, resistance band, or machine"
+  ],
+  "confusion_set_en": [
+    "a regular deep bodyweight squat",
+    "a wall sit",
+    "a chair sit-to-stand",
+    "a jump squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a controlled above-parallel sit-back position: hips visibly move behind the heels, both knees stay bent, both feet stay shoulder-width and planted, and no chair or wall supports the body. The icon must read as the source's partial sit squat, not a deep squat, wall sit, or jump."
+}

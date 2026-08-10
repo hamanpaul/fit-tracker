@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a straight raises on incline bench, specifically the prone incline-bench barbell straight raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with the bar held in straight arms in front of the head from a three-quarter rear view showing the prone body on the incline bench and the bar lifted clear in front of the head. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face down along the incline pad with the chest and hips supported, both elbows remain straight as the shoulders raise the bar forward, and the head stays in a neutral line and both lower legs extend toward stable floor contact. Equipment geometry: both hands hold one loaded straight barbell in front of the head, the incline bench supports the torso on a visibly sloped pad, and matching plate stacks share the transverse shaft axis and remain clear of the head. Load and contact path: Both hands suspend the bar through straight arms while the incline pad supports the prone torso and the feet stabilize the lower body, keeping the raised bar in front of the head.
+
+Identity cues that must remain visible: a prone torso visibly supported by an incline bench, the bar lifted in front of the head with both arms straight, and both hands and both barbell ends readable in the same perspective. The icon must be recognizable as a straight raises on incline bench within three seconds and must not be confused with a prone dumbbell Y raise, a barbell pullover, and an incline bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows that read as a curl or row, the bar behind or through the neck and head, and a flat bench, upright athlete, or overhead press posture; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the bar visibly forward of the head and parallel to the shoulders; the sloped prone bench and locked elbows must define this raise.

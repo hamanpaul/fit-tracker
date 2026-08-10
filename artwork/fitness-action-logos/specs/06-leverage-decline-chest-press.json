@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-decline-chest-press",
+  "slug": "leverage-decline-chest-press",
+  "source_exercise_id": "Leverage_Decline_Chest_Press",
+  "display_name_zh": "機械-槓桿式胸推(下斜)",
+  "exercise_en": "plate-loaded leverage decline chest press",
+  "variant_en": "seated decline bilateral leverage chest press",
+  "phase_en": "top press with both handles pushed forward from the lower chest on a downward-sloping back pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that makes the decline pad angle, lower-chest handles, and separate lever arms visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back pad slopes downward from the hips toward the head so the head is lower than the hips",
+    "both hands grip independent handles at the lower-chest line",
+    "both elbows extend forward while the feet brace the floor or machine foot support"
+  ],
+  "equipment_cues_en": [
+    "a clearly declined seat and back pad support the pelvis, back, and head",
+    "two independent lever arms pivot beside the shoulders and carry separate handles",
+    "visible plates sit on the lever arms outside the declined body path"
+  ],
+  "load_path_en": "Both hands transmit force through the lower-chest handles into the independent levers and plates, while the declined pad and feet support the body.",
+  "must_show_en": [
+    "the head-lower-than-hips decline angle of the back pad",
+    "both lower-chest handles with both hands gripping them",
+    "the separate plate-loaded lever arms outside the torso"
+  ],
+  "must_not_show_en": [
+    "a flat or upward-sloping back pad",
+    "an upright shoulder-press seat",
+    "a barbell crossing the chest",
+    "handles or levers passing through the ribs"
+  ],
+  "confusion_set_en": [
+    "a flat leverage chest press",
+    "a leverage incline chest press",
+    "a barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the decline unmistakable by placing the head lower than the hips, keep the handles at the lower chest, and preserve two separate lever-and-plate paths."
+}

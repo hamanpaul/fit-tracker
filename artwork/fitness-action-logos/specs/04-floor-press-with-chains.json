@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-floor-press-with-chains",
+  "slug": "floor-press-with-chains",
+  "display_name_zh": "槓鈴-地板臥推(附鐵鏈)",
+  "exercise_en": "floor press with chains",
+  "variant_en": "supine barbell floor press with chains hanging from both bar ends",
+  "phase_en": "bottom pause with both upper arms contacting the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view from the foot end that shows the loaded bar, both chain attachments and floor-hanging loops, both hands, both elbows on the floor, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, and upper back rest directly on the floor with the torso braced",
+    "both tucked elbows and upper arms contact the floor at the bottom while both wrists stay stacked over the hands",
+    "both hands grip the same bar above the lower chest or upper abdomen",
+    "both knees are bent and both feet are planted on the floor beyond the hips"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell spans both hands with matching plates on both ends",
+    "one chain is attached near each bar end and each chain hangs in visible links toward the floor",
+    "both chains form separate floor-contacting loops that become slack at the bottom while remaining connected to the bar",
+    "the bar, plates, chains, hands, and floor share one three-quarter perspective without a bench"
+  ],
+  "load_path_en": "The plates and chains load the bar, the bar loads both hands and wrists, force travels through both tucked elbows and shoulders into the torso and floor, while the hanging chains add variable resistance and both feet stabilize the pelvis.",
+  "must_show_en": [
+    "both chain attachments at the bar ends with visible links descending to the floor",
+    "both upper arms and elbows resting on the floor at the bottom pause",
+    "both hands on one bar, both plate ends, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "chains floating without bar contact or disappearing behind the body",
+    "a bench press bench, a bar over the throat or face, or elbows flared wide",
+    "a missing chain, asymmetric plate geometry, missing hand, or feet lifting off the floor"
+  ],
+  "confusion_set_en": [
+    "a standard barbell floor press",
+    "a barbell bench press with chains",
+    "a chain pushdown",
+    "a dumbbell floor press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two chains physically attached near the bar ends and visibly looped onto the floor in the bottom phase. Do not add a bench; preserve tucked elbows and a clear bar-to-hand-to-floor load path.",
+  "source_exercise_id": "Floor_Press_with_Chains"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-mountain-climbers",
+  "slug": "mountain-climbers",
+  "source_exercise_id": "Mountain_Climbers",
+  "display_name_zh": "登山者",
+  "exercise_en": "mountain climbers",
+  "variant_en": "alternating high-plank mountain climber",
+  "phase_en": "mid-switch with one knee driven under the hip and the opposite leg extended back",
+  "view_family": "side",
+  "view_description_en": "a clean side view showing both hands under the shoulders, one knee tucked under the torso, the other leg long to the toes, and a level plank line",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete holds a high plank on both straight arms with both palms planted under the shoulders",
+    "one knee drives forward beneath the hip while the opposite leg extends straight back to a pointed toe",
+    "the head, shoulders, hips, and extended leg form one braced line without a sagging pelvis"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; both hands and both toes are the visible floor contact points"
+  ],
+  "load_path_en": "Both palms and the extended toe transfer bodyweight into the floor while the tucked knee cycles forward under the braced trunk",
+  "must_show_en": [
+    "both palms planted under the shoulders",
+    "one knee clearly under the hip and the other leg extended back",
+    "both toe contact or toe-point contours with a stable high-plank spine"
+  ],
+  "must_not_show_en": [
+    "both knees tucked at once or a kneeling posture",
+    "a push-up bottom position with both legs straight",
+    "dumbbells, sliders, a bench, or a crawling animal shape",
+    "a missing hand, arm, leg, or toe contact"
+  ],
+  "confusion_set_en": [
+    "a high-plank hold",
+    "a burpee plank",
+    "a quadruped bird-dog"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the side silhouette unmistakable while using a slightly elevated three-quarter side angle: both hands must be independently visible under the shoulders as two staggered planted palms and two separate straight arms, one knee compressed under the hip, the opposite leg fully extended to the toes, and a straight braced plank line; never hide the far hand behind the near arm or torso."
+}

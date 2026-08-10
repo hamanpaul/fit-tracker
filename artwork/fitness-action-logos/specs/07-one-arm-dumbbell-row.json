@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-dumbbell-row",
+  "slug": "one-arm-dumbbell-row",
+  "source_exercise_id": "One-Arm_Dumbbell_Row",
+  "display_name_zh": "啞鈴-單手划船",
+  "exercise_en": "dumbbell row",
+  "variant_en": "one-arm supported dumbbell row",
+  "phase_en": "top contraction with the dumbbell pulled beside the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the flat bench support, both legs, and the loaded arm beside the torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is hinged forward nearly parallel to the floor with a straight lower-back line",
+    "the right knee and right hand support the body on the bench while the left foot stays planted",
+    "the left elbow is flexed and drawn close behind the torso while the trunk remains still"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the right knee and the right hand",
+    "the left hand grips one dumbbell beside the lower ribs",
+    "the dumbbell hangs below the hand with a compact single-weight silhouette"
+  ],
+  "load_path_en": "The dumbbell load travels through the left hand, wrist, and elbow into the back and shoulder while the right knee and right hand transfer body support to the bench and the left foot transfers remaining support to the floor.",
+  "must_show_en": [
+    "the right knee and right hand on the bench with the left foot on the floor",
+    "the left hand gripping a dumbbell beside the chest",
+    "the left elbow pulled behind the torso while the back stays flat"
+  ],
+  "must_not_show_en": [
+    "two simultaneously rowing arms",
+    "an unsupported standing row or a seated row machine",
+    "a rounded spine, floating support hand, or disconnected dumbbell"
+  ],
+  "confusion_set_en": [
+    "a bent-over barbell row",
+    "a one-arm kettlebell row",
+    "a Romanian deadlift",
+    "a dumbbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the right-knee-on-bench and right-hand-on-bench setup with the left arm loaded; show the top contraction as one stable representative side, not a two-arm sequence."
+}

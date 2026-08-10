@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-wrist-pull.png",
+  "image_sha256": "f6a0efeccb4b43b0cdef909b7d017997315ef64f6c3863356e51f05e07827e5d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the straight left arm crossing the body at shoulder height while the right hand visibly clasps the left wrist, identifying the assisted cross-body wrist pull."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with the wrist-to-hand grip, two legs, and both feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left elbow remains straight across the chest, the right elbow flexes below it to reach the wrist, and both shoulders stay down without a torso bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the only load/contact interface is the right hand gripping the left wrist."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body, cross-body arm line, hand grip, and planted feet use one consistent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right hand visibly applies the pull at the straight left wrist while both feet stabilize the square upright torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the straight forearm, left hand, gripping right hand, right forearm, torso, legs, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rendered icon matches the series bold rounded black pictogram, featureless head, white background, and minimal separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the horizontal cross-body arm and compact two-hand wrist grip remain visible alongside the upright body and feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white anatomy with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight cross-body left arm and explicit right-hand wrist clasp distinguish this from a free cross-body shoulder stretch, neck stretch, or weighted wrist curl."
+    }
+  }
+}

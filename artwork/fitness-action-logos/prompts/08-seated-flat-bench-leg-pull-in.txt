@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated flat bench leg pull-in, specifically the seated tuck with simultaneous knees-and-torso pull-in.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the contracted tuck with both knees drawn toward the chest while the torso folds toward them from a three-quarter front bench view that separates the flat bench, hands gripping its sides, reclined torso, two bent knees, and both feet lifted together. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete reclines about forty-five degrees while gripping both sides of the flat bench, both knees draw toward the chest as the torso closes toward the thighs, and both feet lift together and remain clear of the floor beneath the bench. Equipment geometry: one flat bench supports the hips and provides two side hand grips, both hands visibly hold the bench edges behind the hips, and the open area below the bench keeps both tucked feet separate from the floor. Load and contact path: The hands anchor the reclined torso to the bench while the abdominals pull both knees and feet inward together without an external load.
+
+Identity cues that must remain visible: both hands gripping the flat bench sides, a reclined torso and both knees pulled toward the chest, and both feet lifted together in a compact bench tuck. The icon must be recognizable as a seated flat bench leg pull-in within three seconds and must not be confused with bench knee raise, reverse crunch, and seated cable knee tuck.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a floor crunch, hanging leg raise, or seated cable exercise, one leg extending away while the other tucks, or hands floating off the bench, and feet touching the floor, a backrest, or a bar passing through the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the flat bench side grips, reclined torso, simultaneous knee-to-chest tuck, and two lifted feet read as one compact supported movement; keep the feet off the floor.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-pull-in.png",
+  "image_sha256": "a3e36c76a2064bb117fb46e253f1a28e4068c5a870d3a324e3de6d0943acdb82",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素以抬高的正面俯視呈現平躺人體，雙膝同時靠近胸口、兩條小腿平行伸出且雙手落在髖部兩側，三秒內可辨識收腿。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、扁平軀幹、左右肩臂、兩隻分開的手、雙側大腿與兩條平行小腿及雙腳均完整可讀，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙髖和雙膝均屈曲，兩側膝在胸口上方、下腿平行延伸，腳踝與腳部方向一致，沒有直腿抬高或捲腹抬軀幹。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "實際像素沒有外部器械、槓、帶或負重；唯一的黑色平面是人體接觸的簡化運動墊，沒有與肢體錯接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "頭、軀幹、雙臂、雙腿和運動墊均採同一抬高正面投影，左右肢體對稱排列，沒有混入側視器械。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "背部、骨盆和兩手均落在墊面支撐，腹部收縮將雙腿拉向胸口；沒有外部載荷或腳掌在頂端踩地。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色間隔將左右臂與雙腿分開，兩手在髖旁各自留有手指輪廓，雙膝和兩條平行小腿沒有互相吞併。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、簡化運動墊、白底和無場景留白符合 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍可讀出平躺、雙膝收胸、雙下腿平行、雙手落墊等主要收腿識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、帶子、槓鈴、陰影、漸層、彩色雜訊或不規則生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙手固定在髖旁且軀幹平貼墊面，雙膝收胸與平行下腿線索清楚，未讀成反向捲腹、仰臥抬腿或僅收膝的膝抱動作。"
+    }
+  }
+}

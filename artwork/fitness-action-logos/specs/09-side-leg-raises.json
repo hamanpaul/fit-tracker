@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-leg-raises",
+  "slug": "side-leg-raises",
+  "source_exercise_id": "Side_Leg_Raises",
+  "source_index": 30,
+  "batch": 9,
+  "display_name_zh": "徒手-側抬腿",
+  "exercise_en": "side leg raises",
+  "variant_en": "standing right-leg lateral raise with chair support",
+  "phase_en": "top right-leg abduction with the straight leg held out to the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the left hand holding a chair, the left leg planted, and the straight right leg lifted laterally away from the body",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands beside a chair with the left hand holding the chair back for balance",
+    "the left leg remains straight and planted under the pelvis",
+    "the right leg stays straight as it abducts laterally with the toes facing forward",
+    "the pelvis and torso remain level without a side lean or a bent lifting knee"
+  ],
+  "equipment_cues_en": [
+    "one simple chair stands beside the subject with the left hand visibly contacting its back",
+    "the chair remains separate from the raised right leg and provides balance rather than resistance"
+  ],
+  "load_path_en": "The planted left foot and chair hand stabilize the pelvis while the right hip abducts the straight right leg laterally, transferring bodyweight through the standing leg into the floor.",
+  "must_show_en": [
+    "the chair and left-hand support contact",
+    "the straight right leg raised out to the side",
+    "the planted left leg and both visible feet",
+    "a level pelvis with the torso upright"
+  ],
+  "must_not_show_en": [
+    "a bent-knee side kick or a lateral lunge",
+    "a cable ankle attachment or weighted leg",
+    "the torso leaning toward the raised leg",
+    "both feet planted or the raised leg crossing behind the body"
+  ],
+  "confusion_set_en": [
+    "a standing side kick",
+    "a lateral lunge",
+    "a cable hip abduction"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the chair-to-left-hand support and the straight right leg at the top of abduction mechanically visible; hold the pelvis level and the toes forward so this reads as a controlled side leg raise rather than a kick or lunge."
+}

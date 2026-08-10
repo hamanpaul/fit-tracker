@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Brachialis-SMR",
+  "id": "02-brachialis-smr",
+  "slug": "brachialis-smr",
+  "display_name_zh": "滾筒-肱肌肌筋膜放鬆",
+  "exercise_en": "brachialis self-myofascial release",
+  "variant_en": "side-lying upper-arm foam-roller release",
+  "phase_en": "supported side-plank hold with the outer upper arm pressed onto the foam roller",
+  "view_family": "side",
+  "view_description_en": "a clean side view that shows the side-lying body elevated above the floor and the roller under the upper arm",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person lies on one side with the working upper arm aligned with the torso",
+    "the outer upper arm or brachialis area presses down onto the foam roller",
+    "the hips lift so the body is supported by the working arm and both feet",
+    "the head, torso, and legs form one long side-facing line"
+  ],
+  "equipment_cues_en": [
+    "a cylindrical foam roller rests on the floor beneath the outer upper arm",
+    "the roller has a visible transverse cylinder axis and stays perpendicular to the torso",
+    "the upper-arm contact is on the roller rather than on the elbow or shoulder",
+    "the floor supports the roller and the planted feet"
+  ],
+  "load_path_en": "Bodyweight transfers through the outer upper arm into the foam roller and floor while the supporting arm, hips, and both planted feet keep the side-lying body elevated.",
+  "must_show_en": [
+    "the outer upper arm visibly pressing onto the foam roller",
+    "the elevated side-plank-like body supported by the arm and both feet",
+    "the foam roller resting continuously on the floor"
+  ],
+  "must_not_show_en": [
+    "the roller under the shoulder, elbow, or forearm instead of the upper arm",
+    "a seated biceps curl or a standing stretch",
+    "hips fully resting on the floor or a missing supporting foot",
+    "a foam roller floating without floor contact"
+  ],
+  "confusion_set_en": [
+    "a side plank",
+    "a biceps curl",
+    "triceps foam-roller release"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Place the foam roller under the outside of the upper arm while the hips are lifted on the supporting arm and feet; keep the contact away from the shoulder and elbow and show no external gym machine."
+}

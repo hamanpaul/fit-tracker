@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-two-arm-kettlebell-jerk.png",
+  "image_sha256": "1a03a22cb2b3f2d6ac04b30769d9c5680244d13ad1ba8b000883088b6baf2dbc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, both kettlebells are locked overhead with the head between the arms and a visible slight knee re-bend for the jerk catch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image shows one head, torso, two overhead arms and hands, two kettlebell bodies, both legs, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows extend overhead while the knees soften beneath a braced torso, producing a coherent two-arm jerk receiving position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand remains attached to its own kettlebell handle; the bells are independent and there is no connecting bar, cable, or machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, overhead bells, head gap, and planted feet stay in one centered front projection at both reviewed sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each overhead bell loads through one handle, wrist, and extended arm into the shoulders while both feet receive the jerk landing."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve the head gap, two arms, two handles, and bell contours in the original and 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the canonical heavy black silhouette, minimal white cuts, featureless head, and clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view still shows two overhead kettlebells, the head between them, bent receiving knees, and two feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, malformed glyph, floating bell, or duplicate limb is visible at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The overhead pair plus softened receiving knees distinguishes the jerk from the racked clean, strict press, and push press."
+    }
+  }
+}

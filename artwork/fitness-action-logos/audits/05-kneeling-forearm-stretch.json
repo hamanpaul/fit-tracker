@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-forearm-stretch.png",
+  "image_sha256": "ee5d0589f9ee1d8b9215219f5206de208755a2e9668ba2b174b4ff852778b8c6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a kneeling base with both palms flat, fingers directed back toward the knees, straight forearms, and hips shifted toward the heels; these cues remain visible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original clearly contains one head, torso, two separate straight arms with two hands, and both grounded lower limbs; no extra or fused limb appears at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are straight, wrists are visibly extended at the palms, hips and knees form a controlled kneeling angle, and the trunk has no impossible bend in either view."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or support is present; both hand contacts are direct floor contacts in the original and 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter floor-view body and both floor contacts use one consistent projection without a conflicting object or floor plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms and both knees visibly support the pose, with straight forearms carrying the backward hip-shift load; fingers point toward the knees as required by the source cue."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white separation between the two arms and between the legs preserves both palms, both forearms, and both knees in the original; the paired-hand cue survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series black rounded silhouette, featureless round head, minimal white cuts, white background, and generous occupancy margins at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the kneeling base, two grounded palms, straight-arm support, and hips-back stretch silhouette remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, scenery, gradients, shadows, stray marks, or malformed glyph-like artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight arms, palms-flat wrist extension, grounded knees, and hips-back configuration distinguish this from a prayer stretch, push-up, or forward-fold child's pose at both sizes."
+    }
+  }
+}

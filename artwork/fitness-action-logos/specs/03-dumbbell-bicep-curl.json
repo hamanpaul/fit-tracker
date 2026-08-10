@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-bicep-curl",
+  "source_exercise_id": "Dumbbell_Bicep_Curl",
+  "slug": "dumbbell-bicep-curl",
+  "display_name_zh": "啞鈴-二頭彎舉",
+  "exercise_en": "dumbbell bicep curl",
+  "variant_en": "a simultaneous standing curl with two dumbbells and supinated palms",
+  "phase_en": "the peak contraction with both dumbbells at shoulder level, elbows close to the torso, and both palms facing forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells at the shoulders, both elbows pinned near the sides, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and still while both upper arms remain close to the ribs",
+    "both elbows flex together so both forearms rise toward the shoulders with palms facing forward",
+    "both knees and hips stay extended enough for a stable shoulder-width stance"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held at shoulder level with one handle in each hand",
+    "both dumbbell handles connect directly to the curled hands and no bar joins them",
+    "the weights remain beside the shoulders rather than above the head"
+  ],
+  "load_path_en": "Both feet stabilize the standing body while the two hands lift their dumbbells through simultaneous elbow flexion without shoulder swing.",
+  "must_show_en": [
+    "two dumbbells at shoulder height",
+    "both elbows close to the torso with both palms forward",
+    "an upright standing body with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a hammer grip, one alternating dumbbell, or a barbell",
+    "elbows driving above the wrists in an upright row",
+    "a shoulder press with dumbbells overhead or a swinging torso"
+  ],
+  "confusion_set_en": [
+    "a dumbbell hammer curl",
+    "a dumbbell shoulder press",
+    "a dumbbell upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both dumbbells reaching the shoulders together with palms forward and elbows pinned; keep the hands and two weights separate rather than making a single merged bar."
+}

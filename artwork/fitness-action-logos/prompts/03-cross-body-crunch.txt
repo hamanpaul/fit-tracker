@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cross-body crunch, specifically the alternating diagonal bicycle-style crunch with one knee raised.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the right shoulder and elbow curled across toward the raised left knee while the opposite foot stays planted from a low three-quarter front floor view from the feet side that separates both hands behind the head, the raised left knee, the planted opposite foot, and the diagonal torso curl. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and pelvis remain supported by the floor except for the curled shoulder blades, the right shoulder and elbow rotate across the torso toward the left knee rather than lifting straight up, and the left knee is drawn toward the left shoulder while the opposite knee stays bent with its foot planted. Equipment geometry: no external equipment is used and the floor is the only support, both hands rest loosely behind the head with the elbows separated by white negative space, and the body remains one connected floor-based silhouette with both lower legs readable. Load and contact path: The floor supports the back and planted foot while the abdominal contraction rotates the shoulder across the midline toward the opposite knee without pulling on the neck.
+
+Identity cues that must remain visible: a clear diagonal right-elbow-to-left-knee relationship, both hands behind the head, one raised knee, and one planted foot, and a curled and rotated shoulder with the lower back still on the floor. The icon must be recognizable as a cross-body crunch within three seconds and must not be confused with a standard crunch, a bicycle kick without a crunch, and a sit-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a straight-up standard crunch with both feet flat, a fully extended bicycle pose with no diagonal contact target, and hands pulling the head, floating limbs, or a standing torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the right shoulder visibly cross the midline toward the left knee; keep the opposite foot planted and both hands behind the head so the alternating cross-body cue is unambiguous.

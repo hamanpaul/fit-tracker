@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing dumbbell reverse curl, specifically the top pronated two-dumbbell curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both dumbbells at shoulder level and the palms facing down from three-quarter front view showing the upright body, both pronated hands, both dumbbells at the shoulders, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the feet shoulder-width apart, both upper arms remain close to the torso and stationary, both elbows are flexed with the forearms raised toward the shoulders, and both wrists stay pronated so the palms face down at the top. Equipment geometry: one dumbbell is held in each hand with both hand contacts visible, the two dumbbells reach matching shoulder height with their handles horizontal, and the pair remains separate and no barbell or cable connects the weights. Load and contact path: Each dumbbell loads its pronated hand and forearm through a fixed elbow into the shoulder and braced upright trunk, while both feet transfer the body weight to the floor.
+
+Identity cues that must remain visible: two distinct dumbbells at shoulder level, both pronated hand contacts and forearms raised, both upper arms fixed close to the ribs, and the upright torso and both planted feet. The icon must be recognizable as a standing dumbbell reverse curl within three seconds and must not be confused with a standing dumbbell curl, a standing hammer curl, and a standing barbell reverse curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a supinated regular dumbbell curl or a hammer curl, a barbell, cable, or single-weight setup, alternating arms, swinging shoulders, or elbows drifting forward, and a seated pose, lunge, or overhead press; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the reverse-grip identity explicit: both dumbbells finish at the shoulders with palms facing down, elbows fixed near the torso, and no barbell or hammer grip. Keep the pair symmetrical and the feet grounded.

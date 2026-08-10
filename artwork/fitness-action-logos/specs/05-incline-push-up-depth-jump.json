@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-push-up-depth-jump",
+  "source_exercise_id": "Incline_Push-Up_Depth_Jump",
+  "slug": "incline-push-up-depth-jump",
+  "display_name_zh": "伏地挺身深跳(上斜)",
+  "exercise_en": "incline push-up depth jump",
+  "variant_en": "incline plyometric push-up transfer from a center box to side steps",
+  "phase_en": "catch phase with the feet on the center box and both hands transferred onto the two side steps as the elbows absorb impact",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly separates the center foot box, the two outer hand steps, both hand contacts, and the airborne incline body",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet stay on top of a raised center box while the torso forms a straight incline push-up line",
+    "both hands land on separate steps outside the shoulders with the elbows bent to absorb the catch",
+    "the hips remain aligned with the shoulders and feet rather than folding into a jump squat"
+  ],
+  "equipment_cues_en": [
+    "one center box supports both feet and is visibly separated from the two outer hand steps",
+    "the two side steps sit outside the shoulders and each receives one hand",
+    "the three elevated supports form a clear depth-transfer layout with open gaps between them"
+  ],
+  "load_path_en": "The center box carries both feet while each outer step receives one hand during the rapid transfer, and the bent elbows absorb the body load before the next push.",
+  "must_show_en": [
+    "three distinct elevated supports: one center box and two side steps",
+    "both hands on the outer steps with bent impact-absorbing elbows",
+    "both feet on the center box and a straight inclined body"
+  ],
+  "must_not_show_en": [
+    "a single ordinary incline push-up platform",
+    "a box jump with hands absent or feet on the side steps",
+    "a kneeling pose, collapsed hips, or disconnected floating blocks"
+  ],
+  "confusion_set_en": [
+    "an incline push-up",
+    "a depth push-up",
+    "a burpee box jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The identity depends on the three-support transfer: show both feet on the center box and one hand on each outer step with elbows bent on landing; do not collapse the blocks into one platform."
+}

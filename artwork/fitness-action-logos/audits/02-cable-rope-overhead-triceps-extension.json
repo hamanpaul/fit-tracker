@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-rope-overhead-triceps-extension.png",
+  "image_sha256": "1d27b2f7c0f8f1a887a82075c4fa81f19e031fc59cc35c09061cb5bcecf7daf7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing athlete with both arms extended overhead holding one rope from a low pulley behind the body; the 128px view preserves the overhead rope-extension identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands at the rope ends, two legs, and both feet are visible without missing or duplicated major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended close to the head, the torso is upright, shoulders are elevated overhead, and both knees and ankles support the stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one continuous taut cable into one rope attachment with two visible rope ends held by both hands overhead; the cable stays behind the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright body, overhead rope, low pulley, and cable share one coherent three-quarter-side perspective with the load path outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the two rope ends, the rope and cable connect continuously to the low pulley, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two rope ends, both extended arms, head gap, cable, pulley, and legs remain distinct in original pixels and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original pixels use the approved rounded black silhouette, restrained white separation, plain white background, square framing, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead hands, rope, upright body, low pulley, and cable remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, watermark, malformed rope, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley behind the body, one rope with two overhead hand contacts, and close extended elbows distinguish this from a dumbbell extension, pressdown, and pullover."
+    }
+  }
+}

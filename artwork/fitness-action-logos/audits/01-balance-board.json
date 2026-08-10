@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-balance-board.png",
+  "image_sha256": "fcc66e503960dde5a6e1422205a49295102ab991615cbca3b9330f4d5acdb102",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright centered figure with both feet contacting one horizontal balance board and a curved rocking base directly beneath it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is centered above the torso, both arms and hands extend for balance, and both legs and feet contact the board without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are slightly flexed, hips remain centered over the board, ankles contact the board symmetrically, and the arms counterbalance without impossible bends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous flat board supports both feet, with one distinct curved rocker base underneath and no second platform or hidden prop."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, two feet, board, curved base, and floor plane share one consistent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet transfer body weight into the board while the curved base carries the rocking contact and the arms stabilize the centered hold."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation outlines both feet on the board and separates the horizontal board from the curved rocker beneath it."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the bold rounded black silhouette, restrained white separation, plain white background, and centered square composition of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px both foot contacts, the horizontal board, curved base, upright body, and balancing arms remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed board, duplicate rocker, or floating feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet on a single board with a curved rocker distinguishes this from a single-leg balance, step-up, or wobble-board squat."
+    }
+  }
+}

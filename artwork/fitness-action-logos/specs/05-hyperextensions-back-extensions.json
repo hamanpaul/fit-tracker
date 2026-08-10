@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hyperextensions-back-extensions",
+  "source_exercise_id": "Hyperextensions_Back_Extensions",
+  "slug": "hyperextensions-back-extensions",
+  "display_name_zh": "背屈伸(背伸展)",
+  "exercise_en": "hyperextensions back extensions",
+  "variant_en": "prone Roman-chair back extension on a hyperextension bench",
+  "phase_en": "controlled forward hinge with the torso lowered while the back stays flat",
+  "view_family": "side",
+  "view_description_en": "a clean side view that shows the angled hyperextension bench, thigh pad, ankle footpads, hip hinge, and straight back",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper thighs rest on the wide pad while the torso hinges at the hips",
+    "the spine remains long and flat as the torso lowers",
+    "both ankles are tucked under the footpads and both arms cross in front of the chest"
+  ],
+  "equipment_cues_en": [
+    "an angled hyperextension bench has a broad upper-thigh pad",
+    "both ankles contact the lower footpads that anchor the legs",
+    "the bench leaves the waist free to hinge rather than lying flat"
+  ],
+  "load_path_en": "The thigh pad supports the upper legs and the footpads anchor both ankles while the hips hinge and the back extensors control the torso against gravity.",
+  "must_show_en": [
+    "the torso folded forward from a supported hip hinge",
+    "a visibly flat back with both thighs on the pad",
+    "both ankles secured under the footpads"
+  ],
+  "must_not_show_en": [
+    "a rounded spine or an exaggerated backward arch",
+    "a flat bench press posture or unsupported standing hinge",
+    "feet floating free of the footpads or a missing hyperextension bench"
+  ],
+  "confusion_set_en": [
+    "a good morning",
+    "a Romanian deadlift",
+    "a reverse hyperextension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the thigh pad and ankle footpads explicit and preserve a neutral flat back; the support geometry must distinguish this from a free-standing hinge."
+}

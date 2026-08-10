@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-biceps.png",
+  "image_sha256": "03b123832813a90f642bacbec2c1de0739b7b5e89e3b50a9c69c7ee1669d170b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "03b123832813a90f642bacbec2c1de0739b7b5e89e3b50a9c69c7ee1669d170b",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the seated athlete faces forward with both knees bent and both arms extended backward to the sides; a minimal partner stands directly behind and both partner hands visibly hold the two wrists."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "2f2f4899374ed571bcfbf59c1a9cdec5c3b6f46392a88cbf9229cdd7cced2de4",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: seated athlete, bent knees, two backward arm lines, partner behind, and two wrist contacts remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated partner-resisted biceps isometric: both arms extend behind the body and both wrists are held while the elbows resist."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The seated athlete has a connected head/torso, two arms and wrists, two bent legs, and two feet; the helper is a separate minimal support silhouette."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The athlete sits upright with elbows extended behind, shoulders braced, knees flexed, and feet planted; the partner hands meet the wrists without a forced bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No gym equipment is present; the only support topology is the partner behind with one distinct hand contact on each wrist."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front seated athlete, rear partner, backward arm lines, and floor base share one coherent front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Isometric resistance is readable through the two partner-to-wrist contacts while the athlete's hips, bent knees, and feet stabilize the base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms extend laterally behind the hips and both wrist contacts remain separate; the partner does not merge through the athlete's torso or head."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouettes, restrained white separators, plain white square background, and simplified helper topology match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated athlete, rear helper, two backward arms, and two wrist contacts remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, weights, cables, merged bodies, missing knee, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The partner-behind two-wrist hold with straight arms distinguishes this from a solo biceps stretch, triceps extension, or standing curl."
+    }
+  }
+}

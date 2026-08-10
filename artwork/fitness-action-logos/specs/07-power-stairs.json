@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-stairs",
+  "slug": "power-stairs",
+  "source_exercise_id": "Power_Stairs",
+  "display_name_zh": "力量階梯",
+  "exercise_en": "power stairs",
+  "variant_en": "strongman tire drive up a staircase",
+  "phase_en": "the mid-drive as one heavy tire is moved onto the next stair",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a wide-stance subject leaning back and driving one large tire up a short staircase",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject takes a wide stance with the chest and head up and one foot placed on the higher stair",
+    "both knees and hips extend as the torso leans back slightly against the implement",
+    "both hands grip the tire at its side edges and the feet remain connected to the stairs"
+  ],
+  "equipment_cues_en": [
+    "one large heavy tire is held with both hands at the front edge of the staircase",
+    "the tire contacts the next stair as it is driven upward and remains separate from the head and torso",
+    "the staircase has multiple solid steps that support the feet and tire"
+  ],
+  "load_path_en": "The tire load travels through both hand contacts into the braced torso and extended hips and knees, then through both feet and the stair edges as the implement rises.",
+  "must_show_en": [
+    "one large tire held by both hands",
+    "a visible staircase with one foot higher and the tire moving onto the next step",
+    "a wide strongman drive posture with the chest up"
+  ],
+  "must_not_show_en": [
+    "a flat-floor tire flip, barbell lift, or overhead carry",
+    "a box step-up with no implement or a seated stair machine",
+    "a floating tire, one-handed grip, or feet detached from the stairs"
+  ],
+  "confusion_set_en": [
+    "a box step-up",
+    "a tire flip",
+    "a farmer carry",
+    "a clean and jerk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Choose and preserve one implement: depict a single large tire being driven onto the next stair by both hands, with multiple steps, one higher foot, wide stance, and a strongman lean-back."
+}

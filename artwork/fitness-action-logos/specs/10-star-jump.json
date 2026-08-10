@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-star-jump",
+  "source_exercise_id": "Star_Jump",
+  "slug": "star-jump",
+  "display_name_zh": "徒手-星形跳",
+  "exercise_en": "star jump",
+  "variant_en": "airborne star-jump spread",
+  "phase_en": "airborne star position with both arms and both legs spread wide",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the round head, arms spread diagonally, legs spread diagonally, and both feet off the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body is airborne with the torso extended upright rather than folding forward",
+    "both arms spread wide away from the shoulders with both hands visible",
+    "both legs spread wide from the hips with both feet clearly off the floor",
+    "the head and trunk stay centered between the four extended limbs"
+  ],
+  "equipment_cues_en": [
+    "no external equipment, support, box, or floor contact is present",
+    "the only visible action is the airborne human star silhouette"
+  ],
+  "load_path_en": "The takeoff force travels through both legs into the airborne trunk while both arms and legs spread away from the body before landing.",
+  "must_show_en": [
+    "both arms and both legs spread into a star shape",
+    "both feet visibly off the floor",
+    "both hand and foot endpoints clearly separated",
+    "an airborne centered torso with no equipment"
+  ],
+  "must_not_show_en": [
+    "a jumping jack with feet together or a vertical squat jump",
+    "a split jump, tuck jump, box, platform, or hurdle",
+    "one planted foot or a seated pose",
+    "weights, cables, ropes, text, or motion marks"
+  ],
+  "confusion_set_en": [
+    "a jumping jack",
+    "a vertical squat jump",
+    "a split jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the star silhouette unmistakable: both hands and both feet spread wide from a centered airborne torso, all four endpoints separated, with no box, floor contact, weights, or motion symbols."
+}

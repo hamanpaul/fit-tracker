@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-incline-chest-press.png",
+  "image_sha256": "6e6a49e3067b7b5e2731a192276385b230a890ea1f8e1483dd25dc52c143b18f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示頭部高於髖部、背墊向上傾斜，雙手在上胸前方握住分離把手，雙臂近鎖定向前上方推至頂端，外側有兩套配重槓臂，三秒內可辨識上斜槓桿胸推。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右肩臂、兩手、雙腿與雙腳均完整可讀；兩個上胸把手和左右肘部由白色間隔分開，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹沿上斜靠墊支撐，雙肘僅保留小幅彎曲並沿前上方接近伸直，雙腕落在上胸把手線；髖膝屈曲且雙腳落地，沒有直上肩推角度。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右上胸把手各自連到獨立槓臂、肩旁樞軸和外側圓片，兩條路徑不共用橫槓且沒有穿過頸肩。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "上斜座椅靠背、上胸把手、左右槓臂、樞軸與配重採一致三分之四正面透視，頭高髖低方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手將力傳至分離把手、獨立樞軸、槓臂和外側配重；上斜靠背承托背部，雙腳提供地面穩定。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出頭肩、兩條近伸直手臂、兩個上胸把手、靠背與腿部，左右配重槓臂不穿越身體，兩手接觸點清楚。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器械、白底、無陰影和寬留白符合 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍可辨識頭高髖低的上斜座椅、上胸水平握把、接近伸直的前推手臂和雙側配重。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素無文字、共享槓鈴、直上肩推姿勢、彩色像素、漸層或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "頭高髖低的上斜靠墊與近鎖定上胸前上推路徑區別平面或下斜槓桿胸推；把手在頭部下方且不直上，未讀成肩推。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-ab-roller.png",
+  "image_sha256": "4e47523da7c86ffc115a1e8525dbcf7ae67042a003695428c1109c6f06d6f71f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling rollout with both knees grounded behind the body, a wheel far ahead, and the trunk extended low toward the wheel."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two forward-reaching arm paths with hand cues at the axle, and two bent lower-leg silhouettes are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are flexed into grounded support, the hips stay low relative to the shoulders rather than forming a sharp pike, and the shoulders and elbows extend toward the wheel."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One wheel has a continuous central axle and grounded rim; the two forward arm paths converge at the same axle and no second device or floating handle appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, wheel, axle, hands, and floor contacts share one low three-quarter side/front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both knees support the rear of the body, both hands push through the wheel axle, and the low trunk remains above the floor without chest or abdomen contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two lower legs, torso and arm paths, and wheel hub/spokes while preserving the hand-to-axle relationship."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels retain the bold rounded black pictogram, featureless head, white background, restrained equipment detail, and generous margins of the accepted series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the kneeling base, low extended body, forward arms, and single-wheel cue."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white exercise pictogram; there is no text, glyph, scenery, watermark, disconnected hand, or stray generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wheel far ahead with both hands on its axle and the grounded kneeling base distinguishes the movement from a kneeling push-up, a plank, or a barbell rollout."
+    }
+  }
+}

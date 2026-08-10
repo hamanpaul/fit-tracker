@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing palms-in dumbbell press, specifically the bilateral neutral-grip dumbbell overhead press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top lockout with two dumbbells overhead and both palms facing inward from three-quarter front view showing two separate dumbbells overhead, both neutral palms, the head between the arms, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains vertical with the feet shoulder-width apart, both arms press straight overhead with the elbows locked or nearly locked, both palms face inward in a neutral grip and the head stays between the arms, and the hips, knees, and ankles remain extended without a dip, lean, or split. Equipment geometry: one separate dumbbell is held in each hand with both hand contacts visible, both dumbbells finish overhead at matching height with their handles vertical, and the pair follows parallel overhead paths with no connecting bar or cable. Load and contact path: Each neutral-grip dumbbell loads one hand through a straight arm and shoulder into the braced trunk, while both feet transfer force to the floor.
+
+Identity cues that must remain visible: two distinct dumbbells at matching overhead height, both neutral hand contacts and both straight arms, the head clear between the raised arms, and both feet and the strict no-leg-drive stance. The icon must be recognizable as a standing palms-in dumbbell press within three seconds and must not be confused with a standing palm-in one-arm dumbbell press, a standing dumbbell lateral raise, and a standing dumbbell Arnold press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one dumbbell, alternating arms, or a supported bench, a lateral raise, front raise, or Arnold rotation, a barbell, cable, or missing weight, and a seated, kneeling, split, leaning, or push-press posture; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bilateral neutral-grip identity explicit: two separate dumbbells, both palms facing inward, both elbows locked overhead, upright feet-planted torso, and no bench or alternating arm.

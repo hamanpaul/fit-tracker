@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dips-chest-version.png",
+  "image_sha256": "ef48c44783114f2bcf93214f37b5fe96cb31987ad6558f6134af079f64f9752b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the bottom of a chest-biased parallel-bar dip with the torso leaning forward and elbows flared."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, chest, two arms and hand contacts, two legs, and both hanging feet are distinct with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso leans forward, both elbows flex and flare slightly, and the shoulders descend coherently between the bars."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate parallel bars have continuous posts and top rails; each hand contacts one rail and there is no seat or machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The suspended body and both bars share one front three-quarter projection with consistent bar depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both bars carry the suspended body through the hands while the forward lean and flexed elbows load the chest; feet remain unsupported."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the chest, arms, hands, bars, thighs, and lower legs despite the forward lean."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the black rounded series silhouette, featureless head, minimal white cuts, and white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two bars, forward lean, bent elbows, and hanging feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, shadow, scenery, seat, extra bar, or malformed limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward torso angle and slightly flared elbows distinguish this chest version from the upright triceps dip."
+    }
+  }
+}

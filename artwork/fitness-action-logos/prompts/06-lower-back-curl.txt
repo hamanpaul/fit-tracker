@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lower back curl, specifically the prone lower-back extension curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top chest lift with the pelvis, thighs, and lower legs remaining on the floor from a side-biased three-quarter front floor view that shows the prone body, arms spread to the sides, and the chest lifted by spinal extension. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face down with both pelvis and legs contacting the floor, the chest and head lift through controlled spinal extension while the abdomen and hips remain grounded, and both arms extend out to the sides without pressing the hands into the floor. Equipment geometry: the plain floor supports the pelvis, thighs, lower legs, and feet. Load and contact path: The floor anchors the lower body while the lower-back muscles extend the spine to lift the chest; both outstretched arms provide balance rather than pushing.
+
+Identity cues that must remain visible: the prone lower body remaining on the floor, the chest and head visibly lifted by spinal extension, and both arms extended laterally with hands not bearing weight. The icon must be recognizable as a lower back curl within three seconds and must not be confused with a prone cobra stretch, a superman exercise, and a push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a push-up with hands pressing into the floor, both arms reaching overhead like a superman, bent knees or a seated torso, and a collapsed head or an arched body lifted entirely off the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the pelvis, thighs, and legs grounded while only the chest and head rise; the arms must extend sideways without elbow support.

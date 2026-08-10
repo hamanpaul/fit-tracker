@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-shoulder-press",
+  "slug": "dumbbell-shoulder-press",
+  "display_name_zh": "啞鈴-肩推",
+  "exercise_en": "dumbbell shoulder press",
+  "variant_en": "seated supported two-dumbbell overhead press",
+  "phase_en": "top lockout with both dumbbells overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that exposes the back-supported bench, both vertical dumbbells, both hands, both elbows, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and upper back stay supported by a vertical-backed bench with the torso upright",
+    "both shoulders and elbows are extended upward with the forearms vertical and the wrists stacked over the shoulders",
+    "both feet are planted symmetrically on the floor with the knees bent in front of the seat",
+    "the head remains centered between the arms with clear neck clearance from both weights"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the weight bodies above the shoulders",
+    "both palms face forward and the dumbbell handles stay parallel to the front plane",
+    "a supported utility bench has a visible backrest behind the torso and a distinct seat under the pelvis"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and wrist, travels through the extended elbow and shoulder into the braced seated torso, and is countered by both feet on the floor and the bench backrest supporting the pelvis and upper back.",
+  "must_show_en": [
+    "two separate dumbbells held by two hands above the shoulders",
+    "both elbows and forearms extended upward without either weight crossing the head",
+    "the seated backrest, seat, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a barbell, a single-arm press, or one dumbbell merged across both hands",
+    "a standing overhead press with no bench support",
+    "weights behind the head, elbows flared into a lateral raise, or a neck intersection"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell press",
+    "a dumbbell lateral raise",
+    "an Arnold press",
+    "a seated machine shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one symmetric top-lockout phase. Keep the bench backrest directly behind the torso, both dumbbells separate and above shoulder level, and both feet visibly on the floor; do not depict the lowering phase or a lateral raise.",
+  "source_exercise_id": "Dumbbell_Shoulder_Press"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-calf-raise",
+  "slug": "smith-machine-calf-raise",
+  "source_exercise_id": "Smith_Machine_Calf_Raise",
+  "source_index": 64,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機提踵",
+  "exercise_en": "smith machine calf raise",
+  "variant_en": "standing Smith-machine calf raise with heels elevated on a block",
+  "phase_en": "top heel raise with both knees extended, both balls of the feet on a raised block, and the bar resting across the upper back",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the subject inside two Smith rails, a guided bar across the upper back held by both hands, both forefeet on one low block or plate, both heels lifted high, and both knees remaining straight",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees remain extended while both heels rise from the raised balls of the feet",
+    "the bar rests across the upper back and both hands stabilize it without a front-rack position",
+    "both feet remain side by side on one raised block with the heels visibly above the edge",
+    "the torso stays upright and the ankles provide the visible plantar-flexion motion"
+  ],
+  "equipment_cues_en": [
+    "one low block or weight plate supports the balls of both feet with a visible front edge",
+    "one transverse Smith bar with both end plates rests across the upper back",
+    "two vertical Smith rails guide the bar while both hands contact it for stability"
+  ],
+  "load_path_en": "The Smith-guided bar loads the upper back and both straight legs while force travels through the balls of both feet on the raised block and the heels lift through the ankles.",
+  "must_show_en": [
+    "both heels elevated above one raised block or plate",
+    "both knees straight and both feet sharing the same block",
+    "one bar across the upper back with both hands and two Smith rails",
+    "an upright double-leg calf-raise posture"
+  ],
+  "must_not_show_en": [
+    "heels on the floor, a single-leg raise, or a seated calf machine",
+    "bent knees forming a squat or the bar across the front chest",
+    "a free barbell, dumbbells, or a missing foot block",
+    "one foot floating or the bar passing through the neck"
+  ],
+  "confusion_set_en": [
+    "a standing bodyweight calf raise",
+    "a Smith machine squat",
+    "a seated calf raise",
+    "a single-leg calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the ankle action and Smith setup legible at small size: both forefeet must share one raised block, both heels must be high, both knees must remain straight, and one bar must rest across the upper back between two rails. Do not turn this into a squat or seated calf raise."
+}

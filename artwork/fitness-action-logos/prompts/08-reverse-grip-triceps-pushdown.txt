@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse-grip cable triceps pushdown, specifically the standing supinated-grip straight-bar pushdown from a high pulley.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom lockout with the bar beside the thighs and the elbows fixed at the sides from a three-quarter front view that shows the high pulley above, continuous cable, bar attachment near the thighs, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains upright with the head and neck connected, both upper arms stay against the sides while both elbows extend, and both feet remain shoulder-width and planted under the cable line. Equipment geometry: a high pulley housing sits above the athlete, one continuous cable runs down from the pulley to the center of a straight bar attachment, and both hands hold the bar with the palms facing up at the bottom. Load and contact path: The high pulley tensions the cable into the bar and both supinated hands while the fixed upper arms transmit the push through the torso into both planted feet.
+
+Identity cues that must remain visible: the bar locked out beside the thighs, a continuous cable from the high pulley to the bar center, and both elbows pinned to the torso and both palms-up hands. The icon must be recognizable as a reverse-grip cable triceps pushdown within three seconds and must not be confused with a standard overhand cable pushdown, a reverse cable curl, and an overhead triceps extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a low pulley, rope attachment, or disconnected cable, palms-down grip, elbows drifting forward, or an overhead arm position, and a free barbell with no pulley housing; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the high pulley and taut cable unmistakable, with the palms-up bar held at thigh level and both elbows fixed at the sides.

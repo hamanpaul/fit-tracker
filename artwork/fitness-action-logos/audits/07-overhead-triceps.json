@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-triceps.png",
+  "image_sha256": "371c33d0e48246b139ba499b8bd4fb8dfbb340acd87bac3f9885dee5621cbf57",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated primary subject with one bent arm vertical beside the head and a kneeling partner assisting the static triceps stretch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both heads, the primary seated limbs, the raised bent arm, and the helper's limbs are separated without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The primary shoulder and flexed elbow form the overhead triceps position, while the helper contacts the elbow and wrist without impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the visible support is the grounded seated pelvis and the helper's two hand contacts on the raised arm."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The two kneeling figures and the raised-arm contact arrangement share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The raised arm is held at the elbow and wrist by the partner while the seated pelvis and legs visibly ground the resisted stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the primary overhead arm, bent elbow, helper hands, both heads, seated legs, and partner stance."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded figures, plain white background, simplified anatomy, and generous margins match the series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the seated primary, one overhead bent arm, helper behind, and contact points remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, equipment, detached hands, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated partner-assisted overhead bent-arm posture distinguishes this from a standing stretch, dumbbell extension, and a generic hug."
+    }
+  }
+}

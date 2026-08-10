@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-overhead-triceps-extension.png",
+  "image_sha256": "fa3fa7b0a3f46be734c70ee589f43ac53cf5f5e02399a9197d626002ab4c8f59",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a stable staggered athlete with both hands joined overhead, both upper arms beside the ears, and a sled behind under line tension."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Two distinct upper-arm paths, elbows, forearms, joined hands, torso, two legs, and both feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended in the top phase, the upper arms stay close to the ears, and the staggered hip-knee-ankle angles are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two taut lines connect the sled behind to the joined dual handles above the head, and the sled base remains a single connected object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, overhead handles, paired lines, sled, and floor contacts use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Sled tension travels through both lines into the joined hands and extended arms while both staggered feet brace the upright body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arm silhouettes near the ears, preserve the joined hands, and keep both legs and lines readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series rounded black silhouette, simplified loaded sled, restrained white separation, and clean square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the joined overhead hands, two arms, paired lines, sled behind, and staggered base remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels contain no text, watermark, color, gradient, shadow, malformed glyph, or broken cable."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Joined hands and a stable staggered stance distinguish this from the separated-handle backward walk, shoulder press, or ordinary cable extension."
+    }
+  }
+}

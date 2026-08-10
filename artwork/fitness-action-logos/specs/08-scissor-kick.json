@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "08-scissor-kick",
+  "source_exercise_id": "Scissor_Kick",
+  "slug": "scissor-kick",
+  "display_name_zh": "徒手-剪刀踢",
+  "exercise_en": "scissor kick",
+  "variant_en": "supine alternating straight-leg scissor position",
+  "phase_en": "one leg raised about forty-five degrees while the opposite straight leg hovers just above the floor",
+  "view_family": "side",
+  "view_description_en": "a clean side view that separates the supine torso, both long slightly bent legs at opposite heights, stationary arms beside the body, and low floor clearance",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, neck, and back stay connected against the floor",
+    "both arms remain long and stationary beside the torso with palms down",
+    "one leg rises while the opposite leg lowers close to the floor with both knees softly bent"
+  ],
+  "equipment_cues_en": [
+    "the plain floor or mat is the only support beneath the supine back and arms"
+  ],
+  "load_path_en": "The abdominal brace keeps the lower back grounded while both legs alternate in opposite scissor paths and the arms stabilize against the floor.",
+  "must_show_en": [
+    "two long legs at clearly opposite heights",
+    "one heel low and hovering just above the floor while the other leg rises",
+    "both arms stationary beside the supine torso"
+  ],
+  "must_not_show_en": [
+    "both legs raised together, bicycle pedaling, or a bent-knee crunch",
+    "a floating lower back, missing arm, or feet touching an object",
+    "a straight-leg V-up, bar, cable, or exercise ball"
+  ],
+  "confusion_set_en": [
+    "flutter kick",
+    "leg raise",
+    "bicycle crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the side silhouette to show the unmistakable opposite-height scissor legs and low heel clearance while both palms remain grounded and still."
+}

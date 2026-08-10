@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "06-medicine-ball-chest-pass",
+  "slug": "medicine-ball-chest-pass",
+  "source_exercise_id": "Medicine_Ball_Chest_Pass",
+  "display_name_zh": "藥球-胸傳球",
+  "exercise_en": "medicine ball chest pass",
+  "variant_en": "standing two-hand medicine-ball chest pass toward a target",
+  "phase_en": "loaded chest-pass position immediately before elbow extension, with the ball at the sternum and both elbows flexed",
+  "view_family": "front",
+  "view_description_en": "a straight front view of one standing athlete holding a compact medicine ball at sternum height, with both complete bent arms and hands visible around it",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one athlete stands in a braced staggered stance with both feet planted and the chest facing forward",
+    "both elbows stay flexed beside the ribs and are ready to drive forward into the pass",
+    "both hands remain on opposite sides of the compact ball at sternum height while the head and trunk stay upright"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is held between both hands directly in front of the sternum",
+    "the two hand contacts are separate and the ball travels on one straight forward path",
+    "one athlete and one ball are sufficient; no partner or target prop is needed"
+  ],
+  "load_path_en": "Both hands press the medicine ball forward through the elbows and chest while the force transfers through the planted feet into the floor",
+  "must_show_en": [
+    "one standing athlete with both feet and both arms readable",
+    "one medicine ball with both hands contacting its sides",
+    "a straight chest-height forward pass path"
+  ],
+  "must_not_show_en": [
+    "a complete partner or a second full human body",
+    "an overhead throw, scoop throw, or rotational throw",
+    "a ball floating behind the athlete or passing through the torso",
+    "an arrow, dashed trajectory mark, wall, target board, or other decorative prop",
+    "a barbell, dumbbell, or machine handle"
+  ],
+  "confusion_set_en": [
+    "a medicine-ball overhead throw",
+    "a medicine-ball scoop throw",
+    "a standing dumbbell chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a straight front-facing athlete and a compact medicine ball about one-third of the torso width at sternum height, leaving both shoulders, upper arms, bent forearms, elbows, and hands visible around it. Show both hands on opposite sides of the ball in the loaded position before the forward extension. Render one athlete and one ball only: no partner, wall, target board, arrow, dashed trajectory, or decorative prop."
+}

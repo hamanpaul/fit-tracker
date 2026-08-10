@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-backward-medicine-ball-throw",
+  "source_exercise_id": "Backward_Medicine_Ball_Throw",
+  "slug": "backward-medicine-ball-throw",
+  "display_name_zh": "藥球-向後拋擲",
+  "exercise_en": "backward medicine ball throw",
+  "variant_en": "standing two-hand overhead backward medicine-ball toss",
+  "phase_en": "full hip and knee extension immediately before releasing the ball behind the head",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the extended body, both hands behind the head, and the backward throw direction",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees extend from a shallow squat into a tall explosive stance",
+    "both arms reach overhead and slightly behind the head with the elbows extended",
+    "both feet remain planted while the chest opens toward the rear throw direction"
+  ],
+  "equipment_cues_en": [
+    "one medicine ball is held by both hands just behind the head at the release setup",
+    "the ball remains centered between the two hands and clear of the neck",
+    "no wall, partner, or extra ball is needed to identify the throw"
+  ],
+  "load_path_en": "The planted feet drive extension through the hips and shoulders while both hands transfer the medicine-ball load overhead and backward.",
+  "must_show_en": [
+    "one round medicine ball held overhead behind the head by both hands",
+    "a full-body extension from a loaded squat-like base",
+    "a clear rearward throw orientation rather than a forward chest pass"
+  ],
+  "must_not_show_en": [
+    "the ball held in front of the chest",
+    "a medicine-ball slam toward the floor",
+    "a partner, wall, or scene that hides the two-hand overhead contact"
+  ],
+  "confusion_set_en": [
+    "an overhead medicine-ball throw",
+    "a medicine-ball slam",
+    "a forward medicine-ball chest pass"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the explosive extension just before release so the ball stays visibly behind the head; preserve both-hand contact and the rearward direction without adding a motion arrow."
+}

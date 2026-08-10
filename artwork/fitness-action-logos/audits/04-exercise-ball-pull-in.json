@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-exercise-ball-pull-in.png",
+  "image_sha256": "334e796a2163f654c73b1b9551112582dc47841574203e93e1c497aff556923b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one exercise-ball pull-in phase: both hands contact the floor under the shoulders, the hips are elevated, two separate bent knees are deeply tucked toward the chest, and two separate lower-leg/ankle paths each contact the same one ball with both feet off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, two distinct arms ending in separate floor hand contacts, near and far thighs with separate flexed knees, two separated lower-leg/shin silhouettes, and two tucked ankle/foot ends are all represented without a duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms descend nearly straight from the shoulders to the floor, both hips remain high, and the near and far knees visibly flex forward under the torso while their separated shins continue to distinct ankle contacts on the same ball."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One spherical exercise ball supports two visibly separated lower-leg/ankle contacts at different positions on its upper edge; the two hands are separate floor contacts under the shoulders, with no second ball, bench, or suspended hardware."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side/front floor view keeps the raised torso, paired arm contacts, two staggered tucked knees, two separated shins/ankles, and shared ball in one coherent depth and scale relationship."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands carry the upper-body support into the floor, the same ball carries both separately visible lower-leg/ankle contacts, and abdominal/hip flexion draws both knees toward the chest while both feet remain off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arm lines and their separate palm contacts readable, splits the near and far knees/shins and their two ankle contacts, preserves the ball outline, and separates the tuck from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the compact two-knee tuck, two separated lower-leg/ankle contacts on the shared ball, and two downward arms remain distinguishable; the small hand contacts stay separated enough to read the support position."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two separated deeply tucked knees and two lower-leg/ankle contacts on one ball, with both feet off the floor, distinguish this from a straight-leg ball pike, ball plank, mountain climber, or ordinary push-up."
+    }
+  }
+}

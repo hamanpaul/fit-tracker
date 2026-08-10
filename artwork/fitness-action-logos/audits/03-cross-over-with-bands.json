@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-cross-over-with-bands.png",
+  "image_sha256": "1853277bf3d704e217159439a276ce6b423aa922cf5ed6bdb2c65950893a9654",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Both hands cross in front of the sternum with the arms slightly bent and two taut bands running behind the shoulders to a rear post, clearly reading as a band crossover."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two crossed arms with separate hands, two legs and feet, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form plausible chest-fly arcs, the torso stays upright, and the staggered hips, knees, ankles, and feet remain load-bearing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two continuous band strands connect the rear anchor post to the two front handles; the handles meet at the crossed hands and no strand passes through the torso or legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The post, band lines, hands, torso, and staggered feet share one front-biased three-quarter projection and coherent depth order."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each band visibly meets its rear post anchor and corresponding hand, while both feet contact the floor and the braced torso resists the backward pull."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation makes both crossing forearms and hands readable; the two bands remain distinct against the white background and behind the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same black rounded silhouette, restrained white cuts, featureless head, white background, square framing, and safe margins as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the post, two rear-to-hand bands, crossed hands, staggered legs, and chest-fly shape remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, labels, color, gradient, shadow, scenery, border, watermark, malformed glyph, or detached band artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible rear post and two continuous bands terminating at crossed front handles distinguish this from a cable crossover, dumbbell fly, or shoulder raise."
+    }
+  }
+}

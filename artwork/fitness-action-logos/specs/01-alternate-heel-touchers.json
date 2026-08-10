@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternate-heel-touchers",
+  "source_exercise_id": "Alternate_Heel_Touchers",
+  "slug": "alternate-heel-touchers",
+  "display_name_zh": "徒手-碰觸腳跟(交替)",
+  "exercise_en": "alternating heel touchers",
+  "variant_en": "supine alternating side crunch with heel reach",
+  "phase_en": "one side contraction with the shoulder lifted and the hand reaching to the same-side heel",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view showing a supine bent-knee body reaching sideways toward one heel",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees stay bent with both feet planted wide on the floor",
+    "the shoulders and upper torso lift slightly while bending toward one side",
+    "the same-side hand reaches along the floor toward the heel without sitting up"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports the feet, pelvis, and lower back"
+  ],
+  "load_path_en": "The planted feet and pelvis stabilize the body while the oblique contraction lifts the shoulder and drives the hand toward the same-side heel.",
+  "must_show_en": [
+    "both bent knees and both feet planted apart",
+    "a short side crunch with one hand visibly approaching the same-side heel",
+    "the opposite arm extended beside the body"
+  ],
+  "must_not_show_en": [
+    "a full sit-up to vertical",
+    "hands behind the head with no heel reach",
+    "legs straight or feet lifted off the floor"
+  ],
+  "confusion_set_en": [
+    "a standard crunch",
+    "a Russian twist",
+    "a seated side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one frozen side of the alternating reach; keep the hand low and close to the same-side heel so the heel-touch identity survives at icon size."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clean-and-jerk",
+  "source_exercise_id": "Clean_and_Jerk",
+  "slug": "clean-and-jerk",
+  "display_name_zh": "槓鈴-挺舉",
+  "exercise_en": "barbell clean and jerk",
+  "variant_en": "barbell clean followed by a split jerk",
+  "phase_en": "the split-jerk receiving position immediately after the clean, with the bar overhead and both arms locked",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the overhead bar, split feet, both hands, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are split with one foot forward and one foot back in the jerk receiving stance",
+    "both elbows are locked overhead and the head moves through the arms",
+    "the torso remains upright and braced while the split stance absorbs the load"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held overhead in both hands after leaving the front rack",
+    "both hands contact the same bar and the plates align along its transverse axis",
+    "the bar clears the head and neck with a visible safe gap"
+  ],
+  "load_path_en": "The bar is driven through both locked arms into the braced torso, hips, and the staggered front and rear feet during the split-jerk catch.",
+  "must_show_en": [
+    "both arms locked with the bar directly overhead",
+    "one foot clearly forward and the other clearly back",
+    "both hands gripping one bar with matching plate stacks"
+  ],
+  "must_not_show_en": [
+    "parallel feet that read as a strict overhead press",
+    "the bar behind the neck or through the head",
+    "a front-squat clean catch with no overhead phase"
+  ],
+  "confusion_set_en": [
+    "a strict overhead press",
+    "a push press",
+    "a snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the split receiving stance to distinguish the jerk from a press; keep the bar centered overhead, the head between the arms, and the plate stacks coherent in three-quarter perspective."
+}

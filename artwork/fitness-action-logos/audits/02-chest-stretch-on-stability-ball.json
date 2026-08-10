@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-stretch-on-stability-ball.png",
+  "image_sha256": "91d05e110111a201ed0ac3734464da051443becec3a1758e824b5c7954dcb081",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original pixels read as a lowered unilateral chest stretch in quadruped: one bent arm rests on a large stability ball while the torso lowers."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms, and both bent legs are present; the overlapping far knee remains separately indicated and there are no duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The ball-side elbow is visibly bent with the forearm supported on the ball, the opposite arm reaches vertically to the floor, and both knees stay flexed under the hips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One large round stability ball is separate from the torso and supports the ball-side elbow and forearm; no second ball, bench, cable, bar, or machine appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, ball, floor, and all support contacts use one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bent elbow and forearm visibly load the upper side of the ball, while the opposite palm and both knees provide separate floor contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the ball-side bent elbow, opposite planted arm, two knee contours, and the ball boundary without body-equipment penetration."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold rounded black silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed actual 128px raster, the large ball, quadruped base, one bent supported arm, and lowered torso remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unilateral elbow-on-ball support and opposite grounded palm distinguish this from a stability-ball push-up, quadruped shoulder tap, and floor chest stretch."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:46:16Z"
+}

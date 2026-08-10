@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-hang-clean",
+  "source_exercise_id": "Alternating_Hang_Clean",
+  "slug": "alternating-hang-clean",
+  "display_name_zh": "壺鈴-懸垂上膊(交替)",
+  "exercise_en": "alternating kettlebell hang clean",
+  "variant_en": "standing alternating two-kettlebell hang clean",
+  "phase_en": "one kettlebell caught at the shoulder while the other remains hanging beside the thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing a shallow hip hinge, one racked kettlebell, and one hanging kettlebell",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet are planted in a shoulder-width stance with a slight knee bend",
+    "the torso stays braced with a small hip hinge beneath the hanging weight",
+    "one elbow is flexed to catch a kettlebell at the shoulder while the other arm hangs straight"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells are held at the two hands",
+    "one kettlebell rests in a rack position at the shoulder with the wrist neutral",
+    "the other kettlebell hangs beside the opposite thigh and does not touch the floor"
+  ],
+  "load_path_en": "The planted feet and extended hips drive one kettlebell upward into the shoulder rack while the opposite hand controls the other kettlebell in the hanging path.",
+  "must_show_en": [
+    "one kettlebell visibly racked at the shoulder",
+    "the opposite kettlebell hanging below its straight arm",
+    "a compact hang-clean hip hinge rather than a deep squat"
+  ],
+  "must_not_show_en": [
+    "both kettlebells racked or both hanging identically",
+    "a full overhead press after the clean",
+    "a barbell clean or kettlebell resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a simultaneous double kettlebell clean",
+    "a kettlebell swing",
+    "an alternating kettlebell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the asymmetric catch unmistakable: one compact kettlebell at the shoulder and the other clearly below the opposite hand, with no overhead extension."
+}

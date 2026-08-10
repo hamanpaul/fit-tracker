@@ -48,7 +48,6 @@ class TrainingPrefsTest {
         prefs.setBodyweightKg(81.5)
         prefs.setMet(7.25)
         prefs.setLocations(listOf("公園", "公司"))
-        prefs.setOnlineFullImages(true)
         prefs.setExerciseLibraryVersion(37)
 
         prefs.resetUserPreferences()
@@ -57,7 +56,6 @@ class TrainingPrefsTest {
         assertEquals(0.0, prefs.bodyweightKg(), 0.0)
         assertEquals(5.0, prefs.met(), 0.0)
         assertEquals(Locations.DEFAULTS, prefs.locations())
-        assertEquals(false, prefs.onlineFullImages())
         assertEquals(37, prefs.exerciseLibraryVersion())
     }
 }

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-pin-presses.png",
+  "image_sha256": "4f182a38c5ee49006937c75ecb8f101814599ff952445779a20dd839dd6360b4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine subject on a flat bench gripping a barbell paused on two horizontal safety pins inside a power rack."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and two planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beneath the paused bar, shoulders and upper back rest on the bench, and both knees and ankles form stable planted-leg geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell with matching plate stacks is held by both hands and visibly rests on two pins projecting from the rack uprights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Rack uprights, safety pins, barbell, bench, body, and foot contacts share a coherent three-quarter depth perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar is physically supported by both pins while both hands prepare to press; the bench, braced back, and planted feet stabilize beneath it."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both hand grips, flexed elbows, bar-to-pin contacts, matching plates, bench, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack, barbell, side pins, bench, supine body, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, border, floating bar, or malformed equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible rack uprights and two pins physically under the bar distinguish this from a free bench press, floor press, close-grip press, and overhead press."
+    }
+  }
+}

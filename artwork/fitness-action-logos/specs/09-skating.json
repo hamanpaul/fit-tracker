@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-skating",
+  "slug": "skating",
+  "source_exercise_id": "Skating",
+  "source_index": 52,
+  "batch": 9,
+  "display_name_zh": "滑冰",
+  "exercise_en": "skating",
+  "variant_en": "roller-skating lateral glide",
+  "phase_en": "mid-glide with one knee bent over the supporting skate and the other skate extended diagonally to the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one skater leaning into a lateral glide, with the left knee bent over the supporting left skate, the right skate extended diagonally outward, both arms separated for balance, and both simplified roller skates visible",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly over the bent supporting leg while the head stays above the body",
+    "the left knee is flexed over the left skate and the right leg reaches diagonally outward in a skating stride",
+    "both arms counterbalance in opposite directions without holding equipment",
+    "the two feet remain separated in a gliding stance rather than a standing walk"
+  ],
+  "equipment_cues_en": [
+    "one simplified roller skate with a short wheel base is attached under each foot and both skate bases remain aligned with their feet"
+  ],
+  "load_path_en": "Bodyweight transfers through the planted left skate and bent left leg while the right skate glides outward and both arms stabilize the lateral skating momentum.",
+  "must_show_en": [
+    "two distinct roller skates under two distinct feet",
+    "one bent supporting knee and one leg extended diagonally outward",
+    "a lateral glide lean with both arms used for balance",
+    "separate foot positions that read as rolling travel rather than a static stance"
+  ],
+  "must_not_show_en": [
+    "ice skates, skis, a skateboard, or a bicycle replacing the roller skates",
+    "both feet parallel and still as ordinary standing or walking",
+    "a deep lateral lunge with no skate bases",
+    "a jump, split leap, protective-gear pile, or extra person"
+  ],
+  "confusion_set_en": [
+    "a lateral lunge",
+    "a speed-skater bound without skates",
+    "ordinary walking",
+    "a skateboard stance"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one skater in a clear rolling lateral glide: the left knee bends over the supporting skate, the right skate extends diagonally outward, both short wheel bases stay attached to the feet, and the arms counterbalance. Keep the icon about roller skating rather than a lunge, jump, ski, or skateboard pose."
+}

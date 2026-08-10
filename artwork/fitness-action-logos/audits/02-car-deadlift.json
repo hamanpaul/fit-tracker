@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-car-deadlift.png",
+  "image_sha256": "185c7f31e56b9a25515df697b11473b511bf3a2b62511bf58dbd3cf034fbb928",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The three-quarter silhouette clearly shows a car deadlift setup between two neutral handles under a vehicle load."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The athlete has a complete head, torso, two arms, two legs, and two planted feet without missing major anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are lowered, knees are bent, chest is lifted, and both arms descend straight to the handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One coherent lower lifting frame connects the two neutral handles and visibly supports the simplified car body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The vehicle, frame, handles, athlete, and base share a coherent three-quarter-front apparatus perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip separate handles, both feet meet the base, and the handles connect into the loaded frame."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep both handles, the bent legs, car body, and lifting frame readable around the athlete."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the car load, frame, two handles, and bottom deadlift stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible car body and connected two-handle frame distinguish this from a barbell, trap-bar, or ordinary squat."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

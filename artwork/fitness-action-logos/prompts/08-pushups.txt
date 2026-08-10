@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a push-up, specifically the standard bodyweight push-up.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the chest almost touching the floor from a low three-quarter front view that separates both palms, both elbows, both toes, and the straight body line. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, shoulders, hips, and heels remain in one straight plank, both hands sit approximately under the shoulders at a moderate width, and both elbows flex as the chest lowers toward the floor. Equipment geometry: both palms press into the floor as the upper support points, both toes contact the floor behind the body with no elevated surface, and the floor is the only support and no external equipment is present. Load and contact path: The floor reaction passes through both palms and flexed elbows into the torso while both toes stabilize the lower end of the body.
+
+Identity cues that must remain visible: two hands at approximately shoulder width, both elbows flexed with the chest close to the floor, and both toes grounded and hips aligned with the shoulders. The icon must be recognizable as a push-up within three seconds and must not be confused with a wide-hand push-up, a close-grip triceps push-up, and a plank.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands dramatically wide or close as a named hand-position variant, sagging hips, bent knees, or kneeling support, and a bench, ball, dumbbell, or duplicated limb; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the hands at a clear moderate shoulder-width spacing so this standard push-up remains distinct from the wide and close variants.

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-barbell-squat-to-a-bench",
+  "slug": "front-barbell-squat-to-a-bench",
+  "display_name_zh": "槓鈴-前深蹲(至凳)",
+  "exercise_en": "front barbell squat to a bench",
+  "variant_en": "front barbell squat with the glutes touching a bench behind the athlete",
+  "phase_en": "bottom contact position with the glutes lightly touching the flat bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the bar on the front shoulders, crossed gripping arms, the flat bench directly behind the hips, both bent knees, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests below the chin on the front deltoids while the neck stays clear of the shaft",
+    "both upper arms cross in front of the chest and both hands maintain a firm front-rack grip",
+    "the torso remains upright as both hips and knees flex and the glutes make light contact with the bench",
+    "both feet stay shoulder-width and planted with the knees aligned over the toes"
+  ],
+  "equipment_cues_en": [
+    "one straight bar with matching plate stacks crosses the front shoulders and stays outside the head",
+    "one flat bench is immediately behind the pelvis with its top pad visibly contacting the glutes, not the knees",
+    "the bench legs and bar ends remain separate from the athlete and no squat rack frame obscures the contact"
+  ],
+  "load_path_en": "The bar load travels through the crossed hands and front shoulders into the upright trunk and hips while the knees and planted feet control descent to the bench contact.",
+  "must_show_en": [
+    "the glutes visibly touching the flat bench behind the hips",
+    "the front-shoulder bar with both plate ends and crossed gripping arms",
+    "both knees bent and both feet planted in a controlled squat"
+  ],
+  "must_not_show_en": [
+    "a bench under the knees, a seated rest with relaxed posture, or a step-up",
+    "a back-rack bar, clean fingertip grip, open Frankenstein hands, or overhead bar",
+    "a missing bench contact, floating plate, or feet off the floor"
+  ],
+  "confusion_set_en": [
+    "a front barbell squat",
+    "a box squat",
+    "a sit-to-stand",
+    "a barbell step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bench-contact cue unmistakable: the glutes touch the flat pad behind the hips while both feet remain on the floor. Keep the crossed front-rack bar and both plate ends visible; do not let the bench support the knees.",
+  "source_exercise_id": "Front_Barbell_Squat_To_A_Bench"
+}

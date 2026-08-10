@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-dumbbell-tricep-extension.png",
+  "image_sha256": "507d485103d2cd2102cee0517ff93e4833dd63a992ae24f365f1c3355c0e7355",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥 flat bench、雙獨立 dumbbells 在耳側、雙肘屈曲且上臂近垂直；128px 仍可辨兩個分離 dumbbells。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂、雙手、雙腿與雙腳完整，兩個 dumbbell 各連一隻手，未見 barbell 或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂垂直且肘內收，雙前臂向耳側屈曲，背肩貼 bench、雙腳穩定，肩肘腕鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩個獨立 dumbbells 各有手柄、上下重量頭，均位於頭側且未互連或穿過頭/bench。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、bench、兩 dumbbells 與雙腳在同一三分之四側前投影，兩條獨立負重路徑一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "每隻手經固定上臂與屈肘三頭肌控制一個 dumbbell，bench 與雙腳支撐軀幹。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "左右 dumbbell、雙手與雙前臂有白色分隔，未融合成一根槓或單一手。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色獨立重量剪影、白色分隔線與 batch-06 dumbbell/bench 圖示一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨 flat bench、兩個耳側 dumbbells 與屈肘姿勢。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層或陰影；dumbbell heads、手柄與 bench 邊線連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "兩個獨立耳側 dumbbells、固定上臂與屈肘區別 barbell skullcrusher、dumbbell chest press 與 lying dumbbell curl。"
+    }
+  }
+}

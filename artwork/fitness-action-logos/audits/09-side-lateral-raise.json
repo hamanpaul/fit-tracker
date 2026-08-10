@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-lateral-raise.png",
+  "image_sha256": "9e4d1910ca8d591d93551154c7d1e626942af56de5a4f5ee7c8e007929bd489a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing subject with both arms abducted to shoulder height, one separate dumbbell in each hand, and both feet visible below."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arm/hand chains, two legs, and two planted feet are complete without a bench or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders abduct symmetrically, both elbows retain a slight bend, and both hands tilt forward while the torso stays still."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent dumbbells have separate shafts and plate stacks at the lateral hands; no cable, bar, machine, or bench connects them."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct-front standing body, symmetric dumbbells, legs, and floor contacts share one coherent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads its own hand through the slightly flexed arm into the shoulder, while both feet stabilize the standing torso on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both lateral arms, hands, dumbbells, legs, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's bold rounded silhouette, featureless head, restrained white cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the standing base, two shoulder-height dumbbells, and horizontal arm line remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white exercise geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The standing feet and no-bench lower body distinguish this from a seated lateral raise, while the lateral arm line distinguishes it from a front raise and shoulder press."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-cable-triceps-extension",
+  "source_exercise_id": "Kneeling_Cable_Triceps_Extension",
+  "slug": "kneeling-cable-triceps-extension",
+  "display_name_zh": "跪姿纜繩三頭肌伸展",
+  "exercise_en": "kneeling cable triceps extension",
+  "variant_en": "kneeling high-cable straight-bar overhead triceps extension",
+  "phase_en": "overhead lockout after extending both elbows while facing away from the high pulley",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear kneeling view that shows the high pulley behind the athlete, the straight bar overhead, close upper arms, and both knees grounded",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees remain on the floor with the torso upright and facing away from the pulley",
+    "both upper arms stay near the ears while the elbows extend to an overhead lockout",
+    "both hands hold the short straight bar with the head clear of the cable path"
+  ],
+  "equipment_cues_en": [
+    "one high pulley connects through a continuous cable to a short straight bar",
+    "both hands grip the same bar overhead and the cable stays behind the athlete",
+    "no rope, second cable, bench, or dumbbell is present"
+  ],
+  "load_path_en": "The high pulley loads the continuous cable and straight bar into both hands while the kneeling knees and trunk stabilize the overhead elbow extension.",
+  "must_show_en": [
+    "a high pulley to cable to straight-bar to both-hands path",
+    "both knees grounded and the athlete facing away from the pulley",
+    "close upper arms with elbows extended overhead"
+  ],
+  "must_not_show_en": [
+    "a shoulder press, lat pulldown, cable crunch, or front-facing row",
+    "a rope attachment, disconnected cable, bent elbows below the head, or a bench",
+    "the bar passing through the head, neck, or torso"
+  ],
+  "confusion_set_en": [
+    "a kneeling overhead press",
+    "a kneeling cable lat pulldown",
+    "a kneeling cable crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the triceps-extension topology and geometry explicit: one rear high pulley feeds a straight bar held by both hands overhead, with upper arms close to the ears and both knees down."
+}

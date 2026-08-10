@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternate-hammer-curl",
+  "source_exercise_id": "Alternate_Hammer_Curl",
+  "slug": "alternate-hammer-curl",
+  "display_name_zh": "啞鈴-錘式彎舉(交替)",
+  "exercise_en": "alternating hammer curl",
+  "variant_en": "standing alternating neutral-grip dumbbell curl",
+  "phase_en": "the top contraction on one side with one dumbbell at shoulder height and the other arm hanging",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that clearly separates the curled arm, lowered arm, and two dumbbells",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both elbows close to the sides",
+    "one forearm flexes upward while the upper arm remains still against the torso",
+    "the opposite arm hangs straight with its elbow softly extended"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held at shoulder height in a neutral hammer grip",
+    "the second dumbbell hangs beside the opposite thigh in the same neutral grip",
+    "both dumbbells are separate from the body and aligned with their respective hands"
+  ],
+  "load_path_en": "The curled hand applies force through the forearm to the dumbbell while both feet support an upright torso and the other arm remains unloaded at the side.",
+  "must_show_en": [
+    "one elbow fixed close to the torso with a forearm curled to the shoulder",
+    "one dumbbell at shoulder level and the opposite dumbbell down by the thigh",
+    "neutral palms facing inward rather than a barbell grip"
+  ],
+  "must_not_show_en": [
+    "both dumbbells curled simultaneously",
+    "palms turned fully upward like a supinated curl",
+    "elbows swinging forward or a shoulder raise"
+  ],
+  "confusion_set_en": [
+    "a simultaneous dumbbell curl",
+    "an alternating supinated dumbbell curl",
+    "a dumbbell shoulder raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one side at peak contraction and the other at the bottom to make the alternating pattern legible; keep both upper arms stationary."
+}

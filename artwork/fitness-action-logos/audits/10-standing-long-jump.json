@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-long-jump.png",
+  "image_sha256": "fe28472add78dde0da2412ab6ee9b8a46680aa5632ef9053d43a72fef8c9bc7b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a side-view standing broad jump in midair: both feet are off the floor and reach forward together, the torso leans forward, and both arms extend toward the landing direction; the airborne identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, torso, both arms, both hands, two extended legs, and both feet; white separation keeps the limbs distinct in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees extend forward in a coherent airborne posture, ankles remain aligned with the reaching feet, shoulders and elbows extend toward the landing direction, and no joint is dislocated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support is present; the clean white floor-space background contains no box, platform, hurdle, or measuring device."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side-view body, forward arms, paired reaching feet, and empty floor-space use one consistent projection with no front-view implement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are visibly airborne with no false floor contact, while the body follows a forward jump trajectory and the arms reach toward the landing direction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both arms, both legs, both hands, and both feet as separate silhouettes; no limb merges into a hidden support."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px reduction use the approved bold rounded black pictogram, restrained white anatomy separations, plain white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward airborne torso, two forward feet, two forward arms, and no apparatus remain unmistakable as a broad jump."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, box, stray mark, extra limb, floating equipment, or malformed foot."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet airborne and extended forward in a side-view broad-jump silhouette distinguish this from a vertical squat jump, box jump, or standing long-step lunge."
+    }
+  }
+}

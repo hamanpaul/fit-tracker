@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable judo flip, specifically the two-hand low-pulley cable judo flip.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak twisted crunch with the rope pulled diagonally down across the body from a three-quarter front view that shows the wide stance, rotated torso, low pulley, and diagonal rope path. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted in a wide stance with the knees softly bent, the torso rotates away from the pulley and crunches forward as one unit, both hands pull the rope diagonally downward across the body, and the hips shift between the feet while the spine remains controlled. Equipment geometry: a low pulley sits to one side of the athlete, a rope attachment connects continuously from the low pulley to both hands, the rope passes over or beside the working shoulder without wrapping the neck, and the taut cable follows one diagonal path down toward the pulley. Load and contact path: The low pulley loads the taut rope through both hands and the rotating, flexing torso, while the wide stance and both planted feet transfer the twisting force to the floor.
+
+Identity cues that must remain visible: both hands on one rope with a diagonal downward pull, the torso visibly rotated away from the low pulley and crunched forward, and the wide stance and continuous low-pulley cable path. The icon must be recognizable as a cable judo flip within three seconds and must not be confused with a cable woodchop, a cable Russian twist, and a kneeling cable crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the rope wrapped around or passing through the neck, a one-handed curl, a standing lateral raise, or a cable crunch without rotation, a disconnected cable or a cable passing through the torso, and a narrow stance, floating foot, or missing hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze one controlled two-hand twisted crunch at the diagonal pull, with the rope clear of the neck and connected to the low pulley; do not depict multiple stages or a loose cable.

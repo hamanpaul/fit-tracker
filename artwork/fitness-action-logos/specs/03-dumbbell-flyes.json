@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-flyes",
+  "source_exercise_id": "Dumbbell_Flyes",
+  "slug": "dumbbell-flyes",
+  "display_name_zh": "啞鈴-飛鳥",
+  "exercise_en": "dumbbell flyes",
+  "variant_en": "a flat-bench chest fly with two dumbbells and slightly bent elbows",
+  "phase_en": "the bottom stretch with both arms opened wide beside the chest, elbows softly bent, and the upper back supported on a flat bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the flat bench, supine chest, two dumbbells wide at chest level, and the symmetric open-arm arc",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and upper back remain supported by the flat bench while the pelvis stays stable",
+    "both arms open from the shoulders in a wide arc with a small fixed elbow bend rather than pressing",
+    "both feet stay planted on the floor and the wrists remain aligned with the forearms"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the supine body and leaves both arms free to the sides",
+    "two separate dumbbells are held in the open hands beside the chest",
+    "each dumbbell handle connects to one hand and no bar or cable spans the chest"
+  ],
+  "load_path_en": "The bench and planted feet stabilize the body while the shoulder joints control the two dumbbells through the wide arc with elbows softly fixed.",
+  "must_show_en": [
+    "a flat bench under the upper back",
+    "two dumbbells separated wide beside the chest",
+    "both arms open with only a slight elbow bend"
+  ],
+  "must_not_show_en": [
+    "elbows tucked under the weights like a bench press",
+    "a cable crossover, barbell, or one missing dumbbell",
+    "straight locked elbows or a standing fly"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a chest fly machine",
+    "a dumbbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two dumbbells wide and symmetric at chest height with softly bent elbows; the flat bench and open shoulder arc must distinguish the fly from a press."
+}

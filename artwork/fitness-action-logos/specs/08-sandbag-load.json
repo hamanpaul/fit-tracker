@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-sandbag-load",
+  "source_exercise_id": "Sandbag_Load",
+  "slug": "sandbag-load",
+  "display_name_zh": "沙袋裝載",
+  "exercise_en": "sandbag load",
+  "variant_en": "awkward sandbag lift onto a raised loading platform",
+  "phase_en": "the top extension with the sandbag held at chest height against the platform edge",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front strongman view that separates the rounded sandbag hugged in both arms, extended hips and knees, both feet, and the loading platform directly ahead",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays braced and upright as both hips and knees extend",
+    "both arms wrap around the bulky bag with the elbows bent and close",
+    "both feet stay planted under the body while the bag reaches the platform edge"
+  ],
+  "equipment_cues_en": [
+    "one large soft-edged cylindrical or rounded sandbag is held against the chest",
+    "a stable raised loading platform stands directly in front of the athlete",
+    "the bag contacts the platform top or front edge without a bar, plate, or cable"
+  ],
+  "load_path_en": "Both arms hug the sandbag while the extended hips, knees, and ankles raise its awkward mass into the platform and both feet stabilize the finish.",
+  "must_show_en": [
+    "one bulky sandbag held with both arms at chest height",
+    "a raised loading platform directly in front of the athlete",
+    "a strongman top extension with both feet planted"
+  ],
+  "must_not_show_en": [
+    "an overhead throw, barbell clean, or sandbag carry away from the platform",
+    "a disconnected floating bag or platform passing through the body",
+    "a small dumbbell, kettlebell, or machine cable"
+  ],
+  "confusion_set_en": [
+    "sandbag carry",
+    "barbell deadlift",
+    "medicine-ball throw"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the soft bulky bag, two-arm hug, raised platform edge, and hips-knees extension dominate the silhouette; do not depict an overhead throw."
+}

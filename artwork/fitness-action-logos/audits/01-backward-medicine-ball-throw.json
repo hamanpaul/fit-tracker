@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-backward-medicine-ball-throw.png",
+  "image_sha256": "466e23aba16334dcafbcc0c37f5eee64ddf792080d252e3909e55055fdf9e5fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rear-facing standing figure in full extension with one round medicine ball held overhead behind the head by both hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rear head and torso connect, both arms and hands are visible around the ball, and both legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms extend overhead behind the head, hips and knees move from a loaded base into extension, and both feet stay planted in a stable wide stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous round medicine ball is held by both hands behind the head, with no bar, handle, or second ball present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear body, overhead arms, ball, legs, feet, and throw direction share one consistent three-quarter rear projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet drive into the floor, hips and knees extend through the torso, and both hands transfer the load to the ball behind the head before release."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation reveals both hand shapes on the ball, the overhead forearms, shoulders, and the rearward ball position without merging the load into the head."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the series bold rounded black figure, restrained white separation, plain white square background, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead rear ball, extended arms, rear-facing torso, and wide planted stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed ball, duplicate ball, or missing hand contacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball held behind the head in a rearward full-extension orientation distinguishes this from an overhead forward throw, slam, or chest pass."
+    }
+  }
+}

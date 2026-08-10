@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated dumbbell inner biceps curl, specifically the seated bilateral outward inner-biceps dumbbell curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top curl with both dumbbells raised toward the shoulders and the forearms angled outward from a three-quarter front seated view that separates the bench, both close elbows, outward-curving forearms, two dumbbells beside the shoulders, and both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright with both upper arms close to the torso, both forearms curl outward toward the shoulders while the wrists rotate from neutral, and both feet remain planted and the pelvis stays seated. Equipment geometry: one dumbbell is held in each hand with two separate compact weights, the dumbbells travel outward beside the shoulders rather than straight together in front, and a flat bench provides the seated support and remains clear of the weights. Load and contact path: Both dumbbell loads travel through close upper arms and outward-curving forearms while the seated bench and planted feet stabilize the torso.
+
+Identity cues that must remain visible: two dumbbells raised beside the shoulders on outward paths, both elbows close to the torso with forearms angled outward, and a stable upright seated base with both feet planted. The icon must be recognizable as a seated dumbbell inner biceps curl within three seconds and must not be confused with seated dumbbell curl, hammer curl, and seated lateral raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a straight-forward standard curl, hammer curl, or standing curl, dumbbells crossing in front of the chest or touching each other, and one missing weight, flared upper arms, or a floating seated body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the two dumbbells arc outward toward the shoulders while the upper arms stay close; use the outward forearm geometry to separate this from a standard curl.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-the-straddle",
+  "source_exercise_id": "The_Straddle",
+  "slug": "the-straddle",
+  "display_name_zh": "跨坐體前屈伸展",
+  "exercise_en": "straddle stretch",
+  "variant_en": "seated wide-leg forward-fold stretch",
+  "phase_en": "forward-fold hold with both legs extended wide and both hands planted ahead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the seated pelvis, wide V-shaped legs, forward torso hinge, and both hands on the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis is seated on the floor with both legs extended wide in a V and both knees straight",
+    "the torso hinges forward between the legs with a long back",
+    "both hands reach ahead to the floor with the elbows softly extended"
+  ],
+  "equipment_cues_en": [
+    "a plain floor or exercise mat supports the seated pelvis and both hands",
+    "both heels and toes remain visible on the floor at the ends of the wide V",
+    "no bench, bar, or external apparatus surrounds the stretch"
+  ],
+  "load_path_en": "Body weight rests through the seated pelvis and extended legs while both hands brace the forward hinge against the floor; no external load is present.",
+  "must_show_en": [
+    "both straight legs opening into a wide V",
+    "a seated pelvis and torso folded forward between the legs",
+    "both hands contacting the floor ahead of the body"
+  ],
+  "must_not_show_en": [
+    "a standing wide squat or middle split with no seated pelvis",
+    "bent knees and joined feet like a butterfly stretch",
+    "legs together in a seated pike fold or unsupported floating hands"
+  ],
+  "confusion_set_en": [
+    "a middle split",
+    "a butterfly stretch",
+    "a seated pike stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the wide V and both floor-contacting hands visible around the forward torso hinge; the seated straddle must not become a standing split or butterfly pose."
+}

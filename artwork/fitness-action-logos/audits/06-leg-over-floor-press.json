@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-over-floor-press.png",
+  "image_sha256": "5ca98643e415f0f0c90f009b2a4d19df7cb4bbb67a1511331b143bac1f5608a3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示仰躺人體以單手將一個有明顯把手的壺鈴推至胸口正上方，另一臂側放，工作腿跨過另一條屈曲腿，動作辨識清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、垂直推舉臂、側向支撐臂、兩條腿與兩隻分開的腳均可讀取，未見缺肢、重複肢或融合手。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "推舉肘部接近伸直並位於肩上方，另一側肘肩伸向地面；一髖腿跨越另一側屈髖屈膝腿，關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "只出現一個壺鈴，清楚的拱形把手連到握持手，壺鈴本體沿推舉前臂垂直對齊手腕、肘與肩，沒有第二件重量器材。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "三分之四地面視角同時保留仰躺軀幹、側向支撐臂、交叉雙腿與壺鈴垂直軸，設備和人體投影一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素連出壺鈴至握手、腕、肘、肩再到仰躺軀幹與地面的負荷路徑；側放手和屈膝腳接地提供穩定，跨腿不承托壺鈴。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開推舉臂與軀幹、交叉腿與支撐腿，壺鈴把手與手掌輪廓清楚，沒有關鍵接觸點被遮住。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角人體與壺鈴、白底、無陰影和寬留白延續 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍可辨識單壺鈴垂直推舉、仰躺姿勢、側放手與跨腿平衡線索。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、槓鈴、第二啞鈴、陰影、漸層、彩色雜訊或異常碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "壺鈴把手與跨腿線索明確，未讀成單臂啞鈴臥推、土耳其起身或臀橋；骨盆保持在地面輪廓內。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-bench-press.png",
+  "image_sha256": "1f9371896a0f02bf39aca952636c6926f14fab60e8092ea14a6ea073db4bc9b9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure is supine on a clearly flat bench with two dumbbells held above the chest in the mid press, elbows bent and feet grounded."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms with two hands, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed beside the ribs with forearms near vertical, the upper back is supported, and both knees and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench has a continuous pad and support frame; two separate dumbbells each connect to one hand with no connecting bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, body, feet, arms, and two dumbbells share one coherent projection with the weights above the chest."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet and the upper back contact the floor/bench support while both hands load the dumbbells through the bent elbows over the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hand-to-handle contacts, forearms, bench pad, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the rounded black silhouette, featureless head, restrained white separation, white background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, two overhead dumbbells, bent arms, and both planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The flat bench, two chest-level dumbbells, and bent pressing arms distinguish this from a floor press, neutral-grip variant, or fly."
+    }
+  }
+}

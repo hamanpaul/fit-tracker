@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-stiff-leg-barbell-good-morning.png",
+  "image_sha256": "d33ce7fa49af385d85294e72c07a595fb5d9bcb521670ed65d39ac1c577b9adb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original 1254px image shows the bottom good-morning hinge with the torso near parallel and the bar across the upper back; the actual 128px image preserves that behind-the-neck bar and hinge identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both elbows and hands, both legs, and both planted feet are present and readable in the original and in the 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge backward, the knees remain only softly flexed, the back stays long near horizontal, and the head is clear of the shaft without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous transverse bar has both visible plate stacks and both hand contacts out to the sides; the original and 128px view show no rack carrying the bottom-phase bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, upper-back bar position, symmetric plate stacks, and floor contacts use one consistent projection at both inspected sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar visibly rests across the upper shoulders behind the neck, both hands grip the shaft, and both feet remain planted to transfer the hinge load to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head clear of the shaft and preserves both arm/hand contacts, both legs, and both plate stacks in the original and 128px pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the approved bold rounded monochrome silhouette, plain white background, simplified equipment, and square safe margins in both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the horizontal torso hinge, upper-back bar, two plate stacks, and planted stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, disconnected bar, malformed glyphs, missing plate stack, or bar-through-head artifact appears in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar is across the upper back, the torso is hinged near parallel, and the legs stay nearly straight; these cues separate the icon from back squat, stiff-legged barbell deadlift, and bent-over row."
+    }
+  }
+}

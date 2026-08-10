@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-triceps-overhead-extension-with-rope.png",
+  "image_sha256": "d495dc3ce1b5ba0506d64fb51b1f2e5ec1658b7d3da8c02dc3a6fc1b87aa3891",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the rear three-quarter athlete locks both hands and split rope ends overhead while facing away from a low pulley."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail show one head and torso, two raised arms and hands, two legs, and two feet with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay beside the ears, elbows extend overhead, the torso leans stably, and the staggered knees and ankles are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A low pulley connects through one continuous cable to a rope junction and two separate rope ends held above the head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear body, pulley, cable, rope, and floor contacts share one consistent three-quarter-rear projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pulley tensions the continuous cable and rope into both hands while both shoes brace the staggered stance on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate raised arms, rope strands, cable, and head; original and 128px views preserve the complete path."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The pixels use the owner-reference black silhouette, rounded rope geometry, white cuts, and plain white canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the overhead split rope, low pulley, cable line, raised arms, and staggered feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected cable, extra person, or malformed glyph is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley behind, rear-facing overhead lockout, and split rope distinguish this from pushdown, dumbbell extension, and lat pulldown."
+    }
+  }
+}

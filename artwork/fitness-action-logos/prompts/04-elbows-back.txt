@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a elbows back, specifically the standing chest-opening isometric elbow squeeze with hands on the lower back.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end position with both elbows drawn toward each other behind the torso from a direct rear view that keeps both hands on the lower back, both elbows flared and approaching each other, the upright spine, both legs, and both feet visible. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright with the shoulder blades retracted and the head aligned over the spine, both hands rest on the lower back with the fingers pointing downward, both elbows are bent and flared outward while drawing backward and inward toward one another, and both knees remain softly extended and both feet are planted at hip width. Equipment geometry: no equipment is used; the lower back and both hands provide the only hand contact landmarks. Load and contact path: Both feet support the upright body on the floor while the shoulder blades and upper-back muscles hold the isometric backward elbow draw; both hands remain lightly supported on the lower back.
+
+Identity cues that must remain visible: the rear silhouette of both hands on the lower back with downward fingers, both elbows visibly pulled backward and toward each other, and the full upright torso, both legs, and both planted feet. The icon must be recognizable as a elbows back within three seconds and must not be confused with a standing reverse fly, a behind-the-neck shoulder stretch, a cable face pull, and a standing chest fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands behind the head, arms overhead, or hands clasped in front, a bent-forward torso, side bend, or one-arm rear pull, and a resistance band, cable, weights, missing arm, or added motion lines; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a rear view so the hand-on-lower-back and elbow-squeeze geometry is unmistakable. Freeze one static end position; both hands stay low and both elbows move back without equipment or motion graphics.

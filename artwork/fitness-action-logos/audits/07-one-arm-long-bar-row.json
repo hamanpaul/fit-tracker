@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-long-bar-row.png",
+  "image_sha256": "e9ba75a1ee92f6558893a9c928a83a5facc44ae6f6b18fe7b1316a3436ea32ce",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a distinct one-arm landmine/long-bar row: the torso is hinged and the loaded hand pulls the shaft toward the ribs while the other arm stays free."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One featureless head, torso, two arms, two legs, and two planted feet are readable with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hip hinge, softly flexed knees, loaded shoulder, bent elbow, and wrist align into a believable pull toward the ribs."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a floor pivot, a long shaft entering depth toward the hand, one visible plate end, and no bench or second hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, foreshortened shaft, pivot, plate, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The visible path runs from the floor pivot through the long bar and single hand into the bent elbow, shoulder, braced torso, and planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the free arm, loaded forearm, shaft, torso, knees, and feet individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the black rounded silhouette, white cuts, plain white background, and generous margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hinge, one-arm pull, long shaft, pivot/plate, and two-foot stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, labels, color, gradients, shadows, watermark, border, detached equipment, or malformed glyphs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hinged body, one loaded arm, long-bar path, and landmine pivot distinguish this from a dumbbell row, two-arm row, and conventional barbell deadlift."
+    }
+  }
+}

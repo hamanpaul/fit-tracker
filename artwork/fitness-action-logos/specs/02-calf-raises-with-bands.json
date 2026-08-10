@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Raises_-_With_Bands",
+  "id": "02-calf-raises-with-bands",
+  "slug": "calf-raises-with-bands",
+  "display_name_zh": "彈力帶-提踵(彈力帶)",
+  "exercise_en": "calf raises with bands",
+  "variant_en": "standing bilateral band-resisted calf raise with handles at the shoulders",
+  "phase_en": "top contraction with both heels raised, both hands at the shoulders, and the band taut from both feet",
+  "view_family": "front",
+  "view_description_en": "a coherent front view of the standing athlete, both feet on the band, both handles by the shoulders, and the two band paths",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands on the center of the band with both feet planted",
+    "both heels rise as the ankles plantar-flex and the body balances on the toes",
+    "both hands hold the band handles beside the shoulders with elbows bent outward",
+    "the torso stays upright and the knees remain stable"
+  ],
+  "equipment_cues_en": [
+    "one exercise band passes under both feet with equal lengths on each side",
+    "one handle rises from each side of the band to one hand near each shoulder",
+    "both band paths remain taut and continuous from the feet to the hands",
+    "the palms face forward and the handles stay below shoulder height"
+  ],
+  "load_path_en": "The band loads two taut paths from both feet through both shoulder-level handles and bent elbows, while the foot-to-floor contacts transfer the calf-raise force through the plantar-flexed ankles.",
+  "must_show_en": [
+    "both feet standing on one band and both heels raised",
+    "both band handles held beside the shoulders with elbows bent",
+    "two continuous taut band paths from each foot side to the hands",
+    "an upright torso and stable knees"
+  ],
+  "must_not_show_en": [
+    "an overhead band shoulder press",
+    "a single-leg calf raise or a band squat",
+    "slack or disconnected bands, feet off the band, or handles floating by the head"
+  ],
+  "confusion_set_en": [
+    "a band overhead press",
+    "a standing calf raise without bands",
+    "a band squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both band handles by the shoulders with palms forward while both heels rise; show two equal taut band paths from the feet to the hands and no overhead press."
+}

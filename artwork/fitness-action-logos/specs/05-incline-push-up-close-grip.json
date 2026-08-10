@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-push-up-close-grip",
+  "source_exercise_id": "Incline_Push-Up_Close-Grip",
+  "slug": "incline-push-up-close-grip",
+  "display_name_zh": "徒手-伏地挺身(上斜窄握)",
+  "exercise_en": "incline close-grip push-up",
+  "variant_en": "close-grip incline push-up against an elevated bar or platform",
+  "phase_en": "bottom position with the straight body lowered toward the elevated support and both elbows tucked close to the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view that separates the narrow hand contact on the elevated support, tucked elbows, straight body, and floor feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are placed next to one another on an elevated bar or platform edge",
+    "the head, torso, hips, knees, and heels remain one straight line",
+    "both elbows bend close to the ribs as the chest approaches the elevated support"
+  ],
+  "equipment_cues_en": [
+    "one connected elevated bar or platform edge supports the adjacent hand contacts",
+    "the hands stay inside shoulder width while the feet remain on the lower floor",
+    "the support is stable and contains no weight plates or cable path"
+  ],
+  "load_path_en": "The adjacent hands push against the elevated support through tucked elbows and triceps, transferring the load along the straight body to both planted feet.",
+  "must_show_en": [
+    "two close hand contacts on the elevated support",
+    "both elbows tucked near the torso at the bottom",
+    "a straight body with both feet planted behind the support"
+  ],
+  "must_not_show_en": [
+    "wide hands, flared elbows, or a standard floor push-up",
+    "knees on the floor, a bent hip, or feet elevated",
+    "a barbell bench press or an unsupported handstand"
+  ],
+  "confusion_set_en": [
+    "an incline push-up",
+    "an incline wide push-up",
+    "a close-grip floor push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two hands visibly adjacent on the elevated support and both elbows close to the ribs; preserve a straight head-to-heel line and floor feet."
+}

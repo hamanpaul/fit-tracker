@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-iron-crosses-stretch.png",
+  "image_sha256": "ffce3ccf8e96c4d754768c9e642371ff41c3d379e32b4ace6da798a22b408a13",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the athlete is prone with chest and pelvis down, arms spread, one leg straight and grounded, and the other knee bent with its lower leg crossing behind; the cross-body shape remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, pelvis, both thighs, one grounded lower leg, and the bent crossing lower leg are represented without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One knee is visibly flexed and rotated across the back while the opposite hip and knee remain extended on the floor; shoulders and elbows stay extended in the side reach."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; both palms visibly contact the floor and there are no stray bars, bands, or weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Prone torso, floor palms, grounded leg, and cross-body bent leg share one consistent overhead three-quarter floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Chest, pelvis, both palms, and the opposite straight leg are grounded; the bent working leg is lifted only to sweep cross-body, with no unsupported equipment path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White body separators make the bent working thigh/lower leg and straight grounded leg distinct, and both outstretched hands remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Heavy black silhouette, round featureless head, restrained white separation, and white square background match the accepted series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the prone base, wide arms, one straight leg, and cross-body bent leg still define the stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show only clean monochrome artwork with no text, color, gradient, shadow, malformed glyph, or equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded prone base and bent leg sweeping across the body distinguish this from a donkey kick, rear leg raise, supine twist, and raised cobra pose."
+    }
+  }
+}

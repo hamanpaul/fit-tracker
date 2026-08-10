@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-cable-chest-press",
+  "source_exercise_id": "Incline_Cable_Chest_Press",
+  "slug": "incline-cable-chest-press",
+  "display_name_zh": "纜繩-胸推(上斜)",
+  "exercise_en": "incline cable chest press",
+  "variant_en": "seated incline cable chest press with converging handles",
+  "phase_en": "full elbow extension with both handles pressed together straight in front of the upper chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the supported seated torso, both handles, both forward cable paths, and the feet on the floor",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits against an inclined back support with the head and chest lifted",
+    "both elbows start around ninety degrees and extend straight forward",
+    "both feet stay planted while the shoulder blades remain retracted"
+  ],
+  "equipment_cues_en": [
+    "two separate cables enter from behind the seat and remain connected to both handles",
+    "the handles converge together in front of the upper chest at full extension",
+    "the inclined seat and back support hold the torso in the press path"
+  ],
+  "load_path_en": "Each rear cable tensions one handle into a straight forward press, transferring resistance through both hands and extended elbows while the back support and planted feet stabilize the seated body.",
+  "must_show_en": [
+    "both handles together in front of the upper chest",
+    "continuous cable paths behind the seated body to both hands",
+    "a back-supported incline seat with both feet planted"
+  ],
+  "must_not_show_en": [
+    "an arcing flye path with wide separated arms",
+    "disconnected cables, a flat unsupported bench, or an overhead press",
+    "a barbell or a handle passing through the torso"
+  ],
+  "confusion_set_en": [
+    "an incline cable flye",
+    "a chest press machine",
+    "an incline dumbbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two cables visibly originate behind the incline seat and keep both handles converged straight ahead; the motion is a press, not a wide arc."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-crunch.png",
+  "image_sha256": "144511b47a31b57043bad83d9af61fe9c82bba477d5bc6528b435571e3e224d4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure performs a compact shoulder-blade crunch on a visibly declined bench, with both hands beside the head and both lower legs secured at the elevated foot end."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two bent legs, and two feet or ankles held by the roller with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders lift only slightly, the lower back stays on the decline pad, both knees remain bent, and the head and neck stay coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The declined bench back, support frame, and foot-end roller are connected; both lower legs visibly meet the restraint and no barbell or dumbbell is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, sloped bench, roller, frame, head, and feet use one coherent low three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back contacts the decline pad, the legs contact the roller, and the abdominal curl lifts the shoulders without feet pushing from the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands beside the head, shoulders, knees, roller, feet, pad, and frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same rounded black silhouette, featureless head, restrained white separation, white background, centered square framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the decline slope, compact curl, hands beside the head, and elevated leg restraint remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected roller or bench part."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The small crunch on a head-low bench with secured legs distinguishes this from a floor crunch, full decline sit-up, or decline bench press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-rope-crunch.png",
+  "image_sha256": "32bf487d1d3c244ec03b008859dccfacb8fd3ab1209009f576ab7d6f102bc60e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing forward spinal crunch with both hands at the upper chest, high pulley, and feet planted; the 128px view retains the cable-crunch identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet are visible and coherent in the original and 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso flexes forward with softly bent knees and stable hips, elbows flex toward the floor, and no limb or joint is distorted in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One grounded high-pulley tower, one cable, and one short two-hand attachment are visibly connected; no second cable or implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Person, pulley tower, cable, attachment, and floor use one three-quarter rear perspective in both inspected resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cable visibly runs from the high pulley to the attachment held by both hands, while both feet brace on the floor; the path is retained at 128px."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head/neck clear, both hands, attachment, flexed trunk, knees, and machine frame readable in original and compact pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved bold monochrome silhouette, white background, rounded anatomy, and simplified equipment treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high tower, single cable, chest-held attachment, forward crunch, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, scenery, malformed glyphs, neck restraint, or unrelated objects appear in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bilateral chest-held attachment and sagittal crunch distinguish this from wood chop, cable lift, cable curl, and kneeling crunch."
+    }
+  }
+}

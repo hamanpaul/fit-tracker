@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-towel-triceps-extension.png",
+  "image_sha256": "45f1aa193580714ee6cd4f1ace2e2fba8f8dc4f19071e994ebbbc9639c97d002",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one taut plain towel held by both hands overhead with close straight arms and planted feet; the 128px view retains the towel-extension identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet are complete and readable in both inspected sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are straight and close beside the head, shoulders stack over the upright torso, and hips, knees, and ankles remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one plain fabric towel spans the two hand contacts with both ends visible inside the canvas; no barbell, dumbbell, cable, or second implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Rear three-quarter body, hands, towel, and feet use one coherent perspective in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the same taut towel, the force direction extends away from the hands, and both feet brace the body in both sizes."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both overhead arms, hands, towel, head, and feet distinct; the towel remains fully readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels match the approved black rounded silhouette, white background, and minimal equipment rendering."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px one short taut towel, two overhead hand contacts, and the close-arm lockout remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No arrows, motion marks, text, color, scenery, cropped implement, malformed glyphs, or neck contact appears in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single flexible towel and paired close-arm grip distinguish this from dumbbell extension, barbell extension, and towel shoulder stretch."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-half-locust.png",
+  "image_sha256": "c562a766de832c06a3f318d20beb7caf06d5e0b76e1f7a39132e09233e38049d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-half locust hold in side profile: the prone chest and shoulders are lifted, one bent foot is held behind by the same-side hand, and the other leg stays long."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest is lifted from the floor, one knee is flexed behind the body into a hand-to-foot chain, and the opposite leg remains extended along the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the same-side hand and raised foot visibly contact each other while the opposite hand is tucked under the hip as support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view prone torso, raised chest, bent foot, extended leg, and floor support share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the prone torso and extended leg while the hand-to-foot chain transfers the stretch through the bent hip and shoulder."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head, raised chest, hand-foot contact, bent leg, extended leg, and under-hip hand readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, plain white background, restrained white cuts, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the lifted chest, bent leg, hand-foot chain, long floor leg, and prone stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, equipment, extra limb, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single hand-held foot, one long floor leg, and lifted prone chest distinguish this from a full locust, cobra, superman, standing quad stretch, and prone quadriceps stretch."
+    }
+  }
+}

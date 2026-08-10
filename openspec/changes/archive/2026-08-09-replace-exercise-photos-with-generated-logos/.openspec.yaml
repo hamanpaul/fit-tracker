@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-08-09
+goal: Every exercise uses a provenance-bound generated logo, the APK contains no
+  third-party exercise photos, and runtime never fetches them.

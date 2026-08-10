@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Rope_Overhead_Triceps_Extension",
+  "id": "02-cable-rope-overhead-triceps-extension",
+  "slug": "cable-rope-overhead-triceps-extension",
+  "display_name_zh": "纜繩-過頭三頭伸展(繩索)",
+  "exercise_en": "cable rope overhead triceps extension",
+  "variant_en": "standing low-pulley rope overhead triceps extension",
+  "phase_en": "top position with both elbows extended and the neutral-grip rope held overhead",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the standing body, low pulley behind it, rope path, and overhead hands",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands with both feet planted and the torso upright",
+    "both upper arms stay close to the head while the elbows remain extended at the top",
+    "both hands hold the two rope ends in a neutral grip with palms facing each other",
+    "the rope is positioned overhead and the next motion would lower it behind the head"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits behind and below the standing athlete",
+    "one taut cable connects the low pulley to one rope attachment",
+    "both hands contact the separate rope ends while the rope remains one continuous attachment",
+    "the cable path stays behind the torso and clear of the head and arms"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and rope through both neutral-grip hands and fixed upper arms into the triceps, while both planted feet support the standing body.",
+  "must_show_en": [
+    "both hands on one rope with the rope held directly overhead",
+    "both elbows close to the head and both arms nearly perpendicular to the floor",
+    "one connected low-pulley cable behind the body and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a dumbbell or straight bar replacing the rope",
+    "a high-pulley pressdown or a bent-forward pullover",
+    "the cable or rope passing through the head or torso",
+    "one missing rope end, hand, foot, or pulley connection"
+  ],
+  "confusion_set_en": [
+    "a dumbbell overhead triceps extension",
+    "a cable triceps pressdown",
+    "a cable pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one low pulley behind the standing body feeding one rope with two visible ends held overhead in a neutral grip; keep both elbows close to the head and both arms extended."
+}

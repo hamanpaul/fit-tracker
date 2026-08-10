@@ -1,0 +1,43 @@
+{
+  "id": "04-hang-snatch-below-knees",
+  "slug": "hang-snatch-below-knees",
+  "display_name_zh": "槓鈴-膝下懸垂抓舉",
+  "exercise_en": "hang snatch below the knees",
+  "variant_en": "barbell hang snatch from the below-knee hang position",
+  "phase_en": "below-knee hang start immediately before the explosive snatch pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows a very wide snatch grip, the bar below the kneecaps at the upper shins, hinged hips, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands use a very wide overhand snatch grip with straight arms and the bar close to the upper shins below the knees",
+    "the hips sit back with both knees flexed and the spine neutral while the shoulders stay slightly ahead of the shaft",
+    "both feet stay flat beneath the bar and the wide grip is visibly outside both shoulders",
+    "the bar remains airborne and the body is loaded for a vertical snatch pull from the longer below-knee range"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell crosses continuously in front of the upper shins with both end plates visible in one three-quarter perspective",
+    "both wide-grip hands connect to the shaft and no plate or shaft touches the floor",
+    "the bar path, hands, hips, knees, and feet share one consistent vertical snatch axis"
+  ],
+  "load_path_en": "The below-knee bar load travels through the wide grips and straight arms into the shoulders while both feet and the flexed hips and knees initiate the longer snatch pull.",
+  "must_show_en": [
+    "one loaded bar just below the knees with a markedly wide snatch grip",
+    "a neutral below-knee hinge with arms straight and both feet planted",
+    "an airborne bar and vertical pull path preparing the snatch"
+  ],
+  "must_not_show_en": [
+    "a mid-thigh hang, shoulder-width clean grip, bar on the floor, front-rack catch, or curl",
+    "narrow hands, rounded back, disconnected bar, floating feet, or rack blocks",
+    "a cable, machine, bench, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a hang snatch",
+    "a hang clean below the knees",
+    "a conventional deadlift",
+    "a wide-grip row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the below-knee hang snatch start: use the very wide grip, keep the bar just below the kneecaps and airborne, hips back, knees flexed, arms straight, spine neutral, and both feet planted. Do not use a clean grip.",
+  "source_exercise_id": "Hang_Snatch_-_Below_Knees"
+}

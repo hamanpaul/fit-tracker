@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-lunge",
+  "source_exercise_id": "Barbell_Lunge",
+  "slug": "barbell-lunge",
+  "display_name_zh": "槓鈴-弓步蹲",
+  "exercise_en": "barbell lunge",
+  "variant_en": "forward barbell lunge with the bar across the upper back",
+  "phase_en": "the bottom split-stance position with the front knee flexed and the rear knee close to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the bar across the upper back, one forward foot, one trailing knee, and the upright torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright while one foot steps forward into a long split stance",
+    "the front knee and hip flex while the rear knee lowers close to the floor without collapsing inward",
+    "both feet remain aligned forward with the front heel planted and the rear toes grounded"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the back of the shoulders slightly below the neck",
+    "both hands stabilize the bar at each side of the shoulders",
+    "the bar remains level while the legs move independently beneath it"
+  ],
+  "load_path_en": "The upper-back bar loads the split stance while the front heel and rear toes stabilize the pelvis and the front leg drives the lunge.",
+  "must_show_en": [
+    "a loaded barbell across the upper back",
+    "one forward leg with a bent front knee and one rear knee near the floor",
+    "an upright torso and clearly separated feet in a split stance"
+  ],
+  "must_not_show_en": [
+    "both feet side by side like a squat, a rear-foot-elevated split squat, or a deadlift",
+    "the front knee collapsing inward or traveling far beyond the toes",
+    "the bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a barbell split squat",
+    "a dumbbell walking lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the forward step and rear-knee-near-floor bottom phase explicit: bar across upper back, upright torso, front heel planted, separated split stance, and no bench or rear-foot elevation."
+}

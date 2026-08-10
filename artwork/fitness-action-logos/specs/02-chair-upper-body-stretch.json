@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chair_Upper_Body_Stretch",
+  "id": "02-chair-upper-body-stretch",
+  "slug": "chair-upper-body-stretch",
+  "display_name_zh": "椅子上半身伸展",
+  "exercise_en": "chair upper body stretch",
+  "variant_en": "seated chair-back supported forward upper-body stretch",
+  "phase_en": "held stretch with straight arms gripping the chair back and the torso drawn forward from the seated edge",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the chair seat, chair back, gripping hands, straight arms, planted feet, and forward-leaning torso",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on the front edge of a chair with both feet planted",
+    "both hands grip the top or sides of the chair back behind the body",
+    "both arms straighten while the torso draws forward with a long neutral back",
+    "the pelvis remains on the chair edge as the shoulders move forward"
+  ],
+  "equipment_cues_en": [
+    "one stable chair has a separate seat and upright back",
+    "both hands visibly contact the same chair back",
+    "the chair legs support the seated pelvis and both feet brace the floor",
+    "no cable, bar, bench, or second support is present"
+  ],
+  "load_path_en": "The hands hold the chair back while the seat supports the pelvis and the feet brace the floor, allowing the straight arms and forward torso to create the upper-body stretch.",
+  "must_show_en": [
+    "a seated edge position with both feet grounded",
+    "both hands gripping the chair back behind the torso",
+    "two straight arms and a forward-drawn upper body",
+    "one coherent chair with visible seat and back"
+  ],
+  "must_not_show_en": [
+    "a standing chair stretch, a push-up, or a seated row",
+    "hands floating away from the chair back or a chair passing through the body",
+    "rounded collapsed spine, floating feet, or a reclining chair",
+    "a barbell, cable, resistance band, or machine"
+  ],
+  "confusion_set_en": [
+    "a seated forward fold",
+    "a chair dip",
+    "a standing lat stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the chair-back leverage clearly: both hands grip the back behind the seated athlete, both arms are straight, both feet stay planted, and the upper body leans forward from the chair edge."
+}

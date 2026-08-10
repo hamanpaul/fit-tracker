@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated spinal stretch, specifically the chair-supported rotational flexion toward one side.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end-range seated rotation and forward flexion toward one side from a three-quarter front view that makes the chair, both flat feet, interlaced hands, and one elbow reaching inside the knee readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the pelvis stays seated with the back initially long and both feet flat on the floor, both hands are interlaced behind the head with both elbows open, the torso rotates and folds forward toward one side without lifting the hips, and one elbow reaches toward the floor inside the corresponding knee while the other elbow stays visible. Equipment geometry: a simple chair supports the seated pelvis and lower body, the chair seat, back, and both floor contacts share the same perspective, and no external weight or exercise apparatus is present. Load and contact path: Body weight transfers through the seated pelvis into the chair while both planted feet brace on the floor; the interlaced hands guide the head without carrying an external load.
+
+Identity cues that must remain visible: the chair supporting the pelvis, both flat feet on the floor, both hands interlaced behind the head, and the rotated forward torso and one elbow reaching inside the knee. The icon must be recognizable as a seated spinal stretch within three seconds and must not be confused with a seated torso twist, a seated toe touch, and a seated good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing toe touch or an unsupported squat, a lying spinal twist, a lifted foot, missing hand, or floating pelvis, and a barbell, dumbbell, or other external load; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the chair unmistakable and keep both feet flat; show one elbow reaching toward the floor inside the corresponding knee while the other elbow remains open behind the head.

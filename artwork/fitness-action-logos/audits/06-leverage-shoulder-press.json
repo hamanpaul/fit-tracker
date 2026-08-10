@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-shoulder-press.png",
+  "image_sha256": "676eef3de5beb36a4b3b292cb307888c9217229c1551c76ecb126a919b3a7c77",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示坐姿直立軀幹、雙手把手位於頭頂上方、雙側獨立槓桿與配重，三秒內可辨識槓桿式肩推；128px 縮圖仍保留垂直上推輪廓。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右上臂與前臂、雙腿和雙腳；左右手各接觸一個把手，未見缺肢、多肢或融合手。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "肩關節向上、雙肘接近伸直，髖膝為坐姿屈曲且雙腳落地；頭部與兩個上方把手及槓臂保持清楚間隙。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右手把手各自連至外側長槓臂、樞軸與圓形配重，直立靠背、座椅與底架構成連續支撐，兩條路徑不穿過軀幹。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸的人體、座椅、靠背、左右槓臂、樞軸與配重採同一正面略 3/4 投影，左右設備深度關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手推動頭頂把手，力量沿兩條槓桿到樞軸與配重；背部接觸靠背、臀部坐在座椅、雙腳接地，支撐與負重接觸成立。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色分隔線清楚分開雙臂、雙把手、靠背與軀幹；兩側槓臂和配重未被身體吞沒，128px 仍可讀雙側路徑。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角剪影、白底與節制白色切線，線條重量和前作機械 Logo 的簡化程度一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨識坐姿、直立靠背、雙上方把手、外側雙槓桿與配重。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 均無文字、假字、色彩、漸層或陰影；黑白邊界平滑，未見多餘肢體或破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "直立靠背與垂直頭頂把手路徑區別槓桿胸推、上斜胸推與啞鈴肩推；把手不是胸前前推，也不是共用槓鈴。"
+    }
+  }
+}

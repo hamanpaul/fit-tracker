@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-3-4-sit-up",
+  "source_exercise_id": "3_4_Sit-Up",
+  "slug": "3-4-sit-up",
+  "display_name_zh": "徒手-3/4仰臥起坐",
+  "exercise_en": "three-quarter sit-up",
+  "variant_en": "bodyweight partial-range sit-up",
+  "phase_en": "top contraction with the torso upright, reversing before the back reaches the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view with a strong side angle that shows the torso rising from the floor toward the bent knees",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person lies on the floor with both knees bent and both feet secured and planted",
+    "the torso is lifted toward an upright position by flexing the hips and spine",
+    "both hands stay beside or lightly behind the head without pulling the neck"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor is the only support under the back and feet"
+  ],
+  "load_path_en": "The abdominal contraction lifts the torso from the floor while the secured feet and bent legs provide the visible base of support.",
+  "must_show_en": [
+    "both bent knees and both planted feet",
+    "the torso raised toward the knees but not fully folded over",
+    "hands beside the head with the neck unobstructed"
+  ],
+  "must_not_show_en": [
+    "a fully flat starting position",
+    "a straight-leg leg raise",
+    "hands pulling the head forward or a sharply folded pike"
+  ],
+  "confusion_set_en": [
+    "a full sit-up",
+    "a crunch",
+    "a lying leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the lower back and feet visibly supported by the floor while stopping the torso at the prescribed three-quarter return range."
+}

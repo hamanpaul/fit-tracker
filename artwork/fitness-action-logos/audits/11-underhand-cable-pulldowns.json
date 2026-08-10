@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-underhand-cable-pulldowns.png",
+  "image_sha256": "9a00795f01d8bf98647f145ff012b3f906a149779bfef7165e1e4d7a0a8ef621",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the seated lifter pulls a straight bar to the upper chest with both narrow underhand hands and elbows driving down."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The figure shows one head, seated torso, both shoulders and arms, two hands on the bar, both legs under the pad, and feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows descend beside the torso, the forearms angle to the bar, the hips are seated, and the knees remain secured under the pad."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley frame feeds one continuous cable to the straight bar, and the bar is held by two visibly underhand hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, overhead pulley, vertical cable, bar, thigh pad, and contact points remain in one consistent machine perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The high pulley loads the cable into the bar, hands, forearms, and downward elbows while the seat and thigh pad support the lower body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep the bar, cable, underhand grips, elbows, face, seat, and thigh pad readable in the original and 128px view."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the canonical bold rounded black silhouette, sparse white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the high pulley, continuous cable, straight bar at upper chest, seated pad, and narrow grip remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected cable, malformed glyph, or extra limb appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated thigh pad, high pulley, straight bar, and palms-up narrow grip distinguish this from a seated row, pull-up, and overhand pulldown."
+    }
+  }
+}

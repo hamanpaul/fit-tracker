@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dynamic-back-stretch",
+  "slug": "dynamic-back-stretch",
+  "display_name_zh": "背伸展(動態)",
+  "exercise_en": "dynamic back stretch",
+  "variant_en": "standing straight-arm forward swing reaching overhead",
+  "phase_en": "end range with both straight arms overhead",
+  "view_family": "front",
+  "view_description_en": "a direct front view that keeps both straight arms, both hands, the upright torso, both legs, and the shoulder-width foot stance symmetrical and readable",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and head remain upright with the spine neutral and the ribs controlled",
+    "both shoulders flex together so both straight arms reach upward in front of the head",
+    "both elbows and wrists remain extended with both hands separated at shoulder width",
+    "both legs are straight but relaxed with both feet planted shoulder-width apart"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; the movement is defined by the synchronized straight-arm sweep"
+  ],
+  "load_path_en": "The body is supported by both feet on the floor while the shoulders and upper back guide both straight arms through the overhead range without external load or a hand-held implement.",
+  "must_show_en": [
+    "both straight arms reaching overhead together from the front of the body",
+    "both hands and wrists separated rather than fused",
+    "an upright trunk with both feet planted in a stable stance"
+  ],
+  "must_not_show_en": [
+    "weights, bands, a bar, or any other external equipment",
+    "bent elbows, a one-arm reach, or hands behind the neck",
+    "a jumping jack, deep backbend, torso hinge, or motion arrows"
+  ],
+  "confusion_set_en": [
+    "a static overhead shoulder stretch",
+    "an arm circle",
+    "a standing front raise",
+    "a jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one end-range standing phase with both straight arms overhead and both feet planted. The pose must imply the controlled forward swing through the aligned arms and upright torso, but use no motion lines, arrows, or repeated figures.",
+  "source_exercise_id": "Dynamic_Back_Stretch"
+}

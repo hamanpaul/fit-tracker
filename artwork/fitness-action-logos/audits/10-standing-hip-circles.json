@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-hip-circles.png",
+  "image_sha256": "35cdc59d7cc15bcc40b4a0490926669a6f96ed0ac905db1656c22f80362859db",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing hip-circle balance: one foot is planted, the opposite knee is lifted and opened outward at roughly 90 degrees, and one hand holds a vertical post; the movement identity remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, upright torso, both arms with one support-hand contact, one planted leg, one bent lifted leg and foot; no detached mark or extra limb remains in the final image."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted hip, knee, and ankle form a stable support chain while the opposite hip opens with a bent knee at hip height; the torso stays upright in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One simple vertical support post is held by one hand and reaches the floor; no weight, cable, bench, or second support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, support hand, vertical post, lifted thigh, planted foot, and floor line share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The support hand contacts the post, one planted foot contacts the floor, and the raised leg is free with no false floor or equipment contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the lifted thigh, bent lower leg, planted leg, support arm, and post; the final pixels contain no floating blob or ambiguous extra foot."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px thumbnail match the approved bold rounded silhouette, restrained white cuts, plain white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the one-leg balance, outward bent knee, support post, and upright trunk remain immediately recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes contain no text, color, gradient, shadow, detached blob, stray symbol, duplicate limb, or broken support post."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent knee opened outward while holding one vertical post distinguishes this from a straight-knee side raise, hip-flexor stretch, high-knee balance, or lunge."
+    }
+  }
+}

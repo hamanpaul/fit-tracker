@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Body-Up",
+  "id": "02-body-up",
+  "slug": "body-up",
+  "display_name_zh": "徒手-身體向上",
+  "exercise_en": "body-up",
+  "variant_en": "forearm-to-palm body-up",
+  "phase_en": "top position with the elbows extended after pressing up from the forearms",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a rigid plank body supported by palms and toes",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body forms one rigid straight line from head through hips to heels",
+    "both elbows are extended with the shoulders stacked over the palms",
+    "both palms press into the floor under the shoulders",
+    "both legs stay straight with both toes planted"
+  ],
+  "equipment_cues_en": [
+    "the floor is the only support under both palms and both toes",
+    "no external equipment is present"
+  ],
+  "load_path_en": "Bodyweight transfers from the rigid torso through both shoulders and palms into the floor, with both planted toes providing the opposite support.",
+  "must_show_en": [
+    "both palms planted under the shoulders with extended elbows",
+    "a rigid plank line through the torso and hips",
+    "both straight legs ending in planted toes"
+  ],
+  "must_not_show_en": [
+    "knees resting on the floor or a sagging torso",
+    "forearms still supporting the top position",
+    "a push-up with a large chest dip or a triceps dip on bars",
+    "extra limbs or floating hands and toes"
+  ],
+  "confusion_set_en": [
+    "a forearm plank",
+    "a standard push-up",
+    "a parallel-bar triceps dip"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render the top palm-supported plank after the forearms have left the floor; show both palms, both toes, and a straight uninterrupted body line."
+}

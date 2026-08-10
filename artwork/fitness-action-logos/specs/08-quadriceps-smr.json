@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-quadriceps-smr",
+  "source_exercise_id": "Quadriceps-SMR",
+  "slug": "quadriceps-smr",
+  "display_name_zh": "滾筒-股四頭肌肌筋膜放鬆",
+  "exercise_en": "quadriceps self-myofascial release",
+  "variant_en": "prone foam-roller quadriceps release",
+  "phase_en": "static pressure with one quadriceps resting on the foam roll and the foot lifted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows the forearm support, one thigh on the roller, the lifted foot, and the second leg offset behind",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is prone with both forearms or hands supporting the upper body",
+    "one leg is relaxed with its quadriceps resting on the roller and its foot lifted",
+    "the other leg remains offset enough to show a second distinct lower limb"
+  ],
+  "equipment_cues_en": [
+    "one short cylindrical foam roller contacts the underside of the selected thigh between hip and knee",
+    "the roller rests on the floor perpendicular to the selected leg",
+    "both forearms or hands and the roller form stable floor contact points"
+  ],
+  "load_path_en": "The forearms and the opposite leg brace on the floor while controlled body weight presses the selected quadriceps into the foam roller.",
+  "must_show_en": [
+    "a foam roll directly under one quadriceps with clear thigh contact",
+    "both forearms or hands supporting the prone torso",
+    "the selected foot lifted off the floor and the other leg still readable"
+  ],
+  "must_not_show_en": [
+    "the roller under the hamstrings or calf instead of the quadriceps",
+    "a push-up plank with no roller contact",
+    "a missing second leg or a roller floating without floor support"
+  ],
+  "confusion_set_en": [
+    "a prone hamstring foam-roll release",
+    "a forearm plank",
+    "a quadruped leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the roller a single compact cylinder under the front thigh and keep the lifted foot visibly clear of the floor so the targeted quadriceps contact is unmistakable."
+}

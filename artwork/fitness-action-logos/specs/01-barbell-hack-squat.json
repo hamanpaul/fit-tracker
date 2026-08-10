@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-hack-squat",
+  "source_exercise_id": "Barbell_Hack_Squat",
+  "slug": "barbell-hack-squat",
+  "display_name_zh": "槓鈴-哈克深蹲",
+  "exercise_en": "barbell hack squat",
+  "variant_en": "free-standing hack squat holding a barbell behind the body",
+  "phase_en": "the bottom position with the upper thighs near parallel and the bar held behind the legs at arm's length",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the barbell behind the thighs, palms facing back, flexed knees, and an upright torso at the squat bottom",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet are planted at shoulder width with the torso upright and head lifted",
+    "the hips and knees flex until the upper thighs approach parallel to the floor",
+    "both arms remain straight behind the hips with the shoulders stable"
+  ],
+  "equipment_cues_en": [
+    "a single loaded barbell is held behind the thighs at arm's length",
+    "both hands use a shoulder-width overhand grip with palms facing backward",
+    "the bar and both plate ends stay behind the body rather than across the shoulders"
+  ],
+  "load_path_en": "The hands hold the bar behind the body while the planted heels drive the squat and the hips and knees control the downward phase.",
+  "must_show_en": [
+    "a loaded barbell clearly behind the thighs with straight arms",
+    "a squat bottom with upper thighs near parallel and heels grounded",
+    "an upright torso and palms facing backward on the bar"
+  ],
+  "must_not_show_en": [
+    "a bar across the upper back, front squat, deadlift, or machine hack-squat sled",
+    "a shallow half squat, rounded back, or heels lifting",
+    "the bar passing through the legs, knees, or pelvis"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a barbell deadlift",
+    "a machine hack squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the behind-the-body load the primary identity cue: both arms straight down behind the thighs, palms back, barbell at arm's length, and upper thighs near parallel in the squat bottom; do not place the bar on the shoulders."
+}

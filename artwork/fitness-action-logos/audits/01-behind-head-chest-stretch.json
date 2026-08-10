@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one upright floor-seated figure opening the chest with both arms behind the head and elbows wide; the pose remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms, both hands behind the head, and both folded legs are connected; the partner is represented only by two small support hands."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows open symmetrically, the spine stays tall over the grounded pelvis, and the seated hips/knees form a plausible stretch posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No machine or implement is present; the only external contacts are two small partner hands placed at the outer elbows."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, floor contact, and limited partner elbow contacts use one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis is supported by the floor, both hands stay behind the head, and partner support is visibly applied at both elbows rather than the neck or wrists."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white head outline separates the behind-head arms, both wide elbows and partner fingertip clusters remain readable, and no full second body obscures the subject."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset follows the bold rounded black silhouette, plain white background, sparse white cuts, and square margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated trunk, arms behind the head, wide elbows, and small bilateral partner contacts still read as a chest stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, scenery, color, shadow, extra full figure, duplicated head, or malformed hand artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-seated posture, hands behind the head, and partner elbow support distinguish this from a standing chest stretch, behind-back shoulder stretch, or triceps stretch."
+    }
+  },
+  "image": "01-behind-head-chest-stretch.png",
+  "image_sha256": "1ba363b00f33734b6a037a48275e2508fee40584ac87bef51e6b32efee1f99e6",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

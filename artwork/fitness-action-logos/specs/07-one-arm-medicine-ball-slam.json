@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-medicine-ball-slam",
+  "slug": "one-arm-medicine-ball-slam",
+  "source_exercise_id": "One-Arm_Medicine_Ball_Slam",
+  "display_name_zh": "藥球-砸球(單手)",
+  "exercise_en": "medicine ball slam",
+  "variant_en": "one-arm medicine ball slam",
+  "phase_en": "terminal downward slam with the medicine ball just above or contacting the floor in front of the athlete",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a staggered athlete folding forward over one medicine ball at the floor",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet use a staggered athletic stance with the back leg behind",
+    "the hips, knees, and spine flex forward after the overhead wind-up",
+    "one arm reaches down toward the ball while the free arm remains separate"
+  ],
+  "equipment_cues_en": [
+    "one medicine ball is held or released by one hand directly in front of the feet",
+    "the ball is at the end of a downward arm path and visibly meets the floor",
+    "the ball remains a single solid sphere with no second ball or handle"
+  ],
+  "load_path_en": "The slam force travels from the extended hips, knees, and trunk through one shoulder and arm into the medicine ball, whose impact is grounded directly on the floor in front of the athlete.",
+  "must_show_en": [
+    "one medicine ball at the floor in front of the staggered stance",
+    "a forward-folded terminal slam posture with one reaching arm",
+    "both feet and the separate free arm clearly readable"
+  ],
+  "must_not_show_en": [
+    "the ball held overhead as a shoulder raise",
+    "a two-handed chest pass or a seated throw",
+    "a floating ball with no floor contact or a second medicine ball"
+  ],
+  "confusion_set_en": [
+    "a medicine ball chest pass",
+    "an overhead medicine ball throw",
+    "a one-arm kettlebell swing",
+    "a burpee"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render one terminal slam phase only: the single ball is grounded directly in front of the staggered feet and the one-arm downward path, forward fold, and impact contact must read without motion arrows or a second pose."
+}

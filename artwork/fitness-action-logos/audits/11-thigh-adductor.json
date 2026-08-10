@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-thigh-adductor.png",
+  "image_sha256": "03b44220b58a4eb5461c4eb4103122efefc8754ff627a806eed539b1fd78e824",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and in the 128px thumbnail, the seated figure closes both knees around two inner-thigh pads while gripping both side handles on the machine."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "At both sizes, the round head, upright torso, two arms and hands, two thighs and lower legs, and two feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis stays seated, both hips and knees flex naturally with the thighs moving toward the midline, and the arms reach the handles without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The backrest and seat, two converged inner pads, pivot arms, handles, foot supports, and frame rails form one connected adductor machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, seat, pads, handles, levers, and floor supports share a coherent three-quarter-front projection; no frame component passes through the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both inner thighs contact the converged pads, each pad transfers force through its lever to the frame, and the seat, feet, and hands provide visible support contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the paired pads, thighs, lower legs, hands, and machine arms at full size; the 128px view preserves the closed-knee identity."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the seated machine, converged inner pads, close knees, bilateral handles, and both foot supports."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels at both reviewed sizes contain no text, labels, watermark, color, gradient, shadow, extra person, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The converged inner pads and knees close to the centerline distinguish this from the abductor, seated leg press, and floor adductor stretch."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-hamstring-and-calf-stretch.png",
+  "image_sha256": "10915a71b53988c21e279cab0c201296a436811514a204f59f3bf0d80179a2d5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing hamstring-and-calf stretch with a straight front leg, toes lifted, bent rear support leg, forward hinge, and one strap looped from the front foot to the hand; all cues remain clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, hinged torso, both arms, both hand/strap contacts, one straight front leg, one bent rear leg, and both feet; the thumbnail retains both legs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee is straight with ankle dorsiflexion, the rear knee is bent, the hips hinge forward, and the strap tension follows the front-foot line without impossible joints."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous looped strap runs from one hand around the front foot; it is a single flexible implement with no pulley, step, cable, dumbbell, or barbell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, front foot, strap loop, hand, rear support foot, and torso share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front foot contacts the floor, the rear foot supports the body, the strap contacts the front foot and the hand, and the pull direction runs along the raised toes."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The strap remains visibly separate from the legs and hand, while white cuts preserve both feet, both knees, torso, and the front-foot loop at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px and 128px versions use the approved rounded black silhouette, restrained white anatomy separations, monochrome strap, white background, and safe crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the straight toe-up front leg, bent rear support leg, forward hinge, and single strap loop remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show no text, color, gradient, shadow, detached strap segment, stray glyph, extra limb, floating foot, or step artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The continuous strap around the toe-up front foot distinguishes this from the heel-on-step gastrocnemius stretch, toe touch, leg curl, or seated stretch."
+    }
+  }
+}

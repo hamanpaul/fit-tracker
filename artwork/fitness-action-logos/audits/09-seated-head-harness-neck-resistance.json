@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-head-harness-neck-resistance.png",
+  "image_sha256": "972e0e0cadb3c7b84fd7d7ce359f023ee0e97fd8c1f1f8c06e3d754bbae60eb1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated subject with head flexed forward, a loose crown headband, hands on both knees, and a continuous line to grounded floor weights."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with hands on the knees, two legs, and two planted feet are visible with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head is slightly flexed toward the upper chest, shoulders and elbows form readable knee-resting arm chains, and both hips and knees support the wide seated stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench supports the pelvis, the padded headband stays around the crown and forehead, and one uninterrupted training cord reaches a grounded stack of weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, seated body, headband line, cord, weight stack, and wide feet share a coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cord contacts the headband at the crown and terminates at grounded weights; pelvis contacts the bench, both feet contact the floor, and both hands contact the knees."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the headband from the head, both arms from the torso, both knees and feet, the bench, and the cord at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's monochrome rounded silhouette, featureless head, white separation cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the crown band, forward head position, knee hands, bench, cord, and grounded weight stack remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show only clean black and white exercise geometry with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The crown band-to-grounded-weight path and chin-forward seated posture distinguish this from an unresisted neck stretch, headband-assisted extension, and seated good morning."
+    }
+  }
+}

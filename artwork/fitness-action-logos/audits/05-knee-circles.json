@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-knee-circles.png",
+  "image_sha256": "f156091adfbd9c27b460b55ad662e35e92c33958c3bfd70919f8de0a0bf48f39",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows the captured outward phase of a standing knee-circle drill: feet together, both knees softly flexed and outward, hands at the waist, and an upright trunk; this compact mobility pose survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one round head, torso, two arms with hands at the waist, two legs, and two touching feet without extra anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees bend together under the centered pelvis, both ankles meet the grounded feet, and the hips and torso remain upright rather than collapsing into a deep squat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or support is present; the hands are empty and rest at the waist, with only the feet contacting the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, close-foot base, symmetrical knee phase, and waist hand placement use one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly support the small knee-flexion mobility position while the centered pelvis controls the knees; no floating body or external load appears."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two hands from the waist and both legs from each other; the close knees and feet remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's bold rounded black silhouette, minimal white separators, white square canvas, and equipment-free simplification."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the close-foot base, softly bent knees, waist hands, and upright trunk remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, arrow, band, or malformed prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shallow close-foot knee phase and hands-at-waist position distinguish this from a deep bodyweight squat, a hip-circle drill, and a standing knee raise."
+    }
+  }
+}

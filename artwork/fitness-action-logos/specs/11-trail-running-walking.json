@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-trail-running-walking",
+  "source_exercise_id": "Trail_Running_Walking",
+  "slug": "trail-running-walking",
+  "display_name_zh": "越野跑走",
+  "exercise_en": "trail running walking",
+  "variant_en": "uphill trail stride",
+  "phase_en": "single-support uphill stride with one foot on uneven ground and the opposite knee driving forward",
+  "view_family": "side",
+  "view_description_en": "a clean side view showing a slight uphill body lean, one planted shoe on an irregular ground contour, a lifted knee, and opposite arm swing",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly uphill while one foot accepts the body weight",
+    "the opposite knee lifts forward and both arms counter-swing with one arm forward",
+    "the support ankle and knee flex naturally over the uneven trail contact"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or machine is used",
+    "a minimal uneven ground contour supports the planted trail shoe",
+    "the lifted shoe remains clear of the ground with no treadmill or platform"
+  ],
+  "load_path_en": "The planted shoe transfers the uphill body load through the support leg into the irregular ground while the free leg and arms cycle forward for locomotion.",
+  "must_show_en": [
+    "one planted foot and one lifted knee in an active uphill stride",
+    "a slight uphill lean with counter-swinging arms",
+    "a restrained irregular ground contact rather than a flat indoor floor"
+  ],
+  "must_not_show_en": [
+    "a stationary standing pose, treadmill, bicycle, or stair machine",
+    "both feet planted in a lunge or both feet airborne in a jump",
+    "a scenic landscape, backpack, poles, or decorative background"
+  ],
+  "confusion_set_en": [
+    "jogging in place",
+    "treadmill walking",
+    "a forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one clear uphill stride with a lifted knee, one uneven trail contact, and counter-swinging arms; keep the ground cue minimal so the body mechanics remain the focus."
+}

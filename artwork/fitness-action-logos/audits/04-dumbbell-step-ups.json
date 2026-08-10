@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-step-ups.png",
+  "image_sha256": "898837f6608069d0281820ed1420e56dde037d0af9fa4ae6bb419fc6e7cb87e5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the completed right-lead step-up: the right foot is flat on the platform, the left foot is visibly lifted behind it, the torso is upright, and both dumbbells hang at the sides."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms, two hands, both legs, and both feet are readable with the trailing leg clearly separated from the platform."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead right hip and knee are extended over the box, the left knee is slightly bent behind the platform, both ankles align with their feet, and the head stays over the trunk."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The low rectangular platform has a visible top and front/right faces with a floor-level base; each hand connects to a complete side dumbbell with handle and aligned weight bodies."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body, raised platform, lead foot, trailing foot, and paired dumbbells share one consistent depth projection without a second platform or floating box."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right foot visibly contacts the platform top and carries the lead-leg path through ankle, knee, and hip; the left leg is airborne and both dumbbells load the connected hands."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the lead foot/platform edge, trailing leg and foot, both hands, and both dumbbell profiles readable at the side overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference filled black silhouette, featureless round head, rounded dumbbell geometry, restrained white cuts, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the one-foot-on-box phase, airborne trailing leg, upright torso, and two side weights remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, malformed glyph, or decorative object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One fully planted foot on the box and one airborne trailing foot distinguish this from a forward lunge, Bulgarian split squat, box jump, or single-leg squat."
+    }
+  }
+}

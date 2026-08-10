@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline barbell triceps extension, specifically the incline-bench lying barbell skull crusher.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom extension position with the bar lowered in an arc behind the head and the upper arms kept close to the torso from a side view of the inclined bench and body with the bar foreshortened above and behind the head, keeping both hands and elbow flexion readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and hips rest on a bench inclined roughly forty-five to seventy-five degrees, both upper arms remain close to the head and aligned with the torso, and both elbows flex while only the forearms move the bar behind the head. Equipment geometry: both hands hold one straight barbell with a close overhand grip, the bar follows a semicircular path behind the head, and the incline bench supports the back while both feet contact the floor. Load and contact path: Both hands transmit the bar load through the forearms and fixed elbows to the triceps while the inclined bench supports the back and both feet stabilize the body.
+
+Identity cues that must remain visible: both hands on the same barbell behind the head, upper arms nearly fixed along the torso with bent elbows, and a clearly inclined bench under the back. The icon must be recognizable as a incline barbell triceps extension within three seconds and must not be confused with a flat-bench skull crusher, an overhead triceps extension, and an incline bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar passing through the face or neck, wide flared elbows or a flat bench position, and a chest press with the bar over the sternum or a missing hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a foreshortened side-view bar so both ends do not falsely appear frontal; preserve the bar behind the head and the upper arms fixed close to the torso.

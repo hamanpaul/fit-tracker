@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-plate-pinch",
+  "slug": "plate-pinch",
+  "source_exercise_id": "Plate_Pinch",
+  "display_name_zh": "槓片捏握",
+  "exercise_en": "plate pinch",
+  "variant_en": "two-plate pinch grip hold",
+  "phase_en": "the standing static hold with two plates pinched together by one hand",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a standing subject holding one vertical pair of plates beside the body",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands upright with both feet planted shoulder-width apart",
+    "one arm hangs straight beside the torso with the wrist neutral and the other arm remains free",
+    "the pinching hand uses the fingers on the outer rim and thumb on the opposite face without a handle"
+  ],
+  "equipment_cues_en": [
+    "two wide-rimmed weight plates are pressed together as one vertical pair",
+    "the smooth outer faces remain visible while the fingers and thumb grip the outside rims",
+    "there is no bar, handle, strap, or second load"
+  ],
+  "load_path_en": "The two plates are suspended by the pinching fingers and thumb, with the hand and wrist transferring the load through the straight arm into the shoulder, torso, and planted feet.",
+  "must_show_en": [
+    "two distinct plates pressed face-to-face in one hand",
+    "fingers and thumb visibly pinching the plate rims",
+    "a stable standing body with the loaded arm beside the torso"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell handle, or plate held with a full palm grip",
+    "two separate arms carrying one plate each",
+    "a plate curl, overhead raise, or floating weight"
+  ],
+  "confusion_set_en": [
+    "a farmer carry",
+    "a plate front raise",
+    "a dumbbell static hold",
+    "a hand gripper exercise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the pinch identity visible: show two separate wide-rim plates pressed together with their smooth faces outward, held only by the fingers and thumb at the rims, with no handle or bar."
+}

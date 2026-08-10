@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a band pull-apart, specifically the standing straight-arm horizontal band pull-apart.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the end contraction with both straight arms opened to the sides and the band drawn across the chest from a straight front view that makes the band span between both hands and the equal shoulder-height arms unmistakable. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet planted shoulder-width apart, both elbows remain extended as the hands move laterally away from each other, and the shoulders stay down and back while the band reaches the chest line. Equipment geometry: one resistance band is held continuously between both hands, the band is stretched horizontally across the front of the chest at shoulder height, and both hands remain at the two visible ends of the same band with no anchor or pulley. Load and contact path: Both hands pull against the band in opposite lateral directions while the planted feet stabilize the upright torso and the shoulder blades retract.
+
+Identity cues that must remain visible: both straight arms opened laterally at shoulder height, one taut band spanning continuously between both hands across the chest, and an upright stance with no external anchor. The icon must be recognizable as a band pull-apart within three seconds and must not be confused with a band back fly, a cable row, and a dumbbell lateral raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows like a row or reverse fly, a band attached to a wall or machine, and dumbbells, handles, or a bar replacing the single elastic band; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the single band visibly continuous from hand to hand across the chest; use straight elbows and equal shoulder-height hands to distinguish it from a row.

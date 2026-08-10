@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure holding two dumbbells close to chin height with both elbows high and wide above the wrists and weights."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands, two legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays upright, both shoulders elevate the close arms, both elbows drive above the wrists, and the hips, knees, and ankles remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two independent dumbbells connect to both hands near the upper chest with no bar, cable, bench, overhead lockout, or missing weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, symmetric high elbows, two weights, hands, shoes, and floor use one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the stance while both high elbows and shoulders pull the two dumbbells close along the torso; both hand contacts are visible."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate both dumbbells and handles, elbows, shoulders, torso, legs, and shoes at both review sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same rounded black pictogram, featureless head, restrained white cuts, plain white background, centered square, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two close weights, two high elbows, upright torso, and planted feet remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or detached equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bilateral close-to-chin geometry distinguishes this from a one-arm upright row, lateral raise, front raise, or overhead dumbbell press."
+    }
+  },
+  "image": "03-dumbbell-raise.png",
+  "image_sha256": "bb71aaa101026e8dacb6517d4f3c30e768a41ae36a2f633f453d705761e14c41",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "04-hamstring-stretch",
+  "slug": "hamstring-stretch",
+  "display_name_zh": "徒手-腿後肌伸展",
+  "exercise_en": "hamstring stretch",
+  "variant_en": "supine single-leg hamstring stretch with the left leg raised",
+  "phase_en": "static hold with the straight left leg raised to about ninety degrees at the hip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front supine floor view that shows the left leg straight upward, the right leg flat on the floor, the belt looped around the raised foot, and both hands pulling the belt",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the back, pelvis, and head supported by the floor",
+    "the left leg stays straight and rises vertically with the left hip near ninety degrees while the left foot points upward",
+    "the right leg remains fully extended and flat along the floor with the right heel grounded",
+    "both arms reach toward the raised left foot and both hands pull the belt to create a controlled hamstring stretch"
+  ],
+  "equipment_cues_en": [
+    "one belt, band, or rope loops continuously over the ball of the raised left foot",
+    "both hands hold the two belt ends so the tension path runs from the hands around the left forefoot",
+    "no barbell, bench, cable machine, roller, or second prop is present"
+  ],
+  "load_path_en": "The floor supports the supine back, pelvis, and straight right leg while belt tension travels from both hands around the left forefoot into the raised hamstring and calf.",
+  "must_show_en": [
+    "a supine body with one straight leg raised to about ninety degrees and the other leg flat on the floor",
+    "one belt, band, or rope looped over the ball of the raised foot",
+    "both hands pulling the belt ends while the raised knee stays straight"
+  ],
+  "must_not_show_en": [
+    "a seated forward fold, standing toe touch, butterfly stretch, or unsupported leg raise",
+    "two bent knees, a raised pelvis, a dangling strap, or a foot without belt contact",
+    "a barbell, bench, cable pulley, foam roller, ball, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a seated hamstring stretch",
+    "a strapless supine leg raise",
+    "a lying knee raise",
+    "a standing toe touch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the raw supine belt stretch: lie flat on the back, keep the right leg straight and flat on the floor, raise the straight left leg to about ninety degrees at the hip, loop one belt over the ball of the left foot, and show both hands pulling the belt. Do not draw a seated stretch or unsupported leg raise.",
+  "source_exercise_id": "Hamstring_Stretch"
+}

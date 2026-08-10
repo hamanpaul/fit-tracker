@@ -1,0 +1,43 @@
+{
+  "id": "04-good-morning-off-pins",
+  "slug": "good-morning-off-pins",
+  "display_name_zh": "槓鈴-架上早安式",
+  "exercise_en": "good morning off pins",
+  "variant_en": "dead-stop barbell good morning from safety pins at hip height",
+  "phase_en": "dead-stop bottom hinge with the bar resting on two safety pins",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the hinged athlete, the bar resting across the upper back on two rack pins, the rack uprights, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso is hinged forward with the hips pushed back and the knees softly bent at the dead-stop bottom",
+    "the bar remains on the upper-back shelf behind the neck while both hands hold the shaft and the spine stays neutral",
+    "both feet stay flat below the hips with the knees tracking over the toes and the head aligned with the spine",
+    "the athlete is visibly resetting from the pins rather than standing freely with the bar in the air"
+  ],
+  "equipment_cues_en": [
+    "one loaded bar crosses the upper back with both ends visible and rests continuously on two horizontal safety pins",
+    "two rack uprights and their pins sit behind and beside the body without crossing the torso or limbs",
+    "the pins contact the bar at the same hip-height level while the rack frame remains on the same floor plane"
+  ],
+  "load_path_en": "The bar load travels through the upper back into the hinged trunk while the two pins provide the dead-stop support and both feet brace the floor for the next hip extension.",
+  "must_show_en": [
+    "a loaded barbell resting on two safety pins at the bottom of a good-morning hinge",
+    "hips behind slightly bent knees and a neutral near-horizontal torso",
+    "both rack uprights, both hands on the bar, and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a free-standing good morning with no pins, a squat rack bar on the shoulders at full height, or a rack pull",
+    "pins through the body, bar through the neck, disconnected plates, or floating feet",
+    "a deadlift from the floor, rounded back, or front-rack position"
+  ],
+  "confusion_set_en": [
+    "a standing good morning",
+    "a rack pull",
+    "a barbell squat",
+    "a conventional deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the dead-stop off-pins position: show the bar across the upper back resting on two clearly visible safety pins at hip height, the hips pushed back, the torso near parallel, both hands gripping, and both feet planted. Keep the rack outside the body.",
+  "source_exercise_id": "Good_Morning_off_Pins"
+}

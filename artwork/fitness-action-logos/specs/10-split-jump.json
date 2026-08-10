@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-split-jump",
+  "source_exercise_id": "Split_Jump",
+  "slug": "split-jump",
+  "display_name_zh": "徒手-分腿跳",
+  "exercise_en": "bodyweight split jump",
+  "variant_en": "airborne transition with the feet briefly together",
+  "phase_en": "airborne transition with both feet briefly together before returning to the lunge stance",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates both airborne feet, both bent legs, and the arm swing against the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright in midair after a two-leg lunge takeoff",
+    "both knees are flexed as the feet draw together beneath the hips",
+    "both arms swing visibly to help the jump",
+    "both feet are lifted clear of the floor and both legs remain distinct"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used",
+    "the floor is visible below both feet with a clear airborne gap",
+    "the bodyweight load is momentarily unsupported during the transition"
+  ],
+  "load_path_en": "Both legs produced the takeoff force through the floor before this snapshot; during the airborne phase no foot carries load, and the body prepares to return to the lunge stance.",
+  "must_show_en": [
+    "both feet together in the air beneath the hips",
+    "both bent legs and both visible arms",
+    "the upright torso and a clear gap above the floor",
+    "a lunge-style leg path rather than a static stance"
+  ],
+  "must_not_show_en": [
+    "one foot carrying the body like a single-leg hop",
+    "a static split squat or a landing with the legs fixed apart",
+    "feet planted side by side on the floor",
+    "any barbell, dumbbell, or other equipment"
+  ],
+  "confusion_set_en": [
+    "a bodyweight jump squat",
+    "a jumping lunge",
+    "an alternating jumping split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a single airborne transition snapshot: both feet briefly draw together under the hips after the lunge takeoff, with both arms swinging and a visible gap above the floor."
+}

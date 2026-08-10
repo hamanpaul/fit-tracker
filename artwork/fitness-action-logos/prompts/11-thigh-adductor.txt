@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a thigh adductor, specifically the seated hip-adduction machine.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the closed-leg contraction with both inner thighs pressing the pads toward the midline from a three-quarter front view showing the upright seated torso, inward leg pads, knees approaching the centerline, side handles, and machine seat. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright and still against the backrest while the pelvis remains seated, both thighs move inward with the knees approaching one another and the lower legs angled down, and both hands hold the side handles and both feet rest on the machine foot supports. Equipment geometry: a seated adductor machine has two padded levers pressing against the inner thighs, the paired pads pivot toward the centerline and connect to the machine frame, and a backrest, seat, side handles, and low foot supports remain visibly connected. Load and contact path: The inner thighs press the two pads toward one another, the pads transfer force through the paired levers into the machine frame, and the seat and foot supports stabilize the body.
+
+Identity cues that must remain visible: both inner-thigh pads converging toward the midline with the knees close, an upright seated body with a stationary torso and both side handles, and a connected adductor machine seat, backrest, and foot supports. The icon must be recognizable as a thigh adductor within three seconds and must not be confused with a thigh abductor machine, a seated leg press, and a seated butterfly stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: outer-thigh pads opening the knees away from the midline, a leg press, seated leg curl, or floor adductor stretch, and a floating seat, disconnected pads, or a moving upper body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two inner-thigh pads visibly converged with the knees near the centerline; the stationary seated torso and side handles must identify the machine rather than a floor stretch.

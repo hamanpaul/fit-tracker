@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-raise",
+  "source_exercise_id": "Dumbbell_Raise",
+  "slug": "dumbbell-raise",
+  "display_name_zh": "啞鈴-上抬",
+  "exercise_en": "dumbbell raise",
+  "variant_en": "a two-dumbbell upright raise with both elbows driving high and the weights near the chin",
+  "phase_en": "the top raise with both dumbbells close to chin height, both elbows above the wrists, and the torso held still",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells close to the upper chest, both elbows high and wide, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and stationary while both shoulders lift the arms close to the body",
+    "both elbows drive upward and remain higher than the wrists and dumbbells",
+    "both feet are grounded and the hands move together without a swing"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells travel from the thighs to near chin height on close vertical paths",
+    "both handles connect to both hands and the weights remain outside the upper chest",
+    "there is no bar, cable, bench, or overhead lockout"
+  ],
+  "load_path_en": "Both feet stabilize the standing body while the shoulders and high elbows pull the two dumbbells close to the torso through the top of the raise.",
+  "must_show_en": [
+    "two dumbbells near chin height",
+    "both elbows visibly above the wrists and weights",
+    "an upright torso with both feet on the floor"
+  ],
+  "must_not_show_en": [
+    "a one-arm upright row or one missing dumbbell",
+    "arms lifted straight overhead like a shoulder press",
+    "arms extended wide at shoulder height like a lateral raise"
+  ],
+  "confusion_set_en": [
+    "a one-arm dumbbell upright row",
+    "a dumbbell lateral raise",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both dumbbells together near the chin with both elbows above the wrists; keep the close upright-row geometry distinct from a lateral or overhead raise."
+}

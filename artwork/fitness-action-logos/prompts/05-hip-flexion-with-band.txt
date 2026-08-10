@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a hip flexion with band, specifically the standing single-leg banded hip flexion facing away from the anchor.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the paused top position with the resisted knee raised to approximately ninety degrees from a three-quarter front-side view that shows the athlete facing away from the low post, the raised knee, and the band trailing behind to the ankle. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains upright with the head and chest lifted, one stance foot is planted while the opposite knee is raised to hip height, and the raised thigh is forward and the hip is flexed without leaning backward. Equipment geometry: a low post anchor is behind the athlete, a continuous taut band runs from the post to the raised ankle, and the band follows the rearward resistance path without crossing the torso. Load and contact path: The low post anchors the band behind the athlete, resistance reaches the raised ankle, and the hip flexor lifts the thigh while the stance foot stabilizes the body.
+
+Identity cues that must remain visible: one knee held high at roughly ninety degrees, a taut band connected from the rear post to that ankle, and an upright torso facing away from the anchor with the other foot planted. The icon must be recognizable as a hip flexion with band within three seconds and must not be confused with a standing knee raise, a banded hip extension, and a cable glute kickback.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the athlete facing the anchor or extending the leg backward, a straight raised leg or a low ankle swing, and a disconnected band, seated posture, or forward torso lean; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Place the anchor behind the athlete and hold the knee high at ninety degrees so the forward hip-flexion direction cannot be mistaken for hip extension.

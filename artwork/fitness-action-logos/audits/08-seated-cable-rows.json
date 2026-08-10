@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-cable-rows.png",
+  "image_sha256": "f90b885b91ee7132756de55592c77c12a4b6fbfac0c0bdf405056143beb7e62c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "f90b885b91ee7132756de55592c77c12a4b6fbfac0c0bdf405056143beb7e62c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a seated athlete pulls a compact V-bar to the abdomen with both hands and elbows tucked, while a low pulley, continuous cable, rail, seat, and paired foot platform are all connected."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "178decc914ac794d3f7620504bbefa6fb988fbc2ff8720b134d10cb952723b5b",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: low pulley, cable, seated row rail, V-bar at the abdomen, bent knees, and foot platform remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the finish of a seated low-pulley row with the neutral V-bar drawn to the abdomen and the torso upright."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected seated head/torso has two arms and hands on one V-bar, two bent legs, and two feet on the platform without duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows pull close to the ribs, shoulders retract toward the handle, knees stay slightly bent, and feet align against the front platform."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The low pulley connects to a continuous cable and one V-bar; the rail, sliding seat, and front foot platform form a coherent machine topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Pulley, cable, V-bar, seated body, rail, seat, and feet share one consistent three-quarter side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension travels from the low pulley through the V-bar and both hand contacts into the tucked elbows while both feet brace the platform."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable remains clear of the legs and torso, the V-bar is visible at the abdomen, and both hands/feet remain distinct without intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black athlete/machine silhouette, restrained white separators, simple pulley and rail, plain square canvas, and centered spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low pulley, continuous cable, V-bar, seated row posture, and foot platform remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, broken cable, malformed pulley, extra limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley and handle-to-abdomen seated finish distinguish this from a lat pulldown, standing cable row, or barbell bent-over row."
+    }
+  }
+}

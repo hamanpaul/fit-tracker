@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a sumo deadlift with chains, specifically the chain-loaded barbell sumo deadlift.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the wide-stance setup before the first pull, with the bar and chain ends resting near the floor from a three-quarter front view exposing the wide inside-knee grip, loaded bar, and hanging chains on both sleeves. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are very wide with turned-out toes and knees pushed outward, the hips are lowered under a lifted chest while the spine stays neutral, and both straight arms hang inside the knees and both hands grip the bar. Equipment geometry: a loaded straight barbell rests across the middle of both feet on the floor, heavy chains are attached to both bar sleeves and drape down in visible links, and the chain ends rest on the floor clear of the plate stacks while the bar axis stays coherent. Load and contact path: Both hands transmit the bar load through the wide sumo stance to the floor, while chains attached to the sleeves add load as their links are lifted from the ground.
+
+Identity cues that must remain visible: chain links visibly attached to both bar sleeves, the wide sumo stance and inside-knee hand position, and chain ends resting near the floor beside the grounded plates. The icon must be recognizable as a sumo deadlift with chains within three seconds and must not be confused with a standard sumo deadlift, a band-resisted sumo deadlift, and a conventional deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bands replacing the chains, chains floating without sleeve attachment or passing through the legs, and a narrow conventional deadlift stance or outside-knee grip; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show a small but unmistakable chain path from each sleeve to links resting on the floor; do not turn the chains into bands or decorative background lines.

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a shoulder stretch, specifically the standing cross-body left shoulder stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held cross-body stretch with the straight left arm across the chest from a direct front view of an upright subject with the left arm straight across the chest and the right hand visibly holding the left wrist or forearm. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands or sits upright with the shoulders relaxed and the torso facing forward, the left arm crosses horizontally in front of the chest with the left elbow straight, the right hand reaches across to hold the left wrist or forearm and gently draws it inward, and the head stays centered and the ribs do not rotate or side bend. Equipment geometry: no external equipment is used; the right hand provides the only stretch contact on the left arm. Load and contact path: The right hand applies a gentle inward pull to the straight left wrist/forearm, transmitting the stretch across the left shoulder while the torso and planted base remain still.
+
+Identity cues that must remain visible: the straight left arm crossing the chest, the right hand visibly gripping the left wrist or forearm, relaxed level shoulders and a forward-facing torso, and both arms and their contact point in one readable silhouette. The icon must be recognizable as a shoulder stretch within three seconds and must not be confused with a side wrist pull, a cross-body triceps stretch, and a side neck stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bent left elbow or an overhead triceps stretch, a dumbbell, band, cable, or other equipment, a head pull or side-neck tilt, and a torso twist or side bend replacing the cross-body hold; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the right hand-to-left wrist/forearm contact explicit and keep the left elbow straight across the chest; preserve relaxed shoulders so the icon reads as a cross-body shoulder stretch rather than a wrist or neck pull.

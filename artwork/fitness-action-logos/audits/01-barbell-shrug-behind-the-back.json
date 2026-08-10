@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rear-view standing shrug at the top contraction, with shoulders elevated and a loaded bar held behind the hips by straight arms."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rear head and neck, torso, both arms and hand contacts, both legs, and both planted feet are complete with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays upright, both elbows and wrists remain extended behind the hips, both feet stay planted, and both shoulders rise toward the ears."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single continuous barbell is held at arm's length behind the hips through both hands and terminates in two matching plate-and-sleeve ends clear of the legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, rear bar path, plate ends, arms, legs, and feet share one coherent rear perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact and support the rear-held bar, the feet stabilize the upright stance, and the elevated shoulders supply the visible shrug action without a bent-arm pull."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours distinguish both straight rear arms and hands from the bar, show the bar behind the hips, reveal both feet, and keep both plate ends readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use bold rounded black silhouette geometry, restrained white separation, plain white square background, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rear view, low bar behind the hips, straight arms, elevated shoulders, and both plate ends remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, front bar placement, bent elbows, broken shaft, missing hand, missing plate, or floating bar appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear view and bar-behind-hips topology distinguish this from a front barbell shrug, curl, upright row, or bar across the shoulders."
+    }
+  },
+  "image": "01-barbell-shrug-behind-the-back.png",
+  "image_sha256": "a4eff7144fa627a618219f97d5dabf3e2e0426a4441235a130f4bdb54002e369",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

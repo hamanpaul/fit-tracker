@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-on-your-side-quad-stretch.png",
+  "image_sha256": "364312302d767937f7337cb070869e2ab50ae523b9a3155cd0064fb1bde18ff4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a right-side-lying torso, a forward bent stabilizing knee, a rear bent leg, and a distinct upper arm reaching back to hold the rear foot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two separate arms, and two legs with distinct knees and feet are visible; the hand-held rear foot is separated from the lower leg."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The forward knee rests in front of the torso, the rear knee bends behind the hip, and the shoulder-to-elbow-to-hand path reaches the rear foot without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "This stretch uses no external equipment; no bar, cable, bench, machine, or stray object appears in the actual pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body is rendered in one consistent side projection with the floor-contact limbs sharing the same silhouette plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right side of the torso and forward knee ground the pose, while the rear hand visibly contacts the top of the rear foot to create the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the reaching arm from the rear leg, the forward leg from the torso, and the support arm beneath the head."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the owner style language: black rounded silhouette, featureless round head, minimal white cuts, square canvas, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side-lying body, forward stabilizing knee, rear bent leg, and hand-to-foot hold remain visible as one static stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, gradient, shadow, color, watermark, malformed glyph, detached object, or accidental equipment appears in the pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward floor-stabilizing knee and rear hand-to-foot contact distinguish this from a supine bench-edge stretch, prone stretch, or side-lying leg raise."
+    }
+  }
+}

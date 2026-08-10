@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hip-circles-prone.png",
+  "image_sha256": "762df300622e5d870450dab8c2596ad6184f97323d11fe7866264a7fc18779f8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:30+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-biased pixels show a quadruped with both hands and one knee grounded while the opposite thigh abducts to the side and its knee is lifted and bent."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round-headed torso connects to two arms with separate hands, one support leg ending at the grounded knee, and one laterally raised bent leg with a readable elevated foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hands and the support knee form a stable base; the working thigh leaves the pelvis laterally, the knee remains flexed, and the elevated ankle-to-foot angle is coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; all visible support contacts are the two hands, one knee, and the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The high three-quarter front view keeps the upright torso, both hands, support knee, and laterally raised leg in one projection with the two knee positions visibly separated."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and the grounded knee visibly transfer body support to the floor while the opposite hip carries the laterally abducted bent leg off the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation at the hip and between the support limbs keeps the lateral raised thigh, bent knee, both arms, and grounded knee readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered black rounded silhouette on white with no shading; foreground ratio is 0.1328 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two-hand base, one grounded knee, and one clearly lateral raised bent knee remain readable as the exercise identity."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text or color, no watermark-like marks, and no malformed disconnected shapes; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The neutral hands-and-knee base with a thigh projecting perpendicular to the torso and a bent knee lifted laterally distinguishes this contracted hip-circle position from a straight rear donkey kick, bird-dog reach, or standing drill."
+    }
+  }
+}

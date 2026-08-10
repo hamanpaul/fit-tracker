@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-jefferson-squats",
+  "source_exercise_id": "Jefferson_Squats",
+  "slug": "jefferson-squats",
+  "display_name_zh": "槓鈴-傑佛遜深蹲",
+  "exercise_en": "Jefferson squat",
+  "variant_en": "bottom barbell Jefferson squat with offset front-and-rear grips",
+  "phase_en": "bottom squat position with the thighs near parallel, torso vertical, and the lengthwise bar suspended between the legs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front oblique view that reveals the bar running between the feet and the two hands gripping it at front and rear positions",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees and hips are deeply flexed with the thighs near parallel to the floor",
+    "the torso stays upright over the middle of the bar and the head remains lifted",
+    "both feet are shoulder width apart with toes slightly turned out and knees tracking the toes"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell runs lengthwise between the feet rather than across the shoulders",
+    "the right hand grips the front section and the left hand grips the rear section in neutral alignment",
+    "the bar is centered under the torso with balanced front and rear reach and visible ends outside the stance"
+  ],
+  "load_path_en": "The two neutral hand grips suspend the lengthwise bar between the legs while the vertical torso transfers the load through both bent knees and planted feet.",
+  "must_show_en": [
+    "a barbell aligned front-to-back between the feet",
+    "one hand in front of the torso and the other hand behind it on the same bar",
+    "a deep upright squat with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a bar across the shoulders or in a front rack",
+    "both hands on the same side of the body or a conventional deadlift stance",
+    "a missing bar end, floating hands, or a one-legged squat"
+  ],
+  "confusion_set_en": [
+    "a conventional barbell deadlift",
+    "a barbell front squat",
+    "a Zercher squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The lengthwise bar and offset front/rear neutral grips are the identity cue: keep the bar between the feet and never place it across the shoulders."
+}

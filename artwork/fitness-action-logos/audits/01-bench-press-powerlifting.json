@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a flat-bench powerlifting press with a pronounced arch, tucked planted feet, rack, and bar paused at the lower chest; the same bar/bench/arch identity remains at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The full round head is visible behind and below the bar with a white gap, and both arms/hands, torso, legs, and feet are connected without missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed under the bar, both forearms are near vertical, the hips and knees support the pronounced arch, and the neck is clear of the shaft."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands grip one barbell, both plate stacks attach to its shaft outside the shoulders, and the rack uprights and flat bench are coherent."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plates, rack, arched body, bench, and feet share one three-quarter-front projection with no incompatible side/front splice."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts both hands at the lower-chest pause, the upper back and glutes brace on the bench arch, and both feet drive into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the round head from the bar, expose both hand contacts, and preserve both planted feet and the arched bench contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the bold rounded black style, white background, minimal white cuts, centered square occupancy, and plate simplification of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack, bar at chest, round head separation, arched torso, and planted feet remain legible as a powerlifting bench press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, shadow, bar through head/neck, missing hand, malformed rack, or floating plate is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pronounced arch, tucked feet, ring-style medium grip, and lower-chest pause distinguish this from a standard flat, guillotine, or incline press."
+    }
+  },
+  "image": "01-bench-press-powerlifting.png",
+  "image_sha256": "43d3b36dc07d2ff867aed92a26141fd82270af1d754991a477fa65ba88c6ae76",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

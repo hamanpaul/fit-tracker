@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upright-barbell-row",
+  "source_exercise_id": "Upright_Barbell_Row",
+  "slug": "upright-barbell-row",
+  "display_name_zh": "槓鈴-直立划船",
+  "exercise_en": "upright barbell row",
+  "variant_en": "standing close-grip barbell upright row",
+  "phase_en": "top pull with the bar close to the upper chest, elbows above the forearms, and the torso held still",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both hands on one transverse bar, the bar close to the torso, high elbows, and both loaded ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands tall with both feet planted and the back neutral while the torso remains stationary",
+    "both elbows drive upward and outward above the forearms while the hands keep a slightly narrow overhand grip",
+    "the bar rises close to the body from the thighs toward the upper chest without passing overhead"
+  ],
+  "equipment_cues_en": [
+    "one continuous barbell is held by both hands with compact loaded ends aligned on the same transverse axis",
+    "the bar stays close to the torso and remains below the chin at the top pull",
+    "both hand contacts are visible and no cable, bench, or separate dumbbells are present"
+  ],
+  "load_path_en": "Both hands pull one connected barbell upward close to the torso, the elbows lead the bar above the forearms, and both planted feet stabilize the upright body against the load.",
+  "must_show_en": [
+    "one continuous barbell held by both hands near the upper chest",
+    "both elbows visibly higher than the wrists and forearms",
+    "a stationary upright torso with both feet planted and the bar below the chin"
+  ],
+  "must_not_show_en": [
+    "an overhead press, front raise, barbell curl, or bent-over row",
+    "a bar disconnected between the hands, a cable attachment, or separate dumbbells",
+    "elbows below the bar, a rounded back, or a bar behind the neck"
+  ],
+  "confusion_set_en": [
+    "a bent-over barbell row",
+    "a barbell front raise",
+    "a cable upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the single barbell continuous across both hands with both ends readable; drive the elbows high and keep the bar close below the chin without turning it into an overhead press."
+}

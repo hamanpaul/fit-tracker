@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a single-leg butt kick, specifically the airborne right-heel single-leg butt kick.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top of the single-leg hop with the right heel drawn toward the right glute while the left leg stays extended below the pelvis from a pure side view showing the right heel close to the buttock, the left leg extended down as the landing leg, the arms counterbalancing, and the body briefly airborne. The body must be anatomically coherent and mechanically believable. Body mechanics: the right knee flexes sharply so the right heel approaches the right glute, the left leg extends down beneath the pelvis and remains the single support or landing line, the arms counterbalance the hop without holding equipment, and the torso stays upright and the head remains aligned over the hip. Equipment geometry: no external equipment is used and the floor lies below the airborne landing leg. Load and contact path: The left leg drives and prepares the landing while the right knee flexes the heel toward the glute; bodyweight remains the only load through the hopping leg and floor.
+
+Identity cues that must remain visible: one heel visibly close to the same-side buttock, the opposite leg extended below the pelvis as the landing line, a single-leg hop posture with arms counterbalancing, and a clear side view of the heel-to-glute relationship. The icon must be recognizable as a single-leg butt kick within three seconds and must not be confused with a two-leg butt-kick drill, a machine leg curl, and a single-leg high-knee hop.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both heels kicking the buttocks together, a seated or machine hamstring curl with a pad, a standing leg curl with the kicking foot planted, and a high-knee pose with the heel in front of the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the identity mechanical at a glance: the right heel must be tucked close to the right glute while the left leg extends below the pelvis as the single landing line. Keep the side view and arms balanced; do not show two heels, a machine, or a front high-knee pose.

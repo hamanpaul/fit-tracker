@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-tricep-extension-pronated-grip.png",
+  "image_sha256": "29902fe0f9ceb30dad7b23438854f419af04e8cac4ff9bd4b5be0ea24b101cff",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine athlete on a flat bench with both elbows tucked, both forearms flexed beside the ears, and two dumbbells in the bottom extension phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two upper arms, two forearms, two hands, both legs, and two separated feet are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay near vertical, elbows flex beside the head, wrists align with the weights, knees bend naturally, and both ankles remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each dumbbell has a complete handle and two end weights connected to a hand; the flat bench has a continuous seat and two floor supports under the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body, bench, dumbbells, legs, and floor supports share one depth projection without a front-view bar or weight conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands connect to the dumbbell handles, the weights sit beside the ears rather than touching the face, and the head, back, pelvis, and feet contact the bench/floor supports."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both forearms, both dumbbells, the head clearance, the bench edge, and the two overlapping but distinct feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference filled black silhouette, round head, simplified bench and dumbbells, white cuts, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the supine bench, tucked elbows, ear-side dumbbells, and foot contacts remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white only; no text, watermark, color, gradient, shadow, malformed glyph, or decorative scenery appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two dumbbells beside the ears with tucked elbows and a supported bench distinguish this from a bench press, skullcrusher, pullover, or standing extension."
+    }
+  }
+}

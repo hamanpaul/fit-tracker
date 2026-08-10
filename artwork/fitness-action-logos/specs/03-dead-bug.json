@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dead-bug",
+  "source_exercise_id": "Dead_Bug",
+  "slug": "dead-bug",
+  "display_name_zh": "徒手-死蟲式",
+  "exercise_en": "dead bug",
+  "variant_en": "supine alternating leg extension from a ninety-degree tabletop position",
+  "phase_en": "the right leg extended just above the floor while the left knee stays tabletop and both arms reach toward the ceiling",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor view from the feet side that separates both arms overhead, one extended leg near the floor, one tabletop leg, and the flat back",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the ribcage stays down with the pelvis tucked and the lumbar back pressed to the floor",
+    "the right hip and knee extend together until the straight leg hovers just above the floor",
+    "the left hip and knee remain at ninety degrees while both arms point vertically toward the ceiling"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor supports the entire back",
+    "both arms and both legs remain visibly connected to one supine body with clear negative-space separation",
+    "the extended foot hovers above the floor rather than touching or dragging"
+  ],
+  "load_path_en": "The floor anchors the back and pelvis while the abdominal brace resists lumbar extension as one leg reaches away and the opposite tabletop leg and both arms stay controlled.",
+  "must_show_en": [
+    "one straight leg hovering just above the floor and the opposite leg at ninety degrees",
+    "both arms extended toward the ceiling",
+    "a flat lower back and tucked pelvis in a supine position"
+  ],
+  "must_not_show_en": [
+    "both legs straight together or both knees tucked",
+    "an arched lower back, a raised torso, or a quadruped bird-dog",
+    "hands or feet floating disconnected from the body"
+  ],
+  "confusion_set_en": [
+    "a bird-dog",
+    "a hollow-body hold",
+    "a reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the asymmetric dead-bug topology: one leg reaches low and straight, the other remains tabletop, both arms point up, and the lower back visibly stays on the floor."
+}

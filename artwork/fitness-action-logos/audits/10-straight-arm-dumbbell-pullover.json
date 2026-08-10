@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-straight-arm-dumbbell-pullover.png",
+  "image_sha256": "546046bc554aa9688dee131f5bb3a9ccc9010967b3e49d953f1e89afebb57cae",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original 1254px image shows a cross-bench bottom pullover with the shoulders on a short perpendicular bench support, hips below the bench, and one dumbbell behind the head; the actual 128px image retains the bridge-like cross-bench silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two straight arm paths and shared hands, two bent legs, and two separate planted feet are all readable in the original and in the 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders remain supported, both elbows are straight, the hips hang below the bench, both knees are bent, and the head stays clear of the suspended dumbbell without an impossible joint angle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One short flat bench crosses beneath the shoulders at a right angle to the torso, and exactly one dumbbell is connected to both hands with its plates suspended beyond the head; no second weight or floor contact is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side-front body, perpendicular bench support, dumbbell, and floor contacts share one coherent perspective in both inspected sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The shoulders visibly meet the bench, both hands meet the single dumbbell handle, both feet meet the floor, and the dumbbell remains off the bench and floor in the original and 128px view."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two legs, both arm silhouettes, head, bench top, and dumbbell; the essential shoulder and foot contacts remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and compact pixels use the approved bold rounded black silhouette, simplified bench and dumbbell geometry, plain white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the cross-bench body position, bent-leg support, straight-arm reach, and single suspended dumbbell remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, duplicated weights, floor-resting dumbbell, malformed limbs, or disconnected bench appears in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Only the shoulders touch the perpendicular bench, both arms stay straight behind the head, and the hips hang below the support; these cues distinguish the icon from a bench press, dumbbell fly, and bent-arm pullover."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-linear-3-part-start-technique.png",
+  "image_sha256": "9684a1790efba06017814e1e3a1f3edcd1102ec1915b21408ac26bd325882daf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示頭低於髖、前腳承重、後腳錯開、單手接觸起跑線且另一臂向後，三秒內可辨識三點式直線起跑設定；128px 仍清楚保留姿勢。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、向下的接地手、向後的另一臂、兩條錯開腿與雙腳，未見多肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖膝深屈、軀幹前傾、頭頸沿前傾線、前手肩肘形成支撐鏈，後腳踝伸展待推，整體關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "唯一器材語意是地面上的起跑線；接地手與前腳均落在線上，沒有槓、纜線、器械或不連續物件。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人物採單一側向略 3/4 投影，地面線與雙腳接觸方向一致，沒有把正面器械拼入側面身體。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "前腳與單手共同接觸地面承受設定姿勢，後腳趾位於後方準備推進，向後的手臂作反向平衡，接觸點可追溯。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "軀幹與雙腿之間有白色分隔，單手、後臂、前後雙腳均可分開讀取；128px 仍可辨單手下地與錯步。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角人體剪影、白色分隔線與白底，地面線保持極簡，與系列徒手 Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨識一手接地、頭低髖、後臂伸展、前後錯步與直線起跑方向。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層或背景場景；輪廓平滑，起跑線無斷裂和多餘標記。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "單手地面接觸、頭低髖與另一臂後伸區別站姿衝刺、波比和登山者；沒有雙手伏地或直立跑姿。"
+    }
+  }
+}

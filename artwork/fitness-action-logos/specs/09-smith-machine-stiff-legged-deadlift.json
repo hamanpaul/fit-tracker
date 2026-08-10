@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-stiff-legged-deadlift",
+  "slug": "smith-machine-stiff-legged-deadlift",
+  "source_exercise_id": "Smith_Machine_Stiff-Legged_Deadlift",
+  "source_index": 76,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機直腿硬舉",
+  "exercise_en": "smith machine stiff-legged deadlift",
+  "variant_en": "Smith-machine stiff-legged barbell deadlift",
+  "phase_en": "bottom hamstring stretch with the bar over the feet, the back straight and hinged forward, knees nearly stationary and only slightly bent, and both arms straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing a standing subject inside two vertical Smith rails, a straight-backed hip hinge, nearly straight knees, both hands holding one bar just in front of the shins, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips hinge backward while the torso inclines forward with a straight back",
+    "both knees remain almost stationary and only slightly bent rather than squatting",
+    "both arms hang straight from the shoulders to the bar over the feet",
+    "both feet stay planted shoulder-width and the head follows the spine"
+  ],
+  "equipment_cues_en": [
+    "one transverse bar with both ends and plates is constrained between two vertical Smith rails",
+    "the bar travels close to the legs from mid-thigh toward the feet without contacting the neck or knees",
+    "both hands use a pronated grip and remain attached to the same bar"
+  ],
+  "load_path_en": "The guided bar load enters both straight hands and arms, passes through the hinged shoulders and hips into the braced feet, while the near-straight knees expose the hamstring stretch.",
+  "must_show_en": [
+    "a deep hip hinge with a straight near-horizontal back",
+    "both knees nearly straight and both arms straight to one bar over the feet",
+    "both hands on one bar with both ends between Smith rails",
+    "both feet planted and the head aligned with the spine"
+  ],
+  "must_not_show_en": [
+    "bent elbows and a bar pulled to the abdomen like a row",
+    "a squat, upright torso, locked knees, or a bar resting across the upper back",
+    "a bar through the knees, neck, or head, dumbbells, or a cable machine",
+    "one missing hand, rounded back, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a Smith machine bent-over row",
+    "a Romanian deadlift",
+    "a Smith machine squat",
+    "a conventional deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the stiff-legged hinge: keep the back straight and nearly horizontal, knees only slightly bent and stationary, both arms straight, and one Smith bar lowered over the feet. Do not pull the bar to the abdomen or turn the torso upright."
+}

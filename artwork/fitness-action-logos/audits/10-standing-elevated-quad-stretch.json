@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-elevated-quad-stretch.png",
+  "image_sha256": "dbff5bb1f0cd85f211408fc53456d3dda66b6cb66c9d633e8d17c2b31528e5d3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static standing elevated quad stretch: one support foot is planted on the floor while the opposite bent leg rests behind on a low step; the stretch identity remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, upright torso, both arms, both hips, one straight support leg and one bent rear leg with both feet; the thumbnail preserves both leg contacts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support knee is softly bent, the rear knee flexes behind with the thigh pointing backward, pelvis stays upright, and there is no lunge or forward fold in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low step has a clear top and stable base; the rear foot contacts its top surface and the support foot contacts the floor, with no other equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, elevated step, rear foot, support foot, torso, and floor use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers through the planted support foot to the floor while the rear foot visibly transfers contact to the step; both contacts are clear."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the rear foot, bent leg, step top, support leg, torso, and both feet distinct; the step does not pass through the limb."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px reduction match the approved bold rounded black silhouette, restrained white anatomy lines, white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the one planted foot, one bent rear leg, elevated step, upright torso, and static stretch stance remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, stray marks, extra limbs, floating rear foot, or malformed step geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible low step and rear-foot contact distinguish this from a standing leg curl, hip-flexor stretch, forward lunge, kneeling stretch, or loaded exercise."
+    }
+  }
+}

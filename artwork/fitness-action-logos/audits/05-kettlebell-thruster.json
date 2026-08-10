@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-thruster.png",
+  "image_sha256": "d76978de951fb9a5aa8f4763b686a0c1745fecd1ecdecf342bfeaf267e1c5ddb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render freezes two kettlebells rising overhead while the knees and hips remain visibly bent in the late drive from a squat; the two-bell thruster cue survives at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two arms, two legs, and two separate planted feet with no duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms press upward on parallel paths, both knees are flexed beneath the hips, both feet are grounded, and the trunk stays upright through the leg drive."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two kettlebells have separate visible handles, bodies, and hand contacts; neither is replaced by a barbell or merged into one implement."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, symmetric kettlebells, arms, and feet share one coherent perspective with compatible depth separation."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands connect to their own overhead handles, the loads align over the shoulders, and the planted heels/knees provide the visible squat-to-press drive."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both bell bodies and handles from the raised forearms and head; bent knees and both feet remain visible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the batch's bold black rounded silhouette, sparse white separation, white square background, and simplified two-bell equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px two simultaneous overhead bells, bent knees, upright torso, and planted feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, third weight, barbell, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible bent-knee leg drive under two rising bells distinguishes this from a static double strict press, front squat, and one-bell seesaw press."
+    }
+  }
+}

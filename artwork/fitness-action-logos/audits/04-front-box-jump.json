@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-box-jump.png",
+  "image_sha256": "b5851b12936567b4d7e867f66642086082be13323edd53adc512d295826e8032",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a two-foot front box-jump landing: both feet contact the same box top, both knees are bent for impact absorption, and both arms reach forward for balance."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and two feet are separately represented with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips, knees, and ankles are flexed over the box top in a stable landing, with the knees tracking forward and the torso slightly inclined."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One solid rectangular box has a distinct top plane and front face directly under both feet; no other equipment or support enters the silhouette."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front view keeps both foot contacts, box top and front faces, athlete joints, and raised arms spatially coherent."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The box top receives both foot contacts while the bent ankles, knees, and hips absorb the landing and the arms counterbalance the forward trunk."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both feet from the box top, both arms from the torso, and the box edges from the legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rectangular box, two feet on its top, bent landing knees, and forward arms remain unmistakable as a box jump."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels contain no text, watermark, color, gradient, shadow, arrows, floating box, or malformed platform edge."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet on the same box top and the bent landing phase distinguish this from a step-up, jump squat, broad jump, or box beside the athlete."
+    }
+  }
+}

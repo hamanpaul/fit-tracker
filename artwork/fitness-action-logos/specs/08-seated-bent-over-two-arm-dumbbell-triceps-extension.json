@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-bent-over-two-arm-dumbbell-triceps-extension",
+  "source_exercise_id": "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+  "slug": "seated-bent-over-two-arm-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(坐姿俯身雙手)",
+  "exercise_en": "seated bent-over two-arm dumbbell triceps extension",
+  "variant_en": "seated bent-over bilateral dumbbell triceps extension",
+  "phase_en": "the top extension with both tucked upper arms fixed beside the torso and both forearms straight back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the flat bench, hinged torso, two dumbbells, paired tucked elbows, parallel forearms, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso hinges forward with a straight back and the head follows the spine",
+    "both upper arms stay close and parallel to the torso while both elbows extend",
+    "both feet stay planted and the pelvis remains supported on the bench"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each working hand with two matching compact weights",
+    "the flat bench supports the seated pelvis and bent-over thighs",
+    "both dumbbells travel straight back behind the torso without crossing or touching the bench"
+  ],
+  "load_path_en": "The two dumbbells load both hands and wrists into fixed upper arms while the bench and planted feet stabilize the hinged body.",
+  "must_show_en": [
+    "two separate dumbbells in two simultaneously extended arms",
+    "a seated bent-over torso with both elbows tucked close",
+    "parallel forearms extending behind the body and both feet grounded"
+  ],
+  "must_not_show_en": [
+    "one-arm work, a rear-delt raise, or a standing overhead extension",
+    "dumbbells merged together, crossed forearms, or upper arms flaring wide",
+    "a missing bench, foot, elbow, hand, or working weight"
+  ],
+  "confusion_set_en": [
+    "one-arm triceps extension",
+    "bent-over rear delt raise",
+    "dumbbell kickback"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two matching dumbbells and two parallel forearms extending backward from tucked elbows; preserve the flat bench and near-horizontal torso."
+}

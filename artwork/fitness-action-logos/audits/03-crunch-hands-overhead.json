@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-crunch-hands-overhead.png",
+  "image_sha256": "899b453214b0cc7bc10b70f0bf46cf071f2ccb4797a72ce146bc4736c3e38a1a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "A small supine shoulder-blade lift is paired with both arms extended overhead and crossed hands, identifying the overhead-hand crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two overhead arms ending in crossed hands, two bent legs, and two flat feet with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders lift only slightly, the lower back and pelvis stay grounded, both knees and hips remain flexed, and the neck stays neutral."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor contact under the back and both feet is continuous and the overhead arm line stays attached to the shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low side projection keeps the overhead arms, head, torso, bent legs, and floor plane in one consistent profile."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor anchors the pelvis and feet while the abdominal curl lifts the shoulders; the overhead arms do not create a separate load or momentum path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "A white cut separates the two long overhead arms and crossed hands from the head and torso, while both knees and feet remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the rounded black silhouette, featureless head, restrained white cuts, plain background, square composition, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the long overhead arm line, crossed hands, compact crunch, bent knees, and both feet remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG shows no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached body artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The arms remaining aligned behind the head during a short shoulder lift distinguishes this from a standard crunch, full sit-up, or pullover."
+    }
+  }
+}

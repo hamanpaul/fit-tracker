@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-exercise-ball-pull-in",
+  "slug": "exercise-ball-pull-in",
+  "display_name_zh": "抗力球-收腿",
+  "exercise_en": "exercise ball pull-in",
+  "variant_en": "push-up support knee pull-in with the lower legs on a stability ball",
+  "phase_en": "top tuck with both knees drawn toward the chest",
+  "view_family": "side",
+  "view_description_en": "a side view slightly turned toward the front that shows both hands on the floor, straight arms, the ball under both lower legs, the tucked knees, and the elevated hips",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands press into the floor beneath the shoulders with both elbows extended and the upper torso stable",
+    "both knees are flexed toward the chest while the hips lift into a compact tuck",
+    "both lower legs remain in contact with the upper surface of the ball as it rolls forward under the ankles and shins",
+    "the head stays aligned with the spine and both feet remain off the floor"
+  ],
+  "equipment_cues_en": [
+    "one spherical exercise ball supports both lower legs and remains below the knees during the tuck",
+    "the hands, ball, and floor share one clear side-view contact plane"
+  ],
+  "load_path_en": "Both hands carry the upper-body load into the floor, the ball supports both lower legs and rolls forward beneath the ankles, and the abdominal contraction pulls both knees toward the chest while the hips rise.",
+  "must_show_en": [
+    "both hands planted on the floor with straight arms",
+    "both shins or ankles contacting the same exercise ball while both knees are tucked",
+    "an elevated compact trunk with both feet off the floor"
+  ],
+  "must_not_show_en": [
+    "the ball under the thighs or feet resting on the floor",
+    "a floor mountain climber, a plank with straight legs, or a seated knee tuck",
+    "a disconnected ball, missing arm, fused knees, or a rounded back collapse"
+  ],
+  "confusion_set_en": [
+    "a stability-ball pike",
+    "a mountain climber",
+    "a floor knee tuck",
+    "an exercise ball crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the top knee-tuck phase: both hands stay under the shoulders, both shins remain on the ball, and both knees draw under the chest. Keep the ball connected beneath both lower legs and do not show a second phase.",
+  "source_exercise_id": "Exercise_Ball_Pull-In"
+}

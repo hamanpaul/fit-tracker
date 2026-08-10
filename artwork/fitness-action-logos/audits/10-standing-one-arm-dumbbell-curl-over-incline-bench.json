@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-one-arm-dumbbell-curl-over-incline-bench.png",
+  "image_sha256": "c6c64916f06c1b8acff48c0bd48daeff8c905833992137d8d1c41d218449c452",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing chest-supported curl over a clearly sloped bench with one dumbbell; the 128px image preserves the supported-curl phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both legs and feet, torso, head, both arms, working hand, and bench-support hand are present and readable in both sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest and upper arm contact the incline support, the working elbow flexes toward the shoulder, and the wide planted stance is mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One sloped incline bench with floor legs and exactly one dumbbell are visible; no cable, barbell, or second dumbbell appears at either size."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The leaning body, sloped bench, dumbbell, support hand, and feet share a consistent three-quarter view in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Chest and working upper arm visibly contact the bench, the free hand contacts its edge, one hand holds the dumbbell, and both feet ground the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate torso, bench, support hand, working arm, dumbbell, and feet; the 128px view retains the bench topology."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both resolutions match the approved monochrome silhouette, plain white background, rounded head, and restrained white separation style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline angle, chest support, single dumbbell, and curled arm remain readable as one supported exercise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, scene detail, malformed glyphs, or unrelated implements appear in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The standing chest-to-incline-bench contact and support hand distinguish this from concentration, preacher, and unsupported standing curls."
+    }
+  }
+}

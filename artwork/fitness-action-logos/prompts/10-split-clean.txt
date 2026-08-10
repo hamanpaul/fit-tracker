@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell split clean, specifically the front-rack catch in a split stance.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom receiving phase with the bar racked on the front shoulders from a three-quarter front view that shows the front-rack bar, high elbows, both plate stacks, and the asymmetric feet. The body must be anatomically coherent and mechanically believable. Body mechanics: one foot is forward and the other is back with both knees partially bent, the torso stays upright over the split base, both elbows point forward and high beneath the bar, and both feet are planted and separated clearly along the front-to-back direction. Equipment geometry: a loaded barbell rests across the front shoulders in a clean front rack, both hands lightly contact the shaft near the shoulders while the elbows stay high, and matching plate stacks align on one transverse bar axis clear of the throat. Load and contact path: The bar rests on both front shoulders and is stabilized by both hands and high elbows; the upright torso transfers the load through the split hips and knees to both planted feet.
+
+Identity cues that must remain visible: the front-rack bar across the shoulders, both high elbows and both hand contacts, one foot clearly forward and the other clearly back, and both planted feet, bent knees, and both plate stacks. The icon must be recognizable as a barbell split clean within three seconds and must not be confused with a split jerk, a power clean, and a split snatch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar locked overhead, a wide snatch grip or deep overhead catch, feet parallel in a normal squat stance, and the bar pressing into the throat or a missing foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the bar visibly racked on the front shoulders with elbows high and the split stance asymmetric; do not lock the bar overhead.

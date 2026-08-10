@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable hip adduction, specifically the standing single-leg low-pulley hip adduction.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the cuffed leg crossing in front of the stationary leg from a three-quarter front view that shows the wide standing stance, low pulley, ankle cuff, and crossing leg path. The body must be anatomically coherent and mechanically believable. Body mechanics: the far foot remains planted as the support leg, the cuffed leg moves across the body's midline in front of the far leg, the torso remains upright with the hips level, and one hand holds the pulley frame or support bar for balance. Equipment geometry: a low pulley sits beside the cuffed leg, an ankle cuff connects the cuffed ankle to a taut cable, the cable runs continuously from the low pulley to the ankle cuff, and the support bar or pulley frame stays outside the body. Load and contact path: The low pulley pulls the ankle cuff outward while the inner-thigh contraction brings the cuffed leg across the midline, and the far foot plus supporting hand stabilize the body.
+
+Identity cues that must remain visible: the cuffed leg crossing in front of the planted far leg, the ankle cuff and taut low-pulley cable, and the upright torso with the far foot planted and one hand on the frame. The icon must be recognizable as a cable hip adduction within three seconds and must not be confused with a cable hip abduction, a standing lateral leg raise, and a cable leg swing.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the cuffed leg moving away from the midline as a hip abduction, both feet floating or the ankle cuff disconnected, a standing lateral raise or a cable crossing the torso, and a missing support foot, hand, or pulley path; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the cuffed leg moving inward across the stationary leg, with the low pulley and ankle cuff connected; resolve the source instruction's abduction typo in favor of the named hip-adduction movement.

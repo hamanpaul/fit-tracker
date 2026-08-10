@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-press",
+  "slug": "leg-press",
+  "source_exercise_id": "Leg_Press",
+  "display_name_zh": "機械-腿推",
+  "exercise_en": "machine leg press",
+  "variant_en": "seated 45-degree sled leg press",
+  "phase_en": "bottom position with both knees flexed near a right angle and both feet on the sled plate",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-biased front view that keeps the inclined seat, sled rails, footplate, and both legs in one perspective",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and back remain supported against the inclined seat and backrest",
+    "both feet stand shoulder-width apart on the large footplate",
+    "both knees and hips flex toward a roughly right-angle bottom position"
+  ],
+  "equipment_cues_en": [
+    "a large footplate is attached to a sled moving on two inclined rails",
+    "the seat and backrest support the pelvis behind the bent legs",
+    "safety stops and the sled frame remain outside the body path"
+  ],
+  "load_path_en": "The sled resistance presses into the footplate, both feet transmit force through the knees and hips, and the pelvis and back are supported by the inclined seat.",
+  "must_show_en": [
+    "the inclined rails, sled, and large footplate",
+    "both feet planted on the footplate with a stable width",
+    "the reclined seat and backrest contacting the pelvis and back"
+  ],
+  "must_not_show_en": [
+    "a barbell resting on the shoulders",
+    "a standing bodyweight squat or hack-squat shoulder pad",
+    "feet floating away from the footplate or the plate crossing the knees",
+    "a small ankle roller from a leg-extension machine"
+  ],
+  "confusion_set_en": [
+    "a hack squat",
+    "a machine leg extension",
+    "a seated calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one heavy sled footplate moving on two visible rails, with both feet and the reclined backrest in contact and no barbell on the athlete."
+}

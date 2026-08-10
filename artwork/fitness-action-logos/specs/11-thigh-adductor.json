@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-thigh-adductor",
+  "source_exercise_id": "Thigh_Adductor",
+  "slug": "thigh-adductor",
+  "display_name_zh": "機械-大腿內收肌",
+  "exercise_en": "thigh adductor",
+  "variant_en": "seated hip-adduction machine",
+  "phase_en": "closed-leg contraction with both inner thighs pressing the pads toward the midline",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the upright seated torso, inward leg pads, knees approaching the centerline, side handles, and machine seat",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and still against the backrest while the pelvis remains seated",
+    "both thighs move inward with the knees approaching one another and the lower legs angled down",
+    "both hands hold the side handles and both feet rest on the machine foot supports"
+  ],
+  "equipment_cues_en": [
+    "a seated adductor machine has two padded levers pressing against the inner thighs",
+    "the paired pads pivot toward the centerline and connect to the machine frame",
+    "a backrest, seat, side handles, and low foot supports remain visibly connected"
+  ],
+  "load_path_en": "The inner thighs press the two pads toward one another, the pads transfer force through the paired levers into the machine frame, and the seat and foot supports stabilize the body.",
+  "must_show_en": [
+    "both inner-thigh pads converging toward the midline with the knees close",
+    "an upright seated body with a stationary torso and both side handles",
+    "a connected adductor machine seat, backrest, and foot supports"
+  ],
+  "must_not_show_en": [
+    "outer-thigh pads opening the knees away from the midline",
+    "a leg press, seated leg curl, or floor adductor stretch",
+    "a floating seat, disconnected pads, or a moving upper body"
+  ],
+  "confusion_set_en": [
+    "a thigh abductor machine",
+    "a seated leg press",
+    "a seated butterfly stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two inner-thigh pads visibly converged with the knees near the centerline; the stationary seated torso and side handles must identify the machine rather than a floor stretch."
+}

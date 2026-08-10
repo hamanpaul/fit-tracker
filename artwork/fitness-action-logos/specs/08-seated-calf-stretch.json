@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-calf-stretch",
+  "source_exercise_id": "Seated_Calf_Stretch",
+  "slug": "seated-calf-stretch",
+  "display_name_zh": "小腿伸展(坐姿)",
+  "exercise_en": "seated calf stretch",
+  "variant_en": "single-leg seated dorsiflexion stretch",
+  "phase_en": "the held stretch with one straight leg extended and its toes pulled toward the seated torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-seated view that separates the straight stretching leg, flexed support knee and foot, hands at the extended toes, and the upright torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso sits upright on the floor with the head aligned",
+    "one leg extends straight while the ankle dorsiflexes and the toes draw toward the body",
+    "the opposite knee bends with its foot planted to stabilize the pelvis"
+  ],
+  "equipment_cues_en": [
+    "no machine or weight is present",
+    "both hands reach to the toes or forefoot of the straight stretching leg",
+    "the floor mat plane supports the seated hips and planted support foot"
+  ],
+  "load_path_en": "The hands gently draw the straight foot toward the torso while the seated hips and bent support leg stabilize the stretch without external equipment.",
+  "must_show_en": [
+    "one straight leg with toes pulled toward the seated torso",
+    "the opposite knee bent with its foot planted",
+    "both hands contacting the extended foot or toes"
+  ],
+  "must_not_show_en": [
+    "two straight legs in a forward fold, a standing calf stretch, or a hamstring curl",
+    "a band or bar crossing the ankle, or a floating support foot",
+    "a rounded collapsed torso or missing hands"
+  ],
+  "confusion_set_en": [
+    "seated hamstring stretch",
+    "standing calf stretch",
+    "seated forward fold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single dorsiflexed foot and the bent planted support leg contrast sharply; keep both hands visibly at the straight leg's toes and avoid a two-leg forward fold."
+}

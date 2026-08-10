@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-stairmaster.png",
+  "image_sha256": "4f34deafc54d94e01537034a8a55f81a9f455e3f4c69fbfe336318418012aba5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright person actively stepping on a compact stair machine, with one foot on each of two staggered pedals and both hands on the rails; the machine identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and torso connect to two arms with separate hand-to-rail contacts, two bent legs, and two distinct feet on the pedals; no extra or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One knee is flexed over the higher pedal while the opposite leg reaches the lower pedal, both hips and ankles connect naturally, and the torso remains upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The machine base, two staggered pedals and their linkages, left and right rails, and console/frame are visibly one connected apparatus with both hands and feet attached to it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, stair pedals, rails, console, base, and floor supports share one coherent three-quarter-front machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly load separate pedals, both hands stabilize on the two rails, and the pedal linkages transfer those contacts into the machine base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two legs and pedals, preserve the left hand on the left rail and right hand at the right handle, and keep the machine frame from merging with the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px machine icon follows the owner style with a bold rounded monochrome silhouette, featureless head, restrained white separations, plain background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright figure, two stepped pedals, two rail contacts, and compact machine base remain distinguishable from free-standing stairs."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, numbers, screen labels, border, gradient, shadow, color, stray marks, malformed glyphs, floating feet, or disconnected rails."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The connected two-pedal stair machine with dual handrails distinguishes this from a treadmill, elliptical trainer, or free-standing step-up."
+    }
+  }
+}

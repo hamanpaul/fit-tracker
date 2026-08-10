@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-middle-back-stretch",
+  "slug": "middle-back-stretch",
+  "source_exercise_id": "Middle_Back_Stretch",
+  "display_name_zh": "中背伸展",
+  "exercise_en": "middle back stretch",
+  "variant_en": "standing hands-on-hips middle-back trunk rotation stretch",
+  "phase_en": "end-range twist to one side with the pelvis facing forward and both hands fixed on the hips",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one standing athlete showing both planted feet, hands on the hips, and the shoulders rotated away from the pelvis",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one athlete stands with feet about shoulder width apart and both knees softly unlocked",
+    "both hands rest on the hips while the pelvis stays forward and the ribcage twists to one side",
+    "the head follows the rotated shoulders without a side bend or forward hinge"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; the hands-on-hips contacts are the only deliberate support cues"
+  ],
+  "load_path_en": "Both feet stabilize the pelvis against the floor while the trunk rotates through the thoracic spine and the hands keep the hips anchored",
+  "must_show_en": [
+    "one upright athlete with both feet planted",
+    "both hands visibly resting on the hips",
+    "a clear shoulder-and-ribcage twist over a forward-facing pelvis"
+  ],
+  "must_not_show_en": [
+    "a seated twist, lunge, or forward fold",
+    "a side bend with one shoulder dropped",
+    "dumbbells, a barbell, a cable, or a stretching partner",
+    "a second body or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a standing side bend",
+    "a seated Russian twist",
+    "a standing torso rotation with a medicine ball"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a single upright figure only: both feet planted, both hands on the hips, pelvis facing squarely forward, and the ribcage and shoulders rotated about forty-five degrees to one side so one shoulder is clearly forward and the waist shows a visible twist; keep the head following the rotated shoulders with no added equipment."
+}

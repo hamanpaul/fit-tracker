@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Over_Two-Arm_Long_Bar_Row",
+  "id": "02-bent-over-two-arm-long-bar-row",
+  "slug": "bent-over-two-arm-long-bar-row",
+  "display_name_zh": "槓鈴-長槓划船(俯身雙手)",
+  "exercise_en": "bent-over two-arm long-bar row",
+  "variant_en": "two-arm anchored long-bar row",
+  "phase_en": "top contraction with the weighted plates touching the lower chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both hands on the anchored bar",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the torso is hinged close to parallel with the floor",
+    "both knees are slightly bent and both feet are planted",
+    "both elbows stay close and pull behind the torso",
+    "the spine remains straight while the shoulders retract"
+  ],
+  "equipment_cues_en": [
+    "one end of a straight Olympic bar is fixed in a corner or against a heavy floor stop",
+    "weight plates are loaded on the free end of the bar",
+    "both hands grip the same bar just behind the plates",
+    "the bar travels toward the lower chest without touching the floor"
+  ],
+  "load_path_en": "The weighted free end transfers force through both hands and bent elbows into the upper back, while the anchored end, hinged hips, and planted feet keep the bar path stable.",
+  "must_show_en": [
+    "both hands gripping one anchored long bar",
+    "both elbows pulled behind the torso",
+    "the plates touching the lower chest while both feet remain planted"
+  ],
+  "must_not_show_en": [
+    "a one-arm bar row with the other hand on the knee",
+    "a free barbell lifted at both ends",
+    "straight arms like a deadlift or plates touching the floor",
+    "a disconnected anchor or a cable replacing the bar"
+  ],
+  "confusion_set_en": [
+    "a one-arm long-bar row",
+    "a bent-over barbell row",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both hands and both elbows part of one simultaneous pull; keep the long bar anchored at its far end and do not add a cable attachment or turn the movement into a one-arm row."
+}

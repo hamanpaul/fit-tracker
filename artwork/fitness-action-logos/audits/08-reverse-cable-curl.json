@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-cable-curl.png",
+  "image_sha256": "7b22dc289d9e2e865dcd3ea8be7c7af4f1e574565274b95db79b17bcea6d3b87",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "7b22dc289d9e2e865dcd3ea8be7c7af4f1e574565274b95db79b17bcea6d3b87",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the straight bar is at shoulder height, both elbows stay near the torso, and a continuous cable reaches the low pulley."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "1896bf4cf88af16beb6f9e65f61de3b9a6eeb99e979a2c18510a65584d3636e8",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the standing curl, straight bar, taut cable, and low pulley remain clear."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The top reverse cable curl is identified by the shoulder-height bar, bent elbows, and low-pulley cable path."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head-neck-torso, both arms and hands, both legs, and both feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex with upper arms close to the torso and both feet remain planted in the standing curl."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar, center cable, low pulley housing, and base form one continuous cable-machine topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, bar, cable, pulley, base, and floor contacts share one coherent three-quarter-front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension runs from the low pulley through the cable and bar into both hands while both feet stabilize the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable remains outside the torso, both hands and elbows are separate, and the pulley is not hidden."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset preserves the bold black silhouette, white separation treatment, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the curl posture, bar attachment, cable, and low pulley remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, disconnected cable, malformed handle, duplicated limbs, or decorative marks appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low pulley and continuous center cable distinguish this from a reverse barbell curl, standard cable curl, and pushdown."
+    }
+  }
+}

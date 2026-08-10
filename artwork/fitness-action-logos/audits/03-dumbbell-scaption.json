@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing figure with two dumbbells at shoulder height, straight arms in a narrow forward-outward V, and thumbs visibly rotated upward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final three-quarter silhouette shows one head, two straight arms and hands, two legs, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain extended, the torso is subtly turned for the three-quarter view, and both shoulder lines raise the arms in the scapular plane rather than bending into a row."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells connect to the two hands at shoulder height, with thumb-up grips and no bar, cable, bench, or third weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The final three-quarter-front body has a nearer/larger left dumbbell and a deeper right arm while the torso, hands, weights, feet, and floor share one perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the standing body while the shoulder joints lift the two dumbbells through straight arms in the forward-outward scapular plane; both hand contacts remain visible."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours keep both thumbs-up hands, dumbbell handles and plates, straight arms, shoulders, legs, and shoes distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected icon retains the rounded black silhouette, featureless head, restrained white cuts, plain white square, centered framing, and batch margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two weights, asymmetric three-quarter depth, straight narrow V arms, upright body, and feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or joined dumbbells."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible three-quarter depth, narrow forward-outward V, straight elbows, and thumbs-up grips distinguish this from a pure lateral raise, front raise, or bent-elbow upright row."
+    }
+  },
+  "image": "03-dumbbell-scaption.png",
+  "image_sha256": "24f688f8a5df262dda0faf60f31f4fd2258472b8f6d2016e041b8240a4d3a012",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-shoulder-press-with-bands",
+  "slug": "shoulder-press-with-bands",
+  "source_exercise_id": "Shoulder_Press_-_With_Bands",
+  "source_index": 21,
+  "batch": 9,
+  "display_name_zh": "彈力帶-肩推(彈力帶)",
+  "exercise_en": "shoulder press with bands",
+  "variant_en": "standing bilateral resistance-band overhead press",
+  "phase_en": "top overhead press with both palms forward and both elbows straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both feet standing on the band, both handles overhead, both taut band strands, and the upright torso",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands wide enough for both feet to pin one resistance band to the floor",
+    "both arms press vertically overhead until both elbows are fully extended and both palms face forward",
+    "both shoulders and elbows stay in one vertical press path without a lateral raise",
+    "the torso remains braced and upright while both feet stay planted on the band"
+  ],
+  "equipment_cues_en": [
+    "one continuous resistance band passes under both feet and rises as two taut strands to two hand grips",
+    "one handle is held in each hand above the shoulders with no dumbbell, barbell, or cable machine",
+    "the two band strands remain visibly connected to the floor contact under the feet"
+  ],
+  "load_path_en": "Elastic tension travels from the band trapped under both feet through two taut strands and handles into both palms, straight arms, shoulders, and the braced torso.",
+  "must_show_en": [
+    "both feet standing on one resistance band",
+    "two separate band strands running continuously to both overhead handles",
+    "both arms fully extended overhead with palms forward",
+    "both hands, shoulders, and planted feet in one press path"
+  ],
+  "must_not_show_en": [
+    "dumbbells, a barbell, or a cable pulley replacing the band",
+    "arms spreading laterally like a lateral raise",
+    "a broken band strand or a handle floating without tension",
+    "a seated, kneeling, or arched-back press"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell shoulder press",
+    "a resistance-band front raise",
+    "a resistance-band lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two continuous band strands mechanically traceable from under both feet to the two overhead handles; keep the palms forward, elbows straight, and feet visibly pinning the band so this cannot read as a dumbbell press."
+}

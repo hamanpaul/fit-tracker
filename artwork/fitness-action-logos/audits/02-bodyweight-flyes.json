@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bodyweight-flyes.png",
+  "image_sha256": "2281cef1ef256396f1f9427c0925921c0ee88aedbeb0238097669211b78537e8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rigid toe-supported plank with the hands spread wide on two matching EZ-curl bars rolled apart, identifying bodyweight flyes."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and rigid torso, two arms/hands, two legs, and two rear feet/toes are visible without an extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders sit over extended elbows and the body remains straight from head through hips to the heels, with no sagging or kneeling."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate parallel zig-zag EZ-curl bars with matching end collars sit on the floor, one under each hand, and remain independent of the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front plank, wide transverse hand axis, paired bars, and floor contacts share one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly contacts one separate bar, both bars contact the floor, and both toes provide the opposite floor support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms, both legs, each hand/bar contact, the two EZ shafts, and their floor-level end collars."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established rounded black silhouette, featureless head, restrained white cuts, plain white background, and simplified equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The wide plank, two separated bars, two hand contacts, and two toe contacts remain recognizable at icon scale."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, shadow, malformed glyph, floating bar, single-bar substitution, or photographic detail is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two distinct EZ-curl bars under wide hands and the rigid toe plank distinguish the movement from a standard push-up, dumbbell fly, and ab-wheel rollout."
+    }
+  }
+}

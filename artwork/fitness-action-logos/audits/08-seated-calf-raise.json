@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-calf-raise.png",
+  "image_sha256": "0c8501427bd2d04b2bd13660b8fdc070b7a36419066ad57f771335454bcf58ef",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "0c8501427bd2d04b2bd13660b8fdc070b7a36419066ad57f771335454bcf58ef",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Seated athlete's thighs are under one padded lever, both hands rest on it, both forefeet/toes contact the lower platform edge, and both heels are visibly raised behind the edge; connected machine frame and weight stack are clear."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "292c69ee016519abce497f3739210fdc6fa4aeb251dbe7e132ea5509b5e4b1d4",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Seat, thigh lever, compact weight stack, lower toe platform, raised paired heels, and seated body remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show top seated calf-raise phase with both forefeet/toes on the lower platform edge and both heels lifted behind it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one connected seated athlete has a head, torso, two arms and hands, two thighs, two lower legs, and two separate feet with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show hips seated, both knees flexed under the thigh pad, ankles extended into a matched raised-heel position, and both hands brace the pad."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seat, one thick thigh lever pad, lower foot platform, connected frame, pivot arm, and compact weight stack form one coherent machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show athlete, lever pad, platform, frame, and weight stack share a consistent three-quarter machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show thighs contact the padded lever while forefeet/toes press the platform edge and raised heels show calf contraction; hands stabilize the pad."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both lower legs, heels, toes, lever pad, platform, and frame remain separated without a machine member crossing the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black silhouette, restrained white separators, simple machine topology, plain square canvas, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated pad, machine stack, toe platform, and paired raised heels remain identifiable as a seated calf raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, extra person, broken frame, malformed weights, missing foot, or stray mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated thigh-pad machine and visibly raised heels distinguish this from standing calf raise, leg press, and seated leg extension."
+    }
+  }
+}

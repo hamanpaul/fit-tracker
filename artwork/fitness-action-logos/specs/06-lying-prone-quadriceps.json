@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-prone-quadriceps",
+  "slug": "lying-prone-quadriceps",
+  "source_exercise_id": "Lying_Prone_Quadriceps",
+  "display_name_zh": "徒手-股四頭肌(臥姿俯臥)",
+  "exercise_en": "partner-assisted lying prone quadriceps stretch",
+  "variant_en": "prone single-leg quadriceps isometric with a helper holding the knee and ankle",
+  "phase_en": "isometric hold with one knee flexed and the heel drawn toward the glute while the helper resists extension",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear-top floor view that shows the prone athlete, one bent leg with heel near the glute, the straight opposite leg, and two minimal helper contacts",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the main athlete lies face down on the floor with the torso, pelvis, and one leg supported and both arms resting beside the body",
+    "the other knee bends so the heel approaches the glute while the thigh lifts only enough to show the quadriceps stretch",
+    "one helper hand holds the bent knee and a second helper hand holds the ankle without showing a second full person"
+  ],
+  "equipment_cues_en": [
+    "the floor supports the athlete's torso, pelvis, and straight leg",
+    "two simplified partner hand contacts control the working knee and ankle with no machine, strap, or weight"
+  ],
+  "load_path_en": "The athlete attempts to extend the bent knee against the helper's knee and ankle restraint while the floor stabilizes the pelvis and opposite leg",
+  "must_show_en": [
+    "both athlete arms and both legs",
+    "one knee clearly flexed with the heel near the same-side glute",
+    "two distinct helper hand contacts at the working knee and ankle"
+  ],
+  "must_not_show_en": [
+    "a second complete partner body or extra legs",
+    "both legs straight or a seated quadriceps stretch",
+    "a prone leg curl machine or ankle weight",
+    "helper hands holding the shoulders instead of the knee and ankle"
+  ],
+  "confusion_set_en": [
+    "a prone leg curl",
+    "a standing leg curl",
+    "a lying glute stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one main prone athlete only; use exactly two small helper hand contacts at the bent knee and ankle, with the heel visibly near the glute and the other leg straight on the floor."
+}

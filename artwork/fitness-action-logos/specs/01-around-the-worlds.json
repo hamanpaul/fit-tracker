@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "01-around-the-worlds",
+  "source_exercise_id": "Around_The_Worlds",
+  "slug": "around-the-worlds",
+  "display_name_zh": "啞鈴-繞世界",
+  "exercise_en": "dumbbell around the worlds",
+  "variant_en": "supine flat-bench bilateral dumbbell arc",
+  "phase_en": "the middle of the semicircular arc as both dumbbells travel from beside the thighs toward above the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view with a side angle that shows the flat bench, supine body, and horizontal dumbbell arc",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and pelvis remain supported by a flat bench",
+    "both arms stay nearly parallel to the floor with elbows slightly bent",
+    "the shoulders guide both slightly bent, low arms through a wide synchronized perimeter semicircle around the body from beside the thighs toward above the head"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with palms facing upward",
+    "the two dumbbells occupy corresponding opposite points on the same wide perimeter semicircular path, one sweeping beside the head while the other passes beside the thigh",
+    "the flat bench supports the entire supine trunk and leaves the arm arc unobstructed"
+  ],
+  "load_path_en": "The bench supports the supine body while both hands carry the dumbbells through a controlled horizontal arc around the shoulders.",
+  "must_show_en": [
+    "a flat bench beneath a supine body",
+    "two dumbbells held in slightly bent arms parallel to the floor",
+    "a wide around-the-body arc rather than a straight vertical press",
+    "both dumbbells on a low, horizontal perimeter path with the arms only slightly bent"
+  ],
+  "must_not_show_en": [
+    "a standing or incline-bench exercise",
+    "elbows deeply bent like a chest fly",
+    "both dumbbells stacked directly over the chest like a press",
+    "both elbows deeply bent or both weights held beside the chest like a fly"
+  ],
+  "confusion_set_en": [
+    "a flat dumbbell chest fly",
+    "a dumbbell pullover",
+    "a dumbbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Edit the supplied current logo so both slightly bent arms stay low and nearly parallel to the floor while both dumbbells travel on a wide synchronized perimeter arc between the thighs and above the head; place one weight beside the head and the other beside the thigh in the three-quarter view, add two restrained thin curved path traces outside the body without arrowheads or text, and prevent a flat chest-fly silhouette or vertical press; keep the bench flat."
+}

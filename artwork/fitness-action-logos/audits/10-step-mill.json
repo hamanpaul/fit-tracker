@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-step-mill.png",
+  "image_sha256": "06aa26b11fd3fc2a5850363678b6bb1e09ee61869a23d6bcdbe6b72bb6ba54fb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a person mid-step on a continuous stair belt with both hands on side handles; the 128px view preserves the stepmill identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both leg chains, and both foot contacts are visible and coherent in both inspected sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One knee is flexed on a planted tread while the other leg advances, arms reach naturally to the handles, and no limb or joint is malformed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The original shows multiple connected stair treads, both side handles, a continuous machine housing, and a grounded base; all remain identifiable at 128px."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Person, stair belt, handles, side housing, and floor base share one three-quarter front perspective in both resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One foot visibly bears on a machine tread, the other advances, both hands contact connected handles, and the frame contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the stair treads, handles, planted foot, advancing leg, and machine frame readable in original and compact pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved bold monochrome silhouette, white background, rounded anatomy, and simplified machine style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the stepped belt, paired handles, climbing body, and grounded machine base remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, treadmill belt, malformed glyphs, or disconnected handles appear in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The continuous stair belt plus dual handles and mid-step body distinguish this from flat treadmill, free staircase, and step-up box."
+    }
+  }
+}

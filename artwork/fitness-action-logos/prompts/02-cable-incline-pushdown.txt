@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable incline pushdown, specifically the straight-arm incline cable pullover.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with the straight bar overhead and both arms extended from a coherent side view of an incline-bench body, overhead straight bar, and high-pulley cable. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper back and hips are supported along an incline bench, both arms remain straight as the shoulders move the bar overhead, both hands use a pronated shoulder-width grip, and both feet remain anchored on the floor or bench support. Equipment geometry: a high pulley sits behind and above the incline bench, a straight bar attachment connects to one taut cable, both hands hold the same bar above the head at the end position, and the incline bench supports the torso while the cable stays clear of the face. Load and contact path: The high pulley loads the taut cable and straight bar through both hands and extended shoulders, while the incline bench and anchored feet support the torso.
+
+Identity cues that must remain visible: the incline-bench-supported body, both hands holding one straight bar overhead with arms extended, and the high-pulley cable visibly connected to the bar. The icon must be recognizable as a cable incline pushdown within three seconds and must not be confused with a cable pullover, a cable incline triceps extension, and a straight-arm pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing cable pushdown or a bent-elbow triceps extension, a disconnected cable or a bar passing through the face, a flat bench, low pulley, or barbell replacing the cable system, and a missing hand, bench contact, or foot support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the straight-arm overhead end position specified by the instructions, preserving the incline bench and high-pulley connection; do not turn the listed pushdown into a bent-elbow pressdown.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-finger-curls.png",
+  "image_sha256": "968bf01cc8c5888cee588fbd63009fc30fa86e176feefa4db68c45a08ea4b372",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom standing finger-curl phase: the straight bar rests at upper-thigh height across both open distal fingertips, with three to four bold separated fingertip shapes visible below each side of the shaft while both arms remain extended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both straight arms, both separate open hands with multiple finger gaps, both legs, and both planted feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay extended below the shoulders, both forearms align vertically, both wrists extend slightly under the shaft, and the fingers open beneath the low bar rather than curling the elbows."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell spans both hands on a transverse axis, with matching plate stacks and collars at both ends; the shaft visibly rests across the distal fingers."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, low transverse bar, open hands, matching plates, and floor contacts share one coherent perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The plates load the straight bar, the bar loads both supinated hands and extended fingers, and both planted feet stabilize the upright body while the wrists remain extended."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts expose three to four separate bold fingertip openings under each hand, preserve the bar shaft at the distal fingers, keep both plate ends distinct, and separate the feet from the background."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the enlarged upright low-bar figure, two plate ends, extended arms, planted feet, and small open-hand tines remain recognizable; the three-to-four-finger separation is clearest at full size."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low upper-thigh bar, open underhand fingers, straight elbows, and matching plate ends distinguish this from a barbell curl, wrist curl on a bench, reverse curl, or front raise."
+    }
+  }
+}

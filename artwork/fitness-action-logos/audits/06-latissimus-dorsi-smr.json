@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-latissimus-dorsi-smr.png",
+  "image_sha256": "742dda813db1ca33ea1f8b958ca9e03f0de6536e724fcdf6ac67d526b49a58c7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示側躺人體以一手撐地、雙腿疊放，單一圓柱滾筒位於腋後側肋下方，另一臂向頭頂後方伸展，動作辨識清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、上方伸展臂、下方支撐臂與疊放的兩腿均可讀取，腿間白色分隔保留，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "支撐肘肩向地面、上側肩臂向後上方延伸，髖膝維持疊腿的小幅彎曲，側躺支撐三角形合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "只出現一個完整黑色圓柱滾筒，長軸橫向置於地面並位在軀幹側肋區下方，未接觸頸部或脊柱，也沒有第二個器械。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、滾筒和地面支撐採一致的側視略俯視投影；滾筒端面與筒身方向一致，沒有混入正面設備視角。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素可見支撐手與疊腿接地，側肋區由身體輪廓落向滾筒，再由滾筒落向地面；上方臂保持伸展而非承載器械。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "軀幹下緣與滾筒之間留有白色界線，兩臂、疊腿和頭部輪廓沒有互相吞併，抬起軀幹的空隙清楚可見。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心剪影、單一黑色滾筒、白底與無場景留白符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留側躺姿勢、腋後側肋滾筒、上方伸展臂和下方支撐手等核心形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、第二滾筒、按摩槍、陰影、漸層、彩色雜訊或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "單一滾筒位於側肋而非頸背或下背，且一手撐地、另一臂上舉，足以區別側棒式、胸椎滾筒與下背放鬆。"
+    }
+  }
+}

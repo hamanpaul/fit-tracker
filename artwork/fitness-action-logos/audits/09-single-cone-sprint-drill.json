@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-cone-sprint-drill.png",
+  "image_sha256": "d2d4fbf173f564db658223442dfa8cd803b2692dbe649447fb1e3aebbf7bc235",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one cone beside a compact runner, a high right knee, a driving left foot, and opposing arm action while the torso cuts around the cone."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and both feet are visible without missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted left leg supports the pelvis, the right knee is sharply flexed and lifted, and the shoulders and elbows form an opposing sprint-arm chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one simple cone has a connected base and tapered body on the floor, separate from both feet and the runner."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter runner, floor, and cone share one coherent projection with no mismatched obstacle or apparatus view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left foot visibly contacts the floor to drive the cut while the right knee and opposing arms carry the sprint momentum around the cone."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the raised knee, planted leg, opposing arms, cone, and both feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, white background, and restrained separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the single cone, high knee, planted foot, and sprint arm opposition remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and cone geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-cone turning path and opposing sprint limbs distinguish this from a side hop-sprint, high-knee run in place, or cone shuffle line."
+    }
+  }
+}

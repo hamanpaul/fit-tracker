@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-clean",
+  "slug": "power-clean",
+  "source_exercise_id": "Power_Clean",
+  "display_name_zh": "槓鈴-爆發上膊",
+  "exercise_en": "power clean",
+  "variant_en": "barbell power-clean catch",
+  "phase_en": "the catch in a shallow receiving squat with the bar racked across the front shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject catching one barbell in a shallow squat with high elbows",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet are flat in a stable stance with the hips and knees flexed only into a shallow receiving squat",
+    "the torso is upright and both elbows point forward and high beneath the bar",
+    "both hands remain on the bar while the head stays clear of its path"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is racked across the front collarbones and shoulders",
+    "both hands grip the same shaft outside the shoulders and matching plate stacks align on its axis",
+    "the bar remains in front of the neck rather than behind the head"
+  ],
+  "load_path_en": "The bar rests across the front shoulders and is stabilized by both hands and high elbows, transferring through the braced torso, hips, knees, and both planted feet.",
+  "must_show_en": [
+    "a front-rack barbell with both elbows visibly high",
+    "a shallow squat catch with both feet flat",
+    "both hands and both matching plate stacks on one bar"
+  ],
+  "must_not_show_en": [
+    "an overhead lockout, deep full squat, or split stance",
+    "the bar behind the neck or floating above the shoulders",
+    "a deadlift setup, barbell curl, or one-handed catch"
+  ],
+  "confusion_set_en": [
+    "a front squat",
+    "a power jerk",
+    "a hang clean",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the catch phase decisive: show the bar resting across the front shoulders, both elbows high, a shallow receiving squat, and both feet flat rather than an overhead press or deep squat."
+}

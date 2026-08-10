@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a trail running walking, specifically the uphill trail stride.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the single-support uphill stride with one foot on uneven ground and the opposite knee driving forward from a clean side view showing a slight uphill body lean, one planted shoe on an irregular ground contour, a lifted knee, and opposite arm swing. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso leans slightly uphill while one foot accepts the body weight, the opposite knee lifts forward and both arms counter-swing with one arm forward, and the support ankle and knee flex naturally over the uneven trail contact. Equipment geometry: no external equipment or machine is used, a minimal uneven ground contour supports the planted trail shoe, and the lifted shoe remains clear of the ground with no treadmill or platform. Load and contact path: The planted shoe transfers the uphill body load through the support leg into the irregular ground while the free leg and arms cycle forward for locomotion.
+
+Identity cues that must remain visible: one planted foot and one lifted knee in an active uphill stride, a slight uphill lean with counter-swinging arms, and a restrained irregular ground contact rather than a flat indoor floor. The icon must be recognizable as a trail running walking within three seconds and must not be confused with jogging in place, treadmill walking, and a forward lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a stationary standing pose, treadmill, bicycle, or stair machine, both feet planted in a lunge or both feet airborne in a jump, and a scenic landscape, backpack, poles, or decorative background; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one clear uphill stride with a lifted knee, one uneven trail contact, and counter-swinging arms; keep the ground cue minimal so the body mechanics remain the focus.

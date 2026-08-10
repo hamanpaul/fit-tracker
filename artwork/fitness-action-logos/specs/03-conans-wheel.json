@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-conans-wheel",
+  "source_exercise_id": "Conans_Wheel",
+  "slug": "conans-wheel",
+  "display_name_zh": "柯南之輪(負重繞行)",
+  "exercise_en": "Conan's wheel",
+  "variant_en": "strongman circular walk with a Zercher-held Conan's wheel implement",
+  "phase_en": "mid-stride during the circular walk with the loaded implement held in the crook of one elbow",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows an upright carrier, short walking step, wrist grip, and the long implement angled around the body",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays tall and braced while the carrier looks up and away into the turn",
+    "one foot is forward in a short quick step and the other foot remains planted",
+    "one elbow is flexed around the implement while the wrist is held close to the body"
+  ],
+  "equipment_cues_en": [
+    "a long loaded Conan's wheel implement is nested in the crook of one elbow rather than resting on the forearm",
+    "the same hand grips the wrist or handle to secure the implement against the torso",
+    "the loaded end remains visibly connected to the shaft and points away from the walking path"
+  ],
+  "load_path_en": "The implement loads the elbow crook and wrist, the upright torso carries it through the hips, and the staggered feet transmit the moving circular load to the ground.",
+  "must_show_en": [
+    "the long implement seated in the crook of one elbow",
+    "the hand gripping the wrist or handle with the loaded end connected",
+    "an upright mid-stride circular carry with both feet readable"
+  ],
+  "must_not_show_en": [
+    "a barbell held in a front rack or on both shoulders",
+    "the implement floating away from the elbow or resting loosely on the forearm",
+    "a bent-over deadlift, farmer's walk, or stationary curl"
+  ],
+  "confusion_set_en": [
+    "a Zercher carry",
+    "a front-rack carry",
+    "a farmer's walk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the elbow-crook and wrist-grip topology as the identity cue; keep the long implement close to the torso with one loaded end visible and the stride short."
+}

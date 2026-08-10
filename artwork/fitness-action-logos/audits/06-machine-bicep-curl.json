@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-machine-bicep-curl.png",
+  "image_sha256": "236314d698b519d22f45a5a0829328b9fa615265bb354fcbacc1f6f9f56761ae",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "正面原尺寸清楚呈現坐姿機械二頭彎舉：雙上臂固定在兩個墊上，雙前臂向肩部彎起。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見圓頭、對稱軀幹、左右上臂與前臂、雙手、雙腿及雙腳；沒有第二人或重複肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘位於墊面並保持固定，雙前臂在肘部屈曲向上，肩部未被畫成代償抬起。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩個獨立上臂墊、兩個獨立握把、中央連桿與兩側配重堆均可見，握把到連桿拓撲沒有斷線。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "正面視角下左右墊、把手、連桿、配重與人體對稱排列，設備與身體沒有互相穿透。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手各握一個把手，兩個把手經連桿連到配重；上臂壓在墊上、臀部坐墊、雙腳踏地形成穩定接觸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "正面對稱構圖使雙肘、雙前臂、雙手與兩個墊完全分離，沒有軀幹遮掉任一路徑。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "粗黑輪廓、圓形頭部、白色關節分隔與乾淨白底符合同系列極簡器械 pictogram。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍能讀出兩臂向上彎舉、雙墊與中央配重機構。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層、陰影、破碎線段或游離機械件。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙上臂固定墊、正面雙把手與中央彎舉連桿清楚區隔牧師椅彎舉、自由重量彎舉及三頭下壓。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-groiners.png",
+  "image_sha256": "8f790d06bc020bebb14adb7e6e431d0e34d357976a546bc61da1f4e278d7498e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a high-plank groiner with the right foot placed outside the right hand and the opposite leg extended back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, both feet, and the supported toes are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hands press down, the right knee bends forward beside the right elbow, and the left hip and knee extend behind the trunk."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; both hands and the supporting foot contact the floor plane."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front plank body and floor contacts share consistent scale and depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms contact the floor, the right foot lands outside the right hand, and the left toes support the extended leg."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both palms, the forward foot, bent knee, extended leg, and rear toes separate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette language with rounded anatomy and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two floor hands, forward foot outside its hand, and long opposite leg remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show crisp black and white anatomy only, with no text, watermark, color, gradient, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide forward foot beside its same-side hand and opposite leg extension distinguish this from a standard plank or lunge."
+    }
+  }
+}

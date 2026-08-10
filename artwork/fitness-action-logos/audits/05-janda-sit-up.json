@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-janda-sit-up.png",
+  "image_sha256": "d1a3ff996cefd780812d73c7833903dc81b2dc5d6ac9153deccec284cf93bc2a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the athlete is in a controlled partial sit-up with both knees bent, both flat feet grounded, and arms crossed over the chest; the setup and ascent remain legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, curled torso, both crossed arms, both thighs, both lower legs, and both flat feet are represented in the original and 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are near ninety degrees, feet stay below the knees on the floor, and the upper torso curls without straight legs or neck pulling."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or anchor is shown; the two feet make direct floor contacts and the arms rest across the chest."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side floor view keeps the torso, knees, feet, and mat plane in one consistent perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Grounded feet and pelvis provide the base while the abdominal curl lifts the torso; both heels remain visibly down during the ascent."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators identify the crossed forearms and separate both bent legs and feet; the ninety-degree setup remains clear at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black rounded silhouette, round head, sparse white anatomy lines, and white square background match accepted artwork."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bent-knee feet-flat base, crossed arms, and partial torso curl remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both pixel reviews show clean monochrome artwork with no text, color, gradient, shadow, malformed glyph, or anchor artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The feet-flat ninety-degree setup and arms-crossed partial ascent distinguish this from jackknife, leg raise, and overhead-arm sit-up variants."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bodyweight walking lunge, specifically the forward alternating walking lunge.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position of a forward lunge with the rear knee nearly touching the ground from a three-quarter front view that shows the staggered feet and upright lunge torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the front knee is bent over the front foot, the rear knee descends close to the ground with the rear heel lifted, the torso remains upright over the staggered hips, and both feet stay planted in a long forward-and-back stance. Equipment geometry: no external equipment is present, the front heel and rear toe provide the two floor contacts, and the hands rest on the hips with no external load. Load and contact path: Bodyweight transfers through the front heel and rear toe into the floor while the upright torso balances over the staggered legs.
+
+Identity cues that must remain visible: one forward foot with its knee over the foot, the opposite rear knee nearly touching the ground, and both feet and an upright unloaded torso in a staggered stance. The icon must be recognizable as a bodyweight walking lunge within three seconds and must not be confused with a bodyweight squat, a static split squat, and a step-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet side by side as in a squat, a barbell, dumbbell, or other external load, the front knee collapsing far past the foot or the torso folding forward, and a static single-leg balance with the rear leg absent; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the walking lunge identity explicit with one long forward step, a front heel, a rear toe, and the rear knee nearly at the floor; keep both hands empty on the hips.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a chest-down figure supported by a shallow incline bench with both arms lifted wide to shoulder height and two dumbbells at the hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two raised arms and hands, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest and abdomen remain on the incline pad, both elbows have a soft bend, and the shoulders abduct symmetrically without a row or press."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One shallow incline bench supports the prone body and two independent dumbbells connect to both hands outside the shoulders with no bar or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, prone body, symmetric raised arms, dumbbells, legs, and floor supports use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad stabilizes the torso while both shoulder joints carry the two dumbbells laterally through the softly bent arms."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both hand-to-dumbbell contacts, elbows, incline pad, knees, feet, and both distinct weights."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, white background, square framing, and margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the chest-down incline support, two wide dumbbells, bilateral arm raise, and lower body remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or detached dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two wide weights, chest-down incline support, and softly bent symmetrical arms distinguish this from a one-arm raise, incline row, press, or reverse-fly machine."
+    }
+  },
+  "image": "03-dumbbell-lying-rear-lateral-raise.png",
+  "image_sha256": "5e50f33a8e954ebe12889aca3b7a7185abe9a4b97a69deae423248eda90e895c",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

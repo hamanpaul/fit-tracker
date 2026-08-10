@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hug-a-ball.png",
+  "image_sha256": "dcc26becfc0df905799d56213093b1fcce4f1dfef587f48603aa3c31becf67c7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a low seated athlete leaning into one large exercise ball with both arms wrapped around its front and both feet on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso, two separate hugging arms and hands, two bent leg silhouettes, and two readable feet are visible around the ball."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips remain low, both knees are flexed forward around the ball, and both feet sit below the knees in a stable seated floor position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one large continuous exercise ball occupies the center, contacts the inner-thigh region, and is enclosed by both forearms and hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The torso, ball, wrapped arms, knees, and feet share one low three-quarter front projection without an impossible floating contact."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly brace the floor, the low hips support the seated body, and both hands and forearms visibly contact the ball to hold it close."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation outlines the ball, both forearms, hands, thighs, knees, and feet so the hug and seated base remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use the series black rounded silhouette language on white with no shading; foreground ratio is 0.2225 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the dominant central ball, two wrapped arms, low seated hips, and two floor feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has white corners, no text, no color, no watermark-like marks, and no malformed ball edges; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated floor base and two-arm embrace around one ball distinguish this from a ball crunch, stability-ball squat, or seated knee hug."
+    }
+  }
+}

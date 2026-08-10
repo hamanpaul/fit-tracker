@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-supine-two-arm-overhead-throw.png",
+  "image_sha256": "54d79e01319910a06d36bc293eda5bddc4c67cafafb950bf6c8fb63437926336",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a partial supine sit-up with both arms extended toward one ball forward of the head, bent knees, and planted feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, curled torso, two separate arms and hands, two bent legs, and two feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The trunk flexes from a grounded supine base, both elbows extend toward release, and both knees bend over the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One solid round medicine ball is held between two distinct hands, with no second ball, bar, or wall object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The partial-sit-up body, separated arms, ball, bent legs, and floor support share one side-biased three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet and pelvis stabilize the floor while both hands visibly transfer the forward throw into the same ball."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the two forearms, opposite-side hand contacts, knees, and both feet distinguishable at the ball and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the curled torso, one forward ball, two-arm grip, bent knees, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, motion trails, speed lines, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-hand ball grip forward of the head distinguishes this throw from the one-arm overhead throw, chest throw, and weighted sit-up."
+    }
+  }
+}

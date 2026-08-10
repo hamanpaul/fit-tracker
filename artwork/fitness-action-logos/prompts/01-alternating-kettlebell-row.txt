@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a alternating kettlebell row, specifically the standing bent-over alternating kettlebell row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one kettlebell pulled to the lower ribs while the opposite kettlebell hangs below the shoulder from a three-quarter front view with a strong side angle that exposes the hip hinge, planted feet, one raised kettlebell, and one lowered kettlebell. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips are pushed back with knees slightly bent and the torso held nearly parallel to the floor, the rowing elbow travels behind the torso while the upper arm stays close to the ribs, and the opposite arm hangs toward the floor with its shoulder controlled. Equipment geometry: one kettlebell is held beside the lower ribs in the contracted hand, the second kettlebell hangs below the opposite shoulder in a straight-arm position, and both kettlebells remain connected to their hands and aligned under the hinged torso. Load and contact path: Both planted feet and the hip hinge brace the torso while one hand pulls its kettlebell from below to the ribs and the other hand controls the lowered load.
+
+Identity cues that must remain visible: a clear bent-over hip hinge with slightly bent knees, one kettlebell close to the ribs and the other hanging below the opposite shoulder, and the rowing elbow visibly behind the torso. The icon must be recognizable as a alternating kettlebell row within three seconds and must not be confused with a simultaneous double-kettlebell row, an alternating renegade row, and a kettlebell deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an upright curl or shoulder shrug, both kettlebells pulled to the ribs together, and a disconnected kettlebell or a floor-supported hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze one side at rib-level contraction and the other fully lowered; preserve a stable unsupported hip hinge with both feet on the floor.

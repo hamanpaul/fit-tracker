@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-oblique-crunches-on-the-floor.png",
+  "image_sha256": "2b09a5b30c2e137cb3249fcce4d4d9e66b664a9086827c9d782be56f28511273",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a right-side-lying body with two clearly bent stacked knees, one hand behind the head, and the upper elbow lifted toward the hip; it reads as a side-lying oblique crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, a continuous torso, two separated arms, and two separated legs with distinct bent-knee contours and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The visible shoulder, elbow, hip, and two knee bends form a plausible side-lying curl; both knees are slightly flexed with no dislocated-looking joint or impossible limb crossing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "This bodyweight movement has no equipment; no unintended bar, cable, machine, or floating object appears in the pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body is rendered as one consistent side projection with no incompatible equipment or second view system."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right side of the torso and the stacked legs form one grounded floor-contact silhouette while the raised elbow and hand remain connected to the upper body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts distinguish the two stacked bent knees and lower legs, while the upper arm, lower arm, and head remain readable despite the side overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a centered square black silhouette, round featureless head, smooth rounded geometry, restrained white cuts, and generous white margins matching the owner style reference."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain the horizontal side-lying body, two folded stacked knees, bent arm behind the head, and curled upper-body cue."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed detached artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-lying orientation, two bent stacked knees, and hand-behind-head elbow lift distinguish this icon from a supine crunch, side plank, and standing cable side bend."
+    }
+  }
+}

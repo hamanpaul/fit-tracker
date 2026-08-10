@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Hammer_Curls_-_Rope_Attachment",
+  "id": "02-cable-hammer-curls-rope-attachment",
+  "slug": "cable-hammer-curls-rope-attachment",
+  "display_name_zh": "纜繩-錘式彎舉(繩索)",
+  "exercise_en": "cable hammer curls with rope attachment",
+  "variant_en": "standing neutral-grip rope cable curl",
+  "phase_en": "top contraction with both rope ends raised toward the shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the standing athlete, low pulley, rope, and flexed elbows",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright facing the low pulley with both feet planted",
+    "both elbows stay pinned beside the torso",
+    "both forearms flex upward with the palms facing each other",
+    "the torso remains still with a natural neutral back"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits directly in front of the athlete",
+    "a rope attachment connects the pulley to both hands",
+    "the two rope ends separate toward the shoulders at the contraction",
+    "the cable and rope remain taut and clear of the torso"
+  ],
+  "load_path_en": "The low pulley loads the taut rope into both neutral-grip hands and flexed elbows, while the fixed upper arms transfer the curl force into the biceps and the planted feet support the body.",
+  "must_show_en": [
+    "both rope ends held with palms facing each other",
+    "both elbows fixed at the sides with forearms raised",
+    "the connected low-pulley cable and upright stance"
+  ],
+  "must_not_show_en": [
+    "elbows drifting forward or shoulders swinging",
+    "a pronated bar curl or a triceps rope pushdown",
+    "a disconnected rope or cable passing through the body",
+    "a missing arm, rope end, or planted foot"
+  ],
+  "confusion_set_en": [
+    "a dumbbell hammer curl",
+    "a rope triceps pushdown",
+    "a straight-bar cable curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both rope ends separated near the shoulders with neutral palms and both elbows visibly pinned to the ribs; preserve the low-pulley connection and do not add a bar."
+}

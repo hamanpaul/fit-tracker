@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated barbell twist, specifically the seated behind-shoulder barbell torso rotation.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the seated torso rotated to one side while the bar rests across the upper shoulders behind the neck from a three-quarter front seated view that separates both barbell ends, the wide hand grips, the bar behind the upper shoulders, the rotated torso, bench, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the pelvis stays seated and both feet remain planted while the rib cage rotates to one side, the head stays aligned over the torso and the waist turns without a deep forward bend, and both elbows point outward as the wide hands hold the bar behind the upper shoulders. Equipment geometry: one straight loaded barbell spans both wide hand contacts with both plate stacks visible, the bar rests behind the upper shoulders and stays behind the head without crossing the throat, and a flat bench supports the seated pelvis while the bar remains clear of the bench back. Load and contact path: The bar rests across both upper shoulders while the planted feet and seated pelvis stabilize the torso as the waist rotates side to side.
+
+Identity cues that must remain visible: a seated body visibly rotated to one side, a wide-grip loaded barbell resting behind the upper shoulders, and both feet planted and the pelvis remaining on a flat bench. The icon must be recognizable as a seated barbell twist within three seconds and must not be confused with seated Russian twist, barbell shoulder press, and good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bar pressing overhead or resting across the throat, a standing twist, Russian twist without a bar, or moving feet, and a bar passing through the skull, neck, torso, hands, or bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the side rotation and the bar's safe behind-shoulder placement unmistakable: show both plates, both wide hands, planted feet, and a clear gap between the bar and throat/head.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-linear-depth-jump.png",
+  "image_sha256": "035d73516a4c5cc39e19db4087dc57fb825225e1bfee9444cc2c249b74ef9d3e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示雙腳在前方目標平台上屈膝落地、雙臂前伸，後方另有一個分離平台，三秒內可辨識直線深跳的落地階段；128px 仍可讀雙平台與落地。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可辨圓頭、軀幹、左右前臂、雙腿與雙腳，膝部和腳部由白色切線分開，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖膝明顯屈曲吸收目標平台落地，軀幹略前傾、雙臂前伸平衡，雙腳均落在支撐面上，關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "前後兩個實心平台各自有完整頂面與側面，沿同一前進軸排列且中間有清楚間隙；無欄杆、第三平台或穿身器材。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人物、前方目標平台與後方起跳平台採相同略 3/4 透視，兩平台頂面方向和深度關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳接觸前方目標平台，屈曲踝膝髖承受落地力；後方平台與間隙提供由平台落下再跳向前方的可讀負重情境。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙臂、雙膝與雙腳有白色分隔，前方平台邊緣沒有吞掉腳部，後方平台完整可辨；128px 仍保留主要接觸。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角人體與幾何平台、白色切線、白底，簡化程度和既有跳躍 Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨兩個分離平台、前方平台上的屈膝雙腳與向前平衡手臂。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層或場景雜物；平台邊界乾淨，人體無多餘肢體或破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "後方起跳平台與直線間隙區別單箱跳和側向箱跳；雙平台配置及前方落地不會讀成簡單上箱或寬跳。"
+    }
+  }
+}

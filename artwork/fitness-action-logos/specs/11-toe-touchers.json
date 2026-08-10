@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-toe-touchers",
+  "source_exercise_id": "Toe_Touchers",
+  "slug": "toe-touchers",
+  "display_name_zh": "徒手-觸趾捲腹",
+  "exercise_en": "toe touchers",
+  "variant_en": "supine straight-leg toe-touch crunch",
+  "phase_en": "top crunch with both legs raised together and both hands reaching toward the toes",
+  "view_family": "side",
+  "view_description_en": "a clean side view showing the supine lower back on the floor, both nearly vertical legs together, and the curled torso and arms reaching upward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lower back and pelvis stay pressed to the floor while both legs rise together near vertical",
+    "both knees remain slightly soft but the legs stay joined and the feet point upward",
+    "the torso curls from the floor and both straight arms reach toward the toes"
+  ],
+  "equipment_cues_en": [
+    "a plain floor or exercise mat supports the lower back and pelvis",
+    "both feet remain together above the hips with no bench or apparatus",
+    "no external weight or handle is present"
+  ],
+  "load_path_en": "The floor supports the lower back and pelvis while the abdominals curl the torso and both arms toward the elevated toes; the raised legs remain unsupported by equipment.",
+  "must_show_en": [
+    "both legs together and nearly vertical with the toes above the torso",
+    "a visible upper-body crunch toward the toes",
+    "both arms extended toward the feet while the lower back stays grounded"
+  ],
+  "must_not_show_en": [
+    "a passive leg raise with the torso flat",
+    "bent knees, a V-up with separated legs, or a seated pike",
+    "floating lower back, bench support, or external weights"
+  ],
+  "confusion_set_en": [
+    "a straight-leg raise",
+    "a tuck crunch",
+    "a V-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both legs together above the hips and show the torso and straight arms curling toward the toes; the grounded lower back must separate this from a leg raise."
+}

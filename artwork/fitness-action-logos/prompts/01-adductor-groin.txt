@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a adductor groin stretch, specifically the supine partner-assisted wide-leg groin stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held wide-leg stretch with both legs raised and abducted from a front view from the feet toward a supine person with both legs raised in a wide V. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and pelvis remain flat on the floor, both hips are flexed with both legs raised toward the ceiling, and the legs are abducted into a wide symmetrical V while the knees stay extended. Equipment geometry: a partner's hands gently support the outer ankles or feet, the partner contact is limited to the two feet and does not obscure the legs, and no machine, bar, or cable is present. Load and contact path: The floor supports the supine pelvis while the partner controls the outward stretch through both ankle contact points.
+
+Identity cues that must remain visible: both straight legs raised and clearly separated in a wide V, both feet or ankles held by a distinct partner hand on each side, and the supine torso and pelvis supported on the floor. The icon must be recognizable as a adductor groin stretch within three seconds and must not be confused with a supine leg raise, a seated groin stretch, and a butterfly stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated straddle stretch, knees collapsing inward or legs crossing, and a partner pulling from the knees or a missing support contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the partner hands small but readable at both ankles; the wide elevated V and flat supine pelvis are the primary identity cues.

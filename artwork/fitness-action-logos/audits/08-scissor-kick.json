@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-scissor-kick.png",
+  "image_sha256": "bb7c45843903e015327daf68258d3feac204c3531a2c1109f9cd3aaeb14ab1df",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "bb7c45843903e015327daf68258d3feac204c3531a2c1109f9cd3aaeb14ab1df",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete lies supine in a side/three-quarter view with one straight leg raised and the opposite straight leg low, both feet separated in the alternating scissor position; the arms rest alongside the torso."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "0b8068ded443757120ea6147d5ac720aa46bf6fb9b39147e9c25fc0bd5e6bf1d",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: supine torso, one high leg, one low leg, separate feet, and the side arm/palm contours remain readable as a scissor kick."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine scissor-kick phase with opposing straight-leg heights and both feet clear of the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso connect to two straight legs with separate feet; two arm contours lie beside the torso, with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain extended, hips alternate one leg high and one low, ankles/feet point coherently, and the torso stays supine."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the athlete rests on the implied floor plane with both arms stationary beside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side/three-quarter supine body and opposing leg angles share one consistent plane, with the raised and low feet clearly separated in depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The torso and hips are supported by the floor plane while both feet remain lifted; no hand, arm, or leg contacts an external object."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two legs do not overlap, both feet are visible at different heights, and arm contours remain alongside rather than passing through the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black human silhouette, restrained white separators, plain square canvas, and centered negative space match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine body, clearly separated high/low legs, and two feet remain recognizable as scissor kicks."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, equipment fragment, duplicated foot, broken limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The alternating straight-leg heights from a supine base distinguish this from flutter kicks, a bicycle crunch, or a leg raise."
+    }
+  }
+}

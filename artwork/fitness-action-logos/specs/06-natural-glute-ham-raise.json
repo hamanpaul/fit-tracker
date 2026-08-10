@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "06-natural-glute-ham-raise",
+  "slug": "natural-glute-ham-raise",
+  "source_exercise_id": "Natural_Glute_Ham_Raise",
+  "display_name_zh": "徒手-自然臀腿後肌上抬",
+  "exercise_en": "natural glute ham raise",
+  "variant_en": "bodyweight glute-ham raise on a knee pad with ankle rollers",
+  "phase_en": "upright start position with the torso stacked over the thighs, knees anchored, and ankles fixed under the rollers",
+  "view_family": "side",
+  "view_description_en": "a clean side view of one athlete kneeling on a glute-ham support with the torso hinging forward from the knees and the lower legs anchored behind",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees stay on the padded knee seat while the hips are extended and the torso is upright over the thighs",
+    "both lower legs angle backward with both ankles secured beneath the ankle rollers and both feet visible",
+    "the athlete holds the start position with a neutral neck and the arms folded across the chest before the forward hinge"
+  ],
+  "equipment_cues_en": [
+    "one glute-ham support has a padded knee seat, two ankle rollers behind the lower legs, and a stable frame carrying the bodyweight load"
+  ],
+  "load_path_en": "The ankle rollers anchor the lower legs while the knee pad supports both knees and the hamstrings control the forward descent of the extended hip and torso",
+  "must_show_en": [
+    "both knees contacting one padded knee seat and both ankles contacting separate roller pads",
+    "an upright rigid torso stacked over the thighs with the hips extended before the forward hinge",
+    "both lower legs, both feet, and the bodyweight support frame in one coherent side-view path"
+  ],
+  "must_not_show_en": [
+    "a prone back extension with the hips on a bench",
+    "a Nordic curl with the knees on the floor and no ankle rollers",
+    "a seated leg curl, barbell, cable, or assistance band"
+  ],
+  "confusion_set_en": [
+    "a Nordic hamstring curl",
+    "a 45-degree back extension",
+    "a lying leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one athlete only in side view at the upright start position, not horizontal; make the knee pad and two ankle rollers unmistakable, keep both knees fixed on the pad and both ankles under the rollers with both feet distinct, show the torso stacked over the thighs, and keep the arms folded across the chest before the forward hinge."
+}

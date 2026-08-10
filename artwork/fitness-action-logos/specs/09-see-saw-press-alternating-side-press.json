@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-see-saw-press-alternating-side-press",
+  "slug": "see-saw-press-alternating-side-press",
+  "source_exercise_id": "See-Saw_Press_Alternating_Side_Press",
+  "source_index": 18,
+  "batch": 9,
+  "display_name_zh": "啞鈴-蹺蹺板推舉(交替)",
+  "exercise_en": "see-saw press alternating side press",
+  "variant_en": "standing alternating left dumbbell side press",
+  "phase_en": "top left-arm press with the torso bent to the right",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both planted feet, the left dumbbell overhead, the right dumbbell at the shoulder, and the rightward torso bend",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands with both feet planted about shoulder width apart",
+    "the left arm is extended overhead with the left palm rotated forward",
+    "the right arm remains bent with the right dumbbell at shoulder height",
+    "the torso bends laterally to the right beneath the overhead left arm without stepping"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand as two independent vertical loads",
+    "the left dumbbell is overhead while the right dumbbell stays at the right shoulder",
+    "no barbell, bench, cable, or machine connects the two dumbbells"
+  ],
+  "load_path_en": "The overhead left dumbbell loads the left hand and arm into the braced torso and both planted feet; the right dumbbell remains supported at the right shoulder while the legs transfer the standing base into the floor.",
+  "must_show_en": [
+    "the asymmetric see-saw position with one dumbbell overhead and one at the shoulder",
+    "the left palm rotated forward at the top of the press",
+    "the torso bent to the right under the left arm",
+    "both dumbbells, both hands, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "both dumbbells overhead in a symmetric shoulder press",
+    "a seated press or a step with one foot lifted",
+    "a barbell replacing the independent dumbbells",
+    "a backward arch or axial twist instead of the described side bend"
+  ],
+  "confusion_set_en": [
+    "an Arnold dumbbell press",
+    "a standing alternating dumbbell shoulder press",
+    "a standing dumbbell side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the see-saw asymmetry: left dumbbell overhead with palm forward, right dumbbell at the shoulder, and the torso visibly bent right; keep both feet grounded."
+}

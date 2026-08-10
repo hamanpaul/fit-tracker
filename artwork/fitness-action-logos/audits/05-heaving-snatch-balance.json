@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-heaving-snatch-balance.png",
+  "image_sha256": "e9e00d3eb3f3c7ee329d0b31ffca193673ddc9758c430fd08074db26f1168fcb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254x1254 pixels show one athlete receiving a barbell overhead in a deep squat, with a wide grip and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso, two separated arms reaching the bar, and two distinct legs and feet are visible with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, both hips and knees are deeply flexed, and both ankles sit below planted feet in a coherent receiving squat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight shaft passes through both hand contacts and terminates in matching left and right plate stacks on the same axis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, plate faces, hands, torso, knees, and feet share one front-biased projection; neither plate stack is detached or skewed against the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the overhead shaft, the shaft clears the head, and force can transfer through the braced torso, bent legs, and both floor-contacting feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the head, arms, thighs, and lower legs keeps both overhead arms and both squat legs individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels are a centered black filled silhouette on white with a featureless round head, rounded geometry, and restrained white separation; foreground ratio is 0.1407 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the overhead bar and plate ends, wide hand placement, deep squat, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has white corners, no letters or watermark-like marks, no colored pixels, and no visible malformed glyphs; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The overhead wide-grip catch and deep squat distinguish this from a front-rack/back squat, bodyweight squat, or a hinge-only movement."
+    }
+  }
+}

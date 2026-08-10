@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a figure reclined against a clearly sloped bench back, with both upper arms hanging below the shoulders, both forearms curled, and one straight barbell held at the upper chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both upper and lower limbs, both hands, and both feet are visible as one complete figure with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and pelvis remain supported by the inclined pad, the upper arms stay low beside the torso, the elbows remain below the shoulders, and both forearms flex upward toward the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight barbell crosses both hand contacts and has matching plate-and-sleeve ends; the bar stays separate from the bench frame and torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, sloped bench, horizontal bar, plate ends, hands, and floor supports share a consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad supports the reclined torso while both hands carry the bar through the bent forearms; the bar is visibly held at the upper chest rather than resting on the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both low elbows, curled forearms, both hand grips, the inclined back pad, bar shaft, and both plate ends without a limb disappearing into the equipment."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold rounded black silhouette, restrained white contour lines, plain white square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, low hanging arms, curled forearms, and horizontal bar remain readable as an incline-supported barbell curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, malformed glyphs, broken bar, duplicated plate, floating foot, or bar through a joint appears in the original or 128px view."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sloped back pad and fixed low upper arms distinguish the icon from a standing curl, while one barbell and the reclined support distinguish it from an incline dumbbell curl and a bench press."
+    }
+  },
+  "image": "01-barbell-curls-lying-against-an-incline.png",
+  "image_sha256": "dfc20ef3f732f5ee0df8d28fd16802d710c898017aa2e15773de444ea3380b1a",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

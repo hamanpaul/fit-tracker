@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-cable-shoulder-press.png",
+  "image_sha256": "8382c3951ef85b3ae0a48cf0fa37a2cc5f101ed7e58676022d989c52c5d1538d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing figure pressing one cable handle to overhead lockout while the opposite handle stays at shoulder height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms, both hands, and both planted legs are readable with no extra limbs; each hand has a distinct handle cue."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pressed elbow is extended overhead, the opposite elbow stays flexed at shoulder height, and the upright torso and knees remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate low pulley origins feed continuous cables to the hands: the left cable reaches the overhead handle and the right cable reaches the shoulder-height handle without crossing the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, both handles, cable lines, low pulleys, and floor bases share one consistent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each low pulley connects through a taut cable to one hand; the overhead hand transfers force through the locked arm while both feet stabilize the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands and handles distinct from the arms, and the two cable paths remain visibly separate from the torso and each other."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the bold rounded black human silhouette, simplified pulleys and cables, white background, and centered square margins of the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the two low pulley anchors, two cable paths, one overhead arm, and one shoulder-height arm."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean black-and-white cable topology with no text, glyphs, scenery, watermark, cable break, or cable-through-body artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The distinct low cable origins and asymmetric handle heights distinguish this from a simultaneous cable press, dumbbell press, or cable lateral raise."
+    }
+  }
+}

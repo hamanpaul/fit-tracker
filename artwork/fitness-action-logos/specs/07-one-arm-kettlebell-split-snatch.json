@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-split-snatch",
+  "slug": "one-arm-kettlebell-split-snatch",
+  "source_exercise_id": "One-Arm_Kettlebell_Split_Snatch",
+  "display_name_zh": "壺鈴-分腿抓舉(單手)",
+  "exercise_en": "kettlebell split snatch",
+  "variant_en": "one-arm kettlebell split snatch",
+  "phase_en": "overhead split catch immediately after the kettlebell rises from the floor in one uninterrupted pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with one kettlebell overhead, a front-to-back split, and the body receiving the weight after full extension",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the loaded arm is straight overhead while the torso remains tall in the catch",
+    "one leg is forward and the other is back with both knees flexed to receive the weight",
+    "both feet are planted on separate front-to-back points and the free arm remains clear"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell travels directly from the floor-side pull to a locked overhead hand",
+    "the kettlebell handle, forearm, and shoulder form a continuous vertical path",
+    "the kettlebell is not paused at the shoulder rack and stays clear of the head"
+  ],
+  "load_path_en": "The kettlebell accelerates from between the feet through hip, knee, and ankle extension, then passes through the single loaded hand and shoulder to an overhead lockout as the legs split to receive it.",
+  "must_show_en": [
+    "one kettlebell directly overhead in a locked arm",
+    "a distinct front-to-back split stance with two separate planted feet",
+    "a tall torso and bent receiving knees with no shoulder-rack pause"
+  ],
+  "must_not_show_en": [
+    "a kettlebell held at the shoulder before the press",
+    "feet together, a side-to-side stance, or a two-arm snatch",
+    "a barbell, a bent overhead elbow, or a weight crossing the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell split jerk",
+    "a one-arm kettlebell snatch",
+    "a one-arm kettlebell clean and jerk",
+    "an overhead lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the split-snatch cue distinct from a split jerk by showing one uninterrupted floor-to-overhead path with no shoulder-rack pause; use one overhead kettlebell and a clear front-to-back catch."
+}

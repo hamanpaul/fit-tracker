@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chain-press.png",
+  "image_sha256": "604f7dca3ad85d171e5eef717d8218bf6541820c1f80aec5f38f4ce297fa1c80",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original pixels read as a lowered two-hand chain chest press: a supine athlete holds two chest-level handles with both elbows bent near ninety degrees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both upper and lower limbs, both hands, and both feet are present as continuous, anatomically coherent silhouette forms."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly flexed outward in the lowered press position, while the shoulders, upper back, and hips rest on the bench and both knees and ankles support planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The original pixels show one single-level horizontal flat bench with no backrest or incline board, two unconnected short handles, and exactly one distinct chain descending from each handle to its own floor pool."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The near-horizontal three-quarter-front bench, supine body, two handles, both chain paths, floor pools, and support legs share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly grips its own handle; each attached chain remains visibly continuous to a separate floor pool; the back is supported by the flat bench and both feet visibly contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both hands, bent elbows, bench edges, and both complete chains readable without a chain or handle crossing through the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold rounded black silhouette, restrained white separation, plain white square background, and generous safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed actual 128px raster, the level bench, supine body, two independent hand positions, two hanging chains, and two floor pools remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original pixels contain no text, arrows, color, border, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The horizontal flat bench, two independent handles, paired chains with floor pools, and outward-bent chest-press elbows distinguish this from an incline chain press, chain triceps extension, barbell bench press, and dumbbell press."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:46:16Z"
+}

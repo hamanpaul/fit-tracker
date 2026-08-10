@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell scaption, specifically the a standing two-dumbbell scaption raised about thirty degrees forward of the frontal plane.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top raise with both straight arms at shoulder height in a narrow forward-outward V and both thumbs pointing upward from a three-quarter front standing view showing two dumbbells at shoulder height, both straight arms angled slightly forward from the sides, and thumbs-up handles. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright and still while both shoulders raise the straight arms in the scapular plane, both arms travel about thirty degrees forward from the sides rather than directly sideways or straight ahead, and both elbows stay extended with the thumbs rotated upward and both feet planted. Equipment geometry: two separate light dumbbells connect to both hands at shoulder height, the handles are held with thumbs-up orientation and no bar joins the weights, and the dumbbells remain in the narrow forward-outward V outside the shoulders. Load and contact path: Both feet stabilize the body while the shoulder blades and deltoids raise the two dumbbells through straight arms in the scapular plane.
+
+Identity cues that must remain visible: two dumbbells at shoulder height with both hand contacts, straight arms angled forward-outward about thirty degrees from the sides, and thumbs-up grip, upright torso, and both feet grounded. The icon must be recognizable as a dumbbell scaption within three seconds and must not be confused with a dumbbell lateral raise, a dumbbell front raise, and a dumbbell upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: arms exactly sideways like a lateral raise, arms straight forward like a front raise or elbows bent like an upright row, and overhead lockout, a barbell, or one missing dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both straight arms in the narrow forward-outward scapular plane with thumbs up; avoid a pure side lateral raise, straight front raise, or bent-elbow upright row.

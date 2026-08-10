@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-step-ups",
+  "source_exercise_id": "Barbell_Step_Ups",
+  "slug": "barbell-step-ups",
+  "display_name_zh": "槓鈴-登階",
+  "exercise_en": "barbell step ups",
+  "variant_en": "barbell step-up onto a raised platform with one lead foot planted on top",
+  "phase_en": "the top transition with the lead foot driving on the platform and the trailing foot lifting toward it",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the bar across the upper back, raised platform, one foot planted on top, the other foot lifting, and the upright torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the lead foot is fully planted on the elevated platform while the lead hip and knee extend",
+    "the trailing leg lifts from the floor with its foot approaching the platform but not obscuring the lead leg",
+    "the torso stays upright and balanced under the bar without leaning forward"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the back of the shoulders slightly below the neck",
+    "the platform is clearly elevated above the floor and wide enough for the lead foot",
+    "both hands stabilize the bar while both plate ends remain level"
+  ],
+  "load_path_en": "The upper-back bar loads the lead leg while the planted lead foot drives the body onto the platform and the trailing foot follows.",
+  "must_show_en": [
+    "one complete lead foot on a raised platform and the opposite foot leaving the floor",
+    "a loaded barbell across the upper back with an upright torso",
+    "a distinct platform edge and a one-leg-at-a-time step-up phase"
+  ],
+  "must_not_show_en": [
+    "both feet on the floor, both feet already on the platform, or a jump",
+    "a lunge, squat, or leg press without a raised platform",
+    "the bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell lunge",
+    "a barbell squat",
+    "a box jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the raised-platform topology unmistakable: one lead foot planted on top, trailing foot visibly lifting from the floor, upright bar-loaded torso, and no jump or two-feet-on-platform pose."
+}

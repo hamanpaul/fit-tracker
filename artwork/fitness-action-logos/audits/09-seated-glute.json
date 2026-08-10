@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-glute.png",
+  "image_sha256": "b620e05b735f43ea7131ef84bd9448a57d37a7c81ab53706544b0467c48ea7fb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels clearly show the right ankle crossed over the left knee, the open figure-four knee, and a seated forward-lean stretch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, and two legs are present; the crossed right lower leg and planted left leg remain anatomically separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right hip is externally opened, the ankle rests over the opposite knee, and both knee and ankle chains have plausible bends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The only equipment is one continuous flat mat under the seated pelvis and feet; no disconnected apparatus is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, crossed limbs, planted hands, and mat share a coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis, support foot, and both hands visibly contact the mat or body; the crossed ankle and open knee form the stretch contact relationship."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed shin, support thigh, torso, and both arms; the figure-four remains visible in the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the open knee, ankle-over-knee cross, seated base, and forward lean remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black and white only, with no text, watermark, gradient, shadow, colored artifact, or malformed silhouette."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ankle-over-knee figure-four and planted support hand distinguish this from a straight-leg hamstring fold, bilateral seated stretch, and adductor stretch."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-clean",
+  "slug": "one-arm-kettlebell-clean",
+  "source_exercise_id": "One-Arm_Kettlebell_Clean",
+  "display_name_zh": "壺鈴-上膊(單手)",
+  "exercise_en": "kettlebell clean",
+  "variant_en": "one-arm kettlebell clean",
+  "phase_en": "rack catch with the kettlebell settled at one shoulder after hip extension",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the single kettlebell at the shoulder, both feet, and an upright torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are extended after the pull while both feet remain planted",
+    "the torso is upright and the loaded elbow points down close to the ribs",
+    "the free arm remains separate and relaxed so the one-sided action is readable"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held by its handle in a compact rack at the loaded shoulder",
+    "the kettlebell body rests outside the forearm without crossing the head or neck",
+    "the hand, handle, forearm, and shoulder form one continuous catch path"
+  ],
+  "load_path_en": "The kettlebell travels from the floor-side swing path through the loaded hand and rotating wrist into the rack at the shoulder, while hip and leg extension transfers force through both planted feet.",
+  "must_show_en": [
+    "one kettlebell visibly racked at a shoulder",
+    "the loaded hand around the handle with the elbow down",
+    "an upright torso, extended hips, and both feet planted"
+  ],
+  "must_not_show_en": [
+    "the kettlebell locked overhead",
+    "a two-handed kettlebell hold or a barbell clean",
+    "a deep squat, rounded back, or kettlebell disconnected from the hand"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell snatch",
+    "a one-arm kettlebell swing",
+    "a one-arm kettlebell jerk",
+    "a dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the shoulder rack catch unmistakable: one kettlebell is close to one shoulder with the elbow down, while the body is upright and the weight is not overhead."
+}

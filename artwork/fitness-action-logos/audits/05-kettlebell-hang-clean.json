@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-hang-clean.png",
+  "image_sha256": "c0e5a6b5cabddf87a3d19ad62493846c848336d0605a8c4d3089a59016f378fb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows the early pull of a one-hand hang clean with the bell suspended between the thighs, hips and knees extending, and the second arm free; the airborne bell remains clear at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two arms, two legs, and two grounded feet with no extra or fused limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is hinged, the knees are flexed beneath the hips, the working arm hangs vertically to the bell, and both ankles finish in stable feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell has a continuous handle-to-bell silhouette and the working hand visibly grips it; white space separates the bell from the floor and no second object appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, handle, bell, and feet share one consistent view and vertical close-body path."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hand-to-handle connection is continuous, the bell hangs close between the legs, both feet anchor the extension, and clear white space below the bell proves no floor contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the working arm, bell handle, bell body, and both legs distinct; the suspended state remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the batch's bold rounded silhouette, minimal white cuts, black-on-white treatment, and simplified kettlebell form."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the suspended bell, one-hand path, hip hinge, and grounded two-foot base remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, floor line, second weight, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clearly airborne mid-thigh bell separates this from the dead-start clean, while the compact vertical path and no swing arc avoid a swing reading."
+    }
+  }
+}

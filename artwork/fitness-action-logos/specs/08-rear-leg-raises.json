@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rear-leg-raises",
+  "source_exercise_id": "Rear_Leg_Raises",
+  "slug": "rear-leg-raises",
+  "display_name_zh": "徒手-後抬腿",
+  "exercise_en": "rear leg raise",
+  "variant_en": "quadruped straight-leg rear raise",
+  "phase_en": "top position with one leg extended upward and backward from a hands-and-knees base",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear floor-level view that separates both hands, the grounded knee, the raised straight leg, and the neutral trunk",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands support the shoulders while one knee remains under the hip",
+    "the raised leg extends straight backward and upward from the hip",
+    "the spine stays neutral with the pelvis level instead of rotating open"
+  ],
+  "equipment_cues_en": [
+    "both palms and the grounded knee contact one flat floor or mat",
+    "the raised foot remains free of the floor behind the body",
+    "no bench, cable, band, or weight is attached to either leg"
+  ],
+  "load_path_en": "The palms and grounded knee brace against the floor while the hip extends the free leg upward, with the torso stabilizing the counterbalance.",
+  "must_show_en": [
+    "both hands planted under the shoulders",
+    "one straight leg visibly lifted behind and above the hips",
+    "the other knee grounded and the trunk held level"
+  ],
+  "must_not_show_en": [
+    "a bent-knee donkey kick or a side-opening fire hydrant",
+    "a bird-dog with the opposite arm extended",
+    "a standing kick, cable attachment, or missing grounded knee"
+  ],
+  "confusion_set_en": [
+    "a bird-dog",
+    "a fire hydrant",
+    "a bent-knee donkey kick"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the raised leg long and lifted from the hip while the supporting knee stays under the pelvis; show a single-leg repetition with no opposite arm reach."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a incline dumbbell flyes, specifically the incline dumbbell flye with a wide bottom stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom stretch with both arms opened wide beside the torso and the elbows slightly bent from a three-quarter front view from the foot end that separates the low incline bench, both dumbbells, and the wide arm span. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and hips stay supported on an incline bench set no higher than thirty degrees, both feet remain planted while the shoulders open the arms and the elbows keep a slight bend, and the arms descend wide beside the torso with the neck and spine supported. Equipment geometry: one separate dumbbell is held in each hand with the weights visibly outside the shoulders, the wrists rotate so the lowered palms face upward or outward at the stretch, and the incline bench supports the back and hips while leaving both arms free. Load and contact path: Each dumbbell loads one hand through the wrist and shoulder during the wide flye arc, while the incline bench supports the back and hips and the planted feet stabilize the body.
+
+Identity cues that must remain visible: both separate dumbbells and both hand contacts, the incline bench with the back supported and both feet planted, and both arms opened wide with a slight elbow bend at the bottom stretch. The icon must be recognizable as a incline dumbbell flyes within three seconds and must not be confused with an incline dumbbell press, an incline cable flye, and a dumbbell reverse fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: locked elbows and a straight-line dumbbell press, a barbell, cable machine, or standing lateral raise, and a flat unsupported torso or a single missing dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bottom stretch unmistakable: keep both dumbbells wide beside the torso, palms turned upward or outward, and elbows only slightly bent; do not depict the press lockout.

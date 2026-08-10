@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-dumbbell-preacher-curl",
+  "slug": "one-arm-dumbbell-preacher-curl",
+  "source_exercise_id": "One_Arm_Dumbbell_Preacher_Curl",
+  "display_name_zh": "啞鈴-牧師椅彎舉(單手)",
+  "exercise_en": "dumbbell preacher curl",
+  "variant_en": "one-arm dumbbell preacher curl",
+  "phase_en": "top contraction with one dumbbell curled to shoulder height and the upper arm fixed on the preacher pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one upper arm resting along an angled preacher pad while the forearm curls a dumbbell upward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete is seated or standing behind the preacher bench with the loaded upper arm fully supported",
+    "the loaded elbow stays on the angled pad while the forearm flexes toward the shoulder",
+    "the free arm remains separate and does not hold a second dumbbell"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in the loaded hand at the top of the curl",
+    "the loaded upper arm lies flush along the preacher pad from shoulder to elbow",
+    "the preacher pad and its support frame form one continuous angled support beneath the arm"
+  ],
+  "load_path_en": "The dumbbell load travels through the loaded hand and forearm into the fixed elbow and upper arm while the preacher pad supports the arm and the athlete's feet support the body.",
+  "must_show_en": [
+    "one dumbbell near shoulder height in a flexed curling arm",
+    "the upper arm and elbow visibly resting on the angled preacher pad",
+    "a separate free arm and a stable seated or standing support"
+  ],
+  "must_not_show_en": [
+    "the elbow floating behind the pad or the shoulder swinging forward",
+    "two dumbbells, an unsupported concentration curl, or an incline curl",
+    "a shoulder press, triceps extension, or disconnected bench pad"
+  ],
+  "confusion_set_en": [
+    "a one-arm concentration curl",
+    "an incline dumbbell curl",
+    "a hammer curl",
+    "a one-arm triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make preacher support the identity: keep one upper arm and elbow pressed along the angled pad, curl one dumbbell to shoulder height, and leave the free arm empty and separate."
+}

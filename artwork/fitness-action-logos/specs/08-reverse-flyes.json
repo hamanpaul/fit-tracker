@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-flyes",
+  "source_exercise_id": "Reverse_Flyes",
+  "slug": "reverse-flyes",
+  "display_name_zh": "啞鈴-飛鳥(反向)",
+  "exercise_en": "incline dumbbell reverse fly",
+  "variant_en": "prone rear-delt fly on an incline bench with a neutral grip",
+  "phase_en": "the top raise with both arms out to the sides at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the chest and stomach supported on the incline bench, both dumbbells, and the arms opening laterally",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and neck extend naturally from the prone torso on the incline",
+    "both elbows stay slightly bent as both shoulders abduct the arms",
+    "both toes press into the floor or bench foot support while the legs remain quiet"
+  ],
+  "equipment_cues_en": [
+    "a distinct incline bench supports the chest and stomach",
+    "one dumbbell is held in each hand with the two weights separated laterally",
+    "the bench has a stable back pad and base aligned to the athlete"
+  ],
+  "load_path_en": "Both dumbbells load the hands and shoulders while the chest and stomach press into the incline pad and the toes stabilize the bench contact.",
+  "must_show_en": [
+    "the prone chest-on-incline support",
+    "two separate dumbbells held at shoulder height out to the sides",
+    "both slightly bent elbows and both feet or toes supported"
+  ],
+  "must_not_show_en": [
+    "a flat bench, seated posture, or standing bent-over posture",
+    "dumbbells merged with the hands, a barbell, or a cable machine",
+    "a chest press with the arms moving forward"
+  ],
+  "confusion_set_en": [
+    "a dumbbell chest fly",
+    "a reverse machine fly",
+    "a standing bent-over reverse fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the incline pad and two independent dumbbells prominent; the lateral arm raise must read as a rear-delt reverse fly."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated figure with one dumbbell curled to shoulder height while the active upper arm is braced against the inner thigh and the opposite arm is inactive."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands, two bent legs with two feet, and a seated torso without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain bent and planted, the working elbow stays fixed at the inner thigh, only the working forearm curls, and the torso leans slightly forward without swinging."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell connects to the supinated working hand above the floor, the working upper arm contacts the inner thigh, and one flat bench supports the pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, bench, single dumbbell, inner-thigh brace, shoes, and floor supports share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through the working hand and forearm while the braced upper arm and inner thigh stabilize the curl; the bench and both feet support the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours preserve the active hand-to-dumbbell contact, fixed elbow/inner-thigh brace, relaxed opposite hand, bench edges, both knees, and both feet at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch rounded black silhouette, featureless head, restrained white cuts, plain white square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single shoulder-level dumbbell, seated wide stance, active inner-thigh brace, bench, and opposite relaxed arm remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, detached dumbbell, or extra weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single active arm anchored on the inner thigh distinguishes this from a preacher curl, a generic seated dumbbell curl, or an incline dumbbell curl."
+    }
+  },
+  "image": "03-concentration-curls.png",
+  "image_sha256": "7f2513ed92c42694dd09230668f663cfdbad176dc096638077a18bb89ca2a1b3",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

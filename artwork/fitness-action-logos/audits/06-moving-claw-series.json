@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-moving-claw-series.png",
+  "image_sha256": "dee82397770844bf7d40b5bfb23d3fd28d1b5d8e168ed65f3782d6a58c524e72",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現單一側視運動員一腳著地、另一腳 heel-to-glute、前臂前阻擋且另一手回收至肋側的 moving claw；128px仍保留單腳接觸與屈腿。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，沒有爪、拳套或多餘肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "著地腿髖膝伸展、回收腿膝屈曲且腳跟靠臀，軀幹微前傾，雙肘一前一後的鏈條合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "此動作為身體自重 running-form drill；原尺寸與128px均無器械或道具。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "單一側視人體的頭、軀幹、四肢與唯一地面接觸一致，沒有前後視角拼接。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "一隻腳承受地面反力並延伸髖部，另一腿回收，雙臂以一前一後抵消跑步動量，接觸路徑可讀。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩臂、雙腿以白色間隙分離，回收腳未與腿或軀幹融合，單腳接觸明確。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體平面剪影、圓頭、白底與 minimal running 圓角輪廓符合 batch-06。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨一腳站立、另一 heel-to-glute、前後不對稱雙臂。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影、爪形道具或 malformed 輪廓。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "heel-to-glute 與一前一後 blocking arms、單腳中步態區別 butt-kick run、high-knee sprint 與靜態 shadow boxing。"
+    }
+  }
+}

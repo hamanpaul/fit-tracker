@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-machine-triceps-extension",
+  "slug": "machine-triceps-extension",
+  "source_exercise_id": "Machine_Triceps_Extension",
+  "display_name_zh": "機械-三頭伸展",
+  "exercise_en": "machine triceps extension",
+  "variant_en": "seated machine triceps extension with both upper arms fixed against pads",
+  "phase_en": "top extension with both elbows straightening and the handles driven away from the upper arms",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front machine view showing the seated torso, two upper-arm pads, both hands on separate handles, and the connected extension lever",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back supported and both upper arms fixed against separate angled pads",
+    "both elbows remain anchored while both forearms extend away from the upper arms",
+    "both hands grip independent handles and the shoulders stay still during the extension"
+  ],
+  "equipment_cues_en": [
+    "a seated triceps-extension machine has a seat, backrest, two upper-arm pads, and two handles on one extension lever",
+    "each hand contacts one handle and the handles travel forward and downward without crossing the torso",
+    "the pads support the upper arms while the frame and feet stabilize the seated body"
+  ],
+  "load_path_en": "Both hands drive the handles through fixed elbows and triceps, the upper-arm pads prevent shoulder swing, and the machine lever transfers resistance into the frame",
+  "must_show_en": [
+    "both upper arms visibly fixed on the machine pads",
+    "both elbows and both forearms extending with both hands on separate handles",
+    "the seat, backrest, planted feet, and connected extension lever"
+  ],
+  "must_not_show_en": [
+    "a biceps curl with the forearms pulling upward",
+    "a cable rope, free dumbbells, or a barbell",
+    "upper arms lifting away from the pads",
+    "a handle or lever passing through the head, chest, or joints"
+  ],
+  "confusion_set_en": [
+    "a machine biceps curl",
+    "a machine preacher curl",
+    "a cable triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both elbows anchored on two clearly separated pads and show the two handles extending away from the upper arms; expose the seat, feet, and extension lever so the machine topology is unmistakable."
+}

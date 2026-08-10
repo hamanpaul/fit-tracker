@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a suspended row, specifically the suspension-handle body row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both handles pulled toward the lower ribs from a side-biased three-quarter front view showing the chest-height anchor, two straps, leaned-back body, and elbows behind the torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the body stays straight from head through hips to heels while leaning back, both elbows flex and pull behind the torso with the shoulders retracted, and both feet remain planted on the floor and the torso stays above the ground. Equipment geometry: two separate straps run from one chest-height anchor to two handles, both hands grip the handles close to the lower ribs at the top contraction, and the straps remain taut and angle from the hands up toward the anchor. Load and contact path: The anchor tensions both straps into the handles and hands, while the planted heels resist the backward lean as both elbows draw the body toward the anchor.
+
+Identity cues that must remain visible: two handles close to the lower ribs with both elbows behind the torso, a rigid leaned-back body and both feet planted, and two continuous taut straps leading to one chest-height anchor. The icon must be recognizable as a suspended row within three seconds and must not be confused with a seated cable row, a suspension push-up, and an upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a vertical hanging pull-up or a seated cable row, straight arms at the claimed top contraction, and a floor-supported torso, barbell, or disconnected strap; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the diagonal body and heel contact to identify a suspension row; both handles must be at the lower ribs and both straps must meet one chest-height anchor.

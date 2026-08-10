@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-front-deltoid.png",
+  "image_sha256": "eed4d30211198679d5f58adf074ccc1c877f40cdb2d8ed93be49d1ba52155055",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one upright seated subject from a three-quarter rear-side view, with both straight arms reaching behind the torso in a separated shallow V rather than a horizontal T."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The centered silhouette has one head, torso, two continuous arms ending in distinct hands, two bent legs, and two feet with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulder-to-elbow-to-wrist chains are visibly straight and angled rearward, while the hips, knees, ankles, and feet form a plausible upright seated posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The subject is grounded directly on the plain floor with no barbell, dumbbell, cable, bench, machine, or disconnected apparatus."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear-side body view keeps the rearward arm paths, seated legs, feet, and floor in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and both feet are grounded; both rearward arm paths terminate in clear wrist and hand endpoints that communicate the source's held partner resistance without inventing a second figure."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both rearward arms distinct from the torso and keep both bent legs, knees, and feet readable at full size and in the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner reference's bold rounded black silhouette, featureless circular head, restrained white separation cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the seated base, two separate rearward arms, straight elbows, two knees, and two feet remain legible as one static shoulder-extension stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only a clean monochrome silhouette on a white background; no text, watermark, gradient, shadow, color, or malformed glyph is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear-side shallow-V arms, visibly straight elbows, and wrists behind the shoulder line distinguish this from a pure seated arm lateral hold, seated dumbbell lateral raise, overhead stretch, and shoulder-circle motion."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-seesaw-press",
+  "source_exercise_id": "Kettlebell_Seesaw_Press",
+  "slug": "kettlebell-seesaw-press",
+  "display_name_zh": "壺鈴-交替推舉",
+  "exercise_en": "kettlebell seesaw press",
+  "variant_en": "alternating standing double-kettlebell press",
+  "phase_en": "one kettlebell at overhead lockout while the other remains racked at the opposite shoulder during the alternating transition",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that clearly separates the two kettlebells, one overhead and one at the opposite shoulder, with both feet planted",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted in a stable shoulder-width stance",
+    "one working arm reaches to a straight overhead lockout while the other elbow stays bent under the racked bell",
+    "the two shoulders alternate height without leaning or twisting the trunk"
+  ],
+  "equipment_cues_en": [
+    "exactly two kettlebells are present, with one clearly overhead and one clearly racked at the opposite shoulder",
+    "each bell has its own visible handle and rounded body with a continuous hand contact",
+    "no dumbbell, barbell, cable, or third weight is present"
+  ],
+  "load_path_en": "Each kettlebell loads its own hand, wrist, elbow, and shoulder while the planted feet stabilize the alternating vertical press through the trunk.",
+  "must_show_en": [
+    "two distinct kettlebells in opposing positions",
+    "one locked overhead arm and one opposite-side shoulder rack",
+    "an upright standing base with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "both kettlebells overhead or both bells hanging at the sides",
+    "a single kettlebell, dumbbells, a barbell, or a seated press",
+    "leaning, swinging, or disconnected hands and bells"
+  ],
+  "confusion_set_en": [
+    "a bilateral double-kettlebell strict press",
+    "a single-arm kettlebell press",
+    "an alternating dumbbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the seesaw arrangement explicit: exactly two kettlebells, one overhead and the other visibly racked at the opposite shoulder; keep both feet planted and do not merge the bells."
+}

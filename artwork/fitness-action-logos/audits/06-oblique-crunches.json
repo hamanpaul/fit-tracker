@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-oblique-crunches.png",
+  "image_sha256": "f880a57ba4b03ca03afb1e337d0aea6c3d54250ab92af055456bd50b1ac63705",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:09:00+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現一手扶頭、一掌撐地、雙腳置於低平台、肩部抬起並跨身向對側膝的 oblique crunch；128px仍保留平台與抬軀幹。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，手扶頭與撐地掌各自可辨。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "骨盆與下背受地面支撐，雙膝屈曲、雙腳置於平台，工作肩抬起並向對側膝旋轉，關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一個低平支撐平台承接雙腳，沒有第二平台、機械或額外道具；平台與雙足接觸連續。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、地面、雙腳平台與 cross-body 軀幹在同一三分之四地面視角，平台方向與足部一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "地面承接背骨盆，撐地掌穩定軀幹，雙腳把腿固定在平台，斜肌將工作肩與對側膝拉近。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "扶頭手、撐地掌、雙膝與雙足由白色分隔線/背景分開，跨身肘膝關係沒有被軀幹吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與低平台平面剪影、白底及白色關節分隔符合 batch-06 地板核心動作系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨一手扶頭、一掌撐地、雙腳平台與屈膝抬肩姿勢。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或多餘人物/器械；平台與人體輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "單掌撐地、雙腳平台與 cross-body 肩肘動作區別 standard crunch、bicycle crunch 與 Russian twist。"
+    }
+  }
+}

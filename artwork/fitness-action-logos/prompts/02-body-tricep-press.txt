@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a body tricep press, specifically the standing bodyweight triceps press on a rack bar.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the chest lowered toward the rack bar from a three-quarter front view that shows the leaning body and both hands on the rack bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the body remains one straight line from head through hips to feet, the feet are together and planted behind the rack bar, both elbows flex as the shoulders and chest move toward the bar, and the torso leans forward while the heels stay on the floor. Equipment geometry: a straight rack bar is fixed at chest height, both hands grip the same bar at shoulder width, the rack uprights support the bar independently of the athlete, and the bar stays in front of the chest and clear of the neck. Load and contact path: The bodyweight load travels through both hands and flexed elbows into the fixed rack bar, with both feet providing the counter-support on the floor.
+
+Identity cues that must remain visible: both hands gripping the chest-height rack bar, both elbows flexed with the chest approaching the bar, and the straight leaning body and both feet planted together. The icon must be recognizable as a body tricep press within three seconds and must not be confused with an incline push-up, a bench dip, and a standard push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bench, parallel bars, or an overhead press, a normal vertical push-up with hands on the floor, kneeling, split feet, or a broken hip line, and a bar passing through the body or disconnected rack supports; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the rack bar at chest height in front of the leaning athlete, show both hands and tucked elbows, and preserve one straight body line with feet together behind the bar.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-lying-one-arm-rear-lateral-raise",
+  "source_exercise_id": "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise",
+  "slug": "dumbbell-lying-one-arm-rear-lateral-raise",
+  "display_name_zh": "啞鈴-後側平舉(臥姿單手)",
+  "exercise_en": "dumbbell lying one-arm rear lateral raise",
+  "variant_en": "a chest-down incline-bench rear lateral raise performed with one dumbbell and one supporting hand",
+  "phase_en": "the top raise with the chest supported on a shallow incline, one straight arm extended sideways at shoulder height, and the other hand gripping the bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the chest-down incline bench, one dumbbell arm extended perpendicular to the torso, and the opposite hand bracing the bench",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest rests on a shallow incline bench while the head follows the pad and the torso stays supported",
+    "the working shoulder abducts one nearly straight arm until the dumbbell reaches shoulder height beside the body",
+    "the non-working arm remains bent with its hand gripping the bench for stability"
+  ],
+  "equipment_cues_en": [
+    "one shallow adjustable incline bench supports the chest and abdomen",
+    "exactly one dumbbell is connected to the raised working hand while the other hand contacts the bench",
+    "the raised dumbbell stays outside the torso with no second weight or cable"
+  ],
+  "load_path_en": "The incline pad and supporting hand stabilize the body while the working shoulder lifts one dumbbell laterally through the nearly straight arm.",
+  "must_show_en": [
+    "a chest-down body supported on a shallow incline bench",
+    "one dumbbell raised sideways to shoulder height",
+    "the opposite hand visibly bracing the bench and no second dumbbell"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a chest-supported row, or a standing lateral raise",
+    "a supine or side-lying body with no incline pad",
+    "a bent working elbow pulling the weight to the ribs"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lying rear lateral raise",
+    "a dumbbell incline row",
+    "a side-lying lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep exactly one dumbbell raised perpendicular to the chest-down torso and show the opposite hand gripping the incline bench; do not add a second weight."
+}

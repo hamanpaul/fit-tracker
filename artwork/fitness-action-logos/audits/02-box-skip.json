@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-box-skip.png",
+  "image_sha256": "2b591ac864e850132cac58d83538b95d10f0a4246264c2118e66b0d7fad16af7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one foot planted on the nearest box, the opposite knee driven high, and a sequence of boxes ahead; this is a single-leg box skip rather than a jump."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms, two legs, one planted foot, and one lifted foot are all visible with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The landing knee is flexed over the box, the opposite hip and knee are lifted, the torso is upright, and both arms counterbalance naturally."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Three sturdy boxes have readable top planes, front faces, and stable floor bases with visible gaps forming a forward path."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete and all boxes use one consistent three-quarter-front/depth perspective; the airborne foot does not touch a box."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The landing foot visibly contacts the nearest box top and that box is floor-supported; the opposite foot is clearly off the equipment during the high-knee drive."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white separation between legs, the lifted knee, landing foot, arms, and box tops preserves the one-foot action at full size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the approved black rounded silhouette, white background, restrained separations, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the nearest-box foot contact, raised knee, and multiple-box path remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, arrow, color, shadow, barbell, malformed glyph, or disconnected equipment appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-foot landing plus high opposite knee and spaced boxes separate this from a two-foot box jump, static step-up, or running hurdle."
+    }
+  }
+}

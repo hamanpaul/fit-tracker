@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing hamstring and calf stretch, specifically the strap-assisted straight-front-leg hinge stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static stretch with the straight front leg toes lifted and the strap drawing the foot back from three-quarter side view showing one straight forward leg with raised toes, the bent rear support leg, the forward torso hinge, and one strap running from the foot to the hand. The body must be anatomically coherent and mechanically believable. Body mechanics: the front leg stays straight with the toes lifted off the floor, the rear leg bends slightly and its foot stays planted behind the front foot, the torso leans forward from the hips while the spine remains long, and the front ankle is dorsiflexed as the strap-assisted foot is held toward the shin. Equipment geometry: one belt, band, or rope loops around the front foot, the single strap runs continuously from the foot to one visible hand, and the strap does not become a cable machine or a second implement. Load and contact path: The rear planted leg supports the body while the straight front leg loads the hamstring and calf; the strap transmits the hand pull to the lifted toes.
+
+Identity cues that must remain visible: one straight forward leg with toes visibly lifted, one bent rear support leg and both feet readable, a forward hip hinge with the strap held to the front foot, and one continuous looped strap and its hand contact. The icon must be recognizable as a standing hamstring and calf stretch within three seconds and must not be confused with a standing gastrocnemius calf stretch, a standing toe touch, and a standing leg curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a step-assisted heel stretch with no strap, a seated or lying hamstring stretch, a cable pulley, dumbbell, or barbell, and both knees straight, both toes flat, or a rounded collapse; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one strap looped around the lifted toes of the straight front leg and held by one hand, with the rear knee bent and planted. Keep the forward hinge and strap load path visible; do not substitute a step or machine.

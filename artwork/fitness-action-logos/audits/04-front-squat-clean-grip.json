@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-squat-clean-grip.png",
+  "image_sha256": "1519bd4c94fdd8574495af1b6139a667d92dfc2b90ed9a085ea0de99d43ebe9c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom front-squat position with the loaded bar across the front shoulders, elbows high, and a clearly open clean grip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two bent arms and hands, two bent legs, and two planted feet are complete with no extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed, ankles stay grounded, elbows point high, and wrists and fingers form a mechanically plausible clean grip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar crosses the front shoulders with symmetric plate stacks and a visible shaft; both open hands contact the shaft without a disconnected segment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal squat, bar, collars, plates, and feet share one centered perspective with symmetric end geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests across the front shoulder shelf, the open fingers contact its shaft, and both feet transfer the squat load to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts expose both high elbows, separate open fingertips, bar shaft, plate stacks, knees, and feet without neck penetration."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the owner-reference filled black silhouette, round head, smooth plates, white separation, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the deep squat, front bar, paired plates, high elbows, and open clean-grip fingers remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white only with no text, watermark, color, gradient, shadow, malformed glyph, or unrelated object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The loaded front bar, deep squat, high elbows, and open clean grip distinguish this from a back squat, front rack hold, curl, or overhead press."
+    }
+  }
+}

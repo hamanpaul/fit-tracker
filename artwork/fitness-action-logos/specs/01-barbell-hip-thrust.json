@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-hip-thrust",
+  "source_exercise_id": "Barbell_Hip_Thrust",
+  "slug": "barbell-hip-thrust",
+  "display_name_zh": "槓鈴-臀推",
+  "exercise_en": "barbell hip thrust",
+  "variant_en": "bench-supported barbell hip thrust with a padded bar across the hips",
+  "phase_en": "the top hip-extension position with the shoulder blades on the bench, feet planted, and hips fully elevated",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the bench behind the shoulder blades, padded bar across the hips, bent knees, planted feet, and elevated pelvis",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the shoulder blades rest near the top edge of a bench while the head and upper back stay aligned",
+    "both feet are planted with knees bent and shins near vertical at the top",
+    "the hips extend upward until the shoulders, hips, and knees form a controlled line"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell with a thick pad rests across the front of the hips",
+    "both hands may steady the bar at the sides while the bench supports the upper back",
+    "both plate ends remain clear of the thighs and bench frame"
+  ],
+  "load_path_en": "The bench supports the shoulder blades while the planted feet drive the padded bar through the hips into full extension.",
+  "must_show_en": [
+    "shoulder blades supported on a bench rather than the floor",
+    "a padded barbell directly across the hips at full extension",
+    "both planted feet, bent knees, and a lifted pelvis"
+  ],
+  "must_not_show_en": [
+    "a floor glute bridge, bench press, or bar resting on the chest",
+    "hips on the floor, feet floating, or knees collapsing inward",
+    "the bar passing through the pelvis, abdomen, or bench"
+  ],
+  "confusion_set_en": [
+    "a barbell glute bridge",
+    "a bodyweight hip thrust",
+    "a barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bench-supported shoulder blades and floor-supported feet explicit so this reads as a hip thrust, not a floor bridge: padded bar across the hips, hips fully elevated, knees bent, and shins near vertical."
+}

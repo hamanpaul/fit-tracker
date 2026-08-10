@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-cable-rows",
+  "source_exercise_id": "Seated_Cable_Rows",
+  "slug": "seated-cable-rows",
+  "display_name_zh": "纜繩-划船(坐姿)",
+  "exercise_en": "seated cable rows",
+  "variant_en": "seated low-pulley neutral-grip row",
+  "phase_en": "the finish with the V-bar pulled to the abdomen while the torso stays tall",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated cable-machine view that separates the low pulley, continuous cable, V-bar, seated row rail, foot platform, bent knees, and handle at the abdomen",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with a slight natural arch and the chest lifted",
+    "both elbows pull close alongside the ribs while both hands hold the neutral V-bar",
+    "both knees stay slightly bent and both feet press into the front platform"
+  ],
+  "equipment_cues_en": [
+    "a low pulley housing anchors one continuous cable along the central row rail",
+    "the cable terminates at one compact V-bar held by both hands at the abdomen",
+    "a seat, foot platform, and rail form one connected seated-row machine topology"
+  ],
+  "load_path_en": "Tension runs from the low pulley through the continuous cable and V-bar into both hands and elbows while both feet brace against the platform and the seat supports the pelvis.",
+  "must_show_en": [
+    "a low pulley with a continuous cable ending at a V-bar",
+    "both hands pulling the V-bar to the abdomen with elbows tucked",
+    "a seated row machine with both feet on its front platform"
+  ],
+  "must_not_show_en": [
+    "a lat pulldown, standing cable row, or barbell bent-over row",
+    "a cable disconnected from the pulley or passing through the knees, torso, or hands",
+    "a missing foot platform, seat, V-bar, or second hand"
+  ],
+  "confusion_set_en": [
+    "lat pulldown",
+    "standing cable row",
+    "barbell bent-over row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the low pulley, single cable, V-bar, rail, foot platform, and handle-to-abdomen finish a compact connected topology; do not raise the cable overhead."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-toe-touches.png",
+  "image_sha256": "7576bea71f3fc78cfd28e098453148d14129975b68377cdc3ef2b39ca81409fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an unweighted forward fold from the hips with both hands reaching toward the toes; the 128px reduction retains the toe-touch silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Original pixels show head, torso, two hanging arms/hands, two straight legs, and two planted feet with white separation; all remain readable at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The long back hinges at the hips, knees remain nearly straight, ankles stay stacked over the feet, and no squat or impossible joint angle appears."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment, strap, bench, or support appears in either inspected size; both feet contact the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side/three-quarter fold uses one consistent projection for body and both floor contacts in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight stays through both planted feet while both arms hang toward the toes with no support or external load in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two legs and two hanging arms; the toe-reaching endpoints remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both resolutions match the approved monochrome rounded silhouette, white background, centered square framing, and restrained white separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hip fold, straight legs, planted feet, and two hands reaching down remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, strap, weight, malformed glyphs, or stray marks appear in either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The empty hands and absence of a bar distinguish this from stiff-legged deadlift, strap hamstring stretch, and good morning."
+    }
+  }
+}

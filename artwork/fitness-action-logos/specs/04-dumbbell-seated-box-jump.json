@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-seated-box-jump",
+  "slug": "dumbbell-seated-box-jump",
+  "display_name_zh": "啞鈴-跳箱(坐姿)",
+  "exercise_en": "dumbbell seated box jump",
+  "variant_en": "seated two-foot box jump with a chest-held dumbbell",
+  "phase_en": "early takeoff immediately after leaving the bench",
+  "view_family": "side",
+  "view_description_en": "a clear three-quarter side view that shows the bench behind the hips, the target box ahead of the feet, and both arms and legs without flattening the depth",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips are extending forward from the bench while both knees and ankles drive toward the box",
+    "both feet have just left the floor together and remain clearly separated as the body travels forward",
+    "the torso leans forward from the hips with the head aligned over the braced trunk",
+    "both elbows stay bent and both hands hold the dumbbell close against the center of the chest"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the starting hip position behind the athlete",
+    "a low solid box sits ahead in the jump direction with a visible top landing surface",
+    "one compact dumbbell is held horizontally against the chest by both hands rather than hanging from one side"
+  ],
+  "load_path_en": "The dumbbell is supported by both hands against the chest, the initial body load is supported by the bench and then both feet push the floor through the ankles, knees, and hips before the athlete becomes airborne toward the box.",
+  "must_show_en": [
+    "the bench directly behind the lifting hips at takeoff",
+    "the target box ahead with a distinct top surface",
+    "both feet airborne and both hands visibly contacting the same chest-held dumbbell"
+  ],
+  "must_not_show_en": [
+    "a standing box jump with no bench or seated starting relationship",
+    "one foot landing while the other leg disappears or a single-leg jump",
+    "the dumbbell hanging at one side, floating away from the hands, or being held overhead"
+  ],
+  "confusion_set_en": [
+    "a standing box jump",
+    "a dumbbell goblet squat",
+    "a bench step-up",
+    "a seated vertical jump without a box"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one frozen early-takeoff phase only: the hips are rising from the bench, both feet are just airborne, and the box is clearly ahead. Keep the bench and box on the same floor perspective; do not add motion lines, arrows, scenery, or a second pose.",
+  "source_exercise_id": "Dumbbell_Seated_Box_Jump"
+}

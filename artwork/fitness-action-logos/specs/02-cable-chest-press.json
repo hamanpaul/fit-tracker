@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Chest_Press",
+  "id": "02-cable-chest-press",
+  "slug": "cable-chest-press",
+  "display_name_zh": "纜繩-胸推",
+  "exercise_en": "cable chest press",
+  "variant_en": "seated double-cable chest press",
+  "phase_en": "full-extension contraction with both cable handles together in front of the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated body, both cable paths, and the forward handle convergence",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back supported by a pad",
+    "both feet are planted and the chest stays lifted",
+    "both elbows extend forward from roughly forty-five-degree upper arms",
+    "both shoulders remain retracted while the hands meet at chest height"
+  ],
+  "equipment_cues_en": [
+    "two pulleys sit behind the seat at chest height",
+    "two taut cables run from the pulleys to one handle in each hand",
+    "the handles converge together straight in front of the chest",
+    "the seat and back pad support the athlete without cable intersections"
+  ],
+  "load_path_en": "Each rear pulley loads a taut cable and handle through an extending elbow into the chest, while the seat and back pad support the torso and both feet brace on the floor.",
+  "must_show_en": [
+    "both hands holding two separate cable handles",
+    "the two cables visibly connected from rear pulleys to the hands",
+    "the seated back-supported body with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell, or machine lever replacing the cables",
+    "standing crossover geometry with no seat or back pad",
+    "one cable disconnected or a cable passing through the torso",
+    "overhead pressing or missing hands and feet"
+  ],
+  "confusion_set_en": [
+    "a standing cable crossover",
+    "a seated chest press machine",
+    "a barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both rear pulleys, taut cables, handles, seat, and back pad visible; the handles must meet directly in front of the chest in a seated press rather than a standing crossover."
+}

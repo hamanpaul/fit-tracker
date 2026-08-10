@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a stability-ball leg curl, specifically the supine hip-bridge stability-ball hamstring curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the contracted bridge with both knees flexed and the exercise ball rolled toward the hips from a three-quarter front floor view with a strong side angle showing the shoulders on the floor, raised hips, bent knees, and ball under both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the shoulder blades and upper back stay on the floor while the hips lift into a bridge, both knees flex as the heels draw the ball toward the glutes, and the pelvis remains elevated without arching into a loose back bend. Equipment geometry: one large exercise ball contacts both feet or heels beneath the lower legs, the ball rolls along the floor toward the hips while remaining under the feet, and the ball stays separate from the spine and supports the leg curl rather than the back. Load and contact path: The shoulders and upper back support the elevated body while both feet pull the exercise ball inward and the hamstrings transmit force through the raised hips.
+
+Identity cues that must remain visible: a supine bridge with hips clearly lifted, both feet on one exercise ball with both knees flexed, and the ball visibly rolled toward the hips. The icon must be recognizable as a stability-ball leg curl within three seconds and must not be confused with a slider hamstring curl, a glute bridge, and a stability-ball plank.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the ball under the back or beneath only one foot, both hips resting flat on the floor, and a floor leg curl with no ball or a straight-leg bridge; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the shoulder-blade support, raised hips, and ball-to-both-feet contact as separate readable layers; do not let the ball merge into the pelvis.

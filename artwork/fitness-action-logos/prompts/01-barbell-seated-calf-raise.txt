@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell seated calf raise, specifically the seated barbell calf raise with the forefeet on a raised block.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the balls of both feet on the block and both heels lifted high from a three-quarter front view showing the seated flat bench, raised foot block, forefeet on its edge, lifted heels, and padded barbell across the thighs. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright on a flat bench with both thighs supported, the balls of both feet rest on a raised block while both heels rise into plantarflexion, and the knees remain bent and still while the ankles create the movement. Equipment geometry: a loaded barbell with a pad rests across the upper thighs just above the knees, the raised block supports the forefeet and leaves both heels free to lift, and both plate ends stay outside the legs without touching the bench. Load and contact path: The padded bar loads the thighs while the forefeet press into the block and both ankles raise the heels through the calf contraction.
+
+Identity cues that must remain visible: a seated body on a flat bench with a block under both forefeet, both heels lifted above the block in a synchronized calf raise, and a padded barbell across the thighs above the knees. The icon must be recognizable as a barbell seated calf raise within three seconds and must not be confused with a standing barbell calf raise, a seated leg extension, and a barbell squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing calf raise, leg press, squat, or barbell across the shoulders, heels resting flat with no ankle action, and the bar pressing into the knees, crossing the torso, or missing the pad; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the seated setup unmistakable: flat bench, padded bar above both knees, balls of feet on a raised block, and both heels lifted together; do not place the bar on the shoulders.

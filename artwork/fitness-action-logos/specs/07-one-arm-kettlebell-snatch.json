@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-snatch",
+  "slug": "one-arm-kettlebell-snatch",
+  "source_exercise_id": "One-Arm_Kettlebell_Snatch",
+  "display_name_zh": "壺鈴-抓舉(單手)",
+  "exercise_en": "kettlebell snatch",
+  "variant_en": "one-arm kettlebell snatch",
+  "phase_en": "final overhead lockout after hip and knee extension, with no split stance",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of an extended standing body with one kettlebell locked above one shoulder",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips, knees, and ankles are extended after the upward drive",
+    "one arm is straight overhead while the torso stays tall and both feet remain planted",
+    "the free arm stays separate and the head remains clear behind the loaded forearm"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is received directly overhead in one hand",
+    "the kettlebell handle, wrist, elbow, and shoulder form a continuous vertical path",
+    "the kettlebell is above the shoulder rather than parked at the rack position"
+  ],
+  "load_path_en": "The kettlebell accelerates from between the feet through hip, knee, and ankle extension, then travels through the loaded hand, wrist, elbow, and shoulder to an overhead lockout.",
+  "must_show_en": [
+    "one kettlebell locked overhead in a straight arm",
+    "a fully extended body with both feet planted and no split",
+    "a clear free arm and a head-to-weight gap"
+  ],
+  "must_not_show_en": [
+    "the kettlebell resting at the shoulder rack",
+    "a split stance, two-handed swing, or barbell",
+    "a bent loaded elbow, disconnected hand, or weight behind the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell clean",
+    "a one-arm kettlebell swing",
+    "a one-arm kettlebell jerk",
+    "a one-arm kettlebell push press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the snatch identity come from one continuous floor-to-overhead path implied by a fully extended, non-split body and a straight arm; do not place the kettlebell at the shoulder."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-stance-stiff-legs.png",
+  "image_sha256": "d44f7cdde59ebae1be5baab17059fcf2adb304f6cc0527dbde25d6957e62b5d2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At original and 128px, the athlete hinges deeply with a wide stance, nearly straight legs, and a loaded bar close to the shins."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, connected neutral torso, two straight arms and hands, two legs, and both planted feet remain distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips move far back, knees stay softly unlocked, shins are near vertical, and the back forms a coherent long hinge line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands contact one straight bar close to the legs and both matching plate ends remain attached to the same shaft."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Wide feet, hinged body, bar path, hands, and plate ends use one consistent three-quarter side-leaning projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet load the floor, the straight arms carry the bar, and the close bar-to-shin path supports the hip-hinge load line."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and both legs from the bar while preserving wide foot contacts at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The bold rounded silhouette, featureless head, sparse white separation, and white field match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail retains the wide stance, nearly straight knees, forward hinge, close bar, and both plate ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, disconnected plate, malformed glyph, or extra limb appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Nearly straight legs and hips-back bar hinge distinguish this from a wide squat, sumo deadlift, or bent-over row."
+    }
+  }
+}

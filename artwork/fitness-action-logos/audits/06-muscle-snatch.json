@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-muscle-snatch.png",
+  "image_sha256": "a5916c95ec3b37a9328bca686f70e5f7ce1fa7936036b9b41cfca79b2ca4dab6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現寬握槓鈴、雙臂過頭鎖定、雙腿伸直的 muscle-snatch overhead lockout；128px仍可辨槓與雙側片。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "單一圓頭人體的軀幹、雙臂雙手、雙腿與雙腳完整，沒有接槓深蹲的多餘姿勢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘伸直、軀幹直立、髖膝踝伸展且雙腳穩定站立，沒有 catch squat 或膝再彎。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一根直槓由雙手寬握，兩端各有匹配 plate stack，槓在清楚頭頂上方且無 cable/機架。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、直槓、雙手與兩側對稱片在同一前方略三分之四投影，槓軸平直且不穿頭。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "兩手接觸槓，負荷經鎖定雙肘與肩至直立軀幹，再由雙腳承接地面反力，路徑連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手與槓、雙臂與頭部以白色間隙分開，兩端片與槓柄清楚，未遮蔽頭頸。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色槓鈴/人體平面剪影、白色片層分隔與白底符合 batch-06 自由重量系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨寬握過頭槓、直腿直立軀幹與兩側平衡片。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或斷裂 plate/bar；頭與槓保持白色間隙。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "直腿過頭鎖定與寬握槓鈴區別 full squat snatch、窄握 overhead press 與 high pull。"
+    }
+  }
+}

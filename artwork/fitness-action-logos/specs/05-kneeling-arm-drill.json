@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kneeling-arm-drill",
+  "source_exercise_id": "Kneeling_Arm_Drill",
+  "slug": "kneeling-arm-drill",
+  "display_name_zh": "跪姿手臂操",
+  "exercise_en": "kneeling arm drill",
+  "variant_en": "split-kneeling opposing arm-swing drill",
+  "phase_en": "mid-swing with one foot planted forward, the opposite knee on the floor, and the arms moving in opposing running positions",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front split-kneeling view that shows the forward foot, rear knee, upright trunk, and one arm forward with the other arm back",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one foot is planted forward while the opposite knee rests on the floor in a running split-kneel",
+    "the torso stays tall over the forward heel with the pelvis controlled",
+    "one arm reaches forward and the other swings behind with bent running elbows"
+  ],
+  "equipment_cues_en": [
+    "no equipment or support is present",
+    "both hands are empty and move in opposing arm-swing paths",
+    "the floor is represented only by the grounded front foot and rear knee"
+  ],
+  "load_path_en": "The forward heel and rear knee stabilize the split-kneeling base while the upright trunk coordinates the alternating arm swing.",
+  "must_show_en": [
+    "one forward planted foot and one opposite knee grounded",
+    "an upright torso",
+    "opposing forward-and-back arm positions"
+  ],
+  "must_not_show_en": [
+    "a standing lunge, both knees down, or a sprinter start",
+    "weights, cables, handles, or a hand braced on the floor",
+    "both arms held symmetrically or a seated pose"
+  ],
+  "confusion_set_en": [
+    "a half-kneeling hip flexor stretch",
+    "a forward lunge",
+    "a sprinter start"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the drill identity in the silhouette: one forward foot, the opposite knee down, a tall torso, and clearly opposing running-arm positions with empty hands."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-judo-flip.png",
+  "image_sha256": "fd997f71aa466a2de3100fa72c49a3170f361ef98a356fb01bdaefd309c4c303",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a wide staggered stance, twisted forward torso, both hands pulling one rope diagonally down across the body, and a low pulley; the 128px review preserves the rotated cable crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows one head, curled torso, two arms and hands on the rope, two legs, and two planted feet without extra or missing major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The knees are softly bent, the torso rotates and crunches forward, the hips shift over the wide stance, and both ankles remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one taut continuous rope with braided texture to both hands; the rope path stays diagonal and outside the head and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rotated body, low pulley, rope, and floor share one three-quarter-front perspective with a single coherent diagonal load path."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly meet the rope, the rope meets the low-pulley attachment, and both feet visibly contact the floor in the wide stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two hands around the rope junction, diagonal braided rope, bent limbs, and pulley remain separated enough to read at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved black rounded silhouette, restrained white separation, plain white background, square crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide stance, rotated curl, diagonal rope, and low pulley remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, watermark, malformed rope, or disconnected cable appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide standing twist with both hands on a low-pulley rope distinguishes this from a woodchop, Russian twist, and kneeling cable crunch."
+    }
+  }
+}

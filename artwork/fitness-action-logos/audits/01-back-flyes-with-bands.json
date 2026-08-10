@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-back-flyes-with-bands.png",
+  "image_sha256": "c6b365d28bf290926d0274a3b4f9fb5cba23872be64a13c9625979c96808fd7d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright figure with both straight arms opened laterally at shoulder height, two separate rectangular hand grips, and two taut bands pulling from left and right forward rack anchors."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head connects to the torso, both arms end in separate hands on handles, and both legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders are level, elbows remain extended, arms open laterally to the sides, and the planted hips, knees, and ankles form a stable upright stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two continuous band lines run from separate left and right eyes on the forward rack rail into the corresponding left and right hand loops; each line remains outside the torso and has a visible endpoint at its own grip."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered upright body, horizontal forward rack rail, paired uprights, both side bands, handles, arms, and feet share one coherent front three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both planted feet stabilize the body while each hand visibly resists its own taut band from the forward rack and the shoulder blades draw the straight arms back."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White negative space separates both black band lines from the black torso, while white contours expose both distinct hand loops and both rack anchor eyes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the bold rounded black series silhouette, white separation accents, white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the post, two taut band lines, shoulder-height lateral arms, and planted stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed bands, duplicated handles, or any band segment crossing or entering the torso."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two side-separated bands visibly terminating in hand loops from a forward rack, paired with straight shoulder-height arms, distinguish this from a dumbbell reverse fly, band pull-apart, or lateral raise."
+    }
+  }
+}

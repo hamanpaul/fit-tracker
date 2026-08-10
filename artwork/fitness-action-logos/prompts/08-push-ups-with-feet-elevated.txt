@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a feet-elevated push-up, specifically the bodyweight push-up with both toes on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the chest close to the floor and the feet elevated from a low three-quarter front view that shows the sloping plank, floor hands, flat bench, and both toes contacting its top. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, shoulders, hips, and heels remain in one firm diagonal plank, both elbows flex as the chest approaches the floor, and the hips stay below the shoulder line without collapsing toward the bench. Equipment geometry: both palms press into the floor at the low end of the body, both toes contact the top surface of one stable flat bench, and the bench is a short solid support aligned with the body's sagittal direction. Load and contact path: The hands and the elevated toes form the two support points, with the body load passing through flexed arms while the bench carries both feet above the floor.
+
+Identity cues that must remain visible: both feet visibly planted on the top of the flat bench, both hands on the floor and the chest lowered between them, and a continuous diagonal body line from the head to the elevated heels. The icon must be recognizable as a feet-elevated push-up within three seconds and must not be confused with a standard push-up, an incline push-up, and a pike push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet on the floor or a ball replacing the bench, a kneeling push-up or a sharply folded pike, and a bench passing through the legs or a floating foot contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Give the bench a clear top plane under both toes and keep the athlete in one diagonal plank so the elevated-foot variant is readable immediately.

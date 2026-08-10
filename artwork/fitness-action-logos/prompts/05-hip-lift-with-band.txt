@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a hip lift with band, specifically the supine banded glute bridge.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top of the bridge with the hips fully lifted and the shoulders still on the floor from a clean side view that shows the floor-supported shoulders, bent knees, planted feet, raised hips, and the band crossing the hips. The body must be anatomically coherent and mechanically believable. Body mechanics: the shoulders and upper back remain grounded on the floor, both knees are bent with both feet flat and planted, and the hips rise into a straight shoulder-to-knee bridge line. Equipment geometry: a resistance band lies directly across the hips, the band is tensioned to two fixed anchors outside both sides of the body, and the band stays at the hip crease rather than at the knees. Load and contact path: The anchored band presses down across the hips while the glutes drive the pelvis upward, with force supported by both heels and the grounded shoulders.
+
+Identity cues that must remain visible: the band crossing the raised hips and connecting to both side anchors, both feet planted with bent knees, and shoulders on the floor and hips elevated. The icon must be recognizable as a hip lift with band within three seconds and must not be confused with a bodyweight glute bridge, a barbell hip thrust, and a banded squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bench-supported hip thrust with the shoulders elevated, the band around the knees or disconnected from an anchor, and straight legs, floating feet, or a collapsed low-hip position; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a true floor bridge: shoulders grounded, hips high, and the band visibly pressing across the hip crease between two side anchors.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-piriformis-smr.png",
+  "image_sha256": "7a8eede273bc9f92ca9285edbc8c5b6573e20a7075b5dea5fef6d22df93a4028",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated subject with the pelvis on one horizontal foam roller and one ankle clearly crossed over the opposite knee in figure-four."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, supporting arm, both thighs, crossed ankle, opposite lower leg, and feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain bent, the crossed ankle rests over the opposite knee, and the pelvis shifts laterally while the supporting arm stabilizes the torso."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One cylindrical foam roller sits directly beneath the buttocks and contacts the floor, separate from the crossed ankle, knees, and upper back."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter body, figure-four legs, roller axis, and floor hand/foot contacts share one consistent viewpoint."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis visibly presses into the roller while the opposite foot and supporting hand stabilize the shifted seated position."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep the crossed ankle, opposite knee, roller, supporting arm, and both lower legs distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the bold rounded black pictogram style, circular featureless head, restrained white cuts, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the roller under the pelvis, figure-four crossing, seated torso, and grounded support remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, border, floating roller, fused leg, or malformed glyph appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The roller under the seated buttocks plus figure-four ankle-over-knee distinguishes this from a no-roller stretch, peroneal roll, bridge, and hip-rotation stretch."
+    }
+  }
+}

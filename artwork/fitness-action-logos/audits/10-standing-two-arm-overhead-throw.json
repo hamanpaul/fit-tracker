@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-two-arm-overhead-throw.png",
+  "image_sha256": "b27c845a2afa1627655f38aaa8830979a7bda4a29d935f451bce7753dfa3e9e6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a forward-release follow-through with both arms extended together toward one medicine ball, torso flexed and feet grounded; the 128px view preserves it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, two arms/hands, two bent legs, and two feet are visible in the original and remain separated at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are softly bent, hips and trunk drive the forward release, both shoulders and elbows extend naturally, and no joint is malformed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one plain round medicine ball is separated ahead of the paired hands; no cable, bar, second ball, wall, or partner appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, forward arms, ball, and floor contacts share one consistent projection in both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The paired hands and arms point along one forward ball path while both feet visibly brace the flexed trunk; the path remains clear at 128px."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both extended arms and both feet distinct from the trunk; the single ball is clearly isolated in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels use the approved black rounded silhouette, plain white background, and restrained white separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two-hand forward release, single ball, flexed torso, and grounded stance remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No speed lines, arrows, text, color, scenery, wall, partner, or malformed glyphs appear in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both hands driving one ball from an athletic forward follow-through distinguish this from overhead press, chest pass, and one-arm throw."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-long-bar-row",
+  "slug": "one-arm-long-bar-row",
+  "source_exercise_id": "One-Arm_Long_Bar_Row",
+  "display_name_zh": "槓鈴-長槓划船(單手)",
+  "exercise_en": "landmine barbell row",
+  "variant_en": "one-arm long-bar row",
+  "phase_en": "top contraction with the loaded bar end pulled toward the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a freestanding hip-hinged athlete beside an anchored long bar, with one loaded bar end pulled to the ribs",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "both knees are slightly bent and the hips are pushed back into a stable hinge",
+    "the chest stays lifted and the back remains straight while the body is unsupported",
+    "the loaded elbow flexes behind the torso and the free arm stays separate"
+  ],
+  "equipment_cues_en": [
+    "one long bar pivots from a visible landmine or corner anchor on the floor",
+    "one hand grips the shaft close to the collar while the loaded bar end rises toward the ribs",
+    "the bar enters the image depth from the anchor and carries a single plate-loaded end"
+  ],
+  "load_path_en": "The floor anchor constrains the long bar, and the loaded end transfers through the shaft, one hand, flexed elbow, and shoulder into the hinged torso while both feet support the athlete.",
+  "must_show_en": [
+    "a clear unsupported hip hinge with both feet planted",
+    "one hand pulling the anchored long bar end toward the ribs with the elbow behind the torso",
+    "the visible floor pivot or corner anchor and the bar entering depth"
+  ],
+  "must_not_show_en": [
+    "a free barbell lifted with two hands",
+    "a bench-supported dumbbell row or a landmine press",
+    "a bar passing through the torso or a disconnected anchor"
+  ],
+  "confusion_set_en": [
+    "a bent-over barbell row",
+    "a one-arm dumbbell row",
+    "a Romanian deadlift",
+    "a landmine press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the long-bar identity unmistakable: show one end pivoting from a floor landmine or corner, one hand near the collar, and the loaded elbow pulling that bar end toward the ribs from a freestanding hinge."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hack-squat.png",
+  "image_sha256": "9786ec13cc27c528b3433d491bb986670d645fa526ec8a4a2471c07ced797032",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a deep squat inside a dedicated hack-squat sled with a backrest, shoulder pads, and foot platform."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms, both legs, knees, ankles, and both planted feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is supported, knees and hips flex deeply, shoulders sit under the pads, and both feet stay on the platform."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The sled has a coherent backrest, shoulder pads, angled rails, foot platform, and matching side plate stacks."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete and hack-sled frame, rails, platform, and plates share consistent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back contacts the pad, shoulders contact the pads, both feet contact the platform, and side plates load the sled rails."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head, shoulders, knees, foot platform, rails, and both large plate stacks."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with rounded machine geometry and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the sled backrest, shoulder pads, foot platform, rails, plates, and deep squat remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain crisp black and white shapes only, with no text, watermark, color, gradient, or malformed machine parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The back-supported sled, shoulder pads, angled rails, and side plates distinguish this from a free squat or leg press."
+    }
+  }
+}

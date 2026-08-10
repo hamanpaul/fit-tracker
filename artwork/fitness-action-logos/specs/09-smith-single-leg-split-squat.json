@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-single-leg-split-squat",
+  "slug": "smith-single-leg-split-squat",
+  "source_exercise_id": "Smith_Single-Leg_Split_Squat",
+  "source_index": 78,
+  "batch": 9,
+  "display_name_zh": "機械-分腿蹲(史密斯機單腿)",
+  "exercise_en": "smith single-leg split squat",
+  "variant_en": "rear-foot-elevated Smith-machine split squat",
+  "phase_en": "bottom split squat with the front foot planted under the bar, the front knee and hip flexed, and the rear foot resting on a bench behind the body",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one subject under a Smith bar across the upper back, both hands on the bar, one front foot planted and deeply flexed, and the other leg extended backward with the top of its foot supported on a flat bench",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the front foot remains planted under the bar while the front knee and hip bend deeply",
+    "the rear leg extends backward and the top of the rear foot contacts a flat bench",
+    "the torso stays tall with the head aligned over the front leg",
+    "both hands stabilize the bar across the upper back while the front heel remains grounded"
+  ],
+  "equipment_cues_en": [
+    "one transverse bar with both ends and plates rests across the upper back between two vertical Smith rails",
+    "both hands contact the bar near the shoulders and the rails guide it vertically",
+    "one flat bench is positioned behind the subject and supports only the rear foot"
+  ],
+  "load_path_en": "The Smith-guided bar loads the upper back and both hands while the front foot transfers force through the flexed knee and hip; the rear foot remains supported on the bench for balance.",
+  "must_show_en": [
+    "one front foot planted with a bent working knee and grounded heel",
+    "one rear leg extended backward with the top of its foot visibly on a bench",
+    "one bar across the upper back held by both hands",
+    "both Smith rails and the rear-foot bench in one coherent view"
+  ],
+  "must_not_show_en": [
+    "a pistol squat with the rear leg airborne in front",
+    "both feet on the floor, a forward lunge, or a bilateral squat",
+    "the rear foot on its toes, a bench under the front foot, or a floating bench",
+    "a bar across the throat or front chest, missing hand, or bar through the head"
+  ],
+  "confusion_set_en": [
+    "a Smith machine pistol squat",
+    "a forward lunge",
+    "a Smith machine squat",
+    "a step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rear-foot-elevated distinction unmistakable: one front foot must stay planted under a deeply flexed knee while the opposite leg extends backward and the top of that foot rests on a flat bench. Keep both hands on one bar across the upper back and do not lift the rear foot into a pistol squat."
+}

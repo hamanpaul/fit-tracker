@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cocoons, specifically the supine simultaneous knee tuck and crunch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the contracted tuck with both knees drawn to the chest, pelvis lifted, and shoulders curled forward from a low three-quarter front view from the feet side that exposes both tucked knees, the curled torso, both arms, and the floor contact. The body must be anatomically coherent and mechanically believable. Body mechanics: the back begins from the floor while the pelvis curls upward and the glutes lift, both knees draw toward the chest as the spine flexes into a compact cocoon shape, and both arms sweep forward from overhead toward the tucked knees during the simultaneous crunch. Equipment geometry: no external equipment is used and the floor supports the back and controlled return, and the body remains a single connected silhouette with both knees and both arms separated by white cuts. Load and contact path: Body weight is supported by the floor under the back while the abdominal curl brings the pelvis, knees, shoulders, and arms together in one controlled contraction.
+
+Identity cues that must remain visible: both knees tucked to the chest with the pelvis visibly curled, shoulders lifted in the same crunch as the knee tuck, and both arms reaching toward the knees and the back's floor contact. The icon must be recognizable as a cocoons within three seconds and must not be confused with a reverse crunch, a V-up, and a lying leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: straight legs and arms in the starting position, a V-sit, a single-leg crunch, or a reverse-crunch-only pose, and floating limbs, missing feet, or a standing exercise; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the simultaneous upper-body crunch and pelvis-driven knee tuck read as one compact curl; keep both arms and both knees distinct despite the overlap.

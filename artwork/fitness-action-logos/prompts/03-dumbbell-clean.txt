@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell clean, specifically the a two-dumbbell clean received in a front-rack squat before standing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the receiving catch with both dumbbells at the shoulders, hips and knees flexed, and the feet planted after the pull from a three-quarter front view showing two separate dumbbells racked at the shoulders, a compact receiving squat, and both feet on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees flex to receive the dumbbells while the torso stays tall rather than hinging into a curl, both elbows bend under the shoulders as the hands guide the two weights into a front-rack position, and both feet remain planted at shoulder width and the knees track over the feet. Equipment geometry: two separate dumbbells travel from below the knees into two shoulder-rack positions, each dumbbell handle visibly connects to one hand and each weight rests beside one shoulder, and the dumbbells have no bar connection and are not overhead. Load and contact path: The floor drives both feet, hips, and knees through the pull; the hands receive the two dumbbells at the shoulders while the squat absorbs the catch.
+
+Identity cues that must remain visible: two dumbbells racked at the shoulders with both hand contacts, a compact receiving squat with flexed hips and knees, and both feet planted under the body. The icon must be recognizable as a dumbbell clean within three seconds and must not be confused with a dumbbell snatch, a dumbbell bicep curl, and a barbell clean.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing bicep curl, overhead snatch, or shoulder press, a single dumbbell or a connecting barbell, and straight legs with both weights hanging at the thighs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the two dumbbells visibly arrive at separate shoulder racks in a shallow squat; do not render a curl or overhead catch.

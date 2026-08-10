@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-snatch-from-blocks.png",
+  "image_sha256": "0f722d304ce8883b188d4a3d3d23cf83b2c3b4d412718e44db5dc3facc89e685",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide-grip snatch setup with one loaded barbell resting on two raised blocks before the pull."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two straight arms and hands, both bent legs, and both planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are lowered, the chest is lifted, shoulders sit ahead of the bar, and both arms remain straight with knees flexed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell with matching plates is physically supported at both ends by two equal-height blocks, with both hands on the shaft."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, wide bar axis, plate stacks, two blocks, hands, and feet share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both blocks visibly support the bar before the pull, while the wide-grip hands and straight arms connect the load to the hips, knees, and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, the bar-to-block supports, plate stacks, knees, feet, and the block faces."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, circular head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the two raised blocks, wide barbell, hinged setup, hands, and planted feet remain clearly readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating bar, missing support, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar physically resting on two raised blocks and the visibly wide grip distinguish this from a floor snatch, power clean from blocks, rack pull, and overhead squat."
+    }
+  }
+}

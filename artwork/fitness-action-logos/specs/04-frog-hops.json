@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-frog-hops",
+  "slug": "frog-hops",
+  "display_name_zh": "蛙跳",
+  "exercise_en": "frog hops",
+  "variant_en": "forward frog hop with the hands behind the head",
+  "phase_en": "low forward landing immediately before the next hop",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view that shows the deep squat landing, upright chest, hands behind the head, both feet on the floor, and a clear forward direction",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright over the hips while the head remains lifted and the spine is long",
+    "both hands rest behind the head with both elbows opened to the sides",
+    "both hips and knees are deeply flexed to absorb the landing and both shins angle forward over planted feet",
+    "the two feet are separate on one floor plane with the forward foot slightly ahead of the other"
+  ],
+  "equipment_cues_en": [
+    "no equipment, obstacle, or support is present",
+    "the unobstructed floor extends in front of the athlete to communicate forward hopping"
+  ],
+  "load_path_en": "The forward landing force enters both feet and is absorbed through the ankles, flexed knees, and hips while the upright trunk and hands-behind-head posture remain controlled for the next hop.",
+  "must_show_en": [
+    "a low frog-like landing squat with both feet contacting the floor",
+    "both hands visibly behind the head and both elbows out",
+    "a staggered forward-facing stance and open floor ahead"
+  ],
+  "must_not_show_en": [
+    "a box, cone, hurdle, barbell, or jump rope",
+    "hands on the floor, a quadruped crawl, or an upright walking stride",
+    "one-foot landing, a high vertical tuck, or a seated pose"
+  ],
+  "confusion_set_en": [
+    "a freehand jump squat",
+    "a broad jump",
+    "a bear crawl",
+    "a bodyweight lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one compact forward landing phase: both feet are planted, knees are deeply bent, the chest is upright, and both hands stay behind the head. Do not draw hands on the floor or add a visible obstacle.",
+  "source_exercise_id": "Frog_Hops"
+}

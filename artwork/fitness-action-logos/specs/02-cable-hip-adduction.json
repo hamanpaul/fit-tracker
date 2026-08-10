@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Hip_Adduction",
+  "id": "02-cable-hip-adduction",
+  "slug": "cable-hip-adduction",
+  "display_name_zh": "纜繩-髖內收",
+  "exercise_en": "cable hip adduction",
+  "variant_en": "standing single-leg low-pulley hip adduction",
+  "phase_en": "top contraction with the cuffed leg crossing in front of the stationary leg",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the wide standing stance, low pulley, ankle cuff, and crossing leg path",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the far foot remains planted as the support leg",
+    "the cuffed leg moves across the body's midline in front of the far leg",
+    "the torso remains upright with the hips level",
+    "one hand holds the pulley frame or support bar for balance"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits beside the cuffed leg",
+    "an ankle cuff connects the cuffed ankle to a taut cable",
+    "the cable runs continuously from the low pulley to the ankle cuff",
+    "the support bar or pulley frame stays outside the body"
+  ],
+  "load_path_en": "The low pulley pulls the ankle cuff outward while the inner-thigh contraction brings the cuffed leg across the midline, and the far foot plus supporting hand stabilize the body.",
+  "must_show_en": [
+    "the cuffed leg crossing in front of the planted far leg",
+    "the ankle cuff and taut low-pulley cable",
+    "the upright torso with the far foot planted and one hand on the frame"
+  ],
+  "must_not_show_en": [
+    "the cuffed leg moving away from the midline as a hip abduction",
+    "both feet floating or the ankle cuff disconnected",
+    "a standing lateral raise or a cable crossing the torso",
+    "a missing support foot, hand, or pulley path"
+  ],
+  "confusion_set_en": [
+    "a cable hip abduction",
+    "a standing lateral leg raise",
+    "a cable leg swing"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the cuffed leg moving inward across the stationary leg, with the low pulley and ankle cuff connected; resolve the source instruction's abduction typo in favor of the named hip-adduction movement."
+}

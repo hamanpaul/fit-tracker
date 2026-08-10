@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bodyweight_Walking_Lunge",
+  "id": "02-bodyweight-walking-lunge",
+  "slug": "bodyweight-walking-lunge",
+  "display_name_zh": "徒手弓步蹲(行走)",
+  "exercise_en": "bodyweight walking lunge",
+  "variant_en": "forward alternating walking lunge",
+  "phase_en": "bottom position of a forward lunge with the rear knee nearly touching the ground",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the staggered feet and upright lunge torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front knee is bent over the front foot",
+    "the rear knee descends close to the ground with the rear heel lifted",
+    "the torso remains upright over the staggered hips",
+    "both feet stay planted in a long forward-and-back stance"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the front heel and rear toe provide the two floor contacts",
+    "the hands rest on the hips with no external load"
+  ],
+  "load_path_en": "Bodyweight transfers through the front heel and rear toe into the floor while the upright torso balances over the staggered legs.",
+  "must_show_en": [
+    "one forward foot with its knee over the foot",
+    "the opposite rear knee nearly touching the ground",
+    "both feet and an upright unloaded torso in a staggered stance"
+  ],
+  "must_not_show_en": [
+    "both feet side by side as in a squat",
+    "a barbell, dumbbell, or other external load",
+    "the front knee collapsing far past the foot or the torso folding forward",
+    "a static single-leg balance with the rear leg absent"
+  ],
+  "confusion_set_en": [
+    "a bodyweight squat",
+    "a static split squat",
+    "a step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the walking lunge identity explicit with one long forward step, a front heel, a rear toe, and the rear knee nearly at the floor; keep both hands empty on the hips."
+}

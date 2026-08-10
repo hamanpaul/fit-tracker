@@ -1,6 +1,6 @@
 # Changelog
 
-本專案版號依 hamanpaul project policy v1.0.14 `stage-driven` profile 管理。
+本專案版號依 hamanpaul project policy v1.0.15 `stage-driven` profile 管理。
 格式採 `Keep a Changelog` 精神，結合本 repo policy。
 
 ## [Unreleased]
@@ -26,9 +26,10 @@
   - AndroidManifest.xml 加入 queries 區塊，賦予 Health Connect 套件（com.google.android.apps.healthdata）可見性，並宣告 ViewPermissionUsageActivity 的 activity-alias 註冊，解決 Android 14+ 實機點擊授權沒反應的問題（issue #39）。
 
 ### Changed
+- 動作圖片權利鏈與全離線圖示切換（issue #63）：把 873 張 free-exercise-db 真人縮圖替換成一動作一張的專案生成黑白火柴人／pictogram；移除第三方全尺寸照片 URL、線上載入設定與未使用的照片 dialog。每張來源 PNG 均有 movement contract、deterministic English prompt、11 項 actual-pixel audit 與 SHA-256，建置成 256×256 lossless WebP 後再由 APK manifest 綁定 spec/prompt/audit/source/output hashes。另將 free-exercise-db 限縮為 immutable revision `b0eed061` 的 metadata 來源，加入 source／APK notice、全量 ID/hash gate 與 873 張解碼像素不變量；不改 exercise IDs、Room schema、workout data 或 Garmin payload。（OpenSpec `replace-exercise-photos-with-generated-logos`）
 - 調整動作組數歷史回顧與建議預設值（issue #56）：歷史組數回顧與建議預設值（NewSetDefaults、ExerciseHistoryAgg、ExerciseUsageAgg）統一依據「上次同動作最後一組」（completedAt / setIndex 最大者）的重量與組數，取代歷史最大值 (max/PR)；並擴充相關單元測試。
 - Google Health (Health Connect) 整合 replan 與 UI/設定文案同步（issue #42）：於 `docs/google_health_plan.md` 建立並補齊完整的 Google Health 整合架構與 API/SDK 遷移規劃文件；檢視並更新 `HealthPermissions`、`AppUi`、`SettingsScreen` 等 UI 介面與設定文案為「Google Health (Health Connect)」；新增 `HealthPermissionsTest` 單元測試驗證文案與權限輔助訊息符合規範。
-- Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.14，並啟用 `changelog.d` fragment gate。
+- Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.15，並啟用 `changelog.d` fragment gate。
 - 重訓 CRUD 與設定重置完整化（issues #26/#30）：新增 Workout metadata更新與整筆刪除、Action/Set交易式刪除與 owner/lifecycle檢查、刪後 index壓縮、明確 mutation results，並保持 coroutine cancellation 向上傳播；Compose UI加入 confirmed delete、finished child唯讀、success-only `refreshRevision`、Calendar/Day/Detail即時 reload、地點改名與訓練偏好 reset。SMB reset以 checked encrypted-password clear、metadata clear、tagged/awaited WorkManager cancellation及 worker re-arm鎖完成本機停用，並固定揭露已開始或既有遠端 export不會被召回。無 Room schema、`VERSION`、ExercisePicker、Health Connect或 export payload變更；OpenSpec change `complete-training-crud` 已封存。
 - 重訓動作 picker 探索改善（issues #28/#29）：搜尋框改為固定顯示，任何 family/pattern/history mode 輸入中英文 query 都切換至全庫結果，清空後恢復原 mode 與展開狀態；空 query 預設 7 大系，展開後依「最近 5 個 distinct → M3 §6 建議動作 → 槓鈴 → 啞鈴 → cable → 器械 → 徒手 → 其他」first-match 去重分段，873 筆 bundled 動作皆可達。無 DB schema、assets dataset 或 VERSION 變更；新增 pure catalog/curated-ID tests、Room whitespace search test 與 Compose mode-restore tests。OpenSpec change `2026-07-15-improve-exercise-picker-discovery` 已封存。
 - docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a landmine barbell row, specifically the one-arm long-bar row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the loaded bar end pulled toward the ribs from a three-quarter front view of a freestanding hip-hinged athlete beside an anchored long bar, with one loaded bar end pulled to the ribs. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees are slightly bent and the hips are pushed back into a stable hinge, the chest stays lifted and the back remains straight while the body is unsupported, and the loaded elbow flexes behind the torso and the free arm stays separate. Equipment geometry: one long bar pivots from a visible landmine or corner anchor on the floor, one hand grips the shaft close to the collar while the loaded bar end rises toward the ribs, and the bar enters the image depth from the anchor and carries a single plate-loaded end. Load and contact path: The floor anchor constrains the long bar, and the loaded end transfers through the shaft, one hand, flexed elbow, and shoulder into the hinged torso while both feet support the athlete.
+
+Identity cues that must remain visible: a clear unsupported hip hinge with both feet planted, one hand pulling the anchored long bar end toward the ribs with the elbow behind the torso, and the visible floor pivot or corner anchor and the bar entering depth. The icon must be recognizable as a landmine barbell row within three seconds and must not be confused with a bent-over barbell row, a one-arm dumbbell row, a Romanian deadlift, and a landmine press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free barbell lifted with two hands, a bench-supported dumbbell row or a landmine press, and a bar passing through the torso or a disconnected anchor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the long-bar identity unmistakable: show one end pivoting from a floor landmine or corner, one hand near the collar, and the loaded elbow pulling that bar end toward the ribs from a freestanding hinge.

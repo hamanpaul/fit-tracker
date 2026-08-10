@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-stomach-vacuum.png",
+  "image_sha256": "fe319befe4ad888bc0985b58ed71556147fa03af84de2145a44154739e7017d9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original 1254px image shows a static upright front-facing hold with both hands on the hips and a narrowed waist; the actual 128px image preserves this no-equipment vacuum silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms and elbows, both legs, and both feet are complete and separated in the original and at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine remains vertical, hips and knees are extended, elbows angle outward to the hips, and there is no crunch, side bend, or exaggerated lumbar arch in either inspected size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support is present; both hands visibly contact the hips and the only ground contacts are the two feet in the original and 128px view."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The symmetrical front body, bilateral hands-on-hips pose, legs, and feet share one stable front projection at original and compact resolution."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly carry body weight on the floor while the hands rest on, rather than brace against, the hips; no external load path is introduced."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation leaves both forearms, hands, hips, legs, and feet distinct; the inward waist contour remains visible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px images use the approved bold rounded black silhouette, featureless head, white background, and uncluttered square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright stance, bilateral hands-on-hips cue, and narrowed waist remain legible without relying on text or equipment."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, scenery, weights, support objects, malformed limbs, or glyph-like artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright static front stance with both hands on the hips and no trunk flexion distinguishes the vacuum from a standing pelvic tilt, standing side bend, and abdominal crunch."
+    }
+  }
+}

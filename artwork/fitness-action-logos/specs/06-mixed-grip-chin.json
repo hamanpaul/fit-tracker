@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-mixed-grip-chin",
+  "slug": "mixed-grip-chin",
+  "source_exercise_id": "Mixed_Grip_Chin",
+  "display_name_zh": "引體向上(正反握)",
+  "exercise_en": "mixed-grip chin-up",
+  "variant_en": "top-position mixed-grip chin-up on a straight pull-up bar",
+  "phase_en": "top hold with the chin above the bar, one palm facing forward and the other palm facing the athlete",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly separates both hands on one horizontal bar, the opposite grips, both bent elbows, and the suspended body",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete hangs from the bar with both feet off the ground and the chin above the bar",
+    "both elbows are bent down and back toward the ribs while the torso remains braced",
+    "one hand uses a pronated grip and the other uses a supinated grip, with both wrists separated on the bar"
+  ],
+  "equipment_cues_en": [
+    "one straight horizontal pull-up bar spans between two supports above the athlete",
+    "both hands visibly contact the same bar at separate widths with opposite palm orientations",
+    "the bar supports the complete suspended load and no lower support touches the feet"
+  ],
+  "load_path_en": "The bar carries both hand loads, force travels through the bent elbows and back into the torso, and the body hangs freely without foot support",
+  "must_show_en": [
+    "both hands on one bar with visibly opposite grips",
+    "chin above the bar and both elbows pulling down behind the hands",
+    "both legs hanging free with no foot contact"
+  ],
+  "must_not_show_en": [
+    "two matching overhand or two matching underhand grips",
+    "neutral-grip parallel handles or gymnastic rings",
+    "feet on a platform, a kip swing, or a lat-pulldown seat",
+    "the bar passing through the head or hands"
+  ],
+  "confusion_set_en": [
+    "a standard pull-up",
+    "a standard chin-up",
+    "a neutral-grip pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the mixed grip the dominant cue in an asymmetric three-quarter view: show the two separated hands on one bar with one wrist pronated and the knuckles on top of the bar, the other wrist supinated with the palm wrapping under the bar; offset the shoulders and elbow heights so the opposite grips are visible, with chin above the bar, elbows behind, and feet fully suspended."
+}

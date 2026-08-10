@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-close-grip-concentration-barbell-curl",
+  "source_exercise_id": "Seated_Close-Grip_Concentration_Barbell_Curl",
+  "slug": "seated-close-grip-concentration-barbell-curl",
+  "display_name_zh": "槓鈴-集中彎舉(坐姿窄握)",
+  "exercise_en": "seated close-grip concentration barbell curl",
+  "variant_en": "seated narrow-supinated barbell concentration curl",
+  "phase_en": "the top curl with the short-grip barbell raised toward the shoulders while both upper arms brace against the inner thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the flat bench, wide bent knees, planted feet, close barbell grip, forearms, and upper arms braced on the inner thighs",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits at the bench edge with the torso slightly hinged and both knees spread",
+    "both upper arms brace against the inner thighs while both elbows remain fixed",
+    "both forearms curl together toward the shoulders with the wrists supinated"
+  ],
+  "equipment_cues_en": [
+    "one short straight barbell spans both close palms with a small plate stack at each end",
+    "the bar stays between the thighs and in front of the knees without touching the floor",
+    "the flat bench supports the pelvis while both feet remain planted wide"
+  ],
+  "load_path_en": "The barbell load moves through both supinated hands and fixed elbows while the upper arms brace on the inner thighs and the feet anchor the seated base.",
+  "must_show_en": [
+    "one short loaded barbell held with a close supinated grip",
+    "both upper arms braced against the inner thighs",
+    "a seated bench-edge curl with both feet planted wide"
+  ],
+  "must_not_show_en": [
+    "a standing barbell curl, wide-grip curl, or dumbbell concentration curl",
+    "elbows lifting away from the thighs or the bar passing through the knees",
+    "a bar with one missing plate stack or only one working arm"
+  ],
+  "confusion_set_en": [
+    "standing barbell curl",
+    "dumbbell concentration curl",
+    "seated dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the narrow two-hand barbell and both upper arms visibly pinned to the inner thighs; show both plate stacks and the wide planted-foot bench stance."
+}

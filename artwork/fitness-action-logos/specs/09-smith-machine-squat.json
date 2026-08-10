@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-squat",
+  "slug": "smith-machine-squat",
+  "source_exercise_id": "Smith_Machine_Squat",
+  "source_index": 75,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機深蹲",
+  "exercise_en": "smith machine squat",
+  "variant_en": "bilateral Smith-machine back squat",
+  "phase_en": "bottom squat with the hips below the knees, both feet planted shoulder-width apart, and the guided bar resting across the upper back",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing one subject inside two vertical Smith rails, a transverse bar across the upper back held by both hands, hips below the knees, both knees tracking over planted feet, and the torso upright",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet use a shoulder-width stance with toes slightly turned out",
+    "both knees and hips flex until the hips sit below the knee line",
+    "the back stays straight and the head remains lifted while the torso leans only modestly",
+    "both hands stabilize one bar across the upper back without a front-rack position"
+  ],
+  "equipment_cues_en": [
+    "one loaded transverse bar with both ends and plates travels between two vertical Smith rails",
+    "the bar rests across the upper back below the neck and both hands contact it",
+    "both feet remain clear of the rail bases with a stable floor contact"
+  ],
+  "load_path_en": "The Smith-guided bar loads the upper back and both hands while force travels through both planted feet, flexed knees, and hips into the floor.",
+  "must_show_en": [
+    "both feet planted in a bilateral shoulder-width stance",
+    "hips visibly below both knees at the bottom phase",
+    "one bar across the upper back with both hands and two Smith rails",
+    "an upright straight-backed torso and both bar ends"
+  ],
+  "must_not_show_en": [
+    "a leg press, pistol squat, split stance, or single airborne foot",
+    "a front squat with the bar on the shoulders, behind-back shrug, or deadlift hinge",
+    "heels lifted, knees collapsed inward, bar across the neck, or bar through the head",
+    "a seated posture, missing hand, or floating equipment"
+  ],
+  "confusion_set_en": [
+    "a Smith machine leg press",
+    "a Smith machine pistol squat",
+    "a Smith machine behind-the-back shrug",
+    "a free barbell back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bilateral bottom squat unmistakable: show both feet planted shoulder-width, hips clearly below the knees, both knees flexed, and one bar across the upper back held by both hands between two Smith rails. Do not turn it into a leg press, single-leg squat, or shrug."
+}

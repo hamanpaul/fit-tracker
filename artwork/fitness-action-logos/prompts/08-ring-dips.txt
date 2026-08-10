@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a ring dips, specifically the bottom ring-dip position on suspended gymnastic rings.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with both elbows bent beyond ninety degrees and the torso slightly forward from a three-quarter front suspended view that separates the torso, two bent arms, two hanging rings, overhead straps, and both feet held off the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso leans slightly forward while the head and neck remain connected, both elbows bend back beyond ninety degrees with the hands directly on separate rings, and both knees and feet remain suspended together beneath the pelvis. Equipment geometry: two independent circular rings hang from two vertical straps above the hands, each strap terminates at its own ring without crossing the head or shoulders, and the rings stay at chest level and support the body through both palms. Load and contact path: Body weight enters both palms through the separate rings, travels through the bent elbows and shoulders into the forward-braced torso while the feet remain airborne.
+
+Identity cues that must remain visible: two distinct rings held at chest level by both hands, both elbows deeply bent with the torso lowered between the rings, and two vertical straps and both feet visibly suspended. The icon must be recognizable as a ring dips within three seconds and must not be confused with parallel-bar dips, ring push-ups, and pull-ups.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: parallel dip bars or a straight bar between the hands, feet touching the floor or a bench-assisted dip, and a push-up, pull-up, missing ring, or strap passing through the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two rings visibly independent with one strap per ring; the deep bent elbows and airborne feet must read at thumbnail size.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-sumo-deadlift",
+  "source_exercise_id": "Sumo_Deadlift",
+  "slug": "sumo-deadlift",
+  "display_name_zh": "槓鈴-相撲硬舉",
+  "exercise_en": "sumo deadlift",
+  "variant_en": "barbell sumo deadlift from the floor",
+  "phase_en": "wide-stance setup immediately before the first pull, with the bar on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the very wide stance, hands inside the knees, and the loaded bar across the feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are set very wide with toes turned out and knees tracking outward",
+    "the hips are lowered while the chest stays lifted and the back remains neutral",
+    "both arms hang vertically from the shoulders with hands gripping inside the knees"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell lies on the floor across the middle of both feet",
+    "both hands grip the shaft inside the wide knees",
+    "matching plate stacks and collars share one transverse bar axis"
+  ],
+  "load_path_en": "Both feet press into the floor to extend the knees and hips while the hands connect the body to the bar; the bar remains grounded until the first pull.",
+  "must_show_en": [
+    "the unusually wide turned-out stance",
+    "both hands inside the knees on the grounded bar",
+    "both plate stacks touching the same floor-level bar"
+  ],
+  "must_not_show_en": [
+    "a narrow conventional deadlift stance",
+    "hands outside the knees or a rounded collapsed back",
+    "a bar floating above the floor or passing through the shins"
+  ],
+  "confusion_set_en": [
+    "a conventional deadlift",
+    "a sumo squat",
+    "a wide-stance good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the wide turned-out feet and inside-the-knees grip; the bar must lie on the floor across the feet, not float in front of the shins."
+}

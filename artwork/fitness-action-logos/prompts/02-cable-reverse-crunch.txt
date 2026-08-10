@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable reverse crunch, specifically the supine low-pulley ankle-strap reverse crunch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both knees drawn toward the torso and the hips lifted from the mat from a coherent three-quarter-side view of the supine mat body, bent legs, lifted hips, and low-pulley ankle connection. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies supine on a mat with both hands behind the head, both knees start bent near ninety degrees and draw inward toward the torso, the pelvis curls upward so the hips visibly lift from the floor, and the shoulders and upper back remain supported while the legs move as one unit. Equipment geometry: one low pulley sits in line with the feet beyond the mat, one taut cable connects the low pulley to an ankle strap spanning the ankles, both ankles visibly contact the same strap while the knees stay bent, and the cable follows the leg axis without crossing the torso. Load and contact path: The low pulley loads one taut cable and ankle strap through both ankles into the curling hips and abdominals, while the mat and upper back provide the supine support.
+
+Identity cues that must remain visible: a supine body on a mat with both hands behind the head, both knees pulled inward and the hips lifted in the reverse-crunch phase, and one connected low-pulley cable with an ankle strap contacting both ankles. The icon must be recognizable as a cable reverse crunch within three seconds and must not be confused with a hanging knee raise, a kneeling cable crunch, and a standard floor reverse crunch without a cable.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: shoulders lifting into a standard crunch or sit-up, a hanging knee raise or a cable crunch at the upper body, two unrelated cables, a loose ankle strap, or cable through the torso, and missing mat, hand, knee, ankle, or hip support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the upper back on the mat and lift the hips as both ninety-degree knees curl toward the torso; show one low-pulley cable connected to an ankle strap across both ankles.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-arm-push-up",
+  "slug": "single-arm-push-up",
+  "source_exercise_id": "Single-Arm_Push-Up",
+  "source_index": 39,
+  "batch": 9,
+  "display_name_zh": "徒手-伏地挺身(單手)",
+  "exercise_en": "single-arm push-up",
+  "variant_en": "top right-hand single-arm push-up support",
+  "phase_en": "top one-arm support with the right elbow straight and the left hand held behind the back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing the right palm under the shoulder, a rigid horizontal body, the left hand behind the lower back, and a wide two-foot base",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject supports the body on the right palm directly under the right shoulder and both toes",
+    "the right elbow is fully extended and the head, chest, hips, and heels form one rigid line",
+    "the left hand is visibly tucked behind the lower back rather than on the floor",
+    "the feet are set wider than a normal push-up to counterbalance the one-arm support"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the right palm and both toes are the only floor contacts"
+  ],
+  "load_path_en": "Bodyweight travels from the straight right palm through the right shoulder and rigid trunk into both toes, while the free left hand behind the back removes the second arm support.",
+  "must_show_en": [
+    "one right palm planted directly under the right shoulder",
+    "the straight right elbow and one continuous horizontal torso line",
+    "the left hand clearly behind the lower back",
+    "both toes planted in a wide split base"
+  ],
+  "must_not_show_en": [
+    "the left hand touching the floor or a two-arm push-up",
+    "a side plank on the forearm or a kneeling push-up",
+    "hips sagging or piking away from the rigid line",
+    "a bench, mat apparatus, or other external support"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a one-arm side plank",
+    "a single-arm plank hold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the single right-palm floor contact and the left hand tucked behind the lower back unmistakable; preserve the wide toe base and rigid head-to-heel line so no second arm support is implied."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-tuck-crunch",
+  "source_exercise_id": "Tuck_Crunch",
+  "slug": "tuck-crunch",
+  "display_name_zh": "徒手-屈體捲腹",
+  "exercise_en": "tuck crunch",
+  "variant_en": "supine crossed-ankle tuck crunch",
+  "phase_en": "top crunch with crossed ankles, thighs lifted near perpendicular, and the arms folded across the chest",
+  "view_family": "side",
+  "view_description_en": "a clean side view that exposes the low-back floor contact, crossed ankles, elevated thighs, and curled upper torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and low back stay pressed to the floor while the upper torso curls upward",
+    "the thighs are near perpendicular to the floor and the ankles are visibly crossed",
+    "both forearms are folded across the chest with the head following the torso curl"
+  ],
+  "equipment_cues_en": [
+    "the body rests on a plain exercise mat or floor",
+    "the crossed ankles and lifted legs are unsupported by a bench or apparatus",
+    "no weight, cable, bar, or handle is present"
+  ],
+  "load_path_en": "The floor supports the pelvis and low back while the abdominal contraction curls the ribcage toward the raised thighs; crossed ankles keep the lower legs together.",
+  "must_show_en": [
+    "crossed ankles beneath raised thighs",
+    "arms folded across the chest during the torso crunch",
+    "low-back contact with the mat and a visible upper-body curl"
+  ],
+  "must_not_show_en": [
+    "hands reaching toward straight toes or arms overhead",
+    "a reverse crunch driven by lifting the pelvis off the floor",
+    "uncrossed legs, a bench, or external weights"
+  ],
+  "confusion_set_en": [
+    "a toe-touchers crunch",
+    "a reverse crunch",
+    "a bicycle crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the ankles wrapped across each other and the hands resting on the chest; preserve a clear low-back-to-mat contact patch while the shoulders curl."
+}

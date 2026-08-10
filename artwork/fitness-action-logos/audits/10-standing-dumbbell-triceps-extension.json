@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-triceps-extension.png",
+  "image_sha256": "3067c46d7d345466a9bf4c08c4e634b7670e240dca60a34e9e903599c3cf1783",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing two-hand dumbbell triceps-extension lockout from a rear three-quarter view: one shared dumbbell is overhead, both elbows are close to the head, and both feet are planted; the identity remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows the round head between both arms, torso, both upper limbs with shared hand contact, two legs, and both feet; the 128px reduction retains the silhouette."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms point vertically close to the head and both elbows are extended at the top, with hips, knees, and ankles upright and still in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one shared dumbbell is held by both hands on one vertical load path; there are no separate dumbbells, barbell, cable, or bench."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, shared implement, head gap, arms, torso, and floor contacts share a coherent projection without a view conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hand contacts visibly meet the one dumbbell, the load passes through both extended elbows and shoulders, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep the head opening, both arms, shared handle, dumbbell, legs, and feet readable; no implement crosses the neck or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px image match the approved black rounded silhouette, restrained white anatomy gaps, monochrome equipment, white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px one shared overhead dumbbell, two close arms, head gap, upright trunk, and two feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, stray glyphs, extra weights, malformed limbs, or floating feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One dumbbell shared by both hands with elbows close to the head distinguishes this from a two-dumbbell shoulder press, one-arm extension, or cable extension."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-arm-circles.png",
+  "image_sha256": "b87a3f35533d23225f4e235e9a6df7fd7d719446906bcfce18d93875bcf26a2c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright front-facing figure with both empty arms extended straight sideways at equal shoulder height and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head connects through a short neck to the torso, both straight arms terminate in visible hands, and both legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders are level, both elbows remain extended, the arms are perpendicular to the upright torso, and the hips, knees, and ankles form a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both empty hands end the arm silhouettes without weights, handles, or bands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, front-facing torso, symmetric arms, legs, hands, and two floor contacts share one consistent frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both planted feet support the upright body while the shoulder joints carry equal unloaded lateral arm positions through the T-shaped stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The clean silhouette leaves both lateral arms, hands, shoulder line, leg gap, and foot contacts visibly separated against the white background."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the series with a bold rounded black featureless figure, restrained white separation, white square background, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bilateral shoulder-height T shape, upright body, empty hands, and two planted feet remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, weights, bands, malformed glyphs, duplicated limbs, or asymmetrical generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Equal unloaded arm span and empty hands distinguish this from a dumbbell lateral raise, shoulder press, or jumping jack."
+    }
+  }
+}

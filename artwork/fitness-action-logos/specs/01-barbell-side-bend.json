@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-side-bend",
+  "source_exercise_id": "Barbell_Side_Bend",
+  "slug": "barbell-side-bend",
+  "display_name_zh": "槓鈴-側彎",
+  "exercise_en": "barbell side bend",
+  "variant_en": "standing lateral torso bend with a barbell across the upper back",
+  "phase_en": "the end position with the torso bent laterally to one side while the hips and legs remain stationary",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the bar across the upper shoulders, feet planted, straight legs, and torso visibly bent to one side",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet remain planted shoulder-width apart and the lower body stays still",
+    "the torso bends only sideways from the waist while the head follows the trunk",
+    "both arms stabilize the bar across the upper shoulders without twisting or squatting"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the back of the shoulders slightly below the neck",
+    "both hands hold the bar at each side while both plate ends remain level",
+    "the bar stays supported by the upper back and does not slide toward the head"
+  ],
+  "load_path_en": "The upper-back bar adds lateral load while the planted feet stabilize the hips and the obliques bend the torso to one side.",
+  "must_show_en": [
+    "a loaded barbell across the upper shoulders",
+    "a clear one-sided waist bend with the legs and hips stationary",
+    "both feet planted and no forward or backward squat motion"
+  ],
+  "must_not_show_en": [
+    "a barbell squat, good morning, rotation, or side lunge",
+    "the knees bending, hips shifting, or the torso twisting forward",
+    "the bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell squat",
+    "a dumbbell side bend",
+    "a barbell torso rotation"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the movement purely lateral: feet and hips fixed, torso bends at the waist to one side, head follows the trunk, and the bar remains across the upper shoulders."
+}

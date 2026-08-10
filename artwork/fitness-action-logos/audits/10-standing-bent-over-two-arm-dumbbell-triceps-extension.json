@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-bent-over-two-arm-dumbbell-triceps-extension.png",
+  "image_sha256": "e6d1b72f59ded06b7f59e0f5d3798c0038d6ab42aba03e3571be1b3854684dbd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a nearly horizontal torso with both forearms extended straight behind and two separated dumbbells held at the same level; the two-arm kickback remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and hinged torso connect to two parallel arms and two hand contacts, two bent legs, and two separate planted feet with no missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are softly bent, the back line is long and nearly horizontal, both upper arms stay pinned beside the torso, and both elbows remain fixed as the forearms extend behind."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two complete dumbbells are visible, one attached to each hand; each has a continuous handle and two attached end plates, with the pair separate, parallel, and level."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-side body, parallel arms, two dumbbells, knees, and floor contacts share one consistent projection without floating equipment."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the two dumbbell handles, the fixed upper arms carry the kickback load through the shoulders and hinge, and both feet support the stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the two parallel forearms and dumbbells, while the torso, both knees, lower legs, and both feet remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px asset uses the owner style's bold rounded monochrome silhouette, featureless head, restrained white cuts, plain background, and centered square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hinged torso, two parallel rearward dumbbells, bent knees, and two planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, extra plate, floating handle, or disconnected dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both elbows stay fixed with both dumbbells behind the hips, distinguishing this from a bent-over row, reverse fly, or standing two-dumbbell curl."
+    }
+  }
+}

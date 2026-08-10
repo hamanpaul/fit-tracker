@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-external-rotation",
+  "slug": "external-rotation",
+  "display_name_zh": "啞鈴-外旋",
+  "exercise_en": "external rotation",
+  "variant_en": "side-lying single-arm dumbbell external rotation",
+  "phase_en": "top contraction with the working forearm vertical",
+  "view_family": "side",
+  "view_description_en": "a side view from slightly above the left side that shows the athlete lying on the left side of a flat bench, the right working arm, the dumbbell raised toward the ceiling, the supporting left hand under the head, and both stacked legs",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies on the left side with the head supported by the folded left arm and the torso aligned along the bench",
+    "the right upper arm stays parallel to the torso with the right elbow pinned at the side and flexed to 90 degrees",
+    "the right forearm rotates upward until it is nearly vertical while the right wrist stays neutral",
+    "both knees are softly bent and both legs remain stacked with separate knee and foot contours"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the left side of the torso, pelvis, and stacked legs",
+    "one compact dumbbell is held in the right hand above the right elbow with a continuous hand-to-weight connection",
+    "the right elbow remains in contact with the side of the torso throughout the rotation"
+  ],
+  "load_path_en": "The dumbbell loads the right hand and wrist, rotates through the right forearm around the fixed elbow, and is resisted by the right shoulder while the left side of the body and the bench support the torso and legs.",
+  "must_show_en": [
+    "the right elbow pinned to the torso at a right angle",
+    "the right forearm vertical with the dumbbell clearly held above the wrist",
+    "the flat bench, supporting left hand under the head, and both stacked legs"
+  ],
+  "must_not_show_en": [
+    "the upper arm lifting away from the torso or the elbow sliding forward",
+    "a dumbbell curl, lateral raise, or shoulder abduction with a straight elbow",
+    "a missing supporting arm, fused legs, floating dumbbell, or a standing posture"
+  ],
+  "confusion_set_en": [
+    "a side-lying dumbbell lateral raise",
+    "a dumbbell bicep curl",
+    "a side-lying shoulder abduction",
+    "a cable external rotation"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the top external-rotation phase: keep the right upper arm parallel to the torso, the right elbow fixed at the side, and the right forearm vertical. The bench, supporting hand, and two stacked legs must remain readable.",
+  "source_exercise_id": "External_Rotation"
+}

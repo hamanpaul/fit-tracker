@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-muscle-snatch",
+  "slug": "muscle-snatch",
+  "source_exercise_id": "Muscle_Snatch",
+  "display_name_zh": "槓鈴-肌肉抓舉",
+  "exercise_en": "barbell muscle snatch",
+  "variant_en": "wide-grip barbell muscle snatch from mid-thigh to overhead without a rebend",
+  "phase_en": "overhead lockout after the pull, with the legs straight and the bar balanced over the crown",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the wide barbell grip, straight legs, upright torso, both extended arms, and matching plates on one transverse axis",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands tall after hip, knee, and ankle extension with both feet planted at a stable stance",
+    "both arms are fully extended overhead with a wide grip and the elbows remain locked without a catch squat",
+    "the bar sits above the crown while the torso stays vertical and the knees do not rebend"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is held with both hands in a wide overhand grip above the head",
+    "matching plate stacks are visible on both bar ends along one transverse axis",
+    "the bar remains above and clear of the skull with no cable or machine connection"
+  ],
+  "load_path_en": "The bar transfers through both hands and locked elbows into the shoulders and braced torso, while the earlier leg and hip drive terminates through both feet",
+  "must_show_en": [
+    "both hands on one wide barbell with both arms locked overhead",
+    "straight legs and a tall torso rather than a receiving squat",
+    "both bar ends with balanced plate stacks above a clear head"
+  ],
+  "must_not_show_en": [
+    "a deep catch squat or rebent knees of a squat snatch",
+    "a narrow-grip overhead press with no pull phase",
+    "the bar passing through the head or neck",
+    "unequal plate stacks or a missing arm"
+  ],
+  "confusion_set_en": [
+    "a full squat snatch",
+    "a barbell overhead press",
+    "a barbell high pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make this a muscle snatch lockout: wide grip, both arms straight overhead, both legs straight, no catch squat, and balanced plates on both bar ends above the clear head."
+}

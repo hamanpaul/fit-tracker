@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated calf raise, specifically the seated lever-machine bilateral heel raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with both heels lifted high under the thigh pad from a three-quarter front machine view that separates the seated pad, lower foot platform, toes, raised heels, thigh lever pad, and both hands bracing on the pad. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright with both thighs under the lever pad, both forefeet and toes press into the lower platform while both heels rise together, and both hands rest on top of the lever pad to stabilize the body. Equipment geometry: a seated calf-raise machine has one padded lever across both lower thighs, a lower foot platform supports both forefeet with the heels extending beyond its edge, and the lever pad, seat, frame, and foot platform are visibly connected. Load and contact path: Both toes press into the foot platform and both calves raise the heels against the thigh-pad lever while the seat and hands stabilize the athlete.
+
+Identity cues that must remain visible: both heels elevated above a foot platform edge, a thigh pad pressing across the lower thighs, and both hands bracing on the pad and both toes contacting the platform. The icon must be recognizable as a seated calf raise within three seconds and must not be confused with standing calf raise, seated leg extension, and leg press calf press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing calf raise, leg press, or seated leg extension, heels planted while the knees move, or feet floating away from the platform, and a disconnected lever pad, missing seat, or barbell on the shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the key machine triangle—seat, thigh lever pad, and forefoot platform—with both heels visibly lifted beyond the platform edge; keep both hands on the pad.

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-calf-raise",
+  "source_exercise_id": "Standing_Dumbbell_Calf_Raise",
+  "slug": "standing-dumbbell-calf-raise",
+  "display_name_zh": "啞鈴-提踵(站姿)",
+  "exercise_en": "standing dumbbell calf raise",
+  "variant_en": "double-dumbbell calf raise on a toe block",
+  "phase_en": "top heel-raised contraction with both dumbbells at the sides",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing both dumbbells, both forefeet on a small board, both elevated heels, and the upright body",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both shoulders level and both knees softly unlocked",
+    "both balls of the feet stay on the board while both heels rise together",
+    "both feet remain parallel or slightly turned out and the ankles extend evenly",
+    "both arms hang straight at the sides with the shoulders relaxed"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell hangs from each hand at the sides of the body",
+    "a small two- to three-inch board supports the forefeet and leaves both heels beyond its edge",
+    "both dumbbells, both hand contacts, and the board are clearly separate objects"
+  ],
+  "load_path_en": "The two dumbbells load both hands and shoulders while the upright trunk transfers force through both legs into the forefeet and the extending ankles.",
+  "must_show_en": [
+    "two distinct dumbbells held at the sides",
+    "both forefeet contacting one small board",
+    "both heels visibly elevated above the floor",
+    "both hands, both feet, and the upright standing calf-raise posture"
+  ],
+  "must_not_show_en": [
+    "a barbell, shoulder-pad machine, or leg-press sled",
+    "a deep squat, lunge, or jumping pose",
+    "heels flat on the floor or only one heel raised",
+    "one missing dumbbell or a board mistaken for a squat box"
+  ],
+  "confusion_set_en": [
+    "a standing barbell calf raise",
+    "a standing machine calf raise",
+    "a dumbbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the simple dumbbell setup exactly: one dumbbell in each lowered hand, both forefeet on a small toe board, and both heels high beyond the edge. Keep knees nearly still and the torso upright; do not add a barbell or machine pads."
+}

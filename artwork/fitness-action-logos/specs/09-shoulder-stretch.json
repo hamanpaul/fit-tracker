@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-shoulder-stretch",
+  "slug": "shoulder-stretch",
+  "source_exercise_id": "Shoulder_Stretch",
+  "source_index": 23,
+  "batch": 9,
+  "display_name_zh": "肩伸展",
+  "exercise_en": "shoulder stretch",
+  "variant_en": "standing cross-body left shoulder stretch",
+  "phase_en": "held cross-body stretch with the straight left arm across the chest",
+  "view_family": "front",
+  "view_description_en": "a direct front view of an upright subject with the left arm straight across the chest and the right hand visibly holding the left wrist or forearm",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands or sits upright with the shoulders relaxed and the torso facing forward",
+    "the left arm crosses horizontally in front of the chest with the left elbow straight",
+    "the right hand reaches across to hold the left wrist or forearm and gently draws it inward",
+    "the head stays centered and the ribs do not rotate or side bend"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used; the right hand provides the only stretch contact on the left arm"
+  ],
+  "load_path_en": "The right hand applies a gentle inward pull to the straight left wrist/forearm, transmitting the stretch across the left shoulder while the torso and planted base remain still.",
+  "must_show_en": [
+    "the straight left arm crossing the chest",
+    "the right hand visibly gripping the left wrist or forearm",
+    "relaxed level shoulders and a forward-facing torso",
+    "both arms and their contact point in one readable silhouette"
+  ],
+  "must_not_show_en": [
+    "a bent left elbow or an overhead triceps stretch",
+    "a dumbbell, band, cable, or other equipment",
+    "a head pull or side-neck tilt",
+    "a torso twist or side bend replacing the cross-body hold"
+  ],
+  "confusion_set_en": [
+    "a side wrist pull",
+    "a cross-body triceps stretch",
+    "a side neck stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the right hand-to-left wrist/forearm contact explicit and keep the left elbow straight across the chest; preserve relaxed shoulders so the icon reads as a cross-body shoulder stretch rather than a wrist or neck pull."
+}

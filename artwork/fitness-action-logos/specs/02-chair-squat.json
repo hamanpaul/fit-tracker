@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chair_Squat",
+  "id": "02-chair-squat",
+  "slug": "chair-squat",
+  "display_name_zh": "機械-椅子深蹲",
+  "exercise_en": "chair squat",
+  "variant_en": "rack-guided machine chair squat with the feet forward",
+  "phase_en": "bottom squat position with the guided bar across the upper back, knees deeply flexed, and feet set forward of the bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the machine-guided bar, upper-back contact, forward feet, rack rails, and deep squat body",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete faces forward with the bar resting across the back of the shoulders",
+    "both hands grip the bar outside the shoulders while the torso stays neutral or slightly arched",
+    "both feet stand shoulder width and visibly forward of the bar with toes slightly turned out",
+    "the hips and knees flex below parallel while both heels remain grounded"
+  ],
+  "equipment_cues_en": [
+    "one loaded horizontal bar is fixed to two vertical machine rails behind the athlete",
+    "the bar contacts the upper back behind the neck and both hands contact the same bar",
+    "the rack-guided bar and rails share one machine frame rather than a free barbell path",
+    "the feet are visibly forward of the bar and no separate free-standing chair is required"
+  ],
+  "load_path_en": "The guided bar loads the upper back and both hands, transfers through the braced torso and flexed hips and knees, and reaches the floor through both grounded heels.",
+  "must_show_en": [
+    "a machine-guided bar across the upper back behind the neck",
+    "both hands gripping the bar and both feet planted forward of it",
+    "a deep symmetrical squat with hips and knees flexed below parallel",
+    "two coherent vertical guide rails connecting the bar to the machine"
+  ],
+  "must_not_show_en": [
+    "a free barbell squat with no guide rails or a bar in front-rack position",
+    "the bar passing through the head, neck, or torso",
+    "floating heels, a missing leg, or feet directly under the bar",
+    "a leg press or a seated machine with the body reclined"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a bodyweight chair squat",
+    "a leg press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render the chair squat as a guided machine movement: keep the loaded bar behind the neck on the upper back, show both hands, put both feet clearly forward of the bar, and connect the bar to two vertical rails."
+}

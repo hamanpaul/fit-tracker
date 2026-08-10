@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-dumbbell-bench-press",
+  "slug": "one-arm-dumbbell-bench-press",
+  "source_exercise_id": "One_Arm_Dumbbell_Bench_Press",
+  "display_name_zh": "啞鈴-臥推(單手)",
+  "exercise_en": "dumbbell bench press",
+  "variant_en": "one-arm dumbbell bench press",
+  "phase_en": "top press with one dumbbell directly above the chest and the loaded arm nearly locked",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view of a supine athlete on a flat bench pressing one dumbbell vertically above the chest",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and hips are supported by a flat bench while both feet are planted",
+    "the loaded arm presses vertically above the chest with the palm facing away from the athlete",
+    "the free arm remains separate beside the torso and does not hold a second weight"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in the loaded hand directly above the chest",
+    "the dumbbell handle, wrist, elbow, and shoulder form one pressing path",
+    "the flat bench visibly supports the head, back, and hips without a rack"
+  ],
+  "load_path_en": "The dumbbell load travels through one hand, wrist, elbow, and shoulder into the chest and upper torso while the back and hips transfer support to the bench and both feet contact the floor.",
+  "must_show_en": [
+    "one dumbbell above the chest in one pressing arm",
+    "a flat bench under the supine body and both planted feet",
+    "a separate free arm with no second dumbbell"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, or a floor press with no bench",
+    "a dumbbell lowered beside the chest like a flye",
+    "an overhead press, bench frame through the body, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a two-arm dumbbell bench press",
+    "a one-arm dumbbell floor press",
+    "a one-arm dumbbell flye",
+    "a one-arm overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the flat-bench press unmistakable: show one dumbbell directly over the chest, one straight pressing path, the supine back and hips on a flat bench, and the free arm empty at the side."
+}

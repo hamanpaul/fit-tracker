@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-scaption",
+  "source_exercise_id": "Dumbbell_Scaption",
+  "slug": "dumbbell-scaption",
+  "display_name_zh": "啞鈴-肩胛面平舉",
+  "exercise_en": "dumbbell scaption",
+  "variant_en": "a standing two-dumbbell scaption raised about thirty degrees forward of the frontal plane",
+  "phase_en": "the top raise with both straight arms at shoulder height in a narrow forward-outward V and both thumbs pointing upward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells at shoulder height, both straight arms angled slightly forward from the sides, and thumbs-up handles",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and still while both shoulders raise the straight arms in the scapular plane",
+    "both arms travel about thirty degrees forward from the sides rather than directly sideways or straight ahead",
+    "both elbows stay extended with the thumbs rotated upward and both feet planted"
+  ],
+  "equipment_cues_en": [
+    "two separate light dumbbells connect to both hands at shoulder height",
+    "the handles are held with thumbs-up orientation and no bar joins the weights",
+    "the dumbbells remain in the narrow forward-outward V outside the shoulders"
+  ],
+  "load_path_en": "Both feet stabilize the body while the shoulder blades and deltoids raise the two dumbbells through straight arms in the scapular plane.",
+  "must_show_en": [
+    "two dumbbells at shoulder height with both hand contacts",
+    "straight arms angled forward-outward about thirty degrees from the sides",
+    "thumbs-up grip, upright torso, and both feet grounded"
+  ],
+  "must_not_show_en": [
+    "arms exactly sideways like a lateral raise",
+    "arms straight forward like a front raise or elbows bent like an upright row",
+    "overhead lockout, a barbell, or one missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "a dumbbell front raise",
+    "a dumbbell upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both straight arms in the narrow forward-outward scapular plane with thumbs up; avoid a pure side lateral raise, straight front raise, or bent-elbow upright row."
+}

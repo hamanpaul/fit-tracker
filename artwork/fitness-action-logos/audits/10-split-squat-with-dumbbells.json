@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-split-squat-with-dumbbells.png",
+  "image_sha256": "c6cdc18f3ae6cbb9d580d8148431e23fd1de9f41b9296b009dfcf6ea3c2ca799",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show the bottom of a Bulgarian split squat: the front leg is deeply flexed with its foot planted, the rear foot is elevated on a bench, and two dumbbells hang at the hips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and upright torso connect to two arms and separate dumbbell hand contacts, a deeply flexed front leg, a bent rear leg, and two readable foot endpoints."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front hip and knee are deeply flexed with the knee aligned over the planted foot, while the rear knee lowers and the rear ankle rests naturally on the bench."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One distinct vertical dumbbell hangs from each hand, each handle joins its plate bodies, and the rear foot visibly contacts the top of one stable bench with coherent supports."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, two dumbbells, bench top, bench supports, front floor contact, and elevated rear foot share one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the side dumbbells, body weight visibly transfers through the planted front foot and flexed front leg, and the rear foot receives support from the bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both dumbbells beside the hips, the front knee and shin, the rear lower leg, the bench top, and both foot contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's heavy rounded black silhouette, featureless head, sparse white cuts, plain background, and safe square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the bench, elevated rear foot, planted front foot, low split squat, and two side dumbbells remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome body, dumbbell, and bench geometry with no text, border, gradient, shadow, stray marks, malformed glyphs, or floating rear foot."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear foot-on-bench contact and side-hanging dumbbells distinguish this from a bodyweight split squat, a reverse lunge, or a dumbbell step-up."
+    }
+  }
+}

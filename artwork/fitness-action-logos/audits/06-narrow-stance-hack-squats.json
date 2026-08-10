@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-narrow-stance-hack-squats.png",
+  "image_sha256": "924f1a4171356ea58118c8b51083e84ec454f375ef76f47279b386459a92c7f2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現背靠斜 sled、肩墊承載、深蹲到底、雙腳窄距同一平台的 hack squat；128px仍可辨 sled/平台與低位雙膝。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "單一圓頭人體、軀幹、雙臂雙手、雙腿與雙腳完整；四肢未被機架誤生成。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖膝深屈曲、雙腳落在平台、背貼斜墊且肩位在肩墊下，膝踝鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "可見一個斜背墊、左右肩墊、左右側 handle/手部接觸、單一 foot platform 與兩條 sled rails；各構件不穿身。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、斜墊、肩墊、平台、導軌與 handles 在同一三分之四後側機械透視，軌道方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "肩與背將負荷送入 sled，雙窄距腳透過屈曲髖膝壓平台，平台沿兩軌受約束，接觸連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙膝、雙腳、平台與肩墊由白線分隔；左右手柄接觸可辨，左側雖有前軌疊影仍未吞沒手/柄。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色機械與人體平面剪影、白色結構分隔與白底符合 batch-06 器械系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨深蹲人體、肩墊/斜墊、單平台、窄距雙腳與 rails。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或穿身 rail；平台、墊與導軌輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "肩墊加斜 sled、側 handles 與單平台區別 seated leg press、槓鈴窄蹲及 belt squat。"
+    }
+  }
+}

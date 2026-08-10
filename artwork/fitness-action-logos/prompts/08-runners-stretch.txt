@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a runner's stretch, specifically the hands-supported front-leg hamstring and rear-hip-flexor stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the raised-hip hinge with the front heel planted and both hands on the floor from a three-quarter front floor view that separates the forward leg with a planted heel, rear leg, raised hips, straightening torso, and both hands beside the front foot. The body must be anatomically coherent and mechanically believable. Body mechanics: the front leg reaches forward with the heel grounded and the knee softly extended, the rear leg extends back with the knee lowered or softly bent, and both hands press into the floor beside the front leg while the hips lift. Equipment geometry: the plain floor is the only support surface beneath both hands, the front heel, and the rear foot or knee. Load and contact path: The hands and front heel stabilize the raised-hip stretch while the front hamstring and rear hip flexor lengthen across the split stance.
+
+Identity cues that must remain visible: one front heel clearly planted with the front leg reaching forward, the opposite leg extended behind the hips, and both hands on the floor beside the front leg. The icon must be recognizable as a runner's stretch within three seconds and must not be confused with standing hamstring stretch, deep runner's lunge, and downward-facing dog.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing toe-touch with both feet together, a lunge with both hands lifted, straight legs in a split, or a missing rear leg, and a bench, block, bar, or floating hand contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the front heel, rear leg, raised hips, and two floor hands as the unmistakable runner's-stretch geometry; keep the floor contacts clear.

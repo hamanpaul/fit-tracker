@@ -527,7 +527,6 @@ class TrainingCrudUiTest {
             prefs.setBodyweightKg(81.5)
             prefs.setMet(7.25)
             prefs.setLocations(listOf("自訂場地"))
-            prefs.setOnlineFullImages(true)
         }
         val currentUnit = mutableStateOf(WeightUnit.LB)
 
@@ -557,12 +556,12 @@ class TrainingCrudUiTest {
             assertEquals("5", editableText("training-settings-met"))
             compose.onNodeWithText("自訂場地").assertDoesNotExist()
             compose.onNodeWithText(Locations.DEFAULTS.first()).assertExists()
+            compose.onNodeWithText("線上高解析示範圖").assertDoesNotExist()
             runBlocking {
                 assertEquals(WeightUnit.KG, prefs.weightUnit())
                 assertEquals(0.0, prefs.bodyweightKg(), 0.0)
                 assertEquals(5.0, prefs.met(), 0.0)
                 assertEquals(Locations.DEFAULTS, prefs.locations())
-                assertFalse(prefs.onlineFullImages())
             }
         } finally {
             runBlocking { prefs.resetUserPreferences() }

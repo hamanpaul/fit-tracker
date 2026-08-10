@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-over-floor-press",
+  "slug": "leg-over-floor-press",
+  "source_exercise_id": "Leg-Over_Floor_Press",
+  "display_name_zh": "壺鈴-地板臥推(跨腿)",
+  "exercise_en": "single-arm kettlebell floor press",
+  "variant_en": "single-arm kettlebell floor press with the working leg crossed over",
+  "phase_en": "top lockout with the kettlebell held above the chest and the working leg crossed over the other leg",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view that separates the pressing arm, free arm, crossed legs, and kettlebell",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulders and upper back lie supported on the floor",
+    "one arm is nearly locked out vertically over the chest while the other arm rests out to the side for balance",
+    "the working-side leg crosses over the other bent leg with both feet visibly distinct"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell with a clear handle is held in one hand above the chest",
+    "the kettlebell stays vertically aligned over the pressing wrist, elbow, and shoulder",
+    "the floor supports the shoulders and the free hand provides lateral stability"
+  ],
+  "load_path_en": "The kettlebell load travels through the pressing hand, wrist, elbow, and shoulder into the torso and floor; the crossed legs provide balance rather than equipment support.",
+  "must_show_en": [
+    "one kettlebell handle gripped above the chest",
+    "both arms with the free hand contacting the floor",
+    "the working leg visibly crossed over the other leg with both feet readable"
+  ],
+  "must_not_show_en": [
+    "a barbell or a pair of dumbbells",
+    "the kettlebell beside the shoulder instead of above the chest",
+    "both knees and feet uncrossed in a normal floor press stance",
+    "a standing press or a bridge pose"
+  ],
+  "confusion_set_en": [
+    "a single-arm dumbbell floor press",
+    "a Turkish get-up",
+    "a glute bridge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render exactly one kettlebell and one pressing arm, keep the free arm extended laterally on the floor, and make the crossed-leg balance cue visible without lifting the pelvis."
+}

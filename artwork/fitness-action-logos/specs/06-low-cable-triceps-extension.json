@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-low-cable-triceps-extension",
+  "slug": "low-cable-triceps-extension",
+  "source_exercise_id": "Low_Cable_Triceps_Extension",
+  "display_name_zh": "纜繩-低三頭伸展",
+  "exercise_en": "low cable triceps extension",
+  "variant_en": "supine low-pulley rope triceps extension on a bench",
+  "phase_en": "top extension with both forearms nearly vertical and both elbows fixed above the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the supine bench, the low pulley behind the head, the rope path, and both hands above the chest",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the back and head supported by a flat bench and both feet stable",
+    "both upper arms point upward from the shoulders while both elbows stay near ninety degrees and stationary",
+    "both forearms extend upward as the two rope ends are held in separate hands"
+  ],
+  "equipment_cues_en": [
+    "a low pulley and rope sit at the head end of the bench with a taut cable path to both rope ends",
+    "the rope splits into two visible ends held above the chest by both hands",
+    "the bench supports the torso while the pulley remains outside the head and neck"
+  ],
+  "load_path_en": "Both hands extend the rope ends through the taut low-pulley cable into the weight stack, while the bench and both stable feet support the supine athlete and the elbows remain fixed.",
+  "must_show_en": [
+    "both hands on separate rope ends above the chest",
+    "both fixed elbows with upper arms pointing upward",
+    "the continuous low-pulley-to-rope path beside the head"
+  ],
+  "must_not_show_en": [
+    "a free barbell skullcrusher",
+    "a high pulley above the feet",
+    "elbows flaring or upper arms moving with the forearms",
+    "a cable or rope passing through the head or torso"
+  ],
+  "confusion_set_en": [
+    "a dumbbell skullcrusher",
+    "an overhead cable triceps extension",
+    "a lying cable curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low pulley at the head end and show two distinct rope ends in both hands; the upper arms must stay vertical while only the forearms approach extension."
+}

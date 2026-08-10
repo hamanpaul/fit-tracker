@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up-close-grip.png",
+  "image_sha256": "b25c6eced72ff3e91a3cf4388d2b92633b0aa17e8467c3274738e56d7233dbe7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the bottom of a close-grip incline push-up, with the chest near the elevated edge and both elbows tucked."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, straight body, two separate arms and adjacent hands, two legs, and two floor feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend close to the ribs and each forearm leads to its own hand contact, while the hips stay aligned with the shoulders and heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The two adjacent hand contacts rest on the same connected elevated platform edge with a narrow white separation; no barbell or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, hands, platform, legs, and feet share one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both close-set hands load the elevated edge through the tucked elbows and triceps, and the straight body transfers force to the planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the two neighboring hands, forearms, elbows, platform edge, two legs, and feet at full size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG maintains the black rounded series silhouette, clean white field, centered framing, and minimal separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px reduction retains the adjacent hand pair, tucked elbows, straight incline body, elevated edge, and floor feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, color, malformed hand fusion, or extraneous scene artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The narrow hand pair and tucked elbows distinguish this from generic, medium-grip, or wide incline push-ups and from a floor push-up."
+    }
+  }
+}

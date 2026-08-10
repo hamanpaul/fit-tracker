@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom touch of a back squat to a bench: the flat bench is directly behind the hips, the hips lightly contact its front edge, and the loaded bar rests across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and neck, torso, both arms and hands, both thighs and lower legs, and both planted feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are flexed, heels remain planted, the torso stays braced and upright, and the hips touch the bench without collapsing into a seated rest."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded barbell crosses the upper-back hand contacts and ends in two matching plate-and-sleeve assemblies; the bench is separate behind the hips."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, bench behind the hips, upper-back bar, plates, hands, legs, and feet share a consistent rear-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper-back shoulder shelf, both hands steady it, both feet support the squat, and the bench provides only the controlled depth-touch contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours reveal the bench behind the hips, bent knees, planted feet, upper-back bar, both hand contacts, and both plate ends without hiding the touch point."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use bold rounded black forms, restrained white separation, plain white background, square canvas, and centered composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench behind the hips, squat depth, upper-back bar, bent knees, and planted feet remain readable as a squat-to-bench."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, bench in front, full seated rest, broken bar, missing plate, duplicated limb, or bar through the neck appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible bench contact behind the hips distinguishes this from a free squat, while the upright upper-back bar and planted feet distinguish it from a bench press."
+    }
+  },
+  "image": "01-barbell-squat-to-a-bench.png",
+  "image_sha256": "570a7d8ec5e3b9e5eed507720ba2e06e7d7144ee836e074b4bf87a23667b1799",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

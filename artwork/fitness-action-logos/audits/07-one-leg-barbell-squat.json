@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-leg-barbell-squat.png",
+  "image_sha256": "5cd77fadbdff1133143f359f8aeb5e0d2cd99bc608c4f1c8c83f4392cc0b2cc6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a rear-foot-supported one-leg barbell split squat: one front leg bears the squat and the rear toe rests on a bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two legs, and two feet are readable with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front knee and hip are deeply flexed over the planted front foot, rear leg reaches back to the bench, and the torso stays tall."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A straight barbell with matching plate stacks spans the upper back behind the neck and both hands grip it; a distinct flat bench supports only the rear toe."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear bar axis, both plates, upper-back bar position, front foot, rear toe, and bench share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load transfers through both hands, upper back, upright torso, front hip and knee, planted front foot, and rear toe support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the plates, bar, hands, head, front leg, rear leg, bench, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, barbell plates, bench, white cuts, plain field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar behind the neck, both plates, flexed front leg, rear toe on bench, and tall torso remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, front rack, two-feet floor squat, detached bar, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar-behind-neck and rear-toe-on-bench topology distinguish this from a back squat, pistol squat, unsupported lunge, and reverse lunge."
+    }
+  }
+}

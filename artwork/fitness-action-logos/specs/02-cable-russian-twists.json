@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Russian_Twists",
+  "id": "02-cable-russian-twists",
+  "slug": "cable-russian-twists",
+  "display_name_zh": "纜繩-俄羅斯轉體",
+  "exercise_en": "cable russian twists",
+  "variant_en": "stability-ball middle-pulley cable russian twist",
+  "phase_en": "rotated quarter-turn with the hips elevated, arms extended, and torso turned away from the pulley",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the stability ball, elevated hips, extended arms, and middle-pulley cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies across a stability ball perpendicular to the cable with the hips elevated",
+    "both hands hold the handle together and the arms extend above the chest",
+    "the torso rotates away from the pulley through a quarter turn while the body stays flat from head to knees",
+    "the legs remain grounded with knees bent enough to stabilize the ball"
+  ],
+  "equipment_cues_en": [
+    "one middle pulley sits to the side of the stability ball",
+    "one taut cable connects the pulley to one handle held by both hands",
+    "the hands and handle stay aligned with the pulley while the torso rotates away",
+    "the ball supports the back and the cable remains clear of the body"
+  ],
+  "load_path_en": "The middle pulley loads one taut cable and handle through both hands and extended arms into the rotating trunk, while the stability ball supports the back and the feet stabilize the legs.",
+  "must_show_en": [
+    "the stability ball supporting the back with hips elevated",
+    "both hands on one handle and arms extended above the chest",
+    "the torso visibly rotated away from one middle-pulley cable",
+    "both feet or bent legs grounding the body"
+  ],
+  "must_not_show_en": [
+    "a seated floor Russian twist without a ball",
+    "a standing cable woodchop or kneeling cable crunch",
+    "a slack or disconnected cable, missing ball contact, or body floating from the support"
+  ],
+  "confusion_set_en": [
+    "a standing cable woodchop",
+    "a seated Russian twist",
+    "a kneeling cable crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the stability ball, elevated hips, single handle held by both hands, and quarter-turn away from the middle pulley unmistakable; keep head-to-knees aligned over the ball."
+}

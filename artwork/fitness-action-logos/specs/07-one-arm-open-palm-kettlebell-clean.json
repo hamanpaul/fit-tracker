@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-open-palm-kettlebell-clean",
+  "slug": "one-arm-open-palm-kettlebell-clean",
+  "source_exercise_id": "One-Arm_Open_Palm_Kettlebell_Clean",
+  "display_name_zh": "壺鈴-上膊(單手開掌)",
+  "exercise_en": "kettlebell clean",
+  "variant_en": "one-arm open-palm kettlebell clean",
+  "phase_en": "open-palm catch with the kettlebell ball settled in one open palm at shoulder height after the handle flip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing catch showing one open palm under the kettlebell ball beside one shoulder",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are extended after the pull while both feet remain planted",
+    "the torso is upright and the loaded shoulder and elbow support the catch at one side",
+    "the free arm remains separate and relaxed"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell ball rests visibly on an open loaded palm rather than inside a closed handle grip",
+    "the handle flips above or forward of the ball and remains part of the same kettlebell",
+    "the open hand, wrist, and forearm form a continuous catch path beside the shoulder"
+  ],
+  "load_path_en": "The flipped kettlebell ball settles onto the open palm, transferring force through the wrist, forearm, and shoulder into the upright torso and both planted feet.",
+  "must_show_en": [
+    "one clearly open palm supporting the kettlebell ball",
+    "the kettlebell caught at shoulder height with the handle visible above or forward",
+    "an upright torso, separate free arm, and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a closed handle grip or a conventional shoulder rack catch",
+    "an overhead snatch, a two-handed catch, or a dumbbell",
+    "a kettlebell floating away from the open palm or a deep squat"
+  ],
+  "confusion_set_en": [
+    "a conventional one-arm kettlebell clean",
+    "a one-arm kettlebell snatch",
+    "a kettlebell front raise",
+    "a waiter carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the open-palm identity: show the kettlebell ball visibly resting on one open hand at the shoulder with the handle flipped above it; do not close the hand around the handle or move the weight overhead."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a straddle stretch, specifically the seated wide-leg forward-fold stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the forward-fold hold with both legs extended wide and both hands planted ahead from a three-quarter front view showing the seated pelvis, wide V-shaped legs, forward torso hinge, and both hands on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the pelvis is seated on the floor with both legs extended wide in a V and both knees straight, the torso hinges forward between the legs with a long back, and both hands reach ahead to the floor with the elbows softly extended. Equipment geometry: a plain floor or exercise mat supports the seated pelvis and both hands, both heels and toes remain visible on the floor at the ends of the wide V, and no bench, bar, or external apparatus surrounds the stretch. Load and contact path: Body weight rests through the seated pelvis and extended legs while both hands brace the forward hinge against the floor; no external load is present.
+
+Identity cues that must remain visible: both straight legs opening into a wide V, a seated pelvis and torso folded forward between the legs, and both hands contacting the floor ahead of the body. The icon must be recognizable as a straddle stretch within three seconds and must not be confused with a middle split, a butterfly stretch, and a seated pike stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing wide squat or middle split with no seated pelvis, bent knees and joined feet like a butterfly stretch, and legs together in a seated pike fold or unsupported floating hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the wide V and both floor-contacting hands visible around the forward torso hinge; the seated straddle must not become a standing split or butterfly pose.

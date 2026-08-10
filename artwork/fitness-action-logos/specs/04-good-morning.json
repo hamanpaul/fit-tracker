@@ -1,0 +1,43 @@
+{
+  "id": "04-good-morning",
+  "slug": "good-morning",
+  "display_name_zh": "槓鈴-早安式",
+  "exercise_en": "good morning",
+  "variant_en": "barbell good morning from the low-bar upper-back position",
+  "phase_en": "bottom hip-hinge position with the torso nearly parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the bar across the upper back, hips pushed behind the feet, slightly bent knees, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests across the upper back behind the neck and both hands grip the shaft outside the shoulders",
+    "the hips travel backward while both knees stay only slightly bent and both shins remain nearly vertical",
+    "the spine stays long and neutral with the torso hinged forward rather than rounded or squatted",
+    "both feet remain planted shoulder-width apart with the load centered over the midfoot"
+  ],
+  "equipment_cues_en": [
+    "one straight bar crosses continuously behind the shoulders with both end plates visible in the same three-quarter perspective",
+    "both hands contact the shaft beside the shoulders without the bar touching the neck or head",
+    "the bar, shoulders, hips, knees, and feet share one sagittal hinge path"
+  ],
+  "load_path_en": "The bar presses through the upper-back shelf into the trunk while the hips and hamstrings control the hinge and both feet transfer the floor reaction.",
+  "must_show_en": [
+    "a barbell resting across the upper back behind the neck",
+    "hips pushed far behind slightly bent knees with a near-horizontal torso",
+    "both hands on the bar and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a front-rack bar, deep squat, conventional deadlift from the floor, or bent-over row",
+    "a rounded spine, straight locked knees, bar through the neck, or floating plates",
+    "a bar disconnected from a hand or a mismatched front-view shaft"
+  ],
+  "confusion_set_en": [
+    "a Romanian deadlift",
+    "a conventional deadlift",
+    "a bent-over barbell row",
+    "a barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the low-bar good-morning bottom: the bar stays on the upper back, hips are visibly behind the feet, knees remain softly bent, the torso is nearly parallel to the floor, and both feet stay planted. Keep the shaft behind the neck.",
+  "source_exercise_id": "Good_Morning"
+}

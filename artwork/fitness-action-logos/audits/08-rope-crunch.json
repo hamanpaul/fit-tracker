@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rope-crunch.png",
+  "image_sha256": "f14f96a6e16e7db7e3a80b876a2bf283906c67c6067ec6bbae62dcf73bee5f90",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "f14f96a6e16e7db7e3a80b876a2bf283906c67c6067ec6bbae62dcf73bee5f90",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a kneeling figure curls the torso toward the thighs while both hands hold the two ends of a free-hanging high-pulley attachment beside the head; the pulley, continuous cable, knees, and grounded lower legs are all visible."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "3b7d22c07a400328835f7f1f7331f08e0f4ff41fc4bab2fb712650c3322fb6cb",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: overhead pulley, continuous cable, split attachment, symmetric hands, curled kneeling torso, and grounded knees remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom kneeling high-pulley rope-crunch phase with a pronounced forward spinal curl toward the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected curled head/torso has two arms with separate hand contacts, two knees/shins, and grounded feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend down from the hands beside the head, the spine flexes toward the thighs, and both knees/ankles form a stable kneeling base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley housing anchors one continuous cable to a centered connector and two-ended attachment, with both hands visibly contacting the ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front pulley, cable axis, curled body, hand contacts, and kneeling base share a consistent vertical perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension runs from the pulley through the continuous cable and attachment to both hands while the flexed trunk moves toward the stable knees and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable and attachment remain in front of the shoulders with clear white spacing from the face/neck; both hands, knees, and torso curl are readable without intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black silhouette, restrained white separators, simple pulley, plain background, square framing, and centered composition match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high pulley, straight cable, split hand attachment, kneeling curl, and grounded base remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, cable-through-neck artifact, duplicated limbs, broken pulley, or stray marks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The kneeling spinal curl, hands beside the head, and high pulley with split attachment distinguish this from a kneeling lat pulldown, standing cable crunch, or reverse crunch."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "01-advanced-kettlebell-windmill",
+  "source_exercise_id": "Advanced_Kettlebell_Windmill",
+  "slug": "advanced-kettlebell-windmill",
+  "display_name_zh": "壺鈴-風車(進階)",
+  "exercise_en": "advanced kettlebell windmill",
+  "variant_en": "single-arm overhead kettlebell windmill",
+  "phase_en": "the bottom windmill position with the overhead arm locked out and the torso hinged sideways",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the overhead kettlebell, side hinge, staggered feet, and free hand behind the back",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one arm is fully locked overhead while the torso hinges sideways beneath it",
+    "the hips shift toward the overhead kettlebell and the spine stays long",
+    "both feet are planted and turned outward, with the non-working hand behind the back",
+    "the featureless head, short neck, and upper torso form one solid black connected shape with no separating white outline"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held directly above the locked shoulder by one hand",
+    "the kettlebell handle and bell remain aligned over the supporting shoulder",
+    "no second kettlebell or floor equipment is present"
+  ],
+  "load_path_en": "The overhead hand supports the kettlebell through a locked shoulder while the planted feet and lateral hip hinge stabilize the body beneath the load.",
+  "must_show_en": [
+    "one kettlebell locked vertically overhead",
+    "a pronounced lateral hip hinge with the torso angled away from vertical",
+    "the free hand behind the back and both feet planted at an outward angle",
+    "a solid black head-to-neck-to-torso connection touching both the head and shoulder"
+  ],
+  "must_not_show_en": [
+    "the kettlebell held at the shoulder or hanging at the side",
+    "a forward lunge or ordinary side bend without a hip hinge",
+    "a rounded collapsing spine or a second overhead weight",
+    "a floating head, a detached neck, or a white collar gap around the neck"
+  ],
+  "confusion_set_en": [
+    "a single-arm kettlebell press",
+    "a kettlebell side bend",
+    "a dumbbell windmill"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the continuous line from the overhead kettlebell through the shoulder and hinged torso; keep the free hand behind the back visible as a small separate shape. Render the round head, short neck, and shoulder as one connected solid black silhouette: the thick black neck bridge must touch both the head and torso, with no white separation line, collar ring, gap, or floating head."
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-one-arm-lateral-raise",
+  "slug": "lying-one-arm-lateral-raise",
+  "source_exercise_id": "Lying_One-Arm_Lateral_Raise",
+  "display_name_zh": "啞鈴-側平舉(臥姿單手)",
+  "exercise_en": "lying one-arm lateral raise",
+  "variant_en": "prone one-arm dumbbell lateral raise on a flat bench",
+  "phase_en": "top raise with one dumbbell arm lifted sideways to shoulder height while the chest stays on the bench",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the prone chest on the flat bench, one arm raised laterally with a dumbbell, the free hand holding the bench leg, and both legs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face down with the chest and pelvis supported by a flat bench and both legs extended or braced",
+    "one shoulder abducts so the dumbbell arm rises sideways to roughly shoulder height with a slight elbow bend",
+    "the opposite hand grips a bench leg for stability while the raised arm remains independent and the torso stays still"
+  ],
+  "equipment_cues_en": [
+    "one distinct dumbbell is held in the raised hand with a visible handle-to-hand contact",
+    "the flat bench and one bench leg provide the support contact for the free hand",
+    "no second dumbbell is present and the raised weight remains outside the torso"
+  ],
+  "load_path_en": "The raised hand lifts one dumbbell through the shoulder while the chest and pelvis load the bench, and the free hand braces against the bench leg",
+  "must_show_en": [
+    "one dumbbell in the laterally raised hand at shoulder height",
+    "the opposite hand visibly gripping a bench leg",
+    "the prone torso on the flat bench with both legs complete"
+  ],
+  "must_not_show_en": [
+    "two dumbbells or a barbell",
+    "a seated or standing lateral raise",
+    "a rear-delt raise with both arms",
+    "the raised arm passing through the bench or torso"
+  ],
+  "confusion_set_en": [
+    "a lying rear-delt raise",
+    "a standing lateral raise",
+    "a prone one-arm row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly one dumbbell raised sideways and the opposite hand gripping the bench leg; keep the chest face down and do not add a second weight."
+}

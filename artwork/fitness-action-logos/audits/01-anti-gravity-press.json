@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-anti-gravity-press.png",
+  "image_sha256": "e812c6732381f6ef1568deb302e0f3a5d9557c9c1bdc2a3a2d1ebabda1d26caf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a face-down torso supported on an incline bench with both arms extending one barbell forward in a roughly horizontal press path ahead of the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and neck remain connected to the prone torso, both arms terminate in distinct hands on the bar, and both legs are supported by the bench without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows extend forward with the upper arms parallel to the bench plane, the shoulders remain behind the bar, and the prone hips and legs follow the incline support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands connect to one continuous straight bar with symmetric round end plates, while the incline bench has a separate sloped pad and stable support frame behind the hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-angled prone body, incline bench, horizontal bar, hands, plates, and floor supports use one consistent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands push the bar forward through both extending arms while the chest and abdomen transfer force into the inclined bench and its floor-supported frame."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation accents keep both hands and the bar shaft distinct from the head and bench, and the two plate ends remain readable at opposite sides."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the established bold black pictogram, restrained white separation, plain white background, and square composition with safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel image preserves the inclined prone bench, forward horizontal bar, two hands, and head-behind-bar relationship."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, duplicated bars, bar-through-head artifact, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The face-down incline support and bar pushed forward ahead of the head distinguish this from an incline bench press, pullover, or reverse barbell curl."
+    }
+  }
+}

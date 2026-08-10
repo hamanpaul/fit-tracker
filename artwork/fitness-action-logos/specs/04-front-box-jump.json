@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-box-jump",
+  "slug": "front-box-jump",
+  "display_name_zh": "前跳箱",
+  "exercise_en": "front box jump",
+  "variant_en": "two-foot forward box jump landing",
+  "phase_en": "top landing on the box with both knees bent to absorb impact",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the athlete on top of a clear box, both feet contacting its upper surface, bent knees, forward-facing hips, and arms lifted for balance",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces the box direction with the torso slightly inclined forward and the head above the hips",
+    "both hips and knees are flexed on landing while both ankles dorsiflex to absorb impact",
+    "both feet are separate and fully supported on the top of the box with toes facing forward",
+    "both arms swing forward and upward for balance without touching the box"
+  ],
+  "equipment_cues_en": [
+    "one solid rectangular jump box is directly beneath both feet with a visible top plane and front face",
+    "the box is the only equipment and its edges do not intersect the legs, hands, or torso"
+  ],
+  "load_path_en": "The box top receives both foot contacts while the bent ankles, knees, and hips absorb the forward jump and the arms counterbalance the upright trunk.",
+  "must_show_en": [
+    "both feet landing on the top surface of the box",
+    "bent knees and hips in the impact-absorbing landing phase",
+    "a distinct box with a top plane and front face"
+  ],
+  "must_not_show_en": [
+    "a box beside the athlete, a step-up with one planted foot, or a bar/bench",
+    "both feet on the floor, a seated box squat, or a vertical jump with no target",
+    "feet passing through the box, a floating box, or extra platforms"
+  ],
+  "confusion_set_en": [
+    "a freehand jump squat",
+    "a dumbbell seated box jump",
+    "a step-up",
+    "a broad jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the landing on top of one box: both feet must visibly contact the same top plane, both knees must be bent, and the rectangular box front face must remain readable beneath them. Do not show a takeoff with no box contact.",
+  "source_exercise_id": "Front_Box_Jump"
+}

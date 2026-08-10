@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-standing-long-jump.png",
+  "image_sha256": "9c46a781e1ce1fee64b6bb950b7f186cb24d2bd755daac3ef0974b4e2b090b61",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a single subject airborne in a long rightward flight, with both arms reaching forward and both legs extended apart without floor contact."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two forward arms, two separated legs, and both feet are visible with no missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hip, knee, and ankle chains extend in the direction of travel; the torso is elongated and the arms reach forward with plausible shoulder and elbow alignment."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or obstacle appears; the white floor region below the subject leaves both feet clearly unsupported in flight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body and separated airborne limbs use one coherent horizontal flight projection with no added object in another view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The extended body and forward arms show rightward momentum while neither foot contacts the floor, matching the airborne phase before landing."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the two arms, torso, two legs, and feet at full size; both airborne feet remain distinct at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same bold rounded black silhouette, featureless head, white background, and restrained separation treatment as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the airborne horizontal body line, forward arms, separated legs, and absent floor contact remain immediately visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black-and-white geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The long horizontal airborne flight with both feet off the floor distinguishes this from a side hop-sprint, skater jump, or forward standing broad jump."
+    }
+  }
+}

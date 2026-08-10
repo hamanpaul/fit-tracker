@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-kettlebell-jerk",
+  "source_exercise_id": "Double_Kettlebell_Jerk",
+  "slug": "double-kettlebell-jerk",
+  "display_name_zh": "壺鈴-雙上挺",
+  "exercise_en": "double kettlebell jerk",
+  "variant_en": "a two-kettlebell split jerk captured at overhead lockout after the drive",
+  "phase_en": "the split-catch lockout with both kettlebells overhead, arms extended, and one foot forward and one foot back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing two kettlebells overhead, straight arms, an upright trunk, and the unmistakable front-back split stance",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both kettlebells start from the rack path and are locked overhead with the torso upright",
+    "the feet return in a clear split stance with one foot forward and the other foot back, knees softly bent for the catch",
+    "both elbows extend fully while each wrist remains under its kettlebell handle"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebell bodies and handles are held overhead, one in each hand",
+    "the kettlebells remain above the shoulders without a connecting bar",
+    "both feet are visible in a front-back split on the floor"
+  ],
+  "load_path_en": "The dip and leg drive propel both kettlebells from the shoulders to the overhead hands; the split feet absorb and stabilize the overhead load.",
+  "must_show_en": [
+    "two kettlebells at overhead lockout with both hands gripping the handles",
+    "one foot clearly forward and one clearly back in the split catch",
+    "straight arms and an upright torso"
+  ],
+  "must_not_show_en": [
+    "feet parallel as in a push press",
+    "kettlebells resting at the shoulders, a strict press, or a barbell jerk",
+    "a split squat with no overhead weights or one missing kettlebell"
+  ],
+  "confusion_set_en": [
+    "a double kettlebell push press",
+    "a strict double-kettlebell press",
+    "a double kettlebell snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the front-back split stance the key discriminator from a push press; keep both overhead kettlebells separate and fully connected to the hands."
+}

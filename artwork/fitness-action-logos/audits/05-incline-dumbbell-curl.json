@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-dumbbell-curl.png",
+  "image_sha256": "44159a7e3f065c59a096ed361413aad133c2948babc07bb9501dd05854f0f5e5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the contracted top of an incline dumbbell curl, with the athlete supported by an inclined back pad, both elbows flexed, and both dumbbells near shoulder height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso, two upper arms and forearms with hands, two legs, and two planted feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain behind the torso along the incline support while the elbows flex the forearms toward the shoulders; the knees and feet remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One distinct dumbbell is held in each hand near shoulder height, and the incline bench has one connected pad and support frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supported body, incline bench, paired dumbbells, bent arms, legs, and floor feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand grips one dumbbell, the forearms load fixed elbows and biceps, the back contacts the incline pad, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both dumbbells and hand contacts, the two stationary upper-arm paths behind the torso, the incline pad, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses a centered black rounded pictogram on a plain white square with the same restrained white separation and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the incline bench, both upper arms behind the torso, two bent curl paths, shoulder-height dumbbells, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, colored pixels, malformed glyphs, or duplicated dumbbell artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline-supported body with upper arms behind the torso and two shoulder-height dumbbells distinguishes this from a seated upright curl, hammer curl, or incline press."
+    }
+  }
+}

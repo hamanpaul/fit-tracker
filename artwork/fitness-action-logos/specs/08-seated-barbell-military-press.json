@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-barbell-military-press",
+  "source_exercise_id": "Seated_Barbell_Military_Press",
+  "slug": "seated-barbell-military-press",
+  "display_name_zh": "槓鈴-軍事推舉(坐姿)",
+  "exercise_en": "seated barbell military press",
+  "variant_en": "seated strict overhead barbell press",
+  "phase_en": "the top lockout with the loaded bar held overhead slightly in front of the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that shows both barbell ends, the back-supported bench, straight arms, clear head-to-bar spacing, and both feet on the floor",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright against the bench back with the head and neck stacked",
+    "both elbows and wrists are extended above the shoulders with palms facing forward",
+    "both feet stay planted symmetrically while the hips remain on the seat"
+  ],
+  "equipment_cues_en": [
+    "one straight loaded barbell spans both hands with a visible plate stack at each end",
+    "a supported military-press bench has a vertical back pad behind the torso",
+    "the bar travels in front of the head with a clear white gap from the crown and neck"
+  ],
+  "load_path_en": "The barbell load travels from both hands through stacked wrists, elbows, shoulders, and braced torso into the bench and planted feet.",
+  "must_show_en": [
+    "a loaded barbell locked overhead in both hands",
+    "a seated back-supported posture with both feet grounded",
+    "the bar clearly in front of and above the head rather than through it"
+  ],
+  "must_not_show_en": [
+    "a standing press, behind-neck press, or barbell resting on the neck",
+    "a bar passing through the head, throat, hands, or elbows",
+    "missing plates, a bent bar, or a bench without back support"
+  ],
+  "confusion_set_en": [
+    "seated dumbbell press",
+    "behind-neck press",
+    "incline bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the loaded bar's two clear plate stacks, seated back pad, straight overhead arms, and a generous white head-to-bar gap; keep the bar in front of the face."
+}

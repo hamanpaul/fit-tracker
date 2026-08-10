@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rope-jumping",
+  "source_exercise_id": "Rope_Jumping",
+  "slug": "rope-jumping",
+  "display_name_zh": "跳繩",
+  "exercise_en": "rope jumping",
+  "variant_en": "airborne two-hand jump-rope rotation",
+  "phase_en": "the mid-air jump with the rope arcing overhead and under both feet",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front airborne view that separates both handles, the continuous rope loop, bent elbows, together feet, and the plain floor below",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the head and neck aligned",
+    "both elbows remain softly bent at the sides while both hands turn the handles",
+    "both feet are together and clearly airborne above the rope's lower arc"
+  ],
+  "equipment_cues_en": [
+    "one continuous jump rope connects both hand grips in a loop over the head and under the feet",
+    "the rope has two distinct handles held by both hands",
+    "the lower rope arc stays below the suspended feet without crossing the body"
+  ],
+  "load_path_en": "Both hands rotate the continuous rope while the airborne body clears its lower arc with a small coordinated jump from both feet.",
+  "must_show_en": [
+    "two distinct handles in both hands",
+    "one continuous rope arc overhead and under the feet",
+    "both feet visibly airborne together"
+  ],
+  "must_not_show_en": [
+    "a broken rope, one-handed swing, or rope crossing the neck or torso",
+    "feet touching the rope or floor during the airborne phase",
+    "a rocket jump without a rope"
+  ],
+  "confusion_set_en": [
+    "rocket jump",
+    "jumping jack",
+    "high-knee jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clean loop that visibly passes over the head and under both airborne feet; keep both handles and the rope continuous at thumbnail size."
+}

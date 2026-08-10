@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Over_One-Arm_Long_Bar_Row",
+  "id": "02-bent-over-one-arm-long-bar-row",
+  "slug": "bent-over-one-arm-long-bar-row",
+  "display_name_zh": "槓鈴-長槓划船(俯身單手)",
+  "exercise_en": "bent-over one-arm long-bar row",
+  "variant_en": "single-arm anchored long-bar row",
+  "phase_en": "top contraction with the weighted plates touching the lower chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the anchored bar running toward the athlete",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the torso is hinged close to parallel with the floor",
+    "both knees are slightly bent and both feet are planted",
+    "the working elbow stays close and pulls behind the torso",
+    "one free hand braces on the same-side knee"
+  ],
+  "equipment_cues_en": [
+    "one end of a straight Olympic bar is fixed in a corner or against a heavy floor stop",
+    "weight plates are loaded only on the free end of the bar",
+    "the working hand grips the bar just behind the loaded plates",
+    "the bar travels toward the lower chest without touching the floor"
+  ],
+  "load_path_en": "The loaded bar end transfers force through the working hand and bent elbow into the upper back, while the bracing hand, hinged hips, and planted feet stabilize the anchored bar system.",
+  "must_show_en": [
+    "one hand gripping the loaded end of the anchored bar",
+    "the opposite hand braced on the knee",
+    "the elbow pulled behind the torso with plates at the lower chest"
+  ],
+  "must_not_show_en": [
+    "two hands gripping the bar",
+    "a free barbell with both ends lifted from the floor",
+    "the plates resting on the floor or the bar floating disconnected from its anchor",
+    "an upright torso or a straight-arm hinge"
+  ],
+  "confusion_set_en": [
+    "a two-arm long-bar row",
+    "a one-arm dumbbell row",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show only one working hand on the bar and keep the other hand visibly on the knee; retain the fixed far end and the single loaded end so this cannot read as a free barbell row."
+}

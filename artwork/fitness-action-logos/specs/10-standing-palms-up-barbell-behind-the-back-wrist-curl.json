@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-palms-up-barbell-behind-the-back-wrist-curl",
+  "source_exercise_id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+  "slug": "standing-palms-up-barbell-behind-the-back-wrist-curl",
+  "display_name_zh": "槓鈴-背後腕彎舉(站姿掌心朝上)",
+  "exercise_en": "standing palms-up barbell behind-the-back wrist curl",
+  "variant_en": "behind-the-back barbell wrist curl",
+  "phase_en": "top wrist-flexion position with the barbell raised behind the glutes and the forearms stationary",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the barbell behind the glutes, both straight arms reaching back, both hands on the shaft, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart and the gaze forward",
+    "both elbows remain straight and the upper arms stay close to the sides",
+    "only the wrists flex to lift the barbell behind the glutes toward the ceiling",
+    "the hips, knees, ankles, and shoulders remain still without a shrug or hinge"
+  ],
+  "equipment_cues_en": [
+    "one barbell is held behind the glutes by both hands at shoulder width",
+    "both end sleeves and symmetric plate stacks remain visible on the same transverse shaft",
+    "the bar stays behind the body with no rack, front-rack position, or cable"
+  ],
+  "load_path_en": "The barbell loads both hand and wrist contacts behind the glutes while the forearms and elbows stay fixed; body weight transfers through both planted feet.",
+  "must_show_en": [
+    "one barbell clearly behind the glutes with both plate stacks",
+    "both hand contacts and straight stationary forearms",
+    "the wrists visibly curled upward while the elbows remain fixed",
+    "both feet and the upright rear-facing posture"
+  ],
+  "must_not_show_en": [
+    "a front barbell curl or behind-neck press",
+    "a shrug, row, hip hinge, or elbow-driven curl",
+    "dumbbells, a cable, or a missing barbell end",
+    "a seated, lunge, split, or bent-over stance"
+  ],
+  "confusion_set_en": [
+    "a standing barbell wrist curl",
+    "a standing barbell shrug",
+    "a standing barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the behind-the-back wrist-curl topology explicit: the full barbell sits behind the glutes, both elbows stay straight and still, and only the wrists lift the shaft. Do not move the bar to the front or shoulders."
+}

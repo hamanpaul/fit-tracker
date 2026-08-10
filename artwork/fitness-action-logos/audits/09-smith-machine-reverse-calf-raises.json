@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-reverse-calf-raises.png",
+  "image_sha256": "1d8bf549bf3f72acf69b1a58f044b1116e0cfc8d4799271c048fe330646342c4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show the reverse calf position: both heels stay on one raised block while both forefeet/toes lift upward beyond its front edge under an upper-back Smith bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both bent arms/hands on the bar, both slightly bent legs, and two distinct feet share the same platform without missing limb anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain slightly flexed and stationary, while each ankle has a visible upward-curved forefoot/toe profile with the heels anchored on the block."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One raised platform has a visible front edge below both feet; one bar with both ends rests across the upper back between two Smith rails, with both hands stabilizing it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter-rear view keeps both rails, bar ends, upper-back contact, shared platform, and bilateral feet in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the heels contacting the raised platform while the forefeet lift through both ankles; the upper-back bar and hands provide balance rather than a front-chest press path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White outlines separate both shoes from the platform edge and each other, while the bar, hands, knees, and rails remain visible at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, white background, centered square, and consistent Smith rail/bar styling."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shared raised block, two elevated toe profiles, heels-on-block contact, upright torso, and Smith rails remain discernible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome silhouette and equipment geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shared block with heels down and forefeet lifted differentiates this from a conventional Smith calf raise, bodyweight reverse raise, seated reverse raise, or squat."
+    }
+  }
+}

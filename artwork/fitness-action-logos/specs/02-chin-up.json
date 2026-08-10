@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chin-Up",
+  "id": "02-chin-up",
+  "slug": "chin-up",
+  "display_name_zh": "反握引體向上",
+  "exercise_en": "chin-up",
+  "variant_en": "close-grip supinated chin-up at the top position",
+  "phase_en": "top contraction with the chin near the pull-up bar, elbows pulled down close to the torso, and feet suspended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the suspended body, close underhand grips, pull-up bar, and bent elbows",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete hangs from the bar with both hands in a narrow underhand grip and the palms facing the torso",
+    "the chin rises to the level of the bar while both elbows pull down close to the ribs",
+    "the torso stays mostly straight with a slight controlled lower-back curve",
+    "both legs remain together and suspended with no foot support"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar connects coherently to two upright supports",
+    "both hands visibly wrap the same bar with a close supinated grip",
+    "the bar remains above and clear of the head and neck at the top position",
+    "the feet stay below the bar without contacting the floor or a platform"
+  ],
+  "load_path_en": "The bar loads both supinated hand grips, elbows, and shoulders while the torso and suspended legs remain below the bar with no ground contact.",
+  "must_show_en": [
+    "both hands gripping one bar with palms facing the athlete",
+    "the chin at or just below bar height and both elbows pulled down close",
+    "a clearly suspended body with both feet off the floor",
+    "two coherent bar supports without the bar crossing the head or neck"
+  ],
+  "must_not_show_en": [
+    "an overhand pull-up, a dead hang with straight elbows, or a dip",
+    "feet touching the floor, a step, or a machine seat",
+    "the bar passing through the head, neck, or hands",
+    "a wide grip, one-arm pull, or missing hand contact"
+  ],
+  "confusion_set_en": [
+    "a pull-up",
+    "a dead hang",
+    "a lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the underhand chin-up unmistakable: both close supinated hands wrap the bar, the chin reaches bar height, both elbows pull down beside the ribs, and both feet hang free."
+}

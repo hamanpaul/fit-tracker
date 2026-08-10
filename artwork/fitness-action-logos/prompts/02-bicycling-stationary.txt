@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a stationary bicycling, specifically the upright stationary exercise bike.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the seated mid-pedal position with one crank forward from a clean side view of a fixed exercise bicycle and rider. The body must be anatomically coherent and mechanically believable. Body mechanics: the rider sits upright on the saddle, both hands hold the exercise-bike handlebar, one knee is bent over a forward pedal and the other leg extends toward the opposite pedal, and both feet stay connected to the two pedals. Equipment geometry: a fixed exercise-bike frame rests on a broad floor base, the saddle supports the rider above a compact flywheel or crank housing, a handlebar and small console rise in front of the rider, and both pedals connect to the crank housing and the rider's feet. Load and contact path: The rider's hands and pelvis contact the fixed bicycle while both feet transfer pedaling force through the pedals and crank housing into the floor-supported frame.
+
+Identity cues that must remain visible: the rider seated on the saddle with both hands on the machine handlebar, the fixed floor base and compact crank or flywheel housing, and both feet on the pedals with one crank in a forward position. The icon must be recognizable as a stationary bicycling within three seconds and must not be confused with outdoor bicycling, an elliptical trainer, and a spin-bike sprint.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two free bicycle wheels or a road-bike frame, a motorcycle or a runner, a disconnected pedal, handlebar, saddle, or rider, and a rowing machine or elliptical footpath; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the fixed floor base, crank housing, saddle, handlebar, and compact console unmistakable; do not render two free wheels or an outdoor bicycle.

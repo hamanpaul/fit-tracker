@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side wrist pull, specifically the standing assisted left-arm cross-body wrist pull.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end-range left-arm cross-body stretch with the left elbow straight and the right hand holding the left wrist at shoulder height from a direct front view of an upright subject with the straight left arm crossing the body at shoulder height and the right hand visibly gripping the left wrist. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands with both feet planted and the shoulders relaxed, the left arm crosses the midline and gradually lifts to shoulder height with the left elbow straight, the right hand holds the left wrist from below and draws the left arm across the body, and the torso remains square without a side bend or shoulder shrug. Equipment geometry: no external equipment is used; the right hand-to-left wrist grip is the only load/contact interface. Load and contact path: The right hand applies a controlled pull to the straight left wrist, transmitting stretch through the left forearm and shoulder while both feet stabilize the square torso.
+
+Identity cues that must remain visible: the left arm straight and crossing the body at shoulder height, the right hand visibly holding the left wrist, relaxed shoulders and a square upright torso, and both planted feet and the two-arm contact geometry. The icon must be recognizable as a side wrist pull within three seconds and must not be confused with a cross-body shoulder stretch, a side neck stretch, and a standing biceps stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bent left elbow or a wrist curl with a weight, a free left wrist with no right-hand grip, a head tilt or side-neck pull, and a torso side bend replacing the cross-body wrist pull; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the right hand clasping the straight left wrist explicit at shoulder height; keep the torso square and shoulders down so the wrist-assisted cross-body pull is distinct from a generic shoulder stretch or neck stretch.

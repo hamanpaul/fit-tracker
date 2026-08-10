@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plate-pinch.png",
+  "image_sha256": "ab86c70166e9c3321418987406fc2601c2f385ce8aedaa8bc89a964a4203df0c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing subject carrying exactly two narrow face-to-face plates with the loaded hand visibly pinching their upper rims."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, and both planted feet are complete and separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded arm hangs straight with a neutral wrist, the opposing free arm is separate, and the standing hips, knees, and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two plate discs are pressed together as one vertical pair and remain attached only through the visible finger-and-thumb rim pinch; no bar or handle exists."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter standing body, vertical plate pair, hand contact, and floor feet share one consistent depth arrangement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The paired plates hang from the finger and thumb pinch through the wrist and straight arm into the shoulder and planted stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White plate separation and finger cuts preserve the two-plate count and keep the loaded hand distinct from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series rounded black pictogram, featureless circular head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the vertical two-plate pair, loaded hand, standing body, and absence of a handle remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, arrow, color, gradient, shadow, watermark, border, bar, or malformed weight artifact appears in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two plates and rim pinch distinguish this from a farmer carry, full-palm dumbbell hold, plate raise, and hand-gripper exercise."
+    }
+  }
+}

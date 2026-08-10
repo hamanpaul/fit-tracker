@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a scissors jump, specifically the airborne alternating lunge-switch jump.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the airborne switch between split-lunge legs before the next landing from a three-quarter front view that separates the forward and rear legs during the switch, both airborne feet, upright torso, and counter-swinging arms. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with the head aligned while the legs exchange a forward and rear split, both knees are flexed in opposite directions and both feet are clearly airborne, and both arms swing naturally in opposition to the switching legs. Equipment geometry: no equipment is present, the plain floor is the only landing plane, and the open space around the legs keeps the scissor exchange visible. Load and contact path: Both feet leave the floor during the switch and the next landing will absorb force through the split stance, hips, and bent knees.
+
+Identity cues that must remain visible: two separated airborne feet exchanging a forward and rear lunge position, an upright torso with both arms counter-swinging, and a clear mid-air scissor phase rather than a static lunge. The icon must be recognizable as a scissors jump within three seconds and must not be confused with jumping lunge, split squat, and jumping jack.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a planted static lunge or split squat, feet merged together, touching the floor, or tucked under the torso, and a jumping jack, tuck jump, or ordinary vertical hop; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the two legs visibly exchange a forward and rear split while airborne; keep both feet and the counter-swinging arms separate at thumbnail size.

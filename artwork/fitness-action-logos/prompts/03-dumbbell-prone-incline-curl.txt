@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell prone incline curl, specifically the a chest-down incline-bench curl with two dumbbells and stationary upper arms.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction with the shoulders and chest supported on an incline bench, both elbows close to the sides, and both forearms flexed from a three-quarter front view showing the prone incline bench, both dumbbells lifted under the shoulders, tucked elbows, and the lower legs straddling or resting behind the bench. The body must be anatomically coherent and mechanically believable. Body mechanics: the shoulders and chest rest on the upper incline pad while the head follows the bench line, both upper arms hang close to the torso and stay stationary as the forearms curl upward with palms forward, and the lower body remains supported or straddles the bench without helping the curl. Equipment geometry: one incline bench supports the chest and shoulders with the arms hanging from its sides, two separate dumbbells connect to both hands below the shoulders at the contracted position, and the weights remain independent with no bar, cable, or bench contact. Load and contact path: The incline pad supports the torso while both hands lift their dumbbells through stationary upper arms and flexed elbows.
+
+Identity cues that must remain visible: a chest-down body supported on an incline bench, two dumbbells lifted under the shoulders with both hand contacts, and both elbows close to the torso while only the forearms curl. The icon must be recognizable as a dumbbell prone incline curl within three seconds and must not be confused with a standing dumbbell bicep curl, a dumbbell incline row, and a preacher curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing curl, preacher curl, or unsupported bent-over row, dumbbells pressing overhead or one missing weight, and upper arms swinging forward away from the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the chest and shoulders visibly supported by the incline bench, both dumbbells under the shoulders, and both upper arms fixed while the forearms curl.

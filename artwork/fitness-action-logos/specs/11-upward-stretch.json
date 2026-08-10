@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upward-stretch",
+  "source_exercise_id": "Upward_Stretch",
+  "slug": "upward-stretch",
+  "display_name_zh": "向上伸展",
+  "exercise_en": "upward stretch",
+  "variant_en": "standing overhead palm-press stretch",
+  "phase_en": "static overhead reach with both palms touching above the head, arms extended, and the back straight",
+  "view_family": "front",
+  "view_description_en": "a centered front view that separates the joined overhead palms, both straight arms, upright torso, and planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with a long neutral back, head aligned, and both feet planted",
+    "both arms extend straight above the head with the palms pressed together and the shoulders elevated",
+    "the hands push gently upward and slightly back without arching the lower back or bending sideways"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment, wall, bench, or support",
+    "the only hand contact is palm-to-palm above the head and the only ground contacts are both feet",
+    "the joined hands remain unsupported in the air"
+  ],
+  "load_path_en": "Both feet stabilize the static stance while the joined palms reach upward and the shoulders lengthen the torso without external resistance.",
+  "must_show_en": [
+    "two arms visibly meeting in one palm-to-palm contact directly above the head",
+    "an upright straight-backed torso with shoulders reaching upward",
+    "both feet planted in an equipment-free standing posture"
+  ],
+  "must_not_show_en": [
+    "hands reaching forward, behind the back, or to one side",
+    "a triceps side stretch, upper-back clasped-hand stretch, side bend, or overhead press",
+    "weights, a cable, a wall, a bench, or a one-foot stance"
+  ],
+  "confusion_set_en": [
+    "an upper back stretch",
+    "a standing triceps stretch",
+    "an overhead shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two palms visibly touching above the head and both arms straight; emphasize the upward reach and neutral back rather than a loaded press or side stretch."
+}

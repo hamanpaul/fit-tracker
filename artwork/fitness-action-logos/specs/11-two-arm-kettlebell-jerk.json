@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-two-arm-kettlebell-jerk",
+  "source_exercise_id": "Two-Arm_Kettlebell_Jerk",
+  "slug": "two-arm-kettlebell-jerk",
+  "display_name_zh": "壺鈴-上挺(雙手)",
+  "exercise_en": "two-arm kettlebell jerk",
+  "variant_en": "double-kettlebell jerk overhead lockout",
+  "phase_en": "overhead lockout after the dip and drive with both kettlebells overhead and a slight knee re-bend under the load",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both overhead kettlebells, the dip-and-drive leg posture, and the rack-to-overhead path",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted with the knees slightly re-bent after the rapid drive",
+    "both arms reach full overhead extension with the head between the upper arms",
+    "the torso is braced and upright, showing a dynamic catch rather than a strict motionless press"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells are locked overhead, one above each shoulder",
+    "each kettlebell has a visible handle and rounded bell with no bar connecting the hands",
+    "the shoulder-rack start is implied by a clean vertical path from both sides of the chest"
+  ],
+  "load_path_en": "The legs dip and drive from the floor through the hips and shoulders into both hands, sending the two kettlebells from the rack to overhead lockout while the knees re-bend under them.",
+  "must_show_en": [
+    "two distinct kettlebells overhead with elbows locked",
+    "a slight knee re-bend and planted feet under the overhead load",
+    "the head positioned between the arms and separate handles visible"
+  ],
+  "must_not_show_en": [
+    "a strict straight-leg press with no dip or catch",
+    "kettlebells held only at the shoulders or a single-arm lift",
+    "a barbell, dumbbell pair, or kettlebell path disconnected from the hands"
+  ],
+  "confusion_set_en": [
+    "a two-arm kettlebell military press",
+    "a two-arm kettlebell clean",
+    "a double-kettlebell push press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize exactly two kettlebells overhead and a subtle knee re-bend beneath them; retain a visible dynamic dip-and-drive cue so the pose is a jerk rather than a strict press."
+}

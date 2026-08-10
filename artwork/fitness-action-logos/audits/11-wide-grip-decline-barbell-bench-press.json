@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-decline-barbell-bench-press.png",
+  "image_sha256": "bccf35680077868a07cdf174dfec90af3f65eebbc95d0678e1fa75b2a5768322",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both reviewed scales, the athlete presses a loaded straight bar from a decline bench with a grip visibly wider than the shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with separate hands, two legs, and both feet are connected and readable on the declined setup."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows bend below the bar, shoulders remain supported, and the lower legs reach the raised foot-lock end with coherent joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The sloped bench supports the torso, the higher end secures both feet, and the wide-grip bar carries one visible plate at each end."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Decline bench slope, foot restraint, body, straight bar, and plate ends remain in one consistent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bar load travels through both hands and arms toward the lower chest while the back contacts the decline pad and feet contact the lock."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the decline angle, wide hands, bar ends, foot lock, and bent arms in original and 128px views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded black pictogram forms, featureless head, restrained white separation, and white field match the owner style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail keeps the raised-foot decline orientation, wide bar, loaded ends, and supported pressing body legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes show no text, color, gradient, shadow, watermark, malformed equipment, or duplicate anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible decline slope and secured higher-end feet distinguish this from a flat or incline bench press and from a pullover."
+    }
+  }
+}

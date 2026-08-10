@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a close-grip front lat pulldown, specifically the seated close-grip front pulldown to the upper chest.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom contraction with the bar in front of the face and touching the upper chest from a three-quarter front view that shows the seated body, top pulley, continuous cable, close hand spacing, and thigh pad. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso sits slightly leaned back with the chest lifted rather than hanging from the bar, both elbows travel down and back beside the torso, and both legs stay secured under the thigh or knee pad with the feet supported. Equipment geometry: a straight pulldown bar connects continuously to the top pulley by one visible cable, both hands grip the bar inside shoulder width for the close-grip variant, and a seat and thigh pad anchor the lower body beneath the pulley. Load and contact path: The top pulley redirects cable tension to the close-grip bar, both hands pull it to the upper chest, and the thigh pad anchors the seated body.
+
+Identity cues that must remain visible: the bar in front of the face at the upper chest, the unbroken cable-to-top-pulley path, and the close hand spacing, seat, and thigh pad. The icon must be recognizable as a close-grip front lat pulldown within three seconds and must not be confused with a wide-grip front lat pulldown, a pull-up, and a seated shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar behind the head or across the upper back, a disconnected cable, missing pulley, or floating handle, and a suspended body that reads as a pull-up; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Resolve the source wording in favor of the close-grip requirement: keep the straight bar in front of the face, hands inside shoulder width, and the cable visibly attached to the top pulley.

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a heaving snatch balance, specifically the barbell snatch-balance drill.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the receiving phase immediately after the dip and drive, with the athlete under the bar in a full overhead squat from a three-quarter front view that keeps the wide bar, both plate ends, overhead hands, deep squat, and turned-out feet readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are deeply flexed in a full squat, the feet are wider than hip width and turned slightly outward, and both elbows are locked with the shoulders active and the torso upright. Equipment geometry: a straight barbell is held overhead with a very wide snatch grip, both hands contact the same bar outside the shoulders, and matching plate stacks remain aligned on the transverse bar axis. Load and contact path: The hands support the bar overhead through locked elbows and shoulders while the torso transfers the load through the flexed hips and knees into both planted feet.
+
+Identity cues that must remain visible: the barbell directly overhead with both hands widely spaced, a deep receiving squat with both knees and both feet visible, and turned-out feet and an upright torso under the bar. The icon must be recognizable as a heaving snatch balance within three seconds and must not be confused with an overhead squat, a full snatch, and a barbell back squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar resting behind the neck or in a front-rack position, bent elbows or a shallow dip without the receiving squat, and a missing plate end, missing foot, or bar passing through the head; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the deep catch under a wide overhead bar the dominant silhouette; do not depict a separate pull or a bar across the back.

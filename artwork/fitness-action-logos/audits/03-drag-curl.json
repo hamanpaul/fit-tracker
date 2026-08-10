@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-drag-curl.png",
+  "image_sha256": "f5096d18691e28592bd637b66be1f7392fa8db2b197c43f56b77306b0c663210",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The standing figure holds a barbell close against the lower torso at the contracted curl position, with both elbows pulled rearward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms with two hands on the shaft, two legs, and two planted feet with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both forearms flex upward, the elbows sit behind the torso, the shoulders stay down, and the trunk remains upright without a back swing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous horizontal bar connects both hands and terminates in aligned plate stacks at both ends; the bar touches the torso rather than floating forward."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, transverse bar, plates, hands, feet, and floor line use one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet load the floor, both hands load the bar through the flexed arms, and the bar-to-torso contact keeps the drag path close."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both hands, the bar shaft, both plate ends, elbows, legs, and feet distinct against the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the rounded black silhouette, featureless head, restrained white separation, white background, centered square, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the barbell, both plate ends, bar-to-torso placement, bent arms, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or missing bar end."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The close bar-to-torso path and rearward elbows distinguish this from a standard barbell curl, reverse curl, or upright row."
+    }
+  }
+}

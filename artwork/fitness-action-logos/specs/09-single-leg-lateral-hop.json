@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-lateral-hop",
+  "slug": "single-leg-lateral-hop",
+  "source_exercise_id": "Single-Leg_Lateral_Hop",
+  "source_index": 43,
+  "batch": 9,
+  "display_name_zh": "側向單腳跳(單腿)",
+  "exercise_en": "single-leg lateral hop",
+  "variant_en": "single-leg lateral hop over one cone",
+  "phase_en": "airborne lateral hop over one cone with the left leg driving and the right knee flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one cone below the lateral path, the left leg extended through the lateral takeoff, the right knee flexed, and both feet clear of the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject travels laterally from a single-leg counterjump",
+    "the left leg extends through the direction of travel while the right knee bends to clear the obstacle",
+    "both feet are briefly airborne over the cone and the arms counterbalance the sideward flight",
+    "the torso remains athletic and slightly inclined without rotating forward"
+  ],
+  "equipment_cues_en": [
+    "one small cone or low hurdle sits on the floor directly below the lateral flight path"
+  ],
+  "load_path_en": "The left leg produces the lateral push from the floor, the body clears the single cone, and the right leg prepares the same-leg rebound without any external load.",
+  "must_show_en": [
+    "one cone under a clearly lateral flight path",
+    "one extended driving leg and one flexed clearing knee",
+    "both feet airborne with arms balancing the sideward hop",
+    "a single-leg takeoff and rebound posture rather than a two-foot jump"
+  ],
+  "must_not_show_en": [
+    "a forward cone hop or a straight-ahead sprint",
+    "both feet planted on either side of the cone",
+    "a box, ladder, barbell, or weighted obstacle",
+    "a skater lunge with a planted crossing leg"
+  ],
+  "confusion_set_en": [
+    "a forward single-leg hop progression",
+    "a side hop-sprint",
+    "a skater jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the direction lateral and the obstacle singular: show an airborne hop over one cone, with one leg extended to drive and the opposite knee flexed to clear it. Both feet must be off the floor and the arms must counterbalance the sideward path."
+}

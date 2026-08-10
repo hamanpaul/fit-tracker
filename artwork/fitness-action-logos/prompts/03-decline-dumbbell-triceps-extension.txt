@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a decline dumbbell triceps extension, specifically the lying double-dumbbell triceps extension on a declined bench with elbows tucked.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom extension position with both neutral dumbbells beside the ears and the upper arms held vertical from a three-quarter front elevated view that shows the head-low decline bench, both tucked elbows, two dumbbells near the ears, and the secured legs. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper arms stay vertical and close to the head while only the forearms fold, both elbows point forward and remain fixed as the dumbbells descend beside the ears, and the back and pelvis stay supported by the decline bench with both legs secured. Equipment geometry: one dumbbell is held in each hand with the palms facing each other, both dumbbells descend in parallel toward the ears without touching the head, and the declined bench and foot-end restraint are visible and connected to the body. Load and contact path: The two dumbbells load the hands and triceps as the forearms fold; the fixed upper arms and shoulders transfer the force into the decline bench while the secured feet resist sliding.
+
+Identity cues that must remain visible: two separate dumbbells beside the ears with both elbows tucked, vertical upper arms and bent forearms in a triceps-extension topology, and a head-low decline bench with both legs secured. The icon must be recognizable as a decline dumbbell triceps extension within three seconds and must not be confused with a decline close-grip bench press, a decline EZ-bar triceps extension, and a dumbbell shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a dumbbell press with elbows moving out to the sides, one dumbbell, a hammer curl, or weights resting on the forehead, and a flat bench, standing extension, or unsecured lower body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both dumbbells parallel beside the ears, with the upper arms vertical and elbows tucked; the decline angle and secured feet must be unmistakable.

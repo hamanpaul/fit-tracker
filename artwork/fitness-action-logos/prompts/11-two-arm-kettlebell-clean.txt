@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a two-arm kettlebell clean, specifically the two-kettlebell clean to shoulder rack.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the rack catch after the hip drive with both kettlebells resting beside the shoulders and the elbows angled down from a three-quarter front view that separates the two kettlebells at the shoulders and shows the feet-to-hips-to-hands drive. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted with the hips and knees extended after the hinge drive, both elbows are bent with the upper arms near the ribs and the wrists neutral at the catch, and the torso is tall and braced without an overhead lockout or deep squat. Equipment geometry: two separate kettlebells are racked beside the shoulders, one on each side, each bell has its own visible handle and rounded mass with no bar linking them, and the bells sit at shoulder height rather than hanging between the feet or rising overhead. Load and contact path: The planted feet drive through the hips into both hands, which guide the two kettlebells from between the feet into the shoulder rack; the torso braces the catch.
+
+Identity cues that must remain visible: two distinct kettlebells caught beside the shoulders, a tall post-hip-drive stance with bent elbows and elbows down, and separate handles and bells with no overhead press. The icon must be recognizable as a two-arm kettlebell clean within three seconds and must not be confused with a two-arm kettlebell jerk, a two-arm kettlebell military press, and a double-kettlebell front squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: kettlebells locked overhead or left on the floor, a single kettlebell or a barbell clean, and a deep squat catch, jerk dip, or a bar linking both hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show exactly two independent kettlebells in a shoulder rack with visible handles; keep the catch tall and elbows down so it reads as a clean, not an overhead lift.

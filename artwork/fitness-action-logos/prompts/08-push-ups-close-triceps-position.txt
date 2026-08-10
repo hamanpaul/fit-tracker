@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a close-grip triceps push-up, specifically the bodyweight push-up with hands close under the shoulders.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the chest nearly touching the floor from a low three-quarter front view that exposes the close palms, tucked elbows, chest clearance, and both toes. The body must be anatomically coherent and mechanically believable. Body mechanics: the body remains a rigid plank from the head through the heels, both hands are close together directly under or slightly inside the shoulders, and both elbows track close to the ribs as the chest lowers. Equipment geometry: both palms contact the floor in a narrow support base, both toes press into the same floor plane behind the body, and no bench, handle, or other equipment supports the movement. Load and contact path: The floor reaction travels through both close-set palms and flexed elbows into the torso while both toes anchor the straight body against the ground.
+
+Identity cues that must remain visible: close hand placement under the shoulder line, both elbows tucked beside the torso and the chest close to the floor, and both toes grounded with the hips aligned to the shoulders. The icon must be recognizable as a close-grip triceps push-up within three seconds and must not be confused with a standard push-up, a wide-hand push-up, and a bench dip.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: wide elbows and hands placed far outside the shoulders, hands merged into one palm or one missing elbow, and kneeling, bench-supported, or triceps dip geometry; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the narrow palm base and tucked elbow silhouette as the primary identity cue; do not turn the pose into a diamond-hand caricature.

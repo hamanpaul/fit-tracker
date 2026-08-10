@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-cuban-press.png",
+  "image_sha256": "5dee78d0fcbe93c9a83de0fed73f3287a177a2e9a4e8d184710c31393cec628c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain horizontal with elbows near ninety degrees and forearms vertical under separate dumbbells; two detached, symmetric C-shaped black crescents sit outside the wrists/forearms and visibly mark the upward-back external-rotation transition."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms, two hands, two dumbbells, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain near ninety degrees at shoulder height, both wrists sit beneath the dumbbells, the curved elbow geometry does not break either arm, and the upright hips, knees, ankles, and feet are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand grips one dumbbell handle with two connected heads; the pair is separate and symmetrically positioned above the forearms."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body and both dumbbells share one front-biased three-quarter projection with matching vertical forearm and weight axes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell meets its hand and forearm through the bent elbow into the shoulder and braced torso, while both feet visibly support the stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep both detached wrist crescents separate from the forearms and dumbbells while preserving clear hands, elbows, handles, heads, torso, and legs; the cues are not arrows and do not merge with the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series rounded black silhouette, featureless head, restrained white cuts, plain white background, square frame, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two detached mirrored C-shaped wrist cues remain visible beside the forearms together with the dumbbells, horizontal upper arms, bent elbows, vertical forearms, upright torso, and both feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached dumbbell part; the only detached marks are the two intentional symmetric rotation crescents."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The scarecrow geometry plus two conspicuous detached C-shaped wrist/forearm rotation cues distinguish this from a generic dumbbell shoulder-press start, upright row, or reverse fly without adding a second pose."
+    }
+  }
+}

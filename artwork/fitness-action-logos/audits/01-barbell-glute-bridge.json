@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine floor glute bridge at the top: upper back is low on the floor, knees are bent, heels are planted, pelvis is elevated, and a padded bar lies across the hips."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms and hands, both thighs and lower legs, and both feet are complete and connected without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper back and heels remain grounded, both knees stay bent, and the elevated pelvis forms a controlled shoulder-to-knee line without a sharp lower-back overextension."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous padded barbell lies across the hips with both plate-and-sleeve ends visible; the bar does not pass through the abdomen, pelvis, or thighs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front side-biased body, low floor contact, bar, padding, plate ends, and legs share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The padded bar contacts the elevated hips, both heels drive the bridge, and the upper back remains the second visible floor contact point; no bench supports the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the floor-supported upper back, bent knees, both feet, padded bar, and plate ends while separating the bar from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the bold rounded black silhouette, restrained white separators, plain white background, and centered square style of the reference series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low floor bridge, bent knees, raised pelvis, and padded bar across the hips remain readable as a glute bridge."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, bench, broken bar, floating plate, duplicated limb, or bar crossing the torso appears at original or 128px size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upper back on the floor and absence of a bench distinguish this from the bench-supported hip thrust, while the padded bar distinguishes it from a bodyweight bridge."
+    }
+  },
+  "image": "01-barbell-glute-bridge.png",
+  "image_sha256": "6428c0f1e4b015139b19cd6517e720f0df4539b617dc69e80aa456b3dcf3e70d",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

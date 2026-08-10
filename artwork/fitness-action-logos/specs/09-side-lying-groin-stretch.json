@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-lying-groin-stretch",
+  "slug": "side-lying-groin-stretch",
+  "source_exercise_id": "Side_Lying_Groin_Stretch",
+  "source_index": 31,
+  "batch": 9,
+  "display_name_zh": "側鼠蹊伸展(臥姿)",
+  "exercise_en": "side lying groin stretch",
+  "variant_en": "right-side-lying left-leg abduction stretch",
+  "phase_en": "held side-lying stretch with the left leg lifted straight and the left foot drawn toward the left shoulder",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows the right side on the floor, the bent right knee in front, the head supported by the right hand or shoulder, and the straight left leg lifted upward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject lies on the right side with the right knee bent forward to stabilize the torso",
+    "the head rests on the right hand or shoulder while the right side remains on the floor",
+    "the left leg lifts upward and stays straight through the knee",
+    "the left hand holds the back of the left knee or left foot and draws it toward the left shoulder"
+  ],
+  "equipment_cues_en": [
+    "a plain floor or mat supports the right side, bent right knee, and pelvis with no external equipment"
+  ],
+  "load_path_en": "The right side and bent knee anchor the body while the left hand guides the straight left leg upward and toward the shoulder, loading the inner thigh and groin stretch without a machine.",
+  "must_show_en": [
+    "right-side floor contact and a bent right knee in front",
+    "the head supported on the right hand or shoulder",
+    "a straight left leg lifted above the body",
+    "the left hand holding the raised left knee or foot"
+  ],
+  "must_not_show_en": [
+    "a supine frog stretch or a standing hip stretch",
+    "both legs straight and stacked on the floor",
+    "a bent raised left knee with no guided leg path",
+    "a bench, cable, or resistance band"
+  ],
+  "confusion_set_en": [
+    "a side-lying floor stretch",
+    "a side leg raise",
+    "a supine groin stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the right-side anchor, bent front knee, head support, and straight raised left leg explicit; show the left hand controlling the lifted leg so this is a held groin stretch rather than an unassisted side leg raise."
+}

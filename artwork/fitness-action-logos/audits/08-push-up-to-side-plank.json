@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-up-to-side-plank.png",
+  "image_sha256": "573b9d53a560ea53ce7f4d61e395d05099e97565919aabf46cc10474ef14dd6c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the post-push-up side-plank phase: one palm supports the body, the torso is rotated, the opposite arm reaches vertically, and the hips are lifted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has one round head with a readable neck, two arms with distinct hands, a continuous trunk, two separate legs, and two readable feet aligned at the far support end."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted arm is straight from shoulder to palm, the raised arm is straight overhead, the trunk forms a coherent side-plank line, and the stacked legs remain extended without impossible joint breaks."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the single palm and the aligned outer feet are the only visible support contacts on one unobstructed floor plane."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rotated body, supporting palm, raised arm, aligned legs, and floor contacts share one coherent three-quarter side-plank projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The supporting palm is visibly planted under the shoulder and both aligned feet form the second support region, with the hips lifted between those contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms, both legs, both feet, the neck, and the rotated torso remain distinct through controlled white separation lines without merged or duplicated limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white separation lines, plain white square background, and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the vertical free arm, one planted supporting palm, lifted diagonal trunk, and two aligned feet clearly read as a side-plank rotation."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, external load, or stray object fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single straight support arm, vertically raised free arm, rotated lifted trunk, and aligned feet distinguish this from a symmetric push-up, a flat static plank, and a renegade row."
+    }
+  }
+}

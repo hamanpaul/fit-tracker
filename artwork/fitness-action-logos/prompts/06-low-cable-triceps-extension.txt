@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a low cable triceps extension, specifically the supine low-pulley rope triceps extension on a bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top extension with both forearms nearly vertical and both elbows fixed above the torso from a three-quarter side-front view that shows the supine bench, the low pulley behind the head, the rope path, and both hands above the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies supine with the back and head supported by a flat bench and both feet stable, both upper arms point upward from the shoulders while both elbows stay near ninety degrees and stationary, and both forearms extend upward as the two rope ends are held in separate hands. Equipment geometry: a low pulley and rope sit at the head end of the bench with a taut cable path to both rope ends, the rope splits into two visible ends held above the chest by both hands, and the bench supports the torso while the pulley remains outside the head and neck. Load and contact path: Both hands extend the rope ends through the taut low-pulley cable into the weight stack, while the bench and both stable feet support the supine athlete and the elbows remain fixed.
+
+Identity cues that must remain visible: both hands on separate rope ends above the chest, both fixed elbows with upper arms pointing upward, and the continuous low-pulley-to-rope path beside the head. The icon must be recognizable as a low cable triceps extension within three seconds and must not be confused with a dumbbell skullcrusher, an overhead cable triceps extension, and a lying cable curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free barbell skullcrusher, a high pulley above the feet, elbows flaring or upper arms moving with the forearms, and a cable or rope passing through the head or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the low pulley at the head end and show two distinct rope ends in both hands; the upper arms must stay vertical while only the forearms approach extension.

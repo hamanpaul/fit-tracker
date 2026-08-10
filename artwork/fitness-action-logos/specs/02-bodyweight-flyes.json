@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bodyweight_Flyes",
+  "id": "02-bodyweight-flyes",
+  "slug": "bodyweight-flyes",
+  "display_name_zh": "EZ槓-徒手滑動飛鳥",
+  "exercise_en": "bodyweight flyes",
+  "variant_en": "push-up bodyweight flye on rolling EZ bars",
+  "phase_en": "wide top position with the hands on two EZ bars rolled apart",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a rigid push-up body and two parallel floor bars",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the body forms a rigid straight plank from head through hips to heels",
+    "both elbows are extended with the shoulders over the hands",
+    "both feet and toes stay planted on the floor",
+    "the hands are spread wide from the body's midline"
+  ],
+  "equipment_cues_en": [
+    "two equally loaded EZ curl bars rest on the floor under the hands",
+    "one hand grips each separate bar",
+    "the bars remain parallel to the athlete and roll laterally apart",
+    "both bars keep continuous floor contact while rolling"
+  ],
+  "load_path_en": "Bodyweight transfers from the rigid torso through both shoulders and hands into the two rolling EZ bars and then the floor, with both toes providing the opposite support.",
+  "must_show_en": [
+    "two separate EZ bars under both hands",
+    "both arms extended in a wide flye position",
+    "the rigid plank body with both feet and toes planted"
+  ],
+  "must_not_show_en": [
+    "dumbbells, sliders, a single bar, or a cable machine",
+    "knees resting on the floor or a sagging push-up body",
+    "bars floating above or disconnected from the floor",
+    "a dumbbell chest fly performed on a bench"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a dumbbell chest fly",
+    "an ab-wheel rollout"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show two matching EZ curl bars, one under each hand, with both bars still touching the floor as the hands roll outward; keep the athlete in one straight toe-supported plank."
+}

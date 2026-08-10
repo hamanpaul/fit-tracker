@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a exercise-ball pyramid stretch, specifically the prone exercise-ball pyramid with the hips as the highest point.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static pike position with the hips elevated over the ball and all four limbs supported from a clean side view that makes the ball under the pelvis, the high hips, and the four floor contacts form a readable pyramid. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips are the highest point while the torso folds forward over the ball, both arms reach down to the floor in front of the ball, and both legs extend back to separate floor contacts with the feet planted. Equipment geometry: one round exercise ball supports the pelvis and lower abdomen, both hands and both feet contact the floor around the ball, and the ball stays under the center of the body and does not replace any limb contact. Load and contact path: The hands and feet brace against the floor while the ball carries the pelvis and lower abdomen, creating a stable elevated-hip pyramid shape.
+
+Identity cues that must remain visible: one round ball visibly supporting the pelvis or lower abdomen, both hands and both feet contacting the floor, and hips higher than the shoulders in a folded pyramid silhouette. The icon must be recognizable as a exercise-ball pyramid stretch within three seconds and must not be confused with a pike push-up, an exercise-ball plank, and a downward dog stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat plank with the hips level to the shoulders, a ball under the chest with dangling feet, and a downward-dog pose without ball contact or a kneeling support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the ball partially visible under the pelvis and make the hands, feet, and high hips read as one static four-point pyramid rather than a dynamic roll.

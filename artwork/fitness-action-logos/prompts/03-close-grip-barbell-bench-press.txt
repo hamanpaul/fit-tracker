@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a close-grip barbell bench press, specifically the flat barbell bench press with a shoulder-width close grip.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with the bar touching or just above the middle chest and the elbows tucked from a side-biased three-quarter front view that shows the flat bench, rack, close hand spacing, both feet, and both plate stacks. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and upper back remain supported by the flat bench, both elbows stay close to the torso as the bar reaches the middle chest, and both feet are planted firmly on the floor below the bench. Equipment geometry: both hands grip one straight barbell at about shoulder width rather than a wide grip, the bar lowers over the middle chest with matching plate stacks on one axis, and a simple flat bench and rack hooks sit coherently near the head end. Load and contact path: Both hands lower and press the bar over the middle chest while the upper back bears on the bench and both planted feet stabilize the body against the floor.
+
+Identity cues that must remain visible: narrow hand spacing on the same bar, the bar at the middle chest with both elbows tucked, and the bench, rack, both hands, and both planted feet. The icon must be recognizable as a close-grip barbell bench press within three seconds and must not be confused with a regular barbell bench press, a close-grip EZ-bar press, and a floor press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a wide-grip bar path or elbows flared away from the torso, the bar above the throat or face, and a missing hand, floating bench, or incompatible rack perspective; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the close grip visibly about shoulder width and keep both elbows tight to the torso; place the bar over the middle chest, not the throat.

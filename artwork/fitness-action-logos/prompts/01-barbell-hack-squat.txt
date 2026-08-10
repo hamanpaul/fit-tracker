@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell hack squat, specifically the free-standing hack squat holding a barbell behind the body.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with the upper thighs near parallel and the bar held behind the legs at arm's length from a three-quarter rear view showing the barbell behind the thighs, palms facing back, flexed knees, and an upright torso at the squat bottom. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted at shoulder width with the torso upright and head lifted, the hips and knees flex until the upper thighs approach parallel to the floor, and both arms remain straight behind the hips with the shoulders stable. Equipment geometry: a single loaded barbell is held behind the thighs at arm's length, both hands use a shoulder-width overhand grip with palms facing backward, and the bar and both plate ends stay behind the body rather than across the shoulders. Load and contact path: The hands hold the bar behind the body while the planted heels drive the squat and the hips and knees control the downward phase.
+
+Identity cues that must remain visible: a loaded barbell clearly behind the thighs with straight arms, a squat bottom with upper thighs near parallel and heels grounded, and an upright torso and palms facing backward on the bar. The icon must be recognizable as a barbell hack squat within three seconds and must not be confused with a barbell back squat, a barbell deadlift, and a machine hack squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bar across the upper back, front squat, deadlift, or machine hack-squat sled, a shallow half squat, rounded back, or heels lifting, and the bar passing through the legs, knees, or pelvis; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the behind-the-body load the primary identity cue: both arms straight down behind the thighs, palms back, barbell at arm's length, and upper thighs near parallel in the squat bottom; do not place the bar on the shoulders.

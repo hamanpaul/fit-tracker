@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-side-deadlift.png",
+  "image_sha256": "fd84036d3bf8227a1f1e51118d6cdab6e5a50f59c93c19e9fd39a86fce434c79",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the one-arm side deadlift setup: the athlete hinges beside the bar and reaches one hand laterally toward a briefcase grip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and two planted feet are readable; the free arm stays separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are flexed in the setup, the torso is braced, and the loaded shoulder, elbow, and wrist reach naturally toward the side bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The entire straight barbell with both plate stacks is visibly outside the legs on one side; one hand grips the shaft and no shaft segment passes between the feet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, outside bar, matching plate stacks, floor contact, and planted feet share a coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports both plate stacks while the lateral shaft grip transfers load through the loaded arm, shoulder, braced torso, hips, and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the bar, plates, gripping hand, free arm, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, clean barbell plates, restrained white cuts, plain white field, and spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side-positioned barbell, one-hand setup, hinged body, both plates, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, disconnected plate, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar entirely outside both legs and lateral one-hand setup distinguish this from a conventional deadlift, side bend, and bent-over row."
+    }
+  }
+}

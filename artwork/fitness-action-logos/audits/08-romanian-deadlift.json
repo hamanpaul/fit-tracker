@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-romanian-deadlift.png",
+  "image_sha256": "de6cbf7499a893c61b82956deca120935a37f4dc64cde5e33b20d8b9ad3bf13c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "de6cbf7499a893c61b82956deca120935a37f4dc64cde5e33b20d8b9ad3bf13c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the figure is in a deep hip hinge with a long back, soft knees, straight arms, both hands on a bar kept close to the legs, and both shoes planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "48d684bfd308b64ad8143d81601a4424ed08ec59be3182515408e3cfb351022f",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the hip hinge, close bar path, two plate ends, slightly bent knees, and planted shoes remain recognizable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom barbell Romanian deadlift hinge: hips travel back, torso stays long, and the bar slides close toward the shins."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head, neck, hinged torso, two arms/hands, two legs, ankles, and two feet are visible without missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are clearly behind the knees, knees are softly bent, arms remain straight, wrists sit on the bar, and the head stays aligned with the long spine."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous loaded barbell spans both hand contacts with matching plate ends; no disconnected or floating equipment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter hinged body, bar, plates, floor, and shoes share a consistent front-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands guide the bar close to the legs, the bar load is balanced by the hinged hips and hamstrings, and both feet visibly contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar sits in front of the lower legs without crossing knees, torso, hands, or neck; both hands and both plate ends remain visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rounded black silhouette, white joint separators, plain background, square framing, and centered equipment match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the long hinge, near-leg bar, plate stacks, bent knees, and planted shoes remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, broken bar, duplicated limbs, malformed plates, or stray generation marks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight arms, hips-back long-spine hinge, soft knees, and the bar close to the legs distinguish this from a floor deadlift, good morning, or squat."
+    }
+  }
+}

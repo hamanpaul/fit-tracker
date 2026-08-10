@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Bradford/Rocky presses, specifically the seated wide-grip barbell press behind the head.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the bar behind the head at shoulder level from a three-quarter rear view of the seated athlete, military press bench, and bar lowered behind the head. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright with the back supported by a military press bench, both elbows point outward with both forearms nearly vertical, both feet are planted on the floor and the torso stays braced, and both shoulders remain below the bar while the head stays clear of its path. Equipment geometry: a straight barbell is held with a wide pronated grip, the bar is lowered behind the head at shoulder level without touching the neck, the military press bench backrest supports the upright torso, and both plate stacks share one transverse bar axis. Load and contact path: The bar loads both hands and vertical forearms into the shoulders and braced torso, while the bench supports the back and both planted feet stabilize the seated press.
+
+Identity cues that must remain visible: the seated upright body and military press backrest, both hands on one wide-grip bar with the bar behind the head, and both elbows out and both feet planted. The icon must be recognizable as a Bradford/Rocky presses within three seconds and must not be confused with a standard seated barbell shoulder press, a behind-neck barbell press, and a barbell lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing press or a narrow-grip curl, the bar passing through the head or neck, a front-only press with no behind-head phase, and a missing bench, hand, plate stack, or foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze one safe readable behind-the-head bottom phase only; show the seated bench and clear neck gap, with no simultaneous front bar or duplicated bar path.

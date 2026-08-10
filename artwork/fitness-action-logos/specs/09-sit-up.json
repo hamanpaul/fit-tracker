@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-sit-up",
+  "slug": "sit-up",
+  "source_exercise_id": "Sit-Up",
+  "source_index": 50,
+  "batch": 9,
+  "display_name_zh": "徒手-仰臥起坐",
+  "exercise_en": "sit-up",
+  "variant_en": "bodyweight bent-knee sit-up",
+  "phase_en": "top contraction with the torso lifted into a V-shape against the bent thighs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view showing the back and pelvis near the floor, both knees bent, both feet anchored at the floor, both hands clasped behind the head, and the torso lifted toward the thighs",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and lower back stay close to the floor while the upper body curls upward",
+    "both knees remain bent with both feet planted and anchored at the floor",
+    "both hands are clasped behind the head with the elbows open enough to remain distinct",
+    "the lifted torso and bent thighs form a clear V-shape at the contracted top phase"
+  ],
+  "equipment_cues_en": [
+    "a plain floor supports the pelvis and both feet; no external load is used, and a minimal low fixed foot brace may catch both feet as the immovable anchor described by the source"
+  ],
+  "load_path_en": "Bodyweight is resisted by abdominal trunk flexion while the pelvis and both anchored feet contact the floor and the clasped hands remain behind the head without pulling it.",
+  "must_show_en": [
+    "the torso lifted from the floor toward the bent thighs",
+    "a visible V-shape between the raised torso and both bent thighs",
+    "both hands clasped behind the head with both elbows readable",
+    "both bent feet planted and anchored at the floor"
+  ],
+  "must_not_show_en": [
+    "shoulders and torso lying flat as a crunch starting position",
+    "straight-leg leg raises, a plank, or a hollow-body hold",
+    "hands pulling the head forward or arms reaching to the knees",
+    "a dumbbell, plate, cable, bench, partner, or extra person"
+  ],
+  "confusion_set_en": [
+    "a floor crunch",
+    "a straight-leg sit-up",
+    "a lying leg raise",
+    "a V-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the top sit-up phase unmistakable: keep both knees bent and both feet anchored, clasp both hands behind the head, and lift the torso far enough to form a V-shape with the thighs. Show only one person and no added weight; do not turn this into a small crunch or a straight-leg V-up."
+}

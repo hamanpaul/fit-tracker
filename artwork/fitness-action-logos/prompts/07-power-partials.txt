@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell power partials, specifically the standing dumbbell lateral-raise partials.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top partial with both dumbbells raised laterally to shoulder height from a three-quarter front view of an upright subject holding two dumbbells out to the sides at shoulder height. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands upright with both feet planted about shoulder-width apart, both arms remain straight and lift laterally to shoulder height while the torso stays stationary, and both palms face down with the little fingers slightly higher than the thumbs. Equipment geometry: one separate dumbbell is held in each hand with the handles aligned to the forearms, both dumbbells remain level with the shoulders and clear of the torso, and there is no barbell or cable. Load and contact path: Each dumbbell load travels through a straight hand, wrist, and arm into its shoulder while the stationary torso and planted feet resist trunk sway.
+
+Identity cues that must remain visible: two distinct dumbbells held at the sides at shoulder height, both arms straight and laterally abducted, and an upright stable stance with the torso not swinging. The icon must be recognizable as a dumbbell power partials within three seconds and must not be confused with a dumbbell lateral raise, a dumbbell front raise, an upright row, and a dumbbell fly.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a front raise, upright row, bent-elbow curl, or dumbbell fly on a bench, one missing dumbbell, alternating arms, or a barbell, and shrugging, leaning, or weights hanging at the thighs; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the source cue literal: two separate dumbbells, straight arms held out to shoulder height, palms down with slightly higher little fingers, and a completely stationary upright torso.

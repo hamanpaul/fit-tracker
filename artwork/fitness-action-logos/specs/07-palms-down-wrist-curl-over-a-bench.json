@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-palms-down-wrist-curl-over-a-bench",
+  "slug": "palms-down-wrist-curl-over-a-bench",
+  "source_exercise_id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+  "display_name_zh": "槓鈴-腕彎舉越過凳(掌心朝下)",
+  "exercise_en": "barbell wrist curl over a bench",
+  "variant_en": "palms-down barbell wrist curl over a flat bench",
+  "phase_en": "the top wrist-flexion position with the pronated barbell held beyond the bench edge",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a kneeling subject facing a flat bench with both forearms supported and one barbell spanning the wrists beyond its near edge",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the subject kneels on both knees facing the flat bench",
+    "both forearms rest on the bench top while the elbows and forearms remain stationary",
+    "both wrists extend beyond the edge and flex upward with the palms facing down"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is held with both hands in a pronated grip beyond the bench edge",
+    "the bar shaft connects both hands and remains in front of the wrists without passing through them",
+    "the flat bench supports both forearms and the barbell is not supported by the bench"
+  ],
+  "load_path_en": "The barbell load travels through both pronated hands and the moving wrists while the forearms stay supported on the bench, with both knees and the floor stabilizing the body.",
+  "must_show_en": [
+    "one continuous barbell spanning both palms beyond the near edge of a flat bench",
+    "both forearms resting on the bench while only the wrists curl upward",
+    "both knees on the floor and a clearly pronated palms-down grip"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a palms-up grip, or a standing barbell curl",
+    "forearms lifting off the bench, elbows bending, or a preacher-curl pad",
+    "a disconnected shaft, a bar through the wrists, or a barbell floating without both hand contacts"
+  ],
+  "confusion_set_en": [
+    "a palms-down dumbbell wrist curl over a bench",
+    "a palms-up barbell wrist curl over a bench",
+    "a barbell curl",
+    "a preacher curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the equipment distinction unmistakable: use one continuous barbell across both pronated hands, with both forearms supported on the bench and only the wrists flexing beyond its edge. Do not use two dumbbells."
+}

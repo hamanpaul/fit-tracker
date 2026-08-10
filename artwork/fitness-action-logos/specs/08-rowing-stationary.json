@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rowing-stationary",
+  "source_exercise_id": "Rowing_Stationary",
+  "slug": "rowing-stationary",
+  "display_name_zh": "機械-划船機(固定式)",
+  "exercise_en": "stationary rowing",
+  "variant_en": "rowing-machine drive finish with the handle at the upper abdomen",
+  "phase_en": "the drive finish with both legs extended, torso slightly reclined, and the handle pulled to the upper abdomen",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side view that separates the rower seat, footplates and straps, extended legs, slightly reclined torso, both hands on the handle, chain, and flywheel housing",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the hips and knees are extended while both heels stay in the foot straps",
+    "the torso leans slightly back with the head and neck connected",
+    "both elbows bend behind the torso as both hands draw the handle to the upper abdomen"
+  ],
+  "equipment_cues_en": [
+    "a sliding seat sits on one connected rail between the footplates and flywheel housing",
+    "one continuous chain runs from the flywheel to the centered handle in both hands",
+    "both feet contact separate strapped footplates with the heels supported"
+  ],
+  "load_path_en": "Both feet drive the footplates through the extended legs while the hips and back stabilize the torso and both hands pull the chain-connected handle to the abdomen.",
+  "must_show_en": [
+    "the seated rower machine with rail, seat, footplates, and flywheel housing",
+    "both feet strapped into the footplates and both hands on one handle",
+    "a continuous chain and the drive-finish handle at the upper abdomen"
+  ],
+  "must_not_show_en": [
+    "a free barbell row, disconnected chain, or standing cable row",
+    "knees compressed at the catch while the handle stays away from the body",
+    "a missing seat, floating feet, or chain passing through the torso"
+  ],
+  "confusion_set_en": [
+    "seated cable row",
+    "barbell bent-over row",
+    "stationary bike"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the rower topology unmistakable: rail, sliding seat, strapped footplates, flywheel, continuous chain, and handle at the abdomen."
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-floor-glute-ham-raise",
+  "slug": "floor-glute-ham-raise",
+  "display_name_zh": "地板臀腿後肌上抬",
+  "exercise_en": "floor glute-ham raise",
+  "variant_en": "kneeling forward glute-ham raise with the feet anchored",
+  "phase_en": "bottom extended-knee position with the torso leaning forward as one line",
+  "view_family": "side",
+  "view_description_en": "a side view that shows both knees on the floor, both ankles and feet secured under a low anchor, the straight torso-to-thigh line, and both hands reaching near the floor",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both knees remain planted on the floor while the hips stay extended rather than folding into a seated hinge",
+    "the torso and thighs form one long controlled line as the body leans forward from the knees",
+    "both ankles and feet are anchored behind the knees under a low stable support",
+    "both arms reach toward the floor with the elbows softly bent only for balance and the head aligned with the spine"
+  ],
+  "equipment_cues_en": [
+    "a low horizontal anchor or partner support secures both heels and ankles behind the knees",
+    "the floor supports both knees and both hands remain separate from the anchor",
+    "no bench or sliding platform supports the hips; the hamstrings control the knee extension"
+  ],
+  "load_path_en": "The anchored heels and knees define the base, the hamstrings and glutes resist the forward rotation of the straight torso-thigh line, and both hands approach the floor only as a light balance contact.",
+  "must_show_en": [
+    "both knees on the floor with both feet and ankles secured behind them",
+    "a controlled straight line from the knees through the hips and torso as it leans forward",
+    "both hands reaching toward the floor without turning the pose into a push-up"
+  ],
+  "must_not_show_en": [
+    "the hips folding sharply, a seated kneel, or the torso collapsing into a push-up",
+    "feet floating, one heel unsecured, or a glute bridge with the hips rising",
+    "a leg curl machine, a barbell, a missing knee, or a rounded neck"
+  ],
+  "confusion_set_en": [
+    "a Nordic hamstring curl",
+    "a kneeling push-up",
+    "a body saw",
+    "a floor hip hinge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one bottom forward-lean phase with the hips extended: both knees stay down, both heels are secured under the same low anchor, and the torso and thighs form one line. The hands may approach the floor for balance but must not create a push-up.",
+  "source_exercise_id": "Floor_Glute-Ham_Raise"
+}

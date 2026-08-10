@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-foot-smr.png",
+  "image_sha256": "b2a5d9066874c90d124a34001882db365626b93767ab0c71cef863900c612238",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated foot self-myofascial-release pose: the right arch presses a short roller while the left foot stays separately planted on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, upright torso, two arms and hand braces, two bent legs, and two separate feet are visible with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The athlete sits with both knees bent; the working right ankle places the arch over the roller while the left ankle remains neutral with the left foot flat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One clear seat/bench supports the pelvis and hands, and one small cylindrical roller is positioned only beneath the right mid-arch; no calf roller or second roller appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter projection keeps the bench, torso, paired legs, roller, and floor foot contacts spatially coherent."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers through the seated support and right foot arch into the roller, while the left foot contacts the floor and both hands brace the seat/thighs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both arms, both lower-leg paths, the right foot-to-roller contact, and the left foot from the roller."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference black silhouette, featureless round head, restrained white cuts, monochrome treatment, and square white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated bench, upright body, one roller under the right foot, and separate left floor foot remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px icon contains no text, watermark, color, gradient, shadow, arrows, decorative scene, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated posture, single short roller under the right arch, and left foot on the floor distinguish this from calf rolling, standing balance, or two-foot rolling."
+    }
+  }
+}

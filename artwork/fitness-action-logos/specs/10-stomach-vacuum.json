@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-stomach-vacuum",
+  "source_exercise_id": "Stomach_Vacuum",
+  "slug": "stomach-vacuum",
+  "display_name_zh": "徒手-腹部真空收縮",
+  "exercise_en": "stomach vacuum",
+  "variant_en": "standing abdominal vacuum hold",
+  "phase_en": "upright isometric exhalation hold with the abdominal wall drawn inward, both hands on the hips, and both feet planted",
+  "view_family": "front",
+  "view_description_en": "front view showing the upright symmetrical stance, both hands resting on the hips, both feet shoulder-width apart, and a visibly narrowed waist under the ribcage",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains tall and still with the head stacked neutrally over the spine",
+    "both elbows angle outward while both hands rest on the hips",
+    "the abdominal wall is visibly drawn inward to create a narrow waist while the chest stays lifted",
+    "both hips, knees, and ankles stay extended with both feet planted shoulder-width apart"
+  ],
+  "equipment_cues_en": [
+    "no external equipment, support, weight, or exercise apparatus is used",
+    "both hands contact the hips only for the recognizable standing hold and do not brace against an object"
+  ],
+  "load_path_en": "Body weight remains balanced through both planted feet while the trunk holds an isometric abdominal contraction; the hands rest on the hips without carrying an external load.",
+  "must_show_en": [
+    "an upright front-facing body with both feet planted at shoulder width",
+    "both hands visibly resting on the hips with both elbows readable",
+    "a clearly narrowed inward abdominal contour beneath the lifted chest",
+    "a static no-equipment isometric hold rather than a bending motion"
+  ],
+  "must_not_show_en": [
+    "a crunch, sit-up, plank, side bend, pelvic tilt, or forward fold",
+    "a rounded torso, exaggerated back arch, flexed knees, or a split stance",
+    "weights, a cable, bench, ball, machine, support post, or any other equipment",
+    "hands covering the abdomen, arms hanging at the sides, or a jumping posture"
+  ],
+  "confusion_set_en": [
+    "a standing pelvic tilt",
+    "a standing side bend",
+    "an abdominal crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze a front-facing standing vacuum hold: both hands stay on the hips, both feet stay shoulder-width and planted, the chest remains lifted, and the waist visibly draws inward beneath the ribcage. Use a subtle concave abdominal contour, not a crunch or an exaggerated back arch, and add no equipment."
+}

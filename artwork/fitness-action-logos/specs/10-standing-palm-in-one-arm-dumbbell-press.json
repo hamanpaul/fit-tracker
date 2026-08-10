@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-palm-in-one-arm-dumbbell-press",
+  "source_exercise_id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
+  "slug": "standing-palm-in-one-arm-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(站姿單手掌心朝內)",
+  "exercise_en": "standing palm-in one-arm dumbbell press",
+  "variant_en": "single neutral-grip dumbbell overhead press with bench support",
+  "phase_en": "top lockout with one neutral-grip dumbbell overhead while the free hand holds an incline bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one dumbbell overhead with the palm facing inward, the free hand on an incline bench, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "the working arm presses vertically overhead with the elbow extended",
+    "the working palm faces inward in a neutral grip while the free arm reaches to the bench",
+    "the hips, knees, and ankles remain stable without a lean or split"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is held in the working hand above the head",
+    "the free hand grips the side or top of one inclined bench for balance",
+    "the dumbbell and bench remain separate with no barbell or cable"
+  ],
+  "load_path_en": "The single neutral-grip dumbbell loads the working hand through the straight arm and shoulder into the braced trunk, while the free hand and both feet stabilize against the bench and floor.",
+  "must_show_en": [
+    "one dumbbell overhead with one visible working-hand contact",
+    "the neutral palm-in working arm and straight elbow",
+    "the free hand visibly holding one incline bench",
+    "both planted feet and the upright supported stance"
+  ],
+  "must_not_show_en": [
+    "two dumbbells or a bilateral press",
+    "a lateral raise with the arm only at shoulder height",
+    "a barbell, cable, or free hand holding another weight",
+    "a seated, kneeling, split, or unsupported lean"
+  ],
+  "confusion_set_en": [
+    "a standing palms-in dumbbell press",
+    "a standing dumbbell lateral raise",
+    "a standing one-arm dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the balance support as part of the identity: one neutral-grip dumbbell reaches full overhead lockout while the other hand firmly contacts one inclined bench. Keep only one weight and no leg drive."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-peroneals-smr",
+  "slug": "peroneals-smr",
+  "source_exercise_id": "Peroneals-SMR",
+  "display_name_zh": "滾筒-腓骨肌肌筋膜放鬆",
+  "exercise_en": "peroneal self-myofascial release",
+  "variant_en": "side-lying foam-roll release along the outer lower leg",
+  "phase_en": "the mid-roll position with the outer lower leg supported on the foam roller and the hips lifted",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view of a side-lying subject supported on one forearm with a foam roller under the outside of the lower leg",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject lies on one side with the lower leg resting on the outer surface of a foam roller",
+    "one forearm and hand support the upper body while the hips lift off the floor",
+    "the upper leg remains visibly separate, either stacked above or crossed in front of the rolling leg"
+  ],
+  "equipment_cues_en": [
+    "one cylindrical foam roller contacts the outside of the lower leg and rests on the floor",
+    "the roller stays under the lower-leg segment rather than under the thigh, abdomen, or hip"
+  ],
+  "load_path_en": "The outer lower leg presses into the foam roller, the roller transfers that contact to the floor, and the supporting forearm and planted hand stabilize the lifted hips.",
+  "must_show_en": [
+    "a side-lying body with one forearm supporting and the hips elevated",
+    "one foam roller clearly under the outside of the lower leg",
+    "both legs readable with the upper leg separated from the rolling lower leg"
+  ],
+  "must_not_show_en": [
+    "a side plank with no roller, a seated calf stretch, or a roller under the back",
+    "the roller under the abdomen, thigh, or knee instead of the outer lower leg",
+    "the hips resting on the floor, a floating roller, or a fused pair of legs"
+  ],
+  "confusion_set_en": [
+    "a side plank",
+    "an iliotibial-band foam roll",
+    "a seated calf stretch",
+    "a side-lying leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the foam roller under the outside of the lower leg, not the thigh or torso. Show one forearm supporting the side-lying body with hips lifted and the second leg clearly separated or crossed in front."
+}

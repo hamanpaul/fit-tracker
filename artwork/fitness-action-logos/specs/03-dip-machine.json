@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dip-machine",
+  "source_exercise_id": "Dip_Machine",
+  "slug": "dip-machine",
+  "display_name_zh": "機械-撐體",
+  "exercise_en": "dip machine",
+  "variant_en": "a seated triceps-focused dip machine press with elbows tucked and hands on the side handles",
+  "phase_en": "the bottom contraction with both arms nearly extended but softly bent, the torso seated upright, and the elbows kept close to the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the seat and back support, both side handles, the seated hips, and the vertical handle-press path",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and back remain seated against the machine support instead of hanging between bars",
+    "both elbows stay close to the torso and extend downward with a small bend retained at the bottom",
+    "the head and trunk remain upright while both hands push the separate side handles"
+  ],
+  "equipment_cues_en": [
+    "a dedicated dip machine has a seat or back pad and two independent side handles connected to its frame",
+    "both hands contact the handles and the handle path runs downward beside the torso",
+    "the machine frame visibly supports the hips and upper back"
+  ],
+  "load_path_en": "The seated back and hips anchor the body while both hands press the machine handles downward; the machine frame carries the external resistance.",
+  "must_show_en": [
+    "a seated body with a visible back or hip support",
+    "two independent handles beside the torso with both hands gripping them",
+    "tucked elbows and a near-lockout press at the bottom"
+  ],
+  "must_not_show_en": [
+    "unsupported bodyweight dips between parallel bars",
+    "a flat bench press, shoulder press, or a machine with no seat support",
+    "feet floating away from the machine or hands not contacting handles"
+  ],
+  "confusion_set_en": [
+    "a parallel-bar triceps dip",
+    "a chest press machine",
+    "an assisted dip"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the seat/back support and independent side handles more prominent than the bodyweight dip silhouette; the person must read as seated in a machine."
+}

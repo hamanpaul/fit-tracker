@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-pelvic-tilt",
+  "source_exercise_id": "Standing_Pelvic_Tilt",
+  "slug": "standing-pelvic-tilt",
+  "display_name_zh": "骨盆傾斜(站姿)",
+  "exercise_en": "standing pelvic tilt",
+  "variant_en": "standing posterior pelvic tilt",
+  "phase_en": "static posterior pelvic-tilt hold with the tailbone tucked forward and the knees softly bent",
+  "view_family": "side",
+  "view_description_en": "side view showing the profile of the tucked pelvis, soft knees, upright torso, and both feet planted hip-distance apart",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet stay hip-distance apart with both knees softly bent",
+    "the pelvis rotates posteriorly so the tailbone tucks forward under the torso",
+    "the lower abdomen braces while the ribs and spine remain stacked without a lumbar arch",
+    "the head, shoulders, hips, knees, and ankles remain in one quiet standing chain"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or support is used",
+    "both feet are the only visible ground contacts in the profile stance"
+  ],
+  "load_path_en": "Body weight transfers evenly through both planted feet while the abdominal brace and posterior pelvic rotation align the trunk over the hips.",
+  "must_show_en": [
+    "a clear side-profile posterior pelvic tuck",
+    "both softly bent knees and both planted feet",
+    "an upright stacked torso without an exaggerated back arch",
+    "a static no-equipment standing posture"
+  ],
+  "must_not_show_en": [
+    "a forward lunge, hip-flexor stretch, or deep squat",
+    "an anterior pelvic arch with the tailbone pushed back",
+    "a crunch, vacuum, jump, or external support",
+    "one missing foot or a floating body position"
+  ],
+  "confusion_set_en": [
+    "a standing hip-flexor stretch",
+    "a standing abdominal vacuum",
+    "a standing good morning"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a clean side profile so the posterior pelvic tuck is the identity cue: soft knees, tailbone gently forward, stacked ribs over hips, and no external equipment or exaggerated lumbar arch."
+}

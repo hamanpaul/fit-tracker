@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-isometric-chest-squeezes.png",
+  "image_sha256": "07c6e132e43ec8141fa5a7e90abd603b274cacf18a7637789cecb2d706bab72d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-facing 1254px athlete stands upright with two forearms brought to the upper chest and open palms pressed together; the central compression and stance remain legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both upper arms, both forearms/hands, both legs, and both planted feet are complete and symmetric in the original and reduced pixels."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent near 90 degrees and flare laterally, wrists meet at the sternum, shoulders are level, and the body remains upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is used or implied; the only central contact is the two open palms pressed directly together."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Front-facing torso, symmetric forearms, central palm contact, and planted feet remain on one coherent view at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Palm-to-palm contact is explicit in front of the upper chest and both forearms visibly carry the opposing compression; feet ground the upright stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators distinguish both upper arms, forearms, and the central palm contact without merged limbs; the contact survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold monochrome silhouette, round head, restrained white anatomy lines, and plain white square canvas match the accepted logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the central palm contact, two horizontal forearm runs, flared elbows, and upright stance remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, malformed glyph, cable, or dumbbell artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upper-chest palm contact and horizontal bent-forearm compression distinguish this from a prayer stretch, overhead press, clasped-finger stretch, cable squeeze, and dumbbell flye."
+    }
+  }
+}

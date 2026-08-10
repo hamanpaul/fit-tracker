@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-power-clean.png",
+  "image_sha256": "f321a92584f32031b75678935a3b0b71d61d17f48b7122945084004231286297",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the power-clean catch: one barbell is racked across the front shoulders while the subject receives it in a shallow squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two high forearms and hands, both legs, and both planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows point high, hips and knees are only slightly flexed, the torso is upright, and the bar remains in front of the neck."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight shaft connects matching plate stacks and both hand contacts, with the bar continuously supported across the front shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, bar axis, plate stacks, high elbows, and planted feet share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load visibly passes through both hands and front shoulder contact into the braced torso, hips, knees, and feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms, the front-rack shaft, head gap, legs, feet, and matching plates."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the established black rounded silhouette, circular head, restrained white cuts, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the front-rack bar, high elbows, shallow squat, feet, and two plate stacks remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, disconnected bar, floating plate, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shallow receiving squat and high-elbow front rack distinguish this from a front squat, power jerk, hang clean, and barbell curl."
+    }
+  }
+}

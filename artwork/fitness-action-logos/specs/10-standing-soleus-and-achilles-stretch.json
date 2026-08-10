@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-soleus-and-achilles-stretch",
+  "source_exercise_id": "Standing_Soleus_And_Achilles_Stretch",
+  "slug": "standing-soleus-and-achilles-stretch",
+  "display_name_zh": "站姿比目魚肌與跟腱伸展",
+  "exercise_en": "standing soleus and Achilles stretch",
+  "variant_en": "bent-knee staggered calf-and-Achilles stretch",
+  "phase_en": "static bent-knee stretch with one foot slightly forward and the rear heel staying on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the short staggered stance, both bent knees, the rear heel pressed down, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one foot sits slightly ahead of the other with both knees bent",
+    "the rear heel remains firmly on the floor while the rear knee tracks forward",
+    "the torso stays upright or inclines only slightly without a deep hip hinge",
+    "both feet and ankles remain grounded as the lower calf and Achilles lengthen"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or support is used",
+    "both feet are the only visible contacts with the floor"
+  ],
+  "load_path_en": "Body weight transfers through both planted feet while the bent rear ankle and knee load the soleus and Achilles without lifting the rear heel.",
+  "must_show_en": [
+    "a short staggered stance with both knees bent",
+    "the rear heel visibly pressed to the floor",
+    "both feet and both lower-leg contact points",
+    "a static no-equipment calf-and-Achilles stretch"
+  ],
+  "must_not_show_en": [
+    "a straight-knee gastrocnemius stretch",
+    "a heel lifted hip-flexor stretch or a step-assisted stretch",
+    "a lunge, jump, seated pose, or external support",
+    "one foot floating or both knees locked"
+  ],
+  "confusion_set_en": [
+    "a standing gastrocnemius calf stretch",
+    "a standing hip-flexor stretch",
+    "a standing forward lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the soleus/Achilles identity visible with both knees bent and the rear heel firmly down. Keep the short staggered stance and no step, strap, wall, or external equipment."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-ball-hyperextension",
+  "source_exercise_id": "Weighted_Ball_Hyperextension",
+  "slug": "weighted-ball-hyperextension",
+  "display_name_zh": "抗力球-負重球背屈伸",
+  "exercise_en": "weighted ball hyperextension",
+  "variant_en": "prone exercise-ball hyperextension with a plate behind the neck",
+  "phase_en": "top extension with the torso lifted from horizontal over the ball, feet planted, and the weight secured behind the neck",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that separates the round exercise ball under the abdomen, straight legs, planted feet, extended torso, and neck-held plate",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the abdomen and hips lie over a large exercise ball while the torso extends upward from a hinged waist",
+    "both legs reach back with the balls of both feet pressing into the floor for balance",
+    "both arms keep one weighted plate secured behind the neck and the spine extends without twisting"
+  ],
+  "equipment_cues_en": [
+    "one round exercise ball supports the abdomen and hips with no bench or machine frame",
+    "one weighted plate is held behind the neck across the upper shoulders and does not float away from the body",
+    "both feet contact the floor beyond the ball and form the lower support points"
+  ],
+  "load_path_en": "The ball supports the abdomen and hips, both feet anchor the lower body, and the plate loads the back-extension chain through the neck-held upper-body position.",
+  "must_show_en": [
+    "a large ball directly under the abdomen and hips with the torso raised above it",
+    "both feet planted on the floor and both legs extending back from the ball",
+    "one plate visibly secured behind the neck or across the upper shoulders"
+  ],
+  "must_not_show_en": [
+    "a flat bench back extension, a superman, a crunch, or a ball rollout",
+    "the plate held in one dangling hand, a barbell, or an unsupported floating torso",
+    "the ball under the chest only, missing feet, or a twisted side bend"
+  ],
+  "confusion_set_en": [
+    "a back extension on a bench",
+    "a stability-ball rollout",
+    "a superman"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the round ball supporting the abdomen and hips, both feet on the floor, and one plate secured behind the neck; keep the raised torso as a back extension rather than a crunch."
+}

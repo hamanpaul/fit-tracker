@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-walking-lunge",
+  "source_exercise_id": "Barbell_Walking_Lunge",
+  "slug": "barbell-walking-lunge",
+  "display_name_zh": "槓鈴-弓步蹲(行走)",
+  "exercise_en": "barbell walking lunge",
+  "variant_en": "alternating forward barbell walking lunge with the bar across the upper back",
+  "phase_en": "the bottom of one forward walking stride with the front knee flexed and the rear knee hovering just above the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one flat lead foot far forward, the opposite rear knee near the floor, an upright torso, and the bar across the upper back",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete keeps the torso upright while taking one long forward split stride",
+    "the lead foot is flat with the front knee tracking above its ankle",
+    "the trailing heel is lifted and the rear knee hovers just above the floor"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the upper back behind the neck with both plate stacks outside the shoulders",
+    "both hands grip the shaft on either side of the shoulders",
+    "the bar remains level across the upper back while the legs occupy a forward walking split"
+  ],
+  "load_path_en": "The bar loads the upper back while the lead heel and trailing forefoot support the alternating forward stride and the low rear knee marks the lunge depth.",
+  "must_show_en": [
+    "one clearly forward lead foot with a flat heel and a flexed front knee",
+    "the opposite rear knee nearly touching the floor with its heel lifted",
+    "both hands and a barbell resting across the upper back"
+  ],
+  "must_not_show_en": [
+    "feet together, a stationary parallel squat, or a reverse step with the rear leg moving backward",
+    "the bar in front-rack position or resting on the neck",
+    "a collapsing front knee, floating feet, or a rear knee planted far from the floor"
+  ],
+  "confusion_set_en": [
+    "a barbell reverse lunge",
+    "a barbell static split squat",
+    "a barbell front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the forward walking direction unmistakable: one lead foot is far ahead, the rear knee is low, and the rear heel is lifted; keep the bar behind the neck across the upper back rather than in front of the shoulders."
+}

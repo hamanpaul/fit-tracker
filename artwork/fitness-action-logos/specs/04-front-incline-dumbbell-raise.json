@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-incline-dumbbell-raise",
+  "slug": "front-incline-dumbbell-raise",
+  "display_name_zh": "啞鈴-前上抬(上斜)",
+  "exercise_en": "front incline dumbbell raise",
+  "variant_en": "seated incline-bench bilateral dumbbell front raise",
+  "phase_en": "top raise with both straight arms slightly above the shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the reclined incline bench, head resting on the pad, both arms extended forward with dumbbells above shoulder height, and both feet on the floor",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and head remain supported by a 30-to-60-degree incline bench while the torso stays reclined",
+    "both shoulders flex forward with both elbows nearly locked and both palms facing down",
+    "both arms rise together in front of the chest with the dumbbells at matching height",
+    "both knees are bent and both feet remain planted on the floor below the bench"
+  ],
+  "equipment_cues_en": [
+    "one clearly angled incline bench supports the head, back, and pelvis with a visible pad and frame",
+    "one compact dumbbell connects continuously to each hand and the two weights stay separate above the shoulders"
+  ],
+  "load_path_en": "The two dumbbell loads travel through both hands, wrists, nearly straight elbows, and shoulders while the incline pad supports the head, back, and pelvis and both feet brace on the floor.",
+  "must_show_en": [
+    "both dumbbells raised together in front of the shoulders",
+    "the head and back visibly contacting the incline bench",
+    "both nearly straight arms, bent knees, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a flat bench, standing posture, one-arm raise, or alternating dumbbell heights",
+    "bent elbows making a curl, a shoulder press with weights beside the head, or a barbell",
+    "feet floating, missing bench contact, or a cable crossing the body"
+  ],
+  "confusion_set_en": [
+    "a standing front dumbbell raise",
+    "a front dumbbell press",
+    "an incline dumbbell curl",
+    "a flat-bench dumbbell fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the incline contact decisive: head and back stay on the angled bench, both feet stay on the floor, and both matching dumbbells rise straight forward together with nearly locked elbows. Do not use a flat bench or standing body.",
+  "source_exercise_id": "Front_Incline_Dumbbell_Raise"
+}

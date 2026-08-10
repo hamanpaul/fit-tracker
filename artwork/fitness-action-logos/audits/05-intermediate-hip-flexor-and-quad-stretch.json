@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-intermediate-hip-flexor-and-quad-stretch.png",
+  "image_sha256": "96940e00315b47bd4338d9dc56c8dc2f500fde5a32b4db72291ff37bb4d47acb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the prone athlete has one grounded straight leg and one clearly bent, lifted working knee with both hands pulling its foot strap; the lifted thigh and opposite grounded leg remain readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, pelvis, both thighs, the bent working lower leg, and the grounded opposite lower leg are all represented without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working knee is visibly flexed with the foot raised, the opposite hip/knee stays extended on the floor, and the shoulder-to-hand reach is mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two taut strap runs connect the hands continuously to a loop around the raised working foot; no strap crosses through the torso or terminates in space."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The prone body, raised foot, hands, and strap share a consistent side/three-quarter floor-plane perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Torso and opposite leg are grounded while both hands tension the strap against the raised foot; the working thigh is visibly off the floor as contracted."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators preserve the working thigh/knee, opposite leg, arms, and both strap lines; the small-size review still separates the raised knee from the floor leg."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Heavy black silhouette, round featureless head, minimal white separation, and plain white square canvas match the accepted fitness-logo series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bent lifted knee, grounded opposite leg, hands, and taut foot strap remain visible as the defining cue."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and reduced pixels contain no text, color, gradient, shadow, malformed glyph, or extraneous scene element."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The prone torso, lifted bent knee, and hand-held foot strap distinguish this from a donkey kick, straight rear leg raise, seated quad stretch, and kneeling lunge."
+    }
+  }
+}

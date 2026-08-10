@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a board press, specifically the barbell board press on a flat bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the bar resting on the board stack over the mid-chest from a coherent side view of the lifter, flat bench, rack, board stack, and foreshortened bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper back and head rest on a flat bench, the shoulder blades are retracted with a small back arch, both elbows stay tucked under the bar and both feet are braced, and both hands maintain a close or shoulder-width bench grip. Equipment geometry: a straight barbell is held by both hands above the chest, a short stack of boards sits between the bar and the mid-chest, the flat bench supports the upper back, head, and shoulders, and rack uprights and hooks remain coherently near the head end. Load and contact path: The bar load passes through both hands and tucked elbows into the board stack on the mid-chest, while the bench supports the upper back and the braced feet drive into the floor.
+
+Identity cues that must remain visible: the bar visibly contacting a board stack over the mid-chest, both hands gripping the same bar with tucked elbows, and the flat bench, supported head and upper back, and both braced feet. The icon must be recognizable as a board press within three seconds and must not be confused with a standard barbell bench press, a barbell floor press, and a close-grip bench press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a normal bench press with the bar hovering away from the chest, the board stack on the throat, face, or abdomen, a floor press or an overhead press, and a missing hand, bench, rack, or board-to-bar contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Stop the bar on a clearly visible board stack centered over the mid-chest, keep the rack behind the bar path near the head, and preserve the side-view bench and foot contacts.

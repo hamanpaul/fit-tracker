@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright strongman mid-stride carrying a long one-ended implement across the lower torso, seated into one elbow crook with the loaded wheel end projecting to the side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms with the loaded elbow and hand contact plus a relaxed opposite arm, two staggered legs, and two feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso stays tall, one elbow bends around the implement, the opposite arm hangs naturally, and the staggered hips, knees, ankles, and feet form a coherent short step."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The long shaft remains continuous from the small handle/end through the loaded circular wheel at the far end; it contacts the elbow crook and loaded hand rather than floating or resting on the forearm."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front carrier, angled long implement, one-sided loaded wheel, hands, feet, and floor use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The implement load enters through the elbow crook and hand, travels through the braced upright torso and hips, and reaches the ground through the staggered walking feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours preserve the loaded elbow/shaft contact, hand grip, long shaft, one loaded wheel, relaxed hand, knees, and both shoes at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the batch rounded black silhouette, featureless head, restrained white separation, plain white square background, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the one-sided loaded wheel, diagonal shaft, elbow-crook carry, upright torso, and walking stride remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed shaft, floating wheel, or disconnected handle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-ended wheel implement seated in an elbow crook and the short walking stride distinguish this from a two-shoulder front-rack carry, a Zercher carry, or a farmer's walk."
+    }
+  },
+  "image": "03-conans-wheel.png",
+  "image_sha256": "9584ac5856e2f3b53b582e35083891667a679858646c6590b94cc4280feac307",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-lateral-stretch.png",
+  "image_sha256": "b9e03838873dfcab2ac3bac4c661e4c25dc7b78827cf428203da5e89c3ae9274",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static standing lateral stretch: one hand is behind the head, the opposite hand rests on the hip, both feet are planted wide, and the torso bends sideways; the identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, side-bent torso, both arms and hand contacts, both knees, two legs, and both feet; white separations keep the figure complete in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The ribs and waist bend laterally while both knees remain softly bent and the hips stay grounded; the neck, shoulders, elbows, and wrists remain coherent at both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only contacts are one hand behind the head, one hand on the hip, and both feet on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, side bend, hand placements, legs, and floor contacts use one consistent projection with no hidden implement."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet transfer body weight to the floor, the hip hand supports the torso, and the behind-head hand remains visibly attached to the upper arm."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the behind-head arm, head, hip hand, bent torso, both legs, and feet; neither hand is fused into the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px image use the approved rounded black silhouette, restrained white anatomy cuts, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the side bend, hand-behind-head cue, opposite hand on hip, and two-foot stance remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, stray marks, extra limbs, weights, cables, support posts, or malformed feet."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two distinct hand placements and lateral waist bend distinguish this from a standing oblique crunch, weighted side bend, hip-flexor stretch, or forward fold."
+    }
+  }
+}

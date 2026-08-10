@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-hip-flexors.png",
+  "image_sha256": "60a5812faaa08c8f861e321e560799143d67e4d1d563b7f7125dd244f62f675a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static standing hip-flexor stretch with a short split stance, both knees softly bent, the rear heel lifted, an upright torso, and a forward-shifted pelvis; the stance remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, torso, both arms, two legs, both forefeet, and both heel/ground relationships; the complete silhouette survives in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain softly flexed, the rear ankle is plantarflexed with heel raised, the spine is upright without a lumbar arch, and the pelvis shifts forward coherently."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support is present; both feet are the only ground contacts and the rear heel visibly lifts from the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, split feet, bent knees, rear heel, and upright torso share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forefeet contact the floor, the rear heel is free above it, and body weight transfers through the two-leg stance without a bench or external load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both legs, knees, rear heel, arms, hips, and torso readable; neither leg is fused or hidden at original or thumbnail size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px reduction use the approved monochrome rounded silhouette, restrained white anatomy cuts, clean white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the split stance, bent knees, lifted rear heel, upright trunk, and no-equipment stretch remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size contains text, color, gradient, shadow, stray glyph, extra limb, floating foot, step, or malformed support."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright two-forefoot stance with rear heel raised distinguishes this from a kneeling/deep lunge, elevated quad stretch, calf stretch, or jumping pose."
+    }
+  }
+}

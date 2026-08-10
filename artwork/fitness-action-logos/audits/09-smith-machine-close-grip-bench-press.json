@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-close-grip-bench-press.png",
+  "image_sha256": "375f6be96e7a8c409fc1812da4b91c91322323477275a8cba3d0f804f345ced5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a flat-bench Smith press at the middle chest with a close grip and both elbows tucked to the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, supported torso, two connected arms and hands, two legs, and both planted feet are visible without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex down close to the ribcage, both shoulders stay supported, and the knee and ankle chains end in planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar with both plates is constrained between two vertical Smith rails above a connected flat bench and is gripped by both hands close together."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The foot-side three-quarter body, flat bench, bar, plates, and rails share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the middle-chest bar, both tucked elbows carry the load into chest/triceps, the back and pelvis contact the bench, and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the close hands, both forearms, tucked elbows, chest, bench, thighs, and feet at both inspected sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series bold rounded silhouette, featureless head, sparse white separation, square framing, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, close two-hand grip, tucked elbows, middle-chest bar, rails, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels show clean black and white geometry with no text, color, gradient, shadow, watermark, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The close grip and tucked elbows distinguish this from a wide-grip Smith press, incline press, skull crusher, or close-grip free-bar press."
+    }
+  }
+}

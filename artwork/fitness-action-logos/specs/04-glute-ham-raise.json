@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "id": "04-glute-ham-raise",
+  "slug": "glute-ham-raise",
+  "display_name_zh": "機械-臀腿後肌上抬",
+  "exercise_en": "glute ham raise",
+  "variant_en": "machine glute-ham raise at the upright top contraction",
+  "phase_en": "top position with the torso upright over the padded knees and both ankles secured under the rollers",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view that shows the dedicated glute-ham machine hip pad, both knees on the pad, both ankles under the paired rollers against the footplate, an upright torso, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the pelvis and upper thighs rest on the dedicated hip pad while the torso rises upright from extended hips",
+    "both knees sit just behind the pad and both lower legs angle backward to the paired ankle rollers",
+    "both ankles and feet press into the footplate under the rollers with the toes directed down or back",
+    "the torso and thighs form one long controlled line and the arms remain crossed over the chest"
+  ],
+  "equipment_cues_en": [
+    "a dedicated glute-ham machine has a padded hip platform directly beneath the pelvis",
+    "two visible rollers secure both ankles against one rear footplate with a continuous frame and no floor-kneeling base",
+    "the machine frame supports the pad and footplate without passing through the body"
+  ],
+  "load_path_en": "The machine pad supports the hips and thighs while the paired ankle rollers and footplate anchor both feet; the hamstrings and glutes extend the hips and flex the knees to raise the torso upright.",
+  "must_show_en": [
+    "the dedicated hip pad, paired ankle rollers, and rear footplate",
+    "both knees and both ankle/foot contacts on the machine",
+    "an upright torso with hips extended and arms crossed over the chest"
+  ],
+  "must_not_show_en": [
+    "a floor glute-ham raise, kneeling push-up, Nordic curl, or flat bench",
+    "a seated leg curl machine with the hips unsupported, missing rollers, or feet on the floor",
+    "a barbell, cable, floating body, or torso folded sharply at the hips"
+  ],
+  "confusion_set_en": [
+    "a floor glute-ham raise",
+    "a Nordic hamstring curl",
+    "a seated leg curl",
+    "a back extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the machine identity, not a floor pose: show the hip pad under the pelvis, both knees just behind it, paired ankle rollers and a footplate behind both feet, and the torso upright at the top contraction. Keep arms crossed and the machine frame separate.",
+  "source_exercise_id": "Glute_Ham_Raise"
+}

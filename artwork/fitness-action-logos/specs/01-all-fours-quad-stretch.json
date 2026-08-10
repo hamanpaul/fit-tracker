@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-all-fours-quad-stretch",
+  "source_exercise_id": "All_Fours_Quad_Stretch",
+  "slug": "all-fours-quad-stretch",
+  "display_name_zh": "徒手-四足跪姿股四頭肌伸展",
+  "exercise_en": "all-fours quadriceps stretch",
+  "variant_en": "quadruped single-leg quad and hip-flexor stretch",
+  "phase_en": "the held stretch with one knee fully flexed and the same-side hand holding the foot",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle of a quadruped body with one thigh lifted and the foot drawn toward the hand",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands and the supporting knee remain on the floor",
+    "the working knee is fully flexed with the thigh lifted behind the hip",
+    "the same-side hand reaches back to hold the working foot or ankle"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports both hands and the non-working knee"
+  ],
+  "load_path_en": "The hands and supporting knee stabilize the pelvis on the floor while the same-side hand draws the flexed working foot toward the hip.",
+  "must_show_en": [
+    "a clear hands-and-knee quadruped base",
+    "one fully bent knee with the foot visibly held by the same-side hand",
+    "the working thigh lifted behind the body without twisting the torso"
+  ],
+  "must_not_show_en": [
+    "a standing quadriceps stretch",
+    "the hand holding the opposite foot across the body",
+    "both knees lifted or the working leg straight"
+  ],
+  "confusion_set_en": [
+    "a donkey kick",
+    "a kneeling quadriceps stretch",
+    "a quadruped hip extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hand-to-foot connection explicit and anatomically same-sided; retain a stable two-hands-and-one-knee floor tripod."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-t-bar-row.png",
+  "image_sha256": "2d6f691c85ed116f4f4c6f46682e28c830a7cd2d43dcf479c58d5fc5a19f6a33",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示胸口貼在 T-bar 機胸墊、雙腳站在踏板、雙肘拉到軀幹後方且雙手握頂端把手；128px 仍可辨識 lying T-bar row。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、俯臥軀幹、雙臂、雙手、雙腿和雙腳均有分離輪廓；左右肘與兩個握把接觸可讀，無多餘肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "胸口維持墊面接觸、雙肩與肘屈曲向後、前臂朝獨立把手，髖膝踝延伸到踏板；關節鏈沒有穿身或反折。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "胸墊、雙腳踏板、左右把手、中央 T-bar 槓、樞軸、連桿與下方圓片/底架均連續，槓桿在軀幹外側。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、胸墊、踏板、兩把手、樞軸和配重採一致三分之四後側投影；左右手柄與中央負載的深度關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手拉兩個獨立把手，力量經雙肘到中央 pivoting T-bar 和下方重量；胸墊與雙腳踏板固定身體，接觸路徑完整。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線清楚分開胸墊、雙臂、兩把手、樞軸和雙腿，機械連桿沒有穿過胸腹或遮住肘部。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人物與簡化機械、純白背景、節制節點細節與安全留白符合 owner style-only reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留胸墊俯臥、踏板雙腳、雙把手後拉、中央槓桿與下方配重等核心線索。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、邊框、漸層、陰影、彩色像素或斷裂槓桿/配重。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "胸墊支撐、雙踏板、雙把手、肘後拉與中央 T-bar 配重拓撲，區別 bent-over barbell row、seated cable row 與 lying leg curl。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-elbow-to-knee.png",
+  "image_sha256": "61bd3a6a5962a16293dfd668759a787d5e89aa707d5c0b5282c7eb6356ad49be",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine cross-body crunch at top contraction: the left elbow reaches the right knee, the right ankle crosses the left knee, and the left foot remains planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands behind the head, both thighs, both lower legs, crossed ankle, planted foot, and second foot are all represented without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The trunk is flexed and rotated, the right thigh is lifted with the right ankle crossed over the bent left knee, the left elbow reaches across, and the opposite elbow stays open."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the defining contact topology is the left elbow meeting the outside of the right knee on the floor-supported body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front floor view gives the head, trunk, crossed legs, elbows, hands, and contact point one coherent depth relationship."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and back are floor-supported, the planted left foot stabilizes the crossed right leg, and abdominal rotation carries the left elbow toward the right knee."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both hands, elbows, the crossed ankle, both knees, and the planted foot readable despite the compact crunch overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the cross-body elbow-knee contact and crossed-leg configuration remain distinguishable from a neutral crunch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or decorative scenery."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single left-elbow-to-right-knee contact with a crossed right ankle distinguishes this from a bicycle crunch, standard crunch, Russian twist, or full sit-up."
+    }
+  }
+}

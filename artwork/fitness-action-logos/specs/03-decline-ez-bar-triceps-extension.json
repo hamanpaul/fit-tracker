@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-decline-ez-bar-triceps-extension",
+  "source_exercise_id": "Decline_EZ_Bar_Triceps_Extension",
+  "slug": "decline-ez-bar-triceps-extension",
+  "display_name_zh": "EZ槓-三頭伸展(下斜)",
+  "exercise_en": "decline EZ-bar triceps extension",
+  "variant_en": "close-grip EZ-bar skull crusher on a declined bench with elbows tucked",
+  "phase_en": "the bottom extension position with the EZ bar lowered toward the forehead and the upper arms held vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front elevated view that shows the declined bench, narrow hands on the zigzag bar, tucked elbows, forehead clearance, and secured legs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head remains lower than the secured feet on the decline bench",
+    "both upper arms stay vertical and close while both forearms fold toward the forehead",
+    "the pelvis and back remain supported and the leg restraint prevents the body from sliding"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one visibly zigzag EZ bar with a close grip slightly narrower than shoulder width",
+    "the EZ bar remains on one transverse axis with both sleeves and ends visible near the forehead",
+    "the bar stops just short of the forehead while the elbows remain tucked and the bench restraint is connected"
+  ],
+  "load_path_en": "The EZ bar loads both hands and triceps as the forearms fold; fixed upper arms transfer the extension force through the shoulders into the declined bench and the anchored feet.",
+  "must_show_en": [
+    "one clearly zigzag EZ bar with a close two-hand grip",
+    "the bar near but not touching the forehead with both elbows tucked and upper arms vertical",
+    "a head-low decline bench and both legs secured at its foot end"
+  ],
+  "must_not_show_en": [
+    "a straight barbell or two dumbbells",
+    "a bar resting on the forehead, flared elbows, or a plain close-grip press",
+    "a flat bench, standing curl, or a missing bar end"
+  ],
+  "confusion_set_en": [
+    "a decline close-grip bench to skull crusher",
+    "a decline dumbbell triceps extension",
+    "a straight-bar skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The zigzag EZ-bar silhouette, close grip, tucked skull-crusher elbows, head-low decline bench, and secured feet must all remain visible; keep the bar just clear of the forehead."
+}

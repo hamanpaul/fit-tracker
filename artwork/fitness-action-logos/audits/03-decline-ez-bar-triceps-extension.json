@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-ez-bar-triceps-extension.png",
+  "image_sha256": "eb4dc2ac981e4c20fc91a5337633d2b9b7d1e4f633bcf9f5be494e697c127958",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "A close grip holds one zigzag EZ bar just clear of the forehead while the figure lies head-low on a decline bench with tucked elbows, clearly reading as the EZ-bar extension."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two hands, two arms, one complete bar with both ends, two legs, and secured feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms remain vertical and close, both elbows tuck forward, the forearms fold toward the forehead, and the declined hips and knees are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands grip one continuous zigzag EZ bar with visible sleeves and ends; the bench, back pad, and foot restraint support the same body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The zigzag bar, body, head-low pad, roller, feet, and bench frame share one elevated three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar remains just off the forehead and connects through both hands and triceps while the back and secured legs contact the bench system."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the EZ bends, both hands, tucked elbows, forehead clearance, bench, roller, and feet distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series rounded black silhouette, featureless head, restrained white separation, plain background, square composition, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the zigzag bar, close hands near the head, decline angle, and secured foot end remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or bar-through-head artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible EZ zigzag, close grip, bar-near-forehead phase, and declined bench distinguish this from a straight-bar skull crusher or dumbbell extension."
+    }
+  }
+}

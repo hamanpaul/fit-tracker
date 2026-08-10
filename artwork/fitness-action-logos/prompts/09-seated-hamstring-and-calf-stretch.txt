@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated hamstring and calf stretch, specifically the seated belt-assisted unilateral toe-back stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held stretch with the belt drawing the right toes back from a three-quarter front view angled toward the right foot so the belt loop, both hands, and both extended legs are visible. The body must be anatomically coherent and mechanically believable. Body mechanics: both legs extend forward on the floor with separate heels planted, the torso leans slightly forward from the hips without collapsing, the right ankle is dorsiflexed as the toes are drawn back toward the shin, and both hands pull the belt toward the torso while the elbows remain readable. Equipment geometry: a belt, rope, or resistance strap forms a visible loop around the right forefoot, the strap runs continuously from the right foot to both gripping hands, and the floor or mat supports the seated pelvis and both extended heels. Load and contact path: Tension travels from both hands through the belt into the loop around the right forefoot, drawing the toes back; the seated pelvis and both heels transfer bodyweight into the floor or mat.
+
+Identity cues that must remain visible: one continuous strap looped around the right foot, both hands gripping the strap rather than the ankle, both legs extended with the right toes visibly pulled back, and a slight seated forward lean. The icon must be recognizable as a seated hamstring and calf stretch within three seconds and must not be confused with a seated floor hamstring stretch without a strap, a bilateral seated hamstring stretch, and a standing calf stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both knees bent or a standing calf stretch, a disconnected belt or a belt floating beside the foot, an unassisted ankle reach with no strap, and the strap crossing through the knee, neck, or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the strap-to-right-forefoot loop and the right toe-back angle explicit; the left leg stays extended and unlooped so this cannot read as a bilateral toe-touch.

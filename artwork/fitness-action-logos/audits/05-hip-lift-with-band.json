@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hip-lift-with-band.png",
+  "image_sha256": "32adac26a1cef9bab18d1a66798aa54c7592781231b44bcb5f750b985f2e326a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-biased pixels show a supine bridge with the hips raised high, shoulders and upper back on the floor, and both bent feet planted beneath the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, grounded upper body, pelvis, two bent leg paths, two separate knees, and two distinct floor-contacting feet are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips are extended into the bridge, both knees remain flexed above the planted feet, and the shoulder-to-knee body line is visibly elevated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single band crosses the hip crease and continues left and right to separate low side anchors outside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The floor-supported body, two feet, hip band, and both anchor posts share one clean side-biased projection with no bench or floating hardware."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The shoulders and both feet visibly contact the floor while the band presses down across the elevated hips between its two anchored endpoints."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two lower legs, two feet, band edges, shoulder floor contact, and raised hip line individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered rounded black silhouette on white with restrained white separation; foreground ratio is 0.1122 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the raised bridge, band across the hips, two feet, and the two small side anchors."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no lettering or watermark, no color, and no malformed equipment gaps; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Grounded shoulders, floor feet, and a band at the hip crease distinguish this floor glute bridge from a bodyweight bridge, bench hip thrust, or banded squat."
+    }
+  }
+}

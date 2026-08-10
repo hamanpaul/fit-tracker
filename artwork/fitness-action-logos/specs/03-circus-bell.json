@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-circus-bell",
+  "source_exercise_id": "Circus_Bell",
+  "slug": "circus-bell",
+  "display_name_zh": "馬戲團啞鈴",
+  "exercise_en": "circus bell",
+  "variant_en": "single-arm circus bell overhead press after the clean",
+  "phase_en": "overhead lockout after the bell has been cleaned to one shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the oversized bell at one shoulder and both feet in a stable stance",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one arm is locked overhead while the torso braces under the offset load",
+    "the knees are softly extended after a shallow dip and the feet stay planted apart",
+    "the free arm hangs clear after releasing the second hand from the clean"
+  ],
+  "equipment_cues_en": [
+    "one oversized dumbbell has a thick central handle and two large heads",
+    "the rear bell head sits behind the pressing shoulder to counterbalance the load",
+    "one hand grips the handle while the other hand is visibly released"
+  ],
+  "load_path_en": "The bell presses through one hand and shoulder into the braced torso, hips, and both planted feet while the rear bell head stays behind the shoulder for balance.",
+  "must_show_en": [
+    "one oversized bell locked overhead on one side",
+    "the rear bell head behind the pressing shoulder",
+    "one active hand on the handle, one released hand, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "two dumbbells or a two-handed overhead press",
+    "the bell floating in front of the face without shoulder counterbalance",
+    "a barbell, a front-rack catch, or a disconnected handle"
+  ],
+  "confusion_set_en": [
+    "a one-arm dumbbell shoulder press",
+    "a kettlebell press",
+    "a barbell clean and press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bell visibly oversized with one head behind the shoulder, keep the non-pressing hand free, and preserve a slight lean away from the bell without turning it into a side bend."
+}

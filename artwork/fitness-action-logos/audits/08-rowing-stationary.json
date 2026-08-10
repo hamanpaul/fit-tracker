@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rowing-stationary.png",
+  "image_sha256": "c82f7cc115976e2dd7a0c55d4cfe39a9ec492c8b8d81d065ed31177eb71506ed",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c82f7cc115976e2dd7a0c55d4cfe39a9ec492c8b8d81d065ed31177eb71506ed",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete is at the rowing drive finish on a stationary rower, seated on a sliding seat with both feet strapped to footplates, both hands on the handle at the upper abdomen, and a continuous chain leading to the flywheel."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "41eb3ac84ac9e097d50373fe097e19b9cb32dbfbf88ea789cb7ab1fdfa9e1674",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: rail, seat, paired strapped feet, flywheel, chain, handle, and bent-knee drive finish remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated stationary-rowing drive finish with the handle drawn to the upper abdomen and the legs driving against the footplates."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected seated head/torso has two arms and two hands on one handle, two bent legs, and two feet secured at the footplates."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are flexed, hips and trunk are slightly open into the finish, elbows bend toward the ribs, and ankles align with the foot straps."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flywheel connects to a continuous chain, chain to the handle, and the rail carries the sliding seat to paired footplates with visible straps."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Rower frame, rail, seat, flywheel, chain, handle, and seated athlete share one coherent side/three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Force is readable from both feet through the strapped footplates and sliding seat into the handle/chain drive, with both hands firmly contacting the handle."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The chain stays clear of the knees and torso, the handle is visible at the abdomen, and both foot straps/feet remain distinct without intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black athlete and machine, restrained white separators, simplified flywheel/rail, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated rower silhouette, handle-to-flywheel chain, rail, bent legs, and paired footplates remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, broken chain, malformed seat, extra limb, or stray generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The sliding seat, strapped feet, flywheel/chain, and handle-to-abdomen finish distinguish this from a cable row, ski erg, or lat pulldown."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-janda-sit-up",
+  "source_exercise_id": "Janda_Sit-Up",
+  "slug": "janda-sit-up",
+  "display_name_zh": "徒手-揚達仰臥起坐",
+  "exercise_en": "Janda sit-up",
+  "variant_en": "early-ascent feet-grounded sit-up with arms crossed",
+  "phase_en": "slow early ascent from the floor with both knees at ninety degrees, heels grounded, and glutes and hamstrings braced",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side floor view that shows the bent-knee setup, flat feet, crossed arms, and controlled torso curl",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with both knees bent near ninety degrees",
+    "both feet stay flat and heavy on the floor while the pelvis remains close to the mat",
+    "the upper torso rises slowly with the arms crossed over the chest and the trunk controlled"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is shown",
+    "both feet make direct floor contact rather than resting on a platform",
+    "the floor or mat supports the back at the bottom of the curl"
+  ],
+  "load_path_en": "Braced glutes and hamstrings stabilize the grounded feet and pelvis while the abdominals curl the upper torso upward without an external load.",
+  "must_show_en": [
+    "both knees bent near ninety degrees",
+    "both feet flat on the floor with the heels grounded",
+    "arms crossed over the chest during a controlled partial sit-up"
+  ],
+  "must_not_show_en": [
+    "straight legs, lifted feet, or an anchored machine",
+    "arms reaching overhead or pulling the neck",
+    "a jackknife, leg raise, or fully upright seated pose"
+  ],
+  "confusion_set_en": [
+    "a conventional sit-up",
+    "a crunch",
+    "a jackknife sit-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the feet-flat ninety-degree setup and arms crossed over the chest; show a controlled early ascent rather than a full seated finish."
+}

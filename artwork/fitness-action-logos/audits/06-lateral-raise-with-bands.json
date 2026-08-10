@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lateral-raise-with-bands.png",
+  "image_sha256": "7cdb8bad55a2f8f2e44143de025d1e5191dca047cb04f38c2b774a45fef4b3b4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素呈現正面站姿，雙手握住肩外側把手並將雙臂平舉略高於肩線，兩腳各壓住一條彈力帶，三秒內可辨識彈力帶側平舉。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右臂與雙手、左右腿與雙腳均完整可見，左右肢體對稱分開，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹保持直立，雙肩外展，兩側肘部保留小幅自然彎曲，髖膝踝朝向雙腳站立支撐方向。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "恰有兩條獨立連續的細黑帶，分別從左、右腳下沿直線連到同側手中把手；兩條帶均拉直且沒有交叉或斷接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體採正面對稱投影，左右把手與腳下錨點呈一致鏡像關係，彈力帶軸線沒有混入側視設備。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素清楚連出左腳錨點至左帶、左手與手臂，以及右腳至右帶、右手與手臂的兩條張力路徑；雙腳落地固定。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色間隔分出頭、頸肩、雙臂、軀幹與雙腿，兩個把手和帶線在手部外側仍保持可追蹤。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、細黑器械線、白底和寬留白延續 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍能讀出正面站姿、雙臂側舉、雙腳錨定與兩條帶的連續拓撲。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、數字、陰影、漸層、彩色像素、斷裂帶線或異常碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "把手至腳下的兩條連續彈力帶可排除啞鈴側平舉；雙臂向側而非向前，亦不像前平舉或直立划船。"
+    }
+  }
+}

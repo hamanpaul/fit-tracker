@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-round-the-world-shoulder-stretch",
+  "source_exercise_id": "Round_The_World_Shoulder_Stretch",
+  "slug": "round-the-world-shoulder-stretch",
+  "display_name_zh": "肩部環繞伸展",
+  "exercise_en": "round the world shoulder stretch",
+  "variant_en": "standing wide-grip bodybar shoulder pass behind the head",
+  "phase_en": "the end range with both straight arms raised overhead and the bodybar passing behind the head",
+  "view_family": "side",
+  "view_description_en": "a clean side view that separates the upright body, wide hands, straight overhead arms, one continuous bodybar behind the head, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the torso stays upright with the head and neck aligned",
+    "both elbows remain straight while the wide hands raise the bar through the shoulder range",
+    "both feet stay together and planted under the hips"
+  ],
+  "equipment_cues_en": [
+    "one plain continuous bodybar is held at both ends with a wide palms-down grip",
+    "the bar sits behind the head at the end range with a safe gap from the neck",
+    "the bar has no plates, cable, or machine attachment"
+  ],
+  "load_path_en": "Both hands guide the unweighted bodybar through the shoulders while the upright trunk and planted feet stabilize the controlled stretch.",
+  "must_show_en": [
+    "one continuous unweighted bar behind the head",
+    "both wide hands and straight arms overhead",
+    "an upright stance with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a loaded barbell, bar crossing the throat or head, or bent elbows",
+    "a seated press or overhead strength lift",
+    "a cable, plates, missing hand, or forced shoulder dislocation"
+  ],
+  "confusion_set_en": [
+    "overhead barbell press",
+    "barbell dislocation",
+    "behind-the-neck pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bodybar unweighted and wide, with both straight arms in one readable overhead end-range; leave a clear safety gap around the head and neck."
+}

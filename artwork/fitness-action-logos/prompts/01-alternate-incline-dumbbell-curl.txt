@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a alternating incline dumbbell curl, specifically the seated alternating supinating dumbbell curl on an incline bench.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top contraction on one side with the other arm extended downward along the bench from a three-quarter front view with a side angle that exposes the inclined backrest, seated body, and one curled arm hanging freely. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and shoulders rest against an inclined bench with the pelvis seated, one upper arm hangs vertically from the shoulder while its forearm curls to the shoulder, and the opposite arm extends down beside the bench with the elbow close to the torso. Equipment geometry: one dumbbell is at shoulder height in the curled hand with the palm turned upward, the second dumbbell hangs below the opposite shoulder in the starting position, and the inclined bench supports the back without hiding either arm. Load and contact path: The incline bench supports the torso while the active hand curls its dumbbell through a stationary upper arm and the opposite arm remains extended under load.
+
+Identity cues that must remain visible: a clearly inclined bench backrest behind the upper body, one arm curled with a dumbbell at shoulder height and the other extended down, and the active palm rotated upward at the contraction. The icon must be recognizable as a alternating incline dumbbell curl within three seconds and must not be confused with a standing alternating dumbbell curl, an alternating hammer curl, and a seated shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing curl or flat bench, both arms curling together, and the elbows drifting forward away from the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the incline backrest and freely hanging arm unmistakable; depict the raised dumbbell with a turned-up palm while the opposite dumbbell stays down.

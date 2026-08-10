@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-squat-jerk",
+  "source_exercise_id": "Squat_Jerk",
+  "slug": "squat-jerk",
+  "display_name_zh": "槓鈴-深蹲上挺",
+  "exercise_en": "barbell squat jerk",
+  "variant_en": "shoulder-width jerk grip into a full squat catch",
+  "phase_en": "full-squat receiving phase after the bar is driven overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with the bar overhead, both plate stacks balanced, and both feet on the same receiving line",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips are below the knees in a symmetrical full squat",
+    "the torso stays upright with both knees tracking over both feet",
+    "both elbows are locked with both arms extended overhead",
+    "both feet are planted just outside the hips on the same front-to-back line"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell is held overhead with a shoulder-width jerk grip",
+    "both hands grip the same shaft with the bar centered over the mid-foot",
+    "matching plate stacks align on one transverse axis without a split stance"
+  ],
+  "load_path_en": "The bar load travels through both hands and locked arms into the shoulders and upright torso, then through the deeply flexed hips and knees to both feet on the ground.",
+  "must_show_en": [
+    "the shoulder-width bar locked overhead",
+    "a deep symmetrical squat catch with both knees bent",
+    "both feet planted on the same line and both hands visible",
+    "both matching plate stacks"
+  ],
+  "must_not_show_en": [
+    "a split stance or one foot forward and one back",
+    "a wide snatch grip",
+    "a front-rack bar position or a bar through the head",
+    "a standing press without the full squat"
+  ],
+  "confusion_set_en": [
+    "a split jerk",
+    "an overhead squat",
+    "a full snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a shoulder-width jerk grip and a symmetrical full-squat catch; keep both feet on the same line and do not use the wide snatch grip or a split stance."
+}

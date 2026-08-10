@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-close-grip-bar-curl-on-high-pulley",
+  "slug": "lying-close-grip-bar-curl-on-high-pulley",
+  "source_exercise_id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley",
+  "display_name_zh": "纜繩-槓彎舉(臥姿窄握高滑輪)",
+  "exercise_en": "lying close-grip bar curl on high pulley",
+  "variant_en": "supine close-grip high-pulley straight-bar curl",
+  "phase_en": "top curl with the straight bar near the chin while both upper arms remain vertical",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the flat bench, head over its end, high pulley, taut cable, and narrow bar near the chin",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine on a flat bench with the head extending just beyond the bench end",
+    "both upper arms point vertically above the shoulders with both elbows held close and stationary",
+    "both forearms curl the narrow underhand bar downward toward the chin"
+  ],
+  "equipment_cues_en": [
+    "a high pulley frame is positioned above and behind the bench head end",
+    "one taut cable runs from the high pulley to a straight bar held by both hands",
+    "the bench supports the back while the bar remains clear of the face and neck"
+  ],
+  "load_path_en": "Both hands curl the bar through the taut high-pulley cable, with the bench supporting the supine body and the fixed upper arms isolating movement to the forearms.",
+  "must_show_en": [
+    "the head just over the bench end with the back supported",
+    "both hands on a narrow underhand bar near the chin",
+    "the continuous high-pulley-to-bar cable path and vertical upper arms"
+  ],
+  "must_not_show_en": [
+    "a low pulley near the feet",
+    "the bar resting across the chest with moving upper arms",
+    "a triceps extension with the bar behind the head",
+    "a cable passing through the face, head, or neck"
+  ],
+  "confusion_set_en": [
+    "a lying triceps extension",
+    "a lying low-pulley cable curl",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the pulley high behind the head and the narrow bar near the chin with upper arms vertical; leave a clear gap from the face and show no low-pulley path."
+}

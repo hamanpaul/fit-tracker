@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-pull.png",
+  "image_sha256": "0e692c90c147c5078ce9b37dc1b186ec96f6444c3ed400716f2fb9930463982d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a tall second-pull posture with the straight bar held close at upper-thigh height, both arms extended, and an active shoulder shrug without a catch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, upright torso, two straight arms with hands on the shaft, two legs, and two planted feet are all visible without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips, knees, and ankles are extended in one tall chain, both elbows remain straight, and the shoulders elevate without a dislocated arm path."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The shaft is continuous through both matching plate stacks, both hands visibly contact it, and no plate or bar segment floats away from the equipment axis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, transverse bar, both plate faces, and floor stance share one centered three-quarter-front perspective with coherent left-right depth."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet support the ground, force travels through the extended legs and hips into the straight arms and bar, and the bar remains close to the thighs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines preserve both arms and both legs around the shaft; the hands remain distinct from the thighs and the plate stacks stay unobscured."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved black rounded silhouette, white separation treatment, plain background, and centered safe-margin language of the preceding batch assets."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the tall body line, straight-arm bar path, upper-thigh bar position, and both plate stacks remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no lettering, numbers, border, gradient, shadow, color, or malformed fragments; the black-and-white edges remain clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight arms and the bar at the upper thighs distinguish the clean pull from a caught clean, a bent-elbow high pull, and a shrug-only posture."
+    }
+  }
+}

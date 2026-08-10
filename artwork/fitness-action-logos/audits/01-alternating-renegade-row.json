@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-renegade-row.png",
+  "image_sha256": "13f89bf004219b397b0b730e338b32009a78bdb8d855b29f71198020e6875d3f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a toe-supported high plank with a straight diagonal body, one kettlebell rowed beside the ribs, and the other kettlebell planted under the supporting hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head joins the shoulder line, both arms and hands contact their separate kettlebells, and both straight legs end in visible floor-contact feet with no kneeling limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The rowing elbow stays close to the torso, the supporting arm is straight, the hips remain in line with the shoulders, and both ankles extend to toe contacts without a sag or twist."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct kettlebells sit shoulder-width apart on the floor plane; one handle connects to the raised rowing hand while the other remains under the straight supporting hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The plank body, arms, kettlebell handles, floor bells, feet, and contact plane share one three-quarter floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Wide toe contacts and the supporting hand stabilize the straight plank while the rowing hand pulls its bell toward the ribs and the opposite bell bears the support load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation accents keep the raised bell and handle distinct from the torso and thigh, while the planted handle and bell remain readable beneath the supporting hand."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the series with bold smooth black silhouette shapes, restrained white separation, plain white square background, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the straight plank, two separated toe contacts, raised side bell, and floor-planted support bell remain visibly distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, duplicated limbs, kneeling contact, or disconnected kettlebell handles."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The toe-supported straight plank with one planted bell and one rib-level bell distinguishes this from a standing bent-over row, push-up, or dumbbell renegade row."
+    }
+  }
+}

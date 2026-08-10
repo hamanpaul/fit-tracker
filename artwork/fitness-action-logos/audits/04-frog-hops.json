@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-frog-hops.png",
+  "image_sha256": "ccc29b52cbaa1b49ec4d26f277cf612e404a618409753c4135b951332e72d74e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a compact forward frog-hop landing: the athlete is low with both knees bent, both feet on the floor, torso upright, and hands behind the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with hands behind the head, two bent legs, and two planted feet are separately readable with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed to absorb landing, both shins angle toward the two feet, and the trunk remains upright rather than folding into a crawl."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or obstacle appears; the open floor ahead of the staggered feet preserves the forward-hop direction."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side projection keeps the hands, upright torso, paired squat legs, feet, and floor plane in one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Landing force enters both planted feet and travels through the ankles, flexed knees, and hips while the torso and hands-behind-head posture remain balanced."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both elbows and hands behind the head, both thighs and shins distinct, and both feet readable against the floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black silhouette language, featureless head, restrained white cuts, monochrome palette, and square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low squat, hands behind head, two planted feet, and forward-staggered stance remain readable as frog hops."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels contain no text, watermark, color, gradient, shadow, arrows, obstacle, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low forward stance with hands behind the head and both feet grounded distinguishes this from a jump squat, broad jump, bear crawl, or lunge."
+    }
+  }
+}

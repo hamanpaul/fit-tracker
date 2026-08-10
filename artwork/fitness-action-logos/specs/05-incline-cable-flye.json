@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-cable-flye",
+  "source_exercise_id": "Incline_Cable_Flye",
+  "slug": "incline-cable-flye",
+  "display_name_zh": "纜繩-飛鳥(上斜)",
+  "exercise_en": "incline cable flye",
+  "variant_en": "supine forty-five-degree incline cable flye from low pulleys",
+  "phase_en": "contracted top position with both handles together above the face and the elbows slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end that shows the inclined bench, both low pulleys, cables rising to both hands, and the arms meeting above the face",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper back and hips lie on a bench inclined about forty-five degrees",
+    "both arms meet in front of the face with a small fixed elbow bend",
+    "the shoulders move the arms through a wide arc while the torso stays supported"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits on each side below the torso",
+    "a continuous cable runs from each low pulley to one hand-held handle",
+    "both cables converge above the face while the incline bench supports the body"
+  ],
+  "load_path_en": "The low pulleys tension both cables into the handles, the hands transfer the load through slightly bent elbows and shoulders, and the incline bench supports the back and hips.",
+  "must_show_en": [
+    "two low pulley-to-hand cable paths",
+    "both handles together above the face at the top of the flye",
+    "slightly bent elbows that stay fixed while the shoulders move"
+  ],
+  "must_not_show_en": [
+    "high pulleys, a disconnected cable, or a flat bench",
+    "deep elbow flexion and straight-line pressing like a chest press",
+    "hands separated at the claimed contraction phase"
+  ],
+  "confusion_set_en": [
+    "an incline cable chest press",
+    "an incline dumbbell flye",
+    "a pec deck flye"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both cables anchored low below the torso and preserve a small elbow bend with a wide shoulder arc; do not turn the top position into a press."
+}

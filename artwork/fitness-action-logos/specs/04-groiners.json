@@ -1,0 +1,43 @@
+{
+  "id": "04-groiners",
+  "slug": "groiners",
+  "display_name_zh": "徒手-跨步髖屈肌伸展",
+  "exercise_en": "groiners",
+  "variant_en": "high-plank groiner with one foot stepped outside the same hand",
+  "phase_en": "held stretch position with the right foot flat outside the right hand",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front floor view that shows both hands planted, the right foot outside the right hand, the right knee bent, and the left leg extended behind",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are directly under the shoulders with straight supportive arms and the head aligned with the spine",
+    "the right foot steps flat outside the right hand while the right knee bends to about 90 degrees",
+    "the left leg extends straight behind with the left toes on the floor and the hips lowered toward the stretch",
+    "the torso stays long and square without rotating toward the forward leg"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and both hands and both feet contact the same floor plane",
+    "the right hand and right foot are visibly adjacent while the left hand supports the opposite shoulder",
+    "the open space between the hands and legs shows the forward step rather than a knee drive"
+  ],
+  "load_path_en": "The floor carries the body through both hands, the left toes, and the planted right foot while the hips move forward into the groin and hip-flexor stretch.",
+  "must_show_en": [
+    "both hands planted in a high-plank base",
+    "one flat foot outside the same-side hand with a bent front knee",
+    "the opposite leg extended behind and the hips lowered"
+  ],
+  "must_not_show_en": [
+    "a mountain climber knee drive, a lunge standing upright, a side fire hydrant, or a twist",
+    "a raised front heel, missing hand, bent rear leg, or floor equipment",
+    "a bar, bench, cable, band, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a mountain climber",
+    "a runner's lunge",
+    "a fire hydrant",
+    "a world’s greatest stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one controlled groiner: the right foot is flat outside the right hand, the right knee is bent, both hands stay planted, the left leg extends back, and the pelvis stays square. Do not add a torso rotation or equipment.",
+  "source_exercise_id": "Groiners"
+}

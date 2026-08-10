@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-cone-hops-or-hurdle-hops.png",
+  "image_sha256": "4a80c20ecd014abb14adfd1bd1b725737601a6b6fccf0b61fedfef93f4f30908",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one airborne two-foot forward hop over a low cone with a second cone ahead, both knees flexed, and both arms reaching forward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two flexed legs, ankles, and two airborne feet are represented without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips, knees, and ankles flex together to clear the first cone, both feet stay parallel and together, and the torso leans forward for travel."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two small matching cones rest separately on the floor below and ahead of the flight path, with neither cone contacting the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front view keeps the paired airborne legs, two forward cones, arms, and floor plane in one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The next landing path is ahead of the second cone while both feet are unsupported in flight; hip, knee, and ankle flexion coordinates clearance and the arms counterbalance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish both arms and legs, expose both feet above the first cone, and keep the two cones outside the body silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference filled silhouette, featureless head, restrained white separation, monochrome treatment, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the airborne paired feet, bent knees, forward arms, first cone, and second cone remain identifiable as front cone hops."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size image is clean black and white with no text, watermark, color, gradient, shadow, arrows, extra obstacle, or malformed cone."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low cone row beneath and ahead of both airborne feet distinguishes this from a box jump, jump squat, frog hop, or lateral cone hop."
+    }
+  }
+}

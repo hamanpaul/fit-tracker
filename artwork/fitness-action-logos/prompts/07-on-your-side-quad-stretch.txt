@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a quadriceps stretch, specifically the side-lying quadriceps stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held stretch with the upper knee bent behind the body and the upper foot held by the upper hand from a clean side view of a right-side-lying body with the lower knee bent forward for stability. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso lies on the right side with the right knee bent forward on the floor, the left knee bends behind the body while the left hip presses gently forward, and the left hand holds the left foot behind the body to create the quad stretch. Equipment geometry: no external equipment is used, and the right side of the torso, right knee, and lower leg contact the floor for stability. Load and contact path: The right side of the body and the forward right knee support the pose on the floor, while the left hand draws the left foot back and the left hip stays gently forward.
+
+Identity cues that must remain visible: a side-lying torso with the lower knee bent forward on the floor, the upper knee bent behind the body, and the upper hand holding the upper foot behind the hip. The icon must be recognizable as a quadriceps stretch within three seconds and must not be confused with a supine bench-edge quadriceps stretch, a prone quadriceps stretch, and a side-lying leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a supine or prone body position, a standing balance stretch, and a loose foot that is not held by the hand; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the right-side-lying setup as one representative side only; make the forward stabilizing knee and the rear hand-to-foot contact distinct with minimal white separation.

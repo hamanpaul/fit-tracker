@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch-pull",
+  "source_exercise_id": "Snatch_Pull",
+  "slug": "snatch-pull",
+  "display_name_zh": "槓鈴-抓舉拉",
+  "exercise_en": "barbell snatch pull",
+  "variant_en": "wide-grip second pull to full extension",
+  "phase_en": "end of the second pull at full extension with the bar at upper-thigh height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that shows the close bar path, both hands, both feet, and both plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips, knees, and ankles are extended in a tall explosive finish",
+    "the torso is upright with only a slight backward lean at the end of the pull",
+    "both arms remain straight with no deliberate elbow bend",
+    "both feet stay readable under the body as the heels begin to rise"
+  ],
+  "equipment_cues_en": [
+    "the loaded barbell stays close to the body at upper-thigh height",
+    "both hands use a wide snatch grip with the shaft in front of the hips",
+    "matching plate stacks align on the same transverse bar axis"
+  ],
+  "load_path_en": "The feet drive the extended hips and torso, the force continues through both straight arms and hands, and the bar rises close to the upper thighs without a receiving catch.",
+  "must_show_en": [
+    "the fully extended hips, knees, and ankles",
+    "the close upper-thigh bar position",
+    "both straight arms with a wide grip",
+    "both feet and both plate stacks"
+  ],
+  "must_not_show_en": [
+    "a deep starting squat or a bar on the floor",
+    "bent elbows or a high-pull catch",
+    "the bar overhead or in a front rack",
+    "a bar floating far from the body"
+  ],
+  "confusion_set_en": [
+    "a full snatch",
+    "a snatch deadlift",
+    "a barbell high pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Emphasize the explosive second-pull finish without an arm pull: the bar stays close at the upper thighs, both elbows remain straight, and no overhead catch is shown."
+}

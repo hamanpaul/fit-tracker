@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-barbell-squat-to-a-bench.png",
+  "image_sha256": "c98f7ba7d42a9afd1796e713a506b2d350f5ed4902f012d91657189fcb6a0f2a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a front barbell squat to a bench: the glutes contact the pad behind the hips while the front-rack bar, crossed arms, bent knees, and planted feet remain visible."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two crossed arms and hands, two bent legs, and two planted feet are complete without extra anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed in a controlled squat, the pelvis reaches the bench behind it, the torso stays tall, and both knees align over the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded straight bar connects both crossed hands and rests on the front shoulders; one flat bench is directly behind the glutes with its pad and legs separate from the knees."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, matching plates, front-rack grip, pelvis-to-bench contact, squat joints, and feet share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load enters both hands and deltoids while the hips descend to the bench and both feet carry the floor reaction; the bench does not support the knees."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bar and crossed arms, the glute/bench contact, both legs, and both feet from the bench and body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference black silhouette, featureless head, restrained white separation, monochrome palette, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the front bar, deep squat, rear bench pad, glute contact, and planted feet remain readable as squat-to-bench."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels contain no text, watermark, color, gradient, shadow, arrows, floating plate, or malformed bench."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible glute-to-bench contact plus crossed front rack distinguishes this from a free front squat, box squat without bar, sit-to-stand, or step-up."
+    }
+  }
+}

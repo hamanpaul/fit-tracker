@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-ring-dips",
+  "source_exercise_id": "Ring_Dips",
+  "slug": "ring-dips",
+  "display_name_zh": "吊環撐體",
+  "exercise_en": "ring dips",
+  "variant_en": "bottom ring-dip position on suspended gymnastic rings",
+  "phase_en": "the bottom position with both elbows bent beyond ninety degrees and the torso slightly forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that separates the torso, two bent arms, two hanging rings, overhead straps, and both feet held off the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly forward while the head and neck remain connected",
+    "both elbows bend back beyond ninety degrees with the hands directly on separate rings",
+    "both knees and feet remain suspended together beneath the pelvis"
+  ],
+  "equipment_cues_en": [
+    "two independent circular rings hang from two vertical straps above the hands",
+    "each strap terminates at its own ring without crossing the head or shoulders",
+    "the rings stay at chest level and support the body through both palms"
+  ],
+  "load_path_en": "Body weight enters both palms through the separate rings, travels through the bent elbows and shoulders into the forward-braced torso while the feet remain airborne.",
+  "must_show_en": [
+    "two distinct rings held at chest level by both hands",
+    "both elbows deeply bent with the torso lowered between the rings",
+    "two vertical straps and both feet visibly suspended"
+  ],
+  "must_not_show_en": [
+    "parallel dip bars or a straight bar between the hands",
+    "feet touching the floor or a bench-assisted dip",
+    "a push-up, pull-up, missing ring, or strap passing through the body"
+  ],
+  "confusion_set_en": [
+    "parallel-bar dips",
+    "ring push-ups",
+    "pull-ups"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two rings visibly independent with one strap per ring; the deep bent elbows and airborne feet must read at thumbnail size."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-crossover-reverse-lunge.png",
+  "image_sha256": "7f7bb0c67ffa1ebd28ab919f5ce0f7c156b41ebd4887fddb021e7e2331bc309b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front leg is bent while the other foot crosses behind and across it, paired with a rotated torso, giving the crossover reverse lunge a distinct read."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands held forward, two legs, and two separate feet with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front hip and knee are flexed, the rear knee bends behind the midline, both ankles end at separate floor contacts, and the torso rotation is mechanically plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both feet meet the floor and the crossed-leg topology is continuous through both hips and knees."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter projection keeps the crossed legs, rotating trunk, arms, and floor contacts in one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted front foot and ball of the crossed rear foot visibly support the body while the bent front leg absorbs load; no floating foot appears."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White negative space separates the crossed lower legs, front foot, rear foot, and the forward arms from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded body, featureless head, restrained white cuts, plain white field, square composition, and safe margins match the series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the crossed rear foot, bent front knee, forward arms, and two floor contacts remain visible enough to identify the lunge."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached body fragment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear foot crossing behind the planted front leg together with trunk rotation separates this from a straight reverse lunge, side lunge, or split squat."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-hop-sprint",
+  "slug": "side-hop-sprint",
+  "source_exercise_id": "Side_Hop-Sprint",
+  "source_index": 26,
+  "batch": 9,
+  "display_name_zh": "側單腳跳衝刺",
+  "exercise_en": "side hop-sprint",
+  "variant_en": "airborne lateral hop over a low hurdle",
+  "phase_en": "airborne lateral hop over the obstacle with the lead leg extended and the trailing knee tucked",
+  "view_family": "side",
+  "view_description_en": "a pure side view that shows one athlete moving sideways over a low cone or hurdle with both feet off the floor and the body leaning into the hop",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject leans laterally while driving the arms in the direction of travel",
+    "the lead leg extends over the obstacle and the trailing knee tucks upward",
+    "both feet are visibly airborne above the low obstacle during the rebound hop",
+    "the torso stays compact and athletic without a vertical two-foot jump"
+  ],
+  "equipment_cues_en": [
+    "one low cone or narrow hurdle sits below the flight path as the only obstacle",
+    "the obstacle remains separate from both legs and is low enough for a lateral rebound hop"
+  ],
+  "load_path_en": "The athlete's lateral push from the floor becomes airborne momentum over the obstacle; the trunk and arms direct the sideways path while both feet clear the cone before the next landing.",
+  "must_show_en": [
+    "one low cone or hurdle beneath the airborne body",
+    "both feet clearly off the floor",
+    "a lead leg extending sideways and a trailing knee tucked",
+    "a lateral lean and arm drive aligned with the hop"
+  ],
+  "must_not_show_en": [
+    "a running stride on the floor with one foot planted",
+    "a vertical tuck jump with the obstacle absent",
+    "a high hurdle jump with both knees symmetrically tucked",
+    "a barbell, bench, or exercise machine"
+  ],
+  "confusion_set_en": [
+    "a side standing long jump",
+    "a skater hop",
+    "a sprint start"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the lateral rebound over one small cone/hurdle: both feet must be airborne, one leg extended across the obstacle and the other knee tucked, with the torso and arms clearly traveling sideways."
+}

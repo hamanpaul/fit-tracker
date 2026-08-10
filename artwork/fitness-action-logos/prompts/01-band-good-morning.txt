@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a band good morning, specifically the standing band-resisted hip hinge with the band behind the neck.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom hip-hinge position with the hips pushed back and the torso inclined forward from a three-quarter front view with a strong side angle showing the band under both feet and rising behind the neck. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted at a small stable width with the knees only slightly bent, the hips push far back while the torso inclines forward with a neutral spine, and the head, neck, and torso remain aligned without rounding. Equipment geometry: one resistance band runs under both feet and rises behind the neck or upper shoulders, the band stays taut along both sides of the body through the hinge, and the hands may lightly secure the band near the shoulders without changing its foot-to-neck path. Load and contact path: The band anchors under both feet, loads the shoulders through its upward path, and resists hip extension while the planted feet and hinged hips control the torso.
+
+Identity cues that must remain visible: a clear hip hinge with hips back and knees only slightly flexed, the continuous band path from both feet to behind the neck, and a flat neutral back rather than a rounded forward fold. The icon must be recognizable as a band good morning within three seconds and must not be confused with a barbell good morning, a band pull-through, and a Romanian deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the band crossing through the throat or head, a deep squat with knees far forward, and a barbell, cable pulley, or band anchored to a post; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the band under both feet and behind the neck as one continuous safe path; show a restrained hinge, not a squat or a rounded spine.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-raises-with-bands.png",
+  "image_sha256": "21845ab2b75b83d5c700a150e37ca7f45396fb38b8be03b0ecc01bd1a4c8af6d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-view silhouette shows a bilateral standing calf raise against a resistance band, with both heels raised."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two hands, two legs, and two feet are complete and symmetrically readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both ankles are extended in the tiptoe position, with the knees and hips aligned under an upright torso."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous band runs under both feet and rises tautly to two separate hand-held handles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing athlete, paired band paths, handles, and feet share one coherent flat pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet visibly load the band at the floor while both hands hold the handles and the two band sides stay taut."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both arms, handles, band paths, ankles, and feet without merged equipment."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the two handles, two taut band sides, and bilateral foot stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The band under both feet with handles beside the shoulders distinguishes this from a dumbbell raise or unresisted tiptoe stand."
+    }
+  }
+}

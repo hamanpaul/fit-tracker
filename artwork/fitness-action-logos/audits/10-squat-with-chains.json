@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-squat-with-chains.png",
+  "image_sha256": "fd4bd497ebca5b89683921302608f08bcbd33b42b7ce9f6e43b83069faa182e5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide below-parallel back squat with a bar across the upper back and two long linked chain curtains hanging from the sleeves to the floor; the chain-loaded identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hand contacts, two bent legs, and two separate planted feet are readable with no duplicated or omitted limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips are below the knees, knees track outward over the wide feet, the torso remains braced under the bar, and both ankles meet the floor through the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar connects both plate stacks and hands, and each visible linked chain is attached at its sleeve, hangs link-by-link, and terminates in a floor pile beneath that sleeve."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, paired plates, chain curtains, body, and floor piles maintain one coherent three-quarter-front projection and consistent scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back and both hands, both feet contact the floor, and the chains visibly hang from the sleeves with lower links resting on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the head below the shaft, both hands on the bar, both knees and feet, and the separate chain links on both sides."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image matches the owner style with a bold rounded monochrome silhouette, featureless head, sparse white separation, plain background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the squat depth, upper-back bar, paired plate stacks, and two hanging chain paths remain readable rather than collapsing into bands."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, symbols, border, gradient, shadow, stray marks, malformed glyphs, floating chain segments, or disconnected bar plates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two unmistakable linked chains distinguish this from a plain or banded back squat, while the below-parallel bar-on-back stance avoids a good-morning reading."
+    }
+  }
+}

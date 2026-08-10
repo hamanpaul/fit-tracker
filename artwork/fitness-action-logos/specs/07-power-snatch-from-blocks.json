@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-snatch-from-blocks",
+  "slug": "power-snatch-from-blocks",
+  "source_exercise_id": "Power_Snatch_from_Blocks",
+  "display_name_zh": "槓鈴-爆發抓舉架上",
+  "exercise_en": "power snatch from blocks",
+  "variant_en": "wide-grip barbell snatch pull starting from two blocks",
+  "phase_en": "the wide-grip starting pull with the barbell resting on two raised blocks",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a hinged subject gripping a wide barbell supported on two raised blocks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are planted under the hips with toes turned out as needed and the hips lowered",
+    "the chest stays lifted, the shoulders sit just in front of the bar, and both arms are straight",
+    "both elbows point outward as the wide grip reaches outside the legs"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell with matching plates rests on two equal-height blocks above the floor",
+    "both hands use a visibly wide snatch grip while the blocks support the shaft before the pull",
+    "the bar, blocks, body, and feet share one perspective and the bar does not touch the floor"
+  ],
+  "load_path_en": "Before the pull, the blocks support the bar; the wide-grip hands then transfer the load through the straight arms, hips, knees, and planted feet as the snatch begins.",
+  "must_show_en": [
+    "two raised blocks physically supporting one wide-grip barbell",
+    "both straight arms and hands outside the legs",
+    "a snatch setup above blocks rather than a floor start or front rack"
+  ],
+  "must_not_show_en": [
+    "the bar resting on the floor or on the shoulders",
+    "a clean-width grip, missing block, or floating barbell",
+    "a deep overhead catch, rack, machine, or seated posture"
+  ],
+  "confusion_set_en": [
+    "a power snatch from the floor",
+    "a power clean from blocks",
+    "a rack pull",
+    "an overhead squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the block origin and wide grip together: one barbell must rest on two raised blocks above the floor while both hands reach well outside the legs; do not turn it into a floor snatch or a clean."
+}

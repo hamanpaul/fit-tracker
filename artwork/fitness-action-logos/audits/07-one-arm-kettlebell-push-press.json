@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-push-press.png",
+  "image_sha256": "b40714a95cef22aeb5e8398d1b996fdcc7f81a589dbe85b75eb2a27831759a24",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one kettlebell locked overhead, an upright torso, a shallow synchronized knee-and-hip bend beneath the lockout, both feet planted, and a separate free arm; it reads as a one-arm kettlebell push press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, continuous torso, two arms and hands, two legs with visibly flexed knees, and two planted feet are readable without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded shoulder-to-elbow-to-wrist chain reaches vertical lockout, both knees remain mildly flexed after the shallow drive, and the torso stays upright without a split catch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One rounded kettlebell body and loop handle connect continuously to the loaded hand above the shoulder; the weight is not racked and no second hand touches it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, vertical kettlebell path, clear head gap, shallow stance, and feet share one coherent projection with no conflicting equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell load travels through the loaded hand, wrist, elbow, and shoulder while the shallow hip-and-knee drive transfers force through both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the loaded arm outside the head, the free arm separate, and the two mildly bent legs and feet readable in the compact lockout silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the owner-reference black rounded silhouette, featureless circular head, simplified kettlebell, restrained white cuts, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead kettlebell, shallow knee bend, upright torso, two planted feet, and single loaded arm remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, border, detached weight, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shallow flexed-knee lockout distinguishes this from the straight-leg military press and the deeper receiving squat or split stance of a jerk, clean and jerk, or snatch."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-pelvic-tilt.png",
+  "image_sha256": "68cece0e7729e9a249eed9f1fe527c732dcb57b2a7bbd000272b2ad7d7a60a78",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a quiet side-profile standing posterior tuck with soft knees, hips forward, and no equipment; the 128px view retains the tucked standing silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Original pixels show one head, torso, two separated arm contours, two legs, and two grounded foot contours; white separation preserves the limbs at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis is tucked under a stacked torso, both knees are softly flexed, and both ankles remain grounded without a lunge or impossible angle in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment or support appears in the original or compact image; both feet are the only ground contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The clean side-profile body and its two floor contacts share one projection in the original and 128px reduction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight visibly transfers through the two planted feet while the lower abdomen/pelvis remains stacked under the trunk in both views."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the overlapping arms, legs, and rear foot without decorative noise; the critical posterior profile survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels use the approved black rounded silhouette, white background, centered square composition, and restrained white separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the quiet tucked-pelvis profile, bent knees, and planted feet remain distinguishable from a neutral upright stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes contain no text, labels, color, scenery, malformed glyphs, or external objects."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The static side-profile tuck with no support distinguishes this from hip-flexor stretch, abdominal vacuum, good morning, and a squat in both sizes."
+    }
+  }
+}

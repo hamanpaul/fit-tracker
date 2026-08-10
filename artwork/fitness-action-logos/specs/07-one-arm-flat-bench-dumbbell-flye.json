@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-flat-bench-dumbbell-flye",
+  "slug": "one-arm-flat-bench-dumbbell-flye",
+  "source_exercise_id": "One-Arm_Flat_Bench_Dumbbell_Flye",
+  "display_name_zh": "啞鈴-飛鳥(單手平凳)",
+  "exercise_en": "dumbbell flye",
+  "variant_en": "one-arm flat-bench dumbbell flye",
+  "phase_en": "bottom stretch with the loaded arm opened in a wide arc and the elbow slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a supine body on a flat bench with one arm opened beside the chest",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, hips, and both feet are supported by a flat bench and the floor",
+    "the loaded arm stays slightly bent at the elbow while moving from the shoulder",
+    "the free hand braces against the side of the bench while the torso remains still"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the supine body",
+    "the loaded hand grips one dumbbell with a neutral orientation",
+    "the dumbbell follows a wide shoulder-driven arc beside the chest"
+  ],
+  "load_path_en": "The dumbbell load travels from the loaded hand through the slightly bent arm and shoulder into the chest while the back and feet remain supported by the bench and floor; the free hand stabilizes against the bench.",
+  "must_show_en": [
+    "the flat bench under the head, back, and hips",
+    "one hand gripping a dumbbell in a wide arc beside the chest",
+    "a small elbow bend and the free hand holding the bench"
+  ],
+  "must_not_show_en": [
+    "two dumbbells or two moving arms",
+    "a dumbbell press with elbows driving straight upward",
+    "a floating torso, missing bench support, or a locked-out elbow"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a one-arm dumbbell pullover",
+    "a standing lateral raise",
+    "a cable crossover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one representative loaded arm in the bottom of the wide flye arc and keep the free hand visibly braced on the bench; do not depict the concentric return or a second dumbbell."
+}

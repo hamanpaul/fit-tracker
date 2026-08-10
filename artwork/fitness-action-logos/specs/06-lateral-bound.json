@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lateral-bound",
+  "slug": "lateral-bound",
+  "source_exercise_id": "Lateral_Bound",
+  "display_name_zh": "徒手-側向跨跳",
+  "exercise_en": "lateral bound",
+  "variant_en": "single lateral bound",
+  "phase_en": "mid-flight immediately after pushing off the right foot and before landing on the left",
+  "view_family": "side",
+  "view_description_en": "a clean side view aligned with the horizontal direction of travel",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly into the lateral travel direction",
+    "the left leg reaches toward the landing while the right leg is tucked behind it",
+    "both arms counterbalance the airborne body without touching the ground"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the floor is the only support below the airborne athlete"
+  ],
+  "load_path_en": "The right foot has just driven against the floor, and the left foot is preparing to absorb the landing force; no equipment carries load.",
+  "must_show_en": [
+    "both separated legs with one foot reaching and the other knee tucked",
+    "both arms visibly counterbalancing the sideward flight",
+    "a clear airborne gap between the body and the floor"
+  ],
+  "must_not_show_en": [
+    "both feet planted at the same time",
+    "a forward lunge or vertical tuck jump",
+    "a box, cone, or other landing object",
+    "a missing or fused trailing leg"
+  ],
+  "confusion_set_en": [
+    "a lateral lunge",
+    "a skater squat",
+    "a lateral box jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the body traveling horizontally with one distinct reaching foot and one distinct tucked leg, using only the clean silhouette and floor gap to show the bound."
+}

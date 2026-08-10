@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-pull-in",
+  "slug": "leg-pull-in",
+  "source_exercise_id": "Leg_Pull-In",
+  "display_name_zh": "徒手-收腿",
+  "exercise_en": "leg pull-in",
+  "variant_en": "supine bent-knee leg pull-in",
+  "phase_en": "top contraction with both knees drawn toward the chest and the calves held parallel to the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor-level view that separates the curled legs, hands, and mat-supported torso",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper back and pelvis stay close to the floor while the knees travel toward the chest",
+    "both hips and knees are flexed with both lower legs held parallel to the floor",
+    "both hands rest beside the hips or under the glutes without pulling the legs"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; a simple exercise mat is the only floor contact"
+  ],
+  "load_path_en": "The floor supports the back and hands while the abdominal contraction draws both thighs toward the torso; no external equipment carries load.",
+  "must_show_en": [
+    "both knees near chest level with both calves parallel to the floor",
+    "both hands planted beside or under the hips",
+    "the torso and pelvis visibly supported on the floor"
+  ],
+  "must_not_show_en": [
+    "both legs straight upward like a leg raise",
+    "feet planted on the floor at the top contraction",
+    "a standing or seated crunch",
+    "a bar, strap, or other external load"
+  ],
+  "confusion_set_en": [
+    "a reverse crunch",
+    "a lying leg raise",
+    "a supine knee tuck"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the lower legs horizontal and parallel, bring both knees toward the chest without lifting the torso, and retain two distinct hands on the floor."
+}

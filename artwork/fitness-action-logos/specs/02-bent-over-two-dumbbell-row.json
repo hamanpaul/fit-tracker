@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Over_Two-Dumbbell_Row",
+  "id": "02-bent-over-two-dumbbell-row",
+  "slug": "bent-over-two-dumbbell-row",
+  "display_name_zh": "啞鈴-雙划船(俯身)",
+  "exercise_en": "bent-over two-dumbbell row",
+  "variant_en": "two-dumbbell row with palms facing the torso",
+  "phase_en": "top contraction with both dumbbells beside the lower ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side-facing hip hinge",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is nearly parallel to the floor with a straight back",
+    "the knees are slightly bent and both feet are planted",
+    "both elbows pull close to the body and behind the torso",
+    "the head stays aligned with the spine"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand",
+    "both dumbbells travel from below the shoulders toward the lower ribs",
+    "the palms face the torso throughout the row",
+    "the dumbbells remain separate and clear of the floor"
+  ],
+  "load_path_en": "Each dumbbell loads a hand and bent elbow into the upper back, while the hinged hips, slightly bent knees, and both planted feet support the stationary torso.",
+  "must_show_en": [
+    "both separate dumbbells beside the lower ribs",
+    "both elbows pulled behind the torso",
+    "the nearly parallel straight-back hinge and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a single dumbbell or a barbell connecting the hands",
+    "straight arms hanging like an RDL",
+    "a rounded back or deeply bent squat knees",
+    "dumbbells resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a bent-over barbell row",
+    "a Romanian deadlift",
+    "a one-arm dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two dumbbells independent and close to the lower ribs with both elbows visibly behind the torso; preserve a hinge rather than a squat or floor pull."
+}

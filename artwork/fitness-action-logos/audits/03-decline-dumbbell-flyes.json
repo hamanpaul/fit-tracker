@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-dumbbell-flyes.png",
+  "image_sha256": "001b1e82f78ca34ca99566ed4836eb4c1666a22131b45d58a3242bb288bc1af7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Both arms open wide in a symmetric shoulder arc with slightly bent elbows and a dumbbell in each hand on a decline bench, clearly reading as a decline fly."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two separate dumbbells, two legs and secured feet, with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows keep a small fixed bend, the shoulders open symmetrically, the torso follows the decline pad, and the lower-body restraint is coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand remains connected to one complete dumbbell with both heads; the declined bench and foot-end restraint form one support topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The wide dumbbell arc, body, decline pad, roller, and frame share one three-quarter elevated perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbells load both hands and shoulders through the open arc, the back meets the pad, and both legs contact the raised restraint."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both wide arms, hands, dumbbells, bench edges, roller, and feet despite the large open composition."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The solid rounded black pictogram, featureless head, restrained white separation, plain white background, square framing, and safe margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide arms, two separated dumbbells, decline bench, and secured legs remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected weight or frame."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide arms with a slight elbow bend and dumbbells far apart distinguish this from a decline press, incline fly, or cable crossover."
+    }
+  }
+}

@@ -24,6 +24,21 @@ preflight:
       argv: ["openspec", "validate", "--all", "--strict"]
       when_path_exists: "openspec"
       timeout_seconds: 300
+    - name: fitness-logo-series
+      kind: validation
+      argv: ["python3", "tools/build_fitness_logo_series.py", "--check"]
+      when_path_exists: "artwork/fitness-action-logos"
+      timeout_seconds: 300
+    - name: fitness-logo-gate
+      kind: validation
+      argv: ["python3", "tools/run_fitness_logo_gate.py", "--project", "artwork/fitness-action-logos"]
+      when_path_exists: "artwork/fitness-action-logos"
+      timeout_seconds: 1800
+    - name: fitness-logo-assets
+      kind: validation
+      argv: ["python3", "tools/build_exercise_logo_assets.py", "--check"]
+      when_path_exists: "artwork/fitness-action-logos"
+      timeout_seconds: 1800
     - name: tests
       kind: tests
       argv: ["./tools/android-gradle", ":app:testDebugUnitTest", ":app:assembleDebug"]

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-bent-over-one-arm-dumbbell-triceps-extension",
+  "source_exercise_id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+  "slug": "standing-bent-over-one-arm-dumbbell-triceps-extension",
+  "display_name_zh": "啞鈴-三頭伸展(站姿俯身單手)",
+  "exercise_en": "standing bent-over one-arm dumbbell triceps extension",
+  "variant_en": "single-arm bent-over triceps kickback",
+  "phase_en": "top lockout with one forearm extended straight behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter side view showing the nearly horizontal torso, both feet, one dumbbell arm extended behind, and the free arm without a second weight",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is nearly parallel to the floor with the back flat and both knees softly bent",
+    "the working upper arm stays close to and parallel with the torso",
+    "the working elbow remains fixed while the forearm reaches straight behind the body",
+    "both feet stay planted and the non-working arm remains visible without carrying a weight"
+  ],
+  "equipment_cues_en": [
+    "exactly one dumbbell is held in the working hand with the palm facing the torso",
+    "the dumbbell is at the end of the straight working arm behind the hip line",
+    "the free hand and the single weighted hand are both visible"
+  ],
+  "load_path_en": "The dumbbell loads the working hand and forearm while the fixed upper arm transfers the extension force through the shoulder and braced torso into both feet.",
+  "must_show_en": [
+    "one dumbbell only in the working hand",
+    "a flat bent-over torso with the working upper arm held still",
+    "the working forearm and dumbbell extended parallel to the floor behind the body",
+    "both feet, both arms, and the fixed elbow position"
+  ],
+  "must_not_show_en": [
+    "a dumbbell row with the elbow pulling upward",
+    "two dumbbells or a second working arm",
+    "an upright curl, shoulder raise, or swinging elbow",
+    "a rounded back or a disconnected hand"
+  ],
+  "confusion_set_en": [
+    "a one-arm bent-over dumbbell row",
+    "a bent-over dumbbell reverse fly",
+    "a standing one-arm dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the triceps-kickback endpoint, not a row: keep the torso nearly horizontal, pin the single working upper arm alongside the torso, and extend only its forearm straight behind with exactly one dumbbell. Keep the free arm visible and unweighted."
+}

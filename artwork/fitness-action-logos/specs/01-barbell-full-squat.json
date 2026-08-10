@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-full-squat",
+  "source_exercise_id": "Barbell_Full_Squat",
+  "slug": "barbell-full-squat",
+  "display_name_zh": "槓鈴-全深蹲",
+  "exercise_en": "barbell full squat",
+  "variant_en": "free-standing back squat with a barbell across the upper back",
+  "phase_en": "the bottom full-depth position with the hamstrings close to the calves and the torso braced upright",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the bar across the upper back, shoulder-width feet, deep knee flexion, hips below the knees, and both plate ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet use a shoulder-width stance with toes slightly turned out",
+    "the hips descend below the knees until the hamstrings approach the calves",
+    "the chest and head stay lifted with the spine braced while both knees track over the feet"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the back of the shoulders slightly below the neck",
+    "both hands hold the bar at each side of the shoulders while the bar stays level",
+    "the barbell is carried free-standing after leaving the rack, with both plate ends visible"
+  ],
+  "load_path_en": "The bar loads the upper back while the planted feet drive through the floor and the flexed hips and knees control the deep squat.",
+  "must_show_en": [
+    "a loaded barbell across the upper back, not in front of the neck",
+    "both hips below the knees in a full-depth squat with heels grounded",
+    "a stable shoulder-width stance and upright braced torso"
+  ],
+  "must_not_show_en": [
+    "a half squat, front squat, hack squat, or barbell behind the knees",
+    "heels lifting, knees collapsing inward, or a rounded collapsed torso",
+    "a bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell half squat",
+    "a barbell front squat",
+    "a barbell hack squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the full-depth endpoint explicitly: hamstrings close to calves, hips below knees, heels planted, upright braced chest, and a free-standing bar across the upper back with both plate ends visible."
+}

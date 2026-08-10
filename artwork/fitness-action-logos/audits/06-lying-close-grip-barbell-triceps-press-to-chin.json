@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-close-grip-barbell-triceps-press-to-chin.png",
+  "image_sha256": "a17b2499eeebdcae22adbc240b9a8f381cf052168e08c079f8b8a33f643405d2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥 flat bench、窄握 barbell、雙肘屈曲與槓位於頭部下方的下放階段；128px 仍保留窄槓、彎肘與 bench。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙上臂/前臂、雙手、雙腿與雙腳完整可辨，兩手各接觸同一槓，未見多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙上臂近垂直且靠身，雙肘明顯屈曲，前臂向頭側下放；背肩貼 bench、雙腳接地。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "單一 transverse barbell、雙手與兩側 plates 連續，槓位於頭前下方且不穿過臉、喉或頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、flat bench、barbell 與兩端 plates 同一側向三分之四投影，槓軸沒有正面拼接。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手經彎曲肘與三頭肌控制槓向下巴方向，bench 與雙腳穩定身體， plates 保持軸向承載。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "窄握雙手、雙肘與頭部由白線分開，槓與下臉保持可讀 gap。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色粗圓角剪影、白底、簡化 bench/barbell 與 batch-06 臥姿槓類一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨仰臥 bench、窄槓、彎肘與雙腳。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層或陰影；槓、plates、手與 bench edges 連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "窄握與屈肘、槓位在下巴前而非頭後/額頭，區別 bar-behind-head extension、skullcrusher 與 barbell bench press。"
+    }
+  }
+}

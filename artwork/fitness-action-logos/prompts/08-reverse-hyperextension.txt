@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse hyperextension machine, specifically the prone reverse hip extension with the legs raised behind the hip pad.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the controlled top extension with both legs lifted slightly behind the torso from a three-quarter rear view that shows the prone torso on the top pad, both hands on handles, the leg carriage, and both feet between the rollers. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest and abdomen rest on the top pad with the hips near its rear edge, the head and neck stay neutral while both arms hold the machine handles, and both legs move together from the hips with the knees softly extended and feet elevated. Equipment geometry: a reverse-hyper machine has a broad horizontal torso pad and rear handles, both lower legs sit between a connected pair of carriage pads or rollers, and the machine base and swinging leg carriage share one sagittal perspective. Load and contact path: The machine carriage resists hip extension while the torso and hands stabilize on the pad and handles and the machine base carries the support load.
+
+Identity cues that must remain visible: the prone torso supported on the top pad with hips near the edge, both hands gripping the rear handles, and both legs together raised behind the pad between the machine rollers. The icon must be recognizable as a reverse hyperextension machine within three seconds and must not be confused with a back extension, a glute kickback, and a prone leg curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat bench back extension or a standing good morning, a disconnected leg carriage, feet floating outside the rollers, or knees sharply folded, and overextended hips, a missing handle, or the head passing through the pad; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the distinctive reverse-hyper top pad, rear handles, connected leg rollers, and both legs moving together just above horizontal.

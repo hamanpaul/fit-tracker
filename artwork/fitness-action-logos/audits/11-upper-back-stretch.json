@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-upper-back-stretch.png",
+  "image_sha256": "461a288b28e850f93a1cdfd7add259db8e914099bbe3fd3adc6eb807aba7141d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the front-facing figure stands with both feet planted, shoulders rounded, and both hands visibly clasped in front."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, upright torso, two shoulder-to-arm paths, clasped hands, two legs, and two feet are all present and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms reach forward with softly straight elbows, shoulders protract toward the clasped hands, and the upright spine and feet remain stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "There is no external equipment or support; the only hand contact is between the interlocked fingers and both feet contact the ground."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front body, clasped hands, shoulder line, torso, and bilateral feet remain in one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the static stance while the clasped hands reach forward and the rounded shoulders create the stretch without external load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the two arms, interlocked hands, rounded shoulders, head, and legs distinguishable in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the canonical smooth black pictogram, minimal white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the clasped front hands, rounded upper body, upright stance, and two planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, weight, cable, malformed glyph, or extra limb appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clasped hands in front with rounded shoulders distinguish this from overhead triceps stretch, chest stretch, and face pull."
+    }
+  }
+}

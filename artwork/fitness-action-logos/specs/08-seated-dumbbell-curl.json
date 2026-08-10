@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-dumbbell-curl",
+  "source_exercise_id": "Seated_Dumbbell_Curl",
+  "slug": "seated-dumbbell-curl",
+  "display_name_zh": "啞鈴-彎舉(坐姿)",
+  "exercise_en": "seated dumbbell curl",
+  "variant_en": "seated bilateral supinating dumbbell curl",
+  "phase_en": "the top curl with both dumbbells near shoulder height and elbows held close to the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench back, both dumbbells, bent elbows, rotating forearms, torso, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back supported and both elbows close to the sides",
+    "both forearms flex upward while the palms turn forward at the top",
+    "both feet stay planted and the pelvis remains on the bench"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with two separate compact weights",
+    "both dumbbells rise in front of the torso without touching the bench or one another",
+    "a flat or supported bench provides the seated base"
+  ],
+  "load_path_en": "Both dumbbells load the hands and flexed elbows while the back-supported bench and planted feet stabilize the seated torso.",
+  "must_show_en": [
+    "two separate dumbbells near the shoulders",
+    "both elbows close to the torso with both forearms curled",
+    "an upright seated bench posture with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a barbell, one-arm curl, hammer-only grip, or standing curl",
+    "dumbbells merged with the hands, shoulders, or each other",
+    "elbows flaring wide or feet floating from the floor"
+  ],
+  "confusion_set_en": [
+    "seated hammer curl",
+    "standing dumbbell curl",
+    "seated concentration curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show exactly two dumbbells, both elbows close, and palms turning forward at the raised position; preserve the supported seated posture and clear hand contacts."
+}

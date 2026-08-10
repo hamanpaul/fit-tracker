@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-face-down-plate-neck-resistance",
+  "slug": "lying-face-down-plate-neck-resistance",
+  "source_exercise_id": "Lying_Face_Down_Plate_Neck_Resistance",
+  "display_name_zh": "槓片頸阻力(臥姿面朝下)",
+  "exercise_en": "lying face-down plate neck resistance",
+  "variant_en": "prone plate neck flexion and extension on a flat bench",
+  "phase_en": "bottom neck-flexion position with the face and neck beyond the bench end and the plate secured behind the head",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear-side view that shows the prone torso on a flat bench, the head beyond the end, the plate behind the skull, and the leg support",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face down with the chest and pelvis supported on a flat bench while both legs extend in line behind",
+    "the shoulders sit slightly above the bench end so the neck and head hang freely beyond the support",
+    "the head lowers in a small neck-flexion arc while the torso remains flat and both arms stay alongside the bench"
+  ],
+  "equipment_cues_en": [
+    "one round weight plate rests securely against the back of the head behind the skull",
+    "the plate contacts the rear head through the neck-resistance load path but stays clear of the bench and face",
+    "the flat bench supports the trunk and legs without a machine, cable, or partner"
+  ],
+  "load_path_en": "The plate loads the rear of the head through the neck while the neck controls the small flexion arc, and the bench carries the stable torso and legs",
+  "must_show_en": [
+    "a prone body straight on a flat bench with the head clearly beyond the bench end",
+    "one distinct round plate behind the back of the head",
+    "a visible neck hinge with the torso and legs remaining supported"
+  ],
+  "must_not_show_en": [
+    "the plate on the forehead or in front of the face",
+    "a supine face-up neck resistance position",
+    "a back extension with the whole torso lifted",
+    "a barbell, cable, or plate passing through the head or neck"
+  ],
+  "confusion_set_en": [
+    "lying face-up plate neck resistance",
+    "a prone back extension",
+    "a prone leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the athlete unmistakably prone, place the single plate behind the skull rather than on the forehead, and keep only the head and neck beyond the bench end."
+}

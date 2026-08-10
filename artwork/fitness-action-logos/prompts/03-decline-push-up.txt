@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a decline push-up, specifically the a feet-elevated push-up with the hands on the floor and the body held in a rigid diagonal plank.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with the chest close to the floor, both elbows flexed, and both feet supported on a raised box from a low three-quarter front view showing both hands on the floor, the straight diagonal body line, and both feet on the raised box behind the hips. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, hips, and heels form one rigid diagonal plank with the feet higher than the hands, both palms contact the floor below the shoulders while both elbows bend back from the lowered chest, and both legs remain extended with the toes clearly resting on the raised box. Equipment geometry: one simple box or flat bench elevates both feet while the hands contact the floor in front of it, the support box is separate from the torso and does not carry the chest, and no parallel bars, handles, or other equipment are present. Load and contact path: The hands and elevated toes are the only support contacts; the arms lower and press the rigid body while the box supplies the feet-elevated decline angle.
+
+Identity cues that must remain visible: both hands planted on the floor with elbows flexed, both feet visibly elevated on one box or bench, and a straight body line from head through hips to the elevated toes. The icon must be recognizable as a decline push-up within three seconds and must not be confused with a standard push-up, an incline push-up, and a pike push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: feet on the floor as in a standard push-up, a pike or downward-dog position with hips high, and knees on the ground, a chest-supported bench, or hands on handles; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the feet-elevated box and the rigid diagonal plank more prominent than the floor, with both hands visibly planted and the chest near the ground.

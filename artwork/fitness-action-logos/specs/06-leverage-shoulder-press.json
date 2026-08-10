@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-shoulder-press",
+  "slug": "leverage-shoulder-press",
+  "source_exercise_id": "Leverage_Shoulder_Press",
+  "display_name_zh": "機械-槓桿式肩推",
+  "exercise_en": "plate-loaded leverage shoulder press",
+  "variant_en": "seated bilateral leverage shoulder press machine",
+  "phase_en": "top press with both handles above shoulder level and both elbows nearly extended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a clear three-quarter front view of an upright seated athlete with both overhead handles and both independent lever arms visible",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upright back and head stay supported with the head above the hips",
+    "both hands grip separate handles starting beside the shoulders and pressing upward",
+    "both elbows extend upward while both feet remain planted on the floor"
+  ],
+  "equipment_cues_en": [
+    "an upright seat and backrest support the pelvis, spine, and head",
+    "two independent lever arms pivot beside the shoulders and carry separate handles above the head",
+    "visible plates load the two lever arms outside the torso and stay aligned with their pivots"
+  ],
+  "load_path_en": "Both hands drive the overhead handles through separate lever pivots into the plates and machine frame, while the backrest, seat, and both planted feet support the athlete.",
+  "must_show_en": [
+    "both separate handles above the shoulder line",
+    "the upright seat and backrest with the head above the hips",
+    "two independent plate-loaded lever arms outside the torso"
+  ],
+  "must_not_show_en": [
+    "handles moving forward from the upper chest like a chest press",
+    "an incline or flat backrest",
+    "a barbell or a single shared handle",
+    "a lever arm passing through the head, neck, or shoulder"
+  ],
+  "confusion_set_en": [
+    "a leverage chest press",
+    "an incline chest press",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both handles moving vertically above the shoulders with a clearly upright backrest; leave a clean gap around the head and keep both plates outside the torso."
+}

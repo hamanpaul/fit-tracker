@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-calf-raises.png",
+  "image_sha256": "9cb058a22d3ca695a66584ba2bd81803395535fbc77dbdcda90f89a5b5fb77cb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a machine standing calf raise: both heels are elevated on one calf block beneath shoulder pads, with the connected lever frame visible; the machine identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original contains a round head, torso, both shoulders under pads, both arms and hand contacts, two legs, and both forefeet on the block; all major limbs remain readable at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both ankles are extended with heels lifted, both knees are nearly straight and stationary, and the torso is upright under the pads; these relations remain visible in the thumbnail."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two shoulder pads, handles, a single connected lever, frame, weight plate, and calf block form one continuous machine apparatus in both original and 128px views."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, shoulder-pad machine, block, lever, and floor supports share one coherent perspective without a front/side equipment conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Shoulders contact the pads, both hands contact the handles, both forefeet contact the calf block, and the connected frame visibly transfers the machine load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the head, shoulder pads, hands, legs, raised heels, block, and machine uprights distinct; no pad or frame crosses the head or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail match the approved monochrome series with bold rounded silhouette geometry, restrained white cuts, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two shoulder pads, connected frame, forefeet-on-block stance, and both elevated heels remain legible as a machine calf raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The two inspected sizes contain no text, color, gradient, shadow, stray glyphs, duplicate limbs, floating feet, or disconnected machine parts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The shoulder-pad lever machine, shared calf block, and elevated heels distinguish this from standing barbell or dumbbell calf raises and from a seated or leg-press calf machine."
+    }
+  }
+}

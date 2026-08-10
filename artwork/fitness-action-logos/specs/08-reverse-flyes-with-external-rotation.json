@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-flyes-with-external-rotation",
+  "source_exercise_id": "Reverse_Flyes_With_External_Rotation",
+  "slug": "reverse-flyes-with-external-rotation",
+  "display_name_zh": "啞鈴-飛鳥外旋(反向)",
+  "exercise_en": "incline dumbbell reverse fly with external rotation",
+  "variant_en": "prone 30-degree incline fly finishing with both wrists rotated to a neutral grip",
+  "phase_en": "the top external-rotation position with both arms raised near head level",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the 30-degree incline support, toes, both dumbbells, and the arms raised toward the head with neutral wrists",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and stomach stay supported on a shallow incline with the head connected",
+    "both elbows remain slightly bent as both shoulders lift the arms toward the head",
+    "both toes press into the support while both heels remain visibly off the floor"
+  ],
+  "equipment_cues_en": [
+    "a shallow incline bench supports the prone torso",
+    "two separate dumbbells are held in both hands with the weights near head level",
+    "the wrists finish rotated so the palms face each other in a neutral grip"
+  ],
+  "load_path_en": "Both dumbbells load the externally rotated shoulders while the chest and stomach press into the incline pad and the toes provide the lower-body contact.",
+  "must_show_en": [
+    "the shallow incline bench and prone torso",
+    "both dumbbells raised near head level with palms facing each other",
+    "slightly bent elbows, planted toes, and lifted heels"
+  ],
+  "must_not_show_en": [
+    "a flat bench or a seated fly",
+    "palms remaining down at the top, a barbell, or a cable attachment",
+    "heels planted flat or a dumbbell passing through the head"
+  ],
+  "confusion_set_en": [
+    "a standard incline reverse fly",
+    "a dumbbell Y-raise",
+    "a dumbbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "At the top, show both dumbbells near the head with a clear palms-facing-each-other neutral finish and both heels off the floor."
+}

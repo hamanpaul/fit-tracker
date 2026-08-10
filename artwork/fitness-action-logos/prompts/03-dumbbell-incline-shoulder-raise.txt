@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell incline shoulder raise, specifically the an incline-bench scapular shrug with two dumbbells held overhead and the arms locked.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top shrug with the head and back on an incline bench, shoulders lifted toward the ears, and both arms remaining straight overhead from a three-quarter front view from the foot end showing the incline bench slope, head nested between elevated shoulders, two dumbbells overhead, locked elbows, and the raised shoulder line. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and back stay supported along the incline bench while the pelvis remains on the pad, both shoulders shrug upward toward the ears without bending the elbows or pressing through the arms, and both arms remain straight and nearly perpendicular to the floor with the torso fixed to the bench. Equipment geometry: one incline bench supports the supine body at a visible upward slope, two separate dumbbells are held overhead with one handle in each locked hand, and the weights remain aligned above the shoulders and no bar connects them. Load and contact path: The incline pad supports the torso while the elevated shoulder blades move the two dumbbells a short distance through straight arms; the elbows do not press.
+
+Identity cues that must remain visible: an incline bench under the head and back, two dumbbells overhead with straight locked arms, and the shoulders visibly shrugged upward toward the ears. The icon must be recognizable as a dumbbell incline shoulder raise within three seconds and must not be confused with an incline dumbbell shoulder press, a dumbbell shrug while standing, and a dumbbell scaption.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows or a dumbbell shoulder press, a flat bench, standing body, or one missing dumbbell, and arms lowering wide into a fly or lateral raise; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the incline bench and locked overhead arms clear, then show the shoulder girdle shrugging toward the ears with no elbow bend or press phase.

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-jerk",
+  "slug": "power-jerk",
+  "source_exercise_id": "Power_Jerk",
+  "display_name_zh": "槓鈴-爆發上挺",
+  "exercise_en": "power jerk",
+  "variant_en": "barbell power-jerk overhead catch",
+  "phase_en": "the overhead receiving lockout after the shallow dip and drive",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject receiving one barbell overhead with a slightly widened stance and shallow knee bend",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet move to a slightly wider receiving stance with the knees partially bent",
+    "the torso stays upright and both elbows lock out directly beneath the overhead bar",
+    "the head passes through the arms with a clear gap from the bar and both feet remain grounded"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is held overhead by both hands with matching plate stacks aligned on the shaft",
+    "the bar travels from the front shoulders to the overhead lockout without crossing the head",
+    "the bar remains centered over the mid-foot receiving base"
+  ],
+  "load_path_en": "The drive transfers from both planted feet through the hips and torso into both locked arms, while the barbell load remains connected through both hands over the base.",
+  "must_show_en": [
+    "both arms locked overhead with the bar clear of the head",
+    "a shallow power-jerk receiving bend rather than a split stance",
+    "both feet grounded in the slightly widened receiving position"
+  ],
+  "must_not_show_en": [
+    "a deep split jerk, overhead squat, or bar behind the neck",
+    "a barbell resting on the front shoulders without lockout",
+    "a missing plate stack, head intersecting the bar, or one-arm press"
+  ],
+  "confusion_set_en": [
+    "a push press",
+    "a strict overhead press",
+    "a split jerk",
+    "a power snatch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make this a power jerk, not a push press or split jerk: show the bar in a genuine overhead lockout, a small knee bend, a slightly widened parallel stance, and a clear head gap."
+}

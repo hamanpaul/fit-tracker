@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bradford-rocky-presses.png",
+  "image_sha256": "e1d650a8a81452b9ddc6ecb6b6625041675b95b482fdfd3dab17c315cfcdf03e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a seated wide-grip barbell held behind the head at shoulder height with elbows out, clearly reading as the Bradford/Rocky press bottom position."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso behind the backrest, two arms/hands, two bent legs, and two planted feet are visible with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed outward with forearms vertical, the wrists hold a wide bar, hips are seated, and both knees/ankles form a stable base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar runs through matching plate stacks and both hands; a continuous military-press bench backrest supports the seated torso and has a stable base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, bar, plates, backrest, seat, and feet are drawn in a consistent perspective; the bar stays separated from the head and neck."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar at a wide grip, the seated torso contacts the bench backrest/seat, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The large backrest partially occludes the torso as intended, but both hands, elbows, bar ends, head gap, legs, and feet remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the approved monochrome rounded silhouette, white separation lines, plain white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the seated bench, wide bar, head gap, both hands, plates, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, shadow, duplicate bar path, malformed glyph, or decorative arrow appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated backrest plus single behind-head bar at shoulder height separates this from a front military press, standing press, or dumbbell press."
+    }
+  }
+}

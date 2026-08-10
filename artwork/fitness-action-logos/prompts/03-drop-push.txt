@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a drop push, specifically the a low landing phase of a drop push between two platforms with the hands on the floor at shoulder width.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the impact-absorption phase immediately after the hands drop from the platforms, with elbows flexed and the body held in a low push-up line from a low three-quarter front view showing two low platforms flanking the athlete, both hands on the floor between them, and the body absorbing the drop. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso and legs form a controlled push-up line with both elbows flexed to absorb the landing, both hands are now on the floor at shoulder width between the two platforms rather than on top of them, and both toes remain on the floor behind the hips and the spine stays straight. Equipment geometry: two separate low boxes or platforms stand 2 to 3 feet apart on either side of the hands, the floor is visibly below the platform tops and both palms contact the floor between the boxes, and no raised hand handles, bench, or machine carries the chest. Load and contact path: The hands absorb the drop on the floor while the toes and rigid trunk complete the push-up support; the two platforms define the fall and lateral boundaries.
+
+Identity cues that must remain visible: two low platforms with a clear gap, both hands on the floor between the platforms with elbows bent, and a low rigid push-up body line with both toes grounded. The icon must be recognizable as a drop push within three seconds and must not be confused with a decline push-up, a plyometric push-up, and a depth jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a regular push-up with no platforms, both hands remaining on the boxes, a decline push-up, or a kneeling position, and a depth jump, a clap push-up, or hands placed through a box; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both platforms visible on opposite sides and the hands visibly lower on the floor between them; show bent elbows absorbing the landing without arrows or text.

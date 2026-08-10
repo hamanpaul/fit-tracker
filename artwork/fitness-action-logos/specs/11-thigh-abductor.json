@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-thigh-abductor",
+  "source_exercise_id": "Thigh_Abductor",
+  "slug": "thigh-abductor",
+  "display_name_zh": "機械-大腿外展肌",
+  "exercise_en": "thigh abductor",
+  "variant_en": "seated hip-abduction machine",
+  "phase_en": "open-leg contraction with both thighs pressed outward against the pads",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the upright seated torso, split thigh pads, opened knees, side handles, and machine seat",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and still against the backrest while the pelvis remains seated",
+    "both thighs move outward with the knees separated and the lower legs angled down",
+    "both hands hold the side handles and both feet rest on the machine foot supports"
+  ],
+  "equipment_cues_en": [
+    "a seated abductor machine has two padded levers pressing against the outer thighs",
+    "the split pads pivot away from the centerline and connect to the machine frame",
+    "a backrest, seat, side handles, and low foot supports remain visibly connected"
+  ],
+  "load_path_en": "The outer thighs press into the two pads, the pads transfer force through the paired levers into the machine frame, and the seat and foot supports stabilize the body.",
+  "must_show_en": [
+    "both outer-thigh pads and the knees opened away from the centerline",
+    "an upright seated body with a stationary torso and both side handles",
+    "a connected abductor machine seat, backrest, and foot supports"
+  ],
+  "must_not_show_en": [
+    "inner-thigh pads closing the knees together",
+    "a leg press, seated leg curl, or unsupported wide squat",
+    "a floating seat, disconnected pads, or a moving upper body"
+  ],
+  "confusion_set_en": [
+    "a thigh adductor machine",
+    "a seated leg press",
+    "a seated leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the two outer-thigh pads visibly separated and opened with the knees; the stationary seated torso and side handles must identify the machine rather than a bodyweight hip exercise."
+}

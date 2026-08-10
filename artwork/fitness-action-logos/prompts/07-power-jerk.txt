@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a power jerk, specifically the barbell power-jerk overhead catch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the overhead receiving lockout after the shallow dip and drive from a three-quarter front view of a subject receiving one barbell overhead with a slightly widened stance and shallow knee bend. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet move to a slightly wider receiving stance with the knees partially bent, the torso stays upright and both elbows lock out directly beneath the overhead bar, and the head passes through the arms with a clear gap from the bar and both feet remain grounded. Equipment geometry: one straight barbell is held overhead by both hands with matching plate stacks aligned on the shaft, the bar travels from the front shoulders to the overhead lockout without crossing the head, and the bar remains centered over the mid-foot receiving base. Load and contact path: The drive transfers from both planted feet through the hips and torso into both locked arms, while the barbell load remains connected through both hands over the base.
+
+Identity cues that must remain visible: both arms locked overhead with the bar clear of the head, a shallow power-jerk receiving bend rather than a split stance, and both feet grounded in the slightly widened receiving position. The icon must be recognizable as a power jerk within three seconds and must not be confused with a push press, a strict overhead press, a split jerk, and a power snatch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a deep split jerk, overhead squat, or bar behind the neck, a barbell resting on the front shoulders without lockout, and a missing plate stack, head intersecting the bar, or one-arm press; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make this a power jerk, not a push press or split jerk: show the bar in a genuine overhead lockout, a small knee bend, a slightly widened parallel stance, and a clear head gap.

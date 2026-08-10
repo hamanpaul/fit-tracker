@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a crunch with hands overhead, specifically the supine short-range crunch with crossed palms held overhead.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the small shoulder-blade lift with both arms still aligned overhead and the knees bent from a low side floor view that exposes the arms continuing past the head, the small curled upper torso, bent knees, and both flat feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the knees stay bent at roughly sixty degrees with both feet flat and the pelvis grounded, the shoulder blades lift only a short distance from the floor while the lower back remains down, and both arms stay aligned with the head and neck overhead instead of swinging forward. Equipment geometry: no external equipment is used and the floor supports the back and feet, both hands are joined overhead with the palms crossed beyond the crown of the head, and the long overhead arm line remains connected to the shoulders during the small crunch. Load and contact path: The floor anchors the pelvis and feet while the abdominal contraction lifts the shoulder blades; the overhead arms remain a rigid extension of the head and do not create momentum.
+
+Identity cues that must remain visible: both arms extended overhead with the hands crossed behind the head, a small upper-body curl with the shoulder blades just off the floor, and both bent knees and both flat feet. The icon must be recognizable as a crunch with hands overhead within three seconds and must not be confused with a standard crunch, a full sit-up, and an overhead pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: arms reaching forward toward the knees, a full sit-up, straight legs, or a leg raise, and hands pulling the neck or the lower back lifting from the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the overhead arm line long and fixed while showing only a short shoulder-blade lift; the crossed hands must stay behind the head, not reach toward the knees.

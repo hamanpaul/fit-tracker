@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-tricep-dumbbell-kickback",
+  "source_exercise_id": "Tricep_Dumbbell_Kickback",
+  "slug": "tricep-dumbbell-kickback",
+  "display_name_zh": "啞鈴-三頭後踢",
+  "exercise_en": "tricep dumbbell kickback",
+  "variant_en": "bent-over two-dumbbell triceps kickback",
+  "phase_en": "top contraction with both elbows fixed beside the torso and both dumbbells extended behind",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the near-parallel hip hinge, tucked upper arms, straight rear forearms, and two dumbbells behind the hips",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees are slightly bent and the torso hinges forward nearly parallel to the floor",
+    "both upper arms stay close to the ribs and level with the back",
+    "both elbows extend so the forearms and dumbbells reach behind the body"
+  ],
+  "equipment_cues_en": [
+    "one compact dumbbell is held in each hand behind the hips",
+    "both dumbbell handles align with the straight forearms and remain separate",
+    "no bench, cable, or bar supports the bent-over body"
+  ],
+  "load_path_en": "The fixed upper arms stabilize near the torso while both triceps extend the elbows to move the dumbbells backward; both feet brace the hinged body against the floor.",
+  "must_show_en": [
+    "a forward hip hinge with both upper arms tucked close to the torso",
+    "both elbows straight and two dumbbells visibly behind the hips",
+    "both feet planted with a neutral back and lifted head"
+  ],
+  "must_not_show_en": [
+    "bent elbows with dumbbells hanging below the shoulders",
+    "a dumbbell row, rear-delt fly, or standing curl",
+    "a bench, cable attachment, missing dumbbell, or rounded spine"
+  ],
+  "confusion_set_en": [
+    "a bent-over dumbbell row",
+    "a dumbbell rear-delt fly",
+    "a standing triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both upper arms pinned beside the ribs and show two straight forearms extending the dumbbells behind the hips; the hinge and kickback path must be simultaneous."
+}

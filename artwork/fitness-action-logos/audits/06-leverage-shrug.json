@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-shrug.png",
+  "image_sha256": "601b5f71ace7675938b712d98eb234d67116b1128fb701b0832b17b9383f820e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示站姿、雙臂直垂握住兩側高把手、肩膀抬向耳朵與外側雙槓桿配重，三秒內可辨識槓桿式聳肩；128px 仍保留直臂與雙側負重。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右直臂與雙手、雙腿和雙腳；左右握點分離，未見缺肢、多肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘保持伸直、肩膀向上抬高、軀幹與髖膝維持直立站姿，雙踝對準雙腳接地，未出現推舉肘角。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右手各接觸一個側邊把手；兩個把手各自連到外側長槓、樞軸與多片配重，底架和地面支撐完整。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、左右機械臂、樞軸、配重與底架採同一略 3/4 正面投影，兩側設備軸線及深度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手和肩帶動兩個把手向上，負荷沿獨立槓桿進入樞軸、配重與機架；雙腳將站姿反力傳至地面。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙臂與軀幹間保留白色分隔，左右手、把手、槓臂和配重均在身體外側可辨；128px 仍看得到兩條獨立路徑。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角剪影、白底、白色關節分隔線與簡化板片，與已核准機械動作系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨識直立站姿、肩膀抬高、直臂側握與雙側板片機構。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層、陰影或場景；未見破碎輪廓、融合肢體或浮動板片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "直臂、肩膀上提與兩側機械把手區別肩推、槓桿硬舉和農夫走路；沒有彎肘向上推的姿勢。"
+    }
+  }
+}

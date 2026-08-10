@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-good-morning-pull-through.png",
+  "image_sha256": "82fa61a116f8d6488da421186cf6b3dbfe90e407a908cad91638e9d63a892f95",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a deep neutral hip hinge with a low rear post, a taut band traveling between the legs, and the band held at the upper shoulders from behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, both arms, both hands, both bent knees, lower legs, and feet are complete and connected without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both feet remain planted in front of the anchor, knees are only slightly bent, hips move rearward, and the spine forms a controlled near-right-angle hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The low post is distinct behind the athlete and two parallel band edges run continuously from its low anchor between the legs to the upper-shoulder hand contact, with no under-foot loop."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear post, between-leg band, hinged body, feet, and shoulder contact share one consistent three-quarter side/rear perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The rear post pulls the band forward between the legs into the upper shoulders while both feet stabilize the hinge on the same ground plane."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the band between the legs, both feet, the low post, hands, shoulders, and flat back line distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the bold rounded black silhouette, restrained white separation, white background, and centered square composition of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rear anchor, between-leg band path, forward hinge, and planted stance remain clearly legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, broken band, floating post, duplicated limbs, or band crossing the face."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low rear anchor and band path between the legs distinguish this from the foot-anchored band good morning, cable pull-through, or Romanian deadlift."
+    }
+  }
+}

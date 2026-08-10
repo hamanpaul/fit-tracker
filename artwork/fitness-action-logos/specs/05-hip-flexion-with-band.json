@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hip-flexion-with-band",
+  "source_exercise_id": "Hip_Flexion_with_Band",
+  "slug": "hip-flexion-with-band",
+  "display_name_zh": "彈力帶-髖屈曲(彈力帶)",
+  "exercise_en": "hip flexion with band",
+  "variant_en": "standing single-leg banded hip flexion facing away from the anchor",
+  "phase_en": "paused top position with the resisted knee raised to approximately ninety degrees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that shows the athlete facing away from the low post, the raised knee, and the band trailing behind to the ankle",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the head and chest lifted",
+    "one stance foot is planted while the opposite knee is raised to hip height",
+    "the raised thigh is forward and the hip is flexed without leaning backward"
+  ],
+  "equipment_cues_en": [
+    "a low post anchor is behind the athlete",
+    "a continuous taut band runs from the post to the raised ankle",
+    "the band follows the rearward resistance path without crossing the torso"
+  ],
+  "load_path_en": "The low post anchors the band behind the athlete, resistance reaches the raised ankle, and the hip flexor lifts the thigh while the stance foot stabilizes the body.",
+  "must_show_en": [
+    "one knee held high at roughly ninety degrees",
+    "a taut band connected from the rear post to that ankle",
+    "an upright torso facing away from the anchor with the other foot planted"
+  ],
+  "must_not_show_en": [
+    "the athlete facing the anchor or extending the leg backward",
+    "a straight raised leg or a low ankle swing",
+    "a disconnected band, seated posture, or forward torso lean"
+  ],
+  "confusion_set_en": [
+    "a standing knee raise",
+    "a banded hip extension",
+    "a cable glute kickback"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Place the anchor behind the athlete and hold the knee high at ninety degrees so the forward hip-flexion direction cannot be mistaken for hip extension."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing hip hinge with the forehead at the front incline pad and both dumbbells raised laterally; the rear-delt raise remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, connected torso, both arms/hands, both legs, and both planted feet are complete with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso hinges nearly parallel, the neck stays neutral at the forehead pad, both elbows remain softly bent, and hips/knees/ankles are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells attach to the two hands at the lateral top position, while the incline bench pad supports the forehead only and no cable or bar is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, incline pad, bench supports, dumbbells, and planted feet share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the hinge, the forehead contacts the front pad, and both shoulders raise separate dumbbells laterally without chest support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate the head from the pad, both lateral arms, both dumbbells, and both legs; the bench does not obscure the chest/torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the bold rounded monochrome silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-to-pad contact, hinged body, lateral arm line, two dumbbells, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, cable, barbell, chest-supported torso, merged dumbbell, missing forehead contact, or malformed limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forehead-only pad support and lateral dumbbell raise distinguish this from a standing reverse fly, rear-delt row, or bent-over row."
+    }
+  },
+  "image": "01-bent-over-dumbbell-rear-delt-raise-with-head-on-bench.png",
+  "image_sha256": "416966674f1420f44af8f11ba25ce2171490a75d85bba65e25b35056d31ca31f",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels"
+}

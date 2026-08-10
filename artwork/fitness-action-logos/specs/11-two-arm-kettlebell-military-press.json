@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-two-arm-kettlebell-military-press",
+  "source_exercise_id": "Two-Arm_Kettlebell_Military_Press",
+  "slug": "two-arm-kettlebell-military-press",
+  "display_name_zh": "壺鈴-軍事推舉(雙手)",
+  "exercise_en": "two-arm kettlebell military press",
+  "variant_en": "strict double-kettlebell military press",
+  "phase_en": "strict overhead lockout with both kettlebells pressed above the shoulders and both legs held straight without a dip",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that isolates the rigid vertical press, both overhead kettlebells, and the straight-leg stance",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted and both knees stay straight with no dip or re-bend",
+    "the torso remains tall and braced while both elbows reach full overhead extension",
+    "the head moves slightly back then returns between the upper arms as the bells clear it"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells travel from the shoulder rack to overhead, one per hand",
+    "both bells have visible handles and rounded masses with no connecting bar",
+    "the bells finish slightly behind the forehead over the shoulders, not hanging at the chest"
+  ],
+  "load_path_en": "Both arms press from the shoulder rack through the hands to the two kettlebells while the rigid legs and braced torso transfer the load straight down to the floor.",
+  "must_show_en": [
+    "two distinct kettlebells overhead at full arm extension",
+    "straight legs and a rigid upright torso with no dip",
+    "separate handles and bells aligned over the shoulders"
+  ],
+  "must_not_show_en": [
+    "a knee dip, re-bend, or jumping catch",
+    "kettlebells resting at the shoulders without a press or a single-arm press",
+    "a barbell, dumbbells, or an overhead path disconnected from the hands"
+  ],
+  "confusion_set_en": [
+    "a two-arm kettlebell jerk",
+    "a two-arm kettlebell clean",
+    "a double-kettlebell push press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both legs visibly straight and the torso rigid while exactly two kettlebells finish overhead; omit all dip, catch, or barbell cues."
+}

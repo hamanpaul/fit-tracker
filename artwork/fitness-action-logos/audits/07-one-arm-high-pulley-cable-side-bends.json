@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-high-pulley-cable-side-bends.png",
+  "image_sha256": "a0c608f5d1a2fc54e71096d1b466bf0fc4764900d41517a9e19b9063d74616aa",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the athlete's left shoulder and rib cage curving toward the left-side handle and tower, with one high pulley and a free hand on the hip; it reads as a one-arm high-pulley cable side bend toward the loaded side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, continuous torso, two distinct arms, two legs, and two planted feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded left elbow bends down toward the left ribs, the right arm bends naturally to the hip, and the pronounced leftward trunk curve connects plausibly through a stable pelvis and both knees."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The tower, top pulley, single continuous cable, handle, loaded hand, and weight stack form one connected gym-machine path; the tower remains outside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete and freestanding cable tower share one consistent three-quarter-front projection, with the left-side cable beside rather than through the figure and the torso visibly flexed toward it."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cable visibly carries tension from the high pulley to the left-side handle and loaded hand, then through the tucked elbow and shoulder as the torso curves left; both feet support the bend."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the left handle, loaded forearm, free arm, waist curve, and both legs distinct; the external cable remains separated from the head and torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the series black rounded silhouette, featureless head, simplified machine geometry, restrained white cuts, plain white background, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain the left tower, high pulley, cable line, handle, leftward torso flexion toward the handle, hand-on-hip cue, and planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed disconnected machine part."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible left tower-to-handle path, leftward bend toward the loaded side, and free hand on the hip distinguish this icon from a standing dumbbell side bend, cable crunch, cable lateral raise, and seated rotation."
+    }
+  }
+}

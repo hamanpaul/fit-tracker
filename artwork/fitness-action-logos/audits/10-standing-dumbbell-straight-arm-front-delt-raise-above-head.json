@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-straight-arm-front-delt-raise-above-head.png",
+  "image_sha256": "824be36cf2edeb2ab96a7873fb24ce1d78752ba578c7d07c46503810923654a0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a two-dumbbell straight-arm front raise above head: both nearly straight arms angle forward and the weights sit slightly forward and above the forehead; this remains distinguishable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, upright torso, both nearly straight arms, both hand contacts, two legs, and both planted feet; the thumbnail retains the complete figure."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain nearly locked, shoulders flex overhead in a forward plane, hips and knees stay stacked, and no press dip or backward lean appears in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate dumbbells are held one per hand with parallel forward-to-overhead paths; there is no barbell, cable, or shared implement."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The oblique three-quarter-front body, forward-angled arms, two dumbbells, head, torso, and feet use one coherent projection with no frontal/side mismatch."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell contacts one hand and loads through a nearly straight arm into its front shoulder and braced trunk, while both feet remain floor contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both arms, hands, head, and separate weight stacks; the implements stay clear of the neck and joints at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both inspected sizes retain the approved bold rounded silhouette, restrained white anatomy cuts, monochrome weights, plain white background, and safe square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward-angled nearly straight arms and two separate dumbbells above the forehead remain readable as a front raise rather than a press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail show no text, color, gradient, shadow, stray mark, extra limb, malformed plate, or disconnected hand."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward-angled arms, nearly straight elbows, weights slightly in front of the forehead, and no leg drive distinguish this from a standing dumbbell press or lateral raise."
+    }
+  }
+}

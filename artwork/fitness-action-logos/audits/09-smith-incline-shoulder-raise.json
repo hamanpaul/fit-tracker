@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-incline-shoulder-raise.png",
+  "image_sha256": "f9add71872f44eecae1d65ae7e6912a50f51d2c2048028a37bae9ef79366918a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show one person lying on an inclined bench, raising one Smith bar toward the head with nearly straight arms, distinguishing a shoulder raise from a chest press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two connected arms, both hands on the bar, two legs, and both feet are visible without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders drive upward, elbows remain only slightly bent, and the supported hips, knees, and ankles form plausible connected chains."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse bar with both plates is visibly constrained between two parallel vertical Smith rails; the incline bench and its support are connected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, incline bench, bar, plates, and two rail axes share one coherent projection with no conflicting view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar, the back and pelvis contact the incline pad, and both feet brace the bench base while the bar load travels into the shoulders."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, hands, bar, inclined pad, bent legs, and feet distinct at full size and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the established bold rounded black silhouette, featureless head, restrained white cuts, square framing, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the inclined bench, two rails, raised bar, two arms, and planted feet remain distinguishable as the specified Smith incline shoulder raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels contain only clean black and white shapes with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inclined supported body, bar raised toward the head, and nearly straight elbows distinguish this from Smith incline press, pullover, standing front raise, and shoulder press."
+    }
+  }
+}

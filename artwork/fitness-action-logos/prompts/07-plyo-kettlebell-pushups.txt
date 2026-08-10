@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plyometric kettlebell pushups, specifically the explosive lateral hand-switch push-up over one kettlebell.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the airborne hand-switch at the top of an explosive push-up over the kettlebell from a three-quarter front view of a rigid prone push-up body with both hands briefly airborne over one kettlebell. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject holds a straight push-up line from head through hips to both toes, both elbows have just driven into extension and both hands lift clear of the floor during the lateral switch, and the feet remain on the toes while the knees and pelvis stay off the floor. Equipment geometry: one kettlebell stands upright on the floor directly beneath the chest between the switching hands, the kettlebell remains stable and separate from the torso, hands, and feet, and no second kettlebell or bench is present. Load and contact path: The explosive push transfers force from the hands through the braced torso and both toes; at the captured switch both hands are momentarily airborne while the kettlebell remains an independent floor contact.
+
+Identity cues that must remain visible: one kettlebell centered under the chest, both hands visibly off the floor in a lateral hand-switch, and a rigid push-up body supported by both toes with knees lifted. The icon must be recognizable as a plyometric kettlebell pushups within three seconds and must not be confused with a standard push-up, a renegade row, a burpee, and a mountain climber.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a static uneven push-up with both hands planted, knees on the floor, a kneeling push-up, or a kettlebell row, and two kettlebells, an overhead swing, or a kettlebell supporting the chest; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the plyometric identity: keep one kettlebell centered beneath the chest, show both hands clearly airborne during the side-to-side switch, and keep the full body rigid on the toes with knees off the floor.

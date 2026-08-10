@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-shoulder-raise",
+  "slug": "shoulder-raise",
+  "source_exercise_id": "Shoulder_Raise",
+  "source_index": 22,
+  "batch": 9,
+  "display_name_zh": "肩上抬",
+  "exercise_en": "shoulder raise",
+  "variant_en": "standing bilateral shoulder elevation",
+  "phase_en": "top shoulder elevation with both shoulders drawn toward the ears",
+  "view_family": "front",
+  "view_description_en": "a direct front view of an upright subject with both shoulders raised high and both arms hanging straight down at the sides",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands upright with both feet planted and the torso centered",
+    "both shoulders elevate toward the ears while the neck stays centered",
+    "both arms remain relaxed and vertical at the sides with hands below the hips",
+    "the elbows and wrists do not lift, bend, or spread away from the torso"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; both feet contact the floor as the only support"
+  ],
+  "load_path_en": "Bodyweight elevates both shoulder girdles while the relaxed arms hang from the shoulders and the upright torso transfers stability through both feet to the floor.",
+  "must_show_en": [
+    "both shoulders visibly elevated toward the ears",
+    "both arms hanging straight down with hands low at the sides",
+    "a centered upright torso and relaxed neck",
+    "both planted feet"
+  ],
+  "must_not_show_en": [
+    "arms abducting to shoulder height like a lateral raise",
+    "dumbbells, bands, or any external hand load",
+    "a head tilt, side bend, or arm circle",
+    "a seated or leaning support posture"
+  ],
+  "confusion_set_en": [
+    "a shoulder circle",
+    "a dumbbell lateral raise",
+    "a standing front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the shoulder girdle moving while the elbows, wrists, and hands stay low and relaxed; the compact elevated shoulders and hanging arms must distinguish a shoulder raise from any arm raise or circle."
+}

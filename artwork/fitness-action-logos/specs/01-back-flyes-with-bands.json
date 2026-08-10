@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "01-back-flyes-with-bands",
+  "source_exercise_id": "Back_Flyes_-_With_Bands",
+  "slug": "back-flyes-with-bands",
+  "display_name_zh": "彈力帶-背飛鳥(彈力帶)",
+  "exercise_en": "band back flyes",
+  "variant_en": "standing band reverse fly from front to sides",
+  "phase_en": "the contracted position with both straight arms opened to the sides at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the upright body, both arms opened backward to the sides, and the anchor ahead of the hands",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted at shoulder width",
+    "both elbows remain extended while the arms move from in front of the body out to the sides",
+    "the shoulder blades draw back without shrugging or bending the elbows"
+  ],
+  "equipment_cues_en": [
+    "a stationary post or squat-rack upright is positioned ahead of the person",
+    "a single horizontal rack rail is ahead of the person with one left anchor eye outside the left shoulder and one right anchor eye outside the right shoulder at hand height",
+    "exactly two separate band strands run continuously from those forward rack anchor eyes to two visibly separate hand handles, one strand on each side of the body",
+    "both handles remain visibly in the hands and each band terminates at its own handle while both strands stay taut at the side-open position"
+  ],
+  "load_path_en": "The fixed post anchors both bands, tension travels through each strand into the straight hands and arms, and the planted feet stabilize the upright torso.",
+  "must_show_en": [
+    "both straight arms opened laterally at shoulder height",
+    "two taut bands visibly connected continuously from separate forward-rack anchors to two distinct hand grips, with one path left of the torso and one path right of the torso",
+    "a stable upright stance with the shoulders drawn back"
+  ],
+  "must_not_show_en": [
+    "dumbbells replacing the bands",
+    "bent elbows like a cable row or rear-delt row",
+    "a band ending at the shoulder or torso, ending in mid-air, crossing through or behind the torso, or an anchor behind the person"
+  ],
+  "confusion_set_en": [
+    "a dumbbell reverse fly",
+    "a band pull apart",
+    "a dumbbell lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Edit the supplied current logo by removing every old band line and redrawing the topology from scratch as the highest priority: use a single horizontal rack rail ahead of the person, with one anchor eye far left outside the left shoulder and one anchor eye far right outside the right shoulder at hand height. Draw exactly one solid continuous taut left band from the left anchor directly into the left hand handle loop and exactly one solid continuous taut right band from the right anchor directly into the right hand handle loop. Keep each band entirely in white negative space on its own side of the black torso; neither band may cross, touch, pass behind, or terminate on the torso. In the final pixels both lines must visibly touch and terminate inside the two separate hand grips with no gap and no line stopping at a shoulder; preserve the rack, two separate handles, and both straight arms opened laterally at shoulder height."
+}

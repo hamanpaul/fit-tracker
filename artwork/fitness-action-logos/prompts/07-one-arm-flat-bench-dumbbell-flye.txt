@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell flye, specifically the one-arm flat-bench dumbbell flye.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom stretch with the loaded arm opened in a wide arc and the elbow slightly bent from a three-quarter front view of a supine body on a flat bench with one arm opened beside the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, upper back, hips, and both feet are supported by a flat bench and the floor, the loaded arm stays slightly bent at the elbow while moving from the shoulder, and the free hand braces against the side of the bench while the torso remains still. Equipment geometry: a flat bench supports the supine body, the loaded hand grips one dumbbell with a neutral orientation, and the dumbbell follows a wide shoulder-driven arc beside the chest. Load and contact path: The dumbbell load travels from the loaded hand through the slightly bent arm and shoulder into the chest while the back and feet remain supported by the bench and floor; the free hand stabilizes against the bench.
+
+Identity cues that must remain visible: the flat bench under the head, back, and hips, one hand gripping a dumbbell in a wide arc beside the chest, and a small elbow bend and the free hand holding the bench. The icon must be recognizable as a dumbbell flye within three seconds and must not be confused with a dumbbell bench press, a one-arm dumbbell pullover, a standing lateral raise, and a cable crossover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two dumbbells or two moving arms, a dumbbell press with elbows driving straight upward, and a floating torso, missing bench support, or a locked-out elbow; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show one representative loaded arm in the bottom of the wide flye arc and keep the free hand visibly braced on the bench; do not depict the concentric return or a second dumbbell.

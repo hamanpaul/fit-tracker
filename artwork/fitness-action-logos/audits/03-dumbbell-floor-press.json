@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-floor-press.png",
+  "image_sha256": "d9cfb96e394a99186aa4c8284589ad8c93be49e0e00b246e70ce777ac0a99368",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The supine figure presses two dumbbells from the floor with the upper arms resting at the floor limit and no bench present."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two bent legs, and two separate feet with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent with forearms near vertical, the back and upper arms lie on the floor, and the knees and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells connect to both hands above the chest; the body rests directly on the floor with no bench, rack, or bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The floor-level three-quarter-front body, two weights, limbs, and floor contacts use one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the back and both upper arms while the planted feet brace the knees and both hands press the dumbbells upward."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both hand-to-dumbbell contacts, upper-arm floor contact, knees, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the rounded black pictogram, featureless head, restrained white separation, white background, centered square, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the floor body line, two overhead dumbbells, bent knees, and absence of a bench remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The direct floor contact and missing bench distinguish this from a dumbbell bench press, push-up, or wide-arm fly."
+    }
+  }
+}

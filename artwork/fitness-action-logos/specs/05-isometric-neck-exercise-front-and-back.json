@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-isometric-neck-exercise-front-and-back",
+  "source_exercise_id": "Isometric_Neck_Exercise_-_Front_And_Back",
+  "slug": "isometric-neck-exercise-front-and-back",
+  "display_name_zh": "徒手-頸運動前後(等長)",
+  "exercise_en": "isometric neck exercise front and back",
+  "variant_en": "front-resisted neutral-head isometric neck press",
+  "phase_en": "held front-resistance position with both palms pressing the forehead while the head remains neutral and still",
+  "view_family": "front",
+  "view_description_en": "a front view that clearly shows both palms contacting the forehead, the level head and neck, relaxed shoulders, and upright feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with the head facing forward and the cervical spine neutral",
+    "both hands contact the front of the forehead and push forward without allowing the head to move",
+    "the elbows bend outward while the shoulders remain down and the torso and feet stay still"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; both palms provide the front resistance",
+    "the two hand-to-forehead contact points are symmetric and clearly visible",
+    "the floor supports both feet while the neck resists the hand force isometrically"
+  ],
+  "load_path_en": "Both palms apply forward force to the forehead while the immobile head and neck resist it, with the upright torso and planted feet providing the stable base.",
+  "must_show_en": [
+    "both palms pressed against the front of the forehead",
+    "a level neutral head with the neck and shoulders still",
+    "an upright body with both feet planted and no external equipment"
+  ],
+  "must_not_show_en": [
+    "head flexion, extension, rotation, or side bending",
+    "hands behind the head, a neck stretch, or a shoulder shrug",
+    "weights, straps, asymmetric one-hand pressure, or a second scene"
+  ],
+  "confusion_set_en": [
+    "a seated neck stretch",
+    "a shoulder shrug",
+    "a side-resisted neck press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render only the front-resistance phase: both palms press the forehead while the head stays level and neutral; do not split the icon into front and back scenes or allow visible neck motion."
+}

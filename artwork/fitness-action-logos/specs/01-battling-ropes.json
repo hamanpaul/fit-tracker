@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-battling-ropes",
+  "source_exercise_id": "Battling_Ropes",
+  "slug": "battling-ropes",
+  "display_name_zh": "戰繩",
+  "exercise_en": "battling ropes",
+  "variant_en": "standing alternating-arm battling ropes with staggered rope waves",
+  "phase_en": "an active alternating wave with one hand raised to shoulder height and the opposite hand lowered",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing an athletic stance, both separate hand grips, one high rope crest, one low rope trough, and the anchor on the floor ahead",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands in a stable shoulder-width stance with knees softly bent and torso upright",
+    "one arm lifts rapidly to about shoulder height while the opposite arm drops",
+    "both elbows stay slightly flexed and both hands remain visibly separate"
+  ],
+  "equipment_cues_en": [
+    "two thick rope strands are continuous from the two hand grips toward one distant floor anchor",
+    "the strands form clearly staggered alternating waves with one high crest and one low trough",
+    "the rope anchor sits ahead on the floor and no strand crosses the torso or attaches to the body"
+  ],
+  "load_path_en": "Each hand drives one continuous rope strand, transmitting alternating force through the visible waves to the shared floor anchor while both feet stay grounded.",
+  "must_show_en": [
+    "two distinct hands gripping two rope ends",
+    "one rope crest high and the other rope wave low at the same instant",
+    "two continuous thick ropes leading to a floor anchor ahead"
+  ],
+  "must_not_show_en": [
+    "a jump rope loop, a single rope, dumbbells, or a cable-row handle",
+    "disconnected rope segments, rope wrapped around the neck or torso, or a hidden anchor",
+    "both arms frozen symmetrically or both feet leaving the floor"
+  ],
+  "confusion_set_en": [
+    "a jump rope exercise",
+    "a standing cable row",
+    "a single-arm rope wave"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Prioritize the topology: two separate rope ends in two hands, two thick continuous strands, a shared floor anchor, and visibly alternating high/low waves; do not draw a jump-rope loop."
+}

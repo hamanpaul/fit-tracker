@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-arnold-dumbbell-press.png",
+  "image_sha256": "3be64d6d73dd81a3303b06d6f07b7607ca7ef5028e036d3d68945a3b5b62609e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated figure against a back-supported bench with the left dumbbell held in front of the face and the right dumbbell at the front shoulder, making the asymmetric Arnold transition visible."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head joins the torso, both arms end in hands on separate dumbbells, and both legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is supported, hips and knees stay flexed in the seat, the left elbow is brought forward under the face-side dumbbell, and the right elbow remains flexed under the shoulder-side dumbbell."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbell bodies have continuous handles connected to the two hands, with one weight in front of the face and the other at the shoulder; the bench has a distinct back pad, seat, and floor frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, bench support, paired dumbbells, arms, legs, and floor frame share one three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench and planted feet stabilize the seated torso while both hands carry the dumbbells upward from the upper-chest start through the press path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation reveals both handles, forearms, dumbbell plates, shoulder line, bench back, and feet against the black silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the bold rounded black pictogram, restrained white separation, plain white square background, and generous safe margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated back support, paired shoulder-level dumbbells, bent elbows, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed glyphs, duplicated weights, or equipment passing through the body."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The back-supported seat, one dumbbell rotated forward in front of the face, and the visibly forward left elbow distinguish this from an ordinary seated shoulder press, curl, or front raise."
+    }
+  }
+}

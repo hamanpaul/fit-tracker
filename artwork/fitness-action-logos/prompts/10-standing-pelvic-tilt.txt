@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing pelvic tilt, specifically the standing posterior pelvic tilt.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static posterior pelvic-tilt hold with the tailbone tucked forward and the knees softly bent from side view showing the profile of the tucked pelvis, soft knees, upright torso, and both feet planted hip-distance apart. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet stay hip-distance apart with both knees softly bent, the pelvis rotates posteriorly so the tailbone tucks forward under the torso, the lower abdomen braces while the ribs and spine remain stacked without a lumbar arch, and the head, shoulders, hips, knees, and ankles remain in one quiet standing chain. Equipment geometry: no external equipment or support is used, and both feet are the only visible ground contacts in the profile stance. Load and contact path: Body weight transfers evenly through both planted feet while the abdominal brace and posterior pelvic rotation align the trunk over the hips.
+
+Identity cues that must remain visible: a clear side-profile posterior pelvic tuck, both softly bent knees and both planted feet, an upright stacked torso without an exaggerated back arch, and a static no-equipment standing posture. The icon must be recognizable as a standing pelvic tilt within three seconds and must not be confused with a standing hip-flexor stretch, a standing abdominal vacuum, and a standing good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a forward lunge, hip-flexor stretch, or deep squat, an anterior pelvic arch with the tailbone pushed back, a crunch, vacuum, jump, or external support, and one missing foot or a floating body position; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a clean side profile so the posterior pelvic tuck is the identity cue: soft knees, tailbone gently forward, stacked ribs over hips, and no external equipment or exaggerated lumbar arch.

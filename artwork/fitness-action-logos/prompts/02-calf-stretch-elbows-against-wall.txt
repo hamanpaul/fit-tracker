@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a calf stretch elbows against wall, specifically the standing staggered calf stretch with forearms and elbows on a wall.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the static stretch with the rear heel grounded, rear knee straight, and forearms pressing into the wall from a coherent side view of the staggered stance, wall, forearm contact, and long rear-leg calf line. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete faces a wall from a short distance with one foot staggered behind, both forearms and elbows contact the wall while the torso leans forward, the rear leg stays straight with the rear heel grounded, and the front knee bends slightly and the head, hips, and rear heel align in the stretch. Equipment geometry: one plain vertical wall is the only external support, both forearms and elbows visibly press into the wall, both feet remain on the floor with the rear heel grounded, and no cable, bar, or machine is present. Load and contact path: The forward body weight transfers through both forearms and elbows into the wall, while the grounded rear heel and straight rear leg create the calf stretch.
+
+Identity cues that must remain visible: a vertical wall with both forearms and elbows contacting it, a staggered stance with one straight rear leg and rear heel on the floor, and the torso leaning toward the wall and the front knee softly bent. The icon must be recognizable as a calf stretch elbows against wall within three seconds and must not be confused with a calf stretch with hands against a wall, a wall push-up, and a forward lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands on the wall replacing the forearms and elbows, a push-up, plank, or lunge with the rear heel lifted, and a cable or machine, floating wall contact, or both legs parallel; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use forearms and elbows—not hands—as the visible wall contact; preserve a staggered stance, straight rear knee, and grounded rear heel in the static calf stretch.

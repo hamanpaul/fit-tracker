@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-cross-over-with-bands",
+  "source_exercise_id": "Cross_Over_-_With_Bands",
+  "slug": "cross-over-with-bands",
+  "display_name_zh": "彈力帶-交叉夾胸(彈力帶)",
+  "exercise_en": "cross over with bands",
+  "variant_en": "standing band chest fly from a rear post with both handles crossed in front",
+  "phase_en": "the contracted front-cross position with both slightly bent arms meeting across the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view with the athlete facing the viewer, the anchor post behind the body, and two taut bands traveling from the hands behind the shoulders",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays tall with the ribs braced and the feet staggered for tension",
+    "both arms sweep forward from shoulder height with a small elbow bend and finish crossed in front of the chest",
+    "both shoulders stay down while the hands meet across the midline rather than rising above the face"
+  ],
+  "equipment_cues_en": [
+    "a stationary post is visibly behind the athlete and both band strands originate from it",
+    "two separate taut bands run from the post behind each shoulder to one handle in each hand",
+    "the crossed handles remain in front of the sternum and no band passes through the torso or legs"
+  ],
+  "load_path_en": "The rear post anchors the two bands, tension pulls each handle backward through the hands and shoulders, and the braced torso and staggered feet resist the opposing chest-fly load.",
+  "must_show_en": [
+    "both handles crossed at the front of the chest",
+    "two continuous taut band strands leading behind the shoulders to one rear anchor post",
+    "slightly bent arms at shoulder height, a braced torso, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a cable machine, two front anchors, or a band with no visible anchor",
+    "arms pressing straight overhead or a dumbbell fly",
+    "a band strand crossing through the torso, neck, or either leg"
+  ],
+  "confusion_set_en": [
+    "a standing cable crossover",
+    "a dumbbell chest fly",
+    "a resistance-band shoulder raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rear post and both continuous band paths visible; the two handles must meet and cross in front of the sternum while the bands remain behind the athlete."
+}

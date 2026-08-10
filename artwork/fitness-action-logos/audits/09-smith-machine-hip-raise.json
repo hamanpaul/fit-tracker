@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-hip-raise.png",
+  "image_sha256": "d3d742285c58a6a54b01f895e40096aff61c5db1effead93c770aaefdb04791e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a supine subject with the pelvis lifted above the bench while both feet press one overhead Smith bar and both hands hold the rails."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two bent arms and hands, two legs with separate feet, and raised pelvis form one coherent body without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees stay slightly bent, the hips are elevated in pelvic flexion, the upper back remains supported, and the limb chains are plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse bar with both ends is guided by two vertical Smith rails, both soles contact that bar, and both hands contact the machine sides."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter body, bench, foot-contact bar, rails, and machine sides share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both soles press the bar, both hands stabilize against the rails, the upper back and head contact the bench, and the raised pelvis transfers the load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation leaves both feet-to-bar contacts, both hands, bent knees, lifted pelvis, bench, and rails readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series bold rounded black silhouette, featureless head, sparse white separation, square framing, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the raised pelvis, supported upper back, two feet on one bar, two rail grips, and Smith frame remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels contain no text, watermark, color, gradient, shadow, malformed limb, or floating-bar artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The feet-to-guided-bar contact, rail grips, supported upper back, and elevated pelvis distinguish this from leg raise, hip thrust, leg press, or reverse crunch."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-press-sit-up",
+  "slug": "press-sit-up",
+  "source_exercise_id": "Press_Sit-Up",
+  "display_name_zh": "槓鈴-推舉仰臥起坐",
+  "exercise_en": "press sit-up",
+  "variant_en": "barbell abdominal-bench sit-up with overhead press",
+  "phase_en": "the top seated lockout after curling the torso upright and pressing the barbell overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject sitting upright on an abdominal bench with a barbell locked overhead and the legs secured",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso has curled upright from the bench while the hips remain on the abdominal bench",
+    "both arms lock the barbell overhead with the head clear between the arms",
+    "both legs extend forward and remain secured by the bench extension or foot brace"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell with matching plate stacks is held overhead by both hands",
+    "the subject lies or sits on a distinct abdominal bench with a visible lower-leg or foot securing extension",
+    "the bar path remains above the torso and does not pass through the head or bench"
+  ],
+  "load_path_en": "The barbell load travels through both locked hands and shoulders while the abdominal muscles curl the torso upright, with the bench and secured legs stabilizing the body.",
+  "must_show_en": [
+    "a seated upright torso on an abdominal bench with legs secured",
+    "both hands and matching plates on one barbell locked overhead",
+    "a connected bench-to-leg-extension topology rather than a floor sit-up"
+  ],
+  "must_not_show_en": [
+    "a plain sit-up without a barbell or a standing overhead press",
+    "a bench press with the torso flat throughout",
+    "the bar passing through the head, floating plates, or unsecured feet"
+  ],
+  "confusion_set_en": [
+    "a standard sit-up",
+    "a barbell overhead press",
+    "a barbell bench press",
+    "a barbell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve both halves of the name: show the torso curled upright on an abdominal bench with the legs secured while the same barbell reaches a true overhead lockout with a clear head gap."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-plank",
+  "slug": "plank",
+  "source_exercise_id": "Plank",
+  "display_name_zh": "徒手-棒式",
+  "exercise_en": "bodyweight plank",
+  "variant_en": "forearm plank",
+  "phase_en": "the held straight-body forearm-plank position",
+  "view_family": "side",
+  "view_description_en": "a clear side view of a prone subject supported on both forearms and both toes",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject lies prone with both forearms on the floor and both elbows directly beneath the shoulders",
+    "both legs extend straight back with the toes tucked under and the heels lifted",
+    "the head, neck, hips, knees, and ankles form one braced near-horizontal line"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; both forearms and both toes are the only floor support points"
+  ],
+  "load_path_en": "Bodyweight transfers from the braced torso through both forearms and both toes into the floor while the hips remain level.",
+  "must_show_en": [
+    "both forearms planted beneath the shoulders",
+    "a straight head-to-heels body line with level hips",
+    "both toes tucked on the floor and both knees lifted"
+  ],
+  "must_not_show_en": [
+    "knees or hips resting on the floor",
+    "a high pike, sagging lower back, or raised hip",
+    "a push-up on straight hands or a one-arm or one-leg variation"
+  ],
+  "confusion_set_en": [
+    "a push-up",
+    "a side plank",
+    "a mountain climber",
+    "a quadruped bird dog"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the forearm support and straight horizontal body line unmistakable: both elbows must sit under the shoulders, both toes must contact the floor, and the hips must stay level."
+}

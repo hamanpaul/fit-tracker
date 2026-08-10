@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-middle-back-shrug",
+  "slug": "middle-back-shrug",
+  "source_exercise_id": "Middle_Back_Shrug",
+  "display_name_zh": "啞鈴-中背聳肩",
+  "exercise_en": "middle back shrug",
+  "variant_en": "prone incline-bench middle-back shrug with two dumbbells",
+  "phase_en": "top scapular squeeze with the chest supported on an incline bench and both nearly straight arms hanging beside the bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a high three-quarter front view from the foot end of one athlete lying prone face down on a thirty-degree incline chest pad, head high and hips low beyond the pad's lower edge, with both arms fully separated outside the pad and two dumbbells hanging symmetrically",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies prone with the chest and abdomen supported on an inclined bench and both feet trailing behind",
+    "both arms hang down from the shoulders with elbows nearly straight and palms facing inward",
+    "the shoulder blades squeeze toward the spine without a rowing elbow bend"
+  ],
+  "equipment_cues_en": [
+    "one incline bench supports the chest with a single visible angled pad and open support frame, with no seated contact",
+    "each hand holds one separate dumbbell below the bench edge",
+    "the dumbbells move only with the shoulder-blade retraction and remain outside the torso"
+  ],
+  "load_path_en": "Both hands suspend the dumbbells, the resistance travels through the nearly straight arms into the scapulae and upper back, and the bench supports the chest",
+  "must_show_en": [
+    "the prone chest-supported incline bench and both trailing feet",
+    "two separate dumbbells with both hands and nearly straight elbows",
+    "a shoulder-blade squeeze without a conventional row"
+  ],
+  "must_not_show_en": [
+    "a seated shrug or standing dumbbell shrug",
+    "bent elbows pulling the dumbbells toward the ribs",
+    "one merged dumbbell, a barbell, or a cable machine",
+    "the bench or dumbbells passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a prone dumbbell row",
+    "a standing dumbbell shrug",
+    "a reverse fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a high three-quarter front view from the foot end, looking steeply along the bench toward the head, not an eye-level view. The athlete must form one long flat prone line: face down into the pad, head at the high end, chest and abdomen pressed along the thirty-degree incline pad, pelvis and both straight thighs extending beyond the pad's low end, both lower legs trailing freely, with no sitting, chair posture, seat contact, kneeling, or bent knees. The bench has one sloped chest pad and an open frame, never a seat under the pelvis. Separate both arms widely from the left and right shoulder edges so both complete upper arms, nearly straight elbows, forearms, hands, and two dumbbells are fully visible as independent silhouettes outside opposite pad edges; both dumbbells hang below the pad toward the camera. Do not let either arm hide behind the torso or pad, and do not hide, float, duplicate, or disconnect either hand or dumbbell."
+}

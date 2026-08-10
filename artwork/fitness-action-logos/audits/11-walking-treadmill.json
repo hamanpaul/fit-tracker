@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-walking-treadmill.png",
+  "image_sha256": "7e9982e547bd4da3b72074320ac2937fa97641575211cce55d31ec501f7cbada",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, an upright figure takes a controlled walking step on a continuous treadmill belt with one foot planted and one forward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two swinging arms, two legs, and two feet are visible with no duplicated limb or missing contact."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips, knees, and ankles form a natural mid-stride walking geometry while the torso remains upright and both arms swing freely."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The feet share one continuous belt inside a deck, and the deck connects to side rails and a front console without intersecting the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The walking body, belt, deck, rails, console, and ground-level machine base share one three-quarter-front perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One planted foot transfers body weight into the moving belt while the other leg swings forward; both hands remain unsupported beside the torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both legs and arms from the torso and keep the belt edges, deck, rails, and console readable in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the canonical rounded black pictogram, restrained white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the treadmill belt, deck, console, walking step, upright posture, and free hands remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, malformed machine frame, floating foot, or extra limb appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The belt and console plus a walking mid-stride distinguish this from outdoor walking, treadmill running, and stair climbing."
+    }
+  }
+}

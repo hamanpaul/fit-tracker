@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chair-lower-back-stretch.png",
+  "image_sha256": "e804e291faee064ed73f3b2514c87ed5c6cd4fa88a29bd5c5fce79d4a0d303fb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-view silhouette shows a seated one-sided lateral lower-back stretch with one arm reaching overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both grounded feet form a complete body with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso bends laterally, the overhead shoulder and elbow extend along the curve, and the opposite arm reaches the chair."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One upright chair has a clear seat, back, and legs; the lower hand rests on the chair while the pelvis stays seated."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing chair, seated body, overhead arm, lower hand, and two feet share one coherent pictogram plane."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet brace the floor, the pelvis contacts the seat, and the lower hand visibly supports the side bend on the chair."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep the overhead arm, lower arm, chair back, and two legs readable despite the lateral torso overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the overhead arm, chair, seated base, and one-sided bend remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated chair support and unilateral overhead side bend distinguish this from a standing bend or seated spinal twist."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

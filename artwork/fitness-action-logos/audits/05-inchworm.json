@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-inchworm.png",
+  "image_sha256": "460d36db8b7527499a76e822ec847b8bbeb40fdc2d643928a86a5cbae0b79c5c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-view pixels show a long straight-leg walkout with hands far ahead, close feet behind, and a shallow elevated-hip endpoint."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, long torso, arm and hand support, two joined straight-leg silhouettes, and close feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The legs remain straight, the hips are slightly higher than the shoulders, and the body forms a long near-parallel line between hands and feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the hands and both feet are the only visible floor contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, torso, arms, hands, straight legs, and floor contacts share one clean side projection with no floating body parts."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The forward hands and close feet visibly support the body while the slight hip hinge lengthens the walkout across the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation at the waist and ankles keeps the straight-leg line, hands, and close feet readable at the walkout endpoint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use a centered black rounded silhouette on white with no shading; foreground ratio is 0.0748 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the long straight body, forward hand support, close feet, and slight hip lift."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no color, no watermark, and no malformed limb edges; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight-leg reach from close feet to far-forward hands distinguishes this walkout from a static high plank, downward dog, or bear crawl."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable wrist curl, specifically the seated low-pulley straight-bar wrist curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both wrists flexed upward while the forearms rest motionless on the thighs from a coherent three-quarter-side view of the seated bench, forearms on thighs, hanging wrists, straight bar, and low pulley. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits on a flat bench with both forearms resting on the top of the thighs, both wrists extend just beyond the knees and flex upward at the top, the forearms remain stationary while only the wrists move, and both hands use a narrow-to-shoulder-width supinated grip. Equipment geometry: one low pulley sits in front of the flat bench, one straight bar attaches continuously to one taut low-pulley cable, both hands contact the same bar with palms facing up, and the bar hangs just beyond the knees without lifting the forearms from the thighs. Load and contact path: The low pulley loads one taut cable and straight bar through both supinated hands into the flexing wrists and forearms, while the thighs and bench provide the fixed support.
+
+Identity cues that must remain visible: both forearms resting on the thighs with wrists beyond the knees, both hands on one straight bar with palms up, the wrists visibly flexed upward while the forearms stay still, and one connected low-pulley cable and seated bench support. The icon must be recognizable as a cable wrist curl within three seconds and must not be confused with a barbell wrist curl, a cable biceps curl, and a reverse wrist curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a biceps curl with the elbows moving, a reverse wrist curl with palms down, and forearms lifting from the thighs, disconnected cable, missing bench, or bar through the knees; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the thigh-supported forearms and hanging wrists prominent; show the same straight bar on one low-pulley cable with palms up and only the wrists curled upward.
