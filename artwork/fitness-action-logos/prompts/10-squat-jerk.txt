@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell squat jerk, specifically the shoulder-width jerk grip into a full squat catch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the full-squat receiving phase after the bar is driven overhead from a three-quarter front view with the bar overhead, both plate stacks balanced, and both feet on the same receiving line. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips are below the knees in a symmetrical full squat, the torso stays upright with both knees tracking over both feet, both elbows are locked with both arms extended overhead, and both feet are planted just outside the hips on the same front-to-back line. Equipment geometry: a loaded barbell is held overhead with a shoulder-width jerk grip, both hands grip the same shaft with the bar centered over the mid-foot, and matching plate stacks align on one transverse axis without a split stance. Load and contact path: The bar load travels through both hands and locked arms into the shoulders and upright torso, then through the deeply flexed hips and knees to both feet on the ground.
+
+Identity cues that must remain visible: the shoulder-width bar locked overhead, a deep symmetrical squat catch with both knees bent, both feet planted on the same line and both hands visible, and both matching plate stacks. The icon must be recognizable as a barbell squat jerk within three seconds and must not be confused with a split jerk, an overhead squat, and a full snatch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a split stance or one foot forward and one back, a wide snatch grip, a front-rack bar position or a bar through the head, and a standing press without the full squat; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a shoulder-width jerk grip and a symmetrical full-squat catch; keep both feet on the same line and do not use the wide snatch grip or a split stance.

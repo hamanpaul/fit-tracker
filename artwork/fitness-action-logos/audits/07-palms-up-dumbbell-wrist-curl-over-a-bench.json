@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-palms-up-dumbbell-wrist-curl-over-a-bench.png",
+  "image_sha256": "50b4504a4994d323519dde11b321bf2f6c2d82409bc2241afe90a150ccca84c7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling subject with both forearms flat on a bench and two separate dumbbells curled upward beyond its near edge."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The circular head, torso, two arms with separate hands, and both kneeling legs are readable without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms remain fixed on the bench while the wrists extend beyond the edge and flex upward in coherent supinated positions."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbell handles and their paired heads remain attached to the two hands; no continuous barbell shaft is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench, parallel forearms, two dumbbell axes, kneeling body, and floor supports share one three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell load visibly travels through a supinated hand and flexing wrist into a forearm supported on the bench, with knees grounding the subject."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both forearms on the bench, both hand contacts, and the two separate dumbbells distinct at their overlapping depth."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold black rounded silhouette, featureless circular head, restrained white separators, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the two distinct dumbbell shapes, bench, supported arms, and kneeling posture remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, border, disconnected weights, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two independent weights, underhand hands, wrists over a bench edge, and supported forearms distinguish this from barbell, palms-down, seated-curl, and preacher-curl variants."
+    }
+  }
+}

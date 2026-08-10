@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-hammer-curls-rope-attachment.png",
+  "image_sha256": "f4de06bcaad560b92035068dc9a02ec270ebfebdcd58ef9c66beedd4c952a96d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an upright athlete curling two rope ends toward the shoulders with neutral hands and a low pulley below, identifying the rope hammer curl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms/hands, two legs, and two planted feet are visible without an extra or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay beside the torso while the forearms flex upward; shoulders remain still and hips, knees, and ankles form a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley connects through a taut cable and central rope connector to two visibly separated rope ends held by the hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, rope, cable, connector, and low pulley share one coherent three-quarter-front perspective with the rope outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the rope ends, the connector and cable remain continuous to the low pulley, both elbows carry the curl beside the ribs, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both forearms, both rope ends, the central rope, cable, pulley, and feet readable despite the front torso overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved bold black silhouette, restrained white separation, plain white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the upright curl, paired rope ends, low pulley, and planted stance remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No bar, dumbbells, color, shadow, arrow, text, disconnected rope, or malformed cable artifact is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The central rope with two neutral ends and pinned elbows distinguishes this from dumbbell hammer curl, rope pushdown, and straight-bar cable curl."
+    }
+  }
+}

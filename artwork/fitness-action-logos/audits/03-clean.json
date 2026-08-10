@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean.png",
+  "image_sha256": "582014bb65a796fbc1347b530049f22aaf3356dac68c58edafc4431a62ffce4b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px silhouette shows a deep receiving squat with a bar racked on the front shoulders, both hands at the shaft, and high elbows; it reads as the clean catch rather than a back squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms with separate forearms and hands, two bent legs, and two planted feet; there are no extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed in a receiving squat, both elbows rotate under the shaft, shoulders support the bar, and both ankles align with the planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar runs continuously through both plate stacks and both visible hands; the shaft sits across the front shoulder line without entering the neck or head."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, matching plate stacks, hands, shoulders, torso, knees, and feet share one front-biased three-quarter projection with symmetric depth cues."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the bar, the bar rests on the front shoulders, and the braced torso transfers the load through both flexed legs to both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head from the bar, both elbows from the torso, and both thighs from the lower legs; both feet remain individually visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual image matches the owner style language with a black filled pictogram, rounded limbs and plates, white background, no detail rendering, and balanced centered whitespace."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the inspected 128px reduction the front-rack bar, high elbows, squat legs, and two plate stacks remain legible as a clean catch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The PNG has a clean white background and only black silhouette geometry; no text, border, gradient, shadow, malformed glyph, or stray object is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The front-rack bar on the shoulders, high elbows, and deep receiving squat distinguish the icon from a back squat, floor deadlift, or overhead press despite sharing a squat base."
+    }
+  }
+}

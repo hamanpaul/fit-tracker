@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-scissors-jump",
+  "source_exercise_id": "Scissors_Jump",
+  "slug": "scissors-jump",
+  "display_name_zh": "徒手-剪刀跳",
+  "exercise_en": "scissors jump",
+  "variant_en": "airborne alternating lunge-switch jump",
+  "phase_en": "the airborne switch between split-lunge legs before the next landing",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the forward and rear legs during the switch, both airborne feet, upright torso, and counter-swinging arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the head aligned while the legs exchange a forward and rear split",
+    "both knees are flexed in opposite directions and both feet are clearly airborne",
+    "both arms swing naturally in opposition to the switching legs"
+  ],
+  "equipment_cues_en": [
+    "no equipment is present",
+    "the plain floor is the only landing plane",
+    "the open space around the legs keeps the scissor exchange visible"
+  ],
+  "load_path_en": "Both feet leave the floor during the switch and the next landing will absorb force through the split stance, hips, and bent knees.",
+  "must_show_en": [
+    "two separated airborne feet exchanging a forward and rear lunge position",
+    "an upright torso with both arms counter-swinging",
+    "a clear mid-air scissor phase rather than a static lunge"
+  ],
+  "must_not_show_en": [
+    "a planted static lunge or split squat",
+    "feet merged together, touching the floor, or tucked under the torso",
+    "a jumping jack, tuck jump, or ordinary vertical hop"
+  ],
+  "confusion_set_en": [
+    "jumping lunge",
+    "split squat",
+    "jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two legs visibly exchange a forward and rear split while airborne; keep both feet and the counter-swinging arms separate at thumbnail size."
+}

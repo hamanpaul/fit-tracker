@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Judo_Flip",
+  "id": "02-cable-judo-flip",
+  "slug": "cable-judo-flip",
+  "display_name_zh": "纜繩-柔道翻轉",
+  "exercise_en": "cable judo flip",
+  "variant_en": "two-hand low-pulley cable judo flip",
+  "phase_en": "peak twisted crunch with the rope pulled diagonally down across the body",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the wide stance, rotated torso, low pulley, and diagonal rope path",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted in a wide stance with the knees softly bent",
+    "the torso rotates away from the pulley and crunches forward as one unit",
+    "both hands pull the rope diagonally downward across the body",
+    "the hips shift between the feet while the spine remains controlled"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits to one side of the athlete",
+    "a rope attachment connects continuously from the low pulley to both hands",
+    "the rope passes over or beside the working shoulder without wrapping the neck",
+    "the taut cable follows one diagonal path down toward the pulley"
+  ],
+  "load_path_en": "The low pulley loads the taut rope through both hands and the rotating, flexing torso, while the wide stance and both planted feet transfer the twisting force to the floor.",
+  "must_show_en": [
+    "both hands on one rope with a diagonal downward pull",
+    "the torso visibly rotated away from the low pulley and crunched forward",
+    "the wide stance and continuous low-pulley cable path"
+  ],
+  "must_not_show_en": [
+    "the rope wrapped around or passing through the neck",
+    "a one-handed curl, a standing lateral raise, or a cable crunch without rotation",
+    "a disconnected cable or a cable passing through the torso",
+    "a narrow stance, floating foot, or missing hand"
+  ],
+  "confusion_set_en": [
+    "a cable woodchop",
+    "a cable Russian twist",
+    "a kneeling cable crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one controlled two-hand twisted crunch at the diagonal pull, with the rope clear of the neck and connected to the low pulley; do not depict multiple stages or a loose cable."
+}

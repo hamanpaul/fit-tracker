@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chair-upper-body-stretch.png",
+  "image_sha256": "c1681d2bf91e2c488b687c978aab5b041515782e689f4e113ca76436342e8341",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-biased silhouette shows a seated edge stretch with both straight arms pulling the upper body forward from the chair back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with hands, two legs, and both feet are complete and continuous."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis remains on the chair edge, both arms are straight toward the chair back, and the long torso line stays controlled."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One chair has a distinct seat, upright back, and legs; both hands visibly contact the same backrest."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, chair seat, back, legs, hand contacts, and floor share one coherent side-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull against the backrest, the pelvis contacts the seat, and both feet brace the floor during the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both straight arms and the chair back while the torso leans forward without merged hands."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the seated base, long forward torso, straight arms, and chair back remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated pelvis with both hands on the chair back distinguishes this from a chair dip, seated forward fold, or standing lat stretch."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

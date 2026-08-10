@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-iron-crosses-stretch",
+  "source_exercise_id": "Iron_Crosses_stretch",
+  "slug": "iron-crosses-stretch",
+  "display_name_zh": "鐵十字伸展",
+  "exercise_en": "iron crosses stretch",
+  "variant_en": "prone alternating cross-body quadriceps and hip stretch",
+  "phase_en": "held cross-body position with one knee bent and the lower leg sweeping across the back toward the opposite hand",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear floor view that shows the prone torso, both arms extended to the sides, one bent leg crossing behind, and the opposite hand",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face down with both arms extended sideways and palms pressed into the floor",
+    "one knee flexes and the lower leg crosses behind the body toward the opposite hand",
+    "the opposite leg stays extended on the floor while the chest and pelvis remain grounded"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the floor is the only support",
+    "both palms and the extended leg maintain clear floor contact",
+    "the crossing leg moves freely without a strap, bench, or cable"
+  ],
+  "load_path_en": "The palms, chest, pelvis, and straight leg support the prone body against the floor while the bent leg rotates across the back to stretch the quadriceps and hip.",
+  "must_show_en": [
+    "both arms extended sideways with both palms on the floor",
+    "one clearly bent leg crossing behind toward the opposite hand",
+    "the opposite leg, chest, and pelvis grounded"
+  ],
+  "must_not_show_en": [
+    "a supine twist, standing lunge, or seated pigeon stretch",
+    "both legs straight with no cross-body action",
+    "a donkey kick, strap, or raised torso"
+  ],
+  "confusion_set_en": [
+    "a prone quadriceps stretch",
+    "a scorpion stretch",
+    "a seated pigeon stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the prone torso and both palms grounded while one bent knee crosses behind the body toward the opposite hand; show the cross-body leg sweep, not a rear kick."
+}

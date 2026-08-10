@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-medicine-ball-slam.png",
+  "image_sha256": "8fe80f4fc615b762871543ccb1d4bde3b8fb0c912978a060c93f68d7a7c2d68f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-arm medicine-ball slam at terminal impact: one hand reaches down to a single ball at the floor with the torso folded forward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and two planted feet are readable; the free arm remains separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees flex into a controlled forward fold, with the loaded shoulder and elbow reaching toward the ball and the spine mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single round medicine ball is clearly at floor contact in front of the feet, directly connected to the loaded hand path, with no second ball."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The forward-folded body, staggered feet, hand-to-ball relationship, and floor contact share one consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the ball and feet; the hand, arm, torso, hips, and legs form a continuous downward slam path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep the ball, loaded hand, free arm, torso, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black silhouette, rounded ball, restrained white separation, plain white field, and spacing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single ball, downward loaded arm, fold, staggered feet, and free arm remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradients, shadows, watermark, border, detached ball, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The terminal ball-at-floor contact and one-arm forward slam distinguish this from an overhead throw, two-arm slam, and medicine-ball squat."
+    }
+  }
+}

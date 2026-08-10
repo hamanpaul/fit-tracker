@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-it-band-and-glute-stretch.png",
+  "image_sha256": "66164182ff79686a9dff00db348a2d4f39e6c4eb7cdfa7a980a3c04266c3fceb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px the supine athlete keeps one straight leg grounded while the other straight leg sweeps diagonally across the body with its foot raised under a strap; the cross-body split remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, pelvis, both arms/hands, both straight legs, and both feet are present and separated in the original and reduced image."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working knee stays straight as the leg crosses from the hip, the opposite leg remains extended on the floor, and the grounded pelvis supports the rotation."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous taut strap loops around the raised foot and runs to both hands; no pulley, machine, or disconnected strap segment is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Supine body, cross-body leg, foot loop, hand holds, and floor plane share one coherent overhead three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Back and pelvis are grounded, both hands tension the strap, and the strap visibly contacts the raised foot while the opposite leg stays down."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep the crossed leg, grounded leg, torso, hands, and two strap runs legible; the foot loop survives at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's bold black rounded silhouette, round head, minimal white separators, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the strap-to-foot loop, raised straight leg crossing the body, grounded opposite leg, and supine base remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and reduced pixels contain no text, color, gradient, shadow, malformed glyph, or stray scene element."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight cross-body leg and foot-off-floor strap path distinguish this from a straight-up hamstring stretch, groin stretch, seated straddle, and spinal twist."
+    }
+  }
+}

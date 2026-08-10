@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-two-arm-kettlebell-military-press.png",
+  "image_sha256": "412ae593b6cd75e81d9dc1812316abaeb3cb36c2cc019a4c1a37bd72f53068de",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, two kettlebells are pressed overhead from a rigid upright stance with straight legs and no dip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, upright torso, two arms and hands, two independent kettlebells, two legs, and two feet are all present and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows and shoulders extend vertically above the torso, the knees stay straight, and the spine remains stacked for a strict press."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand grips one separate kettlebell handle with no bar, cable, machine frame, or unsupported weight floating near the arms."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered figure, head gap, overhead bell pair, and foot placement share consistent front projection in both pixel reviews."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The load path is bell to handle to wrist to straight arm to shoulder, with both feet providing the only ground support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contour cuts keep both kettlebell handles, hands, elbows, and the head gap distinct from the torso at original and thumbnail size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final render follows the canonical rounded black pictogram, restrained white separators, featureless head, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the two overhead kettlebells, locked-arm posture, upright torso, and planted feet remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither view contains text, watermark, color, gradient, shadow, malformed glyph, detached weight, or extra limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight legs and locked vertical arms distinguish this strict military press from a jerk, clean, and bent-arm row."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "06-neck-press",
+  "slug": "neck-press",
+  "source_exercise_id": "Neck_Press",
+  "display_name_zh": "槓鈴-頸前臥推(斷頭台)",
+  "exercise_en": "neck press",
+  "variant_en": "barbell guillotine press on a flat bench",
+  "phase_en": "bottom press with the bar hovering just above the lower neck and upper chest while both elbows are bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of one athlete supine on a flat bench with a straight barbell lowered over the lower neck, both hands gripping it, and both elbows flexed",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete lies supine on a flat bench with the head and neck centered beneath the bar and both feet planted on the floor",
+    "both hands use a medium-width grip while both elbows bend outward and the forearms stay nearly vertical",
+    "the bar pauses just above the lower neck and upper chest with the airway and face kept clear"
+  ],
+  "equipment_cues_en": [
+    "one flat bench and rack support a straight barbell with matching plate stacks on both ends, and both hands contact the same bar"
+  ],
+  "load_path_en": "The bar loads both hands, the bent elbows, and the chest and shoulders while the bench and planted feet stabilize the supine body; the bar remains clear of the face",
+  "must_show_en": [
+    "a flat bench, a transverse barbell with both plate ends, and both hands gripping the bar",
+    "the bar positioned over the lower neck and upper chest with both elbows bent in the bottom press phase",
+    "both feet planted and the head separated from the bar so the guillotine press topology is readable"
+  ],
+  "must_not_show_en": [
+    "a bar over the face, through the throat, or resting on the skull",
+    "an incline bench, front-rack position, or overhead shoulder press",
+    "a dumbbell press, cable machine, or missing plate end"
+  ],
+  "confusion_set_en": [
+    "a standard flat barbell bench press",
+    "a barbell skullcrusher",
+    "an incline barbell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the guillotine press unmistakable: one flat bench, both feet down, both hands on one bar with balanced plates, bar hovering just above the lower neck and upper chest—not the face or throat—and both elbows flexed."
+}

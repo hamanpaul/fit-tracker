@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-lunges.png",
+  "image_sha256": "469ce24ef1afdf50b271e433e19cca16763147e703299e318107106aa6c83a3e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The upright figure holds two dumbbells at the sides in a forward lunge, with one front knee bent over the ankle and the rear knee lowered."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two split legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front shin is nearly vertical, the rear knee is flexed near the floor, the torso remains upright, and both ankles are grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells hang from both hands beside the thighs and remain clear of the legs and floor; no bench or bar is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, split stance, two dumbbells, hands, shoes, and floor line share one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front heel and rear forefoot contact the floor to support the lowered hips while both hands carry the dumbbells at the sides."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both hand-to-dumbbell contacts, the forward knee, rear knee, both lower legs, and both shoes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the rounded black silhouette, featureless head, restrained white separation, plain white background, centered square, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two side dumbbells, forward knee, lowered rear knee, upright torso, and split feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clearly forward front foot and lowered rear knee distinguish this from a rear lunge, parallel-foot split squat, or step-up."
+    }
+  }
+}

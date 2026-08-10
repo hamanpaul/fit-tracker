@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell shoulder press, specifically the seated back-supported barbell shoulder press in a squat rack.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with the bar at shoulder level slightly in front of the head and both elbows flexed from a three-quarter front view showing the back-supported seat, rack uprights, bar just in front of the head at shoulder level, and both flexed elbows. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso and head remain supported by an upright bench back, both elbows bend below the bar with the forearms near vertical and the wrists stacked, and both feet stay planted while the bar path remains just in front of the face. Equipment geometry: a loaded barbell spans both hands at a pronated shoulder-width grip, the bar is held at shoulder level slightly in front of the head between rack uprights, and both plate ends and rack hooks remain visible without the bar touching the head. Load and contact path: The rack and supported seat stabilize the body while both hands press the bar vertically from shoulder level through the stacked wrists and elbows.
+
+Identity cues that must remain visible: a seated back-supported torso inside a squat rack, a loaded bar at shoulder height slightly in front of the head with elbows flexed, and both planted feet, pronated hands, and vertical press-ready forearms. The icon must be recognizable as a barbell shoulder press within three seconds and must not be confused with a barbell bench press, a barbell push press, and a behind-the-neck press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a flat bench press, standing push press, or dumbbell shoulder press, the bar behind the head or passing through the face and neck, and a seat without back support, floating bar, or missing plate end; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the seated back support and shoulder-level bottom position clearly: bar slightly in front of the head, elbows flexed, pronated hands, rack uprights, planted feet, and no behind-neck path.

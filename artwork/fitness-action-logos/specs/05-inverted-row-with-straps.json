@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-inverted-row-with-straps",
+  "source_exercise_id": "Inverted_Row_with_Straps",
+  "slug": "inverted-row-with-straps",
+  "display_name_zh": "反向划船(懸吊帶)",
+  "exercise_en": "inverted row with straps",
+  "variant_en": "supine suspension-strap bodyweight row",
+  "phase_en": "top contraction with the chest drawn toward both strap handles, elbows behind the torso, and heels grounded",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front low view that separates the overhead anchor, two strap paths, hand contacts, straight body, and floor heels",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body hangs in a straight supine line below the hands with both heels on the floor",
+    "both elbows flex behind the torso as the chest rises toward the two handles",
+    "the hips stay extended and aligned with the shoulders and knees"
+  ],
+  "equipment_cues_en": [
+    "two distinct suspension straps descend continuously from one stable overhead anchor",
+    "each strap terminates in a separate handle gripped by one hand",
+    "the straps remain taut above the athlete with no horizontal bar or seat"
+  ],
+  "load_path_en": "The overhead anchor carries both taut straps into the hand-held handles, and the hands pull through the elbows and upper back while the straight body transfers force to the grounded heels.",
+  "must_show_en": [
+    "one overhead anchor with two continuous strap-to-handle paths",
+    "both hands on separate handles with the chest close and elbows behind",
+    "a straight body line ending in two grounded heels"
+  ],
+  "must_not_show_en": [
+    "a fixed bar, seated row, or pull-up with feet off the floor",
+    "disconnected straps, a slack rope, or a collapsed hip",
+    "one merged handle or one missing hand contact"
+  ],
+  "confusion_set_en": [
+    "an inverted row",
+    "a suspension push-up",
+    "a pull-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep two separate taut straps visibly continuous from the overhead anchor into both hands; show the chest near the handles and both heels on the floor so this cannot become a fixed-bar row."
+}

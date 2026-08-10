@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bent-over-dumbbell-rear-delt-raise-with-head-on-bench",
+  "source_exercise_id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",
+  "slug": "bent-over-dumbbell-rear-delt-raise-with-head-on-bench",
+  "display_name_zh": "啞鈴-後三角平舉(俯身頭靠凳)",
+  "exercise_en": "bent-over dumbbell rear-delt raise with head on bench",
+  "variant_en": "standing bent-over rear-delt dumbbell raise with the forehead supported on an incline bench",
+  "phase_en": "the top contraction with both arms raised laterally to shoulder height and the elbows softly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the hinged torso nearly parallel to the floor, forehead touching the front incline-bench pad, and two dumbbells held out to the sides",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet stay planted while the hips hinge and the straight back brings the torso nearly parallel to the floor",
+    "the forehead rests on the front pad of the incline bench with the neck neutral",
+    "both arms abduct directly to the sides with a small elbow bend and no torso swing"
+  ],
+  "equipment_cues_en": [
+    "an incline bench stands in front of the athlete and its front pad supports the forehead only",
+    "two separate dumbbells remain visibly connected to the two hands at the lateral top position",
+    "the dumbbells travel in the transverse plane without a cable, barbell, or chest support"
+  ],
+  "load_path_en": "Both shoulders raise the separate dumbbells laterally while the planted feet and hip hinge stabilize the body and the bench pad lightly supports the forehead.",
+  "must_show_en": [
+    "forehead-to-bench contact with the torso hinged nearly parallel to the floor",
+    "two separate dumbbells and two arms extended laterally at shoulder height",
+    "both feet planted and the head support clearly limited to the front incline pad"
+  ],
+  "must_not_show_en": [
+    "a standing reverse fly with no bench, a chest-supported torso on the bench, or a bent-over row",
+    "dumbbells pulled toward the ribs, locked elbows, torso swinging, or a missing forehead contact",
+    "a barbell, cable, one merged dumbbell, or an incline bench passing through the head"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell reverse fly",
+    "a chest-supported rear-delt row",
+    "a bent-over dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The forehead visibly touching the front incline pad and the two dumbbells raised straight out to the sides are essential; keep the torso hinged and keep the bench from supporting the chest."
+}

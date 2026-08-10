@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-straight-raises-on-incline-bench",
+  "source_exercise_id": "Straight_Raises_on_Incline_Bench",
+  "slug": "straight-raises-on-incline-bench",
+  "display_name_zh": "槓鈴-直臂前平舉(上斜凳)",
+  "exercise_en": "straight raises on incline bench",
+  "variant_en": "prone incline-bench barbell straight raise",
+  "phase_en": "top position with the bar held in straight arms in front of the head",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the prone body on the incline bench and the bar lifted clear in front of the head",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete lies face down along the incline pad with the chest and hips supported",
+    "both elbows remain straight as the shoulders raise the bar forward",
+    "the head stays in a neutral line and both lower legs extend toward stable floor contact"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one loaded straight barbell in front of the head",
+    "the incline bench supports the torso on a visibly sloped pad",
+    "matching plate stacks share the transverse shaft axis and remain clear of the head"
+  ],
+  "load_path_en": "Both hands suspend the bar through straight arms while the incline pad supports the prone torso and the feet stabilize the lower body, keeping the raised bar in front of the head.",
+  "must_show_en": [
+    "a prone torso visibly supported by an incline bench",
+    "the bar lifted in front of the head with both arms straight",
+    "both hands and both barbell ends readable in the same perspective"
+  ],
+  "must_not_show_en": [
+    "bent elbows that read as a curl or row",
+    "the bar behind or through the neck and head",
+    "a flat bench, upright athlete, or overhead press posture"
+  ],
+  "confusion_set_en": [
+    "a prone dumbbell Y raise",
+    "a barbell pullover",
+    "an incline bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar visibly forward of the head and parallel to the shoulders; the sloped prone bench and locked elbows must define this raise."
+}

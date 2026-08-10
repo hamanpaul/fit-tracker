@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell squat to a bench, specifically the back squat descending to lightly touch a bench behind the hips.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom touch position with the hips reaching the bench, knees flexed, and the bar across the upper back from a three-quarter rear view showing the bar across the upper back, bench directly behind the hips, shoulder-width stance, and controlled seated touch. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet remain shoulder-width apart with toes slightly turned out and heels planted, the hips travel backward and lightly contact the bench without fully sitting or collapsing, and the torso stays braced and upright while the knees track over the feet. Equipment geometry: a loaded barbell rests across the back of the shoulders slightly below the neck, a flat bench or box is positioned immediately behind the hips as a depth target, and both hands stabilize the bar and both plate ends remain visible in the rack context. Load and contact path: The upper-back bar loads the squat while the planted feet drive the hips and knees and the bench provides a controlled touch target behind the body.
+
+Identity cues that must remain visible: a bench directly behind and visibly contacted by the hips, a loaded upper-back barbell and a shoulder-width squat stance, and heels grounded, knees flexed, and torso braced without fully sitting. The icon must be recognizable as a barbell squat to a bench within three seconds and must not be confused with a barbell full squat, a barbell hip thrust, and a seated leg press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free squat with no bench, a seated box squat at rest, or a bench press, the bench in front of the body or the hips dropping past the target, and the bar passing through the neck, head, or shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the bench touch the identity cue: place a flat bench immediately behind the hips, show the hips lightly touching at the squat bottom, keep heels planted and bar across the upper back, and do not depict a full seated rest.

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Car_Drivers",
+  "id": "02-car-drivers",
+  "slug": "car-drivers",
+  "display_name_zh": "槓鈴-方向盤轉舉",
+  "exercise_en": "car drivers",
+  "variant_en": "standing barbell-plate steering-wheel rotation",
+  "phase_en": "end-range rotation of one weight plate to the side while both arms stay extended at shoulder height",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the upright athlete, the vertical round plate held in front, and the plate rotated toward one side",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted and the torso facing forward",
+    "both arms extend straight forward at shoulder height with the elbows locked but not hyperextended",
+    "both hands grip the left and right edges of the same plate",
+    "the arms rotate the plate toward one side while the torso stays controlled and mostly square"
+  ],
+  "equipment_cues_en": [
+    "one round barbell plate is held vertically like a steering wheel",
+    "the left and right hands contact the plate at its three and nine o'clock edges",
+    "the single plate rotates around its center toward one side without a bar through the body",
+    "no cable, machine, or second weight is present"
+  ],
+  "load_path_en": "The plate loads both extended arms and shoulders through the two edge hand contacts, while the planted feet and controlled trunk stabilize the side-to-side rotation.",
+  "must_show_en": [
+    "one round plate held at arm's length by both hands at the side edges",
+    "both arms straight at shoulder height and both feet planted",
+    "the plate visibly yawed toward one side like a steering wheel",
+    "an upright torso that is not performing a leg or cable movement"
+  ],
+  "must_not_show_en": [
+    "a full barbell, dumbbells, or a cable handle replacing the single plate",
+    "a plate overhead, a front raise, or elbows bending into a curl",
+    "a Russian twist with the hips seated or a torso rotation without the plate",
+    "hands floating away from the plate or a plate through the arms"
+  ],
+  "confusion_set_en": [
+    "a plate front hold",
+    "a plate halo",
+    "a cable woodchop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the single vertical plate as the steering wheel: both hands must touch its three and nine o'clock edges, both arms stay straight at shoulder height, and the plate is rotated clearly toward one side while the torso remains upright."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-floor-hamstring-stretch.png",
+  "image_sha256": "68fa3641b49c198677d23842c7ff788d6285b9199d5c7cd1cec06d9f7549a5bf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated forward fold with one straight right leg, the opposite bent leg tucked toward its inner thigh, and a hand reaching the extended ankle."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image contains one round head, one torso, two separated arms, and two legs with no extra or missing limb silhouette."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hip flexion, the straight right knee, the flexed opposite knee, and both ankle directions form a plausible seated stretch chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The only equipment is a continuous flat mat under the seated pelvis and feet; no disconnected apparatus is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, mat, feet, and reaching hand share one three-quarter side/front projection with no incompatible equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The seated pelvis and heels visibly contact the mat, and the reaching hand visibly terminates at the extended ankle."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the reaching arm, supporting arm, bent leg, and extended leg distinguishable in the full image and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the owner reference's black rounded silhouette, featureless round head, restrained white separation, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At a 128x128 reduction, the seated fold, one extended leg, one bent leg, and ankle reach remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only a clean black silhouette on white with no text, watermark, gradient, shadow, malformed glyph, or colored artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent leg tucked against the extended leg and the ankle reach distinguish this unilateral pose from bilateral seated hamstring, strap-assisted calf, and figure-four glute stretches."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plate-loaded leverage iso-lateral row, specifically the seated chest-supported bilateral leverage iso row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both handles beside the lower ribs and both elbows behind the torso from a three-quarter rear view that shows the supported back, two independent handle paths, and both elbows pulled behind the torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the chest and upper torso stay braced against the support pad, both feet press into a footplate while both hands grip independent handles, and both elbows flex behind the torso as the handles finish beside the lower ribs. Equipment geometry: a chest pad, seat, and footplate support the athlete in one fixed position, two independent lever arms pivot near the front of the machine and carry separate weight plates, and each handle remains connected to its own lever path without a shared transverse bar. Load and contact path: Both hands pull through separate handles and lever pivots into the plates and frame, while the chest pad, seat, and footplate support the body.
+
+Identity cues that must remain visible: the chest pad contact and both feet braced on the footplate, both handles beside the lower ribs with both elbows behind, and two independent lever arms and their visible plates. The icon must be recognizable as a plate-loaded leverage iso-lateral row within three seconds and must not be confused with a seated cable row, a leverage high row, a rowing ergometer, and a leverage chest press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a cable, pulley, or sliding rowing seat, one shared bar joining the two handles, an unsupported hinged torso, and handles overhead or a forward chest-press position; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the chest pressed to the pad and make the two independent lever paths visibly separate behind the torso, with both handles finishing at the lower ribs.

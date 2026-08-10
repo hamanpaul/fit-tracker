@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-weighted-sit-ups-with-bands",
+  "source_exercise_id": "Weighted_Sit-Ups_-_With_Bands",
+  "slug": "weighted-sit-ups-with-bands",
+  "display_name_zh": "負重仰臥起坐(彈力帶)",
+  "exercise_en": "weighted sit-ups with bands",
+  "variant_en": "decline-bench band-resisted weighted sit-up",
+  "phase_en": "top sit-up with the torso upright, feet secured on the decline bench, and both band handles held near the collarbones",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the sloped decline bench, foot restraint, two band anchors, both handles, and upright torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso rises perpendicular to the floor from a declined bench while both legs remain secured at the upper end",
+    "both hands hold separate band handles near the collarbones with the elbows close and the arms fixed",
+    "the hips stay on the bench and the head aligns over the upright torso at the top"
+  ],
+  "equipment_cues_en": [
+    "one decline bench slopes down from the secured feet toward the pelvis and back",
+    "two resistance bands anchor at the base of the bench and run continuously to the two hand handles",
+    "the band paths remain taut beside the torso without crossing the neck, head, or bench"
+  ],
+  "load_path_en": "The decline bench and foot restraint stabilize the body while two anchored bands pull through both handles into the fixed arms as the abdominals raise the torso.",
+  "must_show_en": [
+    "a sloped decline bench with both feet visibly secured at its upper end",
+    "two continuous band paths from the bench base to two handles held at the collarbones",
+    "the torso upright at the top of a sit-up with both hands and elbows readable"
+  ],
+  "must_not_show_en": [
+    "a flat crunch, unweighted floor sit-up, cable row, or band handles disconnected from the bench",
+    "bands crossing the face or neck, floating feet, or a standing torso",
+    "a barbell, medicine ball, or hands extended overhead"
+  ],
+  "confusion_set_en": [
+    "a weighted crunch",
+    "an unweighted sit-up",
+    "a banded chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the decline slope, secured feet, two base anchors, two band paths, and collarbone-level handles explicit; keep the arms fixed as the torso rises."
+}

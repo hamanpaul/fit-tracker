@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-physioball-hip-bridge",
+  "slug": "physioball-hip-bridge",
+  "source_exercise_id": "Physioball_Hip_Bridge",
+  "display_name_zh": "抗力球-髖橋式",
+  "exercise_en": "physioball hip bridge",
+  "variant_en": "supine hip bridge with the upper back supported on an exercise ball",
+  "phase_en": "the top bridge position with the hips elevated while the upper back rests on the physioball",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view of a supine subject bridging over a large exercise ball with both feet planted on the floor",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper back rests on the rounded exercise ball while the hips remain unsupported above it",
+    "both knees are bent with both feet flat and planted hip-width apart or wider",
+    "the hips extend upward into a bridge while the head and neck remain aligned"
+  ],
+  "equipment_cues_en": [
+    "one large physioball contacts the upper back and supports the thoracic torso",
+    "the ball remains beneath the upper back rather than under the feet, hips, or head"
+  ],
+  "load_path_en": "The upper back presses into the physioball while the extended hips transfer force through both legs and planted feet to the floor, leaving the hips unsupported above the ball.",
+  "must_show_en": [
+    "one large exercise ball clearly under the upper back",
+    "both feet planted under bent knees and the hips elevated above the ball",
+    "a continuous bridge line from the supported shoulders through the hips to both feet"
+  ],
+  "must_not_show_en": [
+    "a floor-only glute bridge, a ball under the feet, or a seated balance pose",
+    "a barbell, bench, or the ball supporting the pelvis instead of the upper back",
+    "the head hanging backward, a lifted foot, or hips resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a floor glute bridge",
+    "a stability-ball back extension",
+    "a shoulder bridge",
+    "a physioball hamstring curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the physioball contact decisive: place one large ball under the upper back, keep both feet planted under bent knees, and raise the unsupported hips into a bridge. Do not put the ball under the feet or pelvis."
+}

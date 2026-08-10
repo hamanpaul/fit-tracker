@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a rickshaw deadlift, specifically the strongman frame deadlift from the floor.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top lockout with the loaded frame lifted clear of the floor from a three-quarter front lockout view that separates the upright torso, two hands on parallel handles, raised frame, low load masses, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the hips and knees are fully extended with the chest up and head facing forward, both arms hang straight from the shoulders to the two handles, and both feet stay planted shoulder-width under the elevated frame. Equipment geometry: two parallel handles are rigidly connected to a single low rickshaw frame, matching load masses and support wheels hang below the frame on both sides, and the complete frame is elevated evenly rather than resting on the floor. Load and contact path: Both hands lift the frame through the handles while the extended hips and knees transmit the load through the braced trunk into both planted feet.
+
+Identity cues that must remain visible: a fully extended deadlift lockout with both feet fixed, both hands gripping the parallel handles at the sides, and the connected loaded frame visibly raised above the floor. The icon must be recognizable as a rickshaw deadlift within three seconds and must not be confused with rickshaw carry, trap-bar deadlift, and conventional barbell deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a walking step or alternating foot position, a barbell or trap bar replacing the rickshaw frame, and a frame resting on the floor, floating handle, or rounded collapsed back; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the frame and both side load masses visibly lifted at a stationary lockout; the fixed feet and parallel handles must distinguish the deadlift from the carry.

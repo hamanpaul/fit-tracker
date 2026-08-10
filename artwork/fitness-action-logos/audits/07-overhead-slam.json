@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-overhead-slam.png",
+  "image_sha256": "6a98f6e8e882b21dd660f02d106a5b8a555bfe05703bf999e60c6b3447e0f878",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom medicine-ball-slam phase: a hinged athlete with both hands down on one round ball resting directly on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two bent legs, and two planted feet are fully readable with no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge forward, knees flex, shoulders reach downward, and both ankles support a believable wide stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One clean round medicine ball is the same object contacted by both hands and the floor; no extra weight or disconnected object appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, ball, floor contact, and three-quarter stance share one consistent front-side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the ball at the end of the downward path, and the ball visibly transfers to the floor in front of both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, the round ball, bent knees, and both feet distinct despite the forward hinge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final redraw uses a plain black rounded silhouette, white background, no motion ornament, and the series margin treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the forward hinge, two hands, grounded round ball, bent knees, and planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The final actual pixels contain no impact spikes, speed lines, text, color, gradient, shadow, watermark, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded medicine ball with both hands following into a hip hinge distinguishes the icon from an overhead press, chest pass, and kettlebell swing."
+    }
+  }
+}

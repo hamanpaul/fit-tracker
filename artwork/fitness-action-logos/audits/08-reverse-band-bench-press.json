@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-band-bench-press.png",
+  "image_sha256": "18d1604ab063689a663bdefaf227f44598a4f98ef74d453ca52769e19010937c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "18d1604ab063689a663bdefaf227f44598a4f98ef74d453ca52769e19010937c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the flat bench, bar at lower chest, two high-to-bar bands, rack uprights, hands, elbows, and feet are all readable."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "194bdfe9a59bbd6fb8f22c5d86c78de5e7ce3690df78177565881adba7ee3756",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the rack, flat bench, barbell, dual bands, and supine press posture remain distinct."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The supine barbell press at the lower chest inside a rack with overhead bands identifies a reverse-band bench press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both bent legs, and both planted feet are present."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are tucked and flexed at the bottom while wrists stack under the bar and knees stay bent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A flat bench sits inside connected rack uprights; one bar and two continuous bands connect to the high frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, rack, bar, bands, athlete, and floor bases share a coherent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Hands contact the bar above the chest, shoulders contact the bench, feet contact the floor, and bands tension upward."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, elbows, bar ends, plates, bench, and each band path remain separately traceable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon is a monochrome black silhouette with restrained white cuts and a clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench, bar, rack, and two diagonal bands preserve the movement identity."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradients, shadows, malformed plates, floating bands, or broken rack pieces appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high bands and flat lower-chest bar distinguish this from a conventional bench, incline press, and rack pull."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-box-squat-with-chains.png",
+  "image_sha256": "280b3f41e9424d728d1d5df0f712f4517daff74ff9fd98850e40e4438ee2b640",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a paused back-loaded squat seated on a box with heavy chains hanging from both bar sleeves and pooling on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, both arms/hands, both flexed legs, and both planted feet are visible with no duplicate or missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed at the box, both shins and ankles support the floor stance, and both elbows/wrists stabilize the bar plausibly."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single bar with matching plates is gripped by both hands; two linked chains loop over the outer sleeves, descend continuously, and pool on the floor; the box supports the hips."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, bar, plates, chains, box, and floor contacts share one three-quarter-front perspective with chain paths outside the body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back, hands grip the bar, hips contact the box, feet press into the floor, and both chains visibly transfer from sleeves to floor pools."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both chain columns and their pooled links remain separated from the legs and box; white gaps preserve hands, feet, bar, and chain links."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset follows the approved black rounded pictogram style, white background, restrained white separators, centered square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the box-squat posture, both bar ends, and two unmistakable linked chain columns remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, elastic bands, color, shadow, malformed glyph, or disconnected chain is visible; all links are intentional equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The linked chains and floor pools distinguish this from an unweighted box squat, banded box squat, or free back squat."
+    }
+  }
+}

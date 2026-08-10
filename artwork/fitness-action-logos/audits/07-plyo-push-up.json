@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plyo-push-up.png",
+  "image_sha256": "29d020f90faba9f8e9033dd69779a64c20929055bcba2fa21c288e6ccf30ef71",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an explosive push-up moment with both hands lifted clear of the floor while the straight body remains on both toes."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, both legs, and two staggered toe contacts are complete without fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended, the hips remain level, the knees are lifted, and the shoulders, wrists, hips, and ankles form a coherent push-up chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; both hands are visibly separated from the floor and both toes provide the remaining contacts."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter prone body, hand gaps, toe contacts, and floor plane share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The body shows the release phase immediately after force traveled through both hands and the braced torso into both toes."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps under both palms and between the legs preserve the two airborne hands and both toe contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels match the series bold rounded black pictogram, circular head, minimal white cuts, and plain white field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the straight body, two hand gaps, and toe-supported airborne push-up phase remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, detached limb, or malformed glyph-like artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both palms floating above the floor with toes grounded distinguishes this from a standard push-up, burpee, handstand push-up, and mountain climber."
+    }
+  }
+}

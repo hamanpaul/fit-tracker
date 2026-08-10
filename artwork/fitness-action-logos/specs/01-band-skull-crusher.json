@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-skull-crusher",
+  "source_exercise_id": "Band_Skull_Crusher",
+  "slug": "band-skull-crusher",
+  "display_name_zh": "彈力帶-三頭碎顱式",
+  "exercise_en": "band skull crusher",
+  "variant_en": "supine anchored-band lying triceps extension on a flat bench",
+  "phase_en": "the bottom position with both elbows flexed and the band handles held above the forehead",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view showing the flat bench, the low anchor behind the head, the band path above the head, and both bent elbows",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and pelvis stay supported on a flat bench",
+    "both upper arms point nearly vertical while both elbows flex to lower the hands toward the forehead",
+    "the elbows stay close and the shoulders remain stable without lifting from the bench"
+  ],
+  "equipment_cues_en": [
+    "a resistance band is anchored low to the bench base or rack behind the head",
+    "one continuous band runs from the low anchor above the head into both hand grips",
+    "the band stays clear of the throat and the hands hold separate sides of the same taut band"
+  ],
+  "load_path_en": "The low bench or rack anchor tensions the band over the head into both hands while the upper arms stay fixed and the elbows control the triceps extension.",
+  "must_show_en": [
+    "a supine body on a flat bench with the head close to the low anchor",
+    "both upper arms near vertical and both elbows visibly flexed above the forehead",
+    "a continuous anchor-to-hand band path that passes above, not around, the neck"
+  ],
+  "must_not_show_en": [
+    "the band crossing the throat or wrapping around the neck",
+    "a standing pressdown, seated curl, or dumbbell replacing the band",
+    "the elbows flaring widely or the bench missing the head and back contact"
+  ],
+  "confusion_set_en": [
+    "a cable triceps pushdown",
+    "a lying dumbbell triceps extension",
+    "a barbell skull crusher"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the low anchor behind the head, continuous band over the head, separate hand grips above the forehead, and fixed upper-arm geometry explicit; keep the band clear of the throat and the body fully supported on the flat bench."
+}

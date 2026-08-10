@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-ab-rollout-on-knees",
+  "source_exercise_id": "Barbell_Ab_Rollout_-_On_Knees",
+  "slug": "barbell-ab-rollout-on-knees",
+  "display_name_zh": "槓鈴-腹肌滾輪(跪姿)",
+  "exercise_en": "barbell ab rollout on knees",
+  "variant_en": "kneeling barbell rollout into the extended straight-body position",
+  "phase_en": "the stretched rollout with both knees grounded, the barbell far ahead, and the torso held nearly straight above the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that clearly shows both knees on the floor, the barbell far in front, and the long braced line from shoulders through hips",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees remain grounded under the hips while the lower legs trail behind",
+    "the shoulders and hips extend forward into one low braced line without the abdomen touching the floor",
+    "both arms stay straight with the shoulders protracted as the hands hold the axle"
+  ],
+  "equipment_cues_en": [
+    "a loaded Olympic barbell with small plates is far ahead on the floor",
+    "both hands visibly grip the same bar axle at a stable width",
+    "the bar remains level on its plates and aligned with the shoulders"
+  ],
+  "load_path_en": "Both hands push the loaded barbell forward on the floor while the kneeling base and braced trunk resist extension and keep the body above the ground.",
+  "must_show_en": [
+    "both knees visibly grounded in a kneeling base",
+    "the shoulders and hips forming one low extended line with the abdomen off the floor",
+    "both hands on a loaded barbell axle positioned far ahead of the knees"
+  ],
+  "must_not_show_en": [
+    "straight legs or toes-only support like a standing rollout",
+    "a high pike, a push-up, or the chest and abdomen resting on the floor",
+    "one hand missing the axle, an unloaded stick, or a bar passing through the body"
+  ],
+  "confusion_set_en": [
+    "a straight-leg barbell rollout",
+    "an ab wheel rollout",
+    "a kneeling push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make this the kneeling variant unmistakable: both knees stay on the ground, the loaded barbell is far ahead, both hands are visibly on its axle, and shoulders through hips form one low braced rollout line with the abdomen off the floor."
+}

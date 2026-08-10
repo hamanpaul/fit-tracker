@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a towel-assisted one-arm chin-up, specifically the one-arm chin-up with towel assistance.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the chin above the bar and the chest drawn toward it from a clear front view of a suspended athlete with one supinated hand on the chin-up bar and the other hand gripping a towel over the bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the body is suspended with a slight backward torso curve and the chest lifted, one elbow draws down and back from a supinated bar grip while the towel arm assists, and both legs hang together without touching the floor and the head stays below the bar. Equipment geometry: one hand grips the chin-up bar with the palm facing the athlete, the opposite hand grips a towel looped over the same bar for assistance, and the bar spans two supports and remains clear above the head and neck. Load and contact path: The bar and towel transfer the suspended body load through one supinated hand and the assisting towel hand into both shoulders and the torso while the legs hang free.
+
+Identity cues that must remain visible: the chin above the bar in the top pull position, one direct supinated bar grip and one distinct towel-assisted hand grip, and both suspended legs and the bar spanning above the head. The icon must be recognizable as a towel-assisted one-arm chin-up within three seconds and must not be confused with a one-arm hang, a standard chin-up, a pull-up, and a one-arm lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two hands gripping the bar directly without a towel, an overhand pull-up, feet on the floor, or a seated lat pulldown, and the bar passing through the head or a missing assisting towel; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the assisted one-arm topology explicitly: one underhand hand grips the bar, the other hand grips a towel looped over that same bar, and the chin reaches above the bar without any foot support.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-squat-to-a-bench",
+  "source_exercise_id": "Barbell_Squat_To_A_Bench",
+  "slug": "barbell-squat-to-a-bench",
+  "display_name_zh": "槓鈴-坐凳深蹲",
+  "exercise_en": "barbell squat to a bench",
+  "variant_en": "back squat descending to lightly touch a bench behind the hips",
+  "phase_en": "the bottom touch position with the hips reaching the bench, knees flexed, and the bar across the upper back",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing the bar across the upper back, bench directly behind the hips, shoulder-width stance, and controlled seated touch",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet remain shoulder-width apart with toes slightly turned out and heels planted",
+    "the hips travel backward and lightly contact the bench without fully sitting or collapsing",
+    "the torso stays braced and upright while the knees track over the feet"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests across the back of the shoulders slightly below the neck",
+    "a flat bench or box is positioned immediately behind the hips as a depth target",
+    "both hands stabilize the bar and both plate ends remain visible in the rack context"
+  ],
+  "load_path_en": "The upper-back bar loads the squat while the planted feet drive the hips and knees and the bench provides a controlled touch target behind the body.",
+  "must_show_en": [
+    "a bench directly behind and visibly contacted by the hips",
+    "a loaded upper-back barbell and a shoulder-width squat stance",
+    "heels grounded, knees flexed, and torso braced without fully sitting"
+  ],
+  "must_not_show_en": [
+    "a free squat with no bench, a seated box squat at rest, or a bench press",
+    "the bench in front of the body or the hips dropping past the target",
+    "the bar passing through the neck, head, or shoulders"
+  ],
+  "confusion_set_en": [
+    "a barbell full squat",
+    "a barbell hip thrust",
+    "a seated leg press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bench touch the identity cue: place a flat bench immediately behind the hips, show the hips lightly touching at the squat bottom, keep heels planted and bar across the upper back, and do not depict a full seated rest."
+}

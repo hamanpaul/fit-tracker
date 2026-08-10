@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-split-squats",
+  "source_exercise_id": "Split_Squats",
+  "slug": "split-squats",
+  "display_name_zh": "分腿深蹲",
+  "exercise_en": "bodyweight split squat",
+  "variant_en": "alternating jumping split squat",
+  "phase_en": "airborne leg-switch phase with one leg forward and one leg back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates the forward and rear airborne legs and both counterbalancing arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body is airborne after pushing from a split stance",
+    "one knee is forward and flexed while the other leg extends back for the alternating switch",
+    "the torso remains upright and both arms counterbalance the jump",
+    "both feet are visible and clear of the floor in the split position"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used",
+    "the floor is visible below the two feet with a clear airborne gap",
+    "the bodyweight load is transferred from the previous split stance into the jump"
+  ],
+  "load_path_en": "The previous split stance drove force through both legs into the floor; in this airborne switch no foot carries load while the legs exchange front and rear positions.",
+  "must_show_en": [
+    "one airborne foot clearly forward and the other clearly back",
+    "both bent or extending legs and both visible arms",
+    "an upright torso with a clear gap above the floor",
+    "an alternating leg-switch silhouette rather than a static lunge"
+  ],
+  "must_not_show_en": [
+    "both feet planted in a static split squat",
+    "both feet together like the split-jump transition",
+    "a one-legged hop or a knee resting on the floor",
+    "any barbell, dumbbell, or other equipment"
+  ],
+  "confusion_set_en": [
+    "a bodyweight split squat",
+    "a jumping lunge",
+    "a bodyweight split jump with the feet together"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the alternating jumping split-squat snapshot with one leg forward and one back in the air; keep both feet separated, both arms visible, and a clear gap above the floor."
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-cambered-barbell-row",
+  "slug": "lying-cambered-barbell-row",
+  "source_exercise_id": "Lying_Cambered_Barbell_Row",
+  "display_name_zh": "槓鈴-弧形槓划船(臥姿)",
+  "exercise_en": "lying cambered barbell row",
+  "variant_en": "prone bench-supported cambered barbell row",
+  "phase_en": "top contraction with the cambered bar pulled under the chest and both elbows behind the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the prone bench support, the cambered bar below the bench, both hands, and both elbows pulling upward",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the chest and abdomen lie on the bench while both legs extend behind with both feet readable",
+    "both arms hang beneath the bench and both elbows pull behind the torso toward the ribs",
+    "both hands use a wide overhand grip on the same bar below the chest"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the chest and abdomen while leaving the bar path visible underneath",
+    "a cambered bar has a clear downward curve under the bench with matching plates on both ends",
+    "both hands grip the same bar and the plates remain outside the bench and legs"
+  ],
+  "load_path_en": "Both hands pull the cambered bar into the elbows and back while the bar loads the plates, and the bench supports the torso as both feet stabilize the lower body.",
+  "must_show_en": [
+    "the chest-supported prone body on the bench",
+    "the visibly curved bar below the bench with both hands gripping it",
+    "both elbows behind the torso in the top row position"
+  ],
+  "must_not_show_en": [
+    "a barbell above the chest like a bench press",
+    "an unsupported hip-hinge barbell row",
+    "a straight bar with no cambered drop",
+    "the bar or plates passing through the bench or body"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a bent-over barbell row",
+    "a prone dumbbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Expose the downward camber of the bar below the bench and keep both plate ends outside the body; the pull must travel up toward the chest, never down from a press."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-shrug.png",
+  "image_sha256": "185793c81e3a0e3ad8a6ade2749cfce35db519b10c37c6d1fa3f7c642b38e3ca",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the bar hanging at mid-thigh while the shoulder line is visibly elevated toward the ears and both elbows remain straight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two straight arms with gripping hands, two legs, and two planted feet are complete and separately readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is only slightly inclined, shoulders elevate without elbow flexion, hips and knees stay extended, and both ankles remain aligned over the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar hangs continuously through both matching plate stacks, both hands contact the shaft, and no plate or end cap is disconnected or on the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, hanging transverse shaft, plate faces, and floor stance use one consistent three-quarter-front projection without a side/front splice."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands suspend the bar, the raised shoulders provide the active shrug, and both planted feet support the load through the straight torso and legs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and bar, and both feet remain visibly detached from one another and from the shaft."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same bold rounded black silhouette, sparse white separation, plain white background, and centered margins as the approved series reference."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the elevated shoulder line, straight hanging arms, mid-thigh bar, and both plate stacks remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, border, color, gradient, shadow, or malformed fragments appear in the actual pixels; the silhouette edges are clean."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight elbows and non-floor mid-thigh hang separate the requested clean shrug from a clean pull, high pull, and upright row; the metadata entry 'barbell shrug' is a near-synonym rather than a distinct visual variant."
+    }
+  }
+}

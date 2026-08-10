@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-elevated-back-lunge.png",
+  "image_sha256": "cf9eb16b3a2c66a923063d4f3a87574ccb3a62d826112431b720dda6a59dbad0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a three-quarter-rear elevated reverse lunge at bottom position: the right foot is on the raised platform, the left knee is near the lower floor, and the barbell is held behind the neck."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two shoulders, two gripping hands, both bent legs, front foot, rear lower leg, and rear foot are all visible without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right hip and knee flex over the platform, the left knee lowers toward the floor with the rear leg folded, the torso remains braced, and both elbows point down and back."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single level straight bar runs behind the neck across the upper back, both hands grip the same bar, and matching plate stacks with collars are visible at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear body, transverse barbell, matching end plates, raised platform, front foot, and lower rear contact share one coherent perspective with a clear neck gap."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back and is stabilized by both hands; load transfers through the torso and right lead leg to the platform while the left rear knee and foot provide lower-floor balance contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the head from the bar, both hands from the bar shaft, the lead foot from the platform top, and the bent rear leg from the floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, rounded plates, restrained white cuts, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the rear lunge, raised front foot, low rear knee, neck-safe bar, and two barbell ends remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The front foot on a separate raised platform and rear knee on the lower floor distinguish this from a standard reverse lunge, Bulgarian split squat, back squat, or front-foot elevated split squat."
+    }
+  }
+}

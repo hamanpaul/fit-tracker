@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-skating.png",
+  "image_sha256": "dcd4a79d1b7d2685fc534e1999ecdd4b607e64e1113aceeee5ba8be1c7fc3dda",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a skater leaning laterally with one knee bent over a support skate and the other skate extended outward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and two separated feet are visible without duplicated or missing body parts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The supporting knee is flexed over the skate, the gliding leg extends diagonally, and both shoulder-to-hand chains counterbalance plausibly."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One simplified roller skate base with a visible wheel row is attached under each corresponding foot; no skate floats independently."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, both skate bases, and floor contacts share one coherent lateral-glide perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bent supporting leg visibly carries bodyweight through the left skate while the right skate extends as the gliding contact and the arms stabilize."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps preserve both arms, the bent knee, extended leg, and two skate bases at full size and in the 128px view."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the established thick rounded monochrome pictogram style, centered square framing, and clean white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two wheel rows, lateral leg spread, supporting knee bend, and balancing arms remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, watermark, color, gradient, shadow, malformed glyph, or unrelated object beyond the two skates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired roller-skate bases and rolling lateral glide distinguish this from a lateral lunge, bare-foot speed-skater bound, walk, or skateboard stance."
+    }
+  }
+}

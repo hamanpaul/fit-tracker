@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wide-grip-rear-pull-up",
+  "source_exercise_id": "Wide-Grip_Rear_Pull-Up",
+  "slug": "wide-grip-rear-pull-up",
+  "display_name_zh": "徒手-頸後引體向上(寬握)",
+  "exercise_en": "wide-grip rear pull-up",
+  "variant_en": "wide-overhand behind-neck pull-up",
+  "phase_en": "top contraction with the straight bar behind the neck near the upper shoulders, elbows down and back, and the suspended head and torso inclined forward",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the overhead bar, both wide hands, the forward-inclined head, the bar behind the neck, and both airborne legs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete hangs freely with the torso slightly forward and the head inclined away from the bar",
+    "both elbows are flexed down and back while both hands use a grip wider than the shoulders",
+    "both legs remain airborne below the pelvis with the knees slightly bent and the feet separated"
+  ],
+  "equipment_cues_en": [
+    "one straight pull-up bar spans the upper frame with both ends visible and no cable attachment",
+    "both hands visibly contact the same bar behind the head at a wide overhand spacing",
+    "the bar remains independent of the neck and the suspended body has no seat, pad, or foot support"
+  ],
+  "load_path_en": "The overhead bar carries the body through both hand contacts while the flexed arms draw the torso upward; no foot or bench contact supports the suspended body.",
+  "must_show_en": [
+    "the wide straight bar behind the neck with both hands gripping it",
+    "the head and upper torso inclined forward relative to the rear bar",
+    "both legs and both feet clearly airborne below the bar"
+  ],
+  "must_not_show_en": [
+    "the chin over the front of the bar, a front-facing pull-up, or a cable machine",
+    "feet touching a floor, bench, seat, or pad, or a bar passing through the head or neck",
+    "a lat pulldown, narrow grip, underhand grip, or missing hand contact"
+  ],
+  "confusion_set_en": [
+    "a wide-grip front pull-up",
+    "a behind-neck lat pulldown",
+    "a wide-grip seated cable pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the body fully suspended from one overhead bar; make the head lean forward and the wide bar sit behind the neck with a clean clearance gap, without adding a seat, pulley, or cable."
+}

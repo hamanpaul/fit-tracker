@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-air-bike.png",
+  "image_sha256": "a752eb7a07a4ceb8c91ab5a6fa7fa8a0e1372427809c80ac9b6a347194a6e11f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine crunch with shoulders lifted, one knee bent toward the chest, the opposite leg extended low, and a cross-body elbow approach."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms beside the head, one bent leg, and one extended leg are readable with no extra or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The raised knee and hip flex, the opposite leg extends continuously, and the rotating shoulder and elbow approach the opposite knee without neck collapse."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the floor is the only support under the lower back and pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, legs, elbows, and floor support share one consistent three-quarter front floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The lower back and pelvis remain grounded while the abdominal brace lifts the shoulders and the legs cycle above the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep the bent knee, extended leg, raised shoulders, and both arm contours distinct at the cross-body contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, featureless head, white background, compact separation cuts, and centered square margins consistent with the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the bent-versus-extended leg pattern and the lifted cross-body crunch posture."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white bodyweight pictogram with no text, bicycle machine, scenery, watermark, or stray artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The opposing elbow-to-knee approach with one airborne straight leg distinguishes this movement from a standard crunch, lying leg raise, or mountain climber."
+    }
+  }
+}

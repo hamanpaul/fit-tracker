@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-cable-wood-chop",
+  "source_exercise_id": "Standing_Cable_Wood_Chop",
+  "slug": "standing-cable-wood-chop",
+  "display_name_zh": "纜繩-伐木(站姿)",
+  "exercise_en": "standing cable wood chop",
+  "variant_en": "high-to-low diagonal two-hand chop",
+  "phase_en": "bottom chop with both hands and the handle near the opposite front knee",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the high pulley, one continuous cable descending diagonally across the body, both hands near the front knee, and the pivoted rear foot",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso rotates and folds slightly toward the front knee while both knees remain flexed",
+    "both arms stay long as the hands finish near the opposite front knee",
+    "the rear foot pivots while the lead foot remains planted and both feet stay visible",
+    "the hips and shoulders rotate together without collapsing the spine"
+  ],
+  "equipment_cues_en": [
+    "one cable runs continuously from a high pulley to a single handle held by both hands",
+    "the handle finishes low across the body near the opposite front knee",
+    "the high pulley and tower remain visible above and to the side of the body"
+  ],
+  "load_path_en": "The high pulley pulls through one diagonal cable into both hands and the rotating shoulders and trunk, while the planted and pivoting feet absorb the rotational force.",
+  "must_show_en": [
+    "one high pulley and one continuous high-to-low cable path",
+    "both hands sharing one handle near the opposite front knee",
+    "a rotated, slightly flexed lower-body position with the rear foot pivoted",
+    "both feet, both straight arms, and the diagonal direction across the torso"
+  ],
+  "must_not_show_en": [
+    "a low-to-high cable lift direction",
+    "two cables, a dumbbell, or a barbell",
+    "a cable crossing the neck or a disconnected handle",
+    "a standing side bend with the arms hanging vertically"
+  ],
+  "confusion_set_en": [
+    "a standing cable lift",
+    "a standing resistance-band wood chop",
+    "a dumbbell side bend"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the high-to-low chop unmistakable: show one high pulley, one taut cable, and both hands on one handle finishing near the opposite front knee. Include the trunk rotation and pivoted rear foot; do not reverse the path into a cable lift."
+}

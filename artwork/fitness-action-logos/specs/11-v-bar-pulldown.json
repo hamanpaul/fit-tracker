@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-v-bar-pulldown",
+  "source_exercise_id": "V-Bar_Pulldown",
+  "slug": "v-bar-pulldown",
+  "display_name_zh": "纜繩-V槓下拉",
+  "exercise_en": "v-bar pulldown",
+  "variant_en": "seated neutral-grip v-bar lat pulldown",
+  "phase_en": "top contraction with the V-bar near the upper chest, elbows driving down and back, and a slight torso recline",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the high pulley, one cable to the centered V-handle, thigh pad, neutral hands, and seated body",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete sits with both thighs secured under the pad, chest lifted, and torso reclined only slightly",
+    "both hands use a neutral grip on the two arms of one V-bar while both elbows pull down and behind the ribs",
+    "the V-bar finishes in front of the upper chest rather than behind the neck"
+  ],
+  "equipment_cues_en": [
+    "a top pulley sends one continuous cable straight down to the apex of one V-shaped handle",
+    "both hands connect to the two V-bar grips and the thighs contact one continuous retaining pad",
+    "the cable, pulley, handle, seat, and pad form one coherent machine without a disconnected segment"
+  ],
+  "load_path_en": "The top pulley tensions one cable into the V-bar apex, both neutral hands, and down-driving elbows while the seat and thigh pad support the lower body.",
+  "must_show_en": [
+    "one high pulley-to-cable-to-V-bar path with both neutral hands on the handle",
+    "the V-bar close to the upper chest with both elbows down and back",
+    "a seated torso and both thighs visibly secured under the pad"
+  ],
+  "must_not_show_en": [
+    "a wide straight bar, behind-neck bar position, pull-up bar, or disconnected cable",
+    "a seated cable row, cable pushdown, overhead press, or standing pull",
+    "the handle behind the head, a missing thigh pad, or feet supporting a standing body"
+  ],
+  "confusion_set_en": [
+    "a wide-grip lat pulldown",
+    "a V-bar pullup",
+    "a seated cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the V-shaped neutral handle, central cable apex, upper-chest finish, and thigh-pad contact readable; keep the bar in front of the face."
+}

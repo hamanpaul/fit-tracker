@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hip-lift-with-band",
+  "source_exercise_id": "Hip_Lift_with_Band",
+  "slug": "hip-lift-with-band",
+  "display_name_zh": "彈力帶-髖上舉(彈力帶)",
+  "exercise_en": "hip lift with band",
+  "variant_en": "supine banded glute bridge",
+  "phase_en": "top of the bridge with the hips fully lifted and the shoulders still on the floor",
+  "view_family": "side",
+  "view_description_en": "a clean side view that shows the floor-supported shoulders, bent knees, planted feet, raised hips, and the band crossing the hips",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the shoulders and upper back remain grounded on the floor",
+    "both knees are bent with both feet flat and planted",
+    "the hips rise into a straight shoulder-to-knee bridge line"
+  ],
+  "equipment_cues_en": [
+    "a resistance band lies directly across the hips",
+    "the band is tensioned to two fixed anchors outside both sides of the body",
+    "the band stays at the hip crease rather than at the knees"
+  ],
+  "load_path_en": "The anchored band presses down across the hips while the glutes drive the pelvis upward, with force supported by both heels and the grounded shoulders.",
+  "must_show_en": [
+    "the band crossing the raised hips and connecting to both side anchors",
+    "both feet planted with bent knees",
+    "shoulders on the floor and hips elevated"
+  ],
+  "must_not_show_en": [
+    "a bench-supported hip thrust with the shoulders elevated",
+    "the band around the knees or disconnected from an anchor",
+    "straight legs, floating feet, or a collapsed low-hip position"
+  ],
+  "confusion_set_en": [
+    "a bodyweight glute bridge",
+    "a barbell hip thrust",
+    "a banded squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a true floor bridge: shoulders grounded, hips high, and the band visibly pressing across the hip crease between two side anchors."
+}

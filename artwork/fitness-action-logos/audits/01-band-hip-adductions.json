@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-band-hip-adductions.png",
+  "image_sha256": "2311e5c0559a5c090ceaae40dc3dc46549252a124ce28bdf13e99668884c111a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the instruction-defined end position: one hand on a support post, one leg planted, and the opposite straight leg lifted laterally away from the post with a taut ankle band."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head joins the upright torso, the support arm contacts the post, the free arm and both legs are complete, and the raised foot is visibly attached to the straight working leg."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support knee and ankle are stable, the working knee stays extended, the pelvis remains level, and the lateral hip position is mechanically readable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single post stands beside the support side and one continuous band runs from its low anchor to the raised working ankle without crossing the knee or waist."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The post, hand contact, upright body, planted foot, raised leg, and ankle band share one coherent three-quarter-front side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hand and support foot stabilize the body while the taut band loads the raised ankle and pulls it back toward the post."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the hand-to-post contact, support leg, raised straight leg, ankle loop, and post-to-ankle band line."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the series bold rounded black pictogram, white separation, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the support post, hand contact, one planted leg, laterally raised straight leg, and diagonal ankle band remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, duplicate legs, band attached to the waist, or malformed post and ankle geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible post contact and banded ankle on the raised leg distinguish the instruction-defined phase from a free standing hip abduction, cable adduction, or unresisted side raise."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-arm-linear-jammer.png",
+  "image_sha256": "f9b7ff7a244ccfcf024878bcee12dafd2e4a19998528e78dee78f1281e671744",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide-stance subject pressing one diagonal bar upward with the right hand while the left arm hangs free, identifying a single-arm landmine jammer."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with only the right hand on the bar, two legs, and both feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right elbow is extended along the diagonal press, the left arm is separate, and the hips, knees, and ankles form a wide planted drive stance with plausible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar runs from the floor anchor through the shaft to the loaded free end and the right-hand grip; no second hand or disconnected cable appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, floor anchor, diagonal shaft, free-end plate mass, hand contact, and feet share one consistent landmine projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, the lower body braces the torso, and the right hand visibly transfers force into the diagonal bar while the left arm remains unloaded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the bar, plate mass, right hand, left free arm, legs, feet, and floor anchor at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the established bold rounded silhouette, simplified plate/bar geometry, white background, and restrained white separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the floor anchor, diagonal bar, right-hand press, free left arm, wide stance, and two feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black-and-white body and bar geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single floor-anchored diagonal bar and one-hand contact distinguish this from a two-arm landmine press, freestanding barbell press, or single-arm dumbbell press."
+    }
+  }
+}

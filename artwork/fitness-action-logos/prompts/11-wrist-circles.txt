@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a wrist circles, specifically the standing shoulder-height wrist circles.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the stationary T position with both arms extended at shoulder height and both hands tracing small wrist circles from a centered front view that clearly shows the full T-shaped arms, separate hands, shoulder-height line, upright torso, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands still with the torso upright and both feet planted shoulder width apart, both arms extend straight sideways at shoulder height with the elbows locked but relaxed, and the movement is isolated to both wrists, with the hands rotated into small circular positions rather than the shoulders moving. Equipment geometry: no external equipment, weight, cable, or support is present, both hands remain separated at the ends of the horizontal arms and are the only moving joints, and both feet contact the floor while the body stays stationary beneath the T-shaped arms. Load and contact path: Both feet support the stationary body on the floor while the shoulder-to-elbow chains hold the arms level and the circular motion occurs only at the wrists and hands.
+
+Identity cues that must remain visible: a front-facing upright figure with both arms fully extended in a shoulder-height T, two distinct hands at the arm ends with small rotated wrist positions, and both planted feet and a motion-isolated stationary torso. The icon must be recognizable as a wrist circles within three seconds and must not be confused with a dumbbell lateral raise, large arm circles, and a jumping jack.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells, resistance bands, bent elbows, arms overhead, or shoulder elevation, large arm circles, jumping-jack legs, a lateral raise, or a one-foot stance, and arrows, text, motion labels, or decorative circular graphics; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the torso and shoulders completely still in a clean front T pose; use only subtle, readable hand and wrist rotation with no equipment, arrows, or large shoulder circles.

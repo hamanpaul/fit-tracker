@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-intermediate-groin-stretch.png",
+  "image_sha256": "946e37203f50ca1470dbb7046e4620b33b6ead9f79a72fae15979366108925c3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px icon clearly shows a supine unilateral groin stretch: one straight leg follows the body centerline while the other is straight and abducted far laterally under strap tension; both relationships survive at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, pelvis, two legs, both arms, hands, and feet are all present; the 128px review retains the two-leg split and both-arm strap hold."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both legs remain visibly straight at the held end range, the wide leg is abducted from the hip, and the grounded pelvis/back does not imply a bent-knee straddle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous double-line strap loops around the wide foot and runs taut to the hands near the torso; no disconnected segment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, centered leg, abducted leg, and strap lines share one overhead three-quarter view without a mixed front/side equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Back and pelvis are grounded while both hands pull the strap and the strap visibly contacts the wide foot; the center leg remains independently grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate torso, arms, center leg, wide leg, and the two strap runs; the foot loop remains readable in the original and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's heavy black silhouette, round head, sparse white anatomy separators, and clean white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wide straight leg, center straight leg, taut strap, and supine posture remain identifiable despite reduced line width."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both pixel reviews show a clean monochrome pictogram with no text, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unilateral straight-leg abduction, supine grounded torso, and strap-to-foot path distinguish this from seated straddle, bent-knee frog, and ordinary hamstring stretch."
+    }
+  }
+}

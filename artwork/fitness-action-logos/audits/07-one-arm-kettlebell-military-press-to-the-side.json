@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-military-press-to-the-side.png",
+  "image_sha256": "c48678d30003428b761562b1781ead378fceab3a0f3d67c49beee45e73fe3db1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a stable upright standing body, one kettlebell locked overhead and slightly outside one shoulder, a straight loaded arm, and a separate free arm; it reads as a one-arm kettlebell military press to the side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, continuous torso, two distinct arms and hands, two straight legs, and two planted feet are readable without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded elbow, wrist, and shoulder align in a straight overhead press chain, the torso remains upright, and both knees and hips stay extended without an implausible dip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One rounded kettlebell and loop handle connect continuously to the single loaded hand above and outside the shoulder; no second hand or disconnected weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, lateral overhead weight position, arm path, and planted feet share one coherent perspective with clear head clearance."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell load travels through one hand, forearm, elbow, and shoulder into the braced torso and both planted feet, with no leg-drive cue."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the raised arm outside the head, the free arm away from the torso, and both legs and feet independently readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the owner-reference black rounded silhouette, featureless round head, simplified kettlebell, restrained white cuts, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright no-dip stance, single overhead kettlebell outside the shoulder, one raised arm, and free arm remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, labels, gradients, shadows, color, watermark, border, detached weight, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight-leg upright stance and overhead-outside kettlebell distinguish this from the elbow-out para press, leg-driven push press, receiving jerk, and dumbbell lateral raise."
+    }
+  }
+}

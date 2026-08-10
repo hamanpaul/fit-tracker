@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-v-bar-pulldown.png",
+  "image_sha256": "1a7d0849a34ebc0530160a6736b6dd20f1d005ff5558bfe1b168c0d2aedc1336",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the seated figure pulls one centered V-handle to the upper chest with both elbows down and back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The asset shows one head, seated torso, two arms and hands on the V grips, both legs, and both feet with no missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows flex down toward the ribs, the wrists meet the two V grips, the torso reclines slightly, and the thighs stay secured."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley feeds one continuous cable to the V apex, which splits to two handles held by both hands above one thigh pad."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The machine frame, pulley, cable, V-handle, seated body, pad, and feet share one three-quarter-front perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pulley tensions the cable into the V apex and both neutral hands while the thigh pad and seat resist the upward load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both V arms, hands, cable junction, elbows, pad, seat, and feet in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the canonical heavy black silhouette, restrained white separations, featureless head, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the high pulley, vertical cable, V handle, seated body, thigh pad, and chest pull remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, disconnected cable, malformed glyph, or extra limb appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated thigh pad, neutral V grip, and centered cable distinguish this from wide pulldown, V-bar pullup, and seated row."
+    }
+  }
+}

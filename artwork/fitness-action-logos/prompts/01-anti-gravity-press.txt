@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a anti-gravity barbell press, specifically the prone incline-bench barbell forward press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the mid-press with both arms extending the bar forward away from the head at shoulder height from a three-quarter front view with a strong side angle that shows the face-down incline bench, the bar ahead of the head, and parallel arms. The body must be anatomically coherent and mechanically believable. Body mechanics: the person lies face down with the chest and abdomen supported by an inclined bench, both elbows extend forward while the upper arms stay parallel to the floor, and the head remains clear behind the moving bar and the legs stay supported by the bench. Equipment geometry: both hands hold the same straight barbell with a pronated grip, the barbell travels forward away from the head rather than vertically above the body, and the incline bench supports the prone torso and remains behind the hands. Load and contact path: The hands push the barbell forward through both extending arms while the prone torso transfers the load into the inclined bench support.
+
+Identity cues that must remain visible: a face-down torso supported by an incline bench, both hands gripping one barbell ahead of the head, and arms extending forward in a roughly horizontal press path. The icon must be recognizable as a anti-gravity barbell press within three seconds and must not be confused with an incline barbell bench press, a barbell pullover, and a reverse barbell curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the bar passing through the neck or head, a supine incline bench press with the bar over the chest, and a vertical overhead press or a bar resting on the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve the unusual forward horizontal press geometry: the bar must stay in front of the head, with both arms parallel to the floor and no neck contact.

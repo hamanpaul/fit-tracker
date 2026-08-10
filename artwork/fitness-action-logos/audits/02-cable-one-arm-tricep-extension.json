@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-one-arm-tricep-extension.png",
+  "image_sha256": "2a0d1badc35e837586a1dcf407a21262a3de0fce9a1d22ba0dafa5b73d4fe6d2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing athlete using one single handle with one arm straight beside the torso, the opposite hand at the waist, and a high cable; the 128px view preserves the one-arm pushdown identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two legs, and both feet are visible without missing or duplicated major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow stays pinned at the side with the working arm straight, the opposite arm bends toward the waist, and the staggered knees and ankles form a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley feeds one taut cable to one single handle in the working hand; no second handle or independent cable is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, weight stack, high pulley, handle, and cable share one three-quarter-front perspective with the cable outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working hand visibly grips the single handle, the cable remains connected to the high pulley, the working elbow stays by the torso, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The working straight arm, single handle, opposite hand, cable, and staggered feet are separated and remain distinguishable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved black rounded pictogram, restrained white separation, plain white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the one-arm handle path, high pulley, hand at waist, and staggered standing body remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, labels, color, gradient, shadow, watermark, duplicate handle, or broken cable."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One supinated single handle, a pinned elbow, and a straight arm beside the torso distinguish this from a cable curl, two-arm pressdown, and kickback."
+    }
+  }
+}

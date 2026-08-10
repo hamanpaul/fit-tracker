@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-low-cable-triceps-extension.png",
+  "image_sha256": "62adfb76c46e629cf78c30fa759a42c0e37fb505cb163db7bbd1d211273ad5e0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示仰臥平板、低滑輪位於頭側、雙上臂垂直、雙前臂接近伸直並握住 rope ends，三秒內可辨低纜繩三頭伸展；128px 仍保留臥姿與 rope path。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右上臂/前臂與雙手、雙腿和雙腳，雙手各接觸 rope end，未見多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "背與頭接觸平板，雙上臂朝上、肘部固定，前臂向上接近伸直；髖膝和雙腳位於穩定支撐位置。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "低滑輪/配重堆在頭側，單一張緊纜線連至分叉 rope，兩個 rope ends 延伸到雙手；滑輪不穿過頭頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "仰臥人體、平板、低滑輪與纜線採同一側向略 3/4 投影，頭側 pulley 到手部的深度關係連續。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手伸展 rope ends，力量由前臂/肘傳入纜線、低滑輪與配重；背頭接觸平板、雙腳接地提供穩定。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條垂直手臂與雙手由白色切線分開，rope split 和低滑輪可辨，平板沒有吞掉軀幹或肘部；128px 仍保留雙臂。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角剪影、白底、簡化 flat bench 與 cable topology，與系列臥姿 cable Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨仰臥平板、低滑輪、斜向纜線、雙垂直前臂與雙腳。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層或陰影；纜線、rope split 與 bench 邊緣連續，未見額外人物。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "低滑輪在頭側、固定上臂與雙 rope ends 區別自由槓 skullcrusher、頭頂高滑輪與 lying cable curl；纜線沒有穿過頭或軀幹。"
+    }
+  }
+}

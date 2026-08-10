@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-gastrocnemius-calf-stretch.png",
+  "image_sha256": "bf3b10f4bf8508b7449fc6c3ea4c7ec322bf92ca49ef3283be23b97e0087fa64",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static gastrocnemius stretch: one straight forward leg has its heel on a low step with toes lifted, the torso hinges toward that foot, and the other knee supports the body; the identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, hinged torso, both arms and hand contacts, one straight forward leg, one bent support leg, and both feet; the thumbnail preserves the complete anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The forward knee remains straight, the ankle is dorsiflexed with toes up, the support knee is softly bent, and the hip hinge stays coherent in both inspected sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low step has a clear top and stable base under the forward heel; no strap, cable, dumbbell, barbell, or second apparatus is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, forward step, raised heel, floor foot, torso hinge, and hand positions share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The forward heel visibly contacts the step, the support foot contacts the floor, one hand reaches the toes, and the other hand braces the thigh."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep the raised foot, step edge, straight leg, support leg, both hands, and torso readable; no step or limb crosses a joint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px reduction match the approved bold black silhouette, restrained white anatomy lines, monochrome step, white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the step, heel-on-step/toes-up contact, forward hinge, bent support leg, and two hand contacts remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, stray marks, extra limbs, floating step, or malformed foot geometry."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward heel on a step, toes pulled upward, and one hand on the toes distinguish this from the strap-based hamstring/calf stretch, toe touch, or rear-foot quad stretch."
+    }
+  }
+}

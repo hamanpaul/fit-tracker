@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kneeling forearm stretch, specifically the kneeling palms-back forearm stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the leaned-back hold with both palms flat behind the hips, fingers pointing toward the knees, and both knees grounded from a three-quarter front floor view that shows the knees down, upright-to-leaning trunk, both hands behind the hips, and palms contacting the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees and shins rest on the floor while the hips shift back toward the heels, the torso leans back from the knees with the elbows straight and shoulders open, and both palms stay flat behind the hips with the fingers oriented toward the knees. Equipment geometry: no exercise equipment or support is present, both hands contact the floor directly behind the pelvis rather than a handle, and the floor is plain with no mat markings, bench, or prop. Load and contact path: The knees and shins support the base while both palms press into the floor behind the hips, loading the wrists and forearms as the torso leans back.
+
+Identity cues that must remain visible: both knees grounded in a kneeling base, both palms flat behind the hips, and a backward lean with straight arms and no equipment. The icon must be recognizable as a kneeling forearm stretch within three seconds and must not be confused with a child's pose, a kneeling prayer stretch, and a wrist push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a push-up, child's pose, prayer stretch, or seated wrist curl, palms turned forward, hands lifted, one knee up, or a bench, and rounded forward collapse or feet carrying the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the forearm stretch contact clearly: both knees down, both palms flat behind the hips with fingers toward the knees, straight arms, and a controlled backward lean.

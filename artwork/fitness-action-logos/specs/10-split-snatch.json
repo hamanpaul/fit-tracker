@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-split-snatch",
+  "source_exercise_id": "Split_Snatch",
+  "slug": "split-snatch",
+  "display_name_zh": "槓鈴-分腿抓舉",
+  "exercise_en": "barbell split snatch",
+  "variant_en": "wide-grip overhead catch in a split stance",
+  "phase_en": "low receiving phase immediately after the bar is pulled overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the very wide overhead bar and both plate stacks over one forward and one rear foot",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "one foot is forcefully forward and the other is back with both knees flexed",
+    "the torso stays upright under the bar while the hips drop between the legs",
+    "both elbows are locked with both arms extended overhead",
+    "both feet are planted and separated clearly along the front-to-back axis"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell is held overhead with a very wide snatch grip",
+    "both hands contact the same shaft outside the head",
+    "matching plate stacks align on one transverse bar axis over the feet"
+  ],
+  "load_path_en": "The bar presses into both hands and locked shoulders, the upright torso carries the load through the split hips and knees, and both planted feet transfer it into the ground.",
+  "must_show_en": [
+    "the wide-grip bar locked overhead",
+    "one foot forward and one foot back with both floor contacts",
+    "both bent knees and the low receiving depth",
+    "both hands, locked arms, and both plate stacks"
+  ],
+  "must_not_show_en": [
+    "a front-rack bar position",
+    "feet together or parallel in a squat catch",
+    "a shoulder-width jerk grip",
+    "the bar passing through the head or neck"
+  ],
+  "confusion_set_en": [
+    "a split jerk",
+    "a full snatch",
+    "an overhead lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the receiving stance unmistakably split and low, with a very wide snatch grip and both feet planted front-to-back; do not use a shoulder-width jerk grip."
+}

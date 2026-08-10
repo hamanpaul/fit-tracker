@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-shrug-behind-the-back",
+  "source_exercise_id": "Barbell_Shrug_Behind_The_Back",
+  "slug": "barbell-shrug-behind-the-back",
+  "display_name_zh": "槓鈴-聳肩(背後)",
+  "exercise_en": "barbell shrug behind the back",
+  "variant_en": "standing behind-the-back barbell shrug with straight arms",
+  "phase_en": "the top contraction with the shoulders elevated and the bar held behind the hips",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear standing view showing the bar behind the hips, straight arms, palms facing back, elevated shoulders, and both plate ends",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted shoulder-width apart",
+    "both shoulders rise toward the ears while the arms remain fully extended behind the hips",
+    "the elbows and wrists stay fixed as the upper back contracts"
+  ],
+  "equipment_cues_en": [
+    "a single loaded barbell is held behind the hips at arm's length",
+    "both hands use a pronated grip with palms facing backward",
+    "the bar and both plate ends stay behind the body and clear of the legs"
+  ],
+  "load_path_en": "The hands hold the rear bar while the planted feet stabilize the upright body and the shoulder girdle elevates without elbow movement.",
+  "must_show_en": [
+    "a rear view of a standing figure with a barbell behind the hips",
+    "straight arms and palms facing backward with shoulders elevated",
+    "both feet planted and both plate ends visible"
+  ],
+  "must_not_show_en": [
+    "a front barbell shrug, curl, upright row, or bar across the shoulders",
+    "bent elbows, a leaning torso, or the bar passing through the thighs",
+    "a missing hand, missing plate end, or floating bar"
+  ],
+  "confusion_set_en": [
+    "a front barbell shrug",
+    "a barbell deadlift",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the rear-load identity: bar held behind the hips, palms back, both arms straight, shoulders elevated, and upright planted stance; never move the bar to the front or shoulders."
+}

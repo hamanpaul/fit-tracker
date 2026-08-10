@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a band lateral raise, specifically the standing bilateral resistance-band lateral raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with both handles lifted slightly above shoulder height from a centered front view that shows both arms, both feet, and the two taut band paths symmetrically. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains upright and stationary with a neutral spine, both arms abduct to the sides with a small, readable bend at each elbow, and both feet stand shoulder-width apart and pin the bands to the floor. Equipment geometry: a resistance band runs continuously from under each foot to one handle in each hand, both handles are visible outside the shoulders at the top of the raise, and the two band segments are taut, separate, and connected from feet to hands. Load and contact path: Both feet anchor the bands to the floor, tension travels through each band to its handle and hand, and the force continues through both arms into the shoulders.
+
+Identity cues that must remain visible: both feet pinning the bands, both taut bands connected to both hands, and both arms raised laterally slightly above shoulder height. The icon must be recognizable as a band lateral raise within three seconds and must not be confused with a dumbbell lateral raise, a cable lateral raise, and an upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells or a barbell replacing the bands, a front raise with both hands in front of the body, disconnected, slack, or crossing band segments, and one missing arm or a shrug-like upright row; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use exactly two continuous elastic band paths anchored beneath the feet, keep the handles outside the shoulders, and keep the torso still while both arms form a shallow lateral V.

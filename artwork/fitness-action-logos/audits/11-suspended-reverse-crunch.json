@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-suspended-reverse-crunch.png",
+  "image_sha256": "c0cc71da71c69aa0881146227b09e877bf888018e542f684f7db0aa53bb9fff0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:43+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both knees tucked beneath the torso while both hands support the floor and both feet remain elevated in suspension handles."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two supporting arms and hands, two tucked legs, and two feet in handles are complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex beneath the abdomen while the shoulders and elbows form a stable straight-arm floor support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two straps run continuously from one rear overhead anchor to two distinct low handles, each visibly enclosing one foot."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, parallel straps, handles, tucked body, floor hands, and feet share one low three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the floor, both feet contact separate handles, and both strap paths carry the tucked-leg load to the anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, knees, lower legs, foot-in-handle contacts, and strap edges from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white cuts, and plain monochrome background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the tucked hips, floor hands, two hanging handles, and two feet suspended behind the body."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, extra people, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Hands-on-floor support plus both feet in handles distinguish the reverse crunch from a suspended knee tuck, mountain climber, or floor crunch."
+    }
+  }
+}

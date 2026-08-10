@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable glute kickback, specifically the one-legged cable kickback.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the full glute contraction with the cuffed working leg extended backward and slightly upward from a three-quarter rear view of an athlete holding a cable frame while one cuffed leg extends behind the support leg. The body must be anatomically coherent and mechanically believable. Body mechanics: the support knee and hip remain slightly bent while the pelvis stays stable, the working leg extends backward in a controlled semicircular kick without twisting the torso, and one hand holds the steel frame and the free arm remains separate. Equipment geometry: a low pulley connects through one continuous cable to an ankle cuff on the working leg, the cuff sits at the working ankle and the cable remains outside the body silhouette, and the weight stack and steel frame are visible in front of the athlete as the support contact. Load and contact path: The low weight stack transfers through the pulley, external cable, and ankle cuff into the working hip while the support hand and planted foot stabilize the body against the frame and floor.
+
+Identity cues that must remain visible: one working leg extended backward with the ankle cuff and cable visible, a low pulley, weight stack, and hand-held frame forming one connected cable path, and one planted support foot, a stable pelvis, and a separate free arm. The icon must be recognizable as a cable glute kickback within three seconds and must not be confused with a cable leg curl, a bodyweight donkey kick, a cable hip abduction, and a cable pull-through.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated leg curl, cable abduction, or two-leg kick, a cable passing through the torso, knee, or ankle without a cuff, and a floating working foot, rounded collapsed back, or disconnected pulley; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the external topology unmistakable: show the low pulley and stack in front, the cable outside the body, the cuff at one ankle, and one leg extending backward while the hand holds the frame.

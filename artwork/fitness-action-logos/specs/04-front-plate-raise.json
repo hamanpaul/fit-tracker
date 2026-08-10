@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-plate-raise",
+  "slug": "front-plate-raise",
+  "display_name_zh": "前槓片上抬",
+  "exercise_en": "front plate raise",
+  "variant_en": "standing bilateral circular-plate front raise",
+  "phase_en": "top contraction with one weight plate held slightly above shoulder level",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both hands at the three-and-nine-o'clock edges of one circular plate, straight arms in front of the chest, a tall torso, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains tall and stationary with the head above the hips and both shoulders level",
+    "both elbows stay nearly locked with a small natural bend as both arms raise the plate together",
+    "both hands grip opposite side edges of the same plate with the palms facing each other",
+    "both feet are shoulder-width apart and fully planted with no trunk swing"
+  ],
+  "equipment_cues_en": [
+    "one large circular weight plate is continuous between both hands and its center hole remains visible",
+    "the plate is held in a vertical plane in front of the upper chest with no bar, dumbbell, or cable attached"
+  ],
+  "load_path_en": "The plate load travels through both side-edge grips, wrists, nearly straight elbows, and shoulders while the upright trunk and both planted feet resist rotation and swing.",
+  "must_show_en": [
+    "one circular plate held by both hands at opposite side edges",
+    "both arms raised together slightly above the shoulders with elbows nearly locked",
+    "a stationary torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "two dumbbells, a barbell, a cable, or a plate held by one hand",
+    "bent elbows making a curl, lateral arm abduction, or overhead lockout",
+    "a tilted torso, missing plate hole, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a front two-dumbbell raise",
+    "a barbell plate press",
+    "a lateral raise",
+    "a steering-wheel plate hold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one circular plate dominant: both hands hold its three-and-nine-o'clock edges, the center hole is visible, and both nearly straight arms lift it slightly above the shoulders. Do not add dumbbells or a bar.",
+  "source_exercise_id": "Front_Plate_Raise"
+}

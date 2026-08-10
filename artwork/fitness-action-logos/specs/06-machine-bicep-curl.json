@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-machine-bicep-curl",
+  "slug": "machine-bicep-curl",
+  "source_exercise_id": "Machine_Bicep_Curl",
+  "display_name_zh": "機械-二頭彎舉",
+  "exercise_en": "machine bicep curl",
+  "variant_en": "seated machine biceps curl with both upper arms fixed on the pads",
+  "phase_en": "top curl with both elbows flexed and the machine handles pulled toward the shoulders",
+  "view_family": "front",
+  "view_description_en": "a straight front machine view that symmetrically shows the seat, back support, two upper-arm pads, both hands on separate handles, and the connected curl lever",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back supported and both upper arms resting on separate angled pads",
+    "both elbows stay planted on the pads while both forearms flex upward toward the shoulders",
+    "both hands grip the independent handles and the shoulders remain still during the curl"
+  ],
+  "equipment_cues_en": [
+    "a biceps-curl machine has a seat, backrest, two upper-arm pads, and handles connected to a central lever or weight stack",
+    "each hand contacts one handle and the handles move through the elbow path without crossing the torso",
+    "the pads support the upper arms while the frame and feet support the seated body"
+  ],
+  "load_path_en": "Both hands pull the handles through fixed elbows and biceps, the upper-arm pads resist shoulder motion, and the lever transfers the curl load into the machine stack",
+  "must_show_en": [
+    "both upper arms visibly resting on the machine pads",
+    "both forearms flexed with both hands on separate handles",
+    "the seat, backrest, feet, and connected curl lever"
+  ],
+  "must_not_show_en": [
+    "free dumbbells or a barbell",
+    "a preacher curl machine with one broad angled pad",
+    "upper arms lifting off the pads",
+    "a triceps press with the elbows extending downward"
+  ],
+  "confusion_set_en": [
+    "a machine preacher curl",
+    "a dumbbell biceps curl",
+    "a cable triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a straight front view so both upper arms, both elbows, both forearms, and both hands are independently visible on two separate pads and handles; keep both elbows planted, show the forearms curling upward, and expose the central lever connection."
+}

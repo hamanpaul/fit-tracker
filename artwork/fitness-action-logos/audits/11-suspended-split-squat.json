@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-suspended-split-squat.png",
+  "image_sha256": "ba8890933aac0b1008d0e0fe4e3653d69b2254a4d894dc9422956f2fbd7d44b2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a lowered upright split squat with one front foot planted and the opposite rear foot elevated in a suspension handle."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two bent legs, front foot, and rear foot are complete without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front hip and knee flex over the planted sole while the rear knee drops back and the torso remains upright and square."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous strap runs from the overhead anchor to a handle that visibly encloses the rear foot; no strap wraps the knee."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Anchor, strap, handle, upright body, split legs, and floor contact share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The front sole carries the floor contact while the rear foot is supported only by the handle and its taut strap to the anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the front knee, rear knee, both feet, hand, handle, and strap edges readable against the silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the front planted foot, rear suspended foot, bent split stance, and single strap to anchor."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, extra people, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear foot seated in one handle and the single taut anchor path distinguish this from a Bulgarian split squat, forward lunge, or hamstring curl."
+    }
+  }
+}

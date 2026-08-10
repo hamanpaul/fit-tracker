@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-arm-cable-crossover.png",
+  "image_sha256": "a016e87432837368d41626728463c7c9b90d9679f25dd8849657fe8a00b27678",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a staggered standing subject between two high pulleys, with the left handle at the sternum midline and the right handle opened laterally at shoulder height."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms with separate hands and handles, two legs, and both feet are visible without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows have slight bends appropriate to cable tension, the right arm reaches shoulder level, the left arm draws to the midline, and the staggered hips and knees remain plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct high pulley stations each connect through a continuous taut cable to one handle and one hand; the left and right paths remain separately traceable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front subject, pulley uprights, pulley wheels, cables, handles, floor feet, and staggered stance share one coherent equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly hold handles under cable tension; the midline left cable and laterally opened right cable provide two separate hand-to-pulley load paths while the feet brace the stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both cable paths, pulleys, handles, hands, elbows, torso, and feet distinguishable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series rounded black silhouette and simplified equipment, white separation, plain background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 both high pulleys, two taut cables, one midline handle, one open-side handle, and the staggered subject remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and cable geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The alternating asymmetric handle positions and two high-pulley paths distinguish this from a bilateral cable crossover, dumbbell fly, or one-arm cable press."
+    }
+  }
+}

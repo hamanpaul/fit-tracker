@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-flat-bench-cable-flyes",
+  "slug": "flat-bench-cable-flyes",
+  "display_name_zh": "纜繩-飛鳥(平凳)",
+  "exercise_en": "flat bench cable flyes",
+  "variant_en": "supine bilateral cable fly on a flat bench between two low pulleys",
+  "phase_en": "top contraction with both handles meeting above the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end that shows the flat bench, supported head and back, both planted feet, two low pulleys, both continuous cables, and both handles meeting above the chest",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, pelvis, and both feet are supported in a stable supine position on the bench and floor",
+    "both shoulders adduct the arms toward the centerline while both elbows remain softly flexed at the same angle",
+    "both wrists stay neutral with both hands meeting above the chest rather than the face or abdomen",
+    "both knees are bent and both feet are planted symmetrically on the floor"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits on each side of the flat bench at chest height when the athlete lies down",
+    "a continuous left cable runs from the left pulley to the left hand handle and a separate right cable runs to the right handle",
+    "both single handles meet above the mid-chest while remaining separate from the face and torso",
+    "the flat bench sits between the pulleys with all equipment contacts on one consistent floor plane"
+  ],
+  "load_path_en": "Each low-pulley cable carries tension through its handle into one hand and wrist, then through the softly flexed elbow and shoulder toward the chest center; the bench supports the torso and both feet brace the floor.",
+  "must_show_en": [
+    "two low pulleys with two continuous cables connected to both hand handles",
+    "both handles meeting above the chest with both elbows softly bent",
+    "the flat bench, supported upper back, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a disconnected cable, one missing pulley, a cable crossing the neck, or a handle floating above the chest",
+    "straight elbows like a press, a barbell, or a dumbbell held in each hand",
+    "a standing crossover, incline bench, unsupported feet, or bench and pulleys in different perspectives"
+  ],
+  "confusion_set_en": [
+    "a flat bench dumbbell fly",
+    "a barbell bench press",
+    "a standing cable crossover",
+    "a cable chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both low-pulley cable paths continuous and symmetric while the two handles meet above the mid-chest. The flat bench must remain between the pulleys with both feet on the same floor plane.",
+  "source_exercise_id": "Flat_Bench_Cable_Flyes"
+}

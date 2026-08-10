@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lat pulldown, specifically the one-arm lat pulldown.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom contraction with one handle pulled beside the upper chest and the loaded elbow close to the ribs from a three-quarter front seated view showing one high pulley, one handle at the upper chest, and a thigh pad securing the athlete. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright with both thighs secured beneath the knee pad, one loaded elbow pulls down and toward the side while the torso remains braced, and the free hand stays separate on the thigh or beside the body. Equipment geometry: one high pulley connects through one continuous cable to a single handle, the handle is held in a pronated grip beside the upper chest rather than behind the neck, and the seat and knee pad visibly support the hips and thighs below the cable path. Load and contact path: The weight stack transfers through the high pulley, external cable, handle, pronated hand, elbow, and shoulder into the back while the seat and knee pad resist upward body motion.
+
+Identity cues that must remain visible: one handle at the upper chest with the elbow pulled beside the ribs, the high pulley and cable visibly connected to that handle, and a seated torso with the knee pad securing the thighs and a separate free hand. The icon must be recognizable as a lat pulldown within three seconds and must not be confused with a bilateral lat pulldown, a one-arm cable row, a one-arm pull-up, and a one-arm high-pulley side bend.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a wide two-arm bar, behind-neck pulldown, or unsupported pull-up, a disconnected cable, handle passing through the torso, or missing knee pad, and a seated row with the handle at the abdomen; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the one-arm machine topology clearly: one high pulley and cable lead to one pronated handle at the upper chest, one elbow tracks down beside the ribs, and the knee pad holds the seated athlete.

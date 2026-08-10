@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-speed-band-overhead-triceps",
+  "source_exercise_id": "Speed_Band_Overhead_Triceps",
+  "slug": "speed-band-overhead-triceps",
+  "display_name_zh": "彈力帶-速度過頭三頭",
+  "exercise_en": "resistance-band overhead triceps extension",
+  "variant_en": "standing fast lockout from behind the head",
+  "phase_en": "lockout of the overhead extension with both elbows straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both hands above the head and the taut band descending to its low anchor",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet braced on or beside the anchor",
+    "both upper arms remain close to the ears while both elbows extend fully",
+    "both forearms and hands meet above and slightly behind the head",
+    "the neck and shoulders stay clear of the band path"
+  ],
+  "equipment_cues_en": [
+    "one resistance band runs taut from both hands behind the head down to a low ground anchor",
+    "both hands hold the same band with a pronated grip",
+    "the low anchor is visible between the feet or at the base of a stable bench"
+  ],
+  "load_path_en": "Band tension pulls from the low anchor through both hands and forearms to the elbows and fixed upper arms, while both feet brace the body against the ground.",
+  "must_show_en": [
+    "both hands gripping the band above the head",
+    "both elbows locked with upper arms beside the ears",
+    "a continuous taut band from the hands to the low anchor",
+    "both feet bracing the anchor"
+  ],
+  "must_not_show_en": [
+    "a loose or disconnected band",
+    "the band wrapped around the neck or crossing the torso",
+    "arms moving sideways like a pull-apart",
+    "a cable pushdown or a missing hand"
+  ],
+  "confusion_set_en": [
+    "a band triceps pushdown",
+    "a dumbbell overhead triceps extension",
+    "a band pull-apart"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the band behind the head at lockout; both upper arms remain vertical and both elbows point forward, with the low anchor visible between the feet."
+}

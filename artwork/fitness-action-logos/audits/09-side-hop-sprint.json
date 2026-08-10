@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-hop-sprint.png",
+  "image_sha256": "4c8a0eec3d8ec5eb798ea1fc17d20c4ea321d81ffa45249c5e8292e87dd5129d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one subject airborne over a low cone with a laterally extended lead leg, a tucked trailing knee, and arms driving the sideways hop."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two separate airborne legs and feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lead leg extends across the obstacle, the trailing hip and knee flex sharply, and both arms bend in a coordinated lateral running posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low cone/hurdle sits below the flight path and remains separate from both airborne feet; no other equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The pure side athlete, cone, flight path, and absent floor contacts share one coherent profile projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The lateral push is represented by the airborne body lean and arm drive; both feet clear the cone with no unsupported equipment contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the lead leg, tucked knee, arms, cone, torso, and head at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the owner reference's bold rounded black silhouette, featureless head, minimal white cuts, plain background, and centered framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the airborne body, low cone, extended lead leg, tucked knee, and lateral arm drive remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white geometry with no text, watermark, color, gradient, shadow, or malformed obstacle."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low cone, both airborne feet, asymmetric lead/trailing legs, and lateral lean distinguish this from a side long jump, skater hop, and sprint stride."
+    }
+  }
+}

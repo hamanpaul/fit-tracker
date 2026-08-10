@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-turkish-get-up-lunge-style.png",
+  "image_sha256": "f6d7d7c41257e0782a4cab34cd8d5dbdeb02b652b1d2a584a84eb7dbd8d3c452",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows one kettlebell locked overhead above an upright split-kneeling lunge: one forward foot is planted and the opposite knee is on the floor; this lunge transition remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a head, torso, two arms, a forward leg with foot, and a separate rear knee/lower leg without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The forward knee is bent over a planted foot, the opposite knee is grounded behind, the torso is upright, and the overhead arm is straight and stacked."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell has a continuous handle-to-body silhouette and a direct overhead hand contact; no second weight or support equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front half-kneeling body, floor contacts, and overhead kettlebell share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The overhead hand carries the bell directly above the working shoulder while the forward foot and rear knee provide the visible lunge support; the free hand is lifted."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the kettlebell handle, overhead arm, forward shin, rear knee, and free arm distinguishable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the batch's rounded black silhouette, restrained white cuts, monochrome background, and simplified kettlebell form."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the overhead bell, one-foot/one-knee lunge base, upright trunk, and free arm remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, second bell, bench, or malformed prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single rear knee on the floor and forward foot distinguish the lunge-style get-up from the two-foot squat style, a standing overhead lunge, and a half-kneeling press."
+    }
+  }
+}

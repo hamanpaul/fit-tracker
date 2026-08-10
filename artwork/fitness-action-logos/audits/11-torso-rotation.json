@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-torso-rotation.png",
+  "image_sha256": "9ea4909410d3ad90ea60569ad69f1ecdbb25ecac30bb3c53c304cf89b9e51577",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and in the 128px thumbnail, both straight arms carry one round exercise ball to the figure's side while the feet stay planted and the trunk visibly turns."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "At both sizes, the round head, torso, two arms and hands, two legs, knees, and two feet are complete and separated by restrained white cuts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The elbows remain extended at chest height, the shoulders and ribcage rotate as a unit, and the pelvis, knees, ankles, and feet remain stable with plausible geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous round ball sits between both hands at the end of the arms; no cable, plate, handle, second ball, or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The ball, paired hands, extended arms, rotated upper body, forward-facing lower body, and floor feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact and support the ball while the shoulders and trunk transmit the resisting rotation into the stable pelvis and both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arms and the hand-to-ball contact; the original and 128px pixels preserve the ball, side reach, legs, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains one ball, two extended arms, a sideward reach, stable lower body, and upright standing silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels at both reviewed sizes contain no text, labels, watermark, color, gradient, shadow, extra object, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single ball held to one side with a stable forward-facing pelvis and visible waist twist distinguishes torso rotation from a ball press, cable woodchop, or lateral raise."
+    }
+  }
+}

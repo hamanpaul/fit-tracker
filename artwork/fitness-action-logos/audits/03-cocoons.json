@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine compact cocoon: both knees are drawn to the chest, the pelvis is curled upward, and the shoulders and arms reach into the same crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two reaching arms, two tucked legs with separate feet, and one connected torso without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed toward the chest, the spine is visibly curled, the shoulders lift, and the body remains supported by the floor rather than standing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the continuous body contacts the floor under the back/hips and all visible limbs belong to the same connected figure."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter feet-side view keeps the curled body, knees, reaching arms, head, and floor contact in one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The floor supports the back and controlled curl while the abdominal contraction brings the pelvis, knees, shoulders, and arms together in one phase."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both tucked knees and feet, both reaching arms, the curled torso, head, and floor-facing body contour at both review sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the series rounded black silhouette, featureless round head, restrained white cuts, plain white background, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the compact simultaneous knee tuck and upper-body crunch remain visible as a curled supine figure with both legs and arms."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or detached limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The simultaneous shoulder crunch, both-knee tuck, and lifted pelvis distinguish this from a reverse crunch, a V-up, or a lying leg raise."
+    }
+  },
+  "image": "03-cocoons.png",
+  "image_sha256": "195432b088b15dc0a43d7ec09c672fc38a952377edf9d656cb0ecb4500f3e825",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

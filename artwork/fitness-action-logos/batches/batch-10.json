@@ -1,0 +1,2556 @@
+{
+  "schema_version": "1.1",
+  "batch": 10,
+  "exercise_count": 79,
+  "exercise_ids": [
+    "Snatch",
+    "Snatch_Balance",
+    "Snatch_Deadlift",
+    "Snatch_from_Blocks",
+    "Snatch_Pull",
+    "Snatch_Shrug",
+    "Speed_Band_Overhead_Triceps",
+    "Speed_Box_Squat",
+    "Speed_Squats",
+    "Spell_Caster",
+    "Spider_Crawl",
+    "Spider_Curl",
+    "Spinal_Stretch",
+    "Split_Clean",
+    "Split_Jerk",
+    "Split_Jump",
+    "Split_Snatch",
+    "Split_Squat_with_Dumbbells",
+    "Split_Squats",
+    "Squat_Jerk",
+    "Squat_with_Bands",
+    "Squat_with_Chains",
+    "Squat_with_Plate_Movers",
+    "Squats_-_With_Bands",
+    "Stairmaster",
+    "Standing_Alternating_Dumbbell_Press",
+    "Standing_Barbell_Calf_Raise",
+    "Standing_Barbell_Press_Behind_Neck",
+    "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+    "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+    "Standing_Biceps_Cable_Curl",
+    "Standing_Biceps_Stretch",
+    "Standing_Bradford_Press",
+    "Standing_Cable_Chest_Press",
+    "Standing_Cable_Lift",
+    "Standing_Cable_Wood_Chop",
+    "Standing_Calf_Raises",
+    "Standing_Concentration_Curl",
+    "Standing_Dumbbell_Calf_Raise",
+    "Standing_Dumbbell_Press",
+    "Standing_Dumbbell_Reverse_Curl",
+    "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+    "Standing_Dumbbell_Triceps_Extension",
+    "Standing_Dumbbell_Upright_Row",
+    "Standing_Elevated_Quad_Stretch",
+    "Standing_Front_Barbell_Raise_Over_Head",
+    "Standing_Gastrocnemius_Calf_Stretch",
+    "Standing_Hamstring_and_Calf_Stretch",
+    "Standing_Hip_Circles",
+    "Standing_Hip_Flexors",
+    "Standing_Inner-Biceps_Curl",
+    "Standing_Lateral_Stretch",
+    "Standing_Leg_Curl",
+    "Standing_Long_Jump",
+    "Standing_Low-Pulley_Deltoid_Raise",
+    "Standing_Low-Pulley_One-Arm_Triceps_Extension",
+    "Standing_Military_Press",
+    "Standing_Olympic_Plate_Hand_Squeeze",
+    "Standing_One-Arm_Cable_Curl",
+    "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+    "Standing_One-Arm_Dumbbell_Triceps_Extension",
+    "Standing_Overhead_Barbell_Triceps_Extension",
+    "Standing_Palm-In_One-Arm_Dumbbell_Press",
+    "Standing_Palms-In_Dumbbell_Press",
+    "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+    "Standing_Pelvic_Tilt",
+    "Standing_Rope_Crunch",
+    "Standing_Soleus_And_Achilles_Stretch",
+    "Standing_Toe_Touches",
+    "Standing_Towel_Triceps_Extension",
+    "Standing_Two-Arm_Overhead_Throw",
+    "Star_Jump",
+    "Step-up_with_Knee_Raise",
+    "Step_Mill",
+    "Stiff-Legged_Barbell_Deadlift",
+    "Stiff-Legged_Dumbbell_Deadlift",
+    "Stiff_Leg_Barbell_Good_Morning",
+    "Stomach_Vacuum",
+    "Straight-Arm_Dumbbell_Pullover"
+  ],
+  "logo_items": [
+    {
+      "logo_id": "10-snatch",
+      "source_exercise_id": "Snatch"
+    },
+    {
+      "logo_id": "10-snatch-balance",
+      "source_exercise_id": "Snatch_Balance"
+    },
+    {
+      "logo_id": "10-snatch-deadlift",
+      "source_exercise_id": "Snatch_Deadlift"
+    },
+    {
+      "logo_id": "10-snatch-from-blocks",
+      "source_exercise_id": "Snatch_from_Blocks"
+    },
+    {
+      "logo_id": "10-snatch-pull",
+      "source_exercise_id": "Snatch_Pull"
+    },
+    {
+      "logo_id": "10-snatch-shrug",
+      "source_exercise_id": "Snatch_Shrug"
+    },
+    {
+      "logo_id": "10-speed-band-overhead-triceps",
+      "source_exercise_id": "Speed_Band_Overhead_Triceps"
+    },
+    {
+      "logo_id": "10-speed-box-squat",
+      "source_exercise_id": "Speed_Box_Squat"
+    },
+    {
+      "logo_id": "10-speed-squats",
+      "source_exercise_id": "Speed_Squats"
+    },
+    {
+      "logo_id": "10-spell-caster",
+      "source_exercise_id": "Spell_Caster"
+    },
+    {
+      "logo_id": "10-spider-crawl",
+      "source_exercise_id": "Spider_Crawl"
+    },
+    {
+      "logo_id": "10-spider-curl",
+      "source_exercise_id": "Spider_Curl"
+    },
+    {
+      "logo_id": "10-spinal-stretch",
+      "source_exercise_id": "Spinal_Stretch"
+    },
+    {
+      "logo_id": "10-split-clean",
+      "source_exercise_id": "Split_Clean"
+    },
+    {
+      "logo_id": "10-split-jerk",
+      "source_exercise_id": "Split_Jerk"
+    },
+    {
+      "logo_id": "10-split-jump",
+      "source_exercise_id": "Split_Jump"
+    },
+    {
+      "logo_id": "10-split-snatch",
+      "source_exercise_id": "Split_Snatch"
+    },
+    {
+      "logo_id": "10-split-squat-with-dumbbells",
+      "source_exercise_id": "Split_Squat_with_Dumbbells"
+    },
+    {
+      "logo_id": "10-split-squats",
+      "source_exercise_id": "Split_Squats"
+    },
+    {
+      "logo_id": "10-squat-jerk",
+      "source_exercise_id": "Squat_Jerk"
+    },
+    {
+      "logo_id": "10-squat-with-bands",
+      "source_exercise_id": "Squat_with_Bands"
+    },
+    {
+      "logo_id": "10-squat-with-chains",
+      "source_exercise_id": "Squat_with_Chains"
+    },
+    {
+      "logo_id": "10-squat-with-plate-movers",
+      "source_exercise_id": "Squat_with_Plate_Movers"
+    },
+    {
+      "logo_id": "10-squats-with-bands",
+      "source_exercise_id": "Squats_-_With_Bands"
+    },
+    {
+      "logo_id": "10-stairmaster",
+      "source_exercise_id": "Stairmaster"
+    },
+    {
+      "logo_id": "10-standing-alternating-dumbbell-press",
+      "source_exercise_id": "Standing_Alternating_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-barbell-calf-raise",
+      "source_exercise_id": "Standing_Barbell_Calf_Raise"
+    },
+    {
+      "logo_id": "10-standing-barbell-press-behind-neck",
+      "source_exercise_id": "Standing_Barbell_Press_Behind_Neck"
+    },
+    {
+      "logo_id": "10-standing-bent-over-one-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-bent-over-two-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-biceps-cable-curl",
+      "source_exercise_id": "Standing_Biceps_Cable_Curl"
+    },
+    {
+      "logo_id": "10-standing-biceps-stretch",
+      "source_exercise_id": "Standing_Biceps_Stretch"
+    },
+    {
+      "logo_id": "10-standing-bradford-press",
+      "source_exercise_id": "Standing_Bradford_Press"
+    },
+    {
+      "logo_id": "10-standing-cable-chest-press",
+      "source_exercise_id": "Standing_Cable_Chest_Press"
+    },
+    {
+      "logo_id": "10-standing-cable-lift",
+      "source_exercise_id": "Standing_Cable_Lift"
+    },
+    {
+      "logo_id": "10-standing-cable-wood-chop",
+      "source_exercise_id": "Standing_Cable_Wood_Chop"
+    },
+    {
+      "logo_id": "10-standing-calf-raises",
+      "source_exercise_id": "Standing_Calf_Raises"
+    },
+    {
+      "logo_id": "10-standing-concentration-curl",
+      "source_exercise_id": "Standing_Concentration_Curl"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-calf-raise",
+      "source_exercise_id": "Standing_Dumbbell_Calf_Raise"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-press",
+      "source_exercise_id": "Standing_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-reverse-curl",
+      "source_exercise_id": "Standing_Dumbbell_Reverse_Curl"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-straight-arm-front-delt-raise-above-head",
+      "source_exercise_id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-dumbbell-upright-row",
+      "source_exercise_id": "Standing_Dumbbell_Upright_Row"
+    },
+    {
+      "logo_id": "10-standing-elevated-quad-stretch",
+      "source_exercise_id": "Standing_Elevated_Quad_Stretch"
+    },
+    {
+      "logo_id": "10-standing-front-barbell-raise-over-head",
+      "source_exercise_id": "Standing_Front_Barbell_Raise_Over_Head"
+    },
+    {
+      "logo_id": "10-standing-gastrocnemius-calf-stretch",
+      "source_exercise_id": "Standing_Gastrocnemius_Calf_Stretch"
+    },
+    {
+      "logo_id": "10-standing-hamstring-and-calf-stretch",
+      "source_exercise_id": "Standing_Hamstring_and_Calf_Stretch"
+    },
+    {
+      "logo_id": "10-standing-hip-circles",
+      "source_exercise_id": "Standing_Hip_Circles"
+    },
+    {
+      "logo_id": "10-standing-hip-flexors",
+      "source_exercise_id": "Standing_Hip_Flexors"
+    },
+    {
+      "logo_id": "10-standing-inner-biceps-curl",
+      "source_exercise_id": "Standing_Inner-Biceps_Curl"
+    },
+    {
+      "logo_id": "10-standing-lateral-stretch",
+      "source_exercise_id": "Standing_Lateral_Stretch"
+    },
+    {
+      "logo_id": "10-standing-leg-curl",
+      "source_exercise_id": "Standing_Leg_Curl"
+    },
+    {
+      "logo_id": "10-standing-long-jump",
+      "source_exercise_id": "Standing_Long_Jump"
+    },
+    {
+      "logo_id": "10-standing-low-pulley-deltoid-raise",
+      "source_exercise_id": "Standing_Low-Pulley_Deltoid_Raise"
+    },
+    {
+      "logo_id": "10-standing-low-pulley-one-arm-triceps-extension",
+      "source_exercise_id": "Standing_Low-Pulley_One-Arm_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-military-press",
+      "source_exercise_id": "Standing_Military_Press"
+    },
+    {
+      "logo_id": "10-standing-olympic-plate-hand-squeeze",
+      "source_exercise_id": "Standing_Olympic_Plate_Hand_Squeeze"
+    },
+    {
+      "logo_id": "10-standing-one-arm-cable-curl",
+      "source_exercise_id": "Standing_One-Arm_Cable_Curl"
+    },
+    {
+      "logo_id": "10-standing-one-arm-dumbbell-curl-over-incline-bench",
+      "source_exercise_id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench"
+    },
+    {
+      "logo_id": "10-standing-one-arm-dumbbell-triceps-extension",
+      "source_exercise_id": "Standing_One-Arm_Dumbbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-overhead-barbell-triceps-extension",
+      "source_exercise_id": "Standing_Overhead_Barbell_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-palm-in-one-arm-dumbbell-press",
+      "source_exercise_id": "Standing_Palm-In_One-Arm_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-palms-in-dumbbell-press",
+      "source_exercise_id": "Standing_Palms-In_Dumbbell_Press"
+    },
+    {
+      "logo_id": "10-standing-palms-up-barbell-behind-the-back-wrist-curl",
+      "source_exercise_id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl"
+    },
+    {
+      "logo_id": "10-standing-pelvic-tilt",
+      "source_exercise_id": "Standing_Pelvic_Tilt"
+    },
+    {
+      "logo_id": "10-standing-rope-crunch",
+      "source_exercise_id": "Standing_Rope_Crunch"
+    },
+    {
+      "logo_id": "10-standing-soleus-and-achilles-stretch",
+      "source_exercise_id": "Standing_Soleus_And_Achilles_Stretch"
+    },
+    {
+      "logo_id": "10-standing-toe-touches",
+      "source_exercise_id": "Standing_Toe_Touches"
+    },
+    {
+      "logo_id": "10-standing-towel-triceps-extension",
+      "source_exercise_id": "Standing_Towel_Triceps_Extension"
+    },
+    {
+      "logo_id": "10-standing-two-arm-overhead-throw",
+      "source_exercise_id": "Standing_Two-Arm_Overhead_Throw"
+    },
+    {
+      "logo_id": "10-star-jump",
+      "source_exercise_id": "Star_Jump"
+    },
+    {
+      "logo_id": "10-step-up-with-knee-raise",
+      "source_exercise_id": "Step-up_with_Knee_Raise"
+    },
+    {
+      "logo_id": "10-step-mill",
+      "source_exercise_id": "Step_Mill"
+    },
+    {
+      "logo_id": "10-stiff-legged-barbell-deadlift",
+      "source_exercise_id": "Stiff-Legged_Barbell_Deadlift"
+    },
+    {
+      "logo_id": "10-stiff-legged-dumbbell-deadlift",
+      "source_exercise_id": "Stiff-Legged_Dumbbell_Deadlift"
+    },
+    {
+      "logo_id": "10-stiff-leg-barbell-good-morning",
+      "source_exercise_id": "Stiff_Leg_Barbell_Good_Morning"
+    },
+    {
+      "logo_id": "10-stomach-vacuum",
+      "source_exercise_id": "Stomach_Vacuum"
+    },
+    {
+      "logo_id": "10-straight-arm-dumbbell-pullover",
+      "source_exercise_id": "Straight-Arm_Dumbbell_Pullover"
+    }
+  ],
+  "exercises": [
+    {
+      "name": "Snatch",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "glutes",
+        "hamstrings",
+        "lower back",
+        "shoulders",
+        "traps",
+        "triceps"
+      ],
+      "instructions": [
+        "Place your feet at a shoulder width stance with the barbell resting right above the connection between the toes and the rest of the foot.",
+        "With a palms facing down grip, bend at the knees and keeping the back flat grab the bar using a wider than shoulder width grip. Bring the hips down and make sure that your body drops as if you were going to sit on a chair. This will be your starting position.",
+        "Start pushing the floor as if it were a moving platform with your feet and simultaneously start lifting the barbell keeping it close to your legs.",
+        "As the bar reaches the middle of your thighs, push the floor with your legs and lift your body to a complete extension in an explosive motion.",
+        "Lift your shoulders back in a shrugging movement as you bring the bar up while lifting your elbows out to the side and keeping them above the bar for as long as possible.",
+        "Now in a very quick but powerful motion, you have to get your body under the barbell when it has reached a high enough point where it can be controlled and drop while locking your arms and holding the barbell overhead as you assume a squat position.",
+        "Finalize the movement by rising up out of the squat position to finish the lift. At the end of the lift both feet should be on line and the arms fully extended holding the barbell overhead."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Snatch/0.jpg",
+        "Snatch/1.jpg"
+      ],
+      "id": "Snatch",
+      "nameZh": "槓鈴-抓舉"
+    },
+    {
+      "name": "Snatch Balance",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings",
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Begin with the feet in the pulling position, the bar racked across the back of the shoulders, and the hands placed in a wide snatch grip.",
+        "Pop the bar with an abrupt dip and drive of the knees, and aggressively drive under the bar, transitioning the feet into the receiving position.",
+        "Receive the bar locked out overhead near the bottom of the squat. The torso should remain vertical, lowering the hips between the legs.",
+        "Continue to descend to full depth, and return to a standing position. Carefully lower the weight."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Snatch_Balance/0.jpg",
+        "Snatch_Balance/1.jpg"
+      ],
+      "id": "Snatch_Balance",
+      "nameZh": "槓鈴-抓舉平衡"
+    },
+    {
+      "name": "Snatch Deadlift",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "forearms",
+        "glutes",
+        "hamstrings",
+        "lower back",
+        "quadriceps",
+        "traps"
+      ],
+      "instructions": [
+        "The snatch deadlift strengthens the first pull of the snatch. Begin with a wide snatch grip with the barbell placed on the platform. The feet should be directly under the hips, with the feet turned out. Squat down to the bar, keeping the back in absolute extension with the head facing forward.",
+        "Initiate the movement by driving through the heels, raising the hips. The back angle should remain the same until the bar passes the knees.",
+        "At that point, drive your hips through the bar as you lay back. Return the bar to the platform by reversing the motion."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Snatch_Deadlift/0.jpg",
+        "Snatch_Deadlift/1.jpg"
+      ],
+      "id": "Snatch_Deadlift",
+      "nameZh": "槓鈴-抓舉硬舉"
+    },
+    {
+      "name": "Snatch from Blocks",
+      "force": "pull",
+      "level": "expert",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "forearms",
+        "glutes",
+        "hamstrings",
+        "lower back",
+        "shoulders",
+        "traps",
+        "triceps"
+      ],
+      "instructions": [
+        "Begin with a loaded barbell on boxes or stands of the desired height. A wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar, with the elbows pointed out. This will be the starting position.",
+        "Begin the first pull by driving through the front of the heels, raising the bar from the boxes.",
+        "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+        "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. The feet should move to just outside the hips, turned out as necessary. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+        "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position. Carefully return the weight to the boxes."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Snatch_from_Blocks/0.jpg",
+        "Snatch_from_Blocks/1.jpg"
+      ],
+      "id": "Snatch_from_Blocks",
+      "nameZh": "槓鈴-架上抓舉"
+    },
+    {
+      "name": "Snatch Pull",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "lower back",
+        "quadriceps",
+        "traps"
+      ],
+      "instructions": [
+        "With a barbell on the floor close to the shins, take a wide snatch grip. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
+        "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
+        "Next comes the second pull, the main source of acceleration for the pull. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward.",
+        "There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back. Full extension should be violent and abrupt, and ensure that you do not prolong the extension for longer than necessary."
+      ],
+      "category": "strength",
+      "images": [
+        "Snatch_Pull/0.jpg",
+        "Snatch_Pull/1.jpg"
+      ],
+      "id": "Snatch_Pull",
+      "nameZh": "槓鈴-抓舉拉"
+    },
+    {
+      "name": "Snatch Shrug",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "traps"
+      ],
+      "secondaryMuscles": [
+        "forearms",
+        "shoulders"
+      ],
+      "instructions": [
+        "Begin with a wide grip, with the bar hanging at the mid thigh position. You can use a hook or overhand grip. Your back should be straight and inclined slightly forward.",
+        "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a snatch, avoid overloading to the point that the execution slows down."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Snatch_Shrug/0.jpg",
+        "Snatch_Shrug/1.jpg"
+      ],
+      "id": "Snatch_Shrug",
+      "nameZh": "槓鈴-抓舉聳肩"
+    },
+    {
+      "name": "Speed Band Overhead Triceps",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "bands",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "For this exercise anchor a band to the ground. We used an incline bench and anchored the band to the base, standing over the bench. Alternatively, this could be performed standing on the band.",
+        "To begin, pull the band behind your head, holding it with a pronated grip and your elbows up. This will be your starting position.",
+        "To perform the movement, extend through the elbow to to straighten your arms, ensuring that you keep your upper arm in place.",
+        "Pause, and then return to the starting position."
+      ],
+      "category": "strength",
+      "images": [
+        "Speed_Band_Overhead_Triceps/0.jpg",
+        "Speed_Band_Overhead_Triceps/1.jpg"
+      ],
+      "id": "Speed_Band_Overhead_Triceps",
+      "nameZh": "彈力帶-速度過頭三頭"
+    },
+    {
+      "name": "Speed Box Squat",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "Attach bands to the bar that are securely anchored near the ground. You may need to choke the bands to get adequate tension.",
+        "Use a box of an appropriate height for this exercise. Load the bar to a weight that still requires effort, but isn't so heavy that speed is compromised. Typically, that will be between 50-70% of your one rep max.",
+        "Position the bar on your upper back, shoulder blades retracted, back arched and everything tight head to toe. This will be the starting position.",
+        "Unrack the bar and position yourself in front of the box. Sit back with your hips until you are seated on the box, ensuring that you descend under control and don't crash onto the surface.",
+        "Pause briefly, and explode off of the box, extending through the hips and knees."
+      ],
+      "category": "powerlifting",
+      "images": [
+        "Speed_Box_Squat/0.jpg",
+        "Speed_Box_Squat/1.jpg"
+      ],
+      "id": "Speed_Box_Squat",
+      "nameZh": "槓鈴-速度箱式深蹲"
+    },
+    {
+      "name": "Speed Squats",
+      "force": "push",
+      "level": "expert",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings",
+        "lower back"
+      ],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance which targets overall development; however you can choose any of the three stances discussed in the foot stances section).",
+        "Begin to lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+        "Begin to raise the bar as fast as possible without involving momentum as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position. Note: You should perform these exercises as fast as possible but without breaking perfect form and without involving momentum.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Speed_Squats/0.jpg",
+        "Speed_Squats/1.jpg"
+      ],
+      "id": "Speed_Squats",
+      "nameZh": "槓鈴-速度深蹲"
+    },
+    {
+      "name": "Spell Caster",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "shoulders"
+      ],
+      "instructions": [
+        "Hold a dumbbell in each hand with a pronated grip. Your feet should be wide with your hips and knees extended. This will be your starting position.",
+        "Begin the movement by pulling both of the dumbbells to one side next to your hip, rotating your torso.",
+        "Keeping your arms straight and the dumbbells parallel to the ground, rotate your torso to swing the weights to your opposite side.",
+        "Continue alternating, rotating from one side to the other until the set is complete."
+      ],
+      "category": "strength",
+      "images": [
+        "Spell_Caster/0.jpg",
+        "Spell_Caster/1.jpg"
+      ],
+      "id": "Spell_Caster",
+      "nameZh": "啞鈴-施法者轉體"
+    },
+    {
+      "name": "Spider Crawl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Begin in a prone position on the floor. Support your weight on your hands and toes, with your feet together and your body straight. Your arms should be bent to 90 degrees. This will be your starting position.",
+        "Initiate the movement by raising one foot off of the ground. Externally rotate the leg and bring the knee toward your elbow, as far forward as possible.",
+        "Return this leg to the starting position and repeat on the opposite side."
+      ],
+      "category": "strength",
+      "images": [
+        "Spider_Crawl/0.jpg",
+        "Spider_Crawl/1.jpg"
+      ],
+      "id": "Spider_Crawl",
+      "nameZh": "徒手-蜘蛛爬行"
+    },
+    {
+      "name": "Spider Curl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "e-z curl bar",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Start out by setting the bar on the part of the preacher bench that you would normally sit on. Make sure to align the barbell properly so that it is balanced and will not fall off.",
+        "Move to the front side of the preacher bench (the part where the arms usually lay) and position yourself to lay at a 45 degree slant with your torso and stomach pressed against the front side of the preacher bench.",
+        "Make sure that your feet (especially the toes) are well positioned on the floor and place your upper arms on top of the pad located on the inside part of the preacher bench.",
+        "Use your arms to grab the barbell with a supinated grip (palms facing up) at about shoulder width apart or slightly closer from each other.",
+        "Slowly begin to lift the barbell upwards and exhale. Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the barbell back to the starting position as your breathe in. .",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Spider_Curl/0.jpg",
+        "Spider_Curl/1.jpg"
+      ],
+      "id": "Spider_Curl",
+      "nameZh": "EZ槓-蜘蛛彎舉"
+    },
+    {
+      "name": "Spinal Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": null,
+      "primaryMuscles": [
+        "middle back"
+      ],
+      "secondaryMuscles": [
+        "lats",
+        "lower back",
+        "neck",
+        "traps"
+      ],
+      "instructions": [
+        "Sit in a chair so your back is straight and your feet planted on the floor.",
+        "Interlace your fingers behind your head, elbows out and your chin down.",
+        "Twist your upper body to one side about 3 times as far as you can. Then lean forward and twist your torso to reach your elbow to the floor on the inside of your knee.",
+        "Return to upright position and then repeat for your other side."
+      ],
+      "category": "stretching",
+      "images": [
+        "Spinal_Stretch/0.jpg",
+        "Spinal_Stretch/1.jpg"
+      ],
+      "id": "Spinal_Stretch",
+      "nameZh": "脊椎伸展"
+    },
+    {
+      "name": "Split Clean",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "forearms",
+        "glutes",
+        "hamstrings",
+        "lower back",
+        "shoulders",
+        "traps"
+      ],
+      "instructions": [
+        "With a barbell on the floor close to the shins, take an overhand grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
+        "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
+        "Next comes the second pull, the main source of acceleration for the clean. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward. There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back, with the arms still extended.",
+        "As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out. At peak extension, aggressively pull yourself down, rotating your elbows under the bar as you do so.",
+        "Receive the bar with the feet split, aggressively moving one foot forward and one foot back. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom position, which will help in the recovery.",
+        "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Bring the feet together as you stand up."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Split_Clean/0.jpg",
+        "Split_Clean/1.jpg"
+      ],
+      "id": "Split_Clean",
+      "nameZh": "槓鈴-分腿上膊"
+    },
+    {
+      "name": "Split Jerk",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings",
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward.",
+        "Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders. At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible.",
+        "In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should be moved to a split stance, one foot forward, one foot back, with the knees partially bent. Receive the bar with the arms locked out overhead.",
+        "Return to a standing position, bringing the feet together."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Split_Jerk/0.jpg",
+        "Split_Jerk/1.jpg"
+      ],
+      "id": "Split_Jerk",
+      "nameZh": "槓鈴-分腿挺"
+    },
+    {
+      "name": "Split Jump",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
+        "Ensure that the front knee is over the midline of the foot.",
+        "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
+        "As you jump, bring your feet together, and move them back to their initial positions as you land.",
+        "Absorb the impact by reverting back to the starting position."
+      ],
+      "category": "plyometrics",
+      "images": [
+        "Split_Jump/0.jpg",
+        "Split_Jump/1.jpg"
+      ],
+      "id": "Split_Jump",
+      "nameZh": "徒手-分腿跳"
+    },
+    {
+      "name": "Split Snatch",
+      "force": "pull",
+      "level": "expert",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "forearms",
+        "glutes",
+        "hamstrings",
+        "lower back",
+        "quadriceps",
+        "shoulders",
+        "traps",
+        "triceps"
+      ],
+      "instructions": [
+        "Begin with a loaded barbell on the floor. The bar should be close to or touching the shins, and a wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
+        "Begin the first pull by driving through the front of the heels, raising the bar from the ground. The back angle should stay the same until the bar passes the knees.",
+        "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+        "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. The feet should move forcefully to a split position, one foot forward one foot back. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+        "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position, bringing your feet together.",
+        "Carefully return the weight to floor."
+      ],
+      "category": "olympic weightlifting",
+      "images": [
+        "Split_Snatch/0.jpg",
+        "Split_Snatch/1.jpg"
+      ],
+      "id": "Split_Snatch",
+      "nameZh": "槓鈴-分腿抓舉"
+    },
+    {
+      "name": "Split Squat with Dumbbells",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
+        "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
+        "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+        "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
+      ],
+      "category": "strength",
+      "images": [
+        "Split_Squat_with_Dumbbells/0.jpg",
+        "Split_Squat_with_Dumbbells/1.jpg"
+      ],
+      "id": "Split_Squat_with_Dumbbells",
+      "nameZh": "啞鈴-分腿蹲"
+    },
+    {
+      "name": "Split Squats",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": null,
+      "equipment": null,
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "quadriceps"
+      ],
+      "instructions": [
+        "Being in a standing position. Jump into a split leg position, with one leg forward and one leg back, flexing the knees and lowering your hips slightly as you do so.",
+        "As you descend, immediately reverse direction, standing back up and jumping, reversing the position of your legs. Repeat 5-10 times on each leg."
+      ],
+      "category": "stretching",
+      "images": [
+        "Split_Squats/0.jpg",
+        "Split_Squats/1.jpg"
+      ],
+      "id": "Split_Squats",
+      "nameZh": "分腿深蹲"
+    },
+    {
+      "name": "Squat Jerk",
+      "force": "push",
+      "level": "expert",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings",
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
+        "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should move forcefully to just outside the hips, turned out as necessary. Receive the bar with your body in a full squat and the arms fully extended overhead.",
+        "Keeping the bar aligned over the front of the heels, your head and chest up, drive throught heels of the feet to move to a standing position. Carefully return the weight to floor."
+      ],
+      "category": "strength",
+      "images": [
+        "Squat_Jerk/0.jpg",
+        "Squat_Jerk/1.jpg"
+      ],
+      "id": "Squat_Jerk",
+      "nameZh": "槓鈴-深蹲上挺"
+    },
+    {
+      "name": "Squat with Bands",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "adductors",
+        "calves",
+        "glutes",
+        "hamstrings",
+        "lower back"
+      ],
+      "instructions": [
+        "Set up the bands on the sleeves, secured to either band pegs, the rack, or dumbbells so that there is appropriate tension.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wide for more emphasis on the back, glutes, adductors, and hamstrings. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips as much as possible. Ideally, your shins should be perpendicular to the ground. Lower bar position necessitates a greater torso lean to keep the bar over the heels. Continue until you break parallel, which is defined as the crease of the hip being in line with the top of the knee.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward as you lead the movement with your head. Continue upward, maintaining tightness head to toe, until you have returned to the starting position."
+      ],
+      "category": "powerlifting",
+      "images": [
+        "Squat_with_Bands/0.jpg",
+        "Squat_with_Bands/1.jpg"
+      ],
+      "id": "Squat_with_Bands",
+      "nameZh": "槓鈴-深蹲(彈力帶)"
+    },
+    {
+      "name": "Squat with Chains",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "adductors",
+        "calves",
+        "glutes",
+        "hamstrings",
+        "lower back"
+      ],
+      "instructions": [
+        "To set up the chains, begin by looping the leader chain over the sleeves of the bar. The heavy chain should be attached using a snap hook. Adjust the length of the lead chain so that a few links are still on the floor at the top of the movement.",
+        "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wide for more emphasis on the back, glutes, adductors, and hamstrings. Keep your head facing forward.",
+        "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips as much as possible. Ideally, your shins should be perpendicular to the ground. Lower bar position necessitates a greater torso lean to keep the bar over the heels. Continue until you break parallel, which is defined as the crease of the hip being in line with the top of the knee.",
+        "Keeping the weight on your heels and pushing your feet and knees out, drive upward as you lead the movement with your head. Continue upward, maintaining tightness head to toe, until you have returned to the starting position."
+      ],
+      "category": "powerlifting",
+      "images": [
+        "Squat_with_Chains/0.jpg",
+        "Squat_with_Chains/1.jpg"
+      ],
+      "id": "Squat_with_Chains",
+      "nameZh": "槓鈴-深蹲(附鐵鏈)"
+    },
+    {
+      "name": "Squat with Plate Movers",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "abductors",
+        "adductors",
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "To begin, first set the bar on a rack to just below shoulder level. Position a weight plate on the ground a couple feet back from the rack. Once the bar is loaded, step under it and place the back of your shoulders across it.",
+        "Hold on to the bar with both hands and lift it off the rack by first pushing with your legs and at the same time straighten your torso.",
+        "Step away from the rack and adopt a wide stance with the toes slightly pointed out, with one foot on the weight plate. Keep your head up at all times. This will be your starting position.",
+        "Begin to slowly lower the bar by bending the knees and hips. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees.",
+        "Raise the bar as you exhale by pushing the floor with the heels of your feet as you extend the hips and knees.",
+        "At the top of the movement, side step, bringing your feet together on the opposite side of the plate.",
+        "Using your inside foot, push the weight plate, sliding it across the floor to where you were just standing.",
+        "Place your inside foot on the weight plate, adopting a wide stance for the next repetition."
+      ],
+      "category": "strength",
+      "images": [
+        "Squat_with_Plate_Movers/0.jpg",
+        "Squat_with_Plate_Movers/1.jpg"
+      ],
+      "id": "Squat_with_Plate_Movers",
+      "nameZh": "槓鈴-深蹲接推槓片"
+    },
+    {
+      "name": "Squats - With Bands",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "bands",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings",
+        "lower back"
+      ],
+      "instructions": [
+        "To start out, make sure that the exercise band is at an even split between both the left and right side of the body. To do this, use your hands to grab both sides of the band and place both feet in the middle of the band. Your feet should be shoulder width apart from each other.",
+        "When holding the bands, they should be the same height on each side. You should be using a pronated grip (palms facing forward) and have the handles of the bands next to your face for this exercise. This is the starting position.",
+        "Slowly start to bend the knees and lower the legs so that your thighs are parallel to the floor while exhaling.",
+        "Use the heel of your feet to push your body up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Squats_-_With_Bands/0.jpg",
+        "Squats_-_With_Bands/1.jpg"
+      ],
+      "id": "Squats_-_With_Bands",
+      "nameZh": "彈力帶-深蹲(彈力帶)"
+    },
+    {
+      "name": "Stairmaster",
+      "force": null,
+      "level": "intermediate",
+      "mechanic": null,
+      "equipment": "machine",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "To begin, step onto the stairmaster and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise.",
+        "Pump your legs up and down in an established rhythm, driving the pedals down but not all the way to the floor. It is recommended that you maintain your grip on the handles so that you don't fall. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+        "Stairmasters offer convenience, cardiovascular benefits, and usually have less impact than running outside. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+      ],
+      "category": "cardio",
+      "images": [
+        "Stairmaster/0.jpg",
+        "Stairmaster/1.jpg"
+      ],
+      "id": "Stairmaster",
+      "nameZh": "機械-樓梯機"
+    },
+    {
+      "name": "Standing Alternating Dumbbell Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Stand with a dumbbell in each hand. Raise the dumbbells to your shoulders with your palms facing forward and your elbows pointed out. This will be your starting position.",
+        "Extend one arm to press the dumbbell straight up, keeping your off hand in place. Do not lean or jerk the weight during the movement.",
+        "After a brief pause, return the weight to the starting position.",
+        "Repeat for the opposite side, continuing to alternate between arms."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Alternating_Dumbbell_Press/0.jpg",
+        "Standing_Alternating_Dumbbell_Press/1.jpg"
+      ],
+      "id": "Standing_Alternating_Dumbbell_Press",
+      "nameZh": "啞鈴-推舉(站姿交替)"
+    },
+    {
+      "name": "Standing Barbell Calf Raise",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the bar on the back of your shoulders (slightly below the neck).",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. The knees should be kept with a slight bend; never locked. This will be your starting position. Tip: For better range of motion you may also place the ball of your feet on a wooden block but be careful as this option requires more balance and a sturdy block.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Barbell_Calf_Raise/0.jpg",
+        "Standing_Barbell_Calf_Raise/1.jpg"
+      ],
+      "id": "Standing_Barbell_Calf_Raise",
+      "nameZh": "槓鈴-提踵(站姿)"
+    },
+    {
+      "name": "Standing Barbell Press Behind Neck",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for easier pick up of the bar. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Your back should be kept straight while performing this exercise. This will be your starting position.",
+        "Elevate the barbell overhead by fully extending your arms while breathing out.",
+        "Hold the contraction for a second and lower the barbell back down to the starting position by inhaling.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Barbell_Press_Behind_Neck/0.jpg",
+        "Standing_Barbell_Press_Behind_Neck/1.jpg"
+      ],
+      "id": "Standing_Barbell_Press_Behind_Neck",
+      "nameZh": "槓鈴-頸後推舉(站姿)"
+    },
+    {
+      "name": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "shoulders"
+      ],
+      "instructions": [
+        "With a dumbbell in one hand and the palm facing your torso, bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
+        "The upper arm should be close to the torso and parallel to the floor while the forearm is pointing towards the floor as the hand holds the weight. Tip: There should be a 90-degree angle between the forearm and the upper arm. This is your starting position.",
+        "Keeping the upper arms stationary, use the triceps to lift the weights as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
+        "After a second contraction at the top, slowly lower the dumbbell back to the starting position as you inhale.",
+        "Repeat the movement for the prescribed amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
+        "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+      "nameZh": "啞鈴-三頭伸展(站姿俯身單手)"
+    },
+    {
+      "name": "Standing Bent-Over Two-Arm Dumbbell Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "With a dumbbell in each hand and the palms facing your torso, bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up. The upper arms should be close to the torso and parallel to the floor while the forearms are pointing towards the floor as the hands hold the weights. Tip: There should be a 90-degree angle between the forearms and the upper arm. This is your starting position.",
+        "Keeping the upper arms stationary, use the triceps to lift the weights as you exhale until the forearms are parallel to the floor and the whole arms are extended. Like many other arm exercises, only the forearm moves.",
+        "After a second contraction at the top, slowly lower the dumbbells back to their starting position as you inhale.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.jpg",
+        "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+      "nameZh": "啞鈴-三頭伸展(站姿俯身雙手)"
+    },
+    {
+      "name": "Standing Biceps Cable Curl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand up with your torso upright while holding a cable curl bar that is attached to a low pulley. Grab the cable bar at shoulder width and keep the elbows close to the torso. The palm of your hands should be facing up (supinated grip). This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
+        "Slowly begin to bring the curl bar back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Biceps_Cable_Curl/0.jpg",
+        "Standing_Biceps_Cable_Curl/1.jpg"
+      ],
+      "id": "Standing_Biceps_Cable_Curl",
+      "nameZh": "纜繩-二頭彎舉(站姿)"
+    },
+    {
+      "name": "Standing Biceps Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "other",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "shoulders"
+      ],
+      "instructions": [
+        "Clasp your hands behind your back with your palms together, straighten arms and then rotate them so your palms face downward.",
+        "Raise your arms up and hold until you feel a stretch in your biceps."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Biceps_Stretch/0.jpg",
+        "Standing_Biceps_Stretch/1.jpg"
+      ],
+      "id": "Standing_Biceps_Stretch",
+      "nameZh": "二頭伸展(站姿)"
+    },
+    {
+      "name": "Standing Bradford Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Place a loaded bar at shoulder level in a rack. With a pronated grip at shoulder width, begin with the bar racked across the front of your shoulders. This is your starting position.",
+        "Initiate the lift by extending the elbows to press the bar overhead. Avoid locking out the elbow as you move the weight behind your head.",
+        "Lower the bar down to the back of the head until your elbow forms a right angle.",
+        "Lift the bar back over your head by extending the elbows",
+        "Lower the bar down to the starting position.",
+        "Alternate in this manner until you complete the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Bradford_Press/0.jpg",
+        "Standing_Bradford_Press/1.jpg"
+      ],
+      "id": "Standing_Bradford_Press",
+      "nameZh": "槓鈴-布拉德福德推舉(站姿)"
+    },
+    {
+      "name": "Standing Cable Chest Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Position dual pulleys to chest height and select an appropriate weight. Stand a foot or two in front of the cables, holding one in each hand. You can stagger your stance for better stability.",
+        "Position the upper arm at a 90 degree angle with the shoulder blades together. This will be your starting position.",
+        "Keeping the rest of the body stationary, extend through the elbows to press the handles forward, drawing them together in front of you.",
+        "Pause at the top of the motion, and return to the starting position."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Cable_Chest_Press/0.jpg",
+        "Standing_Cable_Chest_Press/1.jpg"
+      ],
+      "id": "Standing_Cable_Chest_Press",
+      "nameZh": "纜繩-胸推(站姿)"
+    },
+    {
+      "name": "Standing Cable Lift",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [
+        "shoulders"
+      ],
+      "instructions": [
+        "Connect a standard handle on a tower, and move the cable to the lowest pulley position.",
+        "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
+        "With your feet positioned shoulder width apart, squat down and grab the handle with both hands. Your arms should still be fully extended.",
+        "In one motion, pull the handle up and across your body until your arms are in a fully-extended position above your head.",
+        "Keep your back straight and your arms close to your body as you pivot your back foot and straighten your legs to get a full range of motion.",
+        "Retract your arms and then your body. Return to the neutral position in a slow and controlled manner.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Cable_Lift/0.jpg",
+        "Standing_Cable_Lift/1.jpg"
+      ],
+      "id": "Standing_Cable_Lift",
+      "nameZh": "纜繩-上舉(站姿)"
+    },
+    {
+      "name": "Standing Cable Wood Chop",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [
+        "shoulders"
+      ],
+      "instructions": [
+        "Connect a standard handle to a tower, and move the cable to the highest pulley position.",
+        "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
+        "With your feet positioned shoulder width apart, reach upward with your other hand and grab the handle with both hands. Your arms should still be fully extended.",
+        "In one motion, pull the handle down and across your body to your front knee while rotating your torso.",
+        "Keep your back and arms straight and core tight while you pivot your back foot and bend your knees to get a full range of motion.",
+        "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
+        "Repeat to failure.",
+        "Then, reposition and repeat the same series of movements on the opposite side."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Cable_Wood_Chop/0.jpg",
+        "Standing_Cable_Wood_Chop/1.jpg"
+      ],
+      "id": "Standing_Cable_Wood_Chop",
+      "nameZh": "纜繩-伐木(站姿)"
+    },
+    {
+      "name": "Standing Calf Raises",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "machine",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Adjust the padded lever of the calf raise machine to fit your height.",
+        "Place your shoulders under the pads provided and position your toes facing forward (or using any of the two other positions described at the beginning of the chapter). The balls of your feet should be secured on top of the calf block with the heels extending off it. Push the lever up by extending your hips and knees until your torso is standing erect. The knees should be kept with a slight bend; never locked. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
+        "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
+        "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Calf_Raises/0.jpg",
+        "Standing_Calf_Raises/1.jpg"
+      ],
+      "id": "Standing_Calf_Raises",
+      "nameZh": "機械-提踵(站姿)"
+    },
+    {
+      "name": "Standing Concentration Curl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "instructions": [
+        "Taking a dumbbell in your working hand, lean forward. Allow your working arm to hang perpendicular to the ground with the elbow pointing out. This will be your starting position.",
+        "Flex the elbow to curl the weight, keeping the upper arm stationary. At the top of the repetition, flex the biceps and pause.",
+        "Lower the dumbbell back to the starting position.",
+        "Repeat the movement for the prescribed amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Concentration_Curl/0.jpg",
+        "Standing_Concentration_Curl/1.jpg"
+      ],
+      "id": "Standing_Concentration_Curl",
+      "nameZh": "啞鈴-集中彎舉(站姿)"
+    },
+    {
+      "name": "Standing Dumbbell Calf Raise",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand with your torso upright holding two dumbbells in your hands by your sides. Place the ball of the foot on a sturdy and stable wooden board (that is around 2-3 inches tall) while your heels extend off and touch the floor. This will be your starting position.",
+        "With the toes pointing either straight (to hit all parts equally), inwards (for emphasis on the outer head) or outwards (for emphasis on the inner head), raise the heels off the floor as you exhale by contracting the calves. Hold the top contraction for a second.",
+        "As you inhale, go back to the starting position by slowly lowering the heels.",
+        "Repeat for the recommended amount of times."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Calf_Raise/0.jpg",
+        "Standing_Dumbbell_Calf_Raise/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Calf_Raise",
+      "nameZh": "啞鈴-提踵(站姿)"
+    },
+    {
+      "name": "Standing Dumbbell Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Standing with your feet shoulder width apart, take a dumbbell in each hand. Raise the dumbbells to head height, the elbows out and about 90 degrees. This will be your starting position.",
+        "Maintaining strict technique with no leg drive or leaning back, extend through the elbow to raise the weights together directly above your head.",
+        "Pause, and slowly return the weight to the starting position."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Press/0.jpg",
+        "Standing_Dumbbell_Press/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Press",
+      "nameZh": "啞鈴-推舉(站姿)"
+    },
+    {
+      "name": "Standing Dumbbell Reverse Curl",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "instructions": [
+        "To begin, stand straight with a dumbbell in each hand using a pronated grip (palms facing down). Your arms should be fully extended while your feet are shoulder width apart from each other. This is the starting position.",
+        "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Reverse_Curl/0.jpg",
+        "Standing_Dumbbell_Reverse_Curl/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Reverse_Curl",
+      "nameZh": "啞鈴-彎舉(站姿反向)"
+    },
+    {
+      "name": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Hold the dumbbells in front of your thighs, palms facing your thighs.",
+        "Keep your arms straight with a slight bend at the elbows but keep them locked. This will be your starting position.",
+        "Raise the dumbbells in a semicircular motion to arm's length overhead as you exhale.",
+        "Slowly return to the starting position using the same path as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/0.jpg",
+        "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+      "nameZh": "啞鈴-站姿直臂前平舉過頭"
+    },
+    {
+      "name": "Standing Dumbbell Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "To begin, stand up with a dumbbell held by both hands. Your feet should be about shoulder width apart from each other. Slowly use both hands to grab the dumbbell and lift it over your head until both arms are fully extended.",
+        "The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hands should be facing up towards the ceiling. This will be your starting position.",
+        "Keeping your upper arms close to your head with elbows in and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Triceps_Extension/0.jpg",
+        "Standing_Dumbbell_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Triceps_Extension",
+      "nameZh": "啞鈴-三頭伸展(站姿)"
+    },
+    {
+      "name": "Standing Dumbbell Upright Row",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "traps"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "instructions": [
+        "Grasp a dumbbell in each hand with a pronated (palms forward) grip that is slightly less than shoulder width. The dumbbells should be resting on top of your thighs. Your arms should be extended with a slight bend at the elbows and your back should be straight. This will be your starting position.",
+        "Use your side shoulders to lift the dumbbells as you exhale. The dumbbells should be close to the body as you move it up and the elbows should drive the motion. Continue to lift them until they nearly touch your chin. Tip: Your elbows should drive the motion. As you lift the dumbbells, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
+        "Lower the dumbbells back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Dumbbell_Upright_Row/0.jpg",
+        "Standing_Dumbbell_Upright_Row/1.jpg"
+      ],
+      "id": "Standing_Dumbbell_Upright_Row",
+      "nameZh": "啞鈴-直立划船(站姿)"
+    },
+    {
+      "name": "Standing Elevated Quad Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": null,
+      "equipment": "other",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Start by standing with your back about two to three feet away from a bench or step.",
+        "Lift one leg behind you and rest your foot on the step,either on your instep or the ball of your foot, whichever you find most comfortable.",
+        "Keep your supporting knee slightly bent and avoid letting that knee extend out beyond your toes. Switch sides."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Elevated_Quad_Stretch/0.jpg",
+        "Standing_Elevated_Quad_Stretch/1.jpg"
+      ],
+      "id": "Standing_Elevated_Quad_Stretch",
+      "nameZh": "股四頭肌伸展(站姿墊高)"
+    },
+    {
+      "name": "Standing Front Barbell Raise Over Head",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "To begin, stand straight with a barbell in your hands. You should grip the bar with palms facing down and a closer than shoulder width grip apart from each other.",
+        "Your feet should be shoulder width apart from each other. Your elbows should be slightly bent. This is the starting position.",
+        "Lift the barbell up until it is directly over your head while exhaling. Make sure to keep your elbows slightly bent when performing each repetition.",
+        "Once you feel the contraction, begin to lower the barbell back down to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Front_Barbell_Raise_Over_Head/0.jpg",
+        "Standing_Front_Barbell_Raise_Over_Head/1.jpg"
+      ],
+      "id": "Standing_Front_Barbell_Raise_Over_Head",
+      "nameZh": "槓鈴-前平舉過頭(站姿)"
+    },
+    {
+      "name": "Standing Gastrocnemius Calf Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": null,
+      "equipment": null,
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "instructions": [
+        "Place your right heel on a step with your knee extended and lean forward to grab your right toe with your right hand. Your left knee should be slightly bent and your back should be straight.",
+        "Support your weight on your left leg and place your left hand on your left thigh.",
+        "Pull your right toes toward your knee until you feel a stretch in your calf."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Gastrocnemius_Calf_Stretch/0.jpg",
+        "Standing_Gastrocnemius_Calf_Stretch/1.jpg"
+      ],
+      "id": "Standing_Gastrocnemius_Calf_Stretch",
+      "nameZh": "站姿腓腸肌伸展"
+    },
+    {
+      "name": "Standing Hamstring and Calf Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": null,
+      "equipment": "other",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Being by looping a belt, band, or rope around one foot. While standing, place that foot forward.",
+        "Bend your back leg, while keeping the front one straight. Now raise the toes of your front foot off of the ground and lean forward.",
+        "Using the belt, pull on the top of the foot to increase the stretch in the calf. Hold for 10-20 seconds and repeat with the other foot."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Hamstring_and_Calf_Stretch/0.jpg",
+        "Standing_Hamstring_and_Calf_Stretch/1.jpg"
+      ],
+      "id": "Standing_Hamstring_and_Calf_Stretch",
+      "nameZh": "腿後肌小腿伸展(站姿)"
+    },
+    {
+      "name": "Standing Hip Circles",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "abductors"
+      ],
+      "secondaryMuscles": [
+        "adductors"
+      ],
+      "instructions": [
+        "Begin standing on one leg, holding to a vertical support.",
+        "Raise the unsupported knee to 90 degrees. This will be your starting position.",
+        "Open the hip as far as possible, attempting to make a big circle with your knee.",
+        "Perform this movement slowly for a number of repetitions, and repeat on the other side."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Hip_Circles/0.jpg",
+        "Standing_Hip_Circles/1.jpg"
+      ],
+      "id": "Standing_Hip_Circles",
+      "nameZh": "徒手-髖繞環(站姿)"
+    },
+    {
+      "name": "Standing Hip Flexors",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": null,
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
+        "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Hip_Flexors/0.jpg",
+        "Standing_Hip_Flexors/1.jpg"
+      ],
+      "id": "Standing_Hip_Flexors",
+      "nameZh": "站姿髖屈肌伸展"
+    },
+    {
+      "name": "Standing Inner-Biceps Curl",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand up with a dumbbell in each hand being held at arms length. The elbows should be close to the torso. Your legs should be at about shoulder's width apart from each other.",
+        "Rotate the palms of the hands so that they are facing inward in a neutral position. This will be your starting position.",
+        "While holding the upper arms stationary, curl the weights out while contracting the biceps as you breathe out. Your wrist should turn so that when the weights are fully elevated you have supinated grip (palms facing up).",
+        "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: Keep the forearms aligned with your outer deltoids.",
+        "Hold the contracted position for a second as you squeeze the biceps.",
+        "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate the wrists as you lower the weight in order to switch back to a neutral grip.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Inner-Biceps_Curl/0.jpg",
+        "Standing_Inner-Biceps_Curl/1.jpg"
+      ],
+      "id": "Standing_Inner-Biceps_Curl",
+      "nameZh": "啞鈴-內側二頭彎舉(站姿)"
+    },
+    {
+      "name": "Standing Lateral Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": null,
+      "equipment": null,
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Take a slightly wider than hip distance stance with your knees slightly bent.",
+        "Place your right hand on your right hip to support the spine.",
+        "Raise your left arm in a vertical line and place your left hand behind your head. Keep it there as you incline your torso to the right.",
+        "Keep your weight evenly distributed between both legs (don't lean into your left hip). Switch sides."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Lateral_Stretch/0.jpg",
+        "Standing_Lateral_Stretch/1.jpg"
+      ],
+      "id": "Standing_Lateral_Stretch",
+      "nameZh": "側向伸展(站姿)"
+    },
+    {
+      "name": "Standing Leg Curl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "machine",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Adjust the machine lever to fit your height and lie with your torso bent at the waist facing forward around 30-45 degrees (since an angled position is more favorable for hamstrings recruitment) with the pad of the lever on the back of your right leg (just a few inches under the calves) and the front of the right leg on top of the machine pad.",
+        "Keeping the torso bent forward, ensure your leg is fully stretched and grab the side handles of the machine. Position your toes straight. This will be your starting position.",
+        "As you exhale, curl your right leg up as far as possible without lifting the upper leg from the pad. Once you hit the fully contracted position, hold it for a second.",
+        "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions.",
+        "Perform the same exercise now for the left leg."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Leg_Curl/0.jpg",
+        "Standing_Leg_Curl/1.jpg"
+      ],
+      "id": "Standing_Leg_Curl",
+      "nameZh": "機械-腿彎舉(站姿)"
+    },
+    {
+      "name": "Standing Long Jump",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "This drill is best done in sand or other soft landing surface. Ensure that you are able to measure distance. Stand in a partial squat stance with feet shoulder width apart.",
+        "Utilizing a big arm swing and a countermovement of the legs, jump forward as far as you can.",
+        "Attempt to land with your feet out in front you, reaching as far as possible with your legs.",
+        "Measure the distance from your landing point to the starting point and track results."
+      ],
+      "category": "plyometrics",
+      "images": [
+        "Standing_Long_Jump/0.jpg",
+        "Standing_Long_Jump/1.jpg"
+      ],
+      "id": "Standing_Long_Jump",
+      "nameZh": "徒手-立定跳遠(站姿)"
+    },
+    {
+      "name": "Standing Low-Pulley Deltoid Raise",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "instructions": [
+        "Start by standing to the right side of a low pulley row. Use your left hand to come across the body and grab a single handle attached to the low pulley with a pronated grip (palms facing down). Rest your arm in front of you. Your right hand should grab the machine for better support and balance.",
+        "Make sure that your back is erect and your feet are shoulder width apart from each other. This is the starting position.",
+        "Begin to use the left hand and come across your body out until it is elevated to shoulder height while exhaling.",
+        "Feel the contraction at the top for a second and begin to slowly lower the handle back down to the original starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Low-Pulley_Deltoid_Raise/0.jpg",
+        "Standing_Low-Pulley_Deltoid_Raise/1.jpg"
+      ],
+      "id": "Standing_Low-Pulley_Deltoid_Raise",
+      "nameZh": "纜繩-三角肌平舉(站姿低滑輪)"
+    },
+    {
+      "name": "Standing Low-Pulley One-Arm Triceps Extension",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "shoulders"
+      ],
+      "instructions": [
+        "Grab a single handle with your left arm next to the low pulley machine. Turn away from the machine keeping the handle to the side of your body with your arm fully extended. Now use both hands to elevate the single handle directly above the head with the palm facing forward. Keep your upper arm completely vertical (perpendicular to the floor) and put your right hand on your left elbow to help keep it steady. This is the starting position.",
+        "Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the single handle. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Low-Pulley_One-Arm_Triceps_Extension/0.jpg",
+        "Standing_Low-Pulley_One-Arm_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Low-Pulley_One-Arm_Triceps_Extension",
+      "nameZh": "纜繩-三頭伸展(站姿低滑輪單手)"
+    },
+    {
+      "name": "Standing Military Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Start by placing a barbell that is about chest high on a squat rack. Once you have selected the weights, grab the barbell using a pronated (palms facing forward) grip. Make sure to grip the bar wider than shoulder width apart from each other.",
+        "Slightly bend the knees and place the barbell on your collar bone. Lift the barbell up keeping it lying on your chest. Take a step back and position your feet shoulder width apart from each other.",
+        "Once you pick up the barbell with the correct grip length, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
+        "Lower the bar down to the collarbone slowly as you inhale.",
+        "Lift the bar back up to the starting position as you exhale.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Military_Press/0.jpg",
+        "Standing_Military_Press/1.jpg"
+      ],
+      "id": "Standing_Military_Press",
+      "nameZh": "槓鈴-軍事推舉(站姿)"
+    },
+    {
+      "name": "Standing Olympic Plate Hand Squeeze",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "other",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "biceps"
+      ],
+      "instructions": [
+        "To begin, stand straight while holding a weight plate by the ridge at arm's length in each hand using a neutral grip (palms facing in). You feet should be shoulder width apart from each other. This will be your starting position.",
+        "Lower the plates until the fingers are nearly extended but can still hold weights. Inhale as you lower the plates.",
+        "Now raise the plates back to the starting position as you exhale by closing your hands.",
+        "Repeat for the recommended amount of repetitions prescribed in your program."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Olympic_Plate_Hand_Squeeze/0.jpg",
+        "Standing_Olympic_Plate_Hand_Squeeze/1.jpg"
+      ],
+      "id": "Standing_Olympic_Plate_Hand_Squeeze",
+      "nameZh": "奧林匹克槓片捏握(站姿)"
+    },
+    {
+      "name": "Standing One-Arm Cable Curl",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Start out by grabbing single handle next to the low pulley machine. Make sure you are far enough from the machine so that your arm is supporting the weight.",
+        "Make sure that your upper arm is stationary, perpendicular to the floor with elbows in and palms facing forward. Your non lifting arm should be grabbing your waist. This will allow you to keep your balance.",
+        "Slowly begin to curl the single handle upwards while keeping the upper arm stationary until your forearm touches your bicep while exhaling. Tip: Only the forearm should move.",
+        "Hold the contraction position as you squeeze the bicep and then lower the single handle back down to the starting position as you inhale.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms while performing this exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_One-Arm_Cable_Curl/0.jpg",
+        "Standing_One-Arm_Cable_Curl/1.jpg"
+      ],
+      "id": "Standing_One-Arm_Cable_Curl",
+      "nameZh": "纜繩-彎舉(站姿單手)"
+    },
+    {
+      "name": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand on the back side of an incline bench as if you were going to be a spotter for someone. Have a dumbbell in one hand and rest it across the incline bench with a supinated (palms up) grip.",
+        "Position your non lifting hand at the corner or side of the incline bench. The chest should be pressed against the top part of the incline and your feet should be pressed against the floor at a wide stance. This is the starting position.",
+        "While holding the upper arm stationary, curl the dumbbell upward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a second.",
+        "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms while performing this exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/0.jpg",
+        "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/1.jpg"
+      ],
+      "id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+      "nameZh": "啞鈴-上斜凳彎舉(站姿單手)"
+    },
+    {
+      "name": "Standing One-Arm Dumbbell Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "shoulders"
+      ],
+      "instructions": [
+        "To begin, stand up with a dumbbell held in one hand. Your feet should be about shoulder width apart from each other. Now fully extend the arm with the dumbbell over your head. Tip: The small finger of your hand should be facing the ceiling and the palm of your hand should be facing forward. The dumbbell should be above your head.",
+        "This will be your starting position.",
+        "Keeping your upper arm close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearm touch your bicep. Tip: The upper arm should remain stationary and only the forearm should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
+        "Standing_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_One-Arm_Dumbbell_Triceps_Extension",
+      "nameZh": "啞鈴-三頭伸展(站姿單手)"
+    },
+    {
+      "name": "Standing Overhead Barbell Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "shoulders"
+      ],
+      "instructions": [
+        "To begin, stand up holding a barbell or e-z bar using a pronated grip (palms facing forward) with your hands closer than shoulder width apart from each other. Your feet should be about shoulder width apart.",
+        "Now elevate the barbell above your head until your arms are fully extended. Keep your elbows in. This will be your starting position.",
+        "Keeping your upper arms close to your head and elbows in, perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the barbell. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Overhead_Barbell_Triceps_Extension/0.jpg",
+        "Standing_Overhead_Barbell_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Overhead_Barbell_Triceps_Extension",
+      "nameZh": "槓鈴-過頭三頭伸展(站姿)"
+    },
+    {
+      "name": "Standing Palm-In One-Arm Dumbbell Press",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Start by having a dumbbell in one hand with your arm fully extended to the side using a neutral grip. Use your other arm to hold on to an incline bench to keep your balance.",
+        "Your feet should be shoulder width apart from each other. Now slowly lift the dumbbell up until you create a 90 degree angle with your arm. Note: Your forearm should be perpendicular to the floor. Continue to maintain a neutral grip throughout the entire exercise.",
+        "Slowly lift the dumbbell up until your arm is fully extended. This the starting position.",
+        "While inhaling lower the weight down until your arm is at a 90 degree angle again.",
+        "Feel the contraction for a second and then lift the weight back up towards the starting position while exhaling. Remember to hold on to the incline bench and keep your feet positioned to keep balance during the exercise.",
+        "Repeat for the recommended amount of repetitions.",
+        "Switch arms and repeat the exercise."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Palm-In_One-Arm_Dumbbell_Press/0.jpg",
+        "Standing_Palm-In_One-Arm_Dumbbell_Press/1.jpg"
+      ],
+      "id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
+      "nameZh": "啞鈴-推舉(站姿單手掌心朝內)"
+    },
+    {
+      "name": "Standing Palms-In Dumbbell Press",
+      "force": "push",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "triceps"
+      ],
+      "instructions": [
+        "Start by having a dumbbell in each hand with your arm fully extended to the side using a neutral grip. Your feet should be shoulder width apart from each other. Now slowly lift the dumbbells up until you create a 90 degree angle with your arms. Note: Your forearms should be perpendicular to the floor. This the starting position.",
+        "Continue to maintain a neutral grip throughout the entire exercise. Slowly lift the dumbbells up until your arms are fully extended.",
+        "While inhaling lower the weights down until your arm is at a 90 degree angle again.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Palms-In_Dumbbell_Press/0.jpg",
+        "Standing_Palms-In_Dumbbell_Press/1.jpg"
+      ],
+      "id": "Standing_Palms-In_Dumbbell_Press",
+      "nameZh": "啞鈴-推舉(站姿掌心朝內)"
+    },
+    {
+      "name": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Start by standing straight and holding a barbell behind your glutes at arm's length while using a pronated grip (palms will be facing back away from the glutes) and having your hands shoulder width apart from each other.",
+        "You should be looking straight forward while your feet are shoulder width apart from each other. This is the starting position.",
+        "While exhaling, slowly elevate the barbell up by curling your wrist in a semi-circular motion towards the ceiling. Note: Your wrist should be the only body part moving for this exercise.",
+        "Hold the contraction for a second and lower the barbell back down to the starting position while inhaling.",
+        "Repeat for the recommended amount of repetitions.",
+        "When finished, lower the barbell down to the squat rack or the floor by bending the knees. Tip: It is easiest to either pick it up from a squat rack or have a partner hand it to you."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/0.jpg",
+        "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/1.jpg"
+      ],
+      "id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+      "nameZh": "槓鈴-背後腕彎舉(站姿掌心朝上)"
+    },
+    {
+      "name": "Standing Pelvic Tilt",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": null,
+      "primaryMuscles": [
+        "lower back"
+      ],
+      "secondaryMuscles": [
+        "glutes"
+      ],
+      "instructions": [
+        "Start off with your feet hip-distance apart.",
+        "Bend your knees slightly to keep them soft and springy.",
+        "You may want to move your pelvis forward and backward and back few times before holding the tailbone forward in this stretch."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Pelvic_Tilt/0.jpg",
+        "Standing_Pelvic_Tilt/1.jpg"
+      ],
+      "id": "Standing_Pelvic_Tilt",
+      "nameZh": "骨盆傾斜(站姿)"
+    },
+    {
+      "name": "Standing Rope Crunch",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "cable",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Attach a rope to a high pulley and select an appropriate weight.",
+        "Stand with your back to the cable tower. Take the rope with both hands over your shoulders, holding it to your upper chest. This will be your starting position.",
+        "Perform the movement by flexing the spine, crunching the weight down as far as you can.",
+        "Hold the peak contraction for a moment before returning to the starting position."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Rope_Crunch/0.jpg",
+        "Standing_Rope_Crunch/1.jpg"
+      ],
+      "id": "Standing_Rope_Crunch",
+      "nameZh": "纜繩-捲腹(站姿繩索)"
+    },
+    {
+      "name": "Standing Soleus And Achilles Stretch",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": null,
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "Stand with your feet hip-distance apart, one foot slightly in front of the other.",
+        "Bend both knees, keeping your back heel on the floor. Switch sides."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Soleus_And_Achilles_Stretch/0.jpg",
+        "Standing_Soleus_And_Achilles_Stretch/1.jpg"
+      ],
+      "id": "Standing_Soleus_And_Achilles_Stretch",
+      "nameZh": "站姿比目魚肌與跟腱伸展"
+    },
+    {
+      "name": "Standing Toe Touches",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": null,
+      "equipment": null,
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves"
+      ],
+      "instructions": [
+        "Stand with some space in front and behind you.",
+        "Bend at the waist, keeping your legs straight, until you can relax and let your upper body hang down in front of you. Let your arms and hands hang down naturally. Hold for 10 to 20 seconds."
+      ],
+      "category": "stretching",
+      "images": [
+        "Standing_Toe_Touches/0.jpg",
+        "Standing_Toe_Touches/1.jpg"
+      ],
+      "id": "Standing_Toe_Touches",
+      "nameZh": "腳尖碰觸(站姿)"
+    },
+    {
+      "name": "Standing Towel Triceps Extension",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "To begin, stand up with both arms fully extended above the head holding one end of a towel with both hands. Your elbows should be in and the arms perpendicular to the floor with the palms facing each other while your feet should be shoulder width apart from each other. This is the starting position.",
+        "Now communicate with your partner so that he/she can grip the other side of the towel to apply resistance. Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+        "Go back to the starting position by using the triceps to raise the towel. Breathe out as you perform this step.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Standing_Towel_Triceps_Extension/0.jpg",
+        "Standing_Towel_Triceps_Extension/1.jpg"
+      ],
+      "id": "Standing_Towel_Triceps_Extension",
+      "nameZh": "徒手-站姿毛巾三頭伸展"
+    },
+    {
+      "name": "Standing Two-Arm Overhead Throw",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "medicine ball",
+      "primaryMuscles": [
+        "shoulders"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "lats"
+      ],
+      "instructions": [
+        "Stand with your feet shoulder width apart holding a medicine ball in both hands. To begin, reach the medicine ball deep behind your head as you bend the knees slightly and lean back.",
+        "Violently throw the ball forward, flexing at the hip and using your whole body to complete the movement.",
+        "The medicine ball can be thrown to a partner or to a wall, receiving it as it bounces back."
+      ],
+      "category": "plyometrics",
+      "images": [
+        "Standing_Two-Arm_Overhead_Throw/0.jpg",
+        "Standing_Two-Arm_Overhead_Throw/1.jpg"
+      ],
+      "id": "Standing_Two-Arm_Overhead_Throw",
+      "nameZh": "藥球-過頭拋擲(站姿雙手)"
+    },
+    {
+      "name": "Star Jump",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings",
+        "shoulders"
+      ],
+      "instructions": [
+        "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+        "To initiate the move, squat down halfway and explode back up as high as possible. Fully extend your entire body, spreading your legs and arms away from the body.",
+        "As you land, bring your limbs back in and absorb your impact through the legs."
+      ],
+      "category": "plyometrics",
+      "images": [
+        "Star_Jump/0.jpg",
+        "Star_Jump/1.jpg"
+      ],
+      "id": "Star_Jump",
+      "nameZh": "徒手-星形跳"
+    },
+    {
+      "name": "Step-up with Knee Raise",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "quadriceps"
+      ],
+      "instructions": [
+        "Stand facing a box or bench of an appropriate height with your feet together. This will be your starting position.",
+        "Begin the movement by stepping up, putting your left foot on the top of the bench. Extend through the hip and knee of your front leg to stand up on the box. As you stand on the box with your left leg, flex your right knee and hip, bringing your knee as high as you can.",
+        "Reverse this motion to step down off the box, and then repeat the sequence on the opposite leg."
+      ],
+      "category": "strength",
+      "images": [
+        "Step-up_with_Knee_Raise/0.jpg",
+        "Step-up_with_Knee_Raise/1.jpg"
+      ],
+      "id": "Step-up_with_Knee_Raise",
+      "nameZh": "徒手-登階抬膝"
+    },
+    {
+      "name": "Step Mill",
+      "force": null,
+      "level": "intermediate",
+      "mechanic": null,
+      "equipment": "machine",
+      "primaryMuscles": [
+        "quadriceps"
+      ],
+      "secondaryMuscles": [
+        "calves",
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "To begin, step onto the stepmill and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Use caution so that you don't trip as you climb the stairs. It is recommended that you maintain your grip on the handles so that you don't fall.",
+        "Stepmills offer convenience, cardiovascular benefits, and usually have less impact than running outside while offering a similar rate of calories burned. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+      ],
+      "category": "cardio",
+      "images": [
+        "Step_Mill/0.jpg",
+        "Step_Mill/1.jpg"
+      ],
+      "id": "Step_Mill",
+      "nameZh": "機械-階梯機"
+    },
+    {
+      "name": "Stiff-Legged Barbell Deadlift",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "lower back"
+      ],
+      "instructions": [
+        "Grasp a bar using an overhand grip (palms facing down). You may need some wrist wraps if using a significant amount of weight.",
+        "Stand with your torso straight and your legs spaced using a shoulder width or narrower stance. The knees should be slightly bent. This is your starting position.",
+        "Keeping the knees stationary, lower the barbell to over the top of your feet by bending at the hips while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Inhale as you perform this movement.",
+        "Start bringing your torso up straight again by extending your hips until you are back at the starting position. Exhale as you perform this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Stiff-Legged_Barbell_Deadlift/0.jpg",
+        "Stiff-Legged_Barbell_Deadlift/1.jpg"
+      ],
+      "id": "Stiff-Legged_Barbell_Deadlift",
+      "nameZh": "槓鈴-硬舉(直腿)"
+    },
+    {
+      "name": "Stiff-Legged Dumbbell Deadlift",
+      "force": "pull",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "lower back"
+      ],
+      "instructions": [
+        "Grasp a couple of dumbbells holding them by your side at arm's length.",
+        "Stand with your torso straight and your legs spaced using a shoulder width or narrower stance. The knees should be slightly bent. This is your starting position.",
+        "Keeping the knees stationary, lower the dumbbells to over the top of your feet by bending at the waist while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Exhale as you perform this movement",
+        "Start bringing your torso up straight again by extending your hips and waist until you are back at the starting position. Inhale as you perform this movement.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+        "Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+      ],
+      "id": "Stiff-Legged_Dumbbell_Deadlift",
+      "nameZh": "啞鈴-硬舉(直腿)"
+    },
+    {
+      "name": "Stiff Leg Barbell Good Morning",
+      "force": "push",
+      "level": "beginner",
+      "mechanic": "compound",
+      "equipment": "barbell",
+      "primaryMuscles": [
+        "lower back"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "instructions": [
+        "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+        "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+        "Step away from the rack and position your legs using a shoulder width medium stance. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position.",
+        "Keeping your legs stationary, move your torso forward by bending at the hips while inhaling. Lower your torso until it is parallel with the floor.",
+        "Begin to raise the bar as you exhale by elevating your torso back to the starting position.",
+        "Repeat for the recommended amount of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Stiff_Leg_Barbell_Good_Morning/0.jpg",
+        "Stiff_Leg_Barbell_Good_Morning/1.jpg"
+      ],
+      "id": "Stiff_Leg_Barbell_Good_Morning",
+      "nameZh": "槓鈴-早安式(直腿)"
+    },
+    {
+      "name": "Stomach Vacuum",
+      "force": "static",
+      "level": "beginner",
+      "mechanic": "isolation",
+      "equipment": "body only",
+      "primaryMuscles": [
+        "abdominals"
+      ],
+      "secondaryMuscles": [],
+      "instructions": [
+        "To begin, stand straight with your feet shoulder width apart from each other. Place your hands on your hips. This is the starting position.",
+        "Now slowly inhale as much air as possible and then start to exhale as much as possible while bringing your stomach in as much as possible and hold this position. Try to visualize your navel touching your backbone.",
+        "One isometric contraction is around 20 seconds. During the 20 second hold, try to breathe normally. Then inhale and bring your stomach back to the starting position.",
+        "Once you have practiced this exercise, try to perform this exercise for longer than 20 seconds. Tip: You can work your way up to 40-60 seconds.",
+        "Repeat for the recommended amount of sets."
+      ],
+      "category": "stretching",
+      "images": [
+        "Stomach_Vacuum/0.jpg",
+        "Stomach_Vacuum/1.jpg"
+      ],
+      "id": "Stomach_Vacuum",
+      "nameZh": "徒手-腹部真空收縮"
+    },
+    {
+      "name": "Straight-Arm Dumbbell Pullover",
+      "force": "pull",
+      "level": "intermediate",
+      "mechanic": "compound",
+      "equipment": "dumbbell",
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "lats",
+        "shoulders",
+        "triceps"
+      ],
+      "instructions": [
+        "Place a dumbbell standing up on a flat bench.",
+        "Ensuring that the dumbbell stays securely placed at the top of the bench, lie perpendicular to the bench (torso across it as in forming a cross) with only your shoulders lying on the surface. Hips should be below the bench and legs bent with feet firmly on the floor. The head will be off the bench as well.",
+        "Grasp the dumbbell with both hands and hold it straight over your chest at arms length. Both palms should be pressing against the underside one of the sides of the dumbbell. This will be your starting position.\nCaution: Always ensure that the dumbbell used for this exercise is secure. Using a dumbbell with loose plates can result in the dumbbell falling apart and falling on your face.",
+        "While keeping your arms straight, lower the weight slowly in an arc behind your head while breathing in until you feel a stretch on the chest.",
+        "At that point, bring the dumbbell back to the starting position using the arc through which the weight was lowered and exhale as you perform this movement.",
+        "Hold the weight on the initial position for a second and repeat the motion for the prescribed number of repetitions."
+      ],
+      "category": "strength",
+      "images": [
+        "Straight-Arm_Dumbbell_Pullover/0.jpg",
+        "Straight-Arm_Dumbbell_Pullover/1.jpg"
+      ],
+      "id": "Straight-Arm_Dumbbell_Pullover",
+      "nameZh": "啞鈴-仰臥拉舉(直臂)"
+    }
+  ]
+}

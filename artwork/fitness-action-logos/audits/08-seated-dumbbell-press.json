@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-dumbbell-press.png",
+  "image_sha256": "88ff391e8d57c91f392fd47c610cb8f793cb647e510a845d6fd827473d67625f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "88ff391e8d57c91f392fd47c610cb8f793cb647e510a845d6fd827473d67625f",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Back-supported seated athlete presses two separate dumbbells overhead with straight arms, a clear head gap, and both feet planted on the base."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "bbc765c7b8e9b9a0046bf82d532f6979959e5f941d5e241ccc40475aeee9ee90",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Two overhead dumbbells, straight arms, head gap, supported seat, and planted feet remain clear."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show top seated dumbbell shoulder press with both dumbbells locked overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show connected seated figure has head, torso, two arms and hands on separate dumbbells, two bent legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both shoulders and elbows extend overhead with wrists stacked to dumbbells; back support, knees, and ankles remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show exactly two separate compact dumbbells are held one per hand and a simple back-supported bench provides seated base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show athlete, bench back, arms, dumbbells, and feet share a coherent front/three-quarter seated perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show each dumbbell load travels through hand, stacked wrist/elbow, and shoulder into supported torso while feet brace base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show dumbbells and hands remain separate above head, both arms are distinct, and neither weight crosses head/neck."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black silhouette, restrained white separators, simple bench, plain square canvas, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two overhead dumbbells, straight arms, head gap, seat back, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, merged weights, bar through head, missing hand, floating bench, or stray mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two separate dumbbells overhead from a back-supported seat distinguish this from barbell press, Arnold press, and standing press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-against-wall.png",
+  "image_sha256": "ad649b340ed21b71c1b932cd4cdc68b9caccf14db59ea7d20a21c0b2a4ce503c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a held one-arm wall lat stretch: a standing body leans laterally toward a wall with one bent forearm braced against it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and two planted feet are readable; the free arm remains separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The braced elbow and bent forearm contact the wall at shoulder height, while the torso leans toward that arm and the spine remains elongated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single simple vertical wall plane is the only support; there are no weights, cables, or extra apparatus."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The clean side body, vertical wall, elbow/forearm contact, and floor-supported feet share a consistent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The stretch path runs from the leaning torso through the bent forearm and elbow into the wall, opposed by both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the braced forearm, wall, head, free arm, legs, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black rounded silhouette, simple wall line, restrained white cuts, plain white field, and margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the wall, bent-arm contact, lateral lean, free arm, and both feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradients, shadows, watermark, border, equipment, detached wall, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent forearm wall brace and controlled lateral lean distinguish this from a side bend, wall push-up, wall triceps stretch, and cable exercise."
+    }
+  }
+}

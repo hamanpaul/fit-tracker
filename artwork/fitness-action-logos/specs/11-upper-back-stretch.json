@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upper-back-stretch",
+  "source_exercise_id": "Upper_Back_Stretch",
+  "slug": "upper-back-stretch",
+  "display_name_zh": "上背伸展",
+  "exercise_en": "upper back stretch",
+  "variant_en": "standing clasped-hand shoulder-rounding stretch",
+  "phase_en": "static hold with the fingers clasped, thumbs pointing down, both arms reaching forward, and the shoulders rounded away from the hands",
+  "view_family": "front",
+  "view_description_en": "a centered front view that separates the clasped hands, forward-reaching forearms, rounded shoulders, upright torso, and planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stands upright with both feet planted and the upper back gently rounded",
+    "both arms extend forward from the shoulders with the elbows softly straight and the hands clasped together",
+    "the shoulders protract away from the clasped hands while the head stays aligned over the torso"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment or support",
+    "the only hand contact is between the clasped fingers and the only ground contacts are both feet",
+    "the forward-reaching hands remain unsupported in the air"
+  ],
+  "load_path_en": "The upright feet stabilize the static stance while the clasped hands reach forward and the shoulder blades spread to create a controlled upper-back stretch.",
+  "must_show_en": [
+    "two hands visibly clasped together in front of the chest",
+    "both arms reaching forward with rounded shoulders and an upright torso",
+    "both feet planted in an equipment-free standing posture"
+  ],
+  "must_not_show_en": [
+    "hands held overhead, behind the back, or in a cable handle",
+    "a cross-body elbow hold, a bent-over row, or a chest press",
+    "weights, a wall, a bench, or an unstable one-foot stance"
+  ],
+  "confusion_set_en": [
+    "a triceps side stretch",
+    "a standing chest stretch",
+    "a cable face pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the interlocked fingers and thumbs-down orientation readable in front of the chest; emphasize shoulder rounding and forward reach rather than an overhead or cross-body pose."
+}

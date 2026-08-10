@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a suspended fallout, specifically the standing suspension fallout at full shoulder extension.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak forward lean with straight arms overhead and the body held rigid from a three-quarter front view showing the overhead anchor, two taut straps, straight arms beyond the head, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, torso, hips, and ankles form one rigid forward-leaning line, both elbows are straight and both shoulders extend so the arms reach overhead beyond the head, and both feet remain planted with heels grounded while the body pivots from the ankles. Equipment geometry: a single overhead rack anchor sits above and behind the athlete, two separate taut suspension straps run continuously from the anchor to two handles, and both hands grip the handles beyond the head without any strap crossing the torso. Load and contact path: The overhead anchor tensions both straps into the handles and hands, while the rigid body transfers that force through the shoulders and hips to both planted feet.
+
+Identity cues that must remain visible: two connected straps and two hand-held handles, straight arms reaching overhead beyond the head, and a rigid diagonal body with both feet on the floor. The icon must be recognizable as a suspended fallout within three seconds and must not be confused with a suspended push-up, an ab wheel rollout, and a standing incline push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows or a sagging hip line, feet hanging from the straps or hands touching the floor, and a low suspended push-up or an ab-wheel with no straps; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The key identity cue is the straight-arm overhead reach at full fallout; keep both feet grounded and the two straps taut from one high anchor.

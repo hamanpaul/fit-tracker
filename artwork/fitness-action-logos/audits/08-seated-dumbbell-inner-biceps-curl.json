@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-dumbbell-inner-biceps-curl.png",
+  "image_sha256": "1c7357c51d7751c4f7394f3b8baa24272026aaa650825b39b3bdc6e57bc6dd2f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "1c7357c51d7751c4f7394f3b8baa24272026aaa650825b39b3bdc6e57bc6dd2f",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Upright seated athlete has both upper arms close to the torso and both forearms arcing outward to dumbbells placed outside the shoulders; bench and planted feet are coherent."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "9f02f684c9125a90d99a28edd9c82d05ebf385e50cdf7d74715b0670482a10df",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Two dumbbells outside the shoulder line, outward forearm angles, close elbows, seat, and feet remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show top seated bilateral inner-biceps curl with both dumbbells raised beside the shoulders on outward arcs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show connected seated figure has a head, torso, two close upper arms, two forearms/hands, two dumbbells, two legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both elbows stay near ribs while forearms flex outward with rotated wrists; hips remain seated and knees/ankles stay stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show exactly two separate compact dumbbells are held one per hand and a flat back-supported bench provides the seated base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show body, bench, both arms, and two outward dumbbell axes share one consistent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show each load travels through a hand and outward forearm into a close elbow and shoulder while bench and planted feet brace the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both dumbbells sit outside shoulders, both hands contact them, and no weight crosses chest or merges with head/bench."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black silhouette, restrained white separators, simple bench, plain square canvas, and generous margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two outside dumbbells, outward forearms, close elbows, seated bench, and feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, arrows, color, watermark, fused dumbbells, missing limb, flared lateral-raise geometry, or stray mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show close upper arms plus outward forearms and dumbbells outside shoulders distinguish this from standard seated curl, hammer curl, and lateral raise."
+    }
+  }
+}

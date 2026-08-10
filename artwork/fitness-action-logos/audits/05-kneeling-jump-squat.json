@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-jump-squat.png",
+  "image_sha256": "95bcc5d2625cf81b0fbd154c27f4e6ed595e17264089db61d53d6beeaf6e7c2c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one foot planted, the opposite knee down in the kneeling transition, a bar across the upper back, and both hands gripping; the transition remains recognizable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms/hands, both lower limbs, the planted foot, rear knee/foot, torso, and round head are present without duplicated limbs in either view."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The front hip/knee/ankle and rear kneeling knee form a coherent split-kneeling rise; both elbows bend around the bar and the head is clear of the shaft at original and 128px."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous barbell crosses behind the upper back with both hands contacting it and both plate ends visibly attached to the shaft in the same perspective; no cable or disconnected plate appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter bar axis, both plate stacks, hands, upper-back contact, and split-kneeling body share one consistent projection in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests across the upper back and is stabilized by both hands; the front foot and rear knee provide the visible transition contacts, with no floating bar or plate."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate bar shaft, both hands, head, front leg, and rear lower limb; both plate ends and the kneeling transition remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series black rounded silhouette, round head, simple white cuts, simplified weight plates, white background, and margin treatment at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the barbell with two ends, one planted foot, one grounded knee, and rising torso still reads as the kneeling barbell transition."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, gradients, shadows, scenery, malformed plate shapes, stray bars, or broken shaft segments appear in original or 128px pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-foot/one-knee transition and upper-back bar position distinguish this from a standard two-foot back squat, kneeling lunge without load, or front-rack clean at both sizes."
+    }
+  }
+}

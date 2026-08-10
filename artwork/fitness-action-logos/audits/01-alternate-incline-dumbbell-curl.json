@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternate-incline-dumbbell-curl.png",
+  "image_sha256": "f94de06e015fc3b551935ba65a2b1435a95c6ebe32ba1780c2b137311d13a872",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated body supported by an inclined backrest, one dumbbell curled at shoulder height, and the opposite dumbbell hanging down."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms and hands, both dumbbells, and both seated legs are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back and shoulders stay against the incline, the active upper arm stays near the torso as its elbow flexes, and the opposite elbow remains down without drifting forward."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The inclined backrest, seat, frame, and both dumbbells are visibly connected to their supports or hands; neither dumbbell floats."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The person, inclined bench, seat, dumbbells, and floor base share one coherent three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports the back and pelvis while the active hand curls the raised dumbbell through a stationary upper arm and the opposite hand carries the lowered dumbbell."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the backrest from the torso, the curled arm from the chest, and both dumbbells from the hands and thighs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the bold rounded black pictogram, featureless head, simplified bench and dumbbells, white background, and generous margins of the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the incline backrest, seated body, one raised dumbbell, and one lowered dumbbell."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white gym pictogram with no text, glyphs, scenery, watermark, or malformed bench/weight artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The inclined backrest and asymmetric raised-versus-lowered dumbbells distinguish this from a standing alternating curl, hammer curl, or seated shoulder press."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing overhead stretch, specifically the standing interlaced-finger overhead torso stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the end-range standing hold with interlaced fingers, open palms, and both arms extended overhead from a straight front view of a standing subject reaching both joined hands vertically toward the ceiling. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright with the tailbone drawn down and the abdomen stabilized, both arms extend overhead with the fingers interlaced and the palms opened toward the ceiling, and both shoulders remain lowered while both feet stay planted under the hips. Equipment geometry: there is no external equipment; the two hands are joined above the head by interlaced fingers. Load and contact path: The joined hands and extended arms create an upward stretch through both shoulders and the torso while the stabilized pelvis and both planted feet ground the body.
+
+Identity cues that must remain visible: one pair of joined hands with open palms above the head, both arms extended, shoulders down, and an upright elongated torso, and both feet planted with no external load or support. The icon must be recognizable as a standing overhead stretch within three seconds and must not be confused with a standing overhead press, a standing side bend, an overhead triceps stretch, and a jump or reach.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell, dumbbell, cable, or partner assisting the stretch, a standing overhead press, side bend, or one-arm reach, and bent knees, a lifted heel, a seated body, or hands separated into two weights; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the no-equipment stretch rather than a press: both hands are interlaced above the head with open palms, the shoulders stay down, the tailbone stays grounded, and both feet remain planted.

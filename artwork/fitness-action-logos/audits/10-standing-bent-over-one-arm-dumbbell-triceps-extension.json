@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-bent-over-one-arm-dumbbell-triceps-extension.png",
+  "image_sha256": "b2d1755a839620ee4cc9307fe238435a1e2431ef41705d04842fc8423941dcc1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing bent-over body with one working forearm and one dumbbell extended straight behind the torso, while the free arm hangs without weight; the one-arm kickback remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head and hinged torso connect to two separate arms, one weighted hand and one free hand, two flexed legs, and two planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is nearly horizontal with both knees softly bent; the working upper arm stays alongside the torso and only its forearm extends straight behind from a fixed elbow."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one complete dumbbell is attached to the extended working hand, with its handle and end plates connected; the free hand has no second weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bent-over body, one dumbbell, both legs, and both foot contacts share one coherent three-quarter-side projection without inserted equipment."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working hand visibly holds the dumbbell, the fixed upper arm transfers the load through the shoulder and braced torso, and both feet support the hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The extended weighted arm is separated from the torso, the free arm hangs distinctly, and white cuts preserve both knees, shins, and feet despite the side-oriented hinge."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px icon matches the owner style with a heavy rounded black silhouette, featureless head, minimal white separation, plain background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat torso, one straight-back weighted arm, free arm, bent legs, and single dumbbell remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, symbols, border, gradient, shadow, color, stray marks, malformed glyphs, extra dumbbell, or disconnected hand."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single dumbbell at a fixed-elbow straight-back endpoint distinguishes this from a one-arm row, reverse fly, or upright one-arm curl."
+    }
+  }
+}

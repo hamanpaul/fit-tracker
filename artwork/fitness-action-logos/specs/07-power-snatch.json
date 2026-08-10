@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-snatch",
+  "slug": "power-snatch",
+  "source_exercise_id": "Power_Snatch",
+  "display_name_zh": "槓鈴-爆發抓舉",
+  "exercise_en": "power snatch",
+  "variant_en": "wide-grip barbell power-snatch catch",
+  "phase_en": "the overhead catch in a partial squat with the wide-grip barbell locked out",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a subject catching one wide-grip barbell overhead in a partial squat",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet receive the bar in a stance slightly wider than the hips with the knees and hips only partially flexed",
+    "both elbows lock out overhead and the torso remains braced beneath the bar",
+    "the head stays between the arms with both feet flat and the bar balanced over the mid-foot"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell is held with a visibly wide grip and matching plate stacks",
+    "the bar is locked overhead in line with the shoulders and mid-foot",
+    "both hands remain on the same bar and the shaft stays clear of the head"
+  ],
+  "load_path_en": "The barbell load travels from both wide-grip hands through the locked shoulders and braced torso into the hips, knees, and both receiving feet.",
+  "must_show_en": [
+    "a wide-grip barbell locked overhead",
+    "a partial receiving squat rather than a deep full squat",
+    "both feet planted wider than the hips with a clear head gap"
+  ],
+  "must_not_show_en": [
+    "a front-rack catch, bar behind the head, or a split stance",
+    "a deep overhead squat, clean-width grip, or one-handed weight",
+    "a bar passing through the head or a missing plate stack"
+  ],
+  "confusion_set_en": [
+    "an overhead squat",
+    "a power clean",
+    "a squat snatch",
+    "a power jerk"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the snatch identity decisive: use a visibly wide grip and a partial squat catch with both arms locked overhead, feet just outside the hips, and the bar centered over the mid-foot."
+}

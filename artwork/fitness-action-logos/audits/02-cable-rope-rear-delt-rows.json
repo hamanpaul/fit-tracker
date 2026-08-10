@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-rope-rear-delt-rows.png",
+  "image_sha256": "73d0760eaeb4ee111b0867eb6fd7175e0da2c395d1e75a00c7a2c0530cb599cd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Seated low-pulley rope rear-delt row is clear: the rope is drawn to the upper chest with both elbows high and flared."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with hands, two legs, and two feet are visible without a missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is upright, upper arms are near horizontal, and both elbows are flexed behind the torso in a believable contraction."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One seated row station, one low pulley, one central rope, and two rope ends held by the hands form a readable topology."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, bench, single angled footplate with both feet on it, rope, cable, and pulley share one coherent three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly hold the taut rope, the cable reaches the low pulley, and both feet visibly press the same angled footplate while the hips stay seated."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep both forearms, hands, rope, and upper-chest target readable despite overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved bold black silhouette, restrained white separators, and plain white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the seated body, two feet on one footplate, flared elbows, rope, cable, and low pulley remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels show no text, color, decorative scene, malformed glyphs, duplicated limbs, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high flared elbows and rope-to-upper-chest endpoint distinguish this from a face pull, close-elbow row, or straight-arm rear-delt fly."
+    }
+  }
+}

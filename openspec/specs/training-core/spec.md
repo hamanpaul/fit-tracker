@@ -278,31 +278,38 @@ App SHALL 在 SessionDetail 為每個 WorkoutExercise（Action）渲染獨立動
 - **WHEN** session 中同一 exerciseId 被加入兩次
 - **THEN** 產生兩張獨立動作卡，各自記錄 sets，互不干擾，依 actionIndex 排序顯示
 
-### Requirement: Exercise demo images (bundled thumbnails + online full-size)
-App SHALL 為動作庫每一動作提供示範圖：離線可用的打包縮圖（APK assets 內 256px WebP，每動作 1 張，來源 free-exercise-db `<id>/0.jpg`，The Unlicense / public domain 真人照片），與線上載入的全尺寸示範圖（`<id>/0.jpg` 起始、`<id>/1.jpg` 結束姿勢）；圖片路徑一律由動作 id 以純邏輯推導，不進資料庫 schema。
+### Requirement: Exercise demo images (offline generated pictograms)
+App SHALL 為動作庫每一動作提供一張專案生成、離線可用的單色動作圖示：APK assets 內 256×256 WebP，每動作 1 張；runtime MUST NOT 打包、下載或顯示 free-exercise-db 的第三方 exercise 照片。圖片路徑一律由動作 id 以純邏輯推導，不進資料庫 schema。
 
-#### Scenario: picker 列表離線縮圖
-- **WHEN** 使用者在 ExercisePicker 任一瀏覽模式（搜尋/系/型態）檢視動作列表
-- **THEN** 每列前端顯示該動作的打包縮圖（48dp）
-- **AND** 縮圖缺漏時顯示占位圖示，不影響列表操作
+#### Scenario: picker 列表離線圖示
+- **WHEN** 使用者在 ExercisePicker 任一瀏覽模式檢視動作列表
+- **THEN** 每列顯示該動作的本機生成圖示（48dp）
+- **AND** 圖示缺漏時顯示占位圖示，不影響列表操作
 
-#### Scenario: 動作卡展開縮圖
-- **WHEN** 使用者在 session 明細展開動作卡
-- **THEN** set 表上方顯示該動作的打包縮圖（96dp）
-
-#### Scenario: 點縮圖看示範圖與動作說明（線上載入為 opt-in）
-- **WHEN** 使用者點動作卡展開區的縮圖
-- **THEN** 開啟全螢幕 dialog 並顯示該動作 `instructions` 步驟文字
-- **AND** 「線上高解析示範圖」設定（預設**關閉**）關閉時，dialog 僅顯示打包縮圖，不發出任何對外連線
-- **AND** 該設定開啟時，以釘選 dataset commit 的線上 URL 載入 0.jpg 與 1.jpg 全尺寸示範圖（載入中 placeholder 與離線 error fallback 均為打包縮圖）
-
-#### Scenario: 線上載入的第三方連線揭露
-- **WHEN** 使用者在設定檢視「線上高解析示範圖」開關
-- **THEN** 開關說明文字揭露：開啟後點開示範圖會連線 GitHub（free-exercise-db），動作 id 隨請求送出；預設關閉
+#### Scenario: 不提供第三方照片載入面
+- **WHEN** App 顯示任一動作或訓練設定
+- **THEN** 不提供第三方全尺寸照片 URL、下載開關或照片 dialog
+- **AND** 不因顯示動作圖示而發出網路請求
 
 #### Scenario: 路徑由 id 推導
-- **WHEN** 需要任一動作的縮圖 asset 路徑或線上全圖 URL
-- **THEN** 由純邏輯 `ExerciseImages` 以動作 id 推導（`exercise_images/<id>.webp`；`https://raw.githubusercontent.com/yuhonas/free-exercise-db/<DATASET_REV>/exercises/<id>/<index>.jpg`，`DATASET_REV` 為釘選的 40 字元 dataset commit SHA，不得為 branch ref），無資料庫欄位、無 schema 變更
+- **WHEN** 需要任一動作的圖示 asset 路徑
+- **THEN** 由純邏輯 `ExerciseImages` 以動作 id 推導 `exercise_images/<id>.webp`
+- **AND** 不存在對應第三方照片的 runtime URL API
+
+#### Scenario: 全量資產與 provenance 一一對應
+- **WHEN** 執行 asset manifest gate
+- **THEN** `exercises.json` 的 873 個唯一 ID、WebP 檔名與 manifest entries 完全相等
+- **AND** 每筆 manifest 的 WebP SHA-256、source PNG SHA-256、spec、prompt 與 audit hash 均可核對
+
+#### Scenario: 全量單色像素不變量
+- **WHEN** instrumented gate 解碼 873 個打包 WebP
+- **THEN** 每張均為 256×256、近單色、高對比、前景比例有界且角落乾淨的圖示
+- **AND** 任一檔案不符合即使 build 成功也判定 gate 失敗
+
+#### Scenario: 動作語意由實際像素審核
+- **WHEN** 任一圖示完成最後一次 render
+- **THEN** 其 audit MUST 直接檢視 actual pixels，逐項記錄 movement identity、anatomy、joint geometry、equipment topology、perspective、load/contact、occlusion、series style、small-size legibility、artifact 與 confusion test
+- **AND** audit SHA-256 MUST 對應目前 source PNG；prompt 或 renderer caption 不得代替此審核
 
 ### Requirement: Transactional workout hierarchy mutations
 App SHALL 以明確結果完成 Workout metadata update/delete、Action delete 與 Set delete；Action/Set mutation 必須在同一 transaction 內檢查 parent lifecycle 與 ownership，刪除後維持連續 1-based sibling indexes，且不得改動無關 workout。
@@ -437,4 +444,3 @@ App release evidence MUST 列出 user-owned resources 的 CRUD 結果與 intenti
 #### Scenario: system-owned resources 標示 N/A
 - **WHEN** matrix 列出 exercise catalog、Health Connect readings/sync state
 - **THEN** user CRUD 標示 intentionally N/A 並說明其 system/external ownership
-

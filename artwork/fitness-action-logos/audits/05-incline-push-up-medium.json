@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up-medium.png",
+  "image_sha256": "0e1c5ea5ce7f50c8bc771ca9fe98ba9635e951158a3568e1f3f5d70eb6738a39",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the bottom of a medium-grip incline push-up with both hands on one elevated edge at shoulder-width spacing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, straight torso and hips, two bent arms and hands, two legs, and two planted floor feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend under the shoulders, the hand spacing is intermediate, and the head-to-heel line remains straight."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One connected elevated block edge receives both hand contacts, with no weights, cable, barbell, or machine frame in the push-up path."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, elevated block, arms, legs, and floor contacts share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands load the edge through the bent elbows and chest, while the straight body transfers force to the feet on the lower floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both shoulder-width hand contacts, elbows, torso line, platform edge, and feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG matches the series rounded black silhouette, plain white background, centered composition, and simple equipment treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px reduction retains the shoulder-width hand spacing, bent elbows, elevated edge, straight body, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, colored pixels, malformed block, or background scene artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The intermediate hand spacing distinguishes this from close-grip, wide-grip, and generic incline push-up silhouettes."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-circus-bell.png",
+  "image_sha256": "b65d16063215fcb39c20522fb9ea2187b48e98cdc7c41e2445d0368ba4c8025a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px silhouette shows one arm locked overhead with an oversized two-headed circus bell, the second arm released, and a stable wide stance; the event reads as a one-arm circus-bell press within three seconds."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one round head, two separate arms, two separate legs, two feet, and no duplicated or fused limb; the free hand is distinct from the pressing hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The raised shoulder-to-wrist chain is continuous and straight, the free elbow hangs in a plausible bend, both hips and knees remain load-bearing, and both ankles end in planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The black implement has a central handle joined to two large heads; the raised hand meets the handle, and the rear head remains visibly attached behind the pressing shoulder."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body and bell use one front-biased three-quarter projection; the two bell heads share the same horizontal depth treatment and no transverse element switches to an incompatible side/front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bell handle meets the raised hand and arm, the arm meets the shoulder and torso, and both feet visibly meet the white ground plane; the released hand does not falsely carry load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation gaps keep the overhead arm, free arm, head, bell handle, and both legs distinct; no required hand, foot, or head contour disappears behind another element."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the supplied series language: solid black rounded silhouette, featureless round head, restrained white separation cuts, plain white background, centered subject, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the inspected 128px reduction the raised arm, oversized bell, free arm, two legs, and feet remain separate enough to identify the one-arm overhead action."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, caption, border, color, gradient, shadow, scenery, watermark, malformed glyph, or disconnected white artifact; corners are clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The oversized two-headed bell with one head behind the shoulder and a released second hand distinguishes this from a normal two-arm press, barbell clean-and-press, or ordinary single dumbbell press."
+    }
+  }
+}

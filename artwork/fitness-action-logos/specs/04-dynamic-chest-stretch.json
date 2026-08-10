@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dynamic-chest-stretch",
+  "slug": "dynamic-chest-stretch",
+  "display_name_zh": "胸伸展(動態)",
+  "exercise_en": "dynamic chest stretch",
+  "variant_en": "standing straight-arm backward sweep with the chest open",
+  "phase_en": "end range with both arms opened wide behind the torso",
+  "view_family": "front",
+  "view_description_en": "a direct front view that shows both straight arms opened at shoulder height, both hands, the upright chest, both legs, and the stable foot stance",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the sternum lifted and the shoulder blades drawn gently together",
+    "both shoulders extend and abduct so both straight arms open symmetrically behind the frontal plane",
+    "both elbows and wrists remain extended with the palms facing forward and both hands separate",
+    "both feet are planted shoulder-width apart with the hips and knees stable"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used; the two arms form the open end position of a controlled chest-sweep motion"
+  ],
+  "load_path_en": "Both feet support the upright body on the floor while the shoulder joints and upper back control the backward sweep of both unloaded arms through the chest-opening range.",
+  "must_show_en": [
+    "both straight arms opened wide at shoulder height with both hands visible",
+    "an upright chest and neutral head without neck extension",
+    "both legs and both planted feet in a stable stance"
+  ],
+  "must_not_show_en": [
+    "a cable crossover, dumbbell fly, resistance band, or other equipment",
+    "bent elbows, hands touching in front, or one arm hidden behind the torso",
+    "a torso twist, backbend, jump, or motion lines"
+  ],
+  "confusion_set_en": [
+    "a standing cable fly",
+    "a static crucifix stretch",
+    "a lateral raise",
+    "a jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the wide-open end of the dynamic sweep, not a two-frame sequence: both straight arms are level and open behind the shoulders, both feet are planted, and the chest is lifted. Do not add motion graphics.",
+  "source_exercise_id": "Dynamic_Chest_Stretch"
+}

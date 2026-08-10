@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bear-crawl-sled-drags",
+  "source_exercise_id": "Bear_Crawl_Sled_Drags",
+  "slug": "bear-crawl-sled-drags",
+  "display_name_zh": "熊爬雪橇拖行",
+  "exercise_en": "bear crawl sled drags",
+  "variant_en": "forward bear crawl pulling a sled from a rear hip harness",
+  "phase_en": "a contralateral crawl with one hand and the opposite foot advanced, hips low, and the rear harness chain taut",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view showing four-point bear-crawl support, a flat back, a rear hip harness, a taut chain, and the sled fully visible behind",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands support the floor under the shoulders while both knees hover low with the hips below shoulder height",
+    "one hand advances with the opposite foot to show the alternating crawl pattern",
+    "the back stays flat and the head follows the spine rather than forming a high pike"
+  ],
+  "equipment_cues_en": [
+    "a wide harness or weight belt wraps the hips and lower back without obscuring the crawl limbs",
+    "one continuous taut chain or strap leaves the rear of the harness and runs directly to the sled",
+    "a low sled with runners or plates trails behind on the floor and remains visibly connected to the chain"
+  ],
+  "load_path_en": "The hands and alternating feet drive the low crawl while the rear hip harness transfers the backward pulling force through one taut chain to the sled behind.",
+  "must_show_en": [
+    "a low four-point bear crawl with one hand and the opposite foot advanced",
+    "a flat back, low hips, and both knees close to but not planted on the floor",
+    "a continuous rear-harness chain connected to a sled behind the athlete"
+  ],
+  "must_not_show_en": [
+    "standing or upright sled dragging, a sled pushed in front, or a farmer carry",
+    "a chain attached to a wrist, neck, shoulder, or a disconnected chain segment",
+    "a high pike, seated crawl, missing hand contact, or knees fully resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a bodyweight bear crawl",
+    "a forward sled push",
+    "a standing farmer carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the sled behind the crawling athlete and make the single taut chain visibly leave a rear hip harness; show the contralateral hand-foot crawl rather than a standing drag or a sled push."
+}

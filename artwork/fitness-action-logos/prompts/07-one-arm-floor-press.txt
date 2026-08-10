@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell floor press, specifically the one-arm barbell floor press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom press position with one neutral-grip barbell held above the chest and the loaded elbow touching the floor from a three-quarter front view of a supine body on the floor with one hand holding a transverse barbell above the chest and one elbow grounded. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and hips lie on the floor with both knees bent and both feet planted, the loaded upper arm is near the floor with the elbow contacting the ground at the bottom range, and the free hand rests separately beside the body without touching the bar. Equipment geometry: one hand holds the center of a straight barbell in a neutral grip above the chest, matching plate stacks remain aligned at both bar ends in the three-quarter view, and the floor visibly supports the loaded elbow and there is no bench beneath the body. Load and contact path: The barbell load travels from both plate stacks through the shaft and one neutral hand, wrist, elbow, and shoulder into the upper torso while the back, hips, and feet transfer support to the floor.
+
+Identity cues that must remain visible: one transverse barbell above the chest with one hand gripping it, the loaded elbow touching the floor and both knees bent with feet planted, and the free hand separated beside the body and both plate ends aligned. The icon must be recognizable as a barbell floor press within three seconds and must not be confused with a one-arm dumbbell floor press, a barbell bench press, a one-arm dumbbell flye, and a floor pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bench beneath the body or a two-handed bench press, a dumbbell, flye, or bar passing through the head and neck, and a barbell floating away from the hand or a missing floor contact; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the unusual one-arm barbell contract coherent: show one hand at the bar center, both bar ends on the same transverse shaft, one elbow grounded on the floor, and no bench.

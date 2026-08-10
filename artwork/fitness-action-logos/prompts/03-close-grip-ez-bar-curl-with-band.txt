@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a close-grip EZ-bar curl with band, specifically the narrow supinated EZ-bar curl with two anchored resistance bands.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak curl with the EZ bar at shoulder level and the biceps fully contracted from a three-quarter front view that shows the narrow grip, upright body, both bands, and the single foot anchoring their midpoint. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both upper arms close to the ribs, both elbows remain stationary while the forearms flex the bar upward, and both feet are planted, with one foot visibly pinning the band midpoint. Equipment geometry: a narrow EZ bar is held with both palms supinated and its two ends visibly separated, one resistance band attaches to each bar end and both bands run continuously down to the midpoint under one foot, and the bands remain taut without crossing through the legs or torso. Load and contact path: The anchored foot tensions both bands, each band pulls its EZ-bar end, and both hands transmit that resistance through the forearms and biceps while the planted feet stabilize the stance.
+
+Identity cues that must remain visible: the EZ bar at shoulder level with both elbows pinned near the torso, two continuous bands from the bar ends to one foot anchor, and both hands and both planted feet clearly readable. The icon must be recognizable as a close-grip EZ-bar curl with band within three seconds and must not be confused with a close-grip EZ-bar curl, a standing barbell curl, and a resistance-band biceps curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: disconnected or missing bands, a swinging torso or moving upper arms, and a bar passing through the body or an unanchored floating foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the two separate band paths and the single foot anchor; keep the close EZ-bar grip and upright no-swing posture visible at the peak.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wrist-circles",
+  "source_exercise_id": "Wrist_Circles",
+  "slug": "wrist-circles",
+  "display_name_zh": "徒手-手腕繞環",
+  "exercise_en": "wrist circles",
+  "variant_en": "standing shoulder-height wrist circles",
+  "phase_en": "the stationary T position with both arms extended at shoulder height and both hands tracing small wrist circles",
+  "view_family": "front",
+  "view_description_en": "a centered front view that clearly shows the full T-shaped arms, separate hands, shoulder-height line, upright torso, and both planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands still with the torso upright and both feet planted shoulder width apart",
+    "both arms extend straight sideways at shoulder height with the elbows locked but relaxed",
+    "the movement is isolated to both wrists, with the hands rotated into small circular positions rather than the shoulders moving"
+  ],
+  "equipment_cues_en": [
+    "no external equipment, weight, cable, or support is present",
+    "both hands remain separated at the ends of the horizontal arms and are the only moving joints",
+    "both feet contact the floor while the body stays stationary beneath the T-shaped arms"
+  ],
+  "load_path_en": "Both feet support the stationary body on the floor while the shoulder-to-elbow chains hold the arms level and the circular motion occurs only at the wrists and hands.",
+  "must_show_en": [
+    "a front-facing upright figure with both arms fully extended in a shoulder-height T",
+    "two distinct hands at the arm ends with small rotated wrist positions",
+    "both planted feet and a motion-isolated stationary torso"
+  ],
+  "must_not_show_en": [
+    "dumbbells, resistance bands, bent elbows, arms overhead, or shoulder elevation",
+    "large arm circles, jumping-jack legs, a lateral raise, or a one-foot stance",
+    "arrows, text, motion labels, or decorative circular graphics"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lateral raise",
+    "large arm circles",
+    "a jumping jack"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the torso and shoulders completely still in a clean front T pose; use only subtle, readable hand and wrist rotation with no equipment, arrows, or large shoulder circles."
+}

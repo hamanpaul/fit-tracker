@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-double-kettlebell-alternating-hang-clean",
+  "source_exercise_id": "Double_Kettlebell_Alternating_Hang_Clean",
+  "slug": "double-kettlebell-alternating-hang-clean",
+  "display_name_zh": "壺鈴-雙懸垂上膊(交替)",
+  "exercise_en": "double kettlebell alternating hang clean",
+  "variant_en": "the mid-transition in an alternating hang clean with one kettlebell racked and the other kettlebell hanging",
+  "phase_en": "the exchange phase in which one kettlebell is held at the shoulder while the opposite kettlebell is driven upward from a shallow hinge",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing both kettlebells at different heights, one hand at the shoulder rack and the opposite hand below the hip",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips hinge back with softly bent knees while the torso stays long and the feet remain planted",
+    "one kettlebell is racked at the front shoulder with the elbow down while the opposite arm drives its kettlebell upward from the hang",
+    "the two arms work at different heights and the shoulders remain square rather than curling both bells together"
+  ],
+  "equipment_cues_en": [
+    "two separate kettlebells have recognizable rounded bodies and handles, one at the shoulder and one below the opposite hip",
+    "each hand visibly contacts one handle and neither kettlebell is a barbell or dumbbell",
+    "the lower kettlebell hangs beside the leg with a clear upward path toward the opposite shoulder"
+  ],
+  "load_path_en": "The hanging kettlebell loads its hand through the hinge and hip drive while the racked kettlebell is supported at the opposite shoulder; both feet transfer the clean force to the floor.",
+  "must_show_en": [
+    "two kettlebells at clearly different heights",
+    "one racked shoulder position and one opposite-side hang position",
+    "a shallow hang-clean hinge with both feet planted"
+  ],
+  "must_not_show_en": [
+    "two kettlebells simultaneously racked at the shoulders",
+    "a barbell clean, a single-kettlebell clean, or a dumbbell curl",
+    "both bells floating without hand contact or the torso standing fully upright with no hinge"
+  ],
+  "confusion_set_en": [
+    "a double kettlebell clean",
+    "an alternating kettlebell snatch",
+    "a dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the asymmetrical one-racked/one-hanging exchange phase explicit; both kettlebell handles and both hand contacts must survive reduction."
+}

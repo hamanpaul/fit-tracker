@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-crossover.png",
+  "image_sha256": "36542e02d21fba68c56ee1a919bce2215b6b223bacb0a87a75a9fddf137e6450",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing staggered fly with both handles crossed in front of the lower chest and two high-pulley cables crossing into opposite hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms/hands, two legs, and both planted feet are visible with no extra limb or person."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso has a slight forward lean, elbows remain softly bent, shoulders sweep forward, and the staggered hips/knees/ankles form a stable stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley appears on each side; each taut cable descends to the opposite hand, and the two handles visibly cross at the lower chest."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The standing body, high pulleys, crossed cable paths, handles, and feet share one consistent three-quarter-front perspective with cables outside the head and torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact separate handles, both cables remain taut to their high pulleys, and both feet contact the floor in the staggered stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both crossed arms, handles, cable crossing, high pulley housings, and the two feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the approved rounded black pictogram, white background, restrained white separations, centered crop, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the two high pulleys, crossed cable V, crossed handles, and staggered stance remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, low pulley, color, shadow, arrow, missing handle, disconnected cable, or cable-through-body artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "High pulleys plus crossed opposite-hand cables distinguish this from seated cable press, dumbbell fly, and cable iron cross."
+    }
+  }
+}

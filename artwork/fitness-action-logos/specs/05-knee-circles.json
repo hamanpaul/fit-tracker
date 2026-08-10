@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-knee-circles",
+  "source_exercise_id": "Knee_Circles",
+  "slug": "knee-circles",
+  "display_name_zh": "膝繞環",
+  "exercise_en": "knee circles",
+  "variant_en": "standing knee-circle mobility drill",
+  "phase_en": "mid-circle with the feet close together, knees gently flexed and slightly outward, and the hands resting at the waist",
+  "view_family": "front",
+  "view_description_en": "a front standing view that shows the feet together, both knees softly bent in a compact outward circle position, and hands at the waist",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands with both feet touching or nearly touching and the torso upright",
+    "both knees are softly flexed together with a slight outward deviation captured from the circular motion",
+    "both hands rest at the waist while the pelvis stays centered over the feet"
+  ],
+  "equipment_cues_en": [
+    "no equipment or support is present",
+    "the hands remain at the waist rather than gripping a handle",
+    "the floor is represented only by the grounded feet with no platform or machine"
+  ],
+  "load_path_en": "The two close feet support the upright body while the knees move through a small controlled circle under the centered pelvis.",
+  "must_show_en": [
+    "a close-foot standing base",
+    "both knees gently flexed together at a captured circular phase",
+    "hands positioned at the waist and an upright trunk"
+  ],
+  "must_not_show_en": [
+    "a deep squat, one-leg balance, lunge, or raised-knee pose",
+    "arrows, motion text, resistance bands, or added equipment",
+    "wide feet, jumping, or a seated position"
+  ],
+  "confusion_set_en": [
+    "a bodyweight squat",
+    "standing hip circles",
+    "a standing knee raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a single readable mobility moment rather than motion arrows: feet together, both knees softly bent and slightly outward, hands at the waist, and no squat depth."
+}

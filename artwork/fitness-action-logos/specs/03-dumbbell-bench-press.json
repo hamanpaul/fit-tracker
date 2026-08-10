@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-bench-press",
+  "source_exercise_id": "Dumbbell_Bench_Press",
+  "slug": "dumbbell-bench-press",
+  "display_name_zh": "啞鈴-臥推",
+  "exercise_en": "dumbbell bench press",
+  "variant_en": "a flat-bench press with two dumbbells using forward-facing palms at the mid press",
+  "phase_en": "the mid press with both dumbbells just above the chest, elbows bent about ninety degrees, and the upper back supported on a flat bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end showing the flat bench, supported head and upper back, two dumbbells above the chest, and both feet on the floor",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, shoulder blades, and upper back rest on the flat bench while the trunk stays stable",
+    "both elbows flex beside the ribcage with the forearms nearly vertical and the palms facing forward",
+    "both knees are bent and both feet stay flat on the floor without the hips lifting"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the head and upper back and leaves the arms free above the chest",
+    "two separate dumbbells sit just outside the chest with one handle connected to each hand",
+    "the dumbbell heads remain parallel and there is no bar connecting the two weights"
+  ],
+  "load_path_en": "Both feet and the supported upper back stabilize the body while each hand drives one dumbbell vertically through the bent elbows over the chest.",
+  "must_show_en": [
+    "a flat bench under the head and upper back",
+    "two dumbbells above the chest with both hand contacts visible",
+    "both planted feet and elbows bent in the mid press"
+  ],
+  "must_not_show_en": [
+    "an incline bench, a decline bench, or a floor press",
+    "a barbell, cable, or one missing dumbbell",
+    "a fly with wide straight arms or an overhead standing press"
+  ],
+  "confusion_set_en": [
+    "a dumbbell floor press",
+    "a neutral-grip dumbbell bench press",
+    "dumbbell flyes"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both dumbbells beside the chest with palms facing forward and the flat bench unmistakable; do not turn the pose into a fly or neutral-grip press."
+}

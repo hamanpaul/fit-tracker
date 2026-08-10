@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-barbell-preacher-curls",
+  "source_exercise_id": "Reverse_Barbell_Preacher_Curls",
+  "slug": "reverse-barbell-preacher-curls",
+  "display_name_zh": "EZ槓-反握牧師椅彎舉",
+  "exercise_en": "reverse EZ-bar preacher curl",
+  "variant_en": "seated pronated-grip preacher curl on an angled pad",
+  "phase_en": "the top curl with the EZ bar at shoulder height and both upper arms supported on the preacher pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated body, angled preacher pad, both supported upper arms, and the EZ bar at the top",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head and torso stay connected behind the angled pad",
+    "both upper arms rest along the pad while both elbows flex and the forearms rise",
+    "both feet remain planted below the seat with the shoulders square"
+  ],
+  "equipment_cues_en": [
+    "one visibly zig-zag EZ bar spans both hands at shoulder height",
+    "a sloped preacher pad supports both upper arms from the elbows toward the shoulders",
+    "the pad joins a distinct seat and stable base in one perspective"
+  ],
+  "load_path_en": "The EZ bar load passes through both hands and flexed elbows while the upper arms press into the preacher pad and the seated body transfers support through the seat and feet.",
+  "must_show_en": [
+    "both upper arms contacting the sloped preacher pad",
+    "the zig-zag EZ bar at the top curl with both hands",
+    "the seat, pad, elbows, and planted feet"
+  ],
+  "must_not_show_en": [
+    "a flat bench or unsupported standing curl",
+    "an ordinary straight bar, a palms-up grip, or arms floating above the pad",
+    "a bar passing through the head, pad, or forearms"
+  ],
+  "confusion_set_en": [
+    "a regular preacher curl",
+    "a standing reverse barbell curl",
+    "a spider curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Draw the angled preacher support and zig-zag EZ bar prominently; keep both upper arms visibly planted on the pad."
+}

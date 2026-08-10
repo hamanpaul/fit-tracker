@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a physioball hip bridge, specifically the supine hip bridge with the upper back supported on an exercise ball.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top bridge position with the hips elevated while the upper back rests on the physioball from a three-quarter side view of a supine subject bridging over a large exercise ball with both feet planted on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the upper back rests on the rounded exercise ball while the hips remain unsupported above it, both knees are bent with both feet flat and planted hip-width apart or wider, and the hips extend upward into a bridge while the head and neck remain aligned. Equipment geometry: one large physioball contacts the upper back and supports the thoracic torso, and the ball remains beneath the upper back rather than under the feet, hips, or head. Load and contact path: The upper back presses into the physioball while the extended hips transfer force through both legs and planted feet to the floor, leaving the hips unsupported above the ball.
+
+Identity cues that must remain visible: one large exercise ball clearly under the upper back, both feet planted under bent knees and the hips elevated above the ball, and a continuous bridge line from the supported shoulders through the hips to both feet. The icon must be recognizable as a physioball hip bridge within three seconds and must not be confused with a floor glute bridge, a stability-ball back extension, a shoulder bridge, and a physioball hamstring curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a floor-only glute bridge, a ball under the feet, or a seated balance pose, a barbell, bench, or the ball supporting the pelvis instead of the upper back, and the head hanging backward, a lifted foot, or hips resting on the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the physioball contact decisive: place one large ball under the upper back, keep both feet planted under bent knees, and raise the unsupported hips into a bridge. Do not put the ball under the feet or pelvis.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-internal-rotation.png",
+  "image_sha256": "9257a783ebe8f327c8d55fa504afec74f4a0f893265804259fea4d8ac48073b2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a seated figure beside one low pulley with the working forearm rotated across the abdomen and the elbow pinned; the 128px view retains the seated single-arm shoulder-rotation cue."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms, working hand, supporting arm, both legs, and seated bench are present without duplicated limbs; the 128px silhouette remains coherent."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is bent near ninety degrees at the side, the forearm crosses the abdomen, the opposite arm supports the seat, and the legs remain seated and stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low pulley feeds one continuous taut cable to one single handle in the working hand; no second handle or cable is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, bench, low pulley, handle, and cable share a consistent three-quarter-front perspective with the cable outside the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working hand contacts the single handle, the cable remains connected to the low pulley, the elbow stays pinned to the side, and the hips contact the bench."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The working forearm across the abdomen, elbow, single handle, low pulley, and supporting arm are separated by white gaps; the key path remains readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original pixels use the rounded black silhouette, restrained white separation, plain white background, square framing, and series-level safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the seated figure, single low cable, pinned elbow, and forearm crossing the abdomen remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, watermark, stray handle, or malformed cable appears in either reviewed size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The seated posture, one handle, pinned elbow, and forearm across the abdomen distinguish this from external rotation, a cable curl, and a standing raise."
+    }
+  }
+}

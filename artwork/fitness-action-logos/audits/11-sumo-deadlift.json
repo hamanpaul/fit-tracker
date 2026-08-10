@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-sumo-deadlift.png",
+  "image_sha256": "b5f89d53e6f357f0a6b3690c61aab1bdfa28102d8484c0bf8dee988adbce3398",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a floor-level bar, very wide turned-out stance, lowered hips, and both hands gripping inside the knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms and hands, two bent legs, and both feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees flex with knees tracking outward; the torso remains upright enough for a neutral sumo setup."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A straight bar spans both loaded plate stacks on the floor, and both hands visibly contact the shaft inside the knees."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered three-quarter front body and transverse bar with matching plates remain in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, both hands contact the grounded bar, and plates remain seated on the bar axis."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both forearms, knees, shins, feet, and plate collars distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference monochrome silhouette, rounded geometry, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the wide stance, inside grip, grounded bar, and plate stacks."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The extremely wide turned-out stance and inside-knee grip distinguish sumo deadlift from conventional deadlift or squat."
+    }
+  }
+}

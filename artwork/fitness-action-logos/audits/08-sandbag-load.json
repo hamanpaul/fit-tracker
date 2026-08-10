@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-sandbag-load.png",
+  "image_sha256": "c360a9748fcab91a0c52d4e387e48ee4caa6dbf5dc908902f1165fe5ed86fe0b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c360a9748fcab91a0c52d4e387e48ee4caa6dbf5dc908902f1165fe5ed86fe0b",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a large cylindrical soft sandbag is hugged at chest height by both arms while the athlete stands with both feet planted against a raised platform edge, showing the load being placed onto the platform."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "ef7b3b03fe3d4c178a3b4781f4416dca3f4b83c8c87a219f5c5bb0d9675c4609",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: large soft bag, two-arm chest hug, paired planted feet, and platform contact remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the sandbag-load phase with the soft bag held against the chest and its lower edge meeting the raised platform."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two arms wrapped around the bag, two visible legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend around the bag, wrists/hands clamp its sides, hips and knees stay stable, and ankles align under the load."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One coherent cylindrical soft sandbag sits between both arms and the body, with its bottom edge contacting the raised platform; no bar or extra implement appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Athlete, cylindrical bag, platform edge, and planted stance share one consistent front-side perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both arms and hands visibly support the bag at the chest, its lower edge meets the platform, and both feet anchor the loading stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bag does not cover the head or feet, both arm contours and hand contacts remain readable around it, and it does not pass through the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette and simplified soft bag/platform, restrained white separators, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the oversized bag, chest hug, planted stance, and raised platform contact remain recognizable as a sandbag load."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, malformed bag seam, extra limb, broken platform, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The soft cylindrical bag hugged to the chest and contacting a platform distinguish this from a front squat, bear hug, or barbell clean."
+    }
+  }
+}

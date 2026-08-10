@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one foot driving from the bench, the opposite knee high, and both arms pumping; the rapid bench-sprint cue remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms/hands, both thighs, both lower legs, and both feet are complete and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted hip and knee extend over the bench, the free hip and knee are raised, and the alternating arm angles form a plausible sprint posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One low flat bench has a stable top and two support legs; exactly one foot contacts its top near the edge."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, bench, planted foot, and floor supports share a coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted foot drives into the bench, the opposite knee and foot are lifted, and the arms counter-swing without any unsupported equipment."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts expose the planted foot, lifted knee, opposite free foot, and both pumping arms without fused limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the bold rounded black silhouette, plain white field, minimal white separation, and centered square layout."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the one-foot bench contact, high opposite knee, running arms, and low bench remain readable as a bench sprint."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, barbell, extra bench, planted second foot, malformed limb, or decorative object is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high knee and opposition arm pump distinguish the rapid sprint from a slow step-up, a two-foot bench jump, or stair sprint."
+    }
+  },
+  "image": "01-bench-sprint.png",
+  "image_sha256": "97aacb82703a1f7f266df4e10adf3cc10ca7f2f6b1d23d52192014d7c0b9d9b2",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

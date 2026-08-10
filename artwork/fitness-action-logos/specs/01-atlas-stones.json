@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-atlas-stones",
+  "source_exercise_id": "Atlas_Stones",
+  "slug": "atlas-stones",
+  "display_name_zh": "阿特拉斯石",
+  "exercise_en": "Atlas stones",
+  "variant_en": "large spherical stone lap and load position",
+  "phase_en": "the lap position with the spherical stone high on the thighs while the lifter sits back and hugs it",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle that exposes the round stone, bent hips, and thighs supporting it",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips and knees are deeply flexed with the lifter sitting back under the load",
+    "the torso leans back slightly while both arms wrap vertically around the stone",
+    "both feet drive into the floor with the knees tracking over the feet"
+  ],
+  "equipment_cues_en": [
+    "one large round Atlas stone is centered between the thighs and held against the abdomen",
+    "the stone visibly rests on the upper thighs in the lap position",
+    "both hands reach around the stone without a bar, handle, or machine frame"
+  ],
+  "load_path_en": "The thighs support the spherical stone in the lap while both arms keep it close and the planted feet provide the base for the next hip extension.",
+  "must_show_en": [
+    "one unmistakably spherical stone",
+    "the stone high on the thighs with both arms wrapped around it",
+    "a deep loaded squat-like lap position with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a pipe, barbell, or kettlebell replacing the stone",
+    "the stone starting loose on the floor without a lap contact",
+    "a standing shoulder press or a stone held overhead"
+  ],
+  "confusion_set_en": [
+    "an Atlas stone trainer lift",
+    "a sandbag clean",
+    "a front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Give the stone a single bold rounded silhouette and preserve the thigh-to-stone contact; do not add a loading platform or strongman scene."
+}

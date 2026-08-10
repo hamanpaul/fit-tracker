@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable preacher curl, specifically the seated preacher-bench low-pulley straight-bar curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the straight bar raised toward the shoulders while both upper arms rest on the pad from a coherent three-quarter-front view of the seated preacher bench, angled pad, straight bar, and low-pulley cable. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits behind the angled preacher pad with both elbows and upper arms supported, both forearms flex upward from the pad toward the shoulders, both upper arms remain pressed into the pad while the biceps contract, and both feet remain planted to stabilize the seated body. Equipment geometry: a preacher bench sits in front of a low pulley station, one straight bar attaches to one taut low-pulley cable, both hands hold the same bar in a supinated curl grip, and the pad supports both upper arms and the bar stays in front of the bench. Load and contact path: The low pulley loads one taut cable and straight bar through both supinated hands and flexed elbows into the biceps, while the preacher pad and planted feet support the body.
+
+Identity cues that must remain visible: the angled preacher pad supporting both upper arms and elbows, both hands on one straight bar raised toward the shoulders, and one connected low-pulley cable and both feet planted. The icon must be recognizable as a cable preacher curl within three seconds and must not be confused with a barbell preacher curl, a standing cable biceps curl, and a cable triceps pushdown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing cable curl without a preacher pad, a barbell replacing the cable connection, upper arms lifting off the pad or elbows flaring away, and a disconnected cable, missing hand, or bar passing through the bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the preacher pad and both supported upper arms unmistakable; show one straight bar rising toward the shoulders on one low-pulley cable with a controlled supinated curl.

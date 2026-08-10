@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-tuck-crunch.png",
+  "image_sha256": "ef667d7897c0e6976366864cfc75caf80e75298e53982bd3027ba6b7b0594e04",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the side-view figure curls the upper torso from the mat toward raised bent thighs with ankles crossed and arms on the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final redraw shows one head and continuous shoulder-to-torso silhouette, two folded forearms, two thighs, crossed lower legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulders curl forward while the pelvis and low back remain grounded, both hips and knees flex, and the crossed ankles are mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Only one plain horizontal mat supports the low back and pelvis; no bench, cable, bar, or weight is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, mat, raised thighs, crossed feet, and contact patch remain in one consistent projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The mat supports the low back and pelvis while abdominal flexion curls the shoulders toward the thighs; crossed ankles stay unsupported in the air."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the chest-folded arms, head-to-torso contour, bent thighs, and crossed ankle overlap in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, restrained white separation, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the mat, curled torso, folded arms, raised bent thighs, and crossed feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, extra limb, detached equipment, or malformed glyph appears at either size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded low back, chest-folded arms, bent raised thighs, and crossed ankles distinguish this from toe touchers, reverse crunch, and bicycle crunch."
+    }
+  }
+}

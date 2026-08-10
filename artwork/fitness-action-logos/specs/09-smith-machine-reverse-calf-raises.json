@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-reverse-calf-raises",
+  "slug": "smith-machine-reverse-calf-raises",
+  "source_exercise_id": "Smith_Machine_Reverse_Calf_Raises",
+  "source_index": 74,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機提踵(反向)",
+  "exercise_en": "smith machine reverse calf raises",
+  "variant_en": "standing Smith-machine reverse calf raise with heels supported on a platform",
+  "phase_en": "top dorsiflexion with both heels planted on one raised platform while both forefeet and toes lift upward from its front edge",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a side-biased three-quarter rear view showing an upright subject inside two Smith rails, a bar across the upper back, both heels planted on one raised platform, and both forefeet lifted above the platform edge",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both heels remain fixed on the raised platform while both ankles dorsiflex",
+    "both balls of the feet and toes lift upward and extend beyond the platform front edge",
+    "both knees stay slightly bent and stationary while the torso remains upright",
+    "the bar across the upper back is used for balance rather than a heel-raise load"
+  ],
+  "equipment_cues_en": [
+    "one raised platform supports both heels and has a visible front edge below the lifted forefeet",
+    "one Smith-guided bar with both ends rests across the upper back between two vertical rails",
+    "both hands stabilize the bar while the platform and rail path remain connected"
+  ],
+  "load_path_en": "The raised forefeet and toes move through both ankles while both heels stay planted on the platform; the Smith bar contacts the upper back and hands mainly for balance.",
+  "must_show_en": [
+    "both heels firmly contacting one raised platform",
+    "both forefeet and toes visibly lifted above and beyond the platform edge",
+    "both knees slightly bent and both feet sharing the same platform",
+    "one bar across the upper back with both hands and two Smith rails"
+  ],
+  "must_not_show_en": [
+    "both heels lifted like a conventional calf raise",
+    "flat feet, a seated calf machine, single-leg stance, or missing platform",
+    "bent knees forming a squat, bar across the front chest, or a bar through the neck",
+    "one foot floating independently or toes hidden behind the platform"
+  ],
+  "confusion_set_en": [
+    "a Smith machine calf raise",
+    "a standing bodyweight reverse calf raise",
+    "a seated reverse calf raise",
+    "a Smith machine squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the opposite ankle action from a normal calf raise: both heels must stay planted on one raised block while both forefeet and toes lift upward past the front edge with a visible gap. Keep the upright torso, upper-back Smith bar, slightly bent knees, and both rails."
+}

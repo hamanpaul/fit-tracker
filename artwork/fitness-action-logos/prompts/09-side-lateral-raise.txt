@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side lateral raise, specifically the standing bilateral dumbbell lateral raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top bilateral lateral raise with both dumbbells at shoulder height from a direct front view of the standing subject with both arms spread to shoulder height, both separate dumbbells visible, and both feet below. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands upright with both feet planted and the torso stationary, both arms abduct to shoulder height with a small bend at each elbow, both hands tilt slightly forward as if pouring water from a glass, and the hips, knees, and torso stay still without swinging or shrugging. Equipment geometry: one dumbbell is held in each hand with the two loads separated at the sides, and no bench, cable, barbell, or machine attachment connects the dumbbells. Load and contact path: Each dumbbell loads one hand through its slightly bent arm into the corresponding shoulder, while both planted feet and the braced torso stabilize the standing base.
+
+Identity cues that must remain visible: two separate dumbbells, one in each hand, both arms extended laterally at shoulder height, slightly bent elbows and hands tilted forward, and both planted feet and a clearly standing torso with no bench. The icon must be recognizable as a side lateral raise within three seconds and must not be confused with a seated dumbbell lateral raise, a standing dumbbell front raise, and a standing dumbbell shoulder press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated subject or a bench, both arms reaching forward like a front raise, bent elbows pulling the weights into a shoulder press, and one dumbbell missing or a swinging torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the standing feet and full lower body visible with no bench; preserve two separate shoulder-height dumbbells, slight pouring-hand tilt, and a motionless torso to distinguish this from the seated variant and front raise.

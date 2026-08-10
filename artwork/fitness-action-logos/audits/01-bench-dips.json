@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the hips lowered just in front of one bench with both hands behind on its edge and both legs extended forward; the bench-dip silhouette survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, both arms/hands, both thighs, lower legs, and two forward feet are complete and separated by white contours."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex downward near 90 degrees, the hips remain off the edge, and the shoulders, hips, knees, and ankles form a mechanically plausible dip chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both palms visibly contact the rear edge of the same flat bench, whose seat and legs form one coherent support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The person, bench seat, support legs, and floor-facing feet share a consistent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench edge carries both hand loads, the pelvis hangs just forward of it, and both extended heels provide the forward floor brace."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms and hands remain visibly separate on the bench, the suspended hip line is clear, and both forward legs/feet are readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the established rounded black silhouette, white separation treatment, plain white background, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rear bench, two hand contacts, suspended hips, bent elbows, and forward legs remain legible as bench dips."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scenery, parallel bars, duplicate bench, floating hands, or malformed limbs are visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hands-on-bench, hips-forward, elbows-down geometry distinguishes this from a parallel-bar dip, bench press, or push-up."
+    }
+  },
+  "image": "01-bench-dips.png",
+  "image_sha256": "b712ee876fd5b4c686acc15c9063a2feb993945e498b47e77c048297f642d79e",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

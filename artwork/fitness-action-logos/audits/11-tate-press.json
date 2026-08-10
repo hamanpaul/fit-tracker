@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-tate-press.png",
+  "image_sha256": "f9daddad3effbfea237469a3359b290cb6fe606389eca268616b5544d9d62007",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine athlete on a flat bench with both elbows flared and two dumbbells brought inward to the upper chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso on the bench, two arms and hands, two legs, and two planted feet are complete and readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms angle outward, both elbows flex, and the forearms angle inward toward the chest without impossible joint bends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell is held in each hand with both weight heads visible near the upper chest; the flat bench supports the back and hips."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench, body, dumbbells, legs, and floor feet share one coherent side-biased three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands control separate dumbbells, the inner heads meet the upper chest, the bench supports the upper body, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both flared elbows, forearms, dumbbell heads, bench edge, shins, and feet from overlapping silhouettes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the flat bench, flared elbows, two dumbbell masses at the chest, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, barbell, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Flared elbows with two dumbbells converging to the upper chest distinguish Tate press from dumbbell bench press, fly, or lying extension."
+    }
+  }
+}

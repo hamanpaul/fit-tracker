@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a tuck crunch, specifically the supine crossed-ankle tuck crunch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top crunch with crossed ankles, thighs lifted near perpendicular, and the arms folded across the chest from a clean side view that exposes the low-back floor contact, crossed ankles, elevated thighs, and curled upper torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the pelvis and low back stay pressed to the floor while the upper torso curls upward, the thighs are near perpendicular to the floor and the ankles are visibly crossed, and both forearms are folded across the chest with the head following the torso curl. Equipment geometry: the body rests on a plain exercise mat or floor, the crossed ankles and lifted legs are unsupported by a bench or apparatus, and no weight, cable, bar, or handle is present. Load and contact path: The floor supports the pelvis and low back while the abdominal contraction curls the ribcage toward the raised thighs; crossed ankles keep the lower legs together.
+
+Identity cues that must remain visible: crossed ankles beneath raised thighs, arms folded across the chest during the torso crunch, and low-back contact with the mat and a visible upper-body curl. The icon must be recognizable as a tuck crunch within three seconds and must not be confused with a toe-touchers crunch, a reverse crunch, and a bicycle crunch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands reaching toward straight toes or arms overhead, a reverse crunch driven by lifting the pelvis off the floor, and uncrossed legs, a bench, or external weights; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the ankles wrapped across each other and the hands resting on the chest; preserve a clear low-back-to-mat contact patch while the shoulders curl.

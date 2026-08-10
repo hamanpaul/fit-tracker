@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-dumbbell-flyes-with-a-twist.png",
+  "image_sha256": "2ccb13ab8eb490f27d162918eb209bdbed12dc3de6365d2988c2a093e0ddcbf4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the contracted top of an incline dumbbell flye with two dumbbells together above the upper chest and a visible wrist-twist posture."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, inclined torso, two raised arms, two hand contacts, two dumbbells, two legs, and two floor feet are present without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain slightly bent while the shoulders bring the arms together; the wrists turn toward the face without locking the elbows."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells meet at their inner plates above the chest, each connected to one hand, and the incline bench remains a connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, bench, paired weights, arms, legs, and feet share one three-quarter-front perspective with parallel weight geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands control separate dumbbells through the shoulder flye arc and wrist rotation, with the back supported and the feet grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the two dumbbells, the narrow gap at their meeting point, both forearms, the incline pad, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG matches the black rounded silhouette, white separation, centered square framing, and visual occupancy of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two converging dumbbells, incline bench, slight elbow bend, and top flye silhouette remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG is clean black and white with no text, watermark, colored pixels, or malformed plate, wrist, bench, or limb artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The together-above-chest flye with palms turned toward the face distinguishes this from a wide bottom flye, pronated press, or hammer curl."
+    }
+  }
+}

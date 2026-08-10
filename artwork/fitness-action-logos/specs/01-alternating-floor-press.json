@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-floor-press",
+  "source_exercise_id": "Alternating_Floor_Press",
+  "slug": "alternating-floor-press",
+  "display_name_zh": "壺鈴-地板臥推(交替)",
+  "exercise_en": "alternating kettlebell floor press",
+  "variant_en": "supine single-arm alternating kettlebell floor press",
+  "phase_en": "one kettlebell locked out over the chest while the other kettlebell is lowered to the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view with a side angle showing the supine torso, one vertical press arm, and the opposite bent pressing arm",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upper back and pelvis rest on the floor with both knees bent and feet planted",
+    "one elbow is extended with the kettlebell over the chest",
+    "the opposite elbow touches or approaches the floor as its kettlebell lowers to the chest"
+  ],
+  "equipment_cues_en": [
+    "two kettlebells are held by their handles, one above the chest and one at the opposite chest",
+    "the kettlebells stay aligned with the corresponding hands and never rest on the face or abdomen",
+    "the floor limits the lowered elbow without a bench"
+  ],
+  "load_path_en": "The floor supports the upper back and pelvis while each hand controls one kettlebell through the chest press path, with one arm locked and the other lowering.",
+  "must_show_en": [
+    "one kettlebell vertically above the chest and the opposite kettlebell at chest level",
+    "both hands gripping distinct kettlebell handles",
+    "a floor-supported supine body with bent knees and planted feet"
+  ],
+  "must_not_show_en": [
+    "a bench under the back",
+    "both kettlebells locked out at once",
+    "a kettlebell held over the face, neck, or abdomen"
+  ],
+  "confusion_set_en": [
+    "a simultaneous kettlebell floor press",
+    "a barbell bench press",
+    "a kettlebell pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one side locked out and the other at the chest to communicate alternating presses; keep the lower elbow visibly stopped by the floor."
+}

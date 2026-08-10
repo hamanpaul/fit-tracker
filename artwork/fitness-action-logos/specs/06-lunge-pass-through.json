@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lunge-pass-through",
+  "slug": "lunge-pass-through",
+  "source_exercise_id": "Lunge_Pass_Through",
+  "display_name_zh": "壺鈴-弓步胯下傳遞",
+  "exercise_en": "kettlebell lunge pass through",
+  "variant_en": "forward lunge with a kettlebell passed under the front thigh",
+  "phase_en": "bottom forward-lunge pass with the kettlebell moving under the front thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the split stance, upright torso, and kettlebell path under the front thigh",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front foot is planted with the front knee deeply flexed while the rear knee lowers close to the floor",
+    "the torso remains upright over the split stance and both legs stay visibly separate",
+    "one hand reaches under the front thigh while the opposite hand receives the kettlebell across the midline"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell hangs below the front thigh with its handle held by the two passing hands",
+    "the kettlebell travels under the thigh from one side of the body to the other without touching the floor"
+  ],
+  "load_path_en": "The front heel and rear toes support the lunge, while both hands guide the kettlebell under the front thigh through a short controlled pass.",
+  "must_show_en": [
+    "a distinct forward-and-back split lunge with the rear knee near the floor",
+    "the kettlebell clearly under the front thigh",
+    "both hand contacts on the kettlebell during the pass"
+  ],
+  "must_not_show_en": [
+    "the kettlebell hanging at the side without a pass",
+    "an overhead kettlebell position or a kettlebell swing",
+    "both feet together or the rear leg disappearing",
+    "the kettlebell resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a walking lunge",
+    "a kettlebell swing",
+    "a split squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the torso upright and the rear knee low; place the kettlebell visibly beneath the front thigh with both hands separated around its handle."
+}

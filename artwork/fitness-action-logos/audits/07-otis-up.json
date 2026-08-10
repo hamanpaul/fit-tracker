@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-otis-up.png",
+  "image_sha256": "4d3a451f97361c826a71a81dfa7602eec0833fef1be1f57c3e4137fa69a2a2ab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a seated top position after a sit-up, with bent knees, secured feet, and one compact weight held overhead by both hands."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One round head, torso, two arms and hands, two legs, and two feet are readable with clean separation and no duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The seated hips and bent knees form a believable sit-up finish, while both shoulders and elbows extend overhead without impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One single round weight remains a continuous object held by both hands above the head; no second weight or floating equipment appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated body, floor stance, overhead weight, and hand contacts share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The weight contacts both hands, transfers through both shoulders and the seated torso, and the bent legs and feet visibly ground the body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both overhead arms, the single weight, the torso, both knees, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series black rounded silhouette, plain white background, white separation cuts, and generous centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the seated posture, bent knees, single overhead load, and two-foot floor contact remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, border, detached load, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded seated sit-up posture plus one two-hand overhead weight distinguishes the icon from a standing press, bodyweight sit-up, and weighted crunch."
+    }
+  }
+}

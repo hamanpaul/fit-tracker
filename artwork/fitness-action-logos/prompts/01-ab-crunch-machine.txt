@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a machine abdominal crunch, specifically the seated ab crunch machine with arm pads and foot pads.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the contracted crunch with the torso curled forward and the knees lifting toward the torso from a three-quarter front view that exposes the seat, upper arm pads, foot pads, and forward torso curl. The body must be anatomically coherent and mechanically believable. Body mechanics: the person is seated with the pelvis anchored on the machine seat, the torso curls forward while the elbows remain bent on the upper pads, and both knees and feet lift together under the lower foot pads. Equipment geometry: a compact ab-crunch machine has a seat, back support, upper arm pads, top handles, and lower foot pads, both bent arms contact the upper pads while both feet press against the lower pads, and the machine frame supports the seat and links the pads without crossing the body. Load and contact path: The machine resistance is transmitted through the upper arm and foot pads into the curled torso while the seat supports the pelvis.
+
+Identity cues that must remain visible: a seated forward trunk curl on an ab-crunch machine, both elbows resting on upper pads and both feet under lower pads, and a visible seat and connected machine frame. The icon must be recognizable as a machine abdominal crunch within three seconds and must not be confused with a bodyweight crunch, a seated cable crunch, and a leg raise machine.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free-standing floor crunch, a cable disconnected from the machine or a floating seat, and a straight-legged leg raise or an upright seated posture; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Simplify the machine to bold connected pads and frame geometry, but preserve the simultaneous forward torso curl and knee lift.

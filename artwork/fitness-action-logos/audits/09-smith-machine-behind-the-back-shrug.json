@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-behind-the-back-shrug.png",
+  "image_sha256": "c52d019cb88550b4443a0c3faa60decfb2e587f8e4bbe14f650f5c4727b037d9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show an upright rear-view subject with both shoulders elevated toward the ears while one bar is held behind the thighs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two straight arms, two hands on the bar, two legs, and both planted feet are present without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The neck is shortened by the elevated shoulders, both elbows and wrists stay extended, and the hips, knees, and ankles remain upright and plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse loaded bar passes behind both thighs and is constrained by two parallel vertical Smith rails with visible plates."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear body, behind-thigh bar, plates, and rail pair use one consistent rear projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the same bar, both straight arms lead to the raised shoulders, and both feet anchor the vertical body to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both arms and hands against the torso and keeps the bar behind the thighs readable at both inspected sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rounded black silhouette, featureless head, white separations, centered square layout, and plain background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the short neck, high shoulder line, straight hanging arms, behind-thigh bar, rails, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels are clean monochrome shapes with no text, watermark, gradient, shadow, malformed limb, or glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Rear view, elevated shoulders, straight arms, and behind-thigh Smith bar distinguish this from front shrug, dumbbells, upright row, and Smith deadlift."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a hug knees to chest, specifically the supine double-knee-to-chest stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held stretch with both knees drawn close to the chest and shoulders resting on the floor from a clear side view that shows the back on the floor, both flexed knees gathered over the chest, and both arms under the knees. The body must be anatomically coherent and mechanically believable. Body mechanics: the back and shoulders remain supported on the floor, both hips and knees are deeply flexed toward the chest, and both arms reach under the knees to hold the legs without covering the kneecaps. Equipment geometry: no external equipment is present; the floor provides the only support. Load and contact path: The floor supports the back and shoulders while both hands under the knees gently draw both flexed legs toward the chest.
+
+Identity cues that must remain visible: both knees touching or nearly touching the chest, both arms visibly under the knees, and the supine back and shoulders contacting the floor. The icon must be recognizable as a hug knees to chest within three seconds and must not be confused with a child's pose, a double crunch, and a seated knee tuck.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands pressing over the kneecaps or only one knee drawn in, a seated tuck, standing stretch, or feet planted under the body, and a crunch with the shoulders lifted off the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the shoulders and back visibly grounded and place both hands under both knees so the stretch reads as a supported double-knee hold.

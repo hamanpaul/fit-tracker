@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-snatch-deadlift",
+  "source_exercise_id": "Snatch_Deadlift",
+  "slug": "snatch-deadlift",
+  "display_name_zh": "槓鈴-抓舉硬舉",
+  "exercise_en": "barbell snatch deadlift",
+  "variant_en": "wide-grip first pull from the floor",
+  "phase_en": "below-knee first-pull position with the bar at the upper shins and the back angle held",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that keeps the bar just below the knees at the upper shins, close to the legs, and exposes both hands, legs, and plate stacks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are flexed while the hips rise and the shoulders stay slightly ahead of the bar",
+    "the back remains flat and braced at one fixed hinge angle",
+    "both arms stay straight with the elbows locked",
+    "both feet press into the platform while the bar remains below the knees before the hips drive through"
+  ],
+  "equipment_cues_en": [
+    "the loaded barbell is just below the knees at the upper shins and remains close to the legs",
+    "both hands use a very wide snatch grip",
+    "matching plate stacks share the same transverse bar axis"
+  ],
+  "load_path_en": "Both hands hold the bar while force passes through the straight arms and braced torso to the hips, knees, and both feet; the bar is lifted clear of the platform rather than resting on it.",
+  "must_show_en": [
+    "the bar just below both knees at the upper shins and close to the legs",
+    "the very wide grip with both arms straight",
+    "the shoulders slightly ahead of the bar and the flat back angle",
+    "both planted feet and both plate stacks"
+  ],
+  "must_not_show_en": [
+    "the bar resting on the floor or floating far in front of the legs",
+    "rounded spinal posture",
+    "bent elbows, a shrug, or an explosive high-pull finish",
+    "a deep squat or a missing leg"
+  ],
+  "confusion_set_en": [
+    "a conventional deadlift",
+    "a Romanian deadlift",
+    "a snatch pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the bar close at the upper shins just below the knees with no shrug or jump; preserve the constant back angle of the first pull before the bar passes the knees and the unusually wide snatch grip."
+}

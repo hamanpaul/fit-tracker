@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-floor-hamstring-stretch",
+  "slug": "seated-floor-hamstring-stretch",
+  "source_exercise_id": "Seated_Floor_Hamstring_Stretch",
+  "source_index": 0,
+  "batch": 9,
+  "display_name_zh": "地板腿後肌伸展(坐姿)",
+  "exercise_en": "seated floor hamstring stretch",
+  "variant_en": "right-leg unilateral seated forward-fold stretch",
+  "phase_en": "the held end-range forward-fold stretch",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view angled toward the extended right leg, with the seated hips and both feet visible",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the right leg is fully extended forward with a straight knee and the heel planted on the mat",
+    "the left hip and knee are flexed with the left sole pressed against the right inner thigh",
+    "the torso hinges forward from the hips with a long, controlled back",
+    "the near hand reaches down to contact the right ankle while the far arm remains separately readable",
+    "the pelvis stays seated and the bent left leg does not lift"
+  ],
+  "equipment_cues_en": [
+    "a thin exercise mat supports the seated pelvis, extended right heel, and bent left foot",
+    "no barbell, dumbbell, cable, bench, or machine is present"
+  ],
+  "load_path_en": "Bodyweight transfers from the seated pelvis and planted right heel into the mat, while the reaching hand contacts the right ankle to maintain the forward stretch position.",
+  "must_show_en": [
+    "one straight right leg with its heel planted",
+    "the left sole against the right inner thigh",
+    "a forward hip hinge rather than a collapsed rounded sit",
+    "a clearly separated hand-to-right-ankle reach"
+  ],
+  "must_not_show_en": [
+    "two straight legs in a symmetric seated hamstring stretch",
+    "two bent knees in a butterfly or glute stretch",
+    "a standing or lying posture",
+    "a misplaced foot crossing the shin instead of touching the inner thigh"
+  ],
+  "confusion_set_en": [
+    "a bilateral seated hamstring stretch",
+    "a seated hamstring and calf stretch with a strap",
+    "a seated figure-four glute stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the extended right leg and the bent-leg sole visually distinct at small size; the crossed-foot relationship and hand-to-ankle contact must survive silhouette reduction."
+}

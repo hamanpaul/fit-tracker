@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dumbbell-squat.png",
+  "image_sha256": "3b65d89ed7a6b31b4505006af036694adc2439195fb4a37287dc51a634b60ca1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bilateral bottom squat with hips and knees flexed, both feet planted, torso braced, and one dumbbell hanging at each side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms, two hands, two flexed legs, and two feet are distinct with no missing or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips flex in a stable squat, ankles remain under the feet, elbows stay extended, and the head remains upright over the trunk."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each side has a complete dumbbell with handle and aligned weight bodies connected to the corresponding hand outside the thigh."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, paired dumbbells, knees, feet, and floor contacts share one coherent perspective without transverse-bar conflict."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the dumbbell handles, the loads hang from straight arms beside the thighs, and both planted feet provide the ground reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both arms, hands, dumbbells, knees, shins, and feet readable against the squat silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the owner-reference filled black silhouette, round featureless head, rounded dumbbell geometry, restrained white cuts, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the deep squat profile and two low side dumbbells remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are black and white only with a clean background; no text, watermark, color, gradient, shadow, malformed glyph, or decorative object appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two low side dumbbells with straight arms distinguish this from a bodyweight, goblet, front, or suitcase deadlift pattern."
+    }
+  }
+}

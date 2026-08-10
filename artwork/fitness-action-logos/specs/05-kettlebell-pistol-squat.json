@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-pistol-squat",
+  "source_exercise_id": "Kettlebell_Pistol_Squat",
+  "slug": "kettlebell-pistol-squat",
+  "display_name_zh": "壺鈴-單腳蹲",
+  "exercise_en": "kettlebell pistol squat",
+  "variant_en": "bottom single-leg pistol squat holding a kettlebell by the horns",
+  "phase_en": "bottom position with one leg squatting deeply, the other leg straight forward off the floor, and the kettlebell held in front of the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front low squat view that clearly separates the planted heel, forward straight leg, deep knee bend, and two-handed kettlebell hold",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the standing leg bends deeply with the heel planted and the hips sitting back",
+    "the free leg extends straight forward with the foot clearly off the floor",
+    "the chest stays lifted and both hands hold the kettlebell in front of the sternum"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held with both hands by the side horns",
+    "the bell stays in front of the torso rather than overhead or beside the hip",
+    "no bench, support, second bell, or barbell is present"
+  ],
+  "load_path_en": "The kettlebell is braced by both hands in front of the chest while the single planted heel and bent knee receive the squat load and the free leg counterbalances forward.",
+  "must_show_en": [
+    "one deep single-leg squat with a planted heel",
+    "the opposite leg straight forward and visibly airborne",
+    "one kettlebell held by both horns in front of the chest"
+  ],
+  "must_not_show_en": [
+    "both feet on the floor or the free knee bent",
+    "a two-leg goblet squat, shrimp squat, or supported box squat",
+    "the kettlebell overhead, at the side, or missing its two-hand contact"
+  ],
+  "confusion_set_en": [
+    "a bodyweight pistol squat",
+    "a kettlebell goblet squat",
+    "a shrimp squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the pistol silhouette unmistakable: one heel-grounded deep squat, one straight forward airborne leg, and a single horn-held kettlebell in front of the chest."
+}

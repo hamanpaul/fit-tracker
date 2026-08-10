@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rickshaw-carry.png",
+  "image_sha256": "4c10fbe02c8ef34676cd18b7ffb9d684fca647f3745e0519481992a3eaa05b2f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "4c10fbe02c8ef34676cd18b7ffb9d684fca647f3745e0519481992a3eaa05b2f",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a connected figure walks with a low wheeled rickshaw frame, both hands on the two parallel handles, matching side loads and both feet in a clear leading/trailing stride."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "86fc99f2eeccef1fe7051d6bdcafea8e271003d92a1784411fbb7728bf2a3dc4",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the walking silhouette, paired handles, low frame, wheels, and twin load stacks remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rickshaw carry phase: the athlete is stepping forward while both arms carry the low frame by its parallel handles."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head, neck, torso, two arms with hands, two legs, and two distinct feet are visible; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and shoulders connect naturally to the handles, the hips and knees form a readable stride, and both ankles terminate in distinct feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous low rickshaw frame joins two vertical hand grips, paired round load stacks, and two wheels; every hand contact is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front three-quarter figure, frame crossbar, side loads, handles, and wheels share one coherent equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the handles, the arms support the frame, the loads sit on the frame, and both feet contact the floor through the walking stride."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The central body occludes only the expected frame span; both handles, hand grips, wheels, loads, legs, and feet remain separated without equipment-through-body intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the monochrome rounded silhouette, restrained white separators, plain white square canvas, and centered margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the walking pose, two handles, wheeled frame, wheels, and matched loads remain recognizable as a rickshaw carry."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, stray glyphs, duplicated limbs, malformed equipment, or generation bands."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low wheeled frame, parallel handles, matched side loads, and walking stride distinguish this from a barbell carry or stationary farmer walk."
+    }
+  }
+}

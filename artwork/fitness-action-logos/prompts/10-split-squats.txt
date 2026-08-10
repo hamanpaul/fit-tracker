@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bodyweight split squat, specifically the alternating jumping split squat.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the airborne leg-switch phase with one leg forward and one leg back from a three-quarter front view that separates the forward and rear airborne legs and both counterbalancing arms. The body must be anatomically coherent and mechanically believable. Body mechanics: the body is airborne after pushing from a split stance, one knee is forward and flexed while the other leg extends back for the alternating switch, the torso remains upright and both arms counterbalance the jump, and both feet are visible and clear of the floor in the split position. Equipment geometry: no external equipment is used, the floor is visible below the two feet with a clear airborne gap, and the bodyweight load is transferred from the previous split stance into the jump. Load and contact path: The previous split stance drove force through both legs into the floor; in this airborne switch no foot carries load while the legs exchange front and rear positions.
+
+Identity cues that must remain visible: one airborne foot clearly forward and the other clearly back, both bent or extending legs and both visible arms, an upright torso with a clear gap above the floor, and an alternating leg-switch silhouette rather than a static lunge. The icon must be recognizable as a bodyweight split squat within three seconds and must not be confused with a bodyweight split squat, a jumping lunge, and a bodyweight split jump with the feet together.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet planted in a static split squat, both feet together like the split-jump transition, a one-legged hop or a knee resting on the floor, and any barbell, dumbbell, or other equipment; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the alternating jumping split-squat snapshot with one leg forward and one back in the air; keep both feet separated, both arms visible, and a clear gap above the floor.

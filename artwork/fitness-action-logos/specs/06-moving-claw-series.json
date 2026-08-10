@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-moving-claw-series",
+  "slug": "moving-claw-series",
+  "source_exercise_id": "Moving_Claw_Series",
+  "display_name_zh": "移動爪系列",
+  "exercise_en": "moving claw series",
+  "variant_en": "running-form moving claw drill with a heel-to-glute reload",
+  "phase_en": "mid-stride claw phase with one heel driven toward the glute, the opposite hip extended, and one arm blocking forward while the other reloads",
+  "view_family": "side",
+  "view_description_en": "a clean side view of one athlete in a dynamic running stance with one planted foot, one bent heel near the glute, and asymmetric one-two blocking arms",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one foot is planted under the body while the opposite knee is flexed and the heel kicks toward the glute",
+    "the hips extend through the planted leg and the torso remains tall with a slight forward running lean",
+    "the arms are asymmetric in a rapid one-two block, with one forearm forward and the other hand reloading near the ribs"
+  ],
+  "equipment_cues_en": [
+    "no equipment or props are used; the movement is defined by the body-only running and blocking pattern"
+  ],
+  "load_path_en": "The planted foot drives the extended hip while the opposite leg reloads and the alternating arms counterbalance the stride",
+  "must_show_en": [
+    "one clear ground contact and one bent leg with the heel near the glute",
+    "a tall running-form torso with the hips extending through the planted leg",
+    "two readable arms in an asymmetric one-two block position"
+  ],
+  "must_not_show_en": [
+    "a static standing pose or a two-foot jump",
+    "both legs straight or both feet floating",
+    "boxing gloves, claws, weapons, or any prop",
+    "a generic high-knee sprint with no heel-to-glute reload"
+  ],
+  "confusion_set_en": [
+    "a butt-kick run",
+    "a high-knee sprint",
+    "a shadow-boxing stance"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one side-view athlete only; emphasize one planted foot, the opposite heel near the glute, and the asymmetric one-two blocking arms. Do not add literal claws or boxing props."
+}

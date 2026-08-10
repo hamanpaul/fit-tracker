@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Internal_Rotation",
+  "id": "02-cable-internal-rotation",
+  "slug": "cable-internal-rotation",
+  "display_name_zh": "纜繩-內旋",
+  "exercise_en": "cable internal rotation",
+  "variant_en": "seated single-arm low-pulley shoulder internal rotation",
+  "phase_en": "end position with the working forearm rotated across the abdomen",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the seated body, side low pulley, pinned elbow, and forearm crossing the abdomen",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright beside the low pulley with both legs extended or crossed",
+    "the working elbow stays pinned against the side at ninety degrees",
+    "the working forearm rotates inward across the abdomen",
+    "the torso remains still while the opposite hand and seat provide balance"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits beside the working arm",
+    "one single-hand handle connects to a taut cable from the pulley",
+    "the working hand holds the handle while the elbow stays clear of the cable",
+    "a flat bench or floor seat supports the pelvis and legs"
+  ],
+  "load_path_en": "The low pulley pulls the single handle outward while shoulder internal rotation brings the forearm across the abdomen, with the pinned elbow, seated pelvis, and legs stabilizing the body.",
+  "must_show_en": [
+    "one handle and taut cable connected to the working hand",
+    "the elbow pinned at the side with a ninety-degree bend",
+    "the forearm visibly across the abdomen in the end position"
+  ],
+  "must_not_show_en": [
+    "the forearm rotating away from the abdomen as an external rotation",
+    "the elbow lifting away from the torso or a biceps curl",
+    "a standing torso or a disconnected single cable",
+    "a missing seat, working hand, or supporting leg"
+  ],
+  "confusion_set_en": [
+    "a cable external rotation",
+    "a cable biceps curl",
+    "a standing cable lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one seated working arm only: keep its elbow pinned to the side at ninety degrees and its forearm crossing the abdomen, with the single low-pulley cable clearly attached."
+}

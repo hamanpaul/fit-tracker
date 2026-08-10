@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a sumo deadlift with bands, specifically the band-resisted barbell sumo deadlift.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the wide-stance floor setup before the first pull, with short bands anchored under both feet from a three-quarter front view showing the grounded bar, wide sumo stance, and two bands running from the bar to the feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are very wide and turned out while both knees track outward, the hips are lowered with a lifted chest and neutral back, and both hands grip inside the knees with the arms straight beneath the shoulders. Equipment geometry: a loaded straight barbell rests across the mid-feet on the floor, short loop bands attach around the bar and descend to the rear half of both feet, and both hands hold the bar inside the knees and the plate stacks stay coaxial. Load and contact path: The bar load travels through both hands and the body to the floor, while taut bands stretch from the bar down under each planted foot and add upward resistance.
+
+Identity cues that must remain visible: two distinct bands visibly connecting the bar to both feet, the wide turned-out sumo stance with hands inside the knees, and the loaded bar grounded across the feet. The icon must be recognizable as a sumo deadlift with bands within three seconds and must not be confused with a standard sumo deadlift, a chain-loaded sumo deadlift, and a banded squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: missing, slack, or disconnected band segments, bands wrapped around the knees instead of under the feet, and chains, a narrow stance, or a conventional outside-knee grip; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make both short resistance bands legible from bar to the rear halves of the feet; retain the grounded bar and inside-knee sumo setup so the bands are the only variant cue.

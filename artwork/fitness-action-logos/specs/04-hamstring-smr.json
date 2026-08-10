@@ -1,0 +1,43 @@
+{
+  "id": "04-hamstring-smr",
+  "slug": "hamstring-smr",
+  "display_name_zh": "泡沫軸-腿後肌放鬆",
+  "exercise_en": "hamstring SMR",
+  "variant_en": "seated self-myofascial release with one hamstring on a foam roller",
+  "phase_en": "supported rolling position with the roller under the right mid-hamstring",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front floor view that shows the right hamstring resting on a horizontal foam roller, both hands behind the body, the left knee bent, and the right leg extended",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits on the floor with the right leg extended over a horizontal roller beneath the mid-hamstring",
+    "both hands press into the floor behind the hips to lift and stabilize the pelvis during the roll",
+    "the left knee is bent with the left foot planted while the right ankle stays clear of the floor",
+    "the torso remains upright and the head aligned over the supported hips without collapsing backward"
+  ],
+  "equipment_cues_en": [
+    "one thick cylindrical foam roller contacts the underside of the right hamstring and rests on the floor",
+    "both hands contact the floor behind the pelvis and no roller touches the knee joint or ankle",
+    "the left foot and both hands form a stable three-point support around the rolling leg"
+  ],
+  "load_path_en": "The floor carries both hands and the left foot while the foam roller receives the right hamstring contact and the lifted pelvis controls the self-massage pressure.",
+  "must_show_en": [
+    "one horizontal foam roller directly under the right hamstring",
+    "the right leg extended over the roller and the left knee bent with the foot planted",
+    "both hands behind the hips supporting the seated body"
+  ],
+  "must_not_show_en": [
+    "a barbell, bench, massage table, rolling over the knee, a lying leg curl, or both legs floating",
+    "the roller disconnected from the leg, hands off the floor, or an arched twisting torso",
+    "a cable, ball, ankle weight, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a hamstring stretch",
+    "a seated leg curl",
+    "a glute roll",
+    "a quadriceps foam roll"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the hamstring SMR setup: the right mid-hamstring rests on one horizontal foam roller, the right leg extends, the left foot is planted, and both hands support behind the hips. Keep the roller under the muscle, not the knee, and show no barbell.",
+  "source_exercise_id": "Hamstring-SMR"
+}

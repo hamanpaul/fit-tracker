@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a triceps-focused parallel-bar dip, specifically the a suspended upright triceps dip between parallel bars with elbows close to the torso.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom position with the torso vertical, both elbows near 90 degrees, and the shoulders lowered between the bars from a three-quarter front view centered between two parallel bars showing the upright trunk, tucked elbows, hand contacts, and feet hanging free. The body must be anatomically coherent and mechanically believable. Body mechanics: the body hangs vertically between the bars with the head above the hips and both feet off the floor, both elbows bend to about 90 degrees and stay close to the ribs rather than flaring, and both shoulders lower below the hands while the torso remains upright and ready to press upward. Equipment geometry: two independent parallel bars run on either side of the torso and support one hand each, both hands wrap the bars at shoulder level with a clear shoulder-to-hand load path, and no seat, back pad, cable, or foot platform is present. Load and contact path: Both bars carry the suspended body through the hands; tucked elbows and the triceps press path load the arms while the legs remain unsupported.
+
+Identity cues that must remain visible: two parallel bars and both hand contacts, an upright torso with elbows close and near 90 degrees, and both feet hanging clear of the floor. The icon must be recognizable as a triceps-focused parallel-bar dip within three seconds and must not be confused with a chest-focused parallel-bar dip, a dip machine, and a close-grip push-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a forward-leaning chest dip with flared elbows, a seated dip machine, bench press, or push-up, and feet on a platform or a bar passing through the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the trunk vertical and the elbows tucked; the bars must be visibly separate from the torso and both feet must remain suspended.

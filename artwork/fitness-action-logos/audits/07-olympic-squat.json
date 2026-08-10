@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-olympic-squat.png",
+  "image_sha256": "4a897c63bf961f2e3e8dbd1032e102dcdca57a801a4e8cea91a0585f98a39290",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a deep upright squat with both knees flexed, both feet planted, a high bar on the traps, and both hands on the bar; it reads as an Olympic squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands, two thighs, two lower legs, and two feet are visible with no extra limb or missing lower-body segment."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees form a deep squat chain, both knees track over the feet, and the torso remains upright without an impossible bend."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar connects continuously to both matching plate stacks, and both hands visibly contact the same shaft outside the shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The transverse bar, two plate stacks, hands, shoulders, and body share one balanced three-quarter/front projection; no side-body/front-bar contradiction is present."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests across the upper back behind the neck, both hands stabilize it, and both feet visibly contact the ground beneath the squat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the head, arms, hips, and legs keeps both hands, both knees, and both feet distinguishable despite the squat overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the owner-reference black monochrome silhouette, round featureless head, smooth rounded geometry, restrained white cuts, centered square composition, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the barbell, two plate stacks, upright deep squat, and two planted feet remain clearly legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, lettering, gradient, shadow, color, watermark, malformed glyph, detached plate, or broken bar segment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high-bar-on-traps position, upright deep knee travel, hip-width feet, and both hands on the shaft distinguish it from a front squat, bodyweight squat, or good morning."
+    }
+  }
+}

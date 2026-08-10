@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-dumbbell-press.png",
+  "image_sha256": "3f199a34e7882f625fb365d87a79dd66e298138e2235584d4dd893c6b291792a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the top lockout of a pronated incline dumbbell press, with two weights directly above the upper chest and both elbows extended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, incline-supported torso, two straight arms and hands, two separate dumbbells, two legs, and planted feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders and elbows form straight upward press paths, and both wrists remain aligned under the separate dumbbells."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate dumbbells are held by two hands above the chest; the inclined bench and support frame are connected and no bar spans the weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bench, body, parallel dumbbells, arms, legs, and floor contacts share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand carries one dumbbell through the extended elbow and shoulder, while the bench supports the back and both feet stabilize the press."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the paired dumbbells, hands, straight arms, head, bench edge, and feet readable without merged weights."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image keeps the series black rounded pictogram treatment, plain white background, centered occupancy, and minimal separation cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px reduction preserves two distinct overhead dumbbells, the incline bench, straight press arms, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners and no text, watermark, color, malformed plate stacks, or extraneous scene objects."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pronated lockout with two parallel dumbbells distinguishes this from the twisted flye, neutral-grip bottom press, or seated shoulder press."
+    }
+  }
+}

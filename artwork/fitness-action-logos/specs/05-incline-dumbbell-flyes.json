@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-dumbbell-flyes",
+  "source_exercise_id": "Incline_Dumbbell_Flyes",
+  "slug": "incline-dumbbell-flyes",
+  "display_name_zh": "啞鈴-飛鳥(上斜)",
+  "exercise_en": "incline dumbbell flyes",
+  "variant_en": "incline dumbbell flye with a wide bottom stretch",
+  "phase_en": "bottom stretch with both arms opened wide beside the torso and the elbows slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the foot end that separates the low incline bench, both dumbbells, and the wide arm span",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips stay supported on an incline bench set no higher than thirty degrees",
+    "both feet remain planted while the shoulders open the arms and the elbows keep a slight bend",
+    "the arms descend wide beside the torso with the neck and spine supported"
+  ],
+  "equipment_cues_en": [
+    "one separate dumbbell is held in each hand with the weights visibly outside the shoulders",
+    "the wrists rotate so the lowered palms face upward or outward at the stretch",
+    "the incline bench supports the back and hips while leaving both arms free"
+  ],
+  "load_path_en": "Each dumbbell loads one hand through the wrist and shoulder during the wide flye arc, while the incline bench supports the back and hips and the planted feet stabilize the body.",
+  "must_show_en": [
+    "both separate dumbbells and both hand contacts",
+    "the incline bench with the back supported and both feet planted",
+    "both arms opened wide with a slight elbow bend at the bottom stretch"
+  ],
+  "must_not_show_en": [
+    "locked elbows and a straight-line dumbbell press",
+    "a barbell, cable machine, or standing lateral raise",
+    "a flat unsupported torso or a single missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "an incline dumbbell press",
+    "an incline cable flye",
+    "a dumbbell reverse fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bottom stretch unmistakable: keep both dumbbells wide beside the torso, palms turned upward or outward, and elbows only slightly bent; do not depict the press lockout."
+}

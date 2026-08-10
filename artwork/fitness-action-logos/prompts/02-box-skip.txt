@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a box skip, specifically the single-leg box skip with a high-knee drive.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the single-foot landing on the box with the opposite knee driving upward from a three-quarter front view that shows one foot on the box, the high-knee drive, and the next box path. The body must be anatomically coherent and mechanically believable. Body mechanics: one foot lands on the box while the other knee drives forward and upward, the landing leg is bent to absorb the step and prepare the next leap, the torso remains upright with the hips rising over the box, and both arms counterbalance the alternating single-leg movement. Equipment geometry: several sturdy boxes are aligned with visible gaps between them, one foot contacts the top of the nearest box, the opposite foot is off the box during the high-knee drive, and each box has a stable floor contact and a readable top surface. Load and contact path: The landing foot transfers force into the nearest box and its floor-supported base while the opposite knee and free leg drive the body toward the next box.
+
+Identity cues that must remain visible: one foot clearly contacting the box top, the opposite knee lifted high with the other foot off the box, and multiple spaced boxes showing a forward alternating path. The icon must be recognizable as a box skip within three seconds and must not be confused with a two-foot box jump, a box step-up, and a running hurdle jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet landing together like a box jump, a static two-foot step-up with no high-knee drive, both feet resting on one box, and a missing box, a floating landing foot, or a barbell load; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the single-leg box-skip moment: one foot on the nearest box and the opposite knee high, with additional boxes spaced ahead; do not use the two-foot box-jump silhouette.

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-plate-curls",
+  "source_exercise_id": "Reverse_Plate_Curls",
+  "slug": "reverse-plate-curls",
+  "display_name_zh": "槓片彎舉(反向)",
+  "exercise_en": "reverse weight-plate curl",
+  "variant_en": "standing two-hand pronated-grip plate curl",
+  "phase_en": "the top curl with one weight plate held in front of the lower chest and both elbows kept close",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the single plate centered in both hands, upright torso, flexed elbows, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso remains upright with the head and neck continuous",
+    "both upper arms stay near the ribs while both elbows flex and the forearms lift",
+    "both feet stay shoulder-width and planted under the centered load"
+  ],
+  "equipment_cues_en": [
+    "one round weight plate is held with both hands at the 11-and-1 o'clock edges",
+    "the plate remains centered on the body's midline with its broad face visible"
+  ],
+  "load_path_en": "Both hands lift the single plate through the flexed forearms while the upper arms stay fixed and the upright torso transfers support into both feet.",
+  "must_show_en": [
+    "one centered round weight plate held by both hands",
+    "the plate raised toward the lower chest with both elbows tucked",
+    "both planted feet and an upright stance"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbells, or a plate held overhead",
+    "palms-up hands, elbows flaring, or the plate passing through the torso",
+    "a front raise with straight elbows or a missing hand"
+  ],
+  "confusion_set_en": [
+    "a barbell curl",
+    "a weight-plate front raise",
+    "an upright row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one broad circular plate centered between both hands, with the reverse curl at lower-chest height and both elbows close."
+}

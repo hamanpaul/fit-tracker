@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-ab-rollout",
+  "source_exercise_id": "Barbell_Ab_Rollout",
+  "slug": "barbell-ab-rollout",
+  "display_name_zh": "槓鈴-腹肌滾輪",
+  "exercise_en": "barbell ab rollout",
+  "variant_en": "standing-toes barbell rollout with straight legs and a high-hip return phase",
+  "phase_en": "the instruction-defined top return with straight legs, hips lifted, and the loaded barbell rolled back toward the feet",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that shows both straight legs on the toes, the elevated hips, the barbell near the feet, and the arms reaching down to the bar",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet stay on the toes with the knees extended rather than kneeling",
+    "the hips lift into a controlled high-hip return while the spine keeps a slight safe arch",
+    "both arms remain straight and nearly perpendicular to the floor as the bar rolls toward the feet"
+  ],
+  "equipment_cues_en": [
+    "a loaded Olympic barbell with small plates rests on the floor near the feet",
+    "both hands grip the bar at a stable medium width with the palms down",
+    "the bar rolls on its plates along the same ground plane and remains clear of the ankles"
+  ],
+  "load_path_en": "The hands drive the loaded barbell along the floor while straight arms transfer the rollout load into the braced shoulders, trunk, hips, and toes.",
+  "must_show_en": [
+    "both legs straight with both toes grounded and no knee contact",
+    "hips lifted above the shoulder line in the return phase with arms reaching vertically down to the bar",
+    "a loaded barbell with two visible plates rolling near the feet"
+  ],
+  "must_not_show_en": [
+    "knees resting on the floor like a kneeling barbell rollout",
+    "a barbell row, push-up, or bar held off the ground",
+    "a rounded collapsed spine, floating plates, or a bar passing through the feet"
+  ],
+  "confusion_set_en": [
+    "a kneeling barbell ab rollout",
+    "an ab wheel rollout",
+    "a barbell plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the instruction-defined straight-leg return to distinguish this from the separate on-knees variant: show both toes planted, knees off the floor, hips visibly high, straight arms down to a loaded barbell near the feet, and both plates rolling on the ground."
+}

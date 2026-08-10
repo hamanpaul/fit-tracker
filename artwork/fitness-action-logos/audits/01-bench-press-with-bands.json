@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supine flat-bench press with two handles and two bands under tension; at 128px the handle-and-band press remains distinct from a barbell press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, connected torso, both arms/hands, both legs, and both planted feet are complete with white cuts separating the limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent near 90 degrees at the chest, wrists align with the handles, hips and knees are stable, and no joint is crossed by a band."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct handles are in the hands, two continuous bands run away from them to the same visible under-bench floor anchor, and no barbell is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, flat bench, anchor, and both diagonal bands share one three-quarter-front perspective; the bands do not cut through the silhouette."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bench supports the head and upper back, both feet contact the floor, each hand loads one taut handle, and both bands terminate at the anchor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both handle loops and hand contacts remain separate above the chest, while the two anchor paths are visible below and beside the bench."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, plain white background, restrained white separation, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, supine body, two handles, and two diagonal band paths to the anchor remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, barbell, disconnected band, band through body, duplicate handle, or malformed anchor is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two handles and continuous under-bench bands distinguish this from a barbell bench press, cable chest press, or dumbbell press."
+    }
+  },
+  "image": "01-bench-press-with-bands.png",
+  "image_sha256": "863ce9cc13152e82354881b62adda1f607fe795330e77fbe09f8e60e48c86da5",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-runners-stretch.png",
+  "image_sha256": "7ffc111814b6b26322c6d654720924e80bc8111f2bf52280f62ce47020937c95",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "7ffc111814b6b26322c6d654720924e80bc8111f2bf52280f62ce47020937c95",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both hands are planted on the floor under the shoulders, the front heel is extended and planted, the rear leg reaches back with a lowered knee/toe support, and the hips are raised in a runner's stretch."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "37af50f1164aef7addc3be9265ebf436cfb39142043bdd6a0dcab367d8707d1e",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: two floor hands, extended front heel, rear bent leg, raised hips, and diagonal body line remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the runner's-stretch floor phase: both hands support the body while one heel reaches forward and the opposite leg extends back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head/torso has two arms and hands on the floor, two distinct legs, a front foot/heel, and a rear knee/foot support."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders stack over the hands, the front knee is flexed toward the heel, the rear knee is lowered with the leg extended back, and hips stay elevated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the only supports are the two hands and the two floor contacts of the split stance."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter body, floor plane, hands, front heel, and rear leg all share one coherent perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers through both planted hands and the split-leg floor contacts; the front heel and rear toe/knee support are visibly grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The arms and hands stay separate under the shoulders, the front leg is clear of the rear leg, and no limb crosses through the torso or floor."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Black human silhouette, restrained white separators, minimal floor contact, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two hands, forward heel, rear split leg, and elevated hip line remain recognizable as a runner's stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra person, malformed foot, missing hand, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The hands-down split stance with a forward planted heel and rear lowered leg distinguishes this from a lunge, plank, or pigeon stretch."
+    }
+  }
+}

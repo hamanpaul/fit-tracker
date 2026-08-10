@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-medicine-ball-full-twist.png",
+  "image_sha256": "265fd5629fe0d891965fe1dec1c126920f8896f34e272df708f94ee976c3c1a9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸顯示恰兩個站立夥伴，以窄白分隔線相鄰的近貼上背形成背靠背單位；左者後視、右者部分轉身，球在外側腰胸，三秒內可辨全程轉體傳球。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "可見恰兩個圓頭、兩個完整軀幹、各自雙臂與雙腿；四隻腳分列左右與中央，沒有第三人物、額外肢體或融合身體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "兩人髖部與膝部均保持站立屈曲支撐，肩帶與軀幹分別向外旋轉；球側兩條手臂的肘腕角度可追蹤至球面，無穿身關節。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "原尺寸只有一顆完整圓球，位於兩人共同外側腰胸高度；可見兩個不同人物的球側手部接觸同一球，無第二球或中央胸前球。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "兩個人體、球與四腳採同一三分之四後視平面；左者背部、右者轉身側軀幹與外側球的深度關係一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "四腳接地抵抗旋轉，兩個髖部與軀幹形成相反方向扭轉；球由兩位夥伴在同一外側以手接觸，傳接路徑不穿過軀幹。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "上背中央僅留窄白分隔而非大空隙，左後視與右部分轉身仍可區分；球側雙手/前臂、兩副腿與四腳均可讀，128px 實際縮圖仍保留兩人與球。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "粗黑圓角人體、節制白色分隔線、純白背景與留白比例符合 batch-06 canonical style-only 語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍可辨兩個背靠背人物、外側單球、扭轉姿勢與四腳，沒有縮小後消失的主要 identity cue。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與128px均無文字、假字、箭頭、顏色、漸層、陰影、額外球或碎裂裝飾；白線只作肢體分隔。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙人背靠背、外側球與相反方向軀幹旋轉區分正面胸傳；站立姿勢排除 Russian twist，無纜線或機械器材可誤讀為 cable torso rotation。"
+    }
+  }
+}

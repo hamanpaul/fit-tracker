@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-iso-row.png",
+  "image_sha256": "77fd95bdcbb4f04912917f4872103a1ade07e90bb319173c5cf5cd109c0509c4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素以側偏三分之四後視呈現胸口壓向白邊斜胸墊，雙腳踩腳踏板，左右兩手各握下肋獨立把手、兩肘分列軀幹兩側並向後，左右外側有獨立配重，三秒內可辨識槓桿等長划船。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右臂與兩個分離手部、雙腿和雙腳均可讀取；左右肘部各自位於軀幹後側，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "上軀幹沿胸墊前傾承托，左右肩肘均屈曲向後、兩腕分別位於左右下肋把手，髖膝坐姿屈曲且踝腳對準腳踏板。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右把手各自連到獨立樞軸、長槓桿與外側圓形配重，兩條路徑完整暴露在軀幹左右，不穿過身體；胸墊、座椅和腳踏板是分離但連續的支撐結構，沒有共用橫桿或纜線。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "三分之三後視投影中，胸墊、座椅、腳踏、雙槓臂與配重的軸線一致，人體接觸與兩側設備深度沒有衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手拉動下肋把手，兩條力量路徑分別經槓桿樞軸進入外側配重和機架；胸墊承托胸口、座椅承托骨盆、雙腳壓住腳踏。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色輪廓分出胸墊與軀幹接觸界面、左右兩條手臂、兩個把手和雙腿；左右肘、手、槓臂與配重均不被軀幹吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與器械、白底、無陰影和寬留白符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留胸墊承托、雙腳腳踏、左右兩手與兩肘後拉、雙側獨立槓臂及配重等識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素無文字、纜線、共享橫桿、滑動座椅、彩色像素、漸層或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "胸墊、雙腳腳踏和兩條外側板載槓臂區別坐姿纜繩划船與划船機；兩手在下肋、兩肘後拉而非前推或頭頂，未讀成高划船或胸推。"
+    }
+  }
+}

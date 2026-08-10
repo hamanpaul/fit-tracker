@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lying supine dumbbell curl, specifically the supine two-dumbbell curl with the elbows fixed close to the torso.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top curl with both dumbbells near the shoulders, palms turned upward, and upper arms stationary from a three-quarter front-side bench view that shows the supine athlete, both bent forearms, two separate dumbbells, the flat bench, and both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies face up on a flat bench with the back supported and both feet planted or braced, both upper arms stay close to the torso with the elbows fixed while both forearms curl upward, and both wrists rotate to a supinated palm-up grip at the top without the shoulders lifting from the bench. Equipment geometry: two distinct dumbbells are held one in each hand with separate handles and no connecting bar, the dumbbells rise along independent paths beside the torso toward the shoulders, and the flat bench supports the back and both feet stabilize the body. Load and contact path: Each hand curls one dumbbell through a fixed elbow and biceps path while the bench and feet stabilize the supine body.
+
+Identity cues that must remain visible: both hands holding two separate dumbbells near the shoulders, both elbows close to the torso with both forearms flexed, and the flat bench and both planted feet. The icon must be recognizable as a lying supine dumbbell curl within three seconds and must not be confused with a lying dumbbell triceps extension, a barbell curl, and a supine dumbbell chest press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell joining the two dumbbells, a triceps extension with weights beside the ears, a chest press with straight or flared elbows, and one missing forearm or merged dumbbells; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show two independent dumbbells curling beside the torso toward the shoulders, both elbows fixed close in, and palms turned up; never place the weights beside the ears.

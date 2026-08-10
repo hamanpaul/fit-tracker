@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-dumbbell-upright-row",
+  "source_exercise_id": "Standing_Dumbbell_Upright_Row",
+  "slug": "standing-dumbbell-upright-row",
+  "display_name_zh": "啞鈴-直立划船(站姿)",
+  "exercise_en": "standing dumbbell upright row",
+  "variant_en": "top two-dumbbell elbows-high row",
+  "phase_en": "top contraction with both dumbbells near the chin and the elbows higher than the forearms",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upright torso, two dumbbells close to the body near the chin, high elbows, and both planted feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and torso remain upright and stationary with the feet shoulder-width apart",
+    "both elbows drive upward and stay higher than the forearms",
+    "both forearms angle inward toward the dumbbells near the chin",
+    "the hips, knees, and ankles remain extended without a shrug or swing"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell hangs from each hand and both hand contacts are visible",
+    "the two dumbbells travel close to the torso and finish near chin height",
+    "the pair remains separate with no bar, cable, or overhead lockout"
+  ],
+  "load_path_en": "The two dumbbells pull through both hands and forearms into the elbows driving upward and the lateral shoulders, while the stationary trunk and feet brace the row.",
+  "must_show_en": [
+    "two dumbbells close to the body near the chin",
+    "both elbows visibly higher than both forearms",
+    "an upright stationary torso with both hands on separate weights",
+    "both grounded feet and no leg drive"
+  ],
+  "must_not_show_en": [
+    "dumbbells held overhead in a shoulder press",
+    "arms opening sideways in a lateral raise",
+    "a barbell or one missing dumbbell",
+    "a bent-over row, shrug-only pose, or torso swing"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell press",
+    "a standing dumbbell lateral raise",
+    "a standing dumbbell shrug"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the upright-row mechanics dominant: both elbows lead high above forearms, both dumbbells stay close near the chin, and the torso remains upright and still. Do not draw a press or lateral raise."
+}

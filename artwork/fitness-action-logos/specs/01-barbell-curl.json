@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-curl",
+  "source_exercise_id": "Barbell_Curl",
+  "slug": "barbell-curl",
+  "display_name_zh": "槓鈴-二頭彎舉",
+  "exercise_en": "barbell curl",
+  "variant_en": "standing straight-barbell biceps curl with a shoulder-width underhand grip",
+  "phase_en": "the contracted top position with the barbell at shoulder level and the upper arms held close to the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the straight bar, both underhand hands, close elbows, and the bar at shoulder height",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted and no backward swing",
+    "both upper arms remain close to the sides while the elbows stay below the shoulders",
+    "only the forearms rotate upward so the wrists remain aligned with the straight bar"
+  ],
+  "equipment_cues_en": [
+    "a single straight barbell spans both hands at a shoulder-width underhand grip",
+    "the bar is held at shoulder level with small plates on both ends",
+    "both hands remain visibly connected to the bar without a cable or separate dumbbells"
+  ],
+  "load_path_en": "Both hands lift the barbell through the forearms while the fixed upper arms and planted feet stabilize the upright torso at the top contraction.",
+  "must_show_en": [
+    "an upright standing figure with both feet grounded",
+    "a single straight barbell at shoulder level with elbows close to the torso",
+    "both forearms raised and both hands visibly using an underhand shoulder-width grip"
+  ],
+  "must_not_show_en": [
+    "a shoulder press, front raise, or swinging torso",
+    "elbows drifting far forward or outward away from the sides",
+    "dumbbells, a cable handle, a broken bar, or only one hand on the weight"
+  ],
+  "confusion_set_en": [
+    "a barbell shoulder press",
+    "a dumbbell curl",
+    "a cable curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the contracted top of the standard curl: one straight bar at shoulder height, both elbows close and below the shoulders, underhand shoulder-width hands, upright planted stance, and no torso swing."
+}

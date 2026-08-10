@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rhomboids-smr.png",
+  "image_sha256": "63022d1b4de13d0adef57339a18dd19217ccf0f38e5daf8d19da2ef0b06845c7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "63022d1b4de13d0adef57339a18dd19217ccf0f38e5daf8d19da2ef0b06845c7",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the connected side-view athlete bridges over one cylinder placed under the upper back, with crossed arms and bent knees."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "abca6ff2d74a66d5ff175faf636ea20b8b59b84d6bb7f81ff418f56285271f24",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the separate roller, elevated hips, crossed-arm mass, bent legs, and planted feet remain recognizable as upper-back self-myofascial release."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rolling bridge position for rhomboid release: upper back bears on the roller, arms cross over the chest, and hips stay lifted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head connects through a visible neck to the torso; two crossed forearms and hands are visible, with two bent legs and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The neck remains continuous, shoulders are protracted by the crossed arms, knees are bent, and the hip bridge is elevated without a sharp lumbar break."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One separate cylindrical foam roller with a rounded end rests on the floor directly under the thoracic upper back; no machine support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The clean side silhouette, horizontal roller, floor contact, curved torso, knees, and feet use one consistent sagittal perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Elevated hips shift body weight into the roller beneath the upper back while both planted feet and the floor control the bridge and rolling contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The roller is separated from the neck and lower back, the crossed hands remain on top of the chest, and white cuts distinguish the two legs and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series black silhouette, restrained white anatomy cuts, plain white background, square composition, and minimal cylinder geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the roller under the upper-back region, crossed arms, raised hips, and bent planted legs remain legible as a foam-roller release."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, machine frame, floating roller, detached head, straight legs, or malformed cylinder artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upper-back roller placement and crossed-arm bridge distinguish this from a glute bridge, back extension, and hamstring roller stretch."
+    }
+  }
+}

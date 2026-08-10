@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bosu ball cable crunch with side bends, specifically the straight-arm double-cable crunch on a BOSU ball.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top crunch position before the alternating side-bend finisher from a three-quarter front view of the raised crunch torso, wide feet, BOSU ball, and two low cable paths. The body must be anatomically coherent and mechanically believable. Body mechanics: the lower back and pelvis curve over the BOSU ball while the torso lifts, both feet are planted in a wide stance, both arms stay straight and reach forward between the knees, and the hands remain at knee height while the torso performs one crunch. Equipment geometry: two low pulleys send separate taut cables upward to two hand handles, both hands hold the cable handles with the cables visible to the wrists, the BOSU ball supports the lower back beneath the raised torso, and the two cable paths remain separate and clear of the body. Load and contact path: Each low pulley loads a cable and hand into the straight arms and crunching torso, while the BOSU ball supports the lower back and both planted feet brace against the floor.
+
+Identity cues that must remain visible: the raised torso curling from a BOSU ball with both arms straight, two separate low-pulley cables connected to both hands, and both wide-planted feet and the BOSU support. The icon must be recognizable as a bosu ball cable crunch with side bends within three seconds and must not be confused with a kneeling cable crunch, a cable side bend, and a decline sit-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one cable, one handle, or a disconnected pulley path, a kneeling cable crunch or a normal sit-up without a BOSU, alternating side bends as the only visible action, and bent arms, cables through the torso, or a missing foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Render one straight-arm crunch at the top of the BOSU-supported motion before the side-bend finisher; keep both low-pulley cables taut, separate, and connected to both hands.

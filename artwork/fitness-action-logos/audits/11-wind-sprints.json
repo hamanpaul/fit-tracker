@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wind-sprints.png",
+  "image_sha256": "c16e13ff83d36b71570b298697034f02430ebc8390dd7c18306c8f0eb808f15f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both sizes, the body hangs from an overhead bar with one knee lifted sharply and the opposite leg extended in the alternating high-knee phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two straight arms and hands, two distinct legs, and two airborne feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay extended to the bar, one hip and knee flex high toward the chest, and the opposite leg lengthens down coherently."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight pull-up bar connects to both pronated hands with both ends visible; no seat, cable, or floor support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead bar, hand contacts, centered suspended torso, raised knee, and lowered leg share one front three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands and straight arms carry the body from the bar while the hip flexion alternates one knee; both feet remain off the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both hands, arms, raised knee, opposite lower leg, and both feet in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded black body shapes, featureless head, minimal white cuts, and clean white background match the owner style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px image retains the bar hang, one high knee, one lowered leg, and airborne feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither size contains text, color, gradient, shadow, watermark, malformed bar, or duplicate anatomy."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The alternating single high-knee hang distinguishes this from a pull-up, two-knee raise, or standing ground sprint."
+    }
+  }
+}

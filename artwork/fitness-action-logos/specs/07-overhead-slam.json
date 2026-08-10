@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "07-overhead-slam",
+  "slug": "overhead-slam",
+  "source_exercise_id": "Overhead_Slam",
+  "display_name_zh": "藥球-過頭砸球",
+  "exercise_en": "medicine ball slam",
+  "variant_en": "two-hand overhead medicine ball slam",
+  "phase_en": "the bottom impact phase immediately after the overhead throw, with the medicine ball contacting the floor in front of the feet",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a standing athlete hinged forward over a medicine ball striking the floor just in front of the stance",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted at a shoulder-width stance with the knees flexed",
+    "the torso folds forward from the hips in a forceful but coherent hinge",
+    "both arms reach downward and forward after the two-hand throw"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is the same object contacted by both hands and the floor",
+    "the ball sits directly in front of the feet at the impact point rather than floating overhead"
+  ],
+  "load_path_en": "Both hands drive one medicine ball downward through the shoulders and hinged torso, and the ball transfers the impact to the floor directly in front of the planted feet.",
+  "must_show_en": [
+    "one round medicine ball visibly touching the floor in front of the stance",
+    "both hands and arms aligned toward the ball after the overhead slam",
+    "a wide planted stance, bent knees, and a clear forward hip hinge"
+  ],
+  "must_not_show_en": [
+    "a ball held overhead without a slam impact or a standing overhead press",
+    "a kettlebell, dumbbell, barbell, or one-handed throw",
+    "a disconnected ball, a ball behind the athlete, or a torso collapsed with impossible joints"
+  ],
+  "confusion_set_en": [
+    "a medicine ball overhead hold",
+    "a standing overhead press",
+    "a medicine ball chest pass",
+    "a kettlebell swing"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the slam unmistakable by depicting the bottom impact phase: one medicine ball touches the floor directly in front of the planted feet while both hands follow down and the torso is hinged. Do not show only the preparation with the ball overhead."
+}

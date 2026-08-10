@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-bent-over-row.png",
+  "image_sha256": "1d8224f64992ea5afbacc0884a785b5ae3d6e846e337d896d2f3c1e09d2b03e6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a near-horizontal hip hinge with one bar pulled to the lower abdomen and both elbows behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head aligned with the back, torso, two arms and hands, two legs, and both feet are connected without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge, knees are slightly bent, the back is straight, and both elbows flex behind the body in a plausible top-row position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded transverse bar with both ends is constrained between two vertical Smith rails and is visibly held by both hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front hinged body, bar path, plates, and rails use a single consistent projection without a crossing neck or knee."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the lower-abdomen bar, both elbows lead into the retracted shoulders, and both feet transfer force to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the horizontal torso, two forearms, hands, bar, bent knees, and feet distinct at both full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the series black rounded silhouette, featureless head, sparse white separation, square composition, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hip hinge, lower-abdomen bar, elbows behind the body, Smith rails, and planted feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels contain no text, color, gradient, shadow, watermark, malformed limb, or disconnected glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pulled lower-abdomen bar and flexed rear elbows distinguish this from RDL, deadlift, upright row, squat, or seated row silhouettes."
+    }
+  }
+}

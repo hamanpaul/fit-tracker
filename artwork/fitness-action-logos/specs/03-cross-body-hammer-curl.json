@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-cross-body-hammer-curl",
+  "source_exercise_id": "Cross_Body_Hammer_Curl",
+  "slug": "cross-body-hammer-curl",
+  "display_name_zh": "啞鈴-跨體錘式彎舉",
+  "exercise_en": "cross body hammer curl",
+  "variant_en": "alternating unilateral neutral-grip dumbbell curl toward the opposite shoulder",
+  "phase_en": "the right dumbbell at the left shoulder in the peak cross-body curl while the left dumbbell hangs at the side",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows both dumbbells, the neutral right-hand grip crossing toward the opposite shoulder, fixed elbows, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and square without twisting toward the moving dumbbell",
+    "the right upper arm remains close to the ribs while only the forearm curls diagonally across the body",
+    "both feet remain planted about hip width and the non-working arm hangs relaxed"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held neutral at the left shoulder and the other hangs vertically from the left hand",
+    "both palms face inward along the dumbbell handles with no forearm supination",
+    "the active dumbbell head reaches the opposite shoulder while its handle remains aligned with the hand"
+  ],
+  "load_path_en": "The active dumbbell loads the neutral hand and forearm through the biceps while the fixed upper arm, braced torso, and planted feet prevent swing; the second dumbbell remains passive at the opposite side.",
+  "must_show_en": [
+    "two dumbbells with one neutral-grip dumbbell touching the opposite shoulder",
+    "the active elbow close to the ribs and the inactive dumbbell hanging straight",
+    "both hands, both feet, and an upright no-swing posture"
+  ],
+  "must_not_show_en": [
+    "a palms-up barbell curl or a supinated dumbbell curl",
+    "both dumbbells curling at the same time",
+    "a lateral raise, torso twist, or drifting elbow"
+  ],
+  "confusion_set_en": [
+    "a standard alternating dumbbell curl",
+    "a hammer curl held straight in front of the same-side shoulder",
+    "a cross-body dumbbell front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a visibly neutral grip and make the active dumbbell cross to the opposite shoulder while the second dumbbell hangs at the side; keep the torso square and the elbow fixed."
+}

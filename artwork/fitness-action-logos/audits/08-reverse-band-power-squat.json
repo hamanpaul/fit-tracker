@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-band-power-squat.png",
+  "image_sha256": "feba5b2026ee10fe2f247646fed23a6bc8b25d93f2fa382334a007cfc8dbc8d8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "feba5b2026ee10fe2f247646fed23a6bc8b25d93f2fa382334a007cfc8dbc8d8",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the corrected bar sits behind the shoulders with a clear white head-neck gap, deep wide squat, rack, and two bands."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "2e77f5ebe23ad0c3b0013950fafa26eea366bf6ed0b7afb6dd56af1848eef8f8",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the deep wide squat, back bar, rack, and dual high-to-bar bands remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The deep below-parallel wide-stance back squat with overhead assistance bands reads as reverse-band power squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The corrected image has a complete head and neck above the bar, connected torso, both arms, legs, knees, and feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips sit below the knees, knees track over the wide planted feet, and the braced torso leans coherently."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar spans both hands, two bands run from the rack top to the bar, and the rack uprights and pins remain coherent."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Athlete, bar, plates, bands, rack, and floor bases share one frontal three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back bar and band assistance load the braced torso through both flexed hips and knees into both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar never crosses the head or neck, both bands remain separate, and the wide knees and feet remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image retains the bold black silhouette, controlled white separation, and plain white square treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the deep squat, back bar, rack, and two bands remain distinct without a box."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, duplicated limbs, head-bar collision, box, broken bands, or malformed equipment fragments appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The depth, wide stance, no-box support, and high bands distinguish this from a box squat, ordinary back squat, and good morning."
+    }
+  }
+}

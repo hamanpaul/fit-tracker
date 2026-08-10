@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-floor-press",
+  "slug": "one-arm-kettlebell-floor-press",
+  "source_exercise_id": "One-Arm_Kettlebell_Floor_Press",
+  "display_name_zh": "壺鈴-地板臥推(單手)",
+  "exercise_en": "kettlebell floor press",
+  "variant_en": "one-arm kettlebell floor press",
+  "phase_en": "top press with the kettlebell held above the chest and the loaded upper arm lifted from the floor",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a supine body on the floor with one kettlebell pressing vertically above the chest",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and hips lie on the floor with both knees bent and both feet planted",
+    "the loaded upper arm is lifted from the floor while the elbow remains over the chest",
+    "the free arm stays separate beside the body and the torso remains grounded"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is gripped in a neutral hand position above the chest",
+    "the kettlebell handle and forearm align over the shoulder at the top position",
+    "the floor visibly supports the loaded upper arm at the lower range without a bench"
+  ],
+  "load_path_en": "The kettlebell load travels from the handle through the loaded hand, wrist, elbow, and shoulder into the upper torso while the back, hips, and feet transfer support to the floor.",
+  "must_show_en": [
+    "a supine body with the upper arm lifted just clear of the floor",
+    "one kettlebell directly above the chest in one straight pressing arm",
+    "both bent knees and both planted feet on the floor"
+  ],
+  "must_not_show_en": [
+    "a bench beneath the body",
+    "a kettlebell racked at the shoulder or held with two hands",
+    "an overhead standing press or a weight floating away from the hand"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell overhead press",
+    "a one-arm dumbbell floor press",
+    "a kettlebell bench press",
+    "a floor flye"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the floor contact and lifted upper arm visible in the side view; show one neutral-grip kettlebell directly above the chest, not at the shoulder or above a bench."
+}

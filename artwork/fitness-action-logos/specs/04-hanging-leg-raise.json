@@ -1,0 +1,43 @@
+{
+  "id": "04-hanging-leg-raise",
+  "slug": "hanging-leg-raise",
+  "display_name_zh": "徒手-懸垂抬腿",
+  "exercise_en": "hanging leg raise",
+  "variant_en": "straight-leg hanging raise to hip height",
+  "phase_en": "top position with both straight legs raised together to horizontal",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front suspended view that shows both hands on an overhead pull-up bar, a vertical torso, both straight legs lifted together to hip height, and both feet airborne",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands use an overhand shoulder-width grip with straight or nearly straight elbows and the torso hanging vertically",
+    "both hips flex together while both knees remain straight and both legs rise forward to about horizontal",
+    "the pelvis stays controlled with no swing and the head remains below the bar with the neck clear",
+    "both feet remain together and airborne with the toes pointing forward"
+  ],
+  "equipment_cues_en": [
+    "one horizontal pull-up bar connects continuously to both hands with both ends visible",
+    "the bar is above the head and no floor, bench, band, or machine supports the legs",
+    "both hands carry the bodyweight while the raised feet remain clear of the bar and floor"
+  ],
+  "load_path_en": "Bodyweight hangs through both hands and shoulders while the abdominal and hip-flexor path lifts both straight legs and the bar carries the full body.",
+  "must_show_en": [
+    "both hands on one overhead bar and a vertical hanging torso",
+    "both knees straight with both legs raised together to about hip height",
+    "both feet airborne with no support"
+  ],
+  "must_not_show_en": [
+    "bent-knee crunch, hanging pike with feet near the bar, toes-to-bar, seated leg raise, or swing",
+    "bent knees, feet touching a wall or floor, bar through the head, or one leg missing",
+    "a cable, bench, straps, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a hanging knee raise",
+    "a hanging pike",
+    "a toes-to-bar",
+    "a seated leg raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the straight-leg hanging raise at hip height: both hands grip the bar, torso hangs vertical, both knees stay straight, both legs rise together to horizontal, and both feet remain airborne. Do not raise the feet toward the bar.",
+  "source_exercise_id": "Hanging_Leg_Raise"
+}

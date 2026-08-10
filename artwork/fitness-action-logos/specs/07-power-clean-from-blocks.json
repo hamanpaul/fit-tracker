@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-power-clean-from-blocks",
+  "slug": "power-clean-from-blocks",
+  "source_exercise_id": "Power_Clean_from_Blocks",
+  "display_name_zh": "槓鈴-爆發上膊架上",
+  "exercise_en": "power clean from blocks",
+  "variant_en": "barbell power-clean starting pull from two blocks",
+  "phase_en": "the starting pull position with the barbell resting on two blocks below the knees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a hinged subject gripping a barbell supported on two raised blocks",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are planted under the hips while the hips lower and the chest stays lifted",
+    "the shoulders sit just in front of the bar with the back braced and both arms straight",
+    "both hands use a grip just outside the legs while the knees remain flexed"
+  ],
+  "equipment_cues_en": [
+    "one straight barbell with matching plate stacks rests on two equal-height blocks below the knees",
+    "both hands grip the shaft while the blocks support the bar before the first pull",
+    "the bar, blocks, feet, and torso share one depth perspective and the bar does not rest on the floor"
+  ],
+  "load_path_en": "Before the pull, the bar load is carried by both blocks; both hands then transfer it through the straight arms, hips, knees, and planted feet as the clean begins.",
+  "must_show_en": [
+    "two separate raised blocks physically supporting one barbell",
+    "both hands on the bar with straight arms and shoulders just in front",
+    "a power-clean setup above the blocks rather than a floor deadlift"
+  ],
+  "must_not_show_en": [
+    "the barbell resting on the floor or on the front shoulders",
+    "a seated machine, rack with uprights, or a deep full squat",
+    "a disconnected block, missing plate stack, or floating bar"
+  ],
+  "confusion_set_en": [
+    "a power clean from the floor",
+    "a rack pull",
+    "a deadlift",
+    "a hang clean"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the block origin unmistakably: one barbell must sit on two equal raised blocks below the knees while both hands grip it in a braced power-clean setup; do not move the bar to the floor or front rack."
+}

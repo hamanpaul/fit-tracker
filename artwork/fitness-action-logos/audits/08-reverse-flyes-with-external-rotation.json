@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-flyes-with-external-rotation.png",
+  "image_sha256": "c45b307674b114b5b4b533df79e113a0fc97a092c5090f930868b47b121e2f22",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c45b307674b114b5b4b533df79e113a0fc97a092c5090f930868b47b121e2f22",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both dumbbells are held near head level above a shallow incline bench, with the prone torso supported and the lower legs ending in lifted heels."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "c812c190fbe8b443e0e47a3d5a46f049eea78fae8d683b1fb89204ec112dde66",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: paired dumbbells near the head, raised arms, sloped bench, and toe-supported lower body remain visible as the externally rotated variant."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top shallow-incline reverse fly with both arms raised toward the head and the dumbbell pair finishing in a neutral palms-facing arrangement."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and neck connect to the prone torso; two raised arms hold two separate weights, and both legs, toes, and lifted heels are readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows remain softly bent, shoulders elevate toward the head, the torso follows the shallow incline, and the ankles are lifted without a sharp knee collapse."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The sloped bench has a connected support frame and two independent dumbbells are visibly held in the hands; there is no barbell or cable."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter incline athlete, bench supports, feet, and both dumbbell axes use one consistent front-biased perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbells load both raised hands and shoulders while the chest and stomach press into the incline pad and the toes provide the lower contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both dumbbells, hands, forearms, head, pad, toes, and heels have clear white separations; no weight crosses the head or a joint."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG keeps the established black silhouette, restrained white cuts, plain white background, centered square crop, and no decorative rendering."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shallow incline, two high dumbbells, and lifted heel silhouette remain distinct from a Y-raise or pullover."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradients, scenery, duplicated weights, disconnected frame, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The head-level neutral dumbbells, shallow prone support, bent elbows, and raised heels distinguish this from a standard reverse fly, Y-raise, and pullover."
+    }
+  }
+}

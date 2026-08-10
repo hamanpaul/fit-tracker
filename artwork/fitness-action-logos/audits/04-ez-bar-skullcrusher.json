@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-ez-bar-skullcrusher.png",
+  "image_sha256": "5630467adbafec5f7b4a71950633514fcc1fa852b6d09db486f9dee43afde419",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a supine close-grip EZ-bar skullcrusher on a flat bench with the bar hovering above the forehead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, supported torso, both upper arms, both forearms and hands, both legs, ankles, and planted feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head and back rest on the bench, both upper arms are near vertical, elbows stay tucked, forearms angle toward the forehead, and both knees remain bent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous curved EZ shaft runs from the left plate assembly through both separate close-grip hands to the right plate assembly, with both ends visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front foot-end body, bench, full-width EZ bar, two plate assemblies, and floor feet share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both plate loads travel through the continuous shaft into the two hands and flexed elbows, while the bench supports the torso and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the two separated hands, both EZ bends and plate ends, tucked elbows, forehead gap, bench, and both feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette series with rounded equipment, restrained white separation, and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the flat bench, full EZ bar with two plate ends, separated close hands, forehead gap, tucked elbows, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, shadow, or malformed bar."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The full continuous EZ bar, matching left and right plates, two separated close hands, tucked elbows, and forehead hover distinguish this from a one-dumbbell extension, bench press, pullover, or standing extension."
+    }
+  }
+}

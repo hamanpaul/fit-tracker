@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hamstring-smr.png",
+  "image_sha256": "4345a73e45507234f1a5feffe90b9f5e78ff47658bd3d762ca6e4692e72a7d43",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show seated hamstring self-myofascial release with a roller under the extended right hamstring and pelvis lifted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and both feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right knee extends over the roller, the left knee bends with the foot planted, and both arms brace the raised pelvis."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One thick cylindrical foam roller lies horizontally beneath the right mid-hamstring; no bar, bench, or second roller appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, roller, legs, hands, and floor share coherent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right hamstring contacts the roller, both hands contact the floor behind the hips, and the left foot contacts the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the roller cylinder, extended leg, bent support leg, hands, and foot contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette language with a simple rounded roller and clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the roller beneath the extended thigh, support foot, rear hands, and seated release position remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or extra equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The roller under the mid-hamstring with hands behind the hips distinguishes this from a lying curl, bridge, or calf roll."
+    }
+  }
+}

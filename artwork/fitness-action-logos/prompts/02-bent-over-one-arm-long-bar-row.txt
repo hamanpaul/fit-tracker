@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a bent-over one-arm long-bar row, specifically the single-arm anchored long-bar row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the weighted plates touching the lower chest from a three-quarter front view that shows the anchored bar running toward the athlete. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is hinged close to parallel with the floor, both knees are slightly bent and both feet are planted, the working elbow stays close and pulls behind the torso, and one free hand braces on the same-side knee. Equipment geometry: one end of a straight Olympic bar is fixed in a corner or against a heavy floor stop, weight plates are loaded only on the free end of the bar, the working hand grips the bar just behind the loaded plates, and the bar travels toward the lower chest without touching the floor. Load and contact path: The loaded bar end transfers force through the working hand and bent elbow into the upper back, while the bracing hand, hinged hips, and planted feet stabilize the anchored bar system.
+
+Identity cues that must remain visible: one hand gripping the loaded end of the anchored bar, the opposite hand braced on the knee, and the elbow pulled behind the torso with plates at the lower chest. The icon must be recognizable as a bent-over one-arm long-bar row within three seconds and must not be confused with a two-arm long-bar row, a one-arm dumbbell row, and a Romanian deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two hands gripping the bar, a free barbell with both ends lifted from the floor, the plates resting on the floor or the bar floating disconnected from its anchor, and an upright torso or a straight-arm hinge; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show only one working hand on the bar and keep the other hand visibly on the knee; retain the fixed far end and the single loaded end so this cannot read as a free barbell row.

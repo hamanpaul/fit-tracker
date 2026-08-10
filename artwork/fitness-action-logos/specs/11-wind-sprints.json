@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-wind-sprints",
+  "source_exercise_id": "Wind_Sprints",
+  "slug": "wind-sprints",
+  "display_name_zh": "徒手-間歇衝刺",
+  "exercise_en": "wind sprints",
+  "variant_en": "alternating hanging high-knee wind sprints",
+  "phase_en": "one high-knee contraction while hanging from the bar, with the opposite leg extended downward and the body held between alternating repetitions",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly shows the overhead bar, both overhand hands, one knee raised high, the opposite leg extended, and both feet airborne",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete hangs with both arms extended and the torso controlled rather than swinging",
+    "one knee lifts sharply toward the chest while the opposite hip and knee extend the other leg downward",
+    "both legs remain off the floor and the raised and lowered feet are separated enough to read the alternating sprint action"
+  ],
+  "equipment_cues_en": [
+    "one straight pull-up bar supports both pronated hand contacts with both ends visible",
+    "both hands remain fixed on the same overhead bar while the hips drive the alternating knee raise",
+    "there is no seat, floor, cable, or foot support beneath the suspended body"
+  ],
+  "load_path_en": "The pull-up bar carries the body through both hands and straight arms while the hip flexors alternate one high knee against the suspended lower body.",
+  "must_show_en": [
+    "one overhead bar with both pronated hands and straight arms",
+    "one knee raised high toward the chest while the opposite leg points down",
+    "both feet visibly airborne with no ground-running contact"
+  ],
+  "must_not_show_en": [
+    "a standing sprint, a treadmill, a floor mountain climber, or feet touching the ground",
+    "a pull-up contraction with the chin over the bar or both knees raised together",
+    "a cable machine, seat, swinging torso, or missing hand contact"
+  ],
+  "confusion_set_en": [
+    "a hanging knee raise",
+    "a pull-up",
+    "a ground wind sprint"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a single alternating high-knee moment suspended from the bar: one knee close to the chest, the other leg long beneath it, with straight arms and no floor contact."
+}

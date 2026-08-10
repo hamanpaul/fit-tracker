@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-step-ups",
+  "slug": "dumbbell-step-ups",
+  "display_name_zh": "啞鈴-登階",
+  "exercise_en": "dumbbell step ups",
+  "variant_en": "alternating dumbbell step-up with the right lead foot",
+  "phase_en": "top position with the right foot planted on the platform",
+  "view_family": "side",
+  "view_description_en": "a side view slightly turned toward the front that clearly separates the elevated right foot, trailing left foot, low platform, two side-hanging dumbbells, and upright torso",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the right hip and knee are extended over the platform with the right foot fully planted on its top surface",
+    "the left leg is lifted behind the platform with the left foot visibly off the floor and the left knee slightly bent",
+    "the torso is upright and balanced over the right leg with the head aligned over the trunk",
+    "both arms hang straight at the sides with both elbows extended"
+  ],
+  "equipment_cues_en": [
+    "a low rectangular step platform supports only the right lead foot and has a visible front edge",
+    "one dumbbell hangs from each hand outside the thighs with the weights clear of the platform"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and shoulder, the right foot presses into the platform through the ankle, knee, and hip to elevate the body, and the trailing left leg is unloaded and airborne during the top phase.",
+  "must_show_en": [
+    "the right foot fully contacting the top of the platform",
+    "the left foot lifted behind or beside the platform rather than planted on the floor",
+    "two dumbbells connected to both straight arms and a stable upright torso"
+  ],
+  "must_not_show_en": [
+    "both feet standing on the platform at the same time",
+    "a forward lunge, split squat, or jump with both feet airborne",
+    "a missing trailing leg, dumbbell held overhead, or platform floating without floor support"
+  ],
+  "confusion_set_en": [
+    "a dumbbell forward lunge",
+    "a Bulgarian split squat",
+    "a dumbbell box jump",
+    "a single-leg squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the completed right-lead step-up: right foot flat on the box, left foot clearly hovering behind, both dumbbells at the sides. Show no jump arc, no second platform, and no alternate phase.",
+  "source_exercise_id": "Dumbbell_Step_Ups"
+}

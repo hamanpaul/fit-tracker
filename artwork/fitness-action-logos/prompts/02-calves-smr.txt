@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a calves smr, specifically the seated single-calf foam-roller self-myofascial release.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-roll with the hips lifted by the hands and one lower leg supported on the foam roller from a coherent three-quarter-side view of the seated floor body, hands behind, lifted hips, crossed support leg, and foam roller under one calf. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits on the floor with both hands behind or beside the hips, the hands press down to lift the hips from the floor, one lower leg rests across a foam roller beneath the calf while the other leg crosses or supports the body, and the rolling path runs from below the knee toward above the ankle. Equipment geometry: one horizontal foam roller contacts the underside of one calf, the roller remains on the floor and supports the working lower leg, both hands provide the lift and bodyweight load while the other leg stabilizes, and no cable, bar, or machine is present. Load and contact path: The hands press into the floor to elevate the hips, transferring bodyweight through the working calf onto the foam roller while the other leg and floor stabilize the position.
+
+Identity cues that must remain visible: one foam roller under one lower leg with visible calf contact, both hands planted behind or beside the hips and the hips lifted, the second leg crossed or supporting on the floor, and a seated floor posture distinct from a standing stretch. The icon must be recognizable as a calves smr within three seconds and must not be confused with a standing calf stretch, a hamstring foam roll, and a glute bridge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing calf stretch or a lying hamstring roll, the foam roller under the spine, thigh, or both calves at once, and hips resting on the floor, a floating roller, or missing hand support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the seated self-release setup: hands behind the body lift the hips, one calf rests on one horizontal foam roller, and the other leg crosses or supports on the floor.

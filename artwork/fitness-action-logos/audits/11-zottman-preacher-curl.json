@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-zottman-preacher-curl.png",
+  "image_sha256": "a767a44b80d2fc8e29319d14ba1a134de751a5501f70bcaa5e14de6fe067d765",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:00:37+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, both upper arms rest on a sloped preacher pad while two dumbbells lower beyond its edge in the palms-down phase."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two supported upper arms, two forearms and hands, two legs, and both feet are distinct."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows stay anchored near the pad edge, both forearms extend downward under control, and the wrists are rotated after the top curl."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The sloped preacher pad connects to a stable bench base, both upper arms contact the pad, and each hand connects to its own dumbbell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Bench slope, pad, supported arms, dumbbells, seated body, and feet share one coherent three-quarter front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Dumbbell loads travel through both hands and forearms to elbows anchored on the pad while the bench supports the arms and body."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations preserve both pad edges, elbows, hands, dumbbells, legs, and bench feet at original and thumbnail sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses rounded black pictogram geometry, a featureless head, sparse white separation, and a plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view retains the sloped preacher pad, two supported arms, two dumbbells, and seated posture."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, disconnected bench, malformed weight, or duplicate limb appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pad-supported palms-down eccentric distinguishes this from a standing Zottman curl, standard preacher curl, and reverse preacher curl."
+    }
+  }
+}

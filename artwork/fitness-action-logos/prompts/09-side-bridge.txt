@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side bridge, specifically the one-forearm side plank bridge.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top side-bridge hold with the hips elevated and the body in one straight diagonal from a pure side view that shows one forearm planted under the shoulder, stacked legs, elevated hips, and the free hand resting on the top hip. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject supports the side of the body on one forearm with the elbow directly beneath the shoulder, both legs extend together with the outer edges of the feet stacked on the floor, the pelvis lifts into a straight line from the planted forearm through the shoulders and ankles, and the free hand rests on the upper hip while the head and torso remain aligned. Equipment geometry: no external equipment is used; one forearm and the stacked outer foot contact the floor as the support points. Load and contact path: Bodyweight travels from the shoulders and elevated pelvis through the straight trunk and stacked legs into the planted forearm/elbow and outer foot.
+
+Identity cues that must remain visible: one forearm planted under one shoulder, both legs extended and stacked with the outer foot on the floor, hips visibly elevated off the floor in a straight diagonal, and the free hand on the upper hip. The icon must be recognizable as a side bridge within three seconds and must not be confused with a standard forearm plank, a side-lying floor stretch, and a side jackknife.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a prone two-hand plank or push-up position, knees resting on the floor or hips sagging to the floor, a seated or supine side-lying stretch, and a dumbbell, bench, or other external support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the single forearm-to-floor and stacked outer-foot contacts explicit, with the hips lifted into one straight diagonal and the free hand on the hip; do not depict a resting side-lying pose.

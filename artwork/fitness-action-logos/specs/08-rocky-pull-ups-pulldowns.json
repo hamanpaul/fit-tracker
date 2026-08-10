@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rocky-pull-ups-pulldowns",
+  "source_exercise_id": "Rocky_Pull-Ups_Pulldowns",
+  "slug": "rocky-pull-ups-pulldowns",
+  "display_name_zh": "洛基引體向上(前後交替)",
+  "exercise_en": "rocky pull-ups and pulldowns",
+  "variant_en": "wide-grip front-chest pull-up phase with a slight torso lean",
+  "phase_en": "the top front-chest pull with the wide bar in front of the upper chest and both feet suspended",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that separates the wide horizontal pull-up bar, both overhand hands, bent elbows, slightly leaned torso, and dangling feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso leans slightly back with the chest lifted toward the bar",
+    "both wide overhand hands grip the bar while both elbows pull down and back",
+    "the knees and feet remain together and suspended below the pelvis"
+  ],
+  "equipment_cues_en": [
+    "one straight horizontal pull-up bar spans both hands with both ends visible",
+    "the bar stays in front of the face and upper chest with a safe gap from the neck",
+    "the bar is supported by two overhead uprights or a connected frame"
+  ],
+  "load_path_en": "Body weight hangs from both overhand hands into the depressed shoulder girdle and bent elbows while the trunk rises toward the bar and the feet remain airborne.",
+  "must_show_en": [
+    "a wide overhand grip and both elbows bent down in the top pull",
+    "the bar in front of the upper chest with the torso slightly leaned",
+    "both legs and feet clearly suspended"
+  ],
+  "must_not_show_en": [
+    "a behind-the-neck bar position or bar crossing the head or neck",
+    "a seated lat-pulldown bench or feet on the floor",
+    "a narrow grip, straight-arm hang, or missing bar support"
+  ],
+  "confusion_set_en": [
+    "wide-grip pull-up",
+    "behind-the-neck pull-up",
+    "seated lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render one front-chest top repetition only; the wide overhand grip, slight lean, and airborne feet must identify the front phase without adding arrows or a second pose."
+}

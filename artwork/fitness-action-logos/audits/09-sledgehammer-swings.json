@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sledgehammer-swings.png",
+  "image_sha256": "f610d100c70194be4c41f49a4872f19bc0236c8701cef55aaf8bd1c62b104248",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show one athlete in a staggered stance driving one long sledgehammer head into one tire."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two separated hands on the same shaft, two legs, and both feet are visible with no extra person."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and torso hinge and rotate toward the tire, both elbows guide the diagonal shaft, and both planted ankles and knees form a stable staggered base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One tire, one continuous hammer shaft, one heavy head, and both hand contacts form a connected impact topology with the head touching the tire."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, tire top, diagonal hammer, both feet, and floor share one coherent perspective without shaft intersection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Force visibly travels from the staggered planted feet through the rotating torso and two hands along one shaft to the hammer head and tire contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both arm paths and the two stacked hand contacts on the shaft while separating the tire, head, feet, and torso at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon maintains the series rounded black human silhouette, simplified tool and tire geometry, white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the tire, diagonal hammer, two-hand grip, staggered stance, and strike contact remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, watermark, color, gradient, shadow, malformed glyph, second hammer, or extra person."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The tire target and two-hand sledgehammer impact distinguish this from a medicine-ball slam, cable wood chop, kettlebell swing, or tire flip."
+    }
+  }
+}

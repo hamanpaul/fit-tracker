@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell step ups, specifically the barbell step-up onto a raised platform with one lead foot planted on top.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the top transition with the lead foot driving on the platform and the trailing foot lifting toward it from a three-quarter front view showing the bar across the upper back, raised platform, one foot planted on top, the other foot lifting, and the upright torso. The body must be anatomically coherent and mechanically believable. Body mechanics: the lead foot is fully planted on the elevated platform while the lead hip and knee extend, the trailing leg lifts from the floor with its foot approaching the platform but not obscuring the lead leg, and the torso stays upright and balanced under the bar without leaning forward. Equipment geometry: a loaded barbell rests across the back of the shoulders slightly below the neck, the platform is clearly elevated above the floor and wide enough for the lead foot, and both hands stabilize the bar while both plate ends remain level. Load and contact path: The upper-back bar loads the lead leg while the planted lead foot drives the body onto the platform and the trailing foot follows.
+
+Identity cues that must remain visible: one complete lead foot on a raised platform and the opposite foot leaving the floor, a loaded barbell across the upper back with an upright torso, and a distinct platform edge and a one-leg-at-a-time step-up phase. The icon must be recognizable as a barbell step ups within three seconds and must not be confused with a barbell lunge, a barbell squat, and a box jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both feet on the floor, both feet already on the platform, or a jump, a lunge, squat, or leg press without a raised platform, and the bar passing through the neck, head, or shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the raised-platform topology unmistakable: one lead foot planted on top, trailing foot visibly lifting from the floor, upright bar-loaded torso, and no jump or two-feet-on-platform pose.

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-ups-with-feet-on-an-exercise-ball",
+  "source_exercise_id": "Push-Ups_With_Feet_On_An_Exercise_Ball",
+  "slug": "push-ups-with-feet-on-an-exercise-ball",
+  "display_name_zh": "抗力球-伏地挺身(腳置球上)",
+  "exercise_en": "exercise-ball feet push-up",
+  "variant_en": "bodyweight push-up with both feet balanced on an exercise ball",
+  "phase_en": "bottom position with the chest near the floor and both toes supported by the ball",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that keeps both palms on the floor, the straight plank, and the round ball under both feet distinct",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso and legs form one braced plank without sagging at the hips",
+    "both elbows flex as the chest lowers toward the floor",
+    "both ankles extend back together while the feet balance on the ball"
+  ],
+  "equipment_cues_en": [
+    "both palms contact the floor as the front support points",
+    "one round exercise ball supports both toes behind the body",
+    "the ball contacts the floor and remains centered under the feet without a bench"
+  ],
+  "load_path_en": "The upper body loads both palms against the floor while the lower body transfers through both toes into the exercise ball and then to the floor.",
+  "must_show_en": [
+    "the round exercise ball visibly touching both feet",
+    "both hands on the floor with the chest lowered between them",
+    "a straight plank line from head through hips to the ball-supported feet"
+  ],
+  "must_not_show_en": [
+    "a flat bench or both feet resting on the floor",
+    "the ball floating away from the toes or passing through the legs",
+    "a kneeling pose, bent hip pike, or duplicated lower limbs"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a feet-elevated bench push-up",
+    "a stability-ball plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the ball a single clean circle under both toes and preserve a straight body line; the ball is a support, not a decorative object."
+}

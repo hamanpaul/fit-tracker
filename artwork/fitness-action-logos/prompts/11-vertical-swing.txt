@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a vertical swing, specifically the two-hand dumbbell vertical swing.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom-to-drive transition with one dumbbell between the legs, straight arms, a hip hinge, and the hips beginning to extend from a three-quarter front view that separates the single dumbbell, both hands, hip hinge, softly bent knees, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete hinges at the hips with a long neutral back, head aligned, and knees softly bent, both arms hang straight between the thighs while both hands hold one dumbbell by its handle, and the hips and knees begin to drive upward from the bottom instead of the arms pressing the weight. Equipment geometry: one dumbbell with two end masses connects to both hands at a single central handle, the dumbbell hangs in the open space between the legs and has no bench, cable, or support, and the weight remains below the hips in the chosen drive phase and does not float beside one hand. Load and contact path: Both feet anchor the hinge, the hips and knees reverse the dumbbell's downward arc, and the swing load travels through both hands and straight arms into the shoulders.
+
+Identity cues that must remain visible: one dumbbell held by both hands between the legs with a clear two-end silhouette, a hip hinge, neutral back, softly bent knees, and straight arms, and both feet planted while the dumbbell begins its vertical upward swing. The icon must be recognizable as a vertical swing within three seconds and must not be confused with a dumbbell overhead press, a kettlebell swing, and a dumbbell front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: two dumbbells, a kettlebell, a barbell, or a single-arm swing, a strict overhead press, front raise, curl, or deep squat with the torso upright, and the dumbbell touching the floor, crossing the legs, or floating away from both hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the single two-hand dumbbell between the thighs, the hip hinge, and the early hip-driven swing; do not render a static shoulder press.

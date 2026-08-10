@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-isometric-wipers.png",
+  "image_sha256": "4d2b48264c99fb1d8deb817a2f8a6e4b2643c3c12d001447be3416e42cef381a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a straight high-push-up body shifted toward one side, with one elbow flexed and the other arm extended; the asymmetry remains visible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet/toe contacts are represented without a duplicated or missing limb in both pixel views."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One elbow is deeply flexed under the shifted chest while the opposite elbow remains extended; hips stay aligned with shoulders and heels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; both hands make direct floor contacts beneath the shoulders."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The floor-based body line, hands, and feet use one coherent three-quarter floor perspective at original and reduced sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The loaded side hand and flexed elbow receive the shifted torso while the extended hand and both toes remain visible stabilizing contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators preserve the two arm paths, torso, hips, and separated lower legs; the asymmetric support remains readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Heavy smooth black silhouette, round head, sparse white anatomy lines, and plain white square canvas match the accepted logos."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the long straight body, two floor hands, one bent elbow, and two grounded toe contacts still read as a lateral push-up shift."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both pixel reviews contain no text, color, gradient, shadow, malformed glyph, or equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high push-up base and one-flexed/one-extended arm split distinguish this from a normal symmetric push-up, side plank, or mountain climber."
+    }
+  }
+}

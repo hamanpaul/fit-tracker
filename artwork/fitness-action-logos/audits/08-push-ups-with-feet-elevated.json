@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-ups-with-feet-elevated.png",
+  "image_sha256": "b4d96a2a0dd260bedb8c709dd8b62d2873716375fada8b79c9cfe3fc1aa13910",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a low push-up with the chest close to the floor, flexed elbows, and the entire body in a diagonal plank ending on an elevated bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one round head, connected torso, two floor-reaching arms with separate palms, and two rear legs terminating in separate bench contacts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly flexed beneath the shoulders, the hips stay in line with the shoulders rather than folding into a pike, and both ankles extend toward the bench top."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One short solid flat bench has a readable top plane under both feet and two connected supports reaching the floor; no bench edge passes through the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter body, diagonal support line, trapezoidal bench top, and bench supports share one coherent ground-facing projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms carry the front support on the floor while both toes carry the rear support on the bench, with the bench supports transferring that load to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two bent arms, two floor palms, diagonal torso, separated lower limbs, and both elevated foot contacts remain readable despite the three-quarter overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established centered black rounded pictogram, featureless circular head, restrained white separation, plain white background, and simplified equipment treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the low diagonal body, bent-arm push-up, distinct bench top, and elevated rear foot position remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradient, shadow, scene detail, duplicated limbs, or malformed glyph artifacts; the canvas remains clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible bench under both feet and the low chest-to-floor plank distinguish this from a standard push-up, incline push-up, and sharply folded pike push-up."
+    }
+  }
+}

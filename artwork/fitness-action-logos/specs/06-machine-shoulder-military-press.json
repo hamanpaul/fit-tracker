@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-machine-shoulder-military-press",
+  "slug": "machine-shoulder-military-press",
+  "source_exercise_id": "Machine_Shoulder_Military_Press",
+  "display_name_zh": "機械-肩軍事推舉",
+  "exercise_en": "machine shoulder military press",
+  "variant_en": "seated machine shoulder press with both handles driven overhead",
+  "phase_en": "top lockout with both machine handles overhead, both elbows extended, and the back supported",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front machine view that shows the seated back-supported torso, both independent overhead handles, shoulder-level lever arms, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright with the back and pelvis against the shoulder-press backrest and both feet planted",
+    "both upper arms rise beside the head while both elbows extend overhead at the top of the press",
+    "both hands grip separate handles with the head centered between the handle paths and the chest upright"
+  ],
+  "equipment_cues_en": [
+    "a shoulder-press machine has a seat, backrest, two independent handles starting beside the shoulders, and two connected lever arms",
+    "both handles travel upward on separate paths without crossing the head or joining into one bar",
+    "the frame and backrest support the seated body while the lever arms carry the load"
+  ],
+  "load_path_en": "Both hands press the independent handles through the shoulders and elbows, the backrest and feet stabilize the body, and the two levers transfer load into the machine",
+  "must_show_en": [
+    "an upright seated athlete with the back supported",
+    "two separate handles overhead with both hands and both extended arms",
+    "two visible lever arms beside the head and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a free barbell military press",
+    "handles at chest height like a chest press",
+    "one merged handle or one missing arm",
+    "a lever, cable, or handle crossing through the head or neck"
+  ],
+  "confusion_set_en": [
+    "a machine bench press",
+    "a leverage shoulder press",
+    "a standing barbell military press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show two independent machine handles rising on separate paths overhead beside the head, with the backrest, two lever arms, and both feet visible; never connect the handles into one bar."
+}

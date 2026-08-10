@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a T-bar row with handle, specifically the landmine T-bar row with a Double-D handle.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the Double-D handle pulled to the upper abdomen from a side-biased three-quarter front view showing the hinged torso, angled landmine bar, Double-D handle, and floor pivot. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet are wide, the knees slightly bent, and the hips pushed back in a supported hinge, both elbows pull behind the torso while the shoulders stay down and the head remains neutral, and both feet remain planted as the handle reaches the upper abdomen. Equipment geometry: one long bar pivots at a floor landmine or corner at the far end away from the torso, a compact Double-D row handle encircles the bar near its loaded sleeve and both hands hold it, and plates load the free end behind the handle while the angled shaft remains connected to the pivot. Load and contact path: Both hands pull the Double-D handle, the handle transfers force into the loaded bar, and the bar rotates about its floor pivot while the planted feet stabilize the hinged body.
+
+Identity cues that must remain visible: the handle at the upper abdomen with both elbows behind the torso, an angled bar visibly connected to a floor pivot, and the loaded sleeve and plates behind the handle in the same bar axis. The icon must be recognizable as a T-bar row with handle within three seconds and must not be confused with a bent-over barbell row, a seated cable row, and a landmine press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a free straight barbell with no landmine pivot, a disconnected handle, floating plates, or a bar passing through the torso, and an upright landmine press or a seated cable row; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the Double-D handle, loaded sleeve, and floor pivot on one foreshortened bar axis; the pivot connection is mandatory for T-bar identity.

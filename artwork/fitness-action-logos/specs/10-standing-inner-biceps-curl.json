@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-inner-biceps-curl",
+  "source_exercise_id": "Standing_Inner-Biceps_Curl",
+  "slug": "standing-inner-biceps-curl",
+  "display_name_zh": "啞鈴-內側二頭彎舉(站姿)",
+  "exercise_en": "standing inner-biceps curl",
+  "variant_en": "two-dumbbell outward curl with supinated top",
+  "phase_en": "top contraction with both dumbbells at shoulder level and the forearms flared toward the outer deltoids",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upright body, both dumbbells at the shoulders outside the elbows, both supinated palms, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the legs shoulder-width apart",
+    "both upper arms remain stationary close to the torso",
+    "both elbows flex while the forearms flare outward toward the outer deltoids",
+    "both wrists finish supinated with the palms facing up"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with both hand contacts visible",
+    "the pair finishes at shoulder height outside the elbows rather than in front of the chest",
+    "both dumbbells remain separate and no barbell or cable joins them"
+  ],
+  "load_path_en": "Each dumbbell loads a supinated hand and forearm through a fixed elbow into the biceps and shoulder while the upright trunk and both feet stabilize the curl.",
+  "must_show_en": [
+    "two dumbbells at matching shoulder height",
+    "both forearms flared toward the outer shoulders",
+    "both supinated hand contacts and fixed upper arms",
+    "an upright stance with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a reverse curl with palms down",
+    "a hammer curl with neutral wrists",
+    "a barbell, single dumbbell, or alternating arm",
+    "elbows drifting forward, torso swing, or overhead pressing"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell reverse curl",
+    "a standing hammer curl",
+    "a standing regular dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the inner-biceps endpoint distinct: both dumbbells finish outside the elbows near the shoulders, forearms flare toward the outer deltoids, and palms are supinated. Do not use a reverse or hammer grip."
+}

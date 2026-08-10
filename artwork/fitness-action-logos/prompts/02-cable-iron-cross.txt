@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable iron cross, specifically the standing double-high-pulley iron cross.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak contraction with both straight arms extended in a horizontal T from a direct front view of the upright athlete centered between two high pulleys and taut side cables. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with the chest and head lifted, both elbows remain fully extended at shoulder height, both arms form a horizontal T on the sides of the torso, and both feet remain planted in a stable stance between the pulleys. Equipment geometry: one high pulley stands on each side above shoulder height, a taut cable runs from each pulley to one hand handle, both handles are held directly out to the sides at shoulder height, and the two cable paths remain outside the body and do not cross the torso. Load and contact path: The two high pulleys load both taut cables into the outstretched hands and shoulders, while the upright torso and both planted feet resist the lateral pull.
+
+Identity cues that must remain visible: both arms fully extended in a horizontal T, two high pulleys with separate cables connected to both handles, and the upright body centered between the pulleys with both feet planted. The icon must be recognizable as a cable iron cross within three seconds and must not be confused with a cable crossover, a dumbbell lateral raise, and a crucifix hold.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands crossing in front like a cable crossover, bent elbows, a single cable, or a dumbbell lateral raise, cables passing through the head, torso, or arms, and a missing handle, pulley, arm, or foot; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the front-facing iron-cross silhouette: both straight arms form a level T between two high pulleys, with separate taut cables and no forward hand crossover.

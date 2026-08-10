@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-triceps-stretch.png",
+  "image_sha256": "fe9467e5973ce3a9d4ea1e8ec76b6002916d276cb6914fd20593f41fe791efb6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the centered front figure holds one elbow high beside the head while the opposite hand draws it inward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and thumbnail show one head and torso, two arms with visible elbow-hand contact, two legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One upper arm is vertical beside the head with a bent elbow, the supporting arm reaches across, and the upright legs remain aligned."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only contacts are the supporting hand at the raised elbow and both shoes at the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front body, overhead arm loop, hand contact, and stance use one stable projection at full and thumbnail sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The opposite hand applies the static inward pull at the raised elbow while both feet anchor the upright posture to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the raised elbow, hand behind the head, supporting hand, and torso in the original and 128px pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the high elbow, hand contact above the head, upright stance, and two feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, watermark, color, gradient, shadow, external object, duplicate limb, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The vertical elbow-above-head hold distinguishes this from the cross-body side stretch, overhead press, and cable extension."
+    }
+  }
+}

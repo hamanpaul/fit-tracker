@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a lying cable curl, specifically the supine low-pulley straight-bar curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top curl with the bar close to the chest and both elbows held beside the torso from a three-quarter side-front view that shows the supine athlete, straight legs braced against the pulley frame, low pulley, cable, and bar near the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies flat on the floor with both legs straight and both feet braced against the pulley frame, both upper arms remain close to the torso while both elbows stay fixed, and both hands use an underhand shoulder-width grip and curl the bar toward the chest. Equipment geometry: a low pulley and weight stack sit behind the head with one taut cable leading to the straight bar, both hands grip the same bar while the cable remains continuous to the low pulley, and the pulley frame provides a visible brace for both feet without a bench or seat. Load and contact path: Both hands curl the bar through the taut cable into the low pulley and weight stack, while both feet brace the frame and the floor supports the supine body.
+
+Identity cues that must remain visible: both hands on the underhand bar close to the chest, the continuous low-pulley-to-bar cable path, and both straight feet braced against the frame with the body supine. The icon must be recognizable as a lying cable curl within three seconds and must not be confused with a barbell curl, a lying triceps extension, and a cable pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated or standing cable curl, a high pulley above the feet, a free barbell with no cable, and elbows flaring or the cable passing through the head; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the low pulley behind the head and the legs straight against the frame; show the bar near the chest with both elbows close and the cable taut.

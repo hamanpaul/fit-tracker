@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-high-cable-curls",
+  "source_exercise_id": "High_Cable_Curls",
+  "slug": "high-cable-curls",
+  "display_name_zh": "纜繩-高彎舉",
+  "exercise_en": "high cable curls",
+  "variant_en": "standing double-arm high-pulley cable curl",
+  "phase_en": "contracted top position with both handles beside the ears",
+  "view_family": "front",
+  "view_description_en": "a centered front view that separates both high pulley towers, upper arms, forearms, handles, and the standing torso",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands centered with both feet planted and the torso upright",
+    "both upper arms stay nearly horizontal and stationary",
+    "both elbows are bent as the forearms curl inward toward the ears"
+  ],
+  "equipment_cues_en": [
+    "a high pulley is visible on each side of the athlete",
+    "a continuous cable descends from each pulley to one hand-held handle",
+    "both handles are held with palms facing inward near the ears"
+  ],
+  "load_path_en": "Each high pulley tensions a continuous cable into one handle, and both hands transfer the resistance through the forearms and fixed upper arms while both feet stabilize the standing body.",
+  "must_show_en": [
+    "two separate high pulley to cable to handle paths",
+    "both upper arms horizontal with elbows fixed",
+    "both forearms curled so the handles sit beside the ears"
+  ],
+  "must_not_show_en": [
+    "low pulleys, a single handle, or disconnected cables",
+    "upper arms swinging or elbows dropping below the shoulders",
+    "a barbell, seated body, or overhead press lockout"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell curl",
+    "a cable crossover",
+    "a lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both cable lines continuous from the high pulleys to the hands and freeze the upper arms while only the forearms curl."
+}

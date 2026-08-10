@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-overhead-kettlebell-squats",
+  "slug": "one-arm-overhead-kettlebell-squats",
+  "source_exercise_id": "One-Arm_Overhead_Kettlebell_Squats",
+  "display_name_zh": "壺鈴-過頭深蹲(單手)",
+  "exercise_en": "single-arm overhead kettlebell squat",
+  "variant_en": "one-arm overhead kettlebell squat",
+  "phase_en": "bottom squat position with one kettlebell locked overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a deep squat with one straight arm and one kettlebell locked above the shoulder",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hips and knees are deeply flexed while both feet stay planted in a stable squat stance",
+    "the torso and chest remain lifted with the head looking forward",
+    "one arm is straight overhead and the free arm stays separate"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held overhead in a locked arm above one shoulder",
+    "the handle, hand, wrist, elbow, and shoulder form a continuous vertical line",
+    "the kettlebell remains clear of the head and is not resting at the shoulder"
+  ],
+  "load_path_en": "The overhead kettlebell load travels through the loaded hand, wrist, elbow, and shoulder into the braced torso while the squat force transfers through both hips, knees, ankles, and planted feet.",
+  "must_show_en": [
+    "a deep two-leg squat beneath one kettlebell locked overhead",
+    "one straight loaded arm and a clear head-to-weight gap",
+    "both planted feet, both knees, and a separate free arm"
+  ],
+  "must_not_show_en": [
+    "a kettlebell racked at the shoulder or a strict standing press",
+    "a split jerk, a two-arm overhead hold, or a missing squat leg",
+    "the weight passing through the head or an unstable floating foot"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell jerk",
+    "a kettlebell goblet squat",
+    "a one-arm kettlebell snatch",
+    "a barbell overhead squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the identity come from one continuous overhead lockout held through the deep two-leg squat: keep the chest up, both feet planted, and the kettlebell clear above one shoulder without a split stance."
+}

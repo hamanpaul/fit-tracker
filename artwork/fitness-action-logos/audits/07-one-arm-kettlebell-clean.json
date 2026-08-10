@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-one-arm-kettlebell-clean.png",
+  "image_sha256": "1c4ba9019028599c4533aafe580328c4482a7b1afb73dd0d557ce448293bbbfe",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show an upright athlete with one kettlebell in a compact shoulder rack, elbow down, free arm separate, and both feet planted; it reads as a one-arm kettlebell clean."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, one continuous torso, two arms, two legs, and two feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded elbow is flexed down toward the ribs, the free arm hangs naturally, and the extended hips, knees, ankles, and feet form a plausible upright catch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one rounded kettlebell body is joined to a visible open handle loop and the loaded hand, forearm, and shoulder form one continuous rack path."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, handle, kettlebell body, and planted feet use one consistent three-quarter-front projection with the weight below and beside the head."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The kettlebell is supported by the loaded hand and forearm at the shoulder rack, while the upright body transfers the pull through both planted feet and extended hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the open handle from the hand and round bell body, and keep the loaded arm, free arm, head, and legs readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the series black rounded silhouette, featureless round head, simplified weight geometry, restrained white cuts, plain white field, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px downscaled pixels retain one shoulder-racked weight, the handle loop, elbow-down arm, upright torso, and two-foot stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual pixels contain no text, glyphs, border, shadow, gradient, color, watermark, or malformed detached kettlebell artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The below-head shoulder rack, elbow-down catch, visible open kettlebell handle, and upright stance distinguish this icon from a snatch, swing, jerk, and dumbbell curl."
+    }
+  }
+}

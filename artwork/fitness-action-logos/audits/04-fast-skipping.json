@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-fast-skipping.png",
+  "image_sha256": "c9552959d42cea266eacb47db56a9fec7122ebcd2b6cb86b463bb2517abc296d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one low-air-time fast-skipping step-hop: the support foot contacts only on the forefoot with its heel raised, the opposite knee is moderately lifted below hip height with its foot airborne, and the arms counter-swing."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both bent arms and hands, both thighs and lower legs, one planted foot, and one separated airborne foot are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support leg carries the hips through a raised-heel forefoot contact, the opposite knee lifts only moderately below the hip with its ankle and foot off the floor, and both elbows are softly bent in opposite relaxed swings."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the identity topology is the single floor foot contact plus the opposite lifted knee/foot and counter-swinging arms."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, planted foot, lifted leg, airborne foot, arms, and floor plane share one coherent perspective with no repeated figure or motion graphic."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight transfers briefly through the single forefoot contact while the raised heel and opposite airborne foot prepare the next hop; the relaxed bent arms counterbalance the upright torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the moderately lifted knee and foot away from the support leg, preserves the raised heel above the floor, separates both arm swings from the torso, and leaves one clear floor contact."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the single forefoot contact with raised heel, moderate below-hip knee lift, airborne opposite foot, upright torso, and counter-swinging arms remain legible as a compact step-hop."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, speed lines, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The compact raised-heel forefoot landing with a moderate below-hip opposite knee lift distinguishes this from running in place, jump rope, high knees, a jumping jack, or a two-foot jump."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-concentration-curl.png",
+  "image_sha256": "c2dc2ebcfab7f46af7dc1590c3dabf82504b50eed93ec10585d20358043e4c46",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a standing bent-over concentration curl at top contraction: one dumbbell is curled near the working shoulder with the elbow held outward, while the free hand supports the thigh; the identity remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, forward-leaning torso, both arms, a visible working hand, free supporting hand, two bent legs, and both planted feet; the thumbnail preserves the limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working upper arm stays fixed with the elbow outward and the forearm flexed, while the hips and knees support a forward hinge; the same joint geometry reads at 128px."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell is visible in the working hand; the free hand is empty and no second weight, bar, bench, or cable is present in either size."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bent-over body, single dumbbell, working elbow, supporting hand, and both feet share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell plates connect through one handle to the working hand and fixed elbow, while the free hand contacts the thigh and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation clearly distinguishes the single dumbbell, working hand and forearm, free supporting hand, torso, and both legs; no implement crosses the head or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px and 128px versions use the same bold rounded black silhouette, restrained white anatomy separations, monochrome equipment, white background, and centered square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the forward hinge, one raised dumbbell, outward working elbow, free hand on thigh, and two grounded feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, gradient, shadow, stray glyphs, extra limbs, malformed plates, floating feet, or a second hidden weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One dumbbell, the outward fixed elbow, and forward-supported stance distinguish this from a standing one-arm curl, bent-over row, or one-arm triceps extension."
+    }
+  }
+}

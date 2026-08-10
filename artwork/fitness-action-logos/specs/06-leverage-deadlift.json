@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leverage-deadlift",
+  "slug": "leverage-deadlift",
+  "source_exercise_id": "Leverage_Deadlift",
+  "display_name_zh": "機械-槓桿式硬舉",
+  "exercise_en": "plate-loaded leverage deadlift",
+  "variant_en": "standing bilateral leverage deadlift machine",
+  "phase_en": "bottom start with hips and knees flexed, chest lifted, and hands on the low handles",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the athlete between the low handles and both plate-loaded lever arms",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted shoulder-width apart between the machine handles",
+    "the hips and knees flex while the chest stays lifted and the spine remains neutral",
+    "both arms hang straight down to the low handles with the head facing forward"
+  ],
+  "equipment_cues_en": [
+    "two low handles attach to separate plate-loaded lever arms beside the athlete",
+    "the lever arms pivot near the floor and carry visible plates outside the legs",
+    "the athlete stands between the handles with clear floor contact and no barbell crossing the shins"
+  ],
+  "load_path_en": "Both hands load the low handles and lever arms into the plates and machine frame, while both planted feet drive against the floor through the hips and knees.",
+  "must_show_en": [
+    "both low handles gripped beside the legs",
+    "two pivoting lever arms with visible plates outside the body",
+    "the hip-hinge start posture with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a barbell or trap bar lying on the floor",
+    "a rounded spine or collapsed chest",
+    "handles high overhead or a seated machine",
+    "a lever arm passing through either leg"
+  ],
+  "confusion_set_en": [
+    "a barbell deadlift",
+    "a trap-bar deadlift",
+    "a leverage squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Place the athlete between two low handles, keep both plate-loaded levers outside the legs, and make the lifted-chest hip hinge distinct from a barbell floor pull."
+}

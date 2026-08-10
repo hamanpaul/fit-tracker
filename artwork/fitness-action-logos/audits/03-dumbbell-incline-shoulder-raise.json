@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-incline-shoulder-raise.png",
+  "image_sha256": "2ce38e804c3a3e2293841c6ca406871b73e6beb0220ee8c99a467b354e1d07d8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front icon shows a supine body on an incline bench, two dumbbells overhead, locked elbows, and both shoulders visibly elevated into the head."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head nested between two shoulders, two straight arms and hands, two legs, and two feet with no duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The head and back stay on the incline pad, both elbows remain locked, the shoulder girdle is shrugged upward, and the hips, knees, and ankles are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One inclined bench supports the body and two separate dumbbells connect to both locked hands above the shoulders without a bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front bench, supine body, raised shoulder line, arms, two dumbbells, legs, and floor use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad carries the torso while elevated shoulder blades move the two weights a short distance through straight arms; the elbows do not press."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the head-between-shoulders cue, both arm-to-handle contacts, bench edges, knees, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black pictogram, featureless head, restrained white separation, plain white background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline bench, head nested between the raised shoulders, two locked arms, and two dumbbells remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The head-between-elevated-shoulders cue, locked elbows, and short shrug geometry distinguish this from an incline shoulder press, standing shrug, or scaption."
+    }
+  }
+}

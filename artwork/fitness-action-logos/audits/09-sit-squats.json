@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sit-squats.png",
+  "image_sha256": "a3c949e2505f60a89d6581ffd7c8abecde9ae2779df0f98b360a2b5eef6b7b29",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a single bodyweight subject sitting the hips back in a partial squat with both knees bent and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two attached arms, two thighs, two lower legs, and both feet are distinct with no floating hands after the redraw."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed above parallel, the torso inclines naturally, and both ankles align with planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The pixels show only the floor under both shoes; no chair, bench, wall, barbell, band, or machine supports the pelvis."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body and two floor contacts share one consistent projection with no conflicting apparatus."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both shoes visibly transfer bodyweight through the bent ankles, knees, and hips while the hips sit behind the heels."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arms from the torso and the two legs from each other; both hands remain attached at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The corrected icon matches the series rounded silhouette weight, featureless head, monochrome treatment, margins, and restrained white separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the above-parallel hips-back shape, bent knees, planted feet, and connected arm posture remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels contain no text, watermark, color, gradient, shadow, detached black blobs, or malformed glyphs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The above-parallel hips-back pose without a seat distinguishes this from a deep squat, wall sit, chair sit-to-stand, or jump squat."
+    }
+  }
+}

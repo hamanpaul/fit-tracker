@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-alternate-bicep-curl",
+  "source_exercise_id": "Dumbbell_Alternate_Bicep_Curl",
+  "slug": "dumbbell-alternate-bicep-curl",
+  "display_name_zh": "啞鈴-二頭彎舉(交替)",
+  "exercise_en": "alternating dumbbell biceps curl",
+  "variant_en": "a standing alternating curl with one dumbbell fully contracted at the shoulder and the opposite dumbbell lowered by the thigh",
+  "phase_en": "the top contraction on the right side while the left arm remains extended at the side, with the right palm supinated and the left palm facing the thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view showing two dumbbells at different heights, one forearm vertical near the shoulder, and the opposite arm straight beside the thigh",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both upper arms close to the ribs and stationary",
+    "the right forearm flexes until the dumbbell reaches shoulder level with the palm facing forward",
+    "the left arm remains extended toward the thigh with its dumbbell lowered and its palm facing inward"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells have visible handles and compact weight heads, one held at shoulder height and one beside the thigh",
+    "both hands grip their own dumbbell and the elbows remain below the shoulders",
+    "both feet are planted under an upright torso with no bench or cable"
+  ],
+  "load_path_en": "Each hand carries one dumbbell through its own biceps path; the planted feet support the standing body while only the right forearm is at peak contraction.",
+  "must_show_en": [
+    "two dumbbells at different heights",
+    "one supinated curl at shoulder level and one lowered neutral arm",
+    "both elbows close to the torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "both dumbbells curling simultaneously",
+    "two hammer curls, a barbell curl, or a shoulder raise",
+    "the raised dumbbell at the forehead, elbows flaring, or a seated concentration curl"
+  ],
+  "confusion_set_en": [
+    "an alternating hammer curl",
+    "a standing simultaneous dumbbell curl",
+    "a concentration curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the strong asymmetry: one dumbbell must be at shoulder level with a supinated palm while the other stays down by the opposite thigh."
+}

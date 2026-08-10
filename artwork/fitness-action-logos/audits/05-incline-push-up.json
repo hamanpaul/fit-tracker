@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-push-up.png",
+  "image_sha256": "eaa2fe28ef5766e4d3a5ec3b8c1b29d82732f7813e16bd779b8f93c1c06adf2a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show the bottom of an incline push-up with both hands on one elevated platform edge and the chest lowered toward it."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, straight torso and hips, two bent arms with hands, two legs, and two separate floor feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend from the shoulders while the head-to-heel line stays straight and the ankles remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands contact the same connected elevated edge, which has a stable block support; no weight, barbell, or cable enters the path."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, platform edge, block, arms, legs, and floor feet share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands load the elevated edge through both arms and chest, and the straight body transfers force back to both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hand contacts, elbows, head, torso line, platform edge, and two feet readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image uses the established black rounded silhouette on white with simple connected equipment and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the elevated edge, straight body, bent elbows, and two floor feet still identify the incline push-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, watermark, colored pixels, or malformed platform and limb artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Hands on the elevated edge with a straight body and floor feet distinguish this from a floor push-up, bench press, or close-grip variant."
+    }
+  }
+}

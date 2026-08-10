@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-axle-deadlift.png",
+  "image_sha256": "665e838c5d3d3a3a2deec8f5c084c90189557c0b0cb2a7682faca6e04f70b999",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a hip-hinged deadlift with a thick axle just below the knees, both hands gripping it with straight arms, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head joins the torso, both arms and hands connect to the same bar, and both legs and feet are complete without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips drive forward from a bent-over position, knees stay flexed under the bar, and both elbows remain straight along the load path."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One thick continuous axle spans both hands and ends in matching multi-plate stacks with aligned hubs on each side."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, thick bar, two plate stacks, shins, hands, and floor contacts share one strong three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both planted feet drive into the floor, the bar stays close to the shins, and the straight arms transfer the axle load through the hips and torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation reveals both hand grips and keeps the axle shaft, shins, and matching plate stacks distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series bold rounded black pictogram, white separation accents, plain white background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the hip hinge, thick bar, both hands, and symmetric plate stacks remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows no text, watermark, scenery, malformed plates, duplicate bar, or disconnected hands."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The unusually thick axle and close-to-shin ascent distinguish this from a conventional deadlift, Romanian deadlift, or rack pull."
+    }
+  }
+}

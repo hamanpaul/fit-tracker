@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lunge-pass-through.png",
+  "image_sha256": "4080816119b6055bdb91b447bf63ce6dceb479d7585f26efdcd7454c1f77b16b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示前腿深屈、後膝接近地面、軀幹直立，壺鈴位於前大腿下方且雙手正在傳遞；128px 仍可辨弓步與胯下壺鈴。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右手臂與雙手、前後雙腿、雙腳，前後腳和後膝由白色切線分開。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "前髖膝深屈、後膝接近地面、軀幹保持直立；雙臂沿大腿內側向下傳遞壺鈴，肩肘腕鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一個壺鈴位於前大腿下方，雙手分別接觸其 handle 兩側；壺鈴懸空未接地，沒有第二個重量。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、壺鈴與地面採一致 3/4 正面投影，前大腿、壺鈴和雙手的深度順序清楚，沒有壺鈴穿腿。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "前腳跟與後腳趾承接分腿弓步，雙手控制壺鈴沿前大腿下方跨中線傳遞；前腿與壺鈴接觸關係成立。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分開兩條手臂、壺鈴、前後雙腿和雙腳；壺鈴下方空間清楚，128px 仍看得到 under-thigh path。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角剪影、白底與最少壺鈴輪廓，與既有 kettlebell 動作系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨前後弓步、後膝低位、中央壺鈴和雙手向下傳遞。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；壺鈴與手部輪廓乾淨，未見第二顆壺鈴或多餘肢體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "壺鈴位於前大腿下方且雙手交換，區別側持 walking lunge、kettlebell swing 和無器材 split squat；沒有 overhead load。"
+    }
+  }
+}

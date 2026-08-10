@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-ab-crunch-machine",
+  "source_exercise_id": "Ab_Crunch_Machine",
+  "slug": "ab-crunch-machine",
+  "display_name_zh": "機械-捲腹",
+  "exercise_en": "machine abdominal crunch",
+  "variant_en": "seated ab crunch machine with arm pads and foot pads",
+  "phase_en": "the contracted crunch with the torso curled forward and the knees lifting toward the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the seat, upper arm pads, foot pads, and forward torso curl",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the person is seated with the pelvis anchored on the machine seat",
+    "the torso curls forward while the elbows remain bent on the upper pads",
+    "both knees and feet lift together under the lower foot pads"
+  ],
+  "equipment_cues_en": [
+    "a compact ab-crunch machine has a seat, back support, upper arm pads, top handles, and lower foot pads",
+    "both bent arms contact the upper pads while both feet press against the lower pads",
+    "the machine frame supports the seat and links the pads without crossing the body"
+  ],
+  "load_path_en": "The machine resistance is transmitted through the upper arm and foot pads into the curled torso while the seat supports the pelvis.",
+  "must_show_en": [
+    "a seated forward trunk curl on an ab-crunch machine",
+    "both elbows resting on upper pads and both feet under lower pads",
+    "a visible seat and connected machine frame"
+  ],
+  "must_not_show_en": [
+    "a free-standing floor crunch",
+    "a cable disconnected from the machine or a floating seat",
+    "a straight-legged leg raise or an upright seated posture"
+  ],
+  "confusion_set_en": [
+    "a bodyweight crunch",
+    "a seated cable crunch",
+    "a leg raise machine"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Simplify the machine to bold connected pads and frame geometry, but preserve the simultaneous forward torso curl and knee lift."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-incline-bench-press-medium-grip",
+  "source_exercise_id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "slug": "barbell-incline-bench-press-medium-grip",
+  "display_name_zh": "槓鈴-上斜臥推(中握)",
+  "exercise_en": "barbell incline bench press medium grip",
+  "variant_en": "incline-barbell bench press with a medium overhand grip",
+  "phase_en": "the paused bottom position with the bar touching the upper chest and both elbows flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the inclined bench pad, rack uprights, upper-chest bar path, medium grip, and vertical forearms",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, shoulders, upper back, and pelvis remain supported by a clearly inclined bench",
+    "both elbows flex under the bar with the forearms nearly vertical",
+    "both feet stay planted while the wrists remain stacked over the elbows"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell spans both hands over the upper chest",
+    "the hands use a medium-width overhand grip slightly wider than the shoulders",
+    "the bar is between two rack uprights with both plate ends aligned"
+  ],
+  "load_path_en": "The rack and both hands carry the bar through stacked wrists, forearms, elbows, and shoulders into the supported inclined torso and planted feet.",
+  "must_show_en": [
+    "an inclined back pad rather than a flat bench",
+    "a loaded barbell lightly touching the upper chest with both elbows flexed",
+    "a medium grip, near-vertical forearms, rack uprights, and planted feet"
+  ],
+  "must_not_show_en": [
+    "a flat or decline bench, shoulder press, or dumbbell press",
+    "an extreme wide or close grip that changes the stated variant",
+    "the bar passing through the head, neck, chest, or hands"
+  ],
+  "confusion_set_en": [
+    "a flat barbell bench press",
+    "a close-grip incline press",
+    "a barbell incline shoulder raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the incline angle, upper-chest contact, medium grip, vertical forearms, and rack context explicit; do not let this read as a flat press or straight-arm shoulder raise."
+}

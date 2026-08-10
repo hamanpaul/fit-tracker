@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell squat, specifically the Olympic squat with an upright high-bar stance.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom position with the upper legs contacting the lower legs from a clear three-quarter front view that shows the upright torso, both feet, and both barbell ends. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees are deeply flexed and travel in line with the turned-out feet, the hips are lowered between the heels with limited backward hip travel, and the chest stays lifted and the torso remains as upright as the deep squat allows. Equipment geometry: a straight barbell rests across the top of the traps behind the neck, both hands grip the same bar outside the shoulders, and matching plate stacks and short sleeves share one transverse bar axis. Load and contact path: The bar contacts the traps, both hands stabilize the shaft, and the load transfers through the braced torso, hips, knees, and both planted feet to the ground.
+
+Identity cues that must remain visible: the bar resting on the traps behind the neck, both hands gripping the bar and both feet planted at hip width, and deep knee flexion with an upright chest and knees aligned with the feet. The icon must be recognizable as a barbell squat within three seconds and must not be confused with a barbell back squat, a front squat, a bodyweight squat, and a good morning.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a front-rack bar position, a wide powerlifting hip hinge or good-morning torso, and a bar passing through the head or neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both plate stacks visually balanced while preserving the upright Olympic-squat torso and a believable three-quarter bar perspective.

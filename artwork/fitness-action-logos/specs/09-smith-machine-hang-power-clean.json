@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-hang-power-clean",
+  "slug": "smith-machine-hang-power-clean",
+  "source_exercise_id": "Smith_Machine_Hang_Power_Clean",
+  "source_index": 67,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機懸垂爆發上膊",
+  "exercise_en": "smith machine hang power clean",
+  "variant_en": "Smith-machine hang power clean caught in the front rack",
+  "phase_en": "the receiving catch immediately after extension with the bar racked on the front shoulders and the hips and knees rebent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view inside two Smith rails showing one bar racked across the front shoulders, both elbows rotated forward, both hands on the bar, hips and knees rebent in a compact catch, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the subject has just received the bar with the hips and knees rebent under the load",
+    "both elbows rotate forward and upward while both hands remain on the bar in a front-rack position",
+    "the torso stays tall enough to catch the bar without an overhead or behind-neck position",
+    "both feet remain planted in a shoulder-width receiving stance"
+  ],
+  "equipment_cues_en": [
+    "one Smith machine constrains a single transverse bar between two vertical rails",
+    "both bar ends and plates remain on the same guided shaft across the front shoulders",
+    "both hands contact the bar while the front shoulders support the caught load"
+  ],
+  "load_path_en": "The guided bar accelerates through both hands and then rests across the front shoulders as the rebent hips, knees, and planted feet absorb and stabilize the catch.",
+  "must_show_en": [
+    "one guided bar caught across the front shoulders",
+    "both elbows clearly forward with both hands on the bar",
+    "a compact rebent hip-and-knee catch under the bar",
+    "both feet planted inside the Smith rails"
+  ],
+  "must_not_show_en": [
+    "the bar hanging at the thighs with straight arms as an RDL start",
+    "a deep front squat, overhead catch, behind-neck bar, or upright row",
+    "a disconnected bar, one missing hand, or free barbell without Smith rails",
+    "a seated or split-stance catch"
+  ],
+  "confusion_set_en": [
+    "a front squat",
+    "a Smith upright row",
+    "a Smith machine deadlift",
+    "a barbell high pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render the receiving phase of a Smith hang power clean: show the bar caught on the front shoulders, both elbows rotated forward, both hands still on the bar, and hips and knees rebent in a compact catch. Keep the bar between two Smith rails and never place it overhead or behind the neck."
+}

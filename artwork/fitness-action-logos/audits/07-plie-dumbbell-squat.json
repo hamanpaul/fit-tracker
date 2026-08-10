@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-plie-dumbbell-squat.png",
+  "image_sha256": "1349824bc520b1543819c83a02946d49c52cd476fc714f1569dbc34ed3700a6d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a wide turned-out squat with both hands holding one vertical dumbbell between the thighs."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, both widely spaced legs, knees, ankles, and feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex outward over the turned-out feet, the thighs approach parallel, and the upright torso and wrists remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One dumbbell has a continuous vertical handle and aligned heads between the two hand contacts, with no barbell or second weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, wide stance, vertical dumbbell, hands, and floor feet share one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The dumbbell load travels through both hands into the braced torso while squat force transfers through both hips, knees, and flat feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both arms, both knees, the wide gap between the legs, and the dumbbell between the thighs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the established bold rounded silhouette, circular head, white separators, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the wide turned-out stance, low squat, single vertical dumbbell, and two hand contacts remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, border, floating weight, or malformed equipment artifact appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide turned-out knees and one dumbbell held by both hands distinguish this from a narrow squat, sumo deadlift, lateral raise, and two-weight squat."
+    }
+  }
+}

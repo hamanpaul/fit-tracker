@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-leg-press.png",
+  "image_sha256": "021023e83c5c485e9a56872caac4508c15021067d9a195be9c4a5a3b133d313e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show one supine subject below a low guided bar, with both soles pressing the same bar and the hips and knees partly extended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, supported torso and pelvis, two thighs, two lower legs, both feet, and both hands away from the bar are visible without a duplicate or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees and hips are visibly flexed but partly extended into the press, and each ankle terminates at a distinct sole-to-bar contact."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse loaded bar with both ends runs between two parallel vertical Smith rails; the low bar is above the supine feet and the floor/low support is beneath the back."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter view keeps the rails parallel, both bar ends aligned on one vertical rail path, and the body and support in one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show force entering both soles at the bar, continuing through the partly extended legs into the supported pelvis and upper back; neither hand touches the bar."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves the two foot-to-bar contacts, bent knees, supported body outline, hands-off position, and both rail/bar intersections at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the established bold rounded black silhouette, featureless head, white background and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine orientation, two feet contacting the low bar, bent legs, and twin Smith rails remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black-and-white geometry only, with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The supine supported base and feet driving one low bar distinguish this from a Smith hip raise, supine leg raise, squat, or seated/45-degree leg press."
+    }
+  }
+}

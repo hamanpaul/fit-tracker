@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-single-arm-high-pulley-row.png",
+  "image_sha256": "9d2aee6ceea083a2bfe9a349729c29d32803281ce99e486e1582d5f0970fc0b3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one knee down, opposite foot flat, one working hand/handle at the lower ribs with elbow back, and the other hand on the thigh; these unilateral cues survive at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms and hands, both legs, torso, and head are complete; the working and non-working limbs remain distinguishable without extras in original or 128px views."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The half-kneeling hip and knee angles are coherent, the working elbow is flexed down/back, and the non-working arm reaches naturally to the thigh at both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley feeds one uninterrupted diagonal cable to one handle held by the working hand; no second handle, rope, or disconnected cable is visible in original or 128px pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter body, pulley bracket, wheel, cable, handle, and hand share one consistent projection and the cable does not pass through the head or torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The high pulley-to-cable-to-handle path terminates at the hand near the ribs, while the grounded knee and opposite foot support the half-kneeling trunk and the other hand rests on the thigh."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts and spacing distinguish the working forearm/handle from the cable and torso, and the non-working hand-on-thigh remains separate at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels match the bold rounded black silhouette, round head, minimal white cuts, simplified pulley, white background, and safe margins of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the unilateral kneeling base, one diagonal cable, rib-level handle, and opposite hand on thigh remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, gradients, shadows, scenery, stray cable fragments, or malformed handle marks appear in original or 128px pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Exactly one working arm and one handle, with the other hand on the thigh, distinguish this from a bilateral rope row, single-arm lat pulldown, or kneeling cable crunch at both sizes."
+    }
+  }
+}

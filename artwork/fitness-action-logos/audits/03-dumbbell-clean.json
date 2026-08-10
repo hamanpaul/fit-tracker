@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-clean.png",
+  "image_sha256": "3637f131dbb4ab170c41a5c94a93a14c01fd3f5456a83d0390eaf924443f4c7b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The figure is in a compact receiving squat with two dumbbells arriving at separate shoulder racks rather than hanging or overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two bent legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips and knees are flexed in the catch, the torso stays tall, both elbows bend under the shoulders, and the ankles remain grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate hex dumbbells have handles connected to both hands and rest beside the shoulders with no connecting bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, shoulder-racked dumbbells, arms, knees, feet, and floor use one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet receive the floor-driven pull and the hands guide each dumbbell into a shoulder rack while the squat absorbs the catch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both handles, shoulder racks, forearms, knees, shoes, and two independent weights distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, plain white background, square frame, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the compact squat, two shoulder-racked dumbbells, bent elbows, and both feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The receiving squat with two shoulder racks separates this from a bicep curl or overhead snatch, while independent dumbbells distinguish it from a barbell clean."
+    }
+  }
+}

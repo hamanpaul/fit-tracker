@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-cross-body-hammer-curl.png",
+  "image_sha256": "33ebc6ac10840d3ccf56a85038c1494a4f134f1a36b8d70e8c9030227a7d6daf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "One neutral-grip dumbbell crosses to the opposite shoulder at peak curl while the second dumbbell hangs at the other side, clearly identifying a cross-body hammer curl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two legs and feet, and two separate dumbbells without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The active elbow stays near the ribs with the forearm flexed diagonally, the passive arm hangs straight, and both hips, knees, and ankles form a stable standing chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The active hand meets the handle of the dumbbell at the opposite shoulder and the passive hand meets the hanging dumbbell; both heads remain attached to their handles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Both dumbbells use the same front-biased three-quarter projection as the standing body, with no axis switching or impossible overlap."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell is connected to its corresponding hand; the active load travels through the forearm and fixed elbow while both shoes visibly meet the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossing active forearm, torso, passive arm, both dumbbell handles, and both legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series with rounded black pictogram geometry, a featureless head, white cuts, plain white background, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the opposite-shoulder dumbbell, hanging second dumbbell, upright stance, and two feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, color, scenery, border, watermark, shadow, gradient, malformed glyph, or disconnected dumbbell part."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The neutral-grip dumbbell crossing to the opposite shoulder while the other hangs distinguishes this from a same-side curl, palms-up curl, or front raise."
+    }
+  }
+}

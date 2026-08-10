@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-tricep-side-stretch",
+  "source_exercise_id": "Tricep_Side_Stretch",
+  "slug": "tricep-side-stretch",
+  "display_name_zh": "三頭側伸展",
+  "exercise_en": "tricep side stretch",
+  "variant_en": "standing cross-body triceps stretch",
+  "phase_en": "static hold with one arm drawn across the chest and the opposite hand holding its elbow",
+  "view_family": "front",
+  "view_description_en": "a centered front view showing one straight arm crossing the chest, the opposite hand at the elbow, relaxed shoulders, and both planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted and the pelvis square",
+    "one arm crosses horizontally in front of the chest toward the opposite shoulder",
+    "the opposite hand reaches across to hold the crossed arm just above the elbow"
+  ],
+  "equipment_cues_en": [
+    "no external equipment or weight is used",
+    "both hands and the crossed upper arm form the only contact path",
+    "the floor supports both feet throughout the static hold"
+  ],
+  "load_path_en": "The supporting hand applies a gentle inward pull to the crossed upper arm while the upright trunk and both planted feet stabilize the stretch; no external load is present.",
+  "must_show_en": [
+    "one arm clearly crossing the chest with its elbow held by the opposite hand",
+    "an upright relaxed torso and level shoulders",
+    "both feet planted with no weight or apparatus"
+  ],
+  "must_not_show_en": [
+    "an arm raised behind the head like an overhead triceps stretch",
+    "a shoulder lateral stretch with the elbow unsupported",
+    "a dumbbell, cable, or dynamic pressing motion"
+  ],
+  "confusion_set_en": [
+    "a cross-body shoulder stretch",
+    "a standing overhead triceps stretch",
+    "a lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the opposite hand visibly grasp the crossed arm above its elbow; the horizontal cross-body position must remain distinct from an overhead elbow stretch."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-stiff-legged-barbell-deadlift",
+  "source_exercise_id": "Stiff-Legged_Barbell_Deadlift",
+  "slug": "stiff-legged-barbell-deadlift",
+  "display_name_zh": "槓鈴-硬舉(直腿)",
+  "exercise_en": "stiff-legged barbell deadlift",
+  "variant_en": "straight-leg barbell hip hinge",
+  "phase_en": "bottom hinge with the barbell over the tops of the feet, knees slightly bent, and the back held straight",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the forward hip hinge, nearly straight legs, straight arms, barbell over the feet, and both visible plate stacks",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips hinge backward while both knees stay slightly bent and nearly stationary",
+    "the torso lowers with a long straight back and the head aligned with the spine",
+    "both arms hang straight from the shoulders to the barbell close over the feet",
+    "both feet stay planted at a shoulder-width or narrower stance"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell is held by both hands with an overhand grip",
+    "both plate stacks remain visible on the same transverse shaft",
+    "the bar travels close to the shins and finishes over the tops of the feet rather than on the floor"
+  ],
+  "load_path_en": "The barbell loads both hand contacts through straight arms into the hinged shoulders and hips, while both planted feet transfer force to the floor and the hamstrings control the descent.",
+  "must_show_en": [
+    "one barbell close over the tops of both feet",
+    "both straight arms and both hand contacts",
+    "a deep hip hinge with only slight knee bend and a long back",
+    "both feet and both visible plate stacks"
+  ],
+  "must_not_show_en": [
+    "a squat or conventional floor deadlift with deeply bent knees",
+    "a bent-over row with elbows pulling behind the torso",
+    "a bar floating far in front, resting on the floor, or missing a plate stack",
+    "a rounded spine, seated pose, lunge, or split stance"
+  ],
+  "confusion_set_en": [
+    "a Romanian deadlift",
+    "a conventional barbell deadlift",
+    "a bent-over barbell row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the straight-leg hinge distinct: hips travel back, knees stay only slightly bent, arms remain straight, and the bar stays close over the tops of the feet. Do not make a squat, floor pull, or row."
+}

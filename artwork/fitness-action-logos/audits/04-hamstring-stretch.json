@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hamstring-stretch.png",
+  "image_sha256": "b47783994fe3bc025c697db407d91ad9844c8cc13bb70507ce2740a53ab3695c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a supine hamstring stretch with the left leg raised straight and the right leg extended flat on the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, supine torso, both arms and hands, both straight legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left hip is near ninety degrees, the raised left knee stays straight, the right leg stays flat, and the spine rests neutral."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous belt has two visible runs from both hands around the ball of the raised left foot; no second prop appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front supine body, raised leg, flat leg, belt, and floor share consistent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The back and pelvis contact the floor, the right heel is grounded, and both hands pull belt tension around the raised forefoot."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both belt strands, both hands, the raised foot loop, both legs, and floor contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette series with a simple belt and clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the supine body, vertical straight leg, flat opposite leg, belt loop, and pulling hands remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The belt around the raised foot and the opposite leg flat on the floor distinguish this from a seated stretch, strapless raise, knee raise, or toe touch."
+    }
+  }
+}

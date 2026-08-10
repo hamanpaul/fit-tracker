@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side lying groin stretch, specifically the right-side-lying left-leg abduction stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held side-lying stretch with the left leg lifted straight and the left foot drawn toward the left shoulder from a pure side view that shows the right side on the floor, the bent right knee in front, the head supported by the right hand or shoulder, and the straight left leg lifted upward. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject lies on the right side with the right knee bent forward to stabilize the torso, the head rests on the right hand or shoulder while the right side remains on the floor, the left leg lifts upward and stays straight through the knee, and the left hand holds the back of the left knee or left foot and draws it toward the left shoulder. Equipment geometry: a plain floor or mat supports the right side, bent right knee, and pelvis with no external equipment. Load and contact path: The right side and bent knee anchor the body while the left hand guides the straight left leg upward and toward the shoulder, loading the inner thigh and groin stretch without a machine.
+
+Identity cues that must remain visible: right-side floor contact and a bent right knee in front, the head supported on the right hand or shoulder, a straight left leg lifted above the body, and the left hand holding the raised left knee or foot. The icon must be recognizable as a side lying groin stretch within three seconds and must not be confused with a side-lying floor stretch, a side leg raise, and a supine groin stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a supine frog stretch or a standing hip stretch, both legs straight and stacked on the floor, a bent raised left knee with no guided leg path, and a bench, cable, or resistance band; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the right-side anchor, bent front knee, head support, and straight raised left leg explicit; show the left hand controlling the lifted leg so this is a held groin stretch rather than an unassisted side leg raise.

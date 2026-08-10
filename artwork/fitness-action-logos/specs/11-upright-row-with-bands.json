@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-upright-row-with-bands",
+  "source_exercise_id": "Upright_Row_-_With_Bands",
+  "slug": "upright-row-with-bands",
+  "display_name_zh": "彈力帶-直立划船(彈力帶)",
+  "exercise_en": "upright row",
+  "variant_en": "standing band upright row",
+  "phase_en": "top pull with both band handles near the chin, elbows above the forearms, and the torso held still",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that separates both handles, the band strands under the feet, high elbows, and the planted stance",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands tall with a neutral back, both feet planted on the band, and the torso stationary",
+    "both elbows drive upward and outward above the forearms while both wrists stay below the elbows",
+    "the two handles travel close to the body from the thighs toward the chin without passing overhead"
+  ],
+  "equipment_cues_en": [
+    "one resistance band contacts the floor under both feet and divides into two taut strands rising to two separate hand handles",
+    "both hands hold the same band system with a slightly narrow pronated grip and no pulley or barbell",
+    "the band strands remain visible between the handles and the foot contacts without crossing the body"
+  ],
+  "load_path_en": "The feet anchor the band on the ground, tension travels through two band strands into the handles and wrists, and both high elbows lift the handles close to the torso.",
+  "must_show_en": [
+    "two separate handles held by both hands with two continuous band strands reaching under both feet",
+    "both elbows higher than the forearms while the handles reach the lower chin",
+    "a stable upright stance with the torso still and the band visibly loaded"
+  ],
+  "must_not_show_en": [
+    "a barbell, cable pulley, single handle, or band disconnected from the feet",
+    "a lateral raise, front raise, curl, overhead press, or bent-over row",
+    "band strands crossing through the torso, limbs, or feet"
+  ],
+  "confusion_set_en": [
+    "an upright barbell row",
+    "a dumbbell lateral raise",
+    "a band front raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make both handles and the two under-foot band strands unmistakable; keep the elbows high and the band path continuous without adding a bar or pulley."
+}

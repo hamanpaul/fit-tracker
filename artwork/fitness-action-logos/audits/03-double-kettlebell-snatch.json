@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-kettlebell-snatch.png",
+  "image_sha256": "f9db9632ce7cd1e8cdcf3d8624ffab3a6ad84f6d6dfa8c7a8c65732b8e30e2a8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The wide-stance figure reaches a tall overhead lockout with two kettlebells, extended hips, and no shoulder rack."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two planted feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are extended into a tall lockout, both elbows and shoulders align under separate bells, and the joints remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate kettlebell bodies and handles are visible directly above the two hands; there is no connecting bar or shoulder-rack bell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The wide stance, upright trunk, overhead arms, bells, and floor line share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are planted wide and the straight floor-to-hips-to-hands path visibly supports the two overhead bells after the swing."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arms, handles, bells, legs, and feet distinct against the dense silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same rounded black silhouette, featureless head, restrained white separation, plain background, square composition, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two overhead bells, wide planted feet, upright torso, and straight-arm lockout remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide planted lockout with no rack or split catch separates this from a jerk, push press, or overhead carry."
+    }
+  }
+}

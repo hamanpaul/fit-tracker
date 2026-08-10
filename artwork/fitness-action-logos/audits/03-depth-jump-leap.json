@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-depth-jump-leap.png",
+  "image_sha256": "b020fb0964cc41ba59b58b27536e4e402155decf48ab2d444b4e4b41bd97b320",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show an athlete airborne in a rebound leap between a lower takeoff box and a taller target box."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, two forward arms, two bent legs, and both feet are distinct in the airborne silhouette."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex for a two-foot landing, the hips and torso aim toward the taller box, and the arms drive forward."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate rectangular boxes have coherent top planes and different heights with a clear gap; neither intersects the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The airborne body and both boxes share one three-quarter side projection and floor orientation."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The lower box is the implied takeoff support and the athlete is airborne toward the higher landing box; no hand or foot floats on a box."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both legs and arms from the torso and preserve the gap between the boxes and athlete."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the rounded black pictogram style, featureless head, white cuts, plain background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the airborne figure and two different-height boxes remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No arrows, text, color, border, shadow, scenery, duplicate boxes, or malformed body marks appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-box drop-and-rebound arrangement distinguishes this from a single box jump, depth drop, or broad jump."
+    }
+  }
+}

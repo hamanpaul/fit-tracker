@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-palm-in-one-arm-dumbbell-press.png",
+  "image_sha256": "3400fb5a89f35e552a7f2720da93562773a85fe76db8a4815d3844b964b52ddf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one neutral-grip dumbbell locked overhead while the free hand holds an incline bench; the 128px view preserves this supported unilateral press."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms, both hands, torso, head, both legs, and both feet are visible and coherent in the original and 128px reduction."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is extended overhead, the free arm reaches the bench, and the upright hips, knees, and ankles stay stable in both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell and one clearly inclined bench are visible, with no second weight, barbell, or cable in either view."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, overhead dumbbell, bench slope, support hand, and floor legs maintain a coherent three-quarter front perspective at both resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One hand contacts the dumbbell, the free hand contacts the bench, and both feet contact the floor; these contacts remain readable at 128px."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the overhead implement, arm, head, support hand, bench, and feet distinct in original and compact pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes match the approved bold black silhouette, white background, round head, and minimal white separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single overhead neutral dumbbell plus inclined bench support remains legible and unilateral."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, scene, malformed glyphs, or second implement appears in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One weight, neutral overhead arm, and the other hand on the incline bench distinguish this from bilateral press and lateral raise variants."
+    }
+  }
+}

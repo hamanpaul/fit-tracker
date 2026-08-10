@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chair-leg-extended-stretch.png",
+  "image_sha256": "2cbe634d037b5715844f06cf42d7584158b9725ed167e8184eb45402a33aa829",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The front-view silhouette clearly shows a seated chair stretch with one straight leg extended outward and the ankle flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two separate arms and hands, two legs, and both feet are visible without a missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis stays seated, one knee is straight in the outward leg line, the opposite leg supports the body, and the raised ankle is dorsiflexed."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One chair has a coherent seat and legs, and the two distinct rounded hands visibly grip the left and right outer seat edges."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front-facing body, chair seat, legs, hand contacts, and floor supports share one coherent pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands press the seat edges, the pelvis contacts the chair, and the support foot meets the floor while the other leg extends."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms and hands apart from the torso and seat, with the extended leg and support leg clearly distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, both seat-side hand contacts, chair, one extended leg, and grounded support foot remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chair grip, single straight outward leg, and flexed ankle distinguish this from a seated leg machine or standing side leg raise."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

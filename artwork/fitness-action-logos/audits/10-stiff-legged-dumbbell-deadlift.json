@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-stiff-legged-dumbbell-deadlift.png",
+  "image_sha256": "4f085e7d2a5577e1f44766fd6738de7b07e0754632bdf6099abed83cf382d2e0",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original 1254px image shows a high-hip bottom stiff-legged hinge with exactly two dumbbells hanging over the feet; the actual 128px image retains the hinge and paired-weight silhouette."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, and both planted feet are complete in the original; white separation and two leg silhouettes remain readable at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips travel back, knees remain only slightly bent, the back forms a long line, and both arms hang straight without a rowing elbow path in both inspected sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The original shows exactly two separate dumbbells, each with a handle connected to one hand and no bar or floor support; both weight silhouettes remain distinct enough at 128px."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, two dumbbells, feet, and close-to-leg weight paths share one coherent projection in the original and 128px reduction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly terminate at the separate dumbbell handles, the weights hang close over the feet, and both feet transfer the body load to the floor without floating contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts and spacing separate the arms, legs, feet, and paired dumbbell shapes; the essential contacts remain readable in the actual 128px image."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px images use the approved bold rounded black silhouette, white background, restrained white separation, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high hips, nearly straight legs, hanging arms, and two separate dumbbell masses remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither inspected size contains text, color, scenery, disconnected equipment, malformed glyphs, or a floor-resting weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired dumbbells, high-hip nearly straight-leg hinge, and straight arms distinguish the icon from a conventional dumbbell deadlift, Romanian dumbbell deadlift, and bent-over dumbbell row."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-deadlift-with-chains.png",
+  "image_sha256": "2cf42cc4150f099892ef8f07f75e1690f677f291aa1c9b272a0fae6af85cb6e2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The lifter performs a braced barbell deadlift with two heavy chain loops lifting from the floor at the bar ends, clearly reading as the chained variant."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms and hands, two legs and shoes, and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso remains hinged with hips and knees flexed, both feet are planted, and the hands and shoulders align plausibly over the close bar path."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight barbell spans both hands and both loaded sleeves; one linked chain loop is continuously attached to each sleeve and extends down to a floor pile."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bar, plates, and both chain runs use one coherent low three-quarter projection with matching left/right sleeve positions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hands meet the bar, both feet meet the floor, and chain tension visibly travels from each sleeve through linked segments into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, the bar shaft, plates, chain links, shoes, and floor piles without hiding either chain connection."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the series black rounded silhouette, featureless head, restrained white cuts, plain white background, centered square framing, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two chain runs and floor piles remain visible beside the barbell, with the hinge and both feet still readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or detached chain from either sleeve."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two sleeve-attached chains distinguish this from a conventional deadlift, rack pull, or barbell clean."
+    }
+  }
+}

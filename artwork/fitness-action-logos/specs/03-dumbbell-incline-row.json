@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-incline-row",
+  "source_exercise_id": "Dumbbell_Incline_Row",
+  "slug": "dumbbell-incline-row",
+  "display_name_zh": "啞鈴-划船(上斜)",
+  "exercise_en": "dumbbell incline row",
+  "variant_en": "a chest-supported incline row with two dumbbells pulled to the ribs",
+  "phase_en": "the top contraction with the chest supported on an incline bench, elbows behind the torso, and both dumbbells beside the ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the sloped chest-support bench, both hands, two dumbbells at the ribs, and both elbows pulled rearward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and abdomen rest on the incline pad so the torso stays supported and angled upward",
+    "both shoulder blades retract as the elbows travel behind the torso and the forearms bend toward the ribs",
+    "the head follows the bench line and both lower legs remain outside the row path"
+  ],
+  "equipment_cues_en": [
+    "one incline bench supports the chest and abdomen with the head above the feet",
+    "two separate dumbbells connect to both hands and finish beside the lower ribs",
+    "the weights travel along the bench sides without a connecting bar or floor support"
+  ],
+  "load_path_en": "The incline pad carries the torso while both hands pull the two dumbbells toward the ribs through the elbows and retracted shoulder blades.",
+  "must_show_en": [
+    "the chest supported on a clearly sloped incline bench",
+    "two dumbbells at the ribs with both elbows behind the torso",
+    "both hand-to-handle contacts and a supported prone body"
+  ],
+  "must_not_show_en": [
+    "an unsupported bent-over row or a seated cable row",
+    "dumbbells pressing overhead or one missing weight",
+    "straight arms at the claimed top contraction or a flat bench"
+  ],
+  "confusion_set_en": [
+    "a bent-over dumbbell row",
+    "an incline dumbbell press",
+    "a seated cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the chest and abdomen visibly supported by the incline pad and both dumbbells pulled to the ribs with elbows behind; do not make a press or unsupported row."
+}

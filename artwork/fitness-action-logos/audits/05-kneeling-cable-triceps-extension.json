@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kneeling-cable-triceps-extension.png",
+  "image_sha256": "bbb5e8d6bc177099ca109bae6c0b9bfd56f4df60b42c2812993f950c826e298e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a rear-facing kneeling athlete with both arms overhead, close upper arms, and one straight bar; the same overhead triceps-extension identity remains at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, trunk, two overhead arms/hands, and both grounded lower legs/knees with no duplicated limbs; the main limb pairs remain readable at 128px."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead with upper arms close to the ears, shoulders are clear of the bar, and both knees form a coherent kneeling base in both views."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley connects through a continuous diagonal cable to the center of one straight bar, and both hands contact the same bar; no rope or disconnected cable is visible at either size."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear kneeling body, bar, pulley wheel, cable, and small support bracket share a consistent simplified three-quarter projection without the shaft crossing the head."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The visible pulley-to-cable-to-bar path reaches both overhead hands, while the two knees and insteps remain grounded and the head stays clear of the shaft."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White neck and shoulder separations keep both arms and the bar distinct; the cable/bar/hand relationships remain legible in the original and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels match the black rounded silhouette, featureless head, restrained white cuts, simplified equipment, plain white canvas, and margin range of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the overhead straight bar, single high pulley cable, close-arm silhouette, and kneeling base remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, gradients, shadows, scenery, stray marks, malformed bar sections, or broken cable edges appear in original or 128px pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight bar held overhead with close upper arms and a rear high-cable path distinguishes this from a kneeling press, lat pulldown, or cable crunch at both sizes."
+    }
+  }
+}

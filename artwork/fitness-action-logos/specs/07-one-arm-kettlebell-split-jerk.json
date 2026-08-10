@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-kettlebell-split-jerk",
+  "slug": "one-arm-kettlebell-split-jerk",
+  "source_exercise_id": "One-Arm_Kettlebell_Split_Jerk",
+  "display_name_zh": "壺鈴-分腿挺(單手)",
+  "exercise_en": "kettlebell split jerk",
+  "variant_en": "one-arm kettlebell split jerk",
+  "phase_en": "overhead split catch with one leg forward and one leg back beneath the locked kettlebell",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that clearly separates the forward and rear legs beneath one overhead kettlebell",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the loaded arm is locked overhead while the torso stays upright",
+    "one knee is bent forward and the other leg reaches back in a clear split stance",
+    "both feet remain planted on separate front-to-back contact points and the free arm stays separate"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held in one hand at full overhead lockout",
+    "the handle, hand, forearm, and shoulder align above the split stance",
+    "the kettlebell remains clear of the head and does not touch the free hand"
+  ],
+  "load_path_en": "The kettlebell is driven from the shoulder rack through the loaded arm to overhead while the body receives the load by splitting front-to-back and transferring support through both planted feet.",
+  "must_show_en": [
+    "one kettlebell overhead in a locked arm",
+    "one clearly forward leg and one clearly rear leg with bent knees",
+    "an upright torso, two separate feet, and a clear head-to-weight gap"
+  ],
+  "must_not_show_en": [
+    "feet together or a side-to-side lateral stance",
+    "a kettlebell held at the shoulder or a straight no-catch press",
+    "a two-handed weight, a barbell, or a weight passing through the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm kettlebell split snatch",
+    "a one-arm kettlebell jerk",
+    "a one-arm kettlebell push press",
+    "an overhead lunge"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one compact split-jerk receiving phase only: front and rear feet must be visibly separated, knees bent under an upright torso, and the kettlebell locked overhead from a shoulder drive."
+}

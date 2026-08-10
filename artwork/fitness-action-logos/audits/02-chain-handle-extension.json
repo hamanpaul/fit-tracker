@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chain-handle-extension.png",
+  "image_sha256": "5bd20a5c6dc032903a53a9f5d913078ac4192e76f3814d67f2e4cc0558ec64ae",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-biased silhouette clearly shows a supine two-handle chain triceps extension at overhead lockout on a flat bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two vertical arms, two legs, and both feet are continuous with no missing major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms point vertically, both elbows are extended toward lockout, and both knees and ankles form a stable planted stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the body, two separate handles sit above the chest, and two chains visibly attach to the handles and descend to floor weights."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine body, bench, two handles, chain paths, and floor supports share one coherent three-quarter-front pictogram perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly grip the handles, each chain remains continuous below its handle, the back contacts the bench, and both feet meet the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the two arms, head, bench edge, handles, and chain links distinct at the overhead position."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the bench, two vertical grips, two chains, and supine body remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two vertical handles with chains and fixed elbows distinguish this from a barbell skull crusher, dumbbell extension, or chest press."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

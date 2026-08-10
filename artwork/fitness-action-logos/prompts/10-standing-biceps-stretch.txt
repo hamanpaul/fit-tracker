@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing biceps stretch, specifically the hands-clasped rear arm raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top hold with clasped hands lifted straight behind the back from three-quarter rear view showing both straight arms behind the torso, the clasped hands, both feet, and the upright stance. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains upright with the chest open and both feet planted evenly, both elbows stay straight as both shoulders extend behind the pelvis, the clasped hands rise behind the body while the arms remain close together, and the neck stays neutral and the hips remain stacked over the feet. Equipment geometry: no external equipment is present, both hands are clasped together behind the back with the palms rotated down, and the only contact points are the interlaced hands and both feet on the floor. Load and contact path: Body weight transfers through the upright pelvis and both feet while the clasped hands create a self-assisted shoulder-extension stretch through both straight arms.
+
+Identity cues that must remain visible: both hands visibly clasped behind the back, both arms straight and lifted away from the hips, both feet grounded and the torso standing tall, and a static end-range stretch rather than a weighted lift. The icon must be recognizable as a standing biceps stretch within three seconds and must not be confused with a standing chest stretch, a standing shoulder extension stretch, and a standing triceps stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells, bands, a barbell, or any external load, bent elbows, hands overhead, or a front-arm raise, a seated, kneeling, or forward-folded posture, and one missing hand or unclasped hands; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use the rear three-quarter view to make the stretch legible: both hands must be clasped behind the back and lifted with both elbows straight, while both feet stay planted and the torso stays upright. No equipment or overhead arms.

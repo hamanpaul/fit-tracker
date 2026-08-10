@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-one-arm-pronated-dumbbell-triceps-extension",
+  "slug": "one-arm-pronated-dumbbell-triceps-extension",
+  "source_exercise_id": "One_Arm_Pronated_Dumbbell_Triceps_Extension",
+  "display_name_zh": "啞鈴-三頭伸展(單手正握)",
+  "exercise_en": "lying dumbbell triceps extension",
+  "variant_en": "one-arm pronated dumbbell triceps extension",
+  "phase_en": "bottom stretch with one dumbbell lowered just above the forehead while the upper arm stays perpendicular to the body",
+  "view_family": "side",
+  "view_description_en": "a clean side view of a supine athlete on a flat bench with one vertical upper arm, a flexed elbow, and one dumbbell near the forehead",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and upper back lie on a flat bench with both feet planted",
+    "the loaded upper arm stays vertical while the elbow flexes to lower the dumbbell",
+    "the free hand rests separately on the loaded bicep for support"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in a pronated grip with the palm facing toward the feet",
+    "the dumbbell lowers along the loaded forearm path to just above the forehead",
+    "the flat bench continuously supports the supine back and the free hand touches the bicep"
+  ],
+  "load_path_en": "The dumbbell load travels through the pronated hand, wrist, and flexed elbow into the triceps and fixed upper arm while the back is supported by the bench and both feet contact the floor.",
+  "must_show_en": [
+    "one dumbbell near the forehead with the upper arm vertical and elbow flexed",
+    "a pronated hand orientation toward the feet",
+    "the flat bench, both feet, and the free hand resting on the bicep"
+  ],
+  "must_not_show_en": [
+    "a supinated palm facing the face or an overhead standing extension",
+    "a dumbbell bench press, two dumbbells, or an unsupported floor pose",
+    "the elbow drifting sideways or the dumbbell touching the head"
+  ],
+  "confusion_set_en": [
+    "a one-arm supinated dumbbell triceps extension",
+    "a two-arm skull crusher",
+    "a one-arm dumbbell bench press",
+    "a standing overhead triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the pronated variation: show one vertical upper arm on a flat bench, one elbow flexing the dumbbell toward the forehead, the palm facing the feet, and the free hand on the bicep."
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side neck stretch, specifically the standing assisted right lateral neck stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held right lateral neck stretch with the head tipped toward the right shoulder and the right hand assisting from a direct front view of an upright subject with relaxed shoulders, the head tilted toward the right shoulder, and the right hand resting on the right side of the head. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands upright with both feet planted and both shoulders relaxed, the head tilts laterally toward the right shoulder without rotating the face, the right hand gently contacts the right side of the head to assist the stretch, and the left arm hangs at the side and the torso remains vertical. Equipment geometry: no external equipment is used; the right hand provides the only head contact. Load and contact path: The right hand applies a light lateral pull to the head while the neck lengthens toward the left side and both feet stabilize the vertical torso on the floor.
+
+Identity cues that must remain visible: the head visibly tipped toward the right shoulder, the right hand touching the right side of the head, relaxed level shoulders and a vertical torso, and both planted feet and the left arm hanging free. The icon must be recognizable as a side neck stretch within three seconds and must not be confused with a shoulder stretch, a shoulder raise, and a standing side bend.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a shoulder shrug or raised shoulders, a head rotation, chin tuck, or forward neck flexion, the arm crossing the chest like a shoulder stretch, and a seated or leaning torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the shoulders down and torso vertical while only the head tilts right and the right hand assists at the side of the head; do not let the hand pull the shoulder upward or rotate the neck.

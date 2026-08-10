@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hang-snatch.png",
+  "image_sha256": "7ffd6cfcef7394135c86a09055c2a3a458794e100f9f8d0939bf07b8302ef45d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show the mid-thigh hang-snatch start with a markedly wide grip, straight arms, hinged hips, and soft knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, ankles, and feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge back, knees stay softly bent, elbows remain straight, and both feet are planted beneath the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous loaded bar crosses the mid-thigh with hands far outside the shoulders and matching plates at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, wide bar, plates, and floor contacts share coherent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both wide hands contact the airborne shaft, the bar stays close to the thighs, and both feet load the vertical pull."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the wide arms, hands, shaft, both plate stacks, knees, ankles, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette series with rounded barbell plates and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the markedly wide grip, mid-thigh bar, hinged start, paired plates, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The very wide grip and mid-thigh hinged start distinguish this from a hang clean, high pull, Romanian deadlift, or curl."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a calf press, specifically the seated calf-press machine plantar-flexion press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the balls of both feet pressing down and the heels raised on the platform from a coherent side view of the seated calf-press machine, bent knees, foot platform, and raised heels. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits in the calf-press machine with both legs slightly bent, the balls of both feet contact the platform while the heels lift, the ankles plantar-flex as the feet press downward through the forefoot, and both knees stay nearly stationary and the torso remains supported by the seat. Equipment geometry: a seated machine provides the back and thigh support, both balls of the feet contact one shared resistance platform, the machine platform and handles remain connected to the weight stack, and the heels extend visibly beyond or above the platform at the contraction. Load and contact path: The machine resistance loads through the platform into both forefeet and plantar-flexed ankles, while the seat and back support the torso and the knees stay stable.
+
+Identity cues that must remain visible: the seated machine body with both legs slightly bent, both forefeet pressing the same platform and both heels raised, and the fixed torso support, knees, and machine contact points. The icon must be recognizable as a calf press within three seconds and must not be confused with a calf press on a leg press machine, a standing calf raise, and a seated calf raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a leg-press sled with fully extended legs, a standing calf raise or a free barbell, and heels hidden on the platform, knees bending through the movement, or missing machine support; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show a seated calf-press machine with slightly bent knees, both balls of the feet on one platform, and both heels raised as the ankles press downward.

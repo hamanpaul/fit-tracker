@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hurdle-hops",
+  "source_exercise_id": "Hurdle_Hops",
+  "slug": "hurdle-hops",
+  "display_name_zh": "跨欄單腳跳",
+  "exercise_en": "hurdle hops",
+  "variant_en": "two-foot repeated low-hurdle hop",
+  "phase_en": "airborne phase clearing the next low hurdle with both feet off the ground",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the nearest low hurdle below the airborne body and a short aligned row of hurdles behind it",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both legs are airborne with both knees slightly flexed",
+    "both feet travel together over the hurdle",
+    "both arms swing naturally to help the two-foot jump"
+  ],
+  "equipment_cues_en": [
+    "a low narrow hurdle sits directly below the flight path",
+    "additional low hurdles form a short line in the travel direction",
+    "the athlete clearly clears the hurdle without contacting it"
+  ],
+  "load_path_en": "The athlete leaves the ground from both feet and carries the body over the low hurdle; the hurdle remains an obstacle rather than a support or load.",
+  "must_show_en": [
+    "both feet simultaneously above and beyond the hurdle",
+    "both knees flexed in the airborne tuck",
+    "a readable row of low hurdles aligned in the jump direction"
+  ],
+  "must_not_show_en": [
+    "one foot planted or a one-legged hop",
+    "a box jump onto a platform or a foot striking the hurdle",
+    "a hurdle crossing the torso or a cluttered background scene"
+  ],
+  "confusion_set_en": [
+    "a box jump",
+    "a broad jump",
+    "a single-leg hop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low hurdle visibly below both airborne feet and use only a short aligned obstacle row; the key identity is a simultaneous two-foot clearance."
+}

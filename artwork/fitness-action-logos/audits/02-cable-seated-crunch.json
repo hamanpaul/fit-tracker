@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-seated-crunch.png",
+  "image_sha256": "1e06d747005b541c31769d76ec725b9c120ecece3b36022d5a05b5f2db13509d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The seated cable crunch is clear from the seated bench, curled waist, overhead cable, and attachment held across the shoulders."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both legs, and both planted feet are visible with no missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips stay on the bench while the spine flexes forward and the elbows draw toward the hips in a controlled crunch."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The flat bench, high pulley tower, one pulley cable, and one shared hand-held attachment are clearly connected."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side body, bench, high tower, cable angle, and planted feet align in one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and forearms contact the single attachment, the cable reaches the high pulley, and the hips and feet contact the bench and floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bent arms and attachment overlap the torso without hiding the curled waist, seated hips, or single cable path."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the approved black silhouette, restrained white limb separators, and plain white canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the seated crunch posture, bench, tower, high pulley, and diagonal cable remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original has no text, color, scene decoration, malformed limbs, disconnected body parts, or glyph-like artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Seated hip contact and forward waist flexion distinguish this from a kneeling crunch, seated lat pulldown, or machine abdominal crunch."
+    }
+  }
+}

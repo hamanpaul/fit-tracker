@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-bench-pull.png",
+  "image_sha256": "0439fd3a2ba83a5292b0bbe513666a6fa4612eea0d70d15c7996a7c3c94537f6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a prone athlete supported on an incline bench at the top of a dumbbell pull, with both elbows flared and the upper arms level with the back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, supported torso, two bent arms with hands, two dumbbells, two legs, and two planted feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders lead into outward horizontal upper arms, the elbows are flexed below them, and the forearms descend to the dumbbells while the neck remains neutral."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are each held by one hand beside the incline bench, and the bench is one connected inclined support with a visible frame."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The prone body, inclined bench, paired dumbbells, arms, legs, and floor feet share the same centered three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly grips one dumbbell, both elbows carry the pull through the upper back, the chest and abdomen contact the bench, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the head, torso, flared arms, both hand contacts, dumbbells, bench edge, and feet distinct at the original pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG uses the series black rounded pictogram treatment on a plain white square with restrained white separation and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the incline bench, prone torso, two side dumbbells, flared T-shaped arms, and two planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no text, no watermark, no colored pixels, and no malformed glyphs or disconnected exercise equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-supported incline, two dumbbells beside the bench, and flared upper-arm T distinguish this from a reverse fly, unsupported bent-over row, or incline barbell press."
+    }
+  }
+}

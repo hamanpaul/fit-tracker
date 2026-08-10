@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-standing-barbell-curl.png",
+  "image_sha256": "4508c88442a920a32175829821d23fe0ace58ad13a820fbc099e370b66d54eaf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both scales, the upright athlete holds a loaded wide-grip bar at shoulder level with both elbows tucked below the bar."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two hands on the bar, two legs, and both planted feet are complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms stay beside the torso while the forearms flex upward at the elbows without shoulder or torso swing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar runs through both hand contacts with matching plate ends visible and no cable or bench attachment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, horizontal bar, hand spacing, plate ends, and feet remain in one centered three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar and plates load both hands and forearms through fixed elbows while both feet carry the standing body into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both elbows, hands, bar, plate hubs, legs, and feet at original and 128px sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold rounded monochrome silhouette geometry, featureless head, and minimal white separation match the canonical style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail keeps the shoulder-height bar, bent forearms, wide grip, loaded ends, and upright planted stance readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, malformed plates, or extra body parts appear in either review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar is curled to shoulder height with elbows tucked, separating this from an upright row, reverse curl, or standing raise."
+    }
+  }
+}

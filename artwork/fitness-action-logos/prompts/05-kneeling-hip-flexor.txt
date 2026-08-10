@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kneeling hip flexor, specifically the half-kneeling hip flexor stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the forward-shift hold with one foot flat in front, the opposite knee and instep on the floor, and the pelvis moving forward from a three-quarter front half-kneeling view that clearly separates the forward foot, rear knee, rear instep, and upright torso. The body must be anatomically coherent and mechanically believable. Body mechanics: one front foot is flat with the knee bent while the opposite knee and top of the foot rest on the floor behind, the pelvis shifts forward over the front foot while the torso stays upright, and both hands rest lightly on the front thigh or hips without bearing weight. Equipment geometry: no equipment or support is present, the floor supports the rear knee and instep while the front foot remains planted, and no cable, bar, bench, or exercise mat marking is shown. Load and contact path: The front foot and rear knee form a stable split-kneeling base while the pelvis translates forward to lengthen the rear hip flexor without a lumbar collapse.
+
+Identity cues that must remain visible: one forward flat foot and one opposite knee on the floor, an upright torso with the pelvis shifted forward, and a clearly grounded rear instep. The icon must be recognizable as a kneeling hip flexor within three seconds and must not be confused with a forward lunge, a kneeling arm drill, and a kneeling quadriceps stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing lunge, both knees down, a rear foot lifted, or a forward fold, weights, cables, handles, or a hand braced on the floor, and a bent rear knee floating above the floor or a seated pose; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the stretch base explicit: one flat front foot, the opposite knee and instep grounded behind, upright torso, and a controlled forward pelvic shift.

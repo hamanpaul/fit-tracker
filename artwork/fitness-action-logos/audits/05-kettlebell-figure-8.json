@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-figure-8.png",
+  "image_sha256": "0097e69ca0b5535216f8935dffebc6aa3347517050bb6cf48f1e4b1801a2f10b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a wide three-quarter-rear flat-back hinge with one kettlebell centered under the thighs and two hands meeting it from opposite sides; the exchange remains readable at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two separate arms terminating at the handle, two legs, and two planted feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are hinged back, both knees are flexed with feet wide apart, and the two forearms reach through the leg gap without impossible bends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a continuous handle and rounded body; two visible hand contacts converge on that same handle and no second implement or marker is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, wide stance, central bell, and under-leg hand paths share one coherent projection with no conflicting equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One forearm approaches from the front side of the leg gap and the opposite forearm reaches from behind to the same handle while both feet transfer support through the hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both forearms from the thighs and expose both hands around the handle; the single-bell exchange remains readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render uses the batch's heavy rounded silhouette, minimal white separators, monochrome treatment, and white square canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the wide hinge, central kettlebell, two-hand exchange, and grounded feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show no arrows, text, color, gradient, shadow, second bell, or malformed equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide rear hinge and visible two-sided hand exchange identify the figure-eight pass rather than an upright swing, halo, or simple single-side carry."
+    }
+  }
+}

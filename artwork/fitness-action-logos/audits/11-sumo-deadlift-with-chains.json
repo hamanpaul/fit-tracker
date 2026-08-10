@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-sumo-deadlift-with-chains.png",
+  "image_sha256": "5ab4654c2ad9901442d8529f4a183de49a3e1253192c9f77f5f72d3a4a8a4399",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a very wide turned-out sumo setup, a grounded loaded bar, hands inside the knees, and chain ends on both sides."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with hands, two bent legs, and two separate feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are lowered, knees push outward over turned-out feet, and both straight arms hang inside the knees with a coherent setup."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The bar has matching plates, chain links attach at both outer sleeves, and each chain descends to links resting beside the plates."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Body, transverse bar, plates, floor-level chain loops, and feet share one centered three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, both hands contact the grounded bar, and each chain has a continuous sleeve-to-floor link path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both arms, hands, knees, feet, plate edges, and the individual chain loops distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white cuts, and plain monochrome background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the wide stance, grounded bar, plate stacks, and chain silhouettes at both sleeves."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, speed marks, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Visible linked chains at both sleeves distinguish this icon from a standard sumo deadlift, band-resisted sumo, or conventional deadlift."
+    }
+  }
+}

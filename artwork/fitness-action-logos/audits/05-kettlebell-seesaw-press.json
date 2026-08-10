@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-seesaw-press.png",
+  "image_sha256": "9ddc821d1ab20d1cf9be4b9aab65cf4ac9d11a7321287f3722abd430c2acfc9d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows an upright athlete with one kettlebell locked overhead and a second kettlebell racked at the opposite shoulder; the opposing seesaw positions survive at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two arms with separate hand contacts, two legs, and two planted feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The overhead arm is extended, the opposite elbow is bent beneath the shoulder-racked bell, the trunk stays upright, and both knees and ankles form a stable standing base."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two distinct kettlebells are visible: each has its own handle and rounded body, one attached to the overhead hand and one attached to the opposite racked hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, both kettlebells, and shoulder/hand contacts share one coherent projection with no barbell or conflicting depth cue."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hand-to-handle contacts are continuous, one load stacks over its shoulder while the other rests at the opposite shoulder, and both feet visibly stabilize the press."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both handles and bell bodies from the arms and head; at 128px the overhead/racked distinction remains readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch's bold rounded black silhouette, restrained white cuts, plain white square field, and simplified kettlebell forms."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the two bells, one overhead arm, opposite racked arm, and two-foot base remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, third weight, barbell, or malformed prop."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric overhead-versus-shoulder arrangement distinguishes this from a bilateral strict press, single-arm press, and alternating dumbbell press."
+    }
+  }
+}

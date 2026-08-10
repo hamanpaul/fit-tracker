@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-sumo-deadlift-with-chains",
+  "source_exercise_id": "Sumo_Deadlift_with_Chains",
+  "slug": "sumo-deadlift-with-chains",
+  "display_name_zh": "槓鈴-相撲硬舉(附鐵鏈)",
+  "exercise_en": "sumo deadlift with chains",
+  "variant_en": "chain-loaded barbell sumo deadlift",
+  "phase_en": "wide-stance setup before the first pull, with the bar and chain ends resting near the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view exposing the wide inside-knee grip, loaded bar, and hanging chains on both sleeves",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the feet are very wide with turned-out toes and knees pushed outward",
+    "the hips are lowered under a lifted chest while the spine stays neutral",
+    "both straight arms hang inside the knees and both hands grip the bar"
+  ],
+  "equipment_cues_en": [
+    "a loaded straight barbell rests across the middle of both feet on the floor",
+    "heavy chains are attached to both bar sleeves and drape down in visible links",
+    "the chain ends rest on the floor clear of the plate stacks while the bar axis stays coherent"
+  ],
+  "load_path_en": "Both hands transmit the bar load through the wide sumo stance to the floor, while chains attached to the sleeves add load as their links are lifted from the ground.",
+  "must_show_en": [
+    "chain links visibly attached to both bar sleeves",
+    "the wide sumo stance and inside-knee hand position",
+    "chain ends resting near the floor beside the grounded plates"
+  ],
+  "must_not_show_en": [
+    "bands replacing the chains",
+    "chains floating without sleeve attachment or passing through the legs",
+    "a narrow conventional deadlift stance or outside-knee grip"
+  ],
+  "confusion_set_en": [
+    "a standard sumo deadlift",
+    "a band-resisted sumo deadlift",
+    "a conventional deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a small but unmistakable chain path from each sleeve to links resting on the floor; do not turn the chains into bands or decorative background lines."
+}

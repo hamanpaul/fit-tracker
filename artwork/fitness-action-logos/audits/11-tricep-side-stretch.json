@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-tricep-side-stretch.png",
+  "image_sha256": "ef4bed70d30b927665a33f20abf0f0c7d192e2aeca41f0d4e47d667ecaf2c8ab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the static front-view figure holds one straight arm across the chest while the opposite hand draws the elbow inward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both sizes show one head, connected torso, two arms with readable hand contact, two legs, and two planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The crossed arm stays extended across the upper chest, the supporting elbow bends toward it, and the standing knees and ankles remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the only contact topology is hand-to-opposite-elbow and both shoes-to-floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front torso, cross-body arm, supporting arm, and feet share one stable projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The supporting hand visibly contacts the opposite elbow while both feet transfer the static stretch stance into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the hands and crossed arms preserves the elbow-hold cue in the original and 128px pixels."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the owner-reference rounded silhouette, restrained white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the horizontal cross-body arm, opposite hand at the elbow, upright stance, and two-foot base."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, external equipment, duplicate limb, or malformed glyph appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The horizontal cross-body hold distinguishes this tricep side stretch from the overhead triceps stretch and cable extension."
+    }
+  }
+}

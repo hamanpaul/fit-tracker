@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hurdle-hops.png",
+  "image_sha256": "81ca8e4f48431b01d00f767e028e948bc08d3f53adeda71742c55a70f81e0652",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show one athlete airborne in a tucked two-foot hop with both feet above a low hurdle and a short row of hurdles behind."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two swinging arms, two bent legs, and two separate feet are visible with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are flexed in the airborne tuck, both ankles remain above the obstacle, and neither foot intersects a hurdle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Three low hurdle frames form a short aligned row, each with one top rail and two floor feet; none is used as a platform or body support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The athlete, nearest hurdle, and two smaller aligned hurdles share one three-quarter front projection and a consistent travel direction."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The athlete is visibly airborne with no foot-to-hurdle contact; the obstacle remains below the feet as a clearance target rather than a load-bearing surface."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both tucked legs and feet above the nearest rail, while both arms and all three hurdles remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px pixels use the centered black rounded pictogram language on white with no shading; foreground ratio is 0.0873 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the airborne tucked body, two feet above the nearest rail, and the short row of low hurdles."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no lettering or watermark, no colored pixels, and no cluttered scene artifacts; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Simultaneous two-foot clearance over a low rail and the repeated aligned row distinguish this from a box jump, broad jump, or single-leg hop."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-glute.png",
+  "image_sha256": "12360fcc138c63d71a3403fd03b5d2816d2882f45c9594bbd70f881d987e0a00",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示主體仰躺、單腿伸直，另一髖屈曲外旋後足部跨過對側髖，helper hands 分別壓在膝與踝；128px 仍可辨識 partner-assisted lying glute stretch。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "主體圓頭、兩條分離的主臂（左上與左下）、雙腿和雙腳均可讀；上方僅有兩段 helper 前臂與手，沒有第二完整身體或額外腿。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "主體一側髖屈曲外旋、膝彎曲並跨過骨盆，另一髖膝伸直；肩肘腕與 helper 的膝踝接觸方向沒有反折或不可能關節角。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "此徒手伸展沒有器械；主體背部、骨盆與伸直腿的黑色輪廓均落在同一平面地面上，沒有浮動器材或斷裂連接。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "主體、地面接觸與兩組 helper hand contacts 都採一致的三分之四俯視投影，跨腿的深度關係由白色分隔線清楚表達。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素可追蹤地面穩定骨盆與伸直腿、主體向 helper 推腿，以及 helper 在工作膝與踝施加相反阻力的兩個接觸點。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線把跨腿、伸直腿、兩條主臂與軀幹分開；膝部與踝部 helper contact 沒有被主體吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、白色背景、少量白色分隔線與寬留白符合 owner style-only reference 的單色 pictogram 語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留仰躺輪廓、跨髖彎腿、伸直腿、兩個 helper contacts 與雙臂分離等核心識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素均無文字、標籤、邊框、漸層、陰影、彩色雜訊或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "跨髖且下腿橫向、helper 同時握膝踝的結構明確區別直腿 hamstring stretch、lying crossover 與一般 figure-four stretch。"
+    }
+  }
+}

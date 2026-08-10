@@ -1,0 +1,43 @@
+{
+  "id": "04-hang-snatch",
+  "slug": "hang-snatch",
+  "display_name_zh": "槓鈴-懸垂抓舉",
+  "exercise_en": "hang snatch",
+  "variant_en": "barbell hang snatch from the mid-thigh hang position",
+  "phase_en": "mid-thigh hang start immediately before the explosive snatch pull",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows a wide snatch grip, the bar at mid-thigh, hips hinged, soft knees, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both hands use a very wide overhand snatch grip with straight arms and the bar close to the mid-thighs",
+    "the hips hinge back with softly bent knees, neutral spine, and shoulders slightly ahead of the shaft",
+    "both feet stay flat beneath the bar and the wide grip leaves the hands far outside the shoulders",
+    "the body is loaded to extend the hips and knees into a vertical snatch pull rather than a curl"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell crosses continuously in front of the mid-thigh with both end plates visible in the same three-quarter view",
+    "both wide-grip hands connect to the shaft and the bar remains close to the legs with no rack or floor contact",
+    "the bar path is vertical toward an overhead catch and the wide grip is clearly wider than the shoulders"
+  ],
+  "load_path_en": "The bar load travels through the wide grips and straight arms into the shoulders while both feet, knees, and hips generate the vertical snatch pull.",
+  "must_show_en": [
+    "one loaded bar at mid-thigh with a markedly wide snatch grip",
+    "a neutral hinged start with both arms straight and both feet planted",
+    "a close vertical path preparing an overhead snatch"
+  ],
+  "must_not_show_en": [
+    "a shoulder-width clean grip, bar below the knees, a front-rack catch, a curl, or a deadlift lockout",
+    "narrow hands, rounded back, bar on the floor, disconnected plates, or floating feet",
+    "a cable, machine, bench, or extra limb"
+  ],
+  "confusion_set_en": [
+    "a hang clean",
+    "a high pull",
+    "a Romanian deadlift",
+    "a barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the mid-thigh hang snatch start: show the noticeably wide snatch grip, straight arms, bar close at mid-thigh, hips back, soft knees, neutral spine, and planted feet. Do not use a clean-width grip.",
+  "source_exercise_id": "Hang_Snatch"
+}

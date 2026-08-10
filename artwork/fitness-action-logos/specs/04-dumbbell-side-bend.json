@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-dumbbell-side-bend",
+  "slug": "dumbbell-side-bend",
+  "display_name_zh": "啞鈴-側彎",
+  "exercise_en": "dumbbell side bend",
+  "variant_en": "standing unilateral dumbbell side bend",
+  "phase_en": "bottom position with the torso laterally flexed to the right",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the left side that shows the rightward waist bend, both planted feet, the left-hand dumbbell, and the right hand bracing the waist",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the feet are planted shoulder-width apart with both knees softly extended and the pelvis level",
+    "the torso bends only at the waist toward the right while the head follows the neutral spine",
+    "the left arm hangs straight beside the left thigh and the right hand rests on the right waist",
+    "both legs remain straight and separate with no rotation or forward hinge"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in the left hand with the arm hanging vertically outside the left thigh",
+    "the right hand is empty and visibly placed on the waist to stabilize the trunk"
+  ],
+  "load_path_en": "The dumbbell loads the left hand and straight left arm, creates a lateral moment through the left shoulder and trunk, and the reaction is resisted by the braced hips and both planted feet on the floor.",
+  "must_show_en": [
+    "a clear rightward lateral flexion at the waist with the shoulders and hips still aligned front-to-back",
+    "the left-hand dumbbell hanging beside the left thigh",
+    "the right hand on the waist and both feet fully planted"
+  ],
+  "must_not_show_en": [
+    "a forward fold, squat, spinal twist, or leaning from the ankles",
+    "the dumbbell held overhead or in both hands",
+    "a missing foot, lifted heel, bent elbow curl, or an unsupported side plank"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell row",
+    "a dumbbell suitcase deadlift",
+    "an overhead side bend",
+    "a side plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bottom rightward bend only: keep the left dumbbell low beside the thigh and the right hand on the waist. Preserve a straight lower-body stance and avoid any forward hinge or rotation.",
+  "source_exercise_id": "Dumbbell_Side_Bend"
+}

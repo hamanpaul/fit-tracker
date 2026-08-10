@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-cross-body-crunch",
+  "source_exercise_id": "Cross-Body_Crunch",
+  "slug": "cross-body-crunch",
+  "display_name_zh": "徒手-跨體捲腹",
+  "exercise_en": "cross-body crunch",
+  "variant_en": "alternating diagonal bicycle-style crunch with one knee raised",
+  "phase_en": "right shoulder and elbow curled across toward the raised left knee while the opposite foot stays planted",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor view from the feet side that separates both hands behind the head, the raised left knee, the planted opposite foot, and the diagonal torso curl",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis remain supported by the floor except for the curled shoulder blades",
+    "the right shoulder and elbow rotate across the torso toward the left knee rather than lifting straight up",
+    "the left knee is drawn toward the left shoulder while the opposite knee stays bent with its foot planted"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor is the only support",
+    "both hands rest loosely behind the head with the elbows separated by white negative space",
+    "the body remains one connected floor-based silhouette with both lower legs readable"
+  ],
+  "load_path_en": "The floor supports the back and planted foot while the abdominal contraction rotates the shoulder across the midline toward the opposite knee without pulling on the neck.",
+  "must_show_en": [
+    "a clear diagonal right-elbow-to-left-knee relationship",
+    "both hands behind the head, one raised knee, and one planted foot",
+    "a curled and rotated shoulder with the lower back still on the floor"
+  ],
+  "must_not_show_en": [
+    "a straight-up standard crunch with both feet flat",
+    "a fully extended bicycle pose with no diagonal contact target",
+    "hands pulling the head, floating limbs, or a standing torso"
+  ],
+  "confusion_set_en": [
+    "a standard crunch",
+    "a bicycle kick without a crunch",
+    "a sit-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the right shoulder visibly cross the midline toward the left knee; keep the opposite foot planted and both hands behind the head so the alternating cross-body cue is unambiguous."
+}

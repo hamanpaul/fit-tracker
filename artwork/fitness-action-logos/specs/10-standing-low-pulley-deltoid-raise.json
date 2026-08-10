@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-low-pulley-deltoid-raise",
+  "source_exercise_id": "Standing_Low-Pulley_Deltoid_Raise",
+  "slug": "standing-low-pulley-deltoid-raise",
+  "display_name_zh": "纜繩-三角肌平舉(站姿低滑輪)",
+  "exercise_en": "standing low-pulley deltoid raise",
+  "variant_en": "one-arm across-body low-cable lateral raise",
+  "phase_en": "top shoulder-height raise with the working arm drawn across and out from the body",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one low pulley at the side, one taut cable crossing to the working hand, the working arm elevated to shoulder height, and the free hand holding the tower",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays erect with both feet shoulder-width apart",
+    "the working arm begins across the body and finishes out at shoulder height with a softly straight elbow",
+    "the free hand grips the machine frame for balance while the free shoulder stays low",
+    "the hips, knees, and ankles remain stationary without trunk rotation"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sends one continuous cable to a single handle in the working hand",
+    "the working hand and cable cross the body before the arm raises outward",
+    "the free hand contacts the low-pulley tower or frame and the machine stays grounded"
+  ],
+  "load_path_en": "The low pulley pulls through one cable into the working handle and lateral shoulder while the free hand and both feet stabilize the upright body against the tower.",
+  "must_show_en": [
+    "one low pulley, one handle, and one taut cable",
+    "one working arm elevated to shoulder height",
+    "the free hand visibly holding the tower",
+    "both feet and the upright no-rotation stance"
+  ],
+  "must_not_show_en": [
+    "two cables, a dumbbell pair, or a barbell",
+    "a cable chest fly or wood chop with trunk rotation",
+    "both arms raising together or a cable disconnected from the pulley",
+    "a seated, kneeling, or overhead posture"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell lateral raise",
+    "a standing cable chest fly",
+    "a standing cable wood chop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the low-pulley deltoid path explicit: one cable and one handle cross the body to one arm that finishes at shoulder height, while the free hand holds the tower. Keep the torso still and do not add a second weight."
+}

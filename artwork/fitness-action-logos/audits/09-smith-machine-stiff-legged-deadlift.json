@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-stiff-legged-deadlift.png",
+  "image_sha256": "9e8109a4366b92c7440a05700099489364a35437a239b73f94f32c5cad6bf158",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show a straight-backed bottom hip hinge with the bar over the feet, nearly straight knees, straight arms, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head aligned with the torso, straight back, both shoulders/arms/hands, both legs, and both planted feet are distinct without a missing hand or duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is near horizontal from a deep hip hinge, knees stay only slightly bent, and both straight arms descend to the bar in front of the shins."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse loaded bar with both ends sits between the two Smith rails at foot level; both hands grip it in front of the legs."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased three-quarter view keeps the hinged body, bar, both rails, plates, and floor contacts aligned in one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the low bar, the straight arms transmit it to the hinged shoulders and hips, and both planted feet anchor the posterior-chain hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the near-horizontal back, nearly straight knees, two arm-to-bar paths, both feet, and rail/bar path at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, white background, centered square composition, and consistent Smith equipment lines."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the deep hinge, low bar, straight arms, planted feet, and twin rails remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and Smith geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight-arm low-bar hinge and nearly straight knees distinguish this from a bent-over row, squat, upright torso, Romanian/conventional deadlift, or upper-back bar position."
+    }
+  }
+}

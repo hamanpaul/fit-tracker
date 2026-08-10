@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leverage-high-row.png",
+  "image_sha256": "e8308b6fb2b6e6aa6095f96faeb6cc702b20fc6d91636a085580b42aaf9e1090",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示近直立坐姿、膝墊壓住雙腿，雙肘向下向後、兩手把手收在上肋旁，左右外側各有槓桿配重，三秒內可辨識高划船。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右肩臂、雙手、雙腿與雙腳均完整可讀；左右肘部和兩個握把由白色間隔分開，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘屈曲並朝下後方靠近上肋，肩胛收回方向合理；髖膝坐姿屈曲且雙腳支撐，沒有手臂向頭頂伸直。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩個上方握把各自連續到左右樞軸、長槓桿和外側配重片，膝墊與座椅連成支撐結構，沒有纜線或滑輪。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "坐墊、膝墊、握把、上方樞軸、槓桿和左右配重採一致三分之四正面投影，人體與設備接觸方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手拉動上肋旁把手，力量沿各自槓臂與樞軸傳至外側配重和機架；膝墊、座椅與雙腳固定骨盆和身體。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線保留兩條上肢、下後肘路徑、膝墊與雙腿間隙，兩把手和兩側槓桿沒有互相融合。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與機械、白底、無陰影和留白比例符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍保留坐姿、橫向膝墊、雙肘下後拉、兩側槓桿與配重等高划船識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 像素無文字、直纜、滑輪、肩推把手、彩色像素、漸層或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "膝墊與兩側板載槓臂區別高位下拉和坐姿纜繩划船；把手收在上肋而非頭頂，亦不像肩推或等長划船。"
+    }
+  }
+}

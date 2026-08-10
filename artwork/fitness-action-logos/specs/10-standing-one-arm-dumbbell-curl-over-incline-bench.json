@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-one-arm-dumbbell-curl-over-incline-bench",
+  "source_exercise_id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+  "slug": "standing-one-arm-dumbbell-curl-over-incline-bench",
+  "display_name_zh": "啞鈴-上斜凳彎舉(站姿單手)",
+  "exercise_en": "standing one-arm dumbbell curl over incline bench",
+  "variant_en": "standing chest-supported one-arm incline-bench curl",
+  "phase_en": "top contraction with one dumbbell curled while the working arm rests over the incline bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the standing torso and chest pressed to an incline bench, one wide support foot stance, one hand on the bench, and the working dumbbell curled near the shoulder",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest and torso lean against the upper surface of an incline bench while the feet remain wide and planted",
+    "the working upper arm rests along the bench edge and stays stationary",
+    "the working elbow flexes to curl one dumbbell toward the shoulder",
+    "the free hand contacts the side or corner of the bench for balance"
+  ],
+  "equipment_cues_en": [
+    "one inclined bench has a sloped chest-support surface and stable floor legs",
+    "exactly one dumbbell is held by the working hand over the bench",
+    "the free hand contacts the bench and the working arm is supported by its edge"
+  ],
+  "load_path_en": "The bench supports the chest and working upper arm while the single dumbbell loads the working hand and forearm through the fixed elbow; the wide stance and free hand stabilize the body.",
+  "must_show_en": [
+    "one standing body pressed against a clearly sloped incline bench",
+    "one dumbbell and one curled working arm over the bench",
+    "the free hand on the bench and both wide planted feet",
+    "a supported curl rather than an unsupported upright curl"
+  ],
+  "must_not_show_en": [
+    "a seated preacher curl or a flat bench",
+    "two dumbbells, a cable, or a barbell",
+    "the chest floating away from the incline support",
+    "a standing concentration curl without a bench or a rowing posture"
+  ],
+  "confusion_set_en": [
+    "a standing concentration dumbbell curl",
+    "a seated preacher curl",
+    "a standing one-arm dumbbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the incline-bench topology unmistakable: the standing chest leans against the sloped bench, the free hand grips its side, one working upper arm rests over the edge, and exactly one dumbbell curls near the shoulder. Do not make it seated or unsupported."
+}

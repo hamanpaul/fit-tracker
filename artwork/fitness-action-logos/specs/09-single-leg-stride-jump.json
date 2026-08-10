@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-stride-jump",
+  "slug": "single-leg-stride-jump",
+  "source_exercise_id": "Single-Leg_Stride_Jump",
+  "source_index": 45,
+  "batch": 9,
+  "display_name_zh": "跨步跳(單腿)",
+  "exercise_en": "single-leg stride jump",
+  "variant_en": "airborne single-leg stride jump from a box",
+  "phase_en": "top of the airborne upward drive after pushing from the box with the opposite knee lifted high",
+  "view_family": "side",
+  "view_description_en": "a pure side view showing a low box below the takeoff line, the subject airborne above it, the inside leg extending down toward the box, the opposite knee driving forward and up, and both arms swinging upward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the inside leg has just pushed away from the box and extends below the pelvis toward the takeoff edge",
+    "the opposite knee drives sharply upward in front of the torso while both feet are briefly airborne",
+    "both arms swing upward to add vertical momentum",
+    "the head and chest stay lifted in a single-leg stride line rather than folding over"
+  ],
+  "equipment_cues_en": [
+    "one low rectangular box sits below and slightly behind the airborne subject with a readable top plane and no second obstacle"
+  ],
+  "load_path_en": "The inside leg pushes through the box top to launch the body upward, while the opposite knee and arms drive the airborne stride before the same inside leg returns to the box.",
+  "must_show_en": [
+    "one low box below the takeoff line",
+    "both feet briefly airborne with one leg reaching back toward the box",
+    "the opposite knee visibly driven high",
+    "both arms swinging upward during the single-leg takeoff"
+  ],
+  "must_not_show_en": [
+    "both feet landing or pushing from the box together",
+    "a static step-up with the free foot on the floor",
+    "a two-foot box jump, broad jump, or vertical tuck jump",
+    "a hurdle, barbell, or second box"
+  ],
+  "confusion_set_en": [
+    "a two-foot box jump",
+    "a single-leg box push-off",
+    "a high-knee jump"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the airborne stride immediately after the inside foot pushes from the box: both feet are off the floor, the opposite knee is high, the inside leg reaches back toward the box, and both arms swing upward. Keep one box visible so this is a stride jump rather than a static step-up or two-foot box jump."
+}

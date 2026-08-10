@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a triceps pushdown, specifically the standing high-pulley straight-bar triceps pushdown.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom lockout with the straight bar touching the front of the thighs and both elbows fully extended from a three-quarter front view that keeps the high pulley, straight bar, close upper arms, and bar-to-thigh contact readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright with only a slight forward inclination and both feet planted, both upper arms stay close to the ribs and nearly perpendicular to the floor, and both elbows are straight at the bottom while the shoulders remain down and still. Equipment geometry: a high pulley feeds one continuous cable into a straight or slightly angled bar, both hands use an overhand shoulder-width grip on the single bar, and the bar is horizontal at the front of the thighs with no rope or V-shaped attachment. Load and contact path: High-pulley tension travels through the single cable and straight bar into both hands and extending elbows; the planted feet and upright torso stabilize the force.
+
+Identity cues that must remain visible: one straight bar held at the front of both thighs, both elbows locked below close, stationary upper arms, and a continuous cable rising from the bar to a visible high pulley. The icon must be recognizable as a triceps pushdown within three seconds and must not be confused with a rope triceps pushdown, a V-bar triceps pushdown, and a straight-arm cable pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a rope with two separated ends or a V-shaped handle, the bar pulled away from the thighs by a row or a straight-arm pulldown, and a cable that disappears through the body or a disconnected bar; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the single straight bar and its overhand hands unmistakable; keep the cable taut and visibly connected to the high pulley above the frame.

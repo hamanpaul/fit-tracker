@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Shrugs",
+  "id": "02-cable-shrugs",
+  "slug": "cable-shrugs",
+  "display_name_zh": "纜繩-聳肩",
+  "exercise_en": "cable shrugs",
+  "variant_en": "standing low-pulley straight-bar shrug",
+  "phase_en": "top contraction with the shoulders elevated and both arms still straight",
+  "view_family": "side",
+  "view_description_en": "a coherent three-quarter-side view of the upright athlete, low pulley, straight bar, and elevated shoulders",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete stands erect close to the low pulley with both feet planted",
+    "both arms remain straight and extend forward to the bar",
+    "both shoulders elevate toward the ears without elbow flexion",
+    "the head and torso remain upright while only the shoulders move"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sits in front of the standing athlete",
+    "one taut cable connects the pulley to one straight bar",
+    "both hands use a shoulder-width or slightly wider overhand grip on the same bar",
+    "the bar remains in front of the body and the cable stays clear of the legs"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and straight bar through both overhand hands and straight arms into the elevated shoulders, while both feet support the upright body.",
+  "must_show_en": [
+    "both hands on one straight bar in an overhand grip",
+    "both arms straight and the shoulders visibly raised toward the ears",
+    "one connected low-pulley cable in front of the body",
+    "both feet planted and torso erect"
+  ],
+  "must_not_show_en": [
+    "a barbell shrug without a cable",
+    "an upright row or biceps curl with bent elbows",
+    "shoulder blades pulled back as a row, disconnected bar or cable, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a barbell shrug",
+    "an upright row",
+    "a cable biceps curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both elbows locked and the straight bar in front of the body while the shoulders rise toward the ears on one low-pulley cable; do not turn it into a row."
+}

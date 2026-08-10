@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-hip-extension-with-bands.png",
+  "image_sha256": "cd4b0228eb1ef59597f2df6fb31f57a357326e6a247c01ce3a217f7becd78b8e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:30+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show an upright athlete holding a low post while one straight leg extends behind against a taut ankle band and the other foot stays planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The figure has a round head, torso, two arms reaching the post, a straight rear leg with ankle, and a separate planted stance leg and foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The stance knee is stable, the rear knee remains straight, and the hip extension line is mechanically coherent from pelvis through ankle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous band runs from the low post anchor ring to the rear ankle, while the vertical post and base remain one connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-biased body, post, floor base, band anchor, and ankle contact share one consistent projection with no cable crossing the torso."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the post, the stance foot contacts the floor, and the taut band visibly resists the straight rear ankle."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The rear leg and band are separated from the planted leg; both arms remain visible around the post with a white cut at the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image is a centered black rounded pictogram on white with no shading; foreground ratio is 0.1067 and colorfulness ratio is 0.0000."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the post, two-hand support, planted stance foot, straight rear leg, and diagonal band."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG has clean white corners, no letters or watermark, no colored pixels, and a continuous band/post silhouette; corner background ratio is 1.0000."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight rear leg, low ankle-to-post band, and forward-facing two-hand support distinguish this from banded hip flexion, a bent-knee kickback, or a seated machine exercise."
+    }
+  }
+}

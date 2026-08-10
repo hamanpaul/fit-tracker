@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a weighted crunches, specifically the supine medicine-ball crunch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top crunch with the shoulders lifted from the floor, lower back grounded, knees bent, feet planted, and the medicine ball held at the chest from a clear side view that separates the floor mat, grounded lower back, curled shoulders, bent knees, planted feet, and medicine ball at the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the figure lies supine with the lower back and pelvis on the mat while the shoulders curl upward, both knees stay bent with both feet flat on the floor and the hips remain grounded, and both hands hold one round medicine ball against the chest without extending it overhead. Equipment geometry: one plain mat supports the lower back and pelvis with no bench, cable, or machine, one medicine ball is centered between both hands at the chest and follows the curled torso, and both feet contact the floor beyond the bent knees. Load and contact path: The mat and feet support the supine base while the abdominal curl lifts the shoulders and the medicine ball adds load through both hands at the chest.
+
+Identity cues that must remain visible: a grounded lower back with shoulders visibly lifted in a short crunch, both knees bent and both feet planted on the floor, and one medicine ball held at the chest by both hands. The icon must be recognizable as a weighted crunches within three seconds and must not be confused with a bodyweight crunch, a weighted sit-up, and a medicine-ball Russian twist.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a full sit-up with the torso vertical, leg raise, reverse crunch, or Russian twist, the lower back lifting from the mat, a barbell, or the medicine ball floating away from both hands, and straight legs, a bench, or a cable machine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the movement short with the lower back grounded and the medicine ball pressed to the chest; do not turn the crunch into a full sit-up.

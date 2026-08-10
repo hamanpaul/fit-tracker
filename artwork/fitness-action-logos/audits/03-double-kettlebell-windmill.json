@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-kettlebell-windmill.png",
+  "image_sha256": "b75fca9fa077e4a4a3b91427277e38185b6fd1e4e0efb60fdb4fe870b4382a2f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The side-hinged figure has one kettlebell locked overhead while the opposite hand reaches a second kettlebell near the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms and hands, two legs, and two feet with no duplicate or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso hinges laterally with a long line, the legs remain mostly straight and turned, and the overhead shoulder and reaching elbow are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct kettlebells occupy separate overhead and floor positions; each handle visibly connects to one hand and the lower bell meets the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side body, two kettlebells, turned feet, floor, and lateral hinge use one consistent side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor, the overhead arm stabilizes the upper bell, and the opposite hand controls the floor bell through the side hinge."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve the overhead arm, reaching arm and handle, both legs, shoes, and both bell bodies despite the bent posture."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black pictogram, featureless head, restrained white separation, white background, square frame, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead-versus-floor bell heights, lateral hinge, reaching hand, and two planted feet remain distinct."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG contains no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating bell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two bells at distinct heights and the lateral hinge distinguish this from a single-bell windmill, Turkish get-up, or dumbbell side bend."
+    }
+  },
+  "reviewer_type": "vision-audit"
+}

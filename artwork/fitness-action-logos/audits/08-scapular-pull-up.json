@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-scapular-pull-up.png",
+  "image_sha256": "c3049f83c8af2d1ab3440913d8476281f3650a296e86365e3122fc2a1bd690f7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c3049f83c8af2d1ab3440913d8476281f3650a296e86365e3122fc2a1bd690f7",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the athlete hangs from a straight bar with both overhand hands and straight elbows, feet suspended, shoulders slightly elevated/depressed through the scapulae, and the chin remaining below the bar with a clear head/bar gap."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "12d55dbaef47ed04c4a1327c41e8c5d2ebeeb69b223f10d0ca769dd9c87f5f7c",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: bar/uprights, two hand contacts, straight arms, suspended feet, and the small shoulder-driven body lift remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a scapular pull-up phase: the body hangs from the bar while the shoulders move through a small lift/depression and the elbows remain straight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head/torso has two straight arms, two overhand hand contacts, two legs, and two suspended feet without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Wrists align over the bar, elbows stay extended, shoulders visibly drive the small body elevation, and hips/knees/ankles form a coherent hanging line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One horizontal bar is continuous between two uprights and both hands contact its upper surface; no cable, rack break, or extra support appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The bar, uprights, front-facing hanging athlete, hand contacts, and suspended feet share one consistent gym perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight travels through both hands and straight arms into the bar while both feet remain suspended and clear of the uprights or floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar remains above the head with a clear gap, does not pass through the neck, and both hands, straight elbows, shoulders, and feet remain distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Bold black silhouette and simplified bar/uprights, restrained white separators, plain square canvas, and centered framing match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar, overhand grips, straight elbows, suspended body, and slight shoulder-driven lift remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, bar-through-head artifact, broken uprights, extra limb, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight elbows with a small shoulder lift and chin below the bar distinguish this from a full pull-up, chin-up, or passive dead hang."
+    }
+  }
+}

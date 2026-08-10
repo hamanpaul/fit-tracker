@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-face-pull.png",
+  "image_sha256": "eefa28ad78718a124c73e50a50773a9a4b1065fe32ee4d9da8beaf987ac2703a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing high-pulley rope face pull at top contraction: both rope ends are beside the face and both elbows are raised wide."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both raised upper arms, both flexed forearms and hands, both legs, and both planted feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both upper arms are approximately horizontal with elbows pointing outward, both elbows are flexed, both hands draw the rope toward the cheeks, and the torso stays upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley connects through one continuous cable to the rope center, which splits into two ends continuously connected to both hands; the machine frame stays behind the pulley."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front athlete, high pulley, diagonal cable, split rope, face-side hand positions, machine frame, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension runs from the high pulley through the cable and rope into both hands and flexed elbows, then into the rear shoulders and upright torso while both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep both rope ends beside the face, the head clear of the cable, both elbows and hands distinct, and both feet separate from the background."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the high machine, diagonal cable, face-side split rope, wide elbows, upright figure, and planted feet remain identifiable as a face pull."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The split rope ends beside the face with high wide elbows and a high pulley distinguish this from a rear-delt fly, seated row, lat pulldown, or band face pull."
+    }
+  }
+}

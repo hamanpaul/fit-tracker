@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Box_Squat",
+  "id": "02-box-squat",
+  "slug": "box-squat",
+  "display_name_zh": "槓鈴-箱式深蹲",
+  "exercise_en": "box squat",
+  "variant_en": "barbell box squat to a parallel box",
+  "phase_en": "seated pause on the box at the chosen squat depth",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the back-loaded bar, box contact, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips are seated back onto the box with both knees flexed",
+    "the shins are nearly vertical and both feet remain planted",
+    "the torso stays braced with the chest and head facing forward",
+    "the knees and feet track outward in a stable wide squat stance"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell rests across the upper back behind the neck",
+    "both hands grip the same bar outside the shoulders",
+    "a sturdy box supports the hips at the chosen squat depth",
+    "matching plate stacks stay aligned on the transverse bar axis"
+  ],
+  "load_path_en": "The bar contacts the upper back and both hands stabilize it while the hips load the box, the torso transfers force through both flexed knees, and both planted feet press into the floor.",
+  "must_show_en": [
+    "the upper-back bar contact with both hands gripping",
+    "the hips visibly contacting the box in a paused squat",
+    "both near-vertical shins and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a bar passing through the head or neck or sitting in front rack",
+    "bouncing off the box or hovering above it",
+    "a missing box, missing leg, or one-legged appearance",
+    "a conventional free squat with no box support"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a bench squat",
+    "a barbell deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the paused hip-to-box contact unmistakable while keeping the bar across the upper back, both hands, both feet, and both plate stacks in one coherent three-quarter perspective."
+}

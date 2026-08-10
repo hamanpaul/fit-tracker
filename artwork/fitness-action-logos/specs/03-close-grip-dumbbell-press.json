@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-dumbbell-press",
+  "source_exercise_id": "Close-Grip_Dumbbell_Press",
+  "slug": "close-grip-dumbbell-press",
+  "display_name_zh": "啞鈴-推舉(窄握)",
+  "exercise_en": "close-grip dumbbell press",
+  "variant_en": "two-hand single-dumbbell press from a perpendicular bench setup",
+  "phase_en": "the bottom position with one dumbbell lowered to the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the shoulders supported across the bench, hips below it, bent legs, and the single dumbbell at the chest",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "only the shoulders and upper back contact the bench while the hips remain below its edge",
+    "both knees are bent and both feet are firmly planted on the floor",
+    "both elbows flex beside the torso as the chest receives the dumbbell"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held vertically with both palms pressing against the underside of its sides",
+    "both hands share the same single implement rather than holding two dumbbells",
+    "the flat bench supports the shoulders perpendicular to the lifter's body"
+  ],
+  "load_path_en": "Both palms and forearms guide one dumbbell into the chest while the shoulders brace on the bench and both planted feet stabilize the hips below the bench.",
+  "must_show_en": [
+    "one single dumbbell held by both hands at the chest",
+    "the perpendicular bench contact under the shoulders with hips below it",
+    "both bent knees and both feet on the floor"
+  ],
+  "must_not_show_en": [
+    "two separate dumbbells or a barbell",
+    "the entire back lying flat along the bench",
+    "a skull-crusher path behind the head or a floating hip"
+  ],
+  "confusion_set_en": [
+    "a standard dumbbell bench press",
+    "a dumbbell pullover",
+    "a close-grip barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the one-dumbbell, two-hand grip unmistakable and show the unusual perpendicular setup: shoulders on the bench, hips below its edge, and feet planted."
+}

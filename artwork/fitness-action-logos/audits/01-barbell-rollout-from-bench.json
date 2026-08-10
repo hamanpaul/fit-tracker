@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a low extended barbell rollout with both knees supported on the top of a bench, the straight arms reaching far forward, and the abdomen held off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, extended torso, both arms and hands, both thighs and trailing lower legs, and complete bench-supported lower body are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain on the bench, the trunk forms a low braced line, shoulders reach forward, and both elbows stay straight over the bar axle."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single loaded barbell rests on the floor beyond the bench with both hands on the same axle and two matching plate-and-sleeve ends aligned across the floor."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front side-biased body, bench, floor bar, plates, arms, and supports use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands transmit the rollout load into the straight arms and shoulders while both knees contact the bench; the bar is far ahead on its plates and not attached to the bench or torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours reveal both bench-top knee contacts, the low abdomen-off-floor line, both straight arms, hand grips, axle, plates, and bench frame."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the bold rounded black pictogram, restrained white separators, plain white background, square canvas, and generous safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bench-supported knees, low extended trunk, straight reaching arms, and bar far ahead remain recognizable as a bench rollout."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, high pike, knees on the floor, broken axle, missing plate, duplicated limb, or bar through the bench appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The knees-on-bench support and low extended body distinguish this from a floor-kneeling rollout, standing rollout, high pike, or straight-leg plank."
+    }
+  },
+  "image": "01-barbell-rollout-from-bench.png",
+  "image_sha256": "a5b6717d3cfe56b9fd5efce1f1f06e71234b3a6871aecec8bb65312986754eb5",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

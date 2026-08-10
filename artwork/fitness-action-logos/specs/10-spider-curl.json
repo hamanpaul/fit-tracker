@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-spider-curl",
+  "source_exercise_id": "Spider_Curl",
+  "slug": "spider-curl",
+  "display_name_zh": "EZ槓-蜘蛛彎舉",
+  "exercise_en": "EZ-bar spider curl",
+  "variant_en": "prone incline-bench curl with a supinated grip",
+  "phase_en": "top contraction with both forearms raised from the front of the incline pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the face-down torso, both upper arms on the pad, the bar, and both grounded feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the chest and stomach press against the front face of an incline preacher pad at about forty-five degrees",
+    "both upper arms rest on the pad with the elbows fixed near its edge",
+    "both elbows are flexed at the top while the feet stay planted on the floor",
+    "the neck remains neutral and clear of the bar"
+  ],
+  "equipment_cues_en": [
+    "both hands use a supinated grip on the same EZ-curl bar at about shoulder width",
+    "the bar is raised below the chest with both forearms visible above the pad",
+    "the incline bench and its arm-support pad carry the upper arms and torso"
+  ],
+  "load_path_en": "The EZ bar loads both supinated hands and forearms, the elbows pivot while both upper arms stay supported on the pad, and the torso and feet brace against the bench and floor.",
+  "must_show_en": [
+    "the face-down torso pressed against the front of the incline pad",
+    "both upper arms and elbows resting on the pad",
+    "both hands gripping the raised EZ bar",
+    "both feet contacting the floor"
+  ],
+  "must_not_show_en": [
+    "a seated preacher-curl position behind the pad",
+    "a standing curl or a bar passing through the face",
+    "elbows lifted off the pad",
+    "a missing hand, foot, or disconnected bar"
+  ],
+  "confusion_set_en": [
+    "a seated preacher curl",
+    "an incline dumbbell curl",
+    "a standing barbell curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the athlete face-down over the front of an incline pad, not seated behind a preacher pad; keep both elbows supported and the EZ bar below the chest."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hip-extension-with-bands",
+  "source_exercise_id": "Hip_Extension_with_Bands",
+  "slug": "hip-extension-with-bands",
+  "display_name_zh": "彈力帶-髖伸展(彈力帶)",
+  "exercise_en": "hip extension with bands",
+  "variant_en": "standing single-leg banded hip extension facing the anchor",
+  "phase_en": "end of the extension with the resisted leg straight and moved behind the body",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front-side view that shows the athlete facing the post, both hands on the post, and the band running to the rear ankle",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with the head and chest lifted",
+    "one stance foot is planted while the opposite straight leg extends behind",
+    "both hands hold the post for balance without leaning the torso"
+  ],
+  "equipment_cues_en": [
+    "a low post anchor is in front of the athlete",
+    "a continuous resistance band runs from the low post to one ankle",
+    "the band is taut along the rearward leg path"
+  ],
+  "load_path_en": "The low post anchors the band, the taut band resists the rear ankle, and the hip extends while the stance foot and both hands on the post stabilize the body.",
+  "must_show_en": [
+    "both hands contacting the stabilizing post",
+    "a taut band connected from the low anchor to the rear ankle",
+    "a straight resisted leg clearly behind the planted stance leg"
+  ],
+  "must_not_show_en": [
+    "a band disconnected from the post or ankle",
+    "a bent-knee donkey kick or a forward leg raise",
+    "a leaning torso, seated body, or band wrapped around the thighs"
+  ],
+  "confusion_set_en": [
+    "a banded glute kickback",
+    "a banded hip flexion",
+    "a standing cable kickback"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the athlete facing the low post and make the straight rear leg and taut ankle-to-post band the unmistakable identity cues."
+}

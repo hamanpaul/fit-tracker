@@ -1,0 +1,43 @@
+{
+  "id": "04-hammer-curls",
+  "slug": "hammer-curls",
+  "display_name_zh": "啞鈴-槌式彎舉",
+  "exercise_en": "hammer curls",
+  "variant_en": "standing bilateral neutral-grip dumbbell curl at the top",
+  "phase_en": "top contraction with both dumbbells near the front shoulders and palms facing inward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front standing view that shows two separate dumbbells, neutral wrists, flexed elbows, an upright torso, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both elbows stay close to the ribs while both forearms flex upward with the thumbs facing the shoulders",
+    "the torso remains tall and still with the head above the hips and no shoulder swing",
+    "both wrists stay neutral with the palms facing inward toward each other",
+    "both feet remain planted shoulder-width apart with the knees softly unlocked"
+  ],
+  "equipment_cues_en": [
+    "one compact dumbbell connects continuously to each hand with separate handles and matching weight blocks",
+    "both dumbbells finish near the front shoulders at the same height without touching the neck or torso",
+    "no barbell, cable, plate, or alternating down arm is present"
+  ],
+  "load_path_en": "Each dumbbell load travels through one neutral hand, wrist, flexed elbow, and biceps while both feet and the still torso resist sway.",
+  "must_show_en": [
+    "two separate dumbbells held in neutral grips",
+    "both elbows flexed close to the ribs with weights near the shoulders",
+    "an upright torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "an alternating curl, palms-up supinated curl, barbell curl, lateral raise, or shoulder press",
+    "a swinging torso, wrists bent backward, merged dumbbells, or a missing hand",
+    "a cable, preacher bench, or extra limb"
+  ],
+  "confusion_set_en": [
+    "a dumbbell biceps curl",
+    "a barbell curl",
+    "a front raise",
+    "a shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bilateral hammer-curl top: both separate dumbbells are near the shoulders, both palms face inward, elbows stay pinned beside the ribs, and the torso and feet stay still. Do not rotate the palms upward.",
+  "source_exercise_id": "Hammer_Curls"
+}

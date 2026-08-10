@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chain_Handle_Extension",
+  "id": "02-chain-handle-extension",
+  "slug": "chain-handle-extension",
+  "display_name_zh": "鐵鏈把手伸展",
+  "exercise_en": "chain handle extension",
+  "variant_en": "supine two-handle chain triceps extension on a flat bench",
+  "phase_en": "top lockout with both elbows extended vertically and the chain handles held above the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the supine athlete, flat bench, two overhead handles, and two hanging chain loads",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies supine with the head, upper back, and hips supported by one flat bench",
+    "both upper arms point vertically with the elbows held still and both forearms extend to lockout",
+    "both hands use a pronated grip on separate cable handle attachments above the chest",
+    "both feet remain planted on the floor while the trunk stays supported"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the supine body",
+    "two separate cable handle attachments are held by the hands above the chest",
+    "one chain is clipped at its middle to each handle so two chain lengths hang downward beside the bench",
+    "the chains remain separate from the head, neck, torso, and bench structure"
+  ],
+  "load_path_en": "Each hand transfers the chain load through a fixed upper arm and extending elbow while the bench supports the torso and both planted feet stabilize the position.",
+  "must_show_en": [
+    "a flat bench with the athlete lying on it",
+    "both hands gripping separate handles with both elbows pointing upward",
+    "two visibly separate chains attached to the handles and hanging toward the floor",
+    "both feet planted and the arms reaching a clear overhead lockout"
+  ],
+  "must_not_show_en": [
+    "a barbell, dumbbell, or single-handle skull crusher replacing the two chain handles",
+    "a chain or handle passing through the head, neck, chest, or elbow",
+    "chains disconnected from the hands, a floating body, or missing bench support",
+    "a bench press with the elbows flared wide or the hands at the abdomen"
+  ],
+  "confusion_set_en": [
+    "a dumbbell lying triceps extension",
+    "a barbell skull crusher",
+    "a cable triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two separate chain-handle loads unmistakable: both hands hold distinct pronated handles above the chest, each handle carries a centered hanging chain, and the elbows remain vertical at the lockout."
+}

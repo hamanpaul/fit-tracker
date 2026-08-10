@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-lying-groin-stretch.png",
+  "image_sha256": "27d74294bdd2cf72b9c79784b74c1e2beb8bb5752b83c9a4db8a608f39f5c66a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a right-side-lying subject with the head supported, the lower knee bent forward, and the opposite leg held straight upward toward the shoulder, identifying a side-lying groin stretch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, supported right arm, guiding left arm, bent lower leg, straight raised leg, and their feet are all represented without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lower right knee is flexed in front for anchoring, the raised left knee stays straight, and the guiding hand reaches the raised leg through a plausible shoulder-to-wrist path."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the floor supports the right side, pelvis, and bent lower leg as specified."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, floor contact, head support, and raised leg are rendered in a single pure side projection with no conflicting equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The right side and bent knee visibly anchor the body on the floor while the left hand guides the straight raised leg toward the shoulder."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the raised leg, guiding hand, head, supporting arm, lower knee, and floor contact at full size and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the series bold rounded black silhouette, featureless head, white separation, white background, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the side-lying base, one bent lower leg, one straight vertical raised leg, and supported head remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black-and-white geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side-lying anchor, bent front knee, head support, and hand-guided straight raised leg distinguish this from a side leg raise or supine groin stretch."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-crunch.png",
+  "image_sha256": "c3bbb88e37990acaf5596466003ee1267033088b3f8d30bfc7a46005786101e2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a kneeling figure with the torso curled forward, both arms reaching to the rope, and the hips held behind the planted knees; the 128px review still reads as a kneeling cable crunch."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original image shows one round head, a coherent curled torso, two arms and hands, and two bent lower-leg contours with no duplicated or missing major body segment; the 128px silhouette remains intact."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The waist is visibly flexed, elbows are bent toward the thighs, hips stay back, and the two bent leg contours form a mechanically coherent kneeling base in the original pixels."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One high pulley feeds one continuous taut cable into one central connector, which visibly branches into two braided rope ends; there are no independent twin cables or separate handles."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The kneeling figure, cable station, pulley, connector, and rope branches share one consistent three-quarter-front pictogram perspective with open spacing around the figure."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The cable remains continuous from the pulley to the center connector, both rope ends visibly meet the hands, and both bent knee/lower-leg contacts visibly meet the floor in the original render."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The central connector and two braided rope branches remain separated from the round head and arms; the elbows, curled torso, and kneeling base are readable without merged equipment."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original pixels use the approved rounded black silhouette, restrained white separation, plain white background, square canvas, and generous margins consistent with the series reference."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the overhead pulley, single cable, central rope junction, two rope ends, curled figure, and kneeling base remain legible as one exercise icon."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, labels, color, gradients, shadows, watermark, malformed glyph, disconnected cable, or stray duplicate equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one-cable-to-central-rope-junction topology, two braided rope ends, forward abdominal curl, and planted kneeling base distinguish this from a twin-handle pulldown, decline sit-up, or BOSU variation."
+    }
+  }
+}

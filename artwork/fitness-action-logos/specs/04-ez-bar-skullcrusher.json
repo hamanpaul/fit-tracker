@@ -1,0 +1,43 @@
+{
+  "id": "04-ez-bar-skullcrusher",
+  "slug": "ez-bar-skullcrusher",
+  "display_name_zh": "EZ槓-三頭碎顱式",
+  "exercise_en": "EZ-bar skullcrusher",
+  "variant_en": "supine close-grip EZ-bar triceps extension on a flat bench",
+  "phase_en": "bottom position with the EZ bar hovering just above the forehead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front foot-end view that shows the flat bench, head and upper back supported, both feet planted, both tucked elbows, two separated close-grip hands, and both plate ends of one continuous EZ bar above the forehead",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, upper back, and pelvis rest on one flat bench while both feet stay planted on the floor beyond the bench",
+    "both upper arms remain nearly vertical with both elbows tucked close to the body and flexed toward the forehead",
+    "both forearms angle back from the elbows toward the forehead while both wrists stay stacked over two clearly separated close-grip hands",
+    "the face and head remain below the bar with a clear gap while the torso stays supported and neutral on the bench"
+  ],
+  "equipment_cues_en": [
+    "one continuous curved EZ bar spans across both hands with a readable zig-zag shaft and matching plate assemblies at both left and right ends",
+    "both hands grip the central shaft close together but remain visibly separate, with the bar crossing the full image rather than becoming one dumbbell",
+    "the bar hovers directly above the forehead without touching the head, and the flat bench supports the body"
+  ],
+  "load_path_en": "Both EZ-bar plate loads travel through the continuous curved shaft into the two separated close-grip hands and wrists, through the flexed elbows and stationary upper arms into the supported shoulders and torso, while both planted feet stabilize the floor.",
+  "must_show_en": [
+    "a flat-bench supine body with both feet planted and the head and upper back supported",
+    "two clearly separated close-grip hands on one continuous EZ bar with both plate ends visible",
+    "both elbows tucked and upper arms near vertical while the bar hovers just above the forehead"
+  ],
+  "must_not_show_en": [
+    "a one-sided bar, missing second plate end, short dumbbell, or a single-hand extension",
+    "the bar touching or crossing the forehead, face, neck, or head, or elbows flaring wide like a bench press",
+    "a pure side silhouette, standing extension, pullover, floating feet, or extra limbs"
+  ],
+  "confusion_set_en": [
+    "a close-grip EZ-bar bench press",
+    "a dumbbell skullcrusher",
+    "a lying dumbbell pullover",
+    "a standing overhead triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a three-quarter-front foot-end view. Freeze the bottom skullcrusher: lie on a flat bench with both feet planted, keep both upper arms near vertical and both elbows tucked, separate both close-grip hands on one continuous EZ bar, show the full shaft with matching plate ends on both sides, and stop the bar just above the forehead without contact. Never render a one-sided dumbbell or pure side view.",
+  "source_exercise_id": "EZ-Bar_Skullcrusher"
+}

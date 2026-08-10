@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-incline-bench-press.png",
+  "image_sha256": "938cda831804a0479b58f9a9407eb04186c54c7fd9e4beb38027fa4ee0270b90",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show a supported incline bench, wide two-hand grip, and one guided bar lowered to the upper chest with both elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, and both planted feet are connected and visible without extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The upper chest is elevated by the incline, both elbows flex down from the bar, and both knees and ankles end in stable planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar with both plates is constrained between two vertical Smith rails above a connected incline bench and is gripped by both hands."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The foot-side three-quarter body, incline pad, bar, plates, feet, and Smith rails share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the upper-chest bar, both flexed elbows carry the load into the chest and shoulders, the back and pelvis contact the incline pad, and both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, forearms, elbows, chest, incline bench, thighs, and feet distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The bold rounded black silhouette, featureless head, restrained white cuts, square composition, and plain white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline angle, upper-chest bar, flexed elbows, rails, and planted feet remain recognizable as an incline press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels show clean black and white geometry with no text, color, gradient, shadow, watermark, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The incline angle, upper-chest bar, wide grip, flexed elbows, and Smith rails distinguish this from flat, decline, shoulder raise, and free-bar incline presses."
+    }
+  }
+}

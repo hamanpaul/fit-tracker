@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-gorilla-chin-crunch.png",
+  "image_sha256": "224a10a4d7fb48f849bd84761cce661a730e6023c34332b866395c76c930882a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a hanging underhand chin position with the chin above the bar and both knees pulled toward the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both bent legs, and both airborne feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex toward the ribs, shoulders hang from the bar, hips and knees flex into the crunch, and ankles stay off the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight horizontal bar runs continuously through both underhand hands with visible ends and no second apparatus."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front suspended body and horizontal bar use consistent depth, scale, and orientation."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands grip the bar, shoulders and trunk suspend the body, and both knees travel toward the chest with feet airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts retain both hands, the bar shaft, chin clearance, bent knees, and separate lower-leg contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the monochrome silhouette language with rounded limbs, bar, and clean square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the underhand bar grip, chin-over-bar height, tucked knees, and airborne feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show only crisp black and white shapes with no text, watermark, color, gradient, or malformed limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chin above the underhand bar plus the simultaneous tucked-knee crunch distinguishes this from a passive chin-up or hanging leg raise."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-spider-crawl.png",
+  "image_sha256": "bcff9ab24444da9b6dac9ef42cea120429ade5da02ef4da027a4b0f90b5e51c1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show a low nearly horizontal crawl with both hands supporting the front, one knee opened forward toward its same-side elbow, and the opposite leg extended long; it reads as a spider crawl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two separate arms and hand contacts, one forward bent leg, one extended leg, and two readable foot endpoints; no extra limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent near the support angle, the forward hip and knee fold toward the elbow, the opposite hip stays extended, and both ankles connect coherently to the feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the only support contacts are the two hands and toes of the grounded foot, while the forward foot remains lifted on the moving leg."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low body, hands, legs, and floor contact endpoints share one coherent three-quarter side-front projection without any inserted equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight visibly travels through both planted hands and the extended leg's grounded toes; the forward knee approaches the elbow without becoming a floor support."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts preserve the forward knee-to-elbow path, the long opposite leg, both hand shapes, and both foot endpoints despite the low overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style's bold rounded black silhouette, featureless round head, restrained white separation, plain white background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the low plank line, two hand contacts, forward knee, long opposite leg, and two feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows clean monochrome body shapes with no text, border, gradient, shadow, stray marks, malformed glyphs, or floating limb segments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The low horizontal body, bent support arms, one externally rotated knee toward the same-side elbow, and opposite long leg distinguish it from a high-hip bear crawl, mountain climber, or static plank knee-to-elbow."
+    }
+  }
+}

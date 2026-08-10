@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-jackknife.png",
+  "image_sha256": "2919e3412a5c3b2af741f54faf9e31f242c5ff9c952f9e99d64741635805b73e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a one-hand side-supported body with the upper thigh folded sharply upward toward the bent upper arm/elbow while the lower leg remains extended."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, a floor-support arm and a separate top arm, two legs with one sharply flexed knee, and both feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The lower arm is straight under the shoulder, the top arm bends overhead, the upper knee closes toward that top elbow, and the lower leg stays long."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; one hand and the lower foot provide the readable floor support points."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side body, single hand support, bent upper limb/leg pair, extended lower leg, and floor share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight travels through the planted hand and lower foot while the lateral trunk contracts to close the upper knee toward the upper elbow."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the support arm, top arm, near knee/elbow closure, lower leg, torso, and head readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels use the owner reference's bold black rounded silhouette, featureless head, restrained white cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the one-hand side support, tucked upper knee, top elbow, and extended lower leg remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The render contains clean monochrome geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The tight upper knee-to-elbow closure and separate extended lower leg distinguish this from a static side bridge, hip lift, and seated side knee raise."
+    }
+  }
+}

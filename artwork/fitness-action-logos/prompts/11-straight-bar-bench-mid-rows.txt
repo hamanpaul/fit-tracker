@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a straight bar bench mid rows, specifically the standing-on-bench overhand barbell row.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the straight bar pulled to the mid-abdomen from a side-biased three-quarter front view showing both feet on the bench, the hip hinge, and the bar at the torso. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet stand on the flat bench behind the bar with knees softly bent, the hips hinge back and the torso stays near horizontal with a neutral spine, and both elbows flex and travel behind the torso at the top of the row. Equipment geometry: both hands grip one loaded straight barbell at the mid-abdomen, the flat bench is directly beneath both planted feet and remains fixed, and matching plate stacks stay aligned on the bar axis beyond the hands. Load and contact path: The bench carries both feet while the hinged body braces; both hands pull the bar from the bench edge into the mid-abdomen, transferring force through the torso to the supported feet.
+
+Identity cues that must remain visible: both feet visibly planted on the bench surface, the bar close to the mid-abdomen with both elbows behind the torso, and the bench, bar, and plate stacks in one perspective. The icon must be recognizable as a straight bar bench mid rows within three seconds and must not be confused with a standard bent-over barbell row, a bench-supported dumbbell row, and a barbell deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: feet on the floor beside an absent or floating bench, the bar resting on the bench during the top contraction, and an upright curl, straight-arm hinge, or disconnected plate stack; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the two planted feet on the bench unmistakable while keeping the bar lifted at the mid-abdomen; this bench contact separates the movement from a normal floor row.

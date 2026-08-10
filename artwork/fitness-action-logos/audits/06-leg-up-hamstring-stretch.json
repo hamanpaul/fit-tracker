@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-up-hamstring-stretch.png",
+  "image_sha256": "8a7d64e3af8baa08d75b2ec5814068f7e2aef9beeecdca4b52e0c5e59d9ba0d6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示仰躺人體一腿接近垂直、腳底朝上，另一膝彎曲且腳掌踩地，雙手在抬腿後側握持，伸展辨識清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右手臂與雙手、垂直腿及屈膝支撐腿和雙腳均完整可見，肢體由白色間隔分開。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "抬起腿膝部接近伸直，兩手位於其小腿後方；另一側髖膝屈曲、踝部落地，形成合理的單腿伸展關節鏈。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "實際像素沒有外部器械或帶子，只有人體與白色地面；背部、骨盆和支撐腳的地面接觸關係連續可讀。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "三分之四地面視角一致呈現仰躺軀幹、近垂直抬腿與屈膝腳，雙手和腿的接觸位置沒有視角矛盾。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素顯示背部與骨盆平貼地面、屈膝腳掌承接地面支撐；雙手只引導抬腿，沒有外部負荷或肩胯離地。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "兩條手臂沿抬腿後側形成白色分隔，抬腿與軀幹、支撐腿與地面均未被遮成不可讀，雙手接觸點清楚。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、白底、無場景和寬留白符合 owner reference 的單色圖示風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留一腿垂直、一腳踩地、雙手扶腿與仰躺輪廓等主要識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、彈力帶、陰影、漸層、彩色雜訊或不規則生成碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "一腿垂直加另一腳明確踩地且雙手扶抬腿，未讀成雙腿抬高、直腿抬舉、仰臥腿彎舉或肩立。"
+    }
+  }
+}

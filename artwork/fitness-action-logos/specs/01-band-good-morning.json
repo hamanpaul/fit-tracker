@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-good-morning",
+  "source_exercise_id": "Band_Good_Morning",
+  "slug": "band-good-morning",
+  "display_name_zh": "彈力帶-早安式",
+  "exercise_en": "band good morning",
+  "variant_en": "standing band-resisted hip hinge with the band behind the neck",
+  "phase_en": "the bottom hip-hinge position with the hips pushed back and the torso inclined forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle showing the band under both feet and rising behind the neck",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are planted at a small stable width with the knees only slightly bent",
+    "the hips push far back while the torso inclines forward with a neutral spine",
+    "the head, neck, and torso remain aligned without rounding"
+  ],
+  "equipment_cues_en": [
+    "one resistance band runs under both feet and rises behind the neck or upper shoulders",
+    "the band stays taut along both sides of the body through the hinge",
+    "the hands may lightly secure the band near the shoulders without changing its foot-to-neck path"
+  ],
+  "load_path_en": "The band anchors under both feet, loads the shoulders through its upward path, and resists hip extension while the planted feet and hinged hips control the torso.",
+  "must_show_en": [
+    "a clear hip hinge with hips back and knees only slightly flexed",
+    "the continuous band path from both feet to behind the neck",
+    "a flat neutral back rather than a rounded forward fold"
+  ],
+  "must_not_show_en": [
+    "the band crossing through the throat or head",
+    "a deep squat with knees far forward",
+    "a barbell, cable pulley, or band anchored to a post"
+  ],
+  "confusion_set_en": [
+    "a barbell good morning",
+    "a band pull-through",
+    "a Romanian deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the band under both feet and behind the neck as one continuous safe path; show a restrained hinge, not a squat or a rounded spine."
+}

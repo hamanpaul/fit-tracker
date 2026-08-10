@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-band-hamstring-curl",
+  "source_exercise_id": "Seated_Band_Hamstring_Curl",
+  "slug": "seated-band-hamstring-curl",
+  "display_name_zh": "彈力帶腿後肌彎舉(坐姿)",
+  "exercise_en": "seated band hamstring curl",
+  "variant_en": "seated bilateral band-resisted knee curl",
+  "phase_en": "the curled-knee position with both feet pulled back toward the bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the bench, low band anchor, continuous band behind both ankles, bent knees, and planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits upright or leans back slightly with both thighs supported by the bench",
+    "both knees flex as the heels draw back without lifting the hips from the seat",
+    "both ankles stay aligned and the feet remain separate behind the knees"
+  ],
+  "equipment_cues_en": [
+    "a stable flat bench supports the seated pelvis and thighs",
+    "a low anchor sits behind the bench and sends one continuous elastic band toward both ankles",
+    "the band passes behind both ankles and stays clear of the bench legs and torso"
+  ],
+  "load_path_en": "Band tension pulls through both ankle contacts while the seated bench stabilizes the pelvis and the hamstrings flex both knees toward the seat.",
+  "must_show_en": [
+    "both ankles connected to one continuous low-anchored resistance band",
+    "a seated bench with both knees visibly curled",
+    "both feet pulled toward the bench without hip lift"
+  ],
+  "must_not_show_en": [
+    "a prone leg curl, seated leg extension, or cable row",
+    "a band disconnected from the anchor or passing through the ankles",
+    "one leg missing, one-sided curling, or feet striking the bench"
+  ],
+  "confusion_set_en": [
+    "seated leg extension",
+    "prone leg curl",
+    "seated cable row"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low anchor, continuous band behind both ankles, bench seat, and bilateral heel pull visible as one simple topology; do not turn the band into a cable machine."
+}

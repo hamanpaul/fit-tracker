@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hanging-bar-good-morning.png",
+  "image_sha256": "fbd28470708b514887e9a2f650a586fce0c7dfbd46b238c56d54e61b19aef75d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a floor-supported hanging-bar good morning with a near-horizontal hinged torso and slightly bent knees."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both bent legs, ankles, and both planted feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge back, knees stay slightly flexed, the torso is near parallel, the neck is aligned, and both feet remain flat."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded barbell spans both rear shoulders with matching plate stacks, while two separate chains run from the rack to both bar ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front rack, chains, barbell, athlete, and floor contacts share coherent depth and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The rack supports both chains, chains support the bar ends, the bar presses across the rear shoulder shelf, and both feet carry the floor reaction."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both chains, bar ends, plates, rear-shoulder bar contact, hands, knees, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette series with restrained rack hardware and a clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack, two chains, loaded barbell, hinged floor-supported body, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain crisp black and white shapes with no text, watermark, color, gradient, or malformed apparatus."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear-shoulder bar, two supporting chains, rack, planted feet, and near-horizontal hinge distinguish this from a free good morning, deadlift, banded hinge, or hanging bodyweight pose."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-seated-press.png",
+  "image_sha256": "5115275344726d90feebcc7d961d768620f1fa03eada559721ebfd656e134517",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows an athlete seated directly on the floor with legs spread and one kettlebell locked overhead in one hand; the seated base and overhead load remain clear at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two arms, two spread legs, and two feet with no second weight or duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis is low on the floor, the trunk is upright, both hips and knees open into the spread-leg base, and the working elbow/wrist stack overhead."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a continuous handle above its rounded body and is held by the overhead hand; no bench, dumbbell, barbell, or second bell appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The seated three-quarter-front body, spread-leg floor base, vertical arm, and kettlebell use one coherent simplified projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The hand connects directly to the handle over the working shoulder, the pelvis and spread legs visibly contact/support the floor, and the free arm braces beside the hip."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the overhead kettlebell and arm separate from the head and torso, while the wide legs and floor contact remain readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the batch's bold rounded silhouette, sparse white separation, monochrome treatment, white square canvas, and simplified equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the spread seated legs, upright trunk, single overhead kettlebell, and floor base remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, bench, second weight, Turkish-get-up staging, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The clear floor-seated spread-leg base distinguishes this from a standing press, seated dumbbell press, and Turkish get-up."
+    }
+  }
+}

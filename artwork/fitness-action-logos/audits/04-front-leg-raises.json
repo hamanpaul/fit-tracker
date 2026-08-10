@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-front-leg-raises.png",
+  "image_sha256": "361ffac054e11541524a6825c276be098a2734fe046ac08c67bd52944fa89af6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top unilateral front raise: the right straight leg is lifted forward beside a narrow chair, while the left foot remains planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, separate support and free arm contours, two distinct legs, and two feet are readable with no duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The right knee stays extended through hip flexion, the left knee and ankle support the stance, and the free arm hangs naturally beside the hip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One narrow chair has a continuous seat and upright back; the support hand contacts its top while the raised leg remains clear of the chair."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side body, chair uprights, seat, and floor contacts use one coherent projection with no pasted-on equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The chair carries the visible hand brace, the left foot carries the floor reaction, and the right foot is clearly airborne at the end of the hip-flexion path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the free arm, support arm, raised thigh, planted leg, chair, and airborne foot distinguishable in the full image and at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference monochrome filled silhouette, round head, smooth rounded geometry, restrained white cuts, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the chair, one planted foot, straight forward raised leg, and hand support remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black shapes on white only, with no text, watermark, color, gradient, shadow, glyph fragment, or decorative scene."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight airborne front leg, planted opposite foot, and hand-held chair distinguish this from a knee lift, kickback, cable raise, or seated leg extension."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-medicine-ball-chest-pass.png",
+  "image_sha256": "d9a9f2ac27c39b3288e127f9f77f97370bc79d7c3c4e300cfa1f08f061948ece",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸顯示單人雙手持球於胸骨前、雙肘屈曲並置於準備向前伸展的裝載階段；寬站距強化胸傳球而非一般抱球。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "正面可見一個頭、軀幹、左右完整上臂／前臂／手、雙腿與雙腳；沒有被球遮掉的第二條手臂或額外肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肘在肋側屈曲、前臂向胸前球體收合，雙肩對稱，髖膝與寬站距腳掌接地構成合理準備姿勢。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "唯一外部物件為一顆完整圓形藥球，左右手各接觸一側；沒有箭頭、虛線、牆面或額外靶標。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "正面人體與圓球共用同一正面幾何，球位於胸骨前而不穿過胸腔，雙手對稱落在球側。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手對側握球、雙肘屈曲準備向前推，力量可由雙腳經腿與軀幹傳到胸前球；雙腳均清楚接地。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "球體保持約三分之一軀幹寬，左右肩、上臂、肘、前臂與手均在球兩側留有白色分隔。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角人體、白色關節分隔、純白背景與簡潔留白符合 batch-06 非器械動作圖示。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍能辨識雙手抱胸前球、雙肘屈曲、寬站距雙腳與胸傳準備姿勢。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸及 128px 無文字、箭頭、虛線、假字、色彩、漸層、陰影或破碎球體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "球位於胸骨前且雙肘收屈、雙腳寬站，沒有頭頂或旋轉路徑；可與 overhead throw、scoop throw 及啞鈴胸推區分。"
+    }
+  }
+}

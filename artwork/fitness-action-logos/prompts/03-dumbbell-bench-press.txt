@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell bench press, specifically the a flat-bench press with two dumbbells using forward-facing palms at the mid press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the mid press with both dumbbells just above the chest, elbows bent about ninety degrees, and the upper back supported on a flat bench from a three-quarter front view from the foot end showing the flat bench, supported head and upper back, two dumbbells above the chest, and both feet on the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, shoulder blades, and upper back rest on the flat bench while the trunk stays stable, both elbows flex beside the ribcage with the forearms nearly vertical and the palms facing forward, and both knees are bent and both feet stay flat on the floor without the hips lifting. Equipment geometry: one flat bench supports the head and upper back and leaves the arms free above the chest, two separate dumbbells sit just outside the chest with one handle connected to each hand, and the dumbbell heads remain parallel and there is no bar connecting the two weights. Load and contact path: Both feet and the supported upper back stabilize the body while each hand drives one dumbbell vertically through the bent elbows over the chest.
+
+Identity cues that must remain visible: a flat bench under the head and upper back, two dumbbells above the chest with both hand contacts visible, and both planted feet and elbows bent in the mid press. The icon must be recognizable as a dumbbell bench press within three seconds and must not be confused with a dumbbell floor press, a neutral-grip dumbbell bench press, and dumbbell flyes.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: an incline bench, a decline bench, or a floor press, a barbell, cable, or one missing dumbbell, and a fly with wide straight arms or an overhead standing press; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both dumbbells beside the chest with palms facing forward and the flat bench unmistakable; do not turn the pose into a fly or neutral-grip press.

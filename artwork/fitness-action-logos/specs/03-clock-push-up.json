@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "03-clock-push-up",
+  "source_exercise_id": "Clock_Push-Up",
+  "slug": "clock-push-up",
+  "display_name_zh": "徒手-時鐘伏地挺身",
+  "exercise_en": "clock push-up",
+  "variant_en": "lateral clock push-up with a rotating 30-degree transition",
+  "phase_en": "the low push-up position immediately before the lateral airborne shift, with the outside foot beginning to move away",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front floor view that shows the rigid plank, both hands, both toes, and the asymmetric lateral shift",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the chest is close to the floor with both elbows flexed and both hands supporting the body",
+    "the torso and legs remain one rigid plank from head through heels",
+    "the outside foot is offset away from the travel direction as the body rotates roughly thirty degrees around the clock"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor is the only support surface"
+  ],
+  "load_path_en": "Both hands and both toes carry the rigid body against the floor while the outside foot initiates the lateral shift before the explosive push-off.",
+  "must_show_en": [
+    "both hands and both toes contacting the floor in a low push-up",
+    "a straight plank with elbows tucked rather than a knee-supported pose",
+    "one outside foot visibly offset to signal the lateral clock transition"
+  ],
+  "must_not_show_en": [
+    "a static symmetrical standard push-up with no lateral shift",
+    "knees on the floor, a pike, or a standing jump",
+    "arrows, clock numerals, text, or decorative direction marks"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a plyometric push-up",
+    "a burpee"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the offset outside foot and roughly thirty-degree body rotation as the only visual clock cue; keep both hands and toes grounded in the low pre-jump phase."
+}

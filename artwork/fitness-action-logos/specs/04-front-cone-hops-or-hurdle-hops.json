@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-cone-hops-or-hurdle-hops",
+  "slug": "front-cone-hops-or-hurdle-hops",
+  "display_name_zh": "前角錐單腳跳(或跨欄單腳跳)",
+  "exercise_en": "front cone hops or hurdle hops",
+  "variant_en": "two-foot forward hop over the first low cone in a row",
+  "phase_en": "airborne passage over the first cone with both feet together",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows one low cone beneath the airborne feet, a second cone ahead in the row, both knees flexed, and both arms swinging forward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete faces the row and keeps the head and chest lifted during the forward hop",
+    "both hips, knees, and ankles flex together so both legs clear the cone without one leg trailing",
+    "both feet remain airborne and parallel with the toes directed toward the next cone",
+    "both arms swing forward separately to help the body travel over the obstacle"
+  ],
+  "equipment_cues_en": [
+    "a small cone or low hurdle is centered beneath the flight path and a second matching marker is visible farther ahead",
+    "the markers remain on the floor and do not touch the athlete's feet, hands, or torso"
+  ],
+  "load_path_en": "The next landing will receive both feet beyond the cone while the hips, knees, and ankles coordinate the forward flight and both arms counterbalance the trunk.",
+  "must_show_en": [
+    "both feet airborne together above the first cone",
+    "a row direction with at least one additional cone or hurdle ahead",
+    "both arms swinging forward and both knees flexed for clearance"
+  ],
+  "must_not_show_en": [
+    "a single-leg hop, a high vertical jump with no forward obstacle, or a box",
+    "a jump rope, barbell, dumbbells, or a crowded obstacle course",
+    "feet touching the cone, one foot planted, or motion arrows"
+  ],
+  "confusion_set_en": [
+    "a front box jump",
+    "a freehand jump squat",
+    "a frog hop",
+    "a lateral cone hop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one clean forward flight over a low cone with both feet together and a second marker ahead. Keep the cones small, the arms separate, and the athlete airborne; do not add arrows or turn it into a single-leg hop.",
+  "source_exercise_id": "Front_Cone_Hops_or_hurdle_hops"
+}

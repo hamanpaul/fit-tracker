@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-hamstring-and-calf-stretch.png",
+  "image_sha256": "aee3c0acf353087eed1a573062cc3d9d1854efbbfd45673fd693405dd4c9dd20",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated subject leaning slightly forward with both legs extended, the right toes drawn back, and a unilateral strap-assisted stretch held at the right forefoot."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with distinct hands, two extended legs, two heels, and two feet are visible without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and wrists remain readable at the belt grips; both knees stay extended and the right ankle is visibly dorsiflexed while the left ankle remains unlooped."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous double-line strap runs from both hands to a closed loop around the right forefoot; no disconnected apparatus is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, parallel extended legs, strap, foot loop, and floor share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull the strap toward the seated torso, the strap contacts the right forefoot loop, and the pelvis and both heels are grounded."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both hands, both extended legs, the right foot loop, and the left unlooped foot readable at full size and in the 128px thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner reference's bold rounded black silhouette, featureless head, restrained white cuts, plain background, and centered square spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the seated base, two long legs, two-hand strap pull, and right-foot loop remain legible as a unilateral strap stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain only clean black and white iconography with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single right-forefoot loop, both hands on the strap, and one toe-back angle distinguish this from an unassisted floor hamstring stretch, bilateral toe-touch, and standing calf stretch."
+    }
+  }
+}

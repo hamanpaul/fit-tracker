@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-one-arm-cable-pulley-rows.png",
+  "image_sha256": "3c1b3e90107dd14dfbd7606a3f3efceff63950cd96394fbeb8d08010fb62012e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one seated subject at cable-row contraction with one handle at the abdomen, the working elbow behind the torso, and the opposite arm hanging free."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two distinct arms with two hands, two bent legs, and two feet are visible without duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working shoulder-elbow-wrist chain is flexed with the elbow behind the torso, the free arm has a readable shoulder-elbow-wrist chain, and both knees remain slightly bent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous cable runs from the low pulley to one handle at the abdomen; the seat and front foot platform are separate and grounded."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, seat, low pulley, cable, single handle, platform, and both feet share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension reaches the single handle and working hand, the elbow/shoulder load path enters the braced torso, and both feet contact the front platform."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The working hand/handle, free arm and empty hand, cable, pulley, knees, and feet remain separated by white cuts at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner reference's bold rounded black silhouette, featureless head, restrained white separation cuts, and centered square composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the low pulley, single cable, one handle at the abdomen, free arm, seat, and braced feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean monochrome body and machine geometry with no text, watermark, gradient, shadow, color, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single cable/handle, working elbow behind the torso, and visibly empty opposite hand distinguish this from a two-arm row, single-arm dumbbell row, and lat pulldown."
+    }
+  }
+}

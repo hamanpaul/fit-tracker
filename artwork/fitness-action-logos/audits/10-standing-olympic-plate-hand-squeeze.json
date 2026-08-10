@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-olympic-plate-hand-squeeze.png",
+  "image_sha256": "74a858966380c31d59482efb0673d7d67e58b466d729776f386cff51d4db11f8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a static upright hold with one separate round plate pinched at each side; the 128px reduction preserves the two-plate identity."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms, hands, legs, and feet are present with a coherent upright torso in both the original and 128px images."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Elbows remain extended, shoulders level, knees and ankles stable, and fingers contact the plate rims without impossible angles at both sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Original pixels clearly show two distinct round Olympic plates with center holes and no bar or handles; the 128px view retains one plate per hand."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body and two plate faces use consistent depth and symmetric side placement in both inspected resolutions."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly contacts an outer plate rim, each extended arm carries its plate, and both feet are grounded in the original and compact view."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours separate fingers, plate rims, arms, legs, and floor; the two hand-to-rim contacts remain visible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Both sizes use the approved black silhouette, white background, rounded anatomy, and restrained white interior separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the pair of plate discs hanging at the sides is still distinct from dumbbell handles or a barbell."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, scenery, malformed glyphs, or unrelated objects appear in either inspected size."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Rim-pinch fingers and the absence of handles or a shaft distinguish the action from a farmer hold, lateral raise, and plate front raise."
+    }
+  }
+}

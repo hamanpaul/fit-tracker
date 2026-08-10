@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-alternating-kettlebell-row",
+  "source_exercise_id": "Alternating_Kettlebell_Row",
+  "slug": "alternating-kettlebell-row",
+  "display_name_zh": "壺鈴-划船(交替)",
+  "exercise_en": "alternating kettlebell row",
+  "variant_en": "standing bent-over alternating kettlebell row",
+  "phase_en": "one kettlebell pulled to the lower ribs while the opposite kettlebell hangs below the shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side angle that exposes the hip hinge, planted feet, one raised kettlebell, and one lowered kettlebell",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips are pushed back with knees slightly bent and the torso held nearly parallel to the floor",
+    "the rowing elbow travels behind the torso while the upper arm stays close to the ribs",
+    "the opposite arm hangs toward the floor with its shoulder controlled"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held beside the lower ribs in the contracted hand",
+    "the second kettlebell hangs below the opposite shoulder in a straight-arm position",
+    "both kettlebells remain connected to their hands and aligned under the hinged torso"
+  ],
+  "load_path_en": "Both planted feet and the hip hinge brace the torso while one hand pulls its kettlebell from below to the ribs and the other hand controls the lowered load.",
+  "must_show_en": [
+    "a clear bent-over hip hinge with slightly bent knees",
+    "one kettlebell close to the ribs and the other hanging below the opposite shoulder",
+    "the rowing elbow visibly behind the torso"
+  ],
+  "must_not_show_en": [
+    "an upright curl or shoulder shrug",
+    "both kettlebells pulled to the ribs together",
+    "a disconnected kettlebell or a floor-supported hand"
+  ],
+  "confusion_set_en": [
+    "a simultaneous double-kettlebell row",
+    "an alternating renegade row",
+    "a kettlebell deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze one side at rib-level contraction and the other fully lowered; preserve a stable unsupported hip hinge with both feet on the floor."
+}

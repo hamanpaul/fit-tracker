@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-wide-grip-rear-pull-up.png",
+  "image_sha256": "4b47e8442f09bc5d0c3404c0e3881b1484c2ba2e37f817231ffc6a8cc741ef4c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:01+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the body is suspended from one wide bar with the head forward of the bar and the bar behind the neck at the top pull."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, connected torso, two flexed arms, both hands, two bent legs, and two airborne feet remain distinct at both sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex down and back, the head and torso incline forward, and the knees and ankles hang in a coherent suspended pose."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight pull-up bar spans the frame, both hands contact it at wide spacing, and no cable, seat, or support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear body silhouette, overhead bar, hand contacts, and airborne legs share one consistent rear three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The entire body load travels through both hands into the overhead bar while both feet remain visibly clear of the background floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both hands, elbows, neck gap, knees, and both feet readable in the original and thumbnail."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the rounded black silhouette, featureless head, restrained white cuts, and plain white field of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px view retains the wide bar, rear-neck placement, flexed elbows, and suspended legs."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size contains text, color, gradient, shadow, watermark, malformed marks, or duplicate limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The airborne body and head-forward bar-behind-neck relationship distinguish this from front pull-up and seated behind-neck pulldown icons."
+    }
+  }
+}

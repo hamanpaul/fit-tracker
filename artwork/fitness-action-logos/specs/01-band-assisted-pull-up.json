@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-band-assisted-pull-up",
+  "source_exercise_id": "Band_Assisted_Pull-Up",
+  "slug": "band-assisted-pull-up",
+  "display_name_zh": "彈力帶輔助引體向上",
+  "exercise_en": "band-assisted pull-up",
+  "variant_en": "top-position overhand pull-up with one knee supported in a band loop",
+  "phase_en": "the top position with the chin above the bar and one bent knee loaded into the assistance band",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front suspended view that shows both overhand grips, the bar, the knee loop, and the chin above the bar",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body hangs freely with both hands gripping the pull-up bar overhand",
+    "both elbows flex down and back until the chin rises above the bar",
+    "one knee is bent into the band loop while the opposite leg hangs separately"
+  ],
+  "equipment_cues_en": [
+    "a straight pull-up bar spans above the head with both hands in contact",
+    "an assistance band loops over the center of the bar and down to one bent knee",
+    "the band remains taut from the bar through the knee loop without touching the neck"
+  ],
+  "load_path_en": "The hands pull against the overhead bar while the assistance band transfers part of the body load from the bar into the supported knee.",
+  "must_show_en": [
+    "both hands gripping the same overhead bar",
+    "the chin above the bar with both elbows flexed",
+    "one bent knee clearly inside a taut assistance-band loop and no foot on the floor"
+  ],
+  "must_not_show_en": [
+    "the band passing around the neck or head",
+    "feet touching the floor or both legs supported by the band",
+    "a seated lat pulldown or a dead hang with straight elbows"
+  ],
+  "confusion_set_en": [
+    "an unassisted pull-up",
+    "a dead hang",
+    "a machine lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bar-to-band-to-knee assistance path explicit while preserving the normal pull-up identity: chin above bar, overhand hands, and suspended feet."
+}

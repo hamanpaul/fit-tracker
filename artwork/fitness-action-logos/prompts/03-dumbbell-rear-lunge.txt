@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a dumbbell rear lunge, specifically the a backward lunge with two dumbbells held at the sides.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom of a rear lunge with one foot stepped behind, the rear knee lowered, the front shin nearly vertical, and the torso upright from a three-quarter front standing view showing two dumbbells beside the hips, one front foot planted under the knee, and the opposite foot extended backward with its knee near the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: one leg steps backward and its knee descends near the floor while the front knee stays over the front ankle, the pelvis lowers between the split feet and the torso remains upright without leaning forward, and both arms hang straight beside the thighs while the dumbbells remain still. Equipment geometry: two separate dumbbells hang vertically from the two hands beside the hips, each handle connects to one hand and both weights clear the legs and floor, and no bench, step, or barbell supports the backward split stance. Load and contact path: The front heel and rear forefoot share the floor load while the hips and knees absorb the backward step; both hands carry the dumbbells at the sides.
+
+Identity cues that must remain visible: two dumbbells beside the hips, one rear foot clearly behind with its knee lowered, and an upright torso, front shin near vertical, and both feet grounded. The icon must be recognizable as a dumbbell rear lunge within three seconds and must not be confused with a dumbbell forward lunge, a dumbbell split squat, and a dumbbell Bulgarian split squat.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: the forward foot stepping out as the primary movement, feet parallel in a squat, a step-up, or a Bulgarian split squat, and dumbbells at the shoulders or one missing dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the rearward step and lowered rear knee the key cue, with the front shin nearly vertical and two dumbbells hanging at the sides; do not reverse the lunge.

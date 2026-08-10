@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-one-arm-dumbbell-palms-up-wrist-curl",
+  "slug": "seated-one-arm-dumbbell-palms-up-wrist-curl",
+  "source_exercise_id": "Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl",
+  "source_index": 11,
+  "batch": 9,
+  "display_name_zh": "啞鈴-腕彎舉(坐姿單手掌心朝上)",
+  "exercise_en": "seated one-arm dumbbell palms-up wrist curl",
+  "variant_en": "right-arm supinated wrist curl",
+  "phase_en": "top wrist-curl contraction with the palm facing up",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view angled toward the right forearm so the dumbbell, supinated hand, thigh support, bench, and both feet are visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject sits on a flat bench with both feet flat and slightly wider than the shoulders",
+    "the torso leans forward and the right forearm rests along the upper right thigh",
+    "the right palm faces up with the front of the wrist supported over the knee edge",
+    "only the right wrist bends while the right elbow, forearm, and torso remain still"
+  ],
+  "equipment_cues_en": [
+    "a flat bench supports the seated hips and the right thigh",
+    "one dumbbell is held in the right hand with no matching dumbbell in the left hand"
+  ],
+  "load_path_en": "The single dumbbell loads the right hand and supinated wrist; the right forearm transfers that load into the supported right thigh, while the bench, pelvis, and both planted feet stabilize the posture.",
+  "must_show_en": [
+    "one dumbbell in the right hand with the palm facing up",
+    "the right forearm visibly supported on the right thigh",
+    "the front of the right wrist over the knee edge",
+    "both feet flat and the left arm separate from the working arm"
+  ],
+  "must_not_show_en": [
+    "a palm-down wrist curl",
+    "an elbow or biceps curl with the forearm lifting off the thigh",
+    "two dumbbells or a barbell held with both hands",
+    "a floating unsupported wrist or dumbbell"
+  ],
+  "confusion_set_en": [
+    "a seated one-arm dumbbell palms-down wrist curl",
+    "a standard dumbbell curl",
+    "a seated reverse wrist curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the supinated palm-up hand and the single right forearm-on-thigh support legible; the only visible motion is a small wrist bend, not an elbow curl."
+}

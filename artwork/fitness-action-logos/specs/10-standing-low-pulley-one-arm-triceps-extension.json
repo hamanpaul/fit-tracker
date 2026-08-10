@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-low-pulley-one-arm-triceps-extension",
+  "source_exercise_id": "Standing_Low-Pulley_One-Arm_Triceps_Extension",
+  "slug": "standing-low-pulley-one-arm-triceps-extension",
+  "display_name_zh": "纜繩-三頭伸展(站姿低滑輪單手)",
+  "exercise_en": "standing low-pulley one-arm triceps extension",
+  "variant_en": "single-handle overhead cable extension with elbow support",
+  "phase_en": "top lockout with one working arm vertical overhead and the free hand steadying its elbow",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "three-quarter rear view showing the low pulley behind the body, one continuous cable to a single overhead handle, one straight working arm, and the free hand on the working elbow",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stands upright facing away from the low pulley with both feet planted",
+    "the working upper arm stays vertical beside the head and the working elbow is extended overhead",
+    "the free hand contacts and steadies the working elbow rather than holding a second weight",
+    "the hips, knees, and ankles remain still without a lean or split"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sends one continuous cable to a single handle held by the working hand",
+    "the single cable rises behind the body to the overhead handle without crossing the neck",
+    "the free hand rests on the working elbow and is not attached to a second handle"
+  ],
+  "load_path_en": "Cable tension travels from the low pulley through one line and handle into the working hand, extended elbow, and triceps while the free hand stabilizes the elbow and both feet brace the body.",
+  "must_show_en": [
+    "one low pulley and one continuous cable to one overhead handle",
+    "one straight working arm beside the head",
+    "the free hand visibly steadying the working elbow",
+    "both feet and an upright rear-facing stance"
+  ],
+  "must_not_show_en": [
+    "a cable curl with the arm down by the side",
+    "two cables, two handles, or a dumbbell/barbell",
+    "the cable crossing the neck or ending away from the handle",
+    "a seated, kneeling, bent-over, or split stance"
+  ],
+  "confusion_set_en": [
+    "a standing one-arm cable curl",
+    "a standing dumbbell triceps extension",
+    "a standing cable lateral raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one low pulley, one cable, one overhead handle, one straight working arm, and the free hand on that elbow. Keep the cable behind the body and clear of the neck; do not add a second implement."
+}

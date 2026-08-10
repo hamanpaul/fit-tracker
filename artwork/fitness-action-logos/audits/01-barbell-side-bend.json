@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the end position of a standing barbell side bend: the torso and head arc laterally to one side while both legs remain straight and planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, bent torso, both arms and hands, both legs, and both feet are complete with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The bend is lateral from the waist, the head follows the trunk, the knees and hips remain stationary, and the torso does not twist forward into a good morning."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A loaded barbell rests across the upper shoulders below the neck, both hands stabilize it, and both plate ends remain continuous and aligned."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, laterally tilted bar, plates, hands, legs, and floor contacts share one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands and the upper-back shoulder shelf carry the bar while the planted feet provide a fixed base; the bar stays clear of the head and neck."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the one-sided waist curve, fixed legs, both hand contacts, upper-shoulder bar, and plate ends without obscuring the lateral direction."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image maintains the bold rounded black pictogram, sparse white separators, plain white background, centered square composition, and series margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the lateral torso lean, stationary feet, upper-shoulder bar, and plate ends remain readable as a side bend."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, knee bend, forward squat, broken bar, malformed plate, duplicated limb, or bar through the head appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The fixed wide stance and pure lateral trunk curve distinguish this from a squat, good morning, rotational twist, or side lunge."
+    }
+  },
+  "image": "01-barbell-side-bend.png",
+  "image_sha256": "72e221579ea0b1a00a4e445d2ab4d7aa55c90766ca7885c8d2f3ce1d4f7a555e",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

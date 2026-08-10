@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated hamstring stretch, specifically the bilateral seated straight-leg forward-fold stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the held forward-fold stretch with both legs extended from a three-quarter front view showing two parallel extended legs, both heels, both reaching arms, and the seated pelvis. The body must be anatomically coherent and mechanically believable. Body mechanics: both legs extend straight forward with separate planted heels, both knees remain straight and the feet stay side by side, the torso hinges forward from the hips with a long controlled back, and both arms reach toward the ankles while remaining visibly separate. Equipment geometry: the floor or a thin mat supports the seated pelvis and both heels, and no strap, barbell, dumbbell, cable, bench, or machine is used. Load and contact path: Bodyweight transfers through the seated pelvis and both extended heels into the floor or mat, while the reaching hands extend toward the ankles to maintain the bilateral hamstring stretch.
+
+Identity cues that must remain visible: two straight legs with two distinct heels, a bilateral forward hip hinge, both hands reaching toward the ankles, and a seated pelvis rather than a standing or lying body. The icon must be recognizable as a seated hamstring stretch within three seconds and must not be confused with a unilateral seated floor hamstring stretch, a seated hamstring and calf stretch with a belt, and a standing toe-touch stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one knee bent or one ankle crossed over the opposite knee, a belt or rope looped around a foot, a rounded collapsed spine with no hip hinge, and a standing toe-touch; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Preserve a clear gap between the two extended legs and between both reaching arms so the bilateral seated stretch remains readable at icon size.

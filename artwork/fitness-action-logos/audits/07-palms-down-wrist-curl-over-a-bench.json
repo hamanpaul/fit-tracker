@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-palms-down-wrist-curl-over-a-bench.png",
+  "image_sha256": "726acfac17b548190dd18c148a13f1bc853a55f8d36df4cc44a89528f9c5664e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a kneeling subject with both forearms supported on a flat bench, wrists beyond its near edge, and one continuous barbell curled upward in an overhand grip."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with separated hands, and kneeling lower-body silhouette are complete without duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and forearms stay on the bench while the wrists flex at the edge; the shoulders, hips, knees, and ankles use coherent kneeling geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight shaft connects matching plate stacks and both hands, with the bench remaining separate from the wrists and barbell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter bench, barbell axis, forearms, knees, and floor supports share one consistent depth and viewpoint."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The barbell load visibly passes through both pronated hands and flexing wrists into supported forearms, while both knees stabilize on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both forearms, the bench edge, both hands, shaft, and kneeling legs readable without merged contacts."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the established bold rounded black silhouette, circular featureless head, restrained white cuts, and plain white square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the bench, single barbell, two hand contacts, forearm support, and kneeling posture remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, watermark, border, disconnected plate, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single barbell, overhand hands, wrists beyond a bench edge, and supported forearms distinguish this from dumbbell, palms-up, barbell-curl, and preacher-curl variants."
+    }
+  }
+}

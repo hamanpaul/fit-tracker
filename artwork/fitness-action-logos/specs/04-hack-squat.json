@@ -1,0 +1,43 @@
+{
+  "id": "04-hack-squat",
+  "slug": "hack-squat",
+  "display_name_zh": "機械-哈克深蹲",
+  "exercise_en": "hack squat",
+  "variant_en": "bottom sled hack squat with the back and shoulders against the machine",
+  "phase_en": "bottom position with the sled lowered and both knees deeply flexed",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front machine view that shows the angled back pad, shoulder pads, foot platform, sled rails, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back and pelvis contact the angled sled back pad while both shoulders sit beneath the shoulder pads",
+    "both knees bend deeply and track over the toes as the hips lower along the sled rails",
+    "both feet stay flat and shoulder-width apart on the elevated foot platform with the heels grounded",
+    "the torso remains supported by the sled and the head stays between the shoulder pads without leaving the backrest"
+  ],
+  "equipment_cues_en": [
+    "one hack-squat sled has a continuous angled back pad, paired shoulder pads, and a large foot platform",
+    "the sled frame and rails guide the body along one angled path without crossing the limbs or torso",
+    "the shoulders and back visibly contact the machine while both feet contact the platform"
+  ],
+  "load_path_en": "The machine back and shoulder pads transfer the sled load into the supported torso while both feet press the platform through the ankles, knees, and hips.",
+  "must_show_en": [
+    "the supported back and shoulders against an angled hack-squat sled",
+    "deeply bent knees with both feet flat on the elevated foot platform",
+    "the sled rails, shoulder pads, back pad, and platform in one coherent machine"
+  ],
+  "must_not_show_en": [
+    "a free barbell squat, leg press with the hips seated separately, a standing lunge, or a sissy squat",
+    "a missing back pad, floating feet, knees outside the machine, or a frame through the body",
+    "a cable, dumbbell, or overhead load"
+  ],
+  "confusion_set_en": [
+    "a leg press",
+    "a barbell squat",
+    "a sissy squat",
+    "a pendulum squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bottom hack squat: show the athlete supported by the angled back pad and shoulder pads, both knees deeply bent, both heels flat on the elevated foot platform, and the sled rails clearly separate from the body. Do not draw a free squat.",
+  "source_exercise_id": "Hack_Squat"
+}

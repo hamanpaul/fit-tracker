@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-seated-leg-curl",
+  "slug": "seated-leg-curl",
+  "source_exercise_id": "Seated_Leg_Curl",
+  "source_index": 7,
+  "batch": 9,
+  "display_name_zh": "機械-坐姿腿彎舉",
+  "exercise_en": "seated leg curl",
+  "variant_en": "seated machine leg curl at contraction",
+  "phase_en": "contracted position with both lower legs pulled backward under the lap pad",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear-side view from the machine's left that exposes the backrest, lap pad above both thighs, both knees, and one padded lever tucked behind both flexed calves while both side handles remain visible",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the back rests against the machine back support and the torso stays stationary",
+    "both knees are flexed as both lower legs curl backward beneath the thighs with both heels drawn toward the seat",
+    "both rearward lower legs contact the same padded lever behind the calves just below the knees",
+    "both hands grip the side handles while the hips stay seated"
+  ],
+  "equipment_cues_en": [
+    "a seated leg-curl machine has a backrest and a seat supporting the pelvis",
+    "a lap pad presses across both thighs just above the knees",
+    "one padded lever contacts the rear sides of both lower legs a few inches below the knees",
+    "side handles flank the seat and remain separate from the moving lever"
+  ],
+  "load_path_en": "The machine lever applies resistance to both lower legs below the calves; knee flexion pulls the lever backward while the lap pad, backrest, seated pelvis, and hand grips stabilize the body on the machine.",
+  "must_show_en": [
+    "the backrest and lap pad pinning the seated torso and thighs",
+    "both lower legs visibly contacting one padded lever behind the knees",
+    "both knees visibly flexed with both heels curling backward toward the seat",
+    "both hands on the side handles"
+  ],
+  "must_not_show_en": [
+    "a standing, lying, or unsupported leg curl",
+    "a leg-extension lever in front of the shins or straight knees",
+    "a disconnected lever or floating feet",
+    "a rowing seat with a sliding torso"
+  ],
+  "confusion_set_en": [
+    "a seated leg extension",
+    "a lying leg curl",
+    "a standing leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the rear-side view to make the curl direction unmistakable: the padded lever must sit behind both flexed lower legs, both heels must curl backward toward the seat, and the lap pad must remain visibly above both knees. Do not place the lever in front of straight shins, and do not let the machine frame intersect the torso or hide either knee bend."
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.1",
+  "source": "app/src/main/assets/exercises.json",
+  "excluded_pilot_ids": [
+    "Barbell_Squat"
+  ],
+  "exercise_count": 872,
+  "batch_count": 11,
+  "batches": [
+    {
+      "batch": 1,
+      "file": "batch-01.json",
+      "exercise_count": 80,
+      "first_id": "3_4_Sit-Up",
+      "last_id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench"
+    },
+    {
+      "batch": 2,
+      "file": "batch-02.json",
+      "exercise_count": 80,
+      "first_id": "Bent_Over_Low-Pulley_Side_Lateral",
+      "last_id": "Chin_To_Chest_Stretch"
+    },
+    {
+      "batch": 3,
+      "file": "batch-03.json",
+      "exercise_count": 80,
+      "first_id": "Circus_Bell",
+      "last_id": "Dumbbell_Scaption"
+    },
+    {
+      "batch": 4,
+      "file": "batch-04.json",
+      "exercise_count": 79,
+      "first_id": "Dumbbell_Seated_Box_Jump",
+      "last_id": "Hanging_Pike"
+    },
+    {
+      "batch": 5,
+      "file": "batch-05.json",
+      "exercise_count": 79,
+      "first_id": "Heaving_Snatch_Balance",
+      "last_id": "Kneeling_Single-Arm_High_Pulley_Row"
+    },
+    {
+      "batch": 6,
+      "file": "batch-06.json",
+      "exercise_count": 79,
+      "first_id": "Kneeling_Squat",
+      "last_id": "Oblique_Crunches"
+    },
+    {
+      "batch": 7,
+      "file": "batch-07.json",
+      "exercise_count": 79,
+      "first_id": "Oblique_Crunches_-_On_The_Floor",
+      "last_id": "Prone_Manual_Hamstring"
+    },
+    {
+      "batch": 8,
+      "file": "batch-08.json",
+      "exercise_count": 79,
+      "first_id": "Prowler_Sprint",
+      "last_id": "Seated_Flat_Bench_Leg_Pull-In"
+    },
+    {
+      "batch": 9,
+      "file": "batch-09.json",
+      "exercise_count": 79,
+      "first_id": "Seated_Floor_Hamstring_Stretch",
+      "last_id": "Smith_Single-Leg_Split_Squat"
+    },
+    {
+      "batch": 10,
+      "file": "batch-10.json",
+      "exercise_count": 79,
+      "first_id": "Snatch",
+      "last_id": "Straight-Arm_Dumbbell_Pullover"
+    },
+    {
+      "batch": 11,
+      "file": "batch-11.json",
+      "exercise_count": 79,
+      "first_id": "Straight-Arm_Pulldown",
+      "last_id": "Zottman_Preacher_Curl"
+    }
+  ]
+}

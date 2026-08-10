@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a side leg raises, specifically the standing right-leg lateral raise with chair support.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top right-leg abduction with the straight leg held out to the side from a three-quarter front view showing the left hand holding a chair, the left leg planted, and the straight right leg lifted laterally away from the body. The body must be anatomically coherent and mechanically believable. Body mechanics: the subject stands beside a chair with the left hand holding the chair back for balance, the left leg remains straight and planted under the pelvis, the right leg stays straight as it abducts laterally with the toes facing forward, and the pelvis and torso remain level without a side lean or a bent lifting knee. Equipment geometry: one simple chair stands beside the subject with the left hand visibly contacting its back, and the chair remains separate from the raised right leg and provides balance rather than resistance. Load and contact path: The planted left foot and chair hand stabilize the pelvis while the right hip abducts the straight right leg laterally, transferring bodyweight through the standing leg into the floor.
+
+Identity cues that must remain visible: the chair and left-hand support contact, the straight right leg raised out to the side, the planted left leg and both visible feet, and a level pelvis with the torso upright. The icon must be recognizable as a side leg raises within three seconds and must not be confused with a standing side kick, a lateral lunge, and a cable hip abduction.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bent-knee side kick or a lateral lunge, a cable ankle attachment or weighted leg, the torso leaning toward the raised leg, and both feet planted or the raised leg crossing behind the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the chair-to-left-hand support and the straight right leg at the top of abduction mechanically visible; hold the pelvis level and the toes forward so this reads as a controlled side leg raise rather than a kick or lunge.

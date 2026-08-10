@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-arnold-press.png",
+  "image_sha256": "e97f51ccb2cf8ce1c6c0afeee11f71afe2acfb7a76f9031032436b05b5861d11",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:48:28+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show one upright athlete in the shoulder-height Arnold transition: the single kettlebell is beside the working shoulder and face, the elbow is bent forward, and the forearm rises diagonally; the same pre-lockout silhouette remains readable at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows one round head, torso, two complete arms, both legs, and two separate planted feet; the working hand/forearm and relaxed opposite arm remain distinct at 128px with no extra limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow is visibly flexed in front of the torso, the forearm angles upward from the shoulder-height rack, the free elbow hangs naturally, and hips, knees, and ankles remain upright without a leg dip in both inspected sizes."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell is present beside the working shoulder: its rounded bell hangs below a visible U-shaped handle, and the working hand overlaps the handle opening; no second weight or disconnected equipment appears at original or 128px."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, bent working arm, hand, handle, and bell use one coherent simplified projection; the bell does not float or conflict with the torso/head in either view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The single bell is visibly carried through the working palm and bent wrist/elbow at shoulder height, while both feet anchor the upright stance; the load is not overhead and no leg-drive contact is implied at original or 128px."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the handle, hand, bell, bent forearm, face, and free arm distinct in the original; at 128px the bell/hand cluster remains separate from the head and the free arm remains visible."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The replacement uses the batch style: bold smooth black silhouette, featureless round head, restrained white cuts, plain white square background, simplified kettlebell, and generous margins at both sizes."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the shoulder-level single kettlebell, bent forward elbow, rising forearm, relaxed free arm, and planted two-foot stance remain legible; there is no straight overhead arm."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, labels, color, gradient, shadow, scenery, extra weight, malformed handle, or stray generation marks."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent shoulder-height elbow, bell beside the face, and visible inward-rack-to-forward-palm transition distinguish the icon from a single-arm kettlebell strict press and one-arm kettlebell military press to the side; it also avoids the side-hanging waiter curl and bilateral dumbbell Arnold press at 128px."
+    }
+  }
+}

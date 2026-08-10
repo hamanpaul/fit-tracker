@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "07-pelvic-tilt-into-bridge",
+  "slug": "pelvic-tilt-into-bridge",
+  "source_exercise_id": "Pelvic_Tilt_Into_Bridge",
+  "display_name_zh": "骨盆傾斜橋式",
+  "exercise_en": "pelvic tilt into bridge",
+  "variant_en": "supine full-spine bridge after a pelvic tilt",
+  "phase_en": "the top bridge position with the hips lifted while the neck and shoulders remain on the floor",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view of a supine subject bridging upward from bent knees with the shoulders and neck grounded",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet are flat on the floor with the heels directly beneath the bent knees",
+    "the pelvis and full spine lift upward while the neck and shoulders remain grounded",
+    "the torso forms a continuous diagonal bridge from shoulders to knees without the head lifting"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment; the floor supports the shoulders, neck, and both feet"
+  ],
+  "load_path_en": "The bridge load transfers from the elevated pelvis through both hips and feet to the floor, while the shoulders and neck remain supported on the floor.",
+  "must_show_en": [
+    "both feet planted under bent knees and both shoulders grounded",
+    "the pelvis visibly elevated above the floor in a full bridge",
+    "the neck remaining neutral with the head resting rather than curling forward"
+  ],
+  "must_not_show_en": [
+    "a seated crunch, a standing hinge, or a wheel pose with the hands supporting",
+    "a bench, exercise ball, barbell, or other external support",
+    "feet lifting, knees collapsing together, or the neck bearing the bridge load"
+  ],
+  "confusion_set_en": [
+    "a floor glute bridge",
+    "a barbell hip thrust",
+    "a stability-ball bridge",
+    "a wheel pose"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the pelvic-tilt-into-bridge identity readable: both feet are flat under bent knees, both shoulders and the neck stay on the floor, and the entire spine except the neck lifts into one continuous bridge."
+}

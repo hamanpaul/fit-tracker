@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rocking-standing-calf-raise.png",
+  "image_sha256": "f3d3dc5ae4ca219635f2efd686c0b3f29f8e28755e65d1cd210bd77d5f921d57",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "f3d3dc5ae4ca219635f2efd686c0b3f29f8e28755e65d1cd210bd77d5f921d57",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both forefeet/toes are planted while both heels are visibly lifted; a balanced loaded bar is supported at the upper shoulder shelf with the head and neck clearly above it through a white separation band, inside a coherent rack."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "9b4b2d21b422d6cc67327150c2a05ac605d948e9a80073d58163d82994c86c2e",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: rack, loaded bar, both hands, lifted-heel foot silhouettes, and safe head/bar spacing remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the peak rocking standing calf-raise phase: both heels rise together over planted forefeet with a loaded bar across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head, neck, torso, two arms and hands, two legs, ankles, and two feet are all visible; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend to the bar, knees remain softly flexed, ankles plantarflex, and the head/neck stay above the bar with a clear white gap rather than a throat intersection."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded straight bar spans both hand contacts with matching plate stacks, while two rack uprights and hooks provide coherent support behind the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal rack, bar, plates, torso, feet, and floor base share one consistent symmetric perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar rests on the upper-back shelf and is controlled by both hands; both planted forefeet transmit the heel raise through the ankles while rack hooks stay behind the bar."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar remains separated from the head/neck by white space, both hand contacts and plate ends are visible, and the raised heels are not hidden by the rack or bar."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black silhouette, white separation lines, simple rack, plain background, centered framing, and balanced equipment match the series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar/rack, safe neck gap, hands, soft knees, and both elevated heels remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, unbalanced plate, bar-through-neck artifact, duplicated limb, or malformed rack."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The simultaneous raised heels, planted forefeet, soft knees, and upper-back loaded bar distinguish this from a squat, tibialis raise, or seated calf machine."
+    }
+  }
+}

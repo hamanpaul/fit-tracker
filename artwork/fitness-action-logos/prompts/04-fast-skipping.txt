@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a fast skipping, specifically the quick alternating step-hop with the left knee lifted.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the single step-hop with the right foot contacting and the left knee lifted from a three-quarter front view that keeps the right landing foot, lifted left knee and foot, both relaxed running arms, upright torso, and close-to-floor step-hop geometry visible. The body must be anatomically coherent and mechanically believable. Body mechanics: the right foot makes a light floor contact under the hips while the left knee lifts forward and the left foot stays airborne, the torso remains upright with the head aligned over the pelvis and only a slight forward running lean, the right arm swings back and the left arm swings forward with both elbows softly bent, and both legs remain fully readable with the lifted left ankle and foot separated from the planted right leg. Equipment geometry: no equipment is used; the identity comes from a low-air-time alternating step-hop pattern. Load and contact path: The right foot briefly transfers body weight into the floor, the left knee and foot are lifted for the next alternating hop, and both bent arms counterbalance the rapid stride while the torso stays upright.
+
+Identity cues that must remain visible: one foot lightly contacting the floor while the opposite knee and foot are lifted, both bent arms in opposite running-swing positions, and an upright torso and a compact low-air-time step-hop posture. The icon must be recognizable as a fast skipping within three seconds and must not be confused with running in place, jumping rope, high knees, and a jumping jack.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a jump rope, rope handles, both feet high in the air, or a static two-foot jump, a sprint with both legs extended, a high-knee march, or a deep squat, and missing arms, merged feet, motion arrows, or decorative speed lines; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Render one low-air-time step-hop only: right foot down, left knee lifted, left foot off the floor, and arms counter-swinging. Do not draw a rope, repeated figures, arrows, or speed marks.

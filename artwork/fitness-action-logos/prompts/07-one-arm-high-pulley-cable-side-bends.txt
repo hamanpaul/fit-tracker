@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable side bend, specifically the one-arm high-pulley cable side bend.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the contracted side-bend position with the handle beside the loaded shoulder from a three-quarter front view with the cable tower beside the loaded side and the trunk visibly curved laterally. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted at hip width while the torso bends toward the loaded side, the loaded elbow stays close to the same-side ribs and the shoulder remains below the handle, and the free hand rests on the opposite hip and the pelvis stays stable. Equipment geometry: a cable tower stands beside the loaded side with a top pulley, the cable runs continuously from the top pulley to a single handle, the loaded hand grips the handle with an underhand grip beside the shoulder, and the tower frame remains outside the body with no intersection through the torso. Load and contact path: The cable runs from the high pulley through the handle into the loaded hand, elbow, and shoulder, then into the lateral trunk before support returns through both planted feet; the free hand rests on the hip.
+
+Identity cues that must remain visible: the top pulley, continuous cable, handle, and loaded hand, one elbow close to the side with the handle by the shoulder, and a visible lateral trunk bend, hip-width stance, and free hand on the hip. The icon must be recognizable as a cable side bend within three seconds and must not be confused with a standing dumbbell side bend, a cable crunch, a cable lateral raise, and a seated torso rotation.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a disconnected cable or a handle floating in space, a two-arm cable exercise or a straight upright torso, and the cable crossing the head, neck, or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the cable path explicit from the high pulley to the single handle and use one contracted representative side; the free hand stays on the hip and the cable tower never intersects the body.

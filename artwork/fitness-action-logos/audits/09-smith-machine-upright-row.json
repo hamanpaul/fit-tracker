@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-upright-row.png",
+  "image_sha256": "291cae2e0740307825f72696be884034fc284926218bce79db3c8e20583a2fb8",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show a two-arm upright row: both hands bring one bar toward the upper chest/chin while both elbows drive high and outward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, both upper arms, high elbows, forearms, hands, two legs, and both planted feet are distinct and complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows visibly sit above their forearms, the upper arms flare outward, and the bar is held close in front of the upper chest rather than overhead."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One transverse bar with both loaded ends and both hands runs between two vertical Smith rails; no cable handle or free-floating bar appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front projection aligns the upright body, bar, both plates, twin rails, and planted feet without conflicting depth cues."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the same guided bar, the bar is pulled toward the upper chest by both flexed elbows, and both feet anchor the standing base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps preserve two hand contacts, two raised elbows, the bar in front of the torso, both legs, and both rail/bar intersections at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset matches the series bold rounded black silhouette, featureless head, white background, centered square, and Smith rail/bar styling."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two-hand bar path, elbows above forearms, upright torso, planted feet, and Smith rails remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean monochrome exercise and equipment geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both hands, high flared elbows, and bar close to the chin distinguish this from the one-arm upright row, overhead press, front raise, lateral raise, or curl."
+    }
+  }
+}

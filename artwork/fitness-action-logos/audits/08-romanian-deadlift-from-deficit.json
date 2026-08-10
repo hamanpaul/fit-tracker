@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-romanian-deadlift-from-deficit.png",
+  "image_sha256": "e53eb94d79acc5401bf15483838e5224e17092d8d7803ce0c9b335f186591a8d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e53eb94d79acc5401bf15483838e5224e17092d8d7803ce0c9b335f186591a8d",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both shoes stand on one thick raised platform, the flat-back hinge is deep, and the loaded bar with both hand contacts hangs clearly below the platform top and in front of its vertical face."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "228ac1944b5cd7ec38bc94e8b37d7d764441124cadd5880b5465ef74bcb9ea54",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the elevated platform under both feet, below-platform bar, plates, deep hinge, and straight arms remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the deficit Romanian deadlift bottom hinge, with both feet elevated and the bar lowered beneath their support level."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head, neck, torso, both arms/hands, both legs, and both shoes are complete and visible on the platform."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Hips are far back, the back stays long, knees are softly bent, arms are straight to the bar, and both ankles remain supported by the platform."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded barbell spans both hand contacts with balanced plates and hangs in front of one stable rectangular platform; the platform is not fused to the bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter hinge, platform top/front face, bar, plates, shoes, and floor share one coherent depth perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet transmit support through the raised platform while both hands guide the bar below its top edge along the shins; plates remain balanced at both ends."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The bar is visibly below the platform top and in front of its face, with white edge separation; hands, knees, torso, and plates remain clear without through-body intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The monochrome silhouette, white anatomical separators, plain background, square framing, and bold platform geometry match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the raised platform, feet on top, lower bar, matching plates, and deep hinge remain distinguishable from a standard RDL."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, missing platform edge, broken bar, duplicated limbs, or malformed plate artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet on a visible deficit platform and the bar below its top edge distinguish this from a standard RDL, conventional deficit deadlift, or good morning."
+    }
+  }
+}

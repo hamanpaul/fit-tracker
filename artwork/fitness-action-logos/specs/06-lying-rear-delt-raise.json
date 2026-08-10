@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-rear-delt-raise",
+  "slug": "lying-rear-delt-raise",
+  "source_exercise_id": "Lying_Rear_Delt_Raise",
+  "display_name_zh": "啞鈴-後三角上抬(臥姿)",
+  "exercise_en": "lying rear delt raise",
+  "variant_en": "prone two-dumbbell rear delt raise on a flat bench",
+  "phase_en": "top raise with both dumbbells lifted laterally to shoulder height and the elbows slightly bent",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear view that shows the prone chest on the flat bench, both arms spread wide, two independent dumbbells, and both legs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face down with the chest and pelvis supported on a flat bench and both legs extended or braced",
+    "both shoulders raise the arms sideways until both elbows reach shoulder height with a slight bend",
+    "both hands keep neutral grips and the torso remains flat rather than pulling the elbows toward the ribs"
+  ],
+  "equipment_cues_en": [
+    "two separate dumbbells are held one in each hand with distinct handles and independent lateral paths",
+    "the flat bench supports the chest and pelvis while both weights remain outside the bench and body",
+    "no bar connects the dumbbells and neither weight touches the bench"
+  ],
+  "load_path_en": "Both hands lift separate dumbbells through the shoulder joints while the supported chest and pelvis anchor the torso to the bench",
+  "must_show_en": [
+    "both arms raised laterally with both hands and two separate dumbbells visible",
+    "a prone chest-supported flat bench",
+    "both legs complete and the elbows slightly bent at shoulder height"
+  ],
+  "must_not_show_en": [
+    "one dumbbell or one missing arm",
+    "a barbell connecting the weights",
+    "a one-arm lateral raise or a seated shoulder press",
+    "the elbows pulled behind the ribs like a row"
+  ],
+  "confusion_set_en": [
+    "a lying one-arm lateral raise",
+    "a prone dumbbell row",
+    "a seated rear delt raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both arms spread wide at shoulder height with two independent dumbbells and a flat prone bench; do not merge the weights or turn the pose into a row."
+}

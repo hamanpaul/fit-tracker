@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-single-leg-high-box-squat",
+  "slug": "single-leg-high-box-squat",
+  "source_exercise_id": "Single-Leg_High_Box_Squat",
+  "source_index": 41,
+  "batch": 9,
+  "display_name_zh": "高箱式深蹲(單腿)",
+  "exercise_en": "single-leg high box squat",
+  "variant_en": "supported single-leg high-box step-up balance",
+  "phase_en": "top of the supported single-leg high-box step-up with the left foot planted on the box and the right leg unsupported",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one high box inside a rack, the left foot planted on its top, the right leg hanging free, and the left hand holding an overhead elastic balance band",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject stands tall on the left leg with the left knee and hip extended over the box",
+    "the right leg remains unsupported with the right foot clearly off the box and floor",
+    "the left hand reaches upward to hold the elastic balance band while the right arm stays free",
+    "the pelvis is stacked over the planted foot and the torso stays controlled without a side lean"
+  ],
+  "equipment_cues_en": [
+    "one high rectangular box sits inside two rack uprights and has a readable top plane",
+    "one elastic balance band is anchored above the box and the left hand visibly contacts it for balance"
+  ],
+  "load_path_en": "The left foot carries bodyweight through the high box into the floor while the left hand takes only balance support from the overhead band and the unsupported right leg remains unloaded.",
+  "must_show_en": [
+    "one high box with the left foot planted on its top surface",
+    "the unsupported right leg and right foot visibly off the box and floor",
+    "the left hand holding the overhead elastic balance band",
+    "an upright pelvis and torso stacked over the single planted leg"
+  ],
+  "must_not_show_en": [
+    "both feet on the box or the free foot touching the floor",
+    "a barbell back squat, dumbbell squat, or cable resistance",
+    "a low step-up with no high box or no balance support",
+    "a seated squat-to-box position or a torso collapsed forward"
+  ],
+  "confusion_set_en": [
+    "a standard box step-up",
+    "a single-leg squat to a box",
+    "a high step balance hold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the supported top position mechanical: the left foot is fully planted on the high box, the right leg and foot hang free, and the left hand visibly holds the overhead elastic balance band. Keep the pelvis upright over one leg so this reads as the high-box single-leg exercise rather than a two-foot step-up or seated squat."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kipping-muscle-up.png",
+  "image_sha256": "a96fcef5f1f0d7136d73b1a36a3a2b7a2d2efe66f147af50a08a70beba106b16",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a suspended ring muscle-up transition with the chest above two rings, elbows bent behind, and both legs trailing; the top-transition silhouette remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two arms with separate hands, two legs, and two airborne feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed behind the torso, shoulders roll over the ring level, hips and knees extend into the trailing legs, and no foot contacts a support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate vertical straps run continuously into two separate circular rings, and each ring has one visible hand grip with no strap-to-ring gap."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front suspended body, paired straps, rings, hands, and ring level share one coherent vertical projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each strap feeds one ring, each ring feeds one hand, and both hand contacts support the bent elbows while the chest rises above the rings and the legs remain airborne."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both rings and hands from the forearms and torso; both straps remain visible above the rings at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the batch's bold rounded black silhouette, restrained white separation, monochrome background, and simplified ring equipment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px two strap-to-ring paths, chest-above-rings transition, bent elbows, and airborne legs remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, pull-up bar, extra ring, disconnected strap, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-above-ring transition with bent elbows and trailing airborne legs distinguishes this from a pull-up, a ring dip, and a fixed-bar muscle-up."
+    }
+  }
+}

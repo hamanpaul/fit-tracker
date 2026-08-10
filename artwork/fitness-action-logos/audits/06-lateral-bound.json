@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lateral-bound.png",
+  "image_sha256": "18390f98c277c88b2e7d573db5d99f66715fa00a3c50a53e7da1e7294f00c7b1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示身體側向飛行、一腿伸向落點、另一腿屈起，側向跨跳辨識清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右伸展手臂、左右腿與雙腳均可分開讀取，沒有缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹向側向傾斜，伸展腿與屈曲腿形成合理跨跳鏈，肩肘髖膝方向自然。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "無外部器械；像素只顯示人體，地面與身體間保留清楚空隙。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "全身採一致側視投影，雙臂、雙腿與水平飛行方向沒有互相衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "實際姿勢呈離地瞬間，右側推地與左側準備落地的身體負荷意義可由肢體位置讀出。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出屈起腿、伸展腿與軀幹，雙手也各自留有可辨識輪廓。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體、白底、無場景與寬留白符合 owner reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍能辨識水平飛行、單腿伸展與另一腿收起的跨跳形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、道具、影子、漸層、彩色像素或不規則碎片。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙腳同時離地且沒有箱子/角錐，姿勢不像側弓步、滑冰深蹲或跳箱。"
+    }
+  }
+}

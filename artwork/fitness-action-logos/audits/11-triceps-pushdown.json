@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-triceps-pushdown.png",
+  "image_sha256": "a3d3cb6795e2357d24057fce3b72012ca05d5fcb14c69f7f50510b1b8b60db8c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the front-view athlete presses a straight bar from a high pulley to the thighs with elbows locked down."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both sizes show one head and torso, two arms and hands on the bar, two legs, and two planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Upper arms stay close to the ribs, elbows extend toward lockout at the thighs, and wrists align along the straight bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous cable descends from the high pulley to a central straight-bar attachment, and both hands contact the bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front body, high pulley, vertical cable, bar, and floor contacts use one coherent projection at full size and 128px."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension travels from the high pulley through the attachment into both hands and the bar while both feet brace the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both forearms, hands, straight bar, cable, and pulley so the pushdown path remains readable at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image follows the owner-reference rounded black silhouette, restrained white separation, featureless head, and plain canvas."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the high pulley, cable, horizontal straight bar at thighs, and symmetric stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, watermark, color, gradient, shadow, broken cable, duplicate limb, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single straight bar held horizontally at the thighs distinguishes this from rope, V-bar, and overhead cable extensions."
+    }
+  }
+}

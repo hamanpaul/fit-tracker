@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-biceps-cable-curl",
+  "source_exercise_id": "Standing_Biceps_Cable_Curl",
+  "slug": "standing-biceps-cable-curl",
+  "display_name_zh": "纜繩-二頭彎舉(站姿)",
+  "exercise_en": "standing biceps cable curl",
+  "variant_en": "low-pulley straight-bar cable curl",
+  "phase_en": "top contraction with the cable curl bar at shoulder level",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the upright body, both hands on the curl bar, the low pulley, and one continuous taut cable path",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with both feet planted shoulder-width apart",
+    "both elbows remain close to the torso and both upper arms stay still",
+    "both forearms are flexed upward with the bar held near shoulder height",
+    "the wrists stay neutral and both hands remain visible on the bar"
+  ],
+  "equipment_cues_en": [
+    "a straight curl bar is held with both hands in a shoulder-width underhand grip",
+    "one cable runs continuously from the low pulley to the center of the curl bar",
+    "the low pulley and cable stay behind and below the hands with visible taut alignment"
+  ],
+  "load_path_en": "Cable tension travels from the low pulley through the single line into the curl bar and both hands, then through the forearms and fixed upper arms while both feet brace the body.",
+  "must_show_en": [
+    "the curl bar at shoulder level with both hand contacts",
+    "both elbows close to the ribs and both upper arms fixed",
+    "a continuous taut cable from the low pulley to the bar",
+    "both feet and the upright standing posture"
+  ],
+  "must_not_show_en": [
+    "a barbell floating without a cable or a missing low pulley",
+    "a triceps pushdown with elbows overhead",
+    "a lat pulldown, torso swing, or shoulder shrug",
+    "one-handed curling or elbows drifting forward"
+  ],
+  "confusion_set_en": [
+    "a standing barbell curl",
+    "a cable triceps pushdown",
+    "a cable lat pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the low-pulley topology explicit: one taut cable must connect the low pulley to the center of the straight curl bar held by both hands. Freeze the top curl with elbows pinned close to the ribs; do not show a free barbell or triceps pushdown."
+}

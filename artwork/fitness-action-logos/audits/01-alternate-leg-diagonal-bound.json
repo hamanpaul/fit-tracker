@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternate-leg-diagonal-bound.png",
+  "image_sha256": "dab76af96cfd818d3f51445f1da317be671b6cfb9d74bcf65d1bacfcb2db1a53",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an airborne diagonal bound with one knee driven high, the opposite leg extended long behind, and both feet clearly above a thin landing baseline."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is joined to the torso by a solid neck bridge, both arms are separated for balance, and both legs and feet are complete with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The driving hip and knee are flexed, the trailing leg extends continuously from the hip, and the airborne shoulders, elbows, and ankles have no impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the only ground cue is a thin landing baseline below the airborne body, not a device or attached object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The airborne body, limbs, and thin landing baseline share one dynamic three-quarter front projection with no mixed viewpoint."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet are airborne after the takeoff push, the trailing leg carries the diagonal extension, and the arms counterbalance the travel direction without ground contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts distinguish the raised knee from the trunk and the long trailing leg from the pelvis while preserving both arm silhouettes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, connected featureless head, white background, a minimal thin baseline, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the high-knee airborne pose, long trailing leg, diagonal motion, and thin landing baseline."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white action silhouette with no text, filled shadow, scenery, watermark, floating head, or malformed limb artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single high driving knee, long trailing leg, and both-feet-off-ground diagonal path distinguish this from a forward lunge, skater jump, or high-knee run."
+    }
+  }
+}

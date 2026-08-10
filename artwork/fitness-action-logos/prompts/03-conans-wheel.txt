@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a Conan's wheel, specifically the strongman circular walk with a Zercher-held Conan's wheel implement.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the mid-stride during the circular walk with the loaded implement held in the crook of one elbow from a three-quarter front view that shows an upright carrier, short walking step, wrist grip, and the long implement angled around the body. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays tall and braced while the carrier looks up and away into the turn, one foot is forward in a short quick step and the other foot remains planted, and one elbow is flexed around the implement while the wrist is held close to the body. Equipment geometry: a long loaded Conan's wheel implement is nested in the crook of one elbow rather than resting on the forearm, the same hand grips the wrist or handle to secure the implement against the torso, and the loaded end remains visibly connected to the shaft and points away from the walking path. Load and contact path: The implement loads the elbow crook and wrist, the upright torso carries it through the hips, and the staggered feet transmit the moving circular load to the ground.
+
+Identity cues that must remain visible: the long implement seated in the crook of one elbow, the hand gripping the wrist or handle with the loaded end connected, and an upright mid-stride circular carry with both feet readable. The icon must be recognizable as a Conan's wheel within three seconds and must not be confused with a Zercher carry, a front-rack carry, and a farmer's walk.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell held in a front rack or on both shoulders, the implement floating away from the elbow or resting loosely on the forearm, and a bent-over deadlift, farmer's walk, or stationary curl; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show the elbow-crook and wrist-grip topology as the identity cue; keep the long implement close to the torso with one loaded end visible and the stride short.

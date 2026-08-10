@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a child's pose, specifically the held kneeling child's pose with arms extended forward.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the final resting position with the hips on the heels, forehead lowered, and both arms reaching along the floor from a clear side view of the knees, hips-on-heels contact, long forward arms, lowered head, and floor support. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete kneels with both knees on the floor and the hips settled back onto the heels, both arms extend forward along the floor with the hands reaching away from the knees, the forehead lowers toward the floor between the arms, and the spine lengthens into a relaxed flexed resting shape. Equipment geometry: the floor is the only support for both knees, shins, hands, and forehead, and no bench, mat outline, ball, cable, bar, or machine is present. Load and contact path: Bodyweight rests through both knees, shins, hips on the heels, and the forward arms into the floor while the spine relaxes in flexion.
+
+Identity cues that must remain visible: both knees grounded with the hips clearly sitting on the heels, both arms extended forward with the hands on the floor, the head and forehead lowered between the arms, and a continuous rounded resting shape distinct from a tabletop. The icon must be recognizable as a child's pose within three seconds and must not be confused with a cat stretch, a quadruped plank, and a kneeling forward fold.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hips lifted over the knees in a cat stretch or neutral quadruped, a cobra, plank, forward lunge, or standing fold, floating knees, feet, hands, or forehead, and any exercise equipment or a seated chair posture; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Emphasize the final child's-pose shape: both hips sit on the heels, both knees and hands stay grounded, both arms reach forward, and the forehead lowers to the floor.

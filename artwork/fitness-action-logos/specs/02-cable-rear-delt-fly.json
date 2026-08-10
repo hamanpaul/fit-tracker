@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Rear_Delt_Fly",
+  "id": "02-cable-rear-delt-fly",
+  "slug": "cable-rear-delt-fly",
+  "display_name_zh": "纜繩-後三角飛鳥",
+  "exercise_en": "cable rear delt fly",
+  "variant_en": "standing crossed high-pulley rear-delt fly",
+  "phase_en": "peak contraction with both straight arms pulled back and outward from the crossed start",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view that shows the upright torso, crossed cable paths, and both high pulleys",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with both feet planted",
+    "both arms remain straight as the shoulders move them back and outward",
+    "the elbows stay extended and the hands separate away from the front of the body",
+    "the chest and torso remain stable while the rear shoulders contract"
+  ],
+  "equipment_cues_en": [
+    "two high pulleys sit above the head on opposite sides",
+    "the left pulley cable connects to the right hand and the right pulley cable connects to the left hand",
+    "the two taut cables cross in front of the torso before reaching the hands",
+    "both handles remain continuously connected to their opposite-side pulleys"
+  ],
+  "load_path_en": "The two high pulleys load crossed taut cables through the opposite-side hands and straight arms into both rear shoulders, while both planted feet support the upright torso.",
+  "must_show_en": [
+    "two high pulleys and two continuous cables crossing in front of the body",
+    "both straight arms moving back and outward with one hand on each opposite-side handle",
+    "an upright torso and both planted feet"
+  ],
+  "must_not_show_en": [
+    "same-side cables with no crossing",
+    "a cable chest crossover, face pull, or bent-elbow row",
+    "slack or disconnected cables, crossed arms through the torso, or missing handle",
+    "dumbbells replacing the two cable paths"
+  ],
+  "confusion_set_en": [
+    "a dumbbell reverse fly",
+    "a cable chest crossover",
+    "a cable face pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Preserve the crossed topology: left high pulley to right hand and right high pulley to left hand; show both straight arms opening back and outward at the rear-delt contraction."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a standing figure with one dumbbell behind the head, a vertical loaded upper arm beside the head, a flexed elbow, and an empty opposite hand."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final silhouette shows one head, two arms and hands, two legs, and two feet without a duplicated loaded limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The loaded upper arm stays vertical beside the head while only its elbow bends behind the skull; the torso, free arm, knees, ankles, and feet remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one dumbbell connects to the loaded hand behind the head, while the opposite hand is empty and no bar, bench, cable, or second weight appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front standing body, behind-head dumbbell, bent loaded arm, free arm, shoes, and floor share one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the body while the fixed upper arm transmits the single dumbbell load through the flexed elbow behind the head; the free hand provides no load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the dumbbell plates, loaded hand and forearm behind the head, vertical upper arm, empty opposite hand, legs, and shoes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the batch rounded black silhouette, featureless head, restrained white separation, plain square background, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the behind-head weight, flexed elbow, vertical upper arm, empty opposite hand, and standing stance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, watermark, scenery, malformed glyph, or detached weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent elbow and dumbbell behind the head distinguish this from the one-arm shoulder-press lockout, skull crusher, or bicep curl."
+    }
+  },
+  "image": "03-dumbbell-one-arm-triceps-extension.png",
+  "image_sha256": "2dc43abd4a248b40bde25fc64b275e6f06ca4f6f8811831724ed405c420e7a50",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit"
+}

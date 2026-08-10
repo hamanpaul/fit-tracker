@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "06-linear-3-part-start-technique",
+  "slug": "linear-3-part-start-technique",
+  "source_exercise_id": "Linear_3-Part_Start_Technique",
+  "display_name_zh": "直線3段起跑技術",
+  "exercise_en": "linear three-part sprint start technique",
+  "variant_en": "three-point staggered sprint start setup",
+  "phase_en": "set position immediately before the explosive first step",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-facing view along the sprint direction that shows one hand on the ground, staggered feet, and the opposite arm reaching backward",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front foot is planted beneath the loaded hip while the rear foot is staggered behind on the toes",
+    "the torso leans forward with the head lower than the hips and the nose close to the front knee",
+    "one straight arm reaches down with one hand contacting the start line while the opposite arm extends backward"
+  ],
+  "equipment_cues_en": [
+    "a minimal ground start line runs beneath the contacting hand and the staggered feet"
+  ],
+  "load_path_en": "The front foot and one hand share the set-position ground contact, the rear toes are ready to push, and the backward arm counterbalances the forward body lean.",
+  "must_show_en": [
+    "one hand contacting the ground start line",
+    "two distinct staggered feet with the front leg loaded",
+    "the head lower than the hips and the opposite arm reaching backward"
+  ],
+  "must_not_show_en": [
+    "both hands on the floor like a burpee",
+    "kneeling, crawling, or a seated start",
+    "an upright running pose",
+    "starting blocks or unrelated training equipment"
+  ],
+  "confusion_set_en": [
+    "a standing sprint",
+    "a burpee",
+    "a mountain climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the start line as one restrained ground cue only; show exactly one hand down, one arm back, two staggered feet, and a forward-facing sprint direction."
+}

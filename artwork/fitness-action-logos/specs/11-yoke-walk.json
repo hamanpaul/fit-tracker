@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-yoke-walk",
+  "source_exercise_id": "Yoke_Walk",
+  "slug": "yoke-walk",
+  "display_name_zh": "軛架行走",
+  "exercise_en": "yoke walk",
+  "variant_en": "strongman yoke carry at mid-stride",
+  "phase_en": "mid-stride with the yoke crossbar resting across the upper back, both hands steadying the side posts, one foot planted, and the other stepping forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the complete yoke frame, shoulder crossbar contact, both side-post grips, the upright torso, and the short walking step",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete braces upright beneath the yoke with the head centered between the posts and the chest lifted",
+    "both hands grip the vertical side posts while the yoke rests across the upper back and shoulders",
+    "one foot is planted under the body and the opposite foot steps forward with a small controlled stride"
+  ],
+  "equipment_cues_en": [
+    "one heavy yoke has a horizontal crossbar across the shoulders and two continuous vertical side posts",
+    "both hands contact the side posts below the crossbar while the rectangular frame surrounds the body",
+    "the yoke is carried above the floor with both lower post ends visible but not anchored to the ground"
+  ],
+  "load_path_en": "The yoke crossbar loads both shoulders and upper back, the hands stabilize its two posts, and the planted foot transfers the moving apparatus load into the floor during the step.",
+  "must_show_en": [
+    "a large rectangular yoke frame with crossbar, two side posts, and both hand contacts",
+    "the crossbar visibly resting on the upper back rather than a barbell on the hands",
+    "a short walking step with one planted foot and the other foot advancing"
+  ],
+  "must_not_show_en": [
+    "a squat rack bolted to the floor, a barbell back squat, a farmer's walk, or a trap bar",
+    "the yoke posts passing through the body, hands floating away from the posts, or both feet frozen together",
+    "plates, cables, a bench, or a crossbar carried in front of the chest"
+  ],
+  "confusion_set_en": [
+    "a barbell back squat",
+    "a farmer's walk",
+    "a trap-bar carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the full carried yoke unmistakable: the crossbar sits on the upper back, both hands hold the two vertical posts, and one foot advances while the lower posts hover just above the floor."
+}

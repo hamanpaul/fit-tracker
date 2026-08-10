@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-rollout-from-bench",
+  "source_exercise_id": "Barbell_Rollout_from_Bench",
+  "slug": "barbell-rollout-from-bench",
+  "display_name_zh": "槓鈴-腹肌滾輪(凳上)",
+  "exercise_en": "barbell rollout from bench",
+  "variant_en": "bench-kneeling barbell rollout with both knees supported on the bench",
+  "phase_en": "the extended rollout with both knees on the bench, arms straight, and the bar rolled forward on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing both knees on the bench, the barbell on the floor ahead, and straight arms reaching forward from the bench",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both knees remain on the top of the bench while the lower legs trail behind",
+    "the shoulders extend forward with the abdomen off the floor and the trunk braced",
+    "both arms stay straight as the shoulders flex over the bar"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell rests on the floor just beyond the end of the bench",
+    "both hands use a medium-to-narrow grip on the same axle",
+    "the bar rolls forward on its two plates while the bench remains behind the knees"
+  ],
+  "load_path_en": "Both hands push the bar forward on the floor while the bench-supported knees anchor the body and the braced trunk resists extension.",
+  "must_show_en": [
+    "both knees visibly supported on a bench rather than the floor",
+    "a loaded barbell far ahead on the floor with both hands on the axle",
+    "straight arms and a low extended rollout line with the abdomen off the floor"
+  ],
+  "must_not_show_en": [
+    "knees on the floor, straight-leg toes support, or a standing rollout",
+    "a high pike, bent elbows, or the abdomen resting on the floor",
+    "a bar passing through the bench, body, or missing plate pair"
+  ],
+  "confusion_set_en": [
+    "a kneeling barbell ab rollout",
+    "a straight-leg barbell rollout",
+    "an ab wheel rollout"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the bench-supported knees the primary cue: both knees on top of the bench, barbell on the floor beyond its end, straight arms, and a low extended rollout; do not put the knees on the floor."
+}

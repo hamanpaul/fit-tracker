@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternate-heel-touchers.png",
+  "image_sha256": "15ff94c777803f1463a4ac6cf46f012bce0de48f2ca1e1724771bb0bb4a7abac",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine body with both knees bent and feet planted while one shoulder lifts sideways and the same-side hand reaches low toward the nearby heel."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head and torso, both arms, both bent legs, and both feet are visible with no extra or duplicated limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain flexed over planted feet, the trunk rotates in a short side crunch, and the reaching elbow and wrist follow a continuous low path toward the heel."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both feet and the pelvis share the implied floor support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The supine torso, knees, feet, arms, and floor contacts share one low three-quarter front floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The planted feet and pelvis stabilize the body while the oblique contraction lifts the shoulder and drives the same-side hand toward the heel."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two bent knees and the reaching arm from the torso, keeping the heel-touch contact readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the canonical bold rounded black silhouette, featureless head, white background, restrained cuts, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves both planted feet, bent knees, the short side crunch, and the low heel-reaching hand."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows only a clean black-and-white bodyweight pictogram with no text, glyphs, scenery, watermark, or stray artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The planted bent-knee setup plus low same-side heel reach distinguishes this from a standard crunch, Russian twist, or seated side bend."
+    }
+  }
+}

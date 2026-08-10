@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lateral-cone-hops",
+  "slug": "lateral-cone-hops",
+  "source_exercise_id": "Lateral_Cone_Hops",
+  "display_name_zh": "側向角錐單腳跳",
+  "exercise_en": "lateral cone hops",
+  "variant_en": "single-leg lateral cone hop",
+  "phase_en": "mid-flight over one cone with the takeoff leg tucked and the landing leg reaching",
+  "view_family": "side",
+  "view_description_en": "a clean side view along the row of cones that preserves the sideward hop trajectory",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso leans slightly toward the lateral landing direction",
+    "one knee is bent and lifted while the other leg reaches toward the next landing",
+    "both arms counterbalance the one-foot hop without touching a cone"
+  ],
+  "equipment_cues_en": [
+    "a low solid training cone is directly below the flight path",
+    "a short row of matching cones recedes along the lateral travel line",
+    "each cone stays on the floor as a clearance marker rather than a support"
+  ],
+  "load_path_en": "The takeoff foot has just pushed the floor and the reaching foot will absorb force beyond the cone; the cones mark clearance and do not carry body weight.",
+  "must_show_en": [
+    "one cone directly below the airborne feet",
+    "both legs separated with one tucked and one reaching",
+    "at least a short row of cones continuing in the sideward direction"
+  ],
+  "must_not_show_en": [
+    "a box or elevated platform",
+    "a two-foot landing or a stationary stance",
+    "a foot planted on top of a cone",
+    "a jump rope or extra training equipment"
+  ],
+  "confusion_set_en": [
+    "a lateral bound",
+    "a lateral box jump",
+    "a single-leg jump rope hop"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the cones small, solid, and evenly spaced on the floor, with one clean airborne hop over the nearest cone and no contact between foot and cone."
+}

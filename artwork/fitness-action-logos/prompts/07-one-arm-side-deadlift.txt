@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell side deadlift, specifically the one-arm side deadlift.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom setup with the barbell beside the body and one hand reaching a briefcase grip before the upward pull from a three-quarter front view showing a barbell beside one foot, a bent-knee setup, and one hand reaching sideways to the shaft. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees and hips are flexed in a deadlift setup with the torso braced, the feet remain planted while the body stands to the side of the bar rather than behind it, and one arm reaches down to the bar and the free arm stays separate. Equipment geometry: a straight barbell lies beside the athlete's center with matching plate stacks on one shaft, one hand takes a briefcase-style grip on the sideways bar while the other hand does not touch it, and the bar and plates stay outside the legs and share the athlete's three-quarter perspective. Load and contact path: The floor supports the plate stacks and bar, and the lifted load travels through the one-handed shaft grip, shoulder, and braced torso while both planted feet drive the side deadlift.
+
+Identity cues that must remain visible: the barbell clearly positioned beside one foot rather than between the legs, one hand gripping the shaft with both knees flexed in the setup, and both plate ends, both feet, and the separate free arm readable. The icon must be recognizable as a barbell side deadlift within three seconds and must not be confused with a conventional barbell deadlift, a one-arm suitcase deadlift, a standing side bend, and a bent-over barbell row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a conventional two-handed deadlift with the bar in front of both shins, a barbell row, side bend, or dumbbell substitute, and the bar passing through the legs or a disconnected plate stack; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the side-deadlift topology explicit: the full barbell is beside the athlete's center, the single briefcase grip is lateral, and the bar does not run between both legs as in a conventional deadlift.

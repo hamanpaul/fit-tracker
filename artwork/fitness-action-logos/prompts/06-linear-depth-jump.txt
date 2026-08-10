@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a linear depth jump, specifically the drop-and-jump depth jump between two platforms.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the soft landing on the forward target platform after dropping from the rear platform and rebounding across the gap from a clear three-quarter front view aligned with the forward travel showing a rear takeoff platform, a separated target platform, and the athlete landing on the target. The body must be anatomically coherent and mechanically believable. Body mechanics: both hips and knees flex to absorb the landing on the forward target platform, the torso leans slightly forward with both arms reaching forward for balance, and both feet land on the target platform while the rear takeoff platform remains visibly separated behind. Equipment geometry: two solid platforms are aligned along one forward path with a clear gap between them, the rear platform is the takeoff surface and the forward platform is the landing target, and the target platform supports both feet without adding rails, steps, or side obstacles. Load and contact path: The visible gap establishes the drop from the rear platform; at the shown landing phase both feet load the forward platform and the force travels through the flexed ankles, knees, and hips.
+
+Identity cues that must remain visible: two separated platforms aligned in a straight forward path, a soft bent-knee landing on the forward target platform, and the rear takeoff platform clearly behind the athlete. The icon must be recognizable as a linear depth jump within three seconds and must not be confused with a box jump, a broad jump, and a lateral box jump.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a single-box jump or a simple step-up, a lateral jump across the side of the platforms, both feet remaining on the rear platform, and rails, hurdles, or a third platform; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two platforms low, solid, and clearly separated along the same sagittal travel line; the rear platform must remain visible behind the target landing.

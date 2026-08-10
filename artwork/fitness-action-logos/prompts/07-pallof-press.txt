@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a cable anti-rotation press, specifically the two-hand Pallof press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the fully extended anti-rotation press with both hands away from the chest from a three-quarter front view of a standing subject facing forward while a shoulder-height cable approaches from one side. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted hip-width apart with slightly bent knees, the hips and shoulders stay square and the torso resists rotation away from the cable, and both arms press straight forward together from the middle of the chest. Equipment geometry: one standard handle is held with both hands in front of the chest and then at full arm extension, one continuous cable runs from a shoulder-height tower pulley at the subject's side to the handle, and the cable enters from the side and remains taut without crossing through the torso. Load and contact path: Cable tension travels from the tower pulley through one handle and both hands into the extended arms and braced torso, while both feet resist the sideways pull against the floor.
+
+Identity cues that must remain visible: a taut side cable connected to a shoulder-height pulley and one two-hand handle, both arms fully extended forward from the chest with the hips and shoulders square, and a stable hip-width stance resisting the cable's lateral pull. The icon must be recognizable as a cable anti-rotation press within three seconds and must not be confused with a cable chest press, a cable fly, a cable wood chop, and a Pallof press with rotation.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a cable chest press facing the tower or a cable fly with separate handles, a torso rotation, a wood-chop path, or a one-handed press, and a disconnected cable, a cable passing through the torso, or feet leaving the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the anti-rotation cue dominant: the cable must come from one side into a single handle held by both hands, while the hips and shoulders stay square and both arms press straight forward without rotating.

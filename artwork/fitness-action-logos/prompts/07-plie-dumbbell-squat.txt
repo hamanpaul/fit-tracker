@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a plie dumbbell squat, specifically the wide-stance toes-out dumbbell squat.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bottom squat position with the thighs near parallel to the floor from a three-quarter front view of a standing subject in a wide turned-out squat holding one dumbbell between both hands. The body must be anatomically coherent and mechanically believable. Body mechanics: the feet stand much wider than the shoulders with both toes turned outward, both knees bend and track over the turned-out feet as the thighs approach parallel, and the torso remains upright and both arms stay stationary in front of the hips. Equipment geometry: one dumbbell is held vertically by its base with both hands between the thighs, the dumbbell remains centered and separate from the knees and floor, and there is no barbell or second dumbbell. Load and contact path: The dumbbell load travels through both hands into the braced torso while squat force transfers through both hips, knees, and turned-out feet to the floor.
+
+Identity cues that must remain visible: a distinctly wide stance with both toes turned out, both hands holding one vertical dumbbell at its base, and both feet flat and both knees flexed in the low squat. The icon must be recognizable as a plie dumbbell squat within three seconds and must not be confused with a bodyweight plie squat, a goblet squat, a sumo deadlift, and a dumbbell front raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a narrow parallel-foot squat, lunge, or deadlift hinge, a barbell, two dumbbells, or a dumbbell swing, and heels lifting or knees collapsing inward; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the plie stance decisive: both feet must be wide and turned out, both knees must track outward, and one dumbbell must hang vertically from both hands between the thighs.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-pistol-squat.png",
+  "image_sha256": "d3ced02fe8faae98d737fdb09fb64c9421417b9ebab75d77f37c5ebd8b2822b7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render clearly shows the bottom of a pistol squat: one deep heel-grounded leg, one straight forward airborne leg, and one kettlebell held before the chest; these cues survive at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a round head, torso, two arms with both hands, two legs, one planted foot, and one separate airborne foot without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The planted knee is deeply flexed with the heel down, the free leg extends straight from the hip, the chest stays lifted, and both elbows bend around the front-held bell."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a visible handle and two side horns, with both hands contacting the horns in front of the sternum; no support or second weight is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front body, single-leg base, forward leg, and front kettlebell share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands brace the bell at the chest, the planted heel and foot carry the squat load, and the forward leg is visibly unsupported in the air."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the horn-held bell from both forearms and torso, while the planted and extended legs remain distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the batch's bold rounded black pictogram, restrained white separators, plain white square background, and simplified kettlebell geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the deep single-leg squat, straight forward leg, and two-hand front kettlebell remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, bench, second bell, or malformed limb."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The airborne straight leg and horn-held bell distinguish this from a bodyweight pistol squat, a two-leg goblet squat, and a shrimp squat."
+    }
+  }
+}

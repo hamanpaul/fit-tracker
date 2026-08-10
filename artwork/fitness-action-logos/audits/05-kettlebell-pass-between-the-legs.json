@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-pass-between-the-legs.png",
+  "image_sha256": "3f227075e0656e84d91104d5670b95e72f9b4f17088ce2ee1f93cb8e01f7d376",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows a comfortable planted stance and flat-back hinge with one kettlebell at the central under-leg handoff; forward and rear hands remain visible at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show one head, torso, two arms with separate hands, two legs, and two planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips hinge back, both knees bend moderately, the spine stays long, and both elbows/forearms reach the central pass without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous kettlebell handle and body sit at the under-leg exchange, with both visible hands contacting the same handle and no second implement."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front hinge, kettlebell, two hand paths, and planted stance use one consistent simplified projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The forward arm and opposite rear-reaching arm meet at the handle, the bell is visibly supported rather than resting on the floor, and both feet ground the pass."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the two arms from the thighs and keep both hand contacts and the central bell readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the batch's bold rounded silhouette, minimal white cuts, monochrome field, and simplified kettlebell rendering."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the flat hinge, central bell, two-hand W-like handoff, and two grounded feet remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no arrows, text, color, gradient, shadow, second bell, floor rest, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The single central handoff with a moderate stance and no loop separates this from the related figure-eight, upright swing, and snatch."
+    }
+  }
+}

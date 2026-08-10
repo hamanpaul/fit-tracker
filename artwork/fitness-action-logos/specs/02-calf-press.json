@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Calf_Press",
+  "id": "02-calf-press",
+  "slug": "calf-press",
+  "display_name_zh": "機械-腿推提踵",
+  "exercise_en": "calf press",
+  "variant_en": "seated calf-press machine plantar-flexion press",
+  "phase_en": "top contraction with the balls of both feet pressing down and the heels raised on the platform",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the seated calf-press machine, bent knees, foot platform, and raised heels",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete sits in the calf-press machine with both legs slightly bent",
+    "the balls of both feet contact the platform while the heels lift",
+    "the ankles plantar-flex as the feet press downward through the forefoot",
+    "both knees stay nearly stationary and the torso remains supported by the seat"
+  ],
+  "equipment_cues_en": [
+    "a seated machine provides the back and thigh support",
+    "both balls of the feet contact one shared resistance platform",
+    "the machine platform and handles remain connected to the weight stack",
+    "the heels extend visibly beyond or above the platform at the contraction"
+  ],
+  "load_path_en": "The machine resistance loads through the platform into both forefeet and plantar-flexed ankles, while the seat and back support the torso and the knees stay stable.",
+  "must_show_en": [
+    "the seated machine body with both legs slightly bent",
+    "both forefeet pressing the same platform and both heels raised",
+    "the fixed torso support, knees, and machine contact points"
+  ],
+  "must_not_show_en": [
+    "a leg-press sled with fully extended legs",
+    "a standing calf raise or a free barbell",
+    "heels hidden on the platform, knees bending through the movement, or missing machine support"
+  ],
+  "confusion_set_en": [
+    "a calf press on a leg press machine",
+    "a standing calf raise",
+    "a seated calf raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a seated calf-press machine with slightly bent knees, both balls of the feet on one platform, and both heels raised as the ankles press downward."
+}

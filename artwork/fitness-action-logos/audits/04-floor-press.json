@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-floor-press.png",
+  "image_sha256": "1d7692d8fed09d53ab2d2b622d70e12bf967b81c041f909c62cc7b329ea6e212",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a three-quarter foot-end barbell floor press at the bottom pause: the bar is above the lower chest while both elbows and upper arms contact the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands on the bar, two bent legs, and two planted feet are visible with no missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are tucked toward the ribs and at floor level, both forearms rise to the bar, the knees are bent, and both feet remain planted beyond the hips."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous straight bar passes through both hands and carries matching plate stacks at both ends; the body contacts the floor and no bench is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The foot-end three-quarter view keeps the bar, matching plates, hands, elbows, torso, knees, and floor feet aligned in one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load travels through both hands, wrists, forearms, tucked elbows, and shoulders while the head, back, upper arms, and feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both fists from the bar, both elbows from the torso and floor, and both legs/feet from the body silhouette."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner-reference bold black silhouette, featureless head, restrained white separation, monochrome palette, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the loaded bar, floor-contact elbows, tucked arms, bent knees, planted feet, and no-bench floor position remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size icon is clean black and white with no lettering, watermark, color, gradient, shadow, arrows, or malformed equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-contact upper arms, tucked elbows, loaded straight bar, and absence of a bench distinguish this from a bench press, dumbbell press, or overhead press."
+    }
+  }
+}

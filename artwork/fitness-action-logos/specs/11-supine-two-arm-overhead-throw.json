@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-supine-two-arm-overhead-throw",
+  "source_exercise_id": "Supine_Two-Arm_Overhead_Throw",
+  "slug": "supine-two-arm-overhead-throw",
+  "display_name_zh": "藥球-過頭拋擲(仰臥雙手)",
+  "exercise_en": "supine two-arm overhead throw",
+  "variant_en": "two-arm supine medicine-ball overhead throw",
+  "phase_en": "release as the torso curls up and both arms throw the ball forward from behind the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing the partial sit-up, both hands on one ball, bent knees, and the forward throw path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the knees stay bent with both feet grounded as the supine torso curls upward",
+    "both arms extend together from behind the head toward the forward release",
+    "the pelvis and feet stabilize the trunk while the torso flexes"
+  ],
+  "equipment_cues_en": [
+    "both hands contact opposite sides of one round medicine ball at release",
+    "the ball travels forward away from the head in the body's sagittal direction",
+    "no second ball or wall is present and the floor supports the lower body"
+  ],
+  "load_path_en": "The planted feet and pelvis brace the curling torso while both shoulders and hands transfer force through the ball along a forward sagittal path.",
+  "must_show_en": [
+    "both hands visibly gripping the same ball",
+    "a partial sit-up with bent knees and planted feet",
+    "the ball moving forward beyond the head from an overhead start"
+  ],
+  "must_not_show_en": [
+    "a single hand on the ball",
+    "the ball held only on the chest or directly vertical above the torso",
+    "a flat passive body, standing throw, or second ball"
+  ],
+  "confusion_set_en": [
+    "a supine one-arm overhead throw",
+    "a supine chest throw",
+    "a weighted sit-up with a ball"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both hands on opposite sides of one ball and keep the throw forward from behind the head; never render the single-arm variant or a chest pass."
+}

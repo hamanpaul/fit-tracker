@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-incline-inner-biceps-curl.png",
+  "image_sha256": "26d8c4159226a010304a7a9f580d6d9d3f9585a86eb49827b6e03d8b3012b17a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixels show a supported incline athlete in a symmetric double-biceps top shape, with both dumbbells beside the shoulders and elbows flared outward."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, incline-supported torso, two upper arms, two bent forearms and hands, two dumbbells, two legs, and feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex outward while the upper arms remain near the torso and the forearms align with the side deltoids."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand holds one separate dumbbell beside a shoulder, and the incline bench pad and frame remain one connected support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The upright torso, incline pad, arms, dumbbells, legs, and floor contacts share one consistent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads a hand through a fixed elbow and biceps contraction while the bench supports the torso and both feet stabilize it."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation preserves both outward elbows, forearms, hand contacts, dumbbell plates, bench edge, and two feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px PNG matches the series black rounded pictogram language, white background, centered framing, and restrained separation."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The actual 128px reduction retains the double-biceps silhouette, two side weights, incline support, and planted feet."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The RGB PNG contains no text, watermark, colored pixels, malformed plate geometry, or decorative background artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The outward double-biceps shape and weights beside the shoulders distinguish this from a neutral hammer curl, ordinary incline curl, or lateral raise."
+    }
+  }
+}

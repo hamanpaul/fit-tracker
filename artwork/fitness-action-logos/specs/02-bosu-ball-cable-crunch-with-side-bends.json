@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bosu_Ball_Cable_Crunch_With_Side_Bends",
+  "id": "02-bosu-ball-cable-crunch-with-side-bends",
+  "slug": "bosu-ball-cable-crunch-with-side-bends",
+  "display_name_zh": "纜繩-BOSU球捲腹側彎身",
+  "exercise_en": "bosu ball cable crunch with side bends",
+  "variant_en": "straight-arm double-cable crunch on a BOSU ball",
+  "phase_en": "top crunch position before the alternating side-bend finisher",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of the raised crunch torso, wide feet, BOSU ball, and two low cable paths",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lower back and pelvis curve over the BOSU ball while the torso lifts",
+    "both feet are planted in a wide stance",
+    "both arms stay straight and reach forward between the knees",
+    "the hands remain at knee height while the torso performs one crunch"
+  ],
+  "equipment_cues_en": [
+    "two low pulleys send separate taut cables upward to two hand handles",
+    "both hands hold the cable handles with the cables visible to the wrists",
+    "the BOSU ball supports the lower back beneath the raised torso",
+    "the two cable paths remain separate and clear of the body"
+  ],
+  "load_path_en": "Each low pulley loads a cable and hand into the straight arms and crunching torso, while the BOSU ball supports the lower back and both planted feet brace against the floor.",
+  "must_show_en": [
+    "the raised torso curling from a BOSU ball with both arms straight",
+    "two separate low-pulley cables connected to both hands",
+    "both wide-planted feet and the BOSU support"
+  ],
+  "must_not_show_en": [
+    "one cable, one handle, or a disconnected pulley path",
+    "a kneeling cable crunch or a normal sit-up without a BOSU",
+    "alternating side bends as the only visible action",
+    "bent arms, cables through the torso, or a missing foot"
+  ],
+  "confusion_set_en": [
+    "a kneeling cable crunch",
+    "a cable side bend",
+    "a decline sit-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Render one straight-arm crunch at the top of the BOSU-supported motion before the side-bend finisher; keep both low-pulley cables taut, separate, and connected to both hands."
+}

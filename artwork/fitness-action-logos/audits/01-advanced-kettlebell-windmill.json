@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-advanced-kettlebell-windmill.png",
+  "image_sha256": "1dacdf1123b0af6033de27310a7bfdde94ebf56a533f2c6e9174927e4ce24a22",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:41:29+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one kettlebell locked overhead, a pronounced lateral hip hinge under that arm, the free hand behind the back, and both feet planted wide."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head is joined to the torso by a solid neck bridge, the overhead arm and rear free-hand cue are present, and both legs and feet are distinct with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The overhead elbow is locked, the shoulder-to-hip line supports a long lateral hinge, both knees remain stable, and the spine does not collapse into a rounded fold."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell has a continuous handle and bell directly above the locked hand and shoulder; no second weight or disconnected equipment is visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The kettlebell, overhead arm, torso, hips, legs, and floor contacts share one consistent three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The overhead hand transfers the kettlebell through a locked shoulder into the hinged torso, while both planted feet stabilize the lateral load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the torso from the legs and keep the rear free-hand cue visible without breaking the overhead hand-to-kettlebell path."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use a bold rounded black silhouette, featureless connected head, simplified kettlebell, white background, and generous margins consistent with the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel reduction preserves the overhead kettlebell, diagonal hinged torso, and wide planted stance."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean black-and-white pictogram with no text, glyphs, scenery, watermark, floating head, or malformed equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The overhead kettlebell plus lateral hip hinge and rear free hand distinguish this movement from a single-arm press, kettlebell side bend, or dumbbell windmill."
+    }
+  }
+}

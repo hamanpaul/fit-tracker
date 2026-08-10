@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-pull-ups.png",
+  "image_sha256": "d0654f7b24465e1c0951693ef69f7c6c65ffc6592791d41486013a76a5d12f2e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the suspended athlete pulls upward with the head above an overhead bar and a plate hanging from a dip belt."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected silhouette shows one head, torso, two bent arms, two legs, and both airborne feet without fused or extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed toward the ribs and the legs hang below the pelvis in a believable pull-up position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both overhand hands connect to the single overhead bar, while the belt, chain, and one hanging plate form a continuous weight setup."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The overhead bar, body, belt chain, plate, and limb silhouettes use one coherent frontal three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The force path reads from both hands into the overhead bar and from the pelvis through the belt and chain into the hanging plate."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both arms, belt chain, plate, legs, and bar while the head remains clearly above the bar."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the owner style with bold rounded black forms, minimal white separation, featureless anatomy, and white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-over-bar relationship, flexed arms, suspended feet, and hanging plate remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and thumbnail contain no text, color, gradient, shadow, watermark, malformed mark, or duplicate limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The head above the bar plus the visible belt-chain-plate distinguishes weighted pull-ups from an unweighted pull-up, pulldown, and dip."
+    }
+  }
+}

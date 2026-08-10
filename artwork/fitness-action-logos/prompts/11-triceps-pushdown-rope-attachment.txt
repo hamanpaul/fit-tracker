@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a triceps pushdown rope attachment, specifically the standing high-pulley rope triceps pushdown.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the bottom lockout with the two rope ends separated beside the thighs and the elbows fully extended from a three-quarter front view that separates both rope ends, hands, elbows, and the high-pulley cable path. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is upright with a small forward inclination and both feet stay planted, both upper arms remain close to the sides and nearly vertical, and both elbows reach full extension while the shoulders stay low and the torso stays still. Equipment geometry: a high pulley connects by one continuous cable to a single rope attachment, both hands use a neutral grip on the rope with one hand on each side, and the rope ends flare apart beside the thighs without any straight bar or V-bar. Load and contact path: High-pulley tension travels through the cable and rope into the two hands and extending elbows; the feet and fixed torso counter the downward load.
+
+Identity cues that must remain visible: two distinct rope ends held beside the thighs, close stationary upper arms with both elbows extended, and one continuous rope-to-cable path leading to the high pulley. The icon must be recognizable as a triceps pushdown rope attachment within three seconds and must not be confused with a straight-bar triceps pushdown, a V-bar triceps pushdown, and a straight-arm cable pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a rigid straight bar or V-shaped handle, both rope ends joined into one horizontal bar at the thighs, and a row, curl, or cable path crossing through the torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a visibly braided single rope with two separated ends; leave a small white gap between the ends and keep the cable attachment continuous above.

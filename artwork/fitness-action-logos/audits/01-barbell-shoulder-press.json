@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom of a seated back-supported shoulder press inside a rack, with the bar at shoulder height slightly in front of the head and both elbows flexed."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, neck, torso, both arms and hands, both legs, and both planted feet are complete with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso and head stay against an upright bench back, both elbows flex below the bar, forearms remain near vertical, wrists stack under the shaft, and feet stay grounded."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous loaded bar spans both shoulder-width hand contacts between two rack uprights, sits just in front of the face, and terminates in matching plate-and-sleeve ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, upright bench back, rack, bar, plates, arms, and feet use one consistent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands support the bar at shoulder level while the back-supported seat and planted feet stabilize the body; the shaft remains clear of the head and neck."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White contours expose the bench back, both flexed elbows, vertical forearms, hand grips, bar-to-face gap, rack uprights, plates, and feet."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual image uses bold rounded black silhouette shapes, restrained white separators, plain white background, square canvas, and centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the rack, seated back support, shoulder-level bar in front of the head, bent arms, and planted feet remain recognizable as a shoulder press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, scenery, behind-neck bar, broken shaft, malformed rack, extra limbs, floating feet, or bar through the face appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright back support and shoulder-height bar distinguish this from a flat bench press, standing push press, behind-neck press, or dumbbell shoulder press."
+    }
+  },
+  "image": "01-barbell-shoulder-press.png",
+  "image_sha256": "178193dcb68fe0a86195c85d545283c9254f2b06a62257d32cc0c0814c21fbc6",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "evidence_source": "actual-pixels"
+}

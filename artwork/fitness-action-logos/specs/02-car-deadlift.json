@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Car_Deadlift",
+  "id": "02-car-deadlift",
+  "slug": "car-deadlift",
+  "display_name_zh": "汽車硬舉",
+  "exercise_en": "car deadlift",
+  "variant_en": "strongman car-deadlift apparatus with neutral-grip handles",
+  "phase_en": "bottom pull setup with the hips lowered, knees bent, chest lifted, and both hands gripping the neutral handles",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the hip-hinged athlete between the apparatus handles, the lifting frame, and the visibly loaded vehicle body",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands between the apparatus handles with both feet about hip width apart",
+    "the hips sit back and the knees bend while the chest stays lifted and the back remains arched",
+    "both arms hang straight to the neutral handles and the head looks forward",
+    "the heels stay grounded as the body prepares to drive the apparatus upward"
+  ],
+  "equipment_cues_en": [
+    "a strongman car-deadlift frame has one neutral handle beside each leg",
+    "both handles connect to the same lower lifting frame rather than to a free barbell",
+    "a simplified car or heavy vehicle body is visibly loaded on the lifting frame",
+    "the apparatus frame and loaded vehicle remain grounded on a coherent base"
+  ],
+  "load_path_en": "The loaded vehicle transfers resistance through the lifting frame and both neutral handles into the athlete's straight arms, hips, knees, and grounded heels while the back and chest stay braced.",
+  "must_show_en": [
+    "both hands gripping separate neutral handles at the sides of the legs",
+    "the bent-knee hip-hinge setup with chest lifted and feet planted",
+    "the connected strongman lifting frame with a visible car or heavy vehicle load",
+    "one coherent apparatus base supporting the vehicle and handles"
+  ],
+  "must_not_show_en": [
+    "a barbell deadlift or trap-bar deadlift with no car-deadlift apparatus",
+    "a squat with the hands floating away from the handles",
+    "handles disconnected from the lifting frame, a missing vehicle load, or a frame passing through the body",
+    "rounded collapsed back, floating heels, or an unsupported vehicle"
+  ],
+  "confusion_set_en": [
+    "a barbell deadlift",
+    "a trap-bar deadlift",
+    "a barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the vehicle load and the two neutral side handles unmistakable: the athlete must be in the bottom deadlift setup between the handles, with the handles visibly connected to one lifting frame under the car body."
+}

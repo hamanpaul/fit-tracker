@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "09-smith-machine-hip-raise",
+  "slug": "smith-machine-hip-raise",
+  "source_exercise_id": "Smith_Machine_Hip_Raise",
+  "source_index": 68,
+  "batch": 9,
+  "display_name_zh": "機械-史密斯機抬臀",
+  "exercise_en": "smith machine hip raise",
+  "variant_en": "supine Smith-machine hip raise with feet pressing the bar",
+  "phase_en": "top hip raise with the pelvis lifted off the bench while both feet press the guided bar and the knees remain slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing a supine subject on a bench inside Smith rails, both feet contacting one transverse bar above the legs, both hands holding the machine sides, and the pelvis lifted away from the bench with a slight knee bend",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the upper back and head remain supported on the bench while the pelvis curls upward",
+    "both knees stay slightly bent and both feet press the same bar above the legs",
+    "both hands grip the machine sides to stabilize the body",
+    "the hips are visibly elevated above the bench at the top contraction"
+  ],
+  "equipment_cues_en": [
+    "one bench lies inside a Smith machine with two parallel vertical rails",
+    "one transverse guided bar with both ends is contacted by the soles of both feet",
+    "both hands visibly hold the Smith machine sides while the bench supports the upper back"
+  ],
+  "load_path_en": "The guided bar loads both feet and slightly bent legs while pelvic rotation lifts the hips from the bench; the upper back stays supported and both hands stabilize on the machine sides.",
+  "must_show_en": [
+    "both feet pressing one bar above the legs with both knees slightly bent",
+    "the pelvis clearly lifted above the bench while the upper back remains supported",
+    "both hands gripping the machine sides",
+    "both Smith rails and both bar ends sharing one coherent perspective"
+  ],
+  "must_not_show_en": [
+    "feet on the floor, a standing hip thrust, or a leg press machine",
+    "straight knees with a hanging leg raise or a bar behind the neck",
+    "a bar floating without foot contact, one missing foot, or one-sided hip lift",
+    "a bench press or a prone back extension"
+  ],
+  "confusion_set_en": [
+    "a supine leg raise",
+    "a barbell hip thrust",
+    "a Smith machine leg press",
+    "a reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the feet-to-bar topology first: both soles must press one guided Smith bar, both hands must hold the machine sides, the upper back must stay on the bench, and the pelvis must visibly lift above it with slightly bent knees. Do not render a floor leg raise or ordinary hip thrust."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-pyramid",
+  "source_exercise_id": "Pyramid",
+  "slug": "pyramid",
+  "display_name_zh": "抗力球-金字塔式",
+  "exercise_en": "exercise-ball pyramid stretch",
+  "variant_en": "prone exercise-ball pyramid with the hips as the highest point",
+  "phase_en": "static pike position with the hips elevated over the ball and all four limbs supported",
+  "view_family": "side",
+  "view_description_en": "a clean side view that makes the ball under the pelvis, the high hips, and the four floor contacts form a readable pyramid",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips are the highest point while the torso folds forward over the ball",
+    "both arms reach down to the floor in front of the ball",
+    "both legs extend back to separate floor contacts with the feet planted"
+  ],
+  "equipment_cues_en": [
+    "one round exercise ball supports the pelvis and lower abdomen",
+    "both hands and both feet contact the floor around the ball",
+    "the ball stays under the center of the body and does not replace any limb contact"
+  ],
+  "load_path_en": "The hands and feet brace against the floor while the ball carries the pelvis and lower abdomen, creating a stable elevated-hip pyramid shape.",
+  "must_show_en": [
+    "one round ball visibly supporting the pelvis or lower abdomen",
+    "both hands and both feet contacting the floor",
+    "hips higher than the shoulders in a folded pyramid silhouette"
+  ],
+  "must_not_show_en": [
+    "a flat plank with the hips level to the shoulders",
+    "a ball under the chest with dangling feet",
+    "a downward-dog pose without ball contact or a kneeling support"
+  ],
+  "confusion_set_en": [
+    "a pike push-up",
+    "an exercise-ball plank",
+    "a downward dog stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the ball partially visible under the pelvis and make the hands, feet, and high hips read as one static four-point pyramid rather than a dynamic roll."
+}

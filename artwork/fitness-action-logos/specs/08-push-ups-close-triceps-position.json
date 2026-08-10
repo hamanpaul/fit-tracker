@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-push-ups-close-triceps-position",
+  "source_exercise_id": "Push-Ups_-_Close_Triceps_Position",
+  "slug": "push-ups-close-triceps-position",
+  "display_name_zh": "徒手-伏地挺身(窄距三頭)",
+  "exercise_en": "close-grip triceps push-up",
+  "variant_en": "bodyweight push-up with hands close under the shoulders",
+  "phase_en": "bottom position with the chest nearly touching the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that exposes the close palms, tucked elbows, chest clearance, and both toes",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the body remains a rigid plank from the head through the heels",
+    "both hands are close together directly under or slightly inside the shoulders",
+    "both elbows track close to the ribs as the chest lowers"
+  ],
+  "equipment_cues_en": [
+    "both palms contact the floor in a narrow support base",
+    "both toes press into the same floor plane behind the body",
+    "no bench, handle, or other equipment supports the movement"
+  ],
+  "load_path_en": "The floor reaction travels through both close-set palms and flexed elbows into the torso while both toes anchor the straight body against the ground.",
+  "must_show_en": [
+    "close hand placement under the shoulder line",
+    "both elbows tucked beside the torso and the chest close to the floor",
+    "both toes grounded with the hips aligned to the shoulders"
+  ],
+  "must_not_show_en": [
+    "wide elbows and hands placed far outside the shoulders",
+    "hands merged into one palm or one missing elbow",
+    "kneeling, bench-supported, or triceps dip geometry"
+  ],
+  "confusion_set_en": [
+    "a standard push-up",
+    "a wide-hand push-up",
+    "a bench dip"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the narrow palm base and tucked elbow silhouette as the primary identity cue; do not turn the pose into a diamond-hand caricature."
+}

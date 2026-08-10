@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-stride-jump-crossover.png",
+  "image_sha256": "19f1b7b4d4a5bdd9e4076179eb2a64d332bfe1f45d5820a615ae4e8a97f71b7b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one foot driving from the box top, the opposite knee lifted across the body, an airborne trailing foot, and swinging arms."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Round head, torso, two arms, two legs, and both feet are readable; the airborne foot is separate from the planted foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The support hip and knee flex for takeoff, the opposite hip and knee drive upward, and arm joints form a natural counter-swing."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The rectangular box has a clear top and front and side faces, with one sole visibly contacting the top."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The box top, vertical faces, body, and floor share one coherent three-quarter view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One foot visibly loads the box top; the opposite foot is airborne with no impossible floor or box contact."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation around the crossed thighs, ankles, and box edge keeps the airborne leg distinguishable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference black silhouette, rounded head, white cuts, and plain monochrome background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the box, single-foot support, raised knee, and airborne-leg silhouette."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The box-top takeoff foot, crossed high knee, and airborne opposite foot distinguish a crossover jump from a static step-up."
+    }
+  }
+}

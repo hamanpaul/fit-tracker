@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-squat-clean-grip",
+  "slug": "front-squat-clean-grip",
+  "display_name_zh": "槓鈴-頸前深蹲(上膊握)",
+  "exercise_en": "front squat clean grip",
+  "variant_en": "deep front squat with a fingertip clean grip on the front bar",
+  "phase_en": "bottom position with the bar resting on the deltoids and elbows high",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows both barbell ends, the bar below the chin on the front shoulders, high elbows, fingertips under the shaft, deep squat joints, and both feet",
+  "equipment_axis": "vertical",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests across both front deltoids and lightly approaches the clavicles while a clear gap remains at the neck",
+    "both elbows point high and forward with the shoulders supporting the bar while both hands touch it only with the fingertips",
+    "the torso stays upright as both hips and knees flex deeply between the feet",
+    "both feet are planted at a medium stance with the knees tracking over the toes"
+  ],
+  "equipment_cues_en": [
+    "one continuous straight bar crosses both shoulders and carries matching plate stacks at both visible ends",
+    "the clean-grip fingertips sit under the shaft near both shoulders and do not become a crossed full-hand grip"
+  ],
+  "load_path_en": "The bar rests on both deltoids with fingertip guidance, transfers through the upright trunk and flexed hips and knees, and reaches the floor through both planted feet.",
+  "must_show_en": [
+    "high elbows and fingertip clean grip under the front bar",
+    "the bar below the chin with both plate ends visible",
+    "a deep upright squat with both feet planted"
+  ],
+  "must_not_show_en": [
+    "crossed arms with full hands gripping, open hands not touching, or a bar behind the neck",
+    "low elbows, a back squat, overhead bar, or a rack frame crossing the body",
+    "missing bar end, impossible wrist bend, or floating feet"
+  ],
+  "confusion_set_en": [
+    "a conventional front barbell squat",
+    "a Frankenstein squat",
+    "a clean catch",
+    "a back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make clean grip decisive: both elbows are high, only separated fingertips touch under the bar, and the bar rests on the front deltoids below the chin. Keep both plate ends, deep squat, and planted feet visible; do not cross the forearms.",
+  "source_exercise_id": "Front_Squat_Clean_Grip"
+}

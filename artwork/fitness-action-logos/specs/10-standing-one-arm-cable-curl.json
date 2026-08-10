@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-one-arm-cable-curl",
+  "source_exercise_id": "Standing_One-Arm_Cable_Curl",
+  "slug": "standing-one-arm-cable-curl",
+  "display_name_zh": "纜繩-彎舉(站姿單手)",
+  "exercise_en": "standing one-arm cable curl",
+  "variant_en": "single-handle low-pulley curl with free hand on the waist",
+  "phase_en": "top contraction with the single cable handle near the working shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one low pulley, one taut cable to the working hand, the curled handle near the shoulder, and the free hand on the waist",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with both feet shoulder-width apart",
+    "the working upper arm remains vertical and close to the ribs",
+    "the working elbow flexes so the forearm curls the handle toward the biceps",
+    "the free hand rests on the waist and the hips and shoulders remain square"
+  ],
+  "equipment_cues_en": [
+    "one low pulley sends one continuous cable to one single handle",
+    "the working hand is the only hand gripping the cable handle and the free hand is empty",
+    "the cable stays taut from the pulley to the curled handle without a bar or second line"
+  ],
+  "load_path_en": "Cable tension travels from the low pulley through one line and handle into the working hand and forearm across the fixed elbow, while the free hand and both feet stabilize the upright body.",
+  "must_show_en": [
+    "one low pulley, one cable, and one handle",
+    "one working arm curled near the shoulder with the upper arm fixed",
+    "the free hand clearly resting on the waist",
+    "both feet and the upright single-arm stance"
+  ],
+  "must_not_show_en": [
+    "a bilateral cable curl with two handles",
+    "a dumbbell, barbell, or disconnected cable",
+    "the free hand gripping another implement or the working elbow drifting forward",
+    "a triceps pushdown, swing, or seated curl"
+  ],
+  "confusion_set_en": [
+    "a standing dumbbell curl",
+    "a standing biceps cable curl",
+    "a standing one-arm cable triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the one-arm topology explicit: one low pulley, one taut cable, one curled handle, and the empty free hand on the waist. Keep the working upper arm fixed beside the ribs; do not add a second handle."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-exercise-ball-crunch.png",
+  "image_sha256": "f525160eeaaff25447e18ae58aaba7a63b2304ba74bd5ffcb3c78b44eee57f4d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top of a stability-ball crunch: the lower back is supported on the large ball, the shoulders curl upward, both knees stay bent with both feet planted, and both forearms cross over the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, trunk, both shoulders and arms, both forearms/hands crossed at the chest, both thighs and lower legs, and both planted feet are represented without a missing or duplicated limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine is flexed over the ball, the shoulders lift while the neck stays neutral, both hips and knees remain flexed, and the ankles stay grounded beneath the knees."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One large spherical stability ball supports the lumbar/pelvic region; no second ball, bench, cable, or other equipment is present, and the crossed forearms remain free above it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slight side/front floor view keeps the ball under the lower back, the curled torso above it, and both grounded feet in one coherent depth relationship."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The ball carries the lower-back support contact, both feet transfer stabilizing force into the floor, and abdominal trunk flexion lifts the shoulders while the forearms stay crossed at the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the ball outline visible beneath the back, both feet distinct from the floor, both bent knees readable, and the crossed forearms distinct from the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 128px reduced read, the large ball, curled upper body, bent legs, planted feet, and compact crossed-arm cue remain legible as a ball crunch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The 1254px actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The lumbar support on one large ball, shoulder curl, planted feet, and forearms crossed over the chest distinguish this from a floor crunch, ball pike, sit-up, or ball back extension."
+    }
+  }
+}

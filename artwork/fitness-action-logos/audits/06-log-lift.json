@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-log-lift.png",
+  "image_sha256": "b13e367b6882e430e156186a24c6447dcf3972750013f62f74c0aa4ff50f00e4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示站姿雙手將厚圓木保持在頭頂、雙肘伸直、雙腳落地；128px 仍可辨強人圓木上舉的粗圓木與雙握把。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右上臂與前臂、雙手、雙腿和雙腳，未見缺肢、多肢或融合手。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩與雙肘沿垂直上舉路徑接近鎖定，軀幹直立、髖膝站姿、頭部位於圓木下方且不被器材穿過。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "粗圓柱 log 橫向連續，兩個獨立中性握把各連到一隻手，左右圓端共用同一橫向軸；不是細槓鈴。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、圓木兩端、握把與接觸點採一致的略 3/4 正面投影，圓木兩端縮短關係合理。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手把力量傳入兩個圓木握把和圓木本體，軀幹承接頭頂負荷，雙腳接地提供完整反力路徑。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出兩條手臂、兩個握把與頭部間隙；圓木沒有吞沒手部或穿過頭頸，128px 仍保留雙握把。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色粗圓角剪影、白底與少量白色分隔線，圓木設備以同樣簡化程度呈現，與系列一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨厚圓木、雙手、直立雙腳與頭下 overhead lockout。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層或陰影；圓木端面與握把邊界乾淨，無多餘肢體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "厚圓木、兩個內嵌中性握把與短圓端區別細槓鈴肩推；圓木位於頂端而非胸前 clean 或前蹲。"
+    }
+  }
+}

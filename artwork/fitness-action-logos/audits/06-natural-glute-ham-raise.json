@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-natural-glute-ham-raise.png",
+  "image_sha256": "5ffb950df029e7fb78562905257ad1589e59b60c56f5e6fc23add246a77cea10",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:55:49+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現單一運動員直立跪在 GHR knee pad、雙踝位於 rollers 下方、軀幹疊在大腿上的 natural glute ham raise 起始相位；128px仍保留 pad、rollers 與直立人體。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、頸、軀幹、雙臂雙手、雙腿與雙腳完整；兩膝、兩踝與足部在機械接觸旁可分辨。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖伸展、軀幹直立、雙膝跪於 pad、雙小腿向後並由 ankle rollers 固定，頸部中立，關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一個 knee seat、兩個獨立 ankle rollers 與穩定支架連續；rollers 各自接觸一側踝部，未穿過身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、knee pad、兩 roller 與支架均在同一側視機械投影，支架底座與接觸軸一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙膝由 pad 支撐，雙踝由兩 roller 固定，身體重量經伸展髖與軀幹準備進入後續 hamstring descent，接觸點清楚。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "頭、軀幹、雙臂與 pad 以白色分隔，兩 roller 及後方小腿/足部沒有被支架完全吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與器械平面剪影、白底、圓角支架與節制白線符合 batch-06。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨直立跪姿、knee pad、兩 ankle rollers 與 GHR 支架。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或 malformed machine parts；輪廓與 rollers 連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "直立跪姿、兩踝 rollers 與 GHR pad 區別 Nordic curl、45-degree back extension 與 lying leg curl。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-toe-touchers.png",
+  "image_sha256": "a80323403e4567995bfbee90d56e49b58d8213cb96e29e4a0cc28c3da71a6c22",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:26+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and in the 128px thumbnail, a supine figure curls upward from a grounded mat while two joined legs rise near vertical and two arms reach toward the toes."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The final redraw shows a round head, torso, two distinct straight arms separated by a white seam, two joined legs with a leg seam, and both feet at both sizes."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The pelvis and low back remain on the mat, the hips flex with softly extended knees, and the trunk curls toward the elevated feet without impossible joint angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Only a plain horizontal floor or mat is visible beneath the pelvis and low back; there is no bench, handle, cable, or external weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view body, joined legs, mat contact, and upward reaching arms remain in one consistent projection at full size and in the thumbnail."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The mat visibly supports the low back and pelvis while the abdominal curl brings both arms and the torso toward the unsupported toes."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The redraw's white cut clearly separates both reaching arms and both legs; the original and 128px pixels retain two hands, two feet, and the grounded torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, restrained white cuts, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the mat, curled torso, two separated reaching arms, joined near-vertical legs, and toe-touch direction."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels at both reviewed sizes contain no text, labels, watermark, color, gradient, shadow, extra body parts, or malformed glyph artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The grounded low back, joined straight legs, and two-arm reach distinguish toe touchers from a passive leg raise, tuck crunch, and V-up."
+    }
+  }
+}

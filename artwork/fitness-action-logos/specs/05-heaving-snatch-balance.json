@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-heaving-snatch-balance",
+  "source_exercise_id": "Heaving_Snatch_Balance",
+  "slug": "heaving-snatch-balance",
+  "display_name_zh": "槓鈴-借力抓舉平衡",
+  "exercise_en": "heaving snatch balance",
+  "variant_en": "barbell snatch-balance drill",
+  "phase_en": "receiving phase immediately after the dip and drive, with the athlete under the bar in a full overhead squat",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that keeps the wide bar, both plate ends, overhead hands, deep squat, and turned-out feet readable",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips and knees are deeply flexed in a full squat",
+    "the feet are wider than hip width and turned slightly outward",
+    "both elbows are locked with the shoulders active and the torso upright"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell is held overhead with a very wide snatch grip",
+    "both hands contact the same bar outside the shoulders",
+    "matching plate stacks remain aligned on the transverse bar axis"
+  ],
+  "load_path_en": "The hands support the bar overhead through locked elbows and shoulders while the torso transfers the load through the flexed hips and knees into both planted feet.",
+  "must_show_en": [
+    "the barbell directly overhead with both hands widely spaced",
+    "a deep receiving squat with both knees and both feet visible",
+    "turned-out feet and an upright torso under the bar"
+  ],
+  "must_not_show_en": [
+    "the bar resting behind the neck or in a front-rack position",
+    "bent elbows or a shallow dip without the receiving squat",
+    "a missing plate end, missing foot, or bar passing through the head"
+  ],
+  "confusion_set_en": [
+    "an overhead squat",
+    "a full snatch",
+    "a barbell back squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the deep catch under a wide overhead bar the dominant silhouette; do not depict a separate pull or a bar across the back."
+}

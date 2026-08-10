@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Incline_Pushdown",
+  "id": "02-cable-incline-pushdown",
+  "slug": "cable-incline-pushdown",
+  "display_name_zh": "纜繩-下壓(上斜)",
+  "exercise_en": "cable incline pushdown",
+  "variant_en": "straight-arm incline cable pullover",
+  "phase_en": "top position with the straight bar overhead and both arms extended",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of an incline-bench body, overhead straight bar, and high-pulley cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the upper back and hips are supported along an incline bench",
+    "both arms remain straight as the shoulders move the bar overhead",
+    "both hands use a pronated shoulder-width grip",
+    "both feet remain anchored on the floor or bench support"
+  ],
+  "equipment_cues_en": [
+    "a high pulley sits behind and above the incline bench",
+    "a straight bar attachment connects to one taut cable",
+    "both hands hold the same bar above the head at the end position",
+    "the incline bench supports the torso while the cable stays clear of the face"
+  ],
+  "load_path_en": "The high pulley loads the taut cable and straight bar through both hands and extended shoulders, while the incline bench and anchored feet support the torso.",
+  "must_show_en": [
+    "the incline-bench-supported body",
+    "both hands holding one straight bar overhead with arms extended",
+    "the high-pulley cable visibly connected to the bar"
+  ],
+  "must_not_show_en": [
+    "a standing cable pushdown or a bent-elbow triceps extension",
+    "a disconnected cable or a bar passing through the face",
+    "a flat bench, low pulley, or barbell replacing the cable system",
+    "a missing hand, bench contact, or foot support"
+  ],
+  "confusion_set_en": [
+    "a cable pullover",
+    "a cable incline triceps extension",
+    "a straight-arm pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the straight-arm overhead end position specified by the instructions, preserving the incline bench and high-pulley connection; do not turn the listed pushdown into a bent-elbow pressdown."
+}

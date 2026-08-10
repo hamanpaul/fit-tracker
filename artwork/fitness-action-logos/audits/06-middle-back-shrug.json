@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-middle-back-shrug.png",
+  "image_sha256": "0ca58f86456522979722f7f09f9af936b79c2ff5fa2cfb76d06bdb76dcb43e91",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸以高位三分之四前視呈現單一俯臥者：胸腹貼在斜面胸墊、骨盆與雙腿越過低端，兩臂近伸直垂下握啞鈴，三秒內可辨為中背聳肩。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可見一個圓頭、完整軀幹、左右肩臂與雙手、兩條腿與雙腳；沒有第二人物、額外肢體或融合手腳。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙肩由軀幹外側連出，兩肘接近伸直、前臂向下，雙腕接在啞鈴握柄；髖膝保持可理解的伸展俯臥線。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "原尺寸可追蹤單一斜面胸墊至開放支架；左、右手各自連接一個分離啞鈴，兩啞鈴沒有合併或穿過身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、斜墊、支架與兩啞鈴均採同一高位三分之四前視；墊面與支架方向一致，沒有把側面人體與正面器材拼接。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "胸腹接觸斜面墊，雙腳在低端後方，雙手握住啞鈴；阻力由啞鈴經近伸直雙臂回到肩胛與上背，支撐接觸成立。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "原尺寸兩條垂直手臂分列軀幹左右並各自接到啞鈴，雙腿與雙腳分離；128px 實際縮圖仍保留雙臂、雙啞鈴、斜墊與雙腳輪廓。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸採粗黑圓角剪影、必要白色分隔線、純白背景與安全留白，符合 batch-06 canonical back-squat style-only 參考語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "128px 實際縮圖仍可讀出俯臥斜墊、垂直雙臂、兩個啞鈴與後伸雙腿，沒有縮小後消失的必要接觸點。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與128px均無文字、假字、箭頭、顏色、漸層、陰影或漂浮碎片；白色分隔線只用於輪廓與關節辨識。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "近伸直垂臂與胸腹斜墊接觸區分俯臥中背聳肩與肘部回拉的啞鈴划船；俯臥斜墊排除站姿聳肩，垂直臂路徑也不讀成反向飛鳥。"
+    }
+  }
+}

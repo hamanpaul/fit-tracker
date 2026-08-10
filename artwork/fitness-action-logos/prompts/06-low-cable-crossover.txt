@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a low cable crossover, specifically the standing bilateral low-pulley cable crossover.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both handles brought together in front of the chest from a three-quarter front view that shows both low pulleys, the two rising cable paths, and both handles meeting at the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands in a stable split stance with both feet planted and the torso upright, both elbows remain slightly bent as both arms travel upward and inward, and both hands meet at the midline in front of the chest with the palms turned upward. Equipment geometry: two low pulleys sit outside the feet and each sends one taut cable upward to a separate handle, the two cables remain visibly continuous from the low pulleys to both hands, and the handles converge in front of the chest without a shared bar or machine pad. Load and contact path: Both hands pull the separate handles into the chest-line convergence, with each cable carrying force down to its own low pulley, weight stack, and frame while both feet stabilize the stance.
+
+Identity cues that must remain visible: both handles together in front of the chest, two separate taut cables diverging downward to two low pulleys, and both planted feet and the stable upright torso. The icon must be recognizable as a low cable crossover within three seconds and must not be confused with a high cable crossover, a dumbbell fly, and a cable chest press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: high pulleys or cables descending from above the shoulders, a dumbbell fly or a chest press machine, a disconnected cable or a cable passing through the torso, and one handle or one side of the crossover disappearing; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the two low-pulley cables visible as separate rising diagonals that meet at the chest; do not turn the movement into a high crossover or a shared-bar press.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-zercher-squats.png",
+  "image_sha256": "469192255acb883e89fe901a82acd6e81f3eb69854ff27295a56c8fb6eb714f9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:00:37+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both sizes, the athlete holds a loaded bar across both inner elbows and forearms while sitting in a deep front-loaded squat."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, clasped hands, two bent legs, and both planted feet are complete and separate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees flex deeply, the torso remains upright, and both elbows form the front cradle without impossible joint crossings."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One straight bar runs through both elbow crooks with clasped central hands and matching plate ends, free of any rack support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front bar, forearm cradle, body, deep stance, feet, and plate ends share one coherent three-quarter front view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Plate load travels through the bar into both forearms and elbow creases, then through the braced torso and both feet to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations retain both elbow contacts, clasped hands, bar shaft, knees, lower legs, and feet at both scales."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded black pictogram geometry, featureless head, minimal white cuts, and plain white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px image preserves the forearm-cradled front bar, clasped hands, deep squat, and two loaded ends."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, disconnected plates, malformed bar, or extra anatomy appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar's low front position in both elbow crooks distinguishes Zercher squat from front squat, back squat, and bear-hug squat."
+    }
+  }
+}

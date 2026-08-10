@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_Push_single_response",
+  "id": "02-chest-push-single-response",
+  "slug": "chest-push-single-response",
+  "display_name_zh": "藥球-胸推(單次反應)",
+  "exercise_en": "chest push single response",
+  "variant_en": "kneeling two-hand medicine-ball chest pass setup",
+  "phase_en": "pre-pass kneeling setup with the medicine ball held tightly at the chest and both hips loaded to drive forward",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the kneeling athlete, both hands around one chest-level medicine ball, and a plain wall target ahead",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete kneels facing a plain wall with both knees grounded and the torso upright",
+    "both hands hold one medicine ball tightly against the chest",
+    "the hips and trunk are loaded forward for an explosive chest pass",
+    "the elbows stay close enough to the ball for a two-hand push rather than an overhead lift"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is held continuously by both hands at the chest",
+    "a simple plain wall target sits in front of the kneeling athlete",
+    "the floor supports both knees and the ball has no cable, handle, or bar",
+    "the open gap between ball and wall establishes the forward pass path"
+  ],
+  "load_path_en": "Both hands drive the medicine ball from the chest through the shoulders and trunk while both knees brace the floor for the single forward pass.",
+  "must_show_en": [
+    "both hands visibly contacting one medicine ball at the chest",
+    "both knees planted in a forward-facing kneeling stance",
+    "a plain wall target separated ahead of the athlete",
+    "a compact loaded torso and bent elbows ready for a chest-level push"
+  ],
+  "must_not_show_en": [
+    "a standing throw, overhead throw, or ball held behind the head",
+    "a released ball with no hand contact in the setup phase",
+    "one-hand handling, a partner, cable, barbell, or extra medicine ball",
+    "a floor push-up or a ball passing through the torso"
+  ],
+  "confusion_set_en": [
+    "a kneeling medicine-ball overhead throw",
+    "a medicine-ball chest pass from standing",
+    "a kneeling push-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the single-response starting phase: both hands wrap one ball tightly at the chest, both knees are grounded, and a plain wall target remains ahead with no released ball or extra repetition cue."
+}

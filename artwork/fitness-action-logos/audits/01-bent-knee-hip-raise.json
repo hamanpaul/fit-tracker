@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "overall": "PASS",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show both bent knees curled over the chest, both feet airborne, and the pelvis lifted in a floor hip raise; the compact curl remains readable at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head is connected to the torso, both arms lie beside the body, both legs connect through the pelvis, and both feet are present without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex together, hips curl the pelvis upward, the upper back and head remain grounded, and the ankles/feet stay airborne without planted support."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the entire body uses the plain floor as the only support surface."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The floor-level body silhouette and all floor contacts use one coherent three-quarter-side projection without a bench or machine splice."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The upper back, head, and both arms contact the floor while the abdominal curl lifts the pelvis and carries both bent legs over the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both bent legs, both airborne feet, and both floor-level arms from the torso and each other."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the bold rounded black silhouette, plain white background, minimal white separation, and safe square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the grounded upper body, airborne bent knees, curled pelvis, and no-equipment floor pose remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, bench, machine, planted feet, detached head, duplicated limb, or malformed joint is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The pelvis curl with both knees over the chest and feet airborne distinguishes this from a reverse crunch, bent-knee leg raise, or planted-foot glute bridge."
+    }
+  },
+  "image": "01-bent-knee-hip-raise.png",
+  "image_sha256": "933c6a67907ef1e40bd0b90b856f7dd4065f810deecf3df368aedda1dea99b9f",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "evidence_source": "actual-pixels"
+}

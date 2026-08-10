@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-seated-cable-shoulder-press",
+  "source_exercise_id": "Seated_Cable_Shoulder_Press",
+  "slug": "seated-cable-shoulder-press",
+  "display_name_zh": "纜繩-肩推(坐姿)",
+  "exercise_en": "seated cable shoulder press",
+  "variant_en": "seated dual-cable overhead shoulder press",
+  "phase_en": "the top press with both cable handles locked overhead above the seated shoulders",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated view that separates the back-supported seat, two low cable paths, both handles, straight overhead arms, and planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright against the seat back with the head and chest lifted",
+    "both elbows and wrists extend overhead with the hands on separate cable handles",
+    "both feet remain planted while the pelvis stays on the seat"
+  ],
+  "equipment_cues_en": [
+    "two separate cable paths rise from low pulleys beside the seat to the two hand handles",
+    "each continuous cable stays attached to its own handle without crossing the head or arms",
+    "a back-supported seat and low machine base connect the two pulley paths"
+  ],
+  "load_path_en": "The two cable tensions travel through separate handles, wrists, elbows, and shoulders into the braced seated torso, seat back, and planted feet.",
+  "must_show_en": [
+    "two distinct cable handles held overhead",
+    "two continuous low-to-hand cable paths on either side of the seated body",
+    "a seated back-supported press with both feet grounded"
+  ],
+  "must_not_show_en": [
+    "a barbell or dumbbell press, lat pulldown, or standing cable press",
+    "cables crossing through the head, neck, hands, or torso",
+    "one missing handle, disconnected pulley, or unsupported floating seat"
+  ],
+  "confusion_set_en": [
+    "seated dumbbell press",
+    "cable lat pulldown",
+    "standing cable shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep both independent cable paths visible from low pulleys to the overhead handles and preserve a clear gap around the head; do not replace the cables with a bar."
+}

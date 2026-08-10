@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-shoulder-press.png",
+  "image_sha256": "00fc7086d2469a9f420a4f824ef492d564cecea0e70e2693a4d5e10f813ae128",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Standing double-cable overhead shoulder press is unmistakable from the upright body and two handles directly overhead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two raised arms and hands, two legs, and two planted feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, the shoulders are elevated under the handles, and the torso stays upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two outside cable towers each contain a low pulley and a separate taut cable terminating at one hand handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered front-view athlete and symmetric towers, pulleys, cables, and handles maintain one coherent perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly hold separate handles, each cable reaches its low pulley, and both feet contact the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two arms, handles, and cable lines remain separate above and beside the head with no cable through the body."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The black silhouette, white separators, white background, and clean square crop match the approved series style."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the upright press, two overhead handles, two cables, and two towers remain immediately readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels show no text, color, decorative scene, malformed limbs, or disconnected handle/cable artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The separate low-pulley cables and handles distinguish this from a dumbbell press, lateral raise, or chest press."
+    }
+  }
+}

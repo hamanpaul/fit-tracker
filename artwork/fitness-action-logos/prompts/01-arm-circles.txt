@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a arm circles, specifically the standing bilateral shoulder-height arm circles.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the lateral portion of a controlled circle with both arms extended at shoulder height from a straight front view that makes the symmetrical lateral arm span and upright stance immediately readable. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet planted under the hips, both arms are fully extended sideways at shoulder height and perpendicular to the torso, and the shoulders remain relaxed while the small circular motion is centered at each shoulder. Equipment geometry: no external equipment is present, and the floor supports both planted feet. Load and contact path: The planted feet support the upright body while both shoulders move the extended arms through equal small circles without external load.
+
+Identity cues that must remain visible: both straight arms level at shoulder height, a symmetrical standing T-shaped base with both feet planted, and empty hands with no weights or handles. The icon must be recognizable as a arm circles within three seconds and must not be confused with a dumbbell lateral raise, a shoulder press, and a jumping jack.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: dumbbells or resistance bands in the hands, one arm raised higher than the other like a single-arm raise, and overhead circles, bent elbows, or a jumping jack; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze the equal shoulder-height portion of the circle without motion arrows; the absence of equipment and the perfectly bilateral span must remain obvious.

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "07-pin-presses",
+  "slug": "pin-presses",
+  "source_exercise_id": "Pin_Presses",
+  "display_name_zh": "槓鈴-架上臥推(保護槓)",
+  "exercise_en": "barbell pin press",
+  "variant_en": "paused barbell bench press from safety pins",
+  "phase_en": "the paused start with the barbell resting on safety pins just above the chest before the press",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view of a supine subject on a flat bench inside a power rack with the bar supported by two safety pins above the chest",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the head, upper back, and shoulders rest on a flat bench while both feet stay planted",
+    "both hands grip the bar and both elbows are flexed beneath it at the paused start",
+    "the shoulder blades are retracted and the torso is braced against the bench"
+  ],
+  "equipment_cues_en": [
+    "a straight barbell spans both hands above the mid-chest with matching plate stacks",
+    "two horizontal safety pins inside a power rack visibly support the bar at the starting height",
+    "the rack uprights and pins share one depth perspective with the bench and bar"
+  ],
+  "load_path_en": "The barbell rests on the two safety pins, both hands prepare to press it from the pause, and the bench, braced back, and planted feet stabilize the body beneath the load.",
+  "must_show_en": [
+    "a flat bench, power-rack uprights, and two safety pins physically supporting the bar",
+    "both hands on the same bar above the chest with flexed elbows",
+    "both feet planted and both matching plate stacks aligned on the transverse bar"
+  ],
+  "must_not_show_en": [
+    "a free barbell bench press with no pins, a floor press, or an overhead press",
+    "the bar floating above the chest, resting on the throat, or passing through the rack",
+    "a missing hand, missing plate stack, unsupported bench, or feet floating"
+  ],
+  "confusion_set_en": [
+    "a barbell bench press",
+    "a floor press",
+    "a close-grip bench press",
+    "a barbell overhead press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The safety-pin topology is mandatory: show a barbell paused on two horizontal pins inside a power rack above the chest, with both hands gripping it, a flat bench underneath, and both plate stacks aligned."
+}

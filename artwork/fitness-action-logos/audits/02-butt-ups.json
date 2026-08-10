@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-butt-ups.png",
+  "image_sha256": "9a31760bf3dd240af5a8ad0a8fd04424c6d6ae99651e210e7e4f629efe4954e1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the hips peaked high above the shoulders in an inverted-V while the athlete supports the body on bent forearms; the forearm-plank pike reads without a caption."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two offset forearms/elbows, two extended legs, and two separate toe contacts are visible with no extra major limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are bent near a right angle, the hips are flexed into a high pike, and both knees/ankles remain extended in a mechanically coherent line."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment appears; the floor is the only support beneath both forearms and both toes."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The slightly three-quarter side body silhouette uses one consistent floor perspective with no mixed-view objects."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forearms and elbows visibly load the floor at the front while both extended toes load the floor at the rear; the raised hips bridge those contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The far forearm and far leg are offset from the near limbs, so both elbow supports and both toe contacts remain readable at full size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved rounded black pictogram, white separation treatment, plain white background, square crop, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the high glute peak, paired forearm supports, and two rear toe contacts remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, shadow, equipment, arrow, malformed glyph, or disconnected body segment is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The paired forearms and sharply peaked hips distinguish this from a flat forearm plank, hand-supported downward dog, or body-up."
+    }
+  }
+}

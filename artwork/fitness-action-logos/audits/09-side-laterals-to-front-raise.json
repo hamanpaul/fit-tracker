@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-side-laterals-to-front-raise.png",
+  "image_sha256": "3ec661a10a4ba31d279c50d60f7cde8b94c025589c9e9c548ec4c20a25c882a4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the composite transition: the left dumbbell projects forward in front of the sternum while the right dumbbell stays lateral at shoulder height, with both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two distinct arms/hands, two legs, and two feet are complete with no merged load or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left arm is foreshortened toward the viewer with a slight elbow bend, the right arm abducts laterally with a slight bend, and the torso remains upright."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate dumbbells are independently held; the forward dumbbell sits in front of the chest while the lateral dumbbell remains at the right hand, with no connecting equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The strong three-quarter-front body, foreshortened forward load, lateral load, standing legs, and feet share one consistent projection rather than a symmetric frontal T-pose."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell loads its own hand and shoulder along different forward/lateral paths while the braced torso and both feet stabilize the standing base."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the forward dumbbell/hand in front of the sternum, the lateral arm/load, legs, and both feet readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels follow the owner reference's bold black rounded silhouette, featureless head, restrained white cuts, plain background, and centered composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the forward-versus-lateral load asymmetry and standing base remain visible instead of collapsing into one horizontal arm line."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The render contains clean monochrome exercise geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The off-axis forward left load paired with the lateral right load distinguishes this from a pure front raise, pure lateral raise, and symmetric shoulder press."
+    }
+  }
+}

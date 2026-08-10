@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-two-arm-overhead-throw",
+  "source_exercise_id": "Standing_Two-Arm_Overhead_Throw",
+  "slug": "standing-two-arm-overhead-throw",
+  "display_name_zh": "藥球-過頭拋擲(站姿雙手)",
+  "exercise_en": "standing two-arm overhead throw",
+  "variant_en": "two-hand medicine-ball overhead throw",
+  "phase_en": "forward-release follow-through with both hands driving one medicine ball from behind the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing one medicine ball released forward, both arms extended toward the throw, the forward-flexed torso, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both feet remain planted with the knees softly bent for the forward throw",
+    "the torso flexes forward from a slight backward preparation into the release",
+    "both arms extend together toward the forward throw direction",
+    "both hands share one medicine ball path with no split stance or one-arm release"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is held or released by both hands on one forward path",
+    "the ball remains a single implement with no cable, bar, dumbbell, or second ball",
+    "the empty space ahead of the body shows the throw direction without a wall or partner"
+  ],
+  "load_path_en": "The single medicine ball transfers force from both hand contacts through the shoulders, trunk, hips, and planted feet into the forward throw.",
+  "must_show_en": [
+    "one medicine ball and both hand contacts",
+    "both arms driving forward together from overhead",
+    "a forward-flexed follow-through with both feet grounded",
+    "a clear forward release direction and no apparatus"
+  ],
+  "must_not_show_en": [
+    "an overhead press, chest pass, or one-arm throw",
+    "two medicine balls, a barbell, dumbbells, or a cable",
+    "both feet airborne, a split stance, or a kneeling throw",
+    "a wall, partner body, box, or decorative scene"
+  ],
+  "confusion_set_en": [
+    "a standing medicine-ball overhead press",
+    "a standing medicine-ball chest pass",
+    "a standing one-arm medicine-ball throw"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show one medicine ball and two hands driving it forward together in a standing overhead throw follow-through. Keep both feet planted, the torso flexed forward, and the scene free of a wall or partner."
+}

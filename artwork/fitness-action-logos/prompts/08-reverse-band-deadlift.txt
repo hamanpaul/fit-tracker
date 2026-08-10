@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a reverse-band barbell deadlift, specifically the conventional deadlift with bands anchored to the top of a power rack.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the bar passing the knees during the upward pull with the hips and knees extending from a three-quarter front view that shows the floor-level bar, both shins, the full rack uprights, and two bands descending from the top frame to the bar. The body must be anatomically coherent and mechanically believable. Body mechanics: the spine stays braced with the head and neck connected and the chest lifted, both arms hang straight with both hands gripping just outside the legs, and both knees and hips extend as both feet remain hip-width and planted. Equipment geometry: one loaded barbell rises from the floor in front of both shins, two continuous bands run from the high rack frame to the bar sleeves, and the power-rack uprights are visible without elevated pins supporting the bar. Load and contact path: The hands pull the floor-level bar while the bands assist upward from the rack top; force travels through the braced back, extending hips and knees, and both planted feet.
+
+Identity cues that must remain visible: the bar at shin-to-knee height with both arms straight, two bands anchored high above the bar, and a floor-level setup with both feet and full rack uprights. The icon must be recognizable as a reverse-band barbell deadlift within three seconds and must not be confused with a banded rack pull, a conventional deadlift, and a reverse-band sumo deadlift.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: elevated rack pins supporting the bar, bands disconnected from the top rack or bar, or a bar passing through the shins, and a rounded-back good morning or a wide sumo stance; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the bar visibly floor-level with no pins, and draw both high-anchor bands continuously to the bar sleeves.

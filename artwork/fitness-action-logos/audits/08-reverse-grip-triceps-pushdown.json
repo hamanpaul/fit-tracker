@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-grip-triceps-pushdown.png",
+  "image_sha256": "de3bb78200964a8d8b9e960b73e01d201419e51f97f6f40c9bcd72ec60c1da7e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "de3bb78200964a8d8b9e960b73e01d201419e51f97f6f40c9bcd72ec60c1da7e",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the upright athlete locks a straight bar beside the thighs under a high pulley with one continuous taut cable and both planted feet."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "a4e8907af48afe0416705e85e9c198c45f9415aa2085f00615595caf0dd81792",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the high pulley, vertical cable, thigh-level bar, upright body, and grounded stance remain clear as a cable pushdown."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom reverse-grip pushdown lockout with the bar beside the thighs, straight elbows, and upper arms held against the sides."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head, neck, torso, two arms, both hands on the bar, two legs, and two feet are all readable in the upright stance."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended and pinned near the ribs, wrists stay on the bar, the torso is upright, and the neck remains clear of the cable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A high pulley housing connects through one unbroken vertical cable to the center of one straight bar held by both hands; no free barbell is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter athlete, vertical pulley axis, bar, hands, and floor stance use a consistent cable-machine perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Tension runs from the high pulley down the cable into the bar and both supinated hands, then through the fixed arms and torso into both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The cable remains continuous beside the torso, the bar is separate from the thighs, both hands and elbows are visible, and no line crosses the neck or joints."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG matches the established black silhouette, thin white separation cuts, white background, centered square crop, and restrained machine geometry."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the high attachment, continuous cable, straight bar, and locked-out upright figure remain distinct from a curl or overhead extension."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, disconnected cable, rope attachment, duplicated hand, malformed pulley, or decorative background."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The palms-up bar at thigh level and fixed upper arms distinguish this from an overhand pushdown, reverse cable curl, and overhead triceps extension."
+    }
+  }
+}

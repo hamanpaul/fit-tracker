@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-seated-calf-raise",
+  "source_exercise_id": "Barbell_Seated_Calf_Raise",
+  "slug": "barbell-seated-calf-raise",
+  "display_name_zh": "槓鈴-提踵(坐姿)",
+  "exercise_en": "barbell seated calf raise",
+  "variant_en": "seated barbell calf raise with the forefeet on a raised block",
+  "phase_en": "the top contraction with the balls of both feet on the block and both heels lifted high",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the seated flat bench, raised foot block, forefeet on its edge, lifted heels, and padded barbell across the thighs",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits upright on a flat bench with both thighs supported",
+    "the balls of both feet rest on a raised block while both heels rise into plantarflexion",
+    "the knees remain bent and still while the ankles create the movement"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell with a pad rests across the upper thighs just above the knees",
+    "the raised block supports the forefeet and leaves both heels free to lift",
+    "both plate ends stay outside the legs without touching the bench"
+  ],
+  "load_path_en": "The padded bar loads the thighs while the forefeet press into the block and both ankles raise the heels through the calf contraction.",
+  "must_show_en": [
+    "a seated body on a flat bench with a block under both forefeet",
+    "both heels lifted above the block in a synchronized calf raise",
+    "a padded barbell across the thighs above the knees"
+  ],
+  "must_not_show_en": [
+    "a standing calf raise, leg press, squat, or barbell across the shoulders",
+    "heels resting flat with no ankle action",
+    "the bar pressing into the knees, crossing the torso, or missing the pad"
+  ],
+  "confusion_set_en": [
+    "a standing barbell calf raise",
+    "a seated leg extension",
+    "a barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the seated setup unmistakable: flat bench, padded bar above both knees, balls of feet on a raised block, and both heels lifted together; do not place the bar on the shoulders."
+}

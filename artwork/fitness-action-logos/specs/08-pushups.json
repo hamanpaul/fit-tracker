@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-pushups",
+  "source_exercise_id": "Pushups",
+  "slug": "pushups",
+  "display_name_zh": "徒手-伏地挺身",
+  "exercise_en": "push-up",
+  "variant_en": "standard bodyweight push-up",
+  "phase_en": "bottom position with the chest almost touching the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that separates both palms, both elbows, both toes, and the straight body line",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, shoulders, hips, and heels remain in one straight plank",
+    "both hands sit approximately under the shoulders at a moderate width",
+    "both elbows flex as the chest lowers toward the floor"
+  ],
+  "equipment_cues_en": [
+    "both palms press into the floor as the upper support points",
+    "both toes contact the floor behind the body with no elevated surface",
+    "the floor is the only support and no external equipment is present"
+  ],
+  "load_path_en": "The floor reaction passes through both palms and flexed elbows into the torso while both toes stabilize the lower end of the body.",
+  "must_show_en": [
+    "two hands at approximately shoulder width",
+    "both elbows flexed with the chest close to the floor",
+    "both toes grounded and hips aligned with the shoulders"
+  ],
+  "must_not_show_en": [
+    "hands dramatically wide or close as a named hand-position variant",
+    "sagging hips, bent knees, or kneeling support",
+    "a bench, ball, dumbbell, or duplicated limb"
+  ],
+  "confusion_set_en": [
+    "a wide-hand push-up",
+    "a close-grip triceps push-up",
+    "a plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the hands at a clear moderate shoulder-width spacing so this standard push-up remains distinct from the wide and close variants."
+}

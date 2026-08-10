@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-bent-over-two-dumbbell-row-with-palms-in.png",
+  "image_sha256": "e9046dc13bbdd4cfa44711db47d171ed547262f81aef71f400e79e2a61468cab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a strong bent-over hinge, two separate dumbbells beside the lower ribs, both elbows pulled back, and both planted feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, torso, two distinct arms/hands, two legs, and two feet; rear-side occlusion does not remove a limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The straight-back hinge, slightly bent knees, close elbow paths, and controlled wrists/forearms form a coherent neutral-grip row position."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand connects to its own dumbbell, the two weights remain independent, and no bar, cable, or floor-floating weight is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Both dumbbells, arms, torso, legs, and floor contacts use one three-quarter projection with consistent overlap and no incompatible equipment view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact separate weights at the lower ribs while both feet contact the floor and support the hinged torso."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation cuts keep both hand/weight contacts and the independent front/rear dumbbells readable; no fused hands or duplicated limb appears."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner reference's bold rounded black silhouette, round featureless head, sparse white cuts, white background, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The high-contrast hinge, paired independent dumbbells, two bent arms, and planted stance retain clear small-icon structure."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradient, shadow, watermark, stray glyph, malformed equipment, or extra person is visible in the actual pixels."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two independent dumbbells and inward-facing parallel arm/handle arrangement support the palms-in variant and distinguish it from a barbell row, RDL, or one-arm row."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-low-cable-crossover.png",
+  "image_sha256": "79ce1273bae9fcadab4f6d2a5ba551ea43b26b5543d03e35a3b783a3b824b8be",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示站姿分腿、雙手在胸前中線合攏、兩條纜線向下外分至低滑輪，三秒內可辨低纜繩交叉；128px 仍保留雙低滑輪和胸前收合。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可辨圓頭、軀幹、左右肩臂/前臂、雙手、雙腿和雙腳，雙手各握一個 handle，未見缺肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "軀幹直立、雙肘保留小幅彎曲、雙肩向前內收、髖膝分腿站姿合理；手部位於胸前而非頭頂。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左右手把手各連一條獨立張緊纜線，兩線向下外分並連續到左右低滑輪、配重堆與機架，沒有共用橫桿。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、低滑輪塔、兩條斜纜線和地面接觸採同一正面略 3/4 投影，左右低滑輪對稱且深度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手把 handle 拉到胸前中線，兩側張力沿纜線傳至各自低滑輪/配重，雙腳承接站姿反力，接觸路徑完整。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "胸前白色切線分出雙臂、兩個握把與軀幹；兩條纜線不穿身，雙腳與滑輪底架均清楚，128px 仍可辨。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角剪影、纜線用細黑線、白底與最少機架細節，與既有 cable Logo 的簡化程度一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨胸前雙手合攏、兩條向下外分纜線、左右低滑輪與分腿站姿。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；纜線連續，未見多餘 handles、斷裂或破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "兩個低滑輪在腳側且纜線向上收至胸前，區別高纜繩交叉、啞鈴飛鳥與胸推機；沒有高位下拉路徑。"
+    }
+  }
+}

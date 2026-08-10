@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Lying_Triceps_Extension",
+  "id": "02-cable-lying-triceps-extension",
+  "slug": "cable-lying-triceps-extension",
+  "display_name_zh": "纜繩-三頭伸展(臥姿)",
+  "exercise_en": "cable lying triceps extension",
+  "variant_en": "flat-bench low-pulley lying triceps extension",
+  "phase_en": "bottom position with the straight bar lightly touching the forehead",
+  "view_family": "side",
+  "view_description_en": "a coherent side view of the flat bench, supported body, flexed elbows, forehead bar contact, and low-pulley cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the head, upper back, and hips rest on a flat bench",
+    "both upper arms stay nearly vertical and stationary",
+    "both elbows flex while the forearms lower the bar toward the forehead",
+    "both feet remain planted to stabilize the bench-supported body"
+  ],
+  "equipment_cues_en": [
+    "a low pulley sits beyond the head end of the flat bench",
+    "a straight bar attachment connects continuously to one taut cable",
+    "both hands use a narrow overhand grip on the bar",
+    "the bar lightly contacts the forehead without passing through the head or neck"
+  ],
+  "load_path_en": "The low pulley loads the taut cable and straight bar through both hands and flexed elbows into the triceps, while the flat bench and planted feet support the body.",
+  "must_show_en": [
+    "the flat-bench-supported head and upper back",
+    "both hands on one narrow-grip bar with elbows flexed",
+    "the bar-to-forehead contact and connected low-pulley cable"
+  ],
+  "must_not_show_en": [
+    "the bar passing through the forehead, face, or neck",
+    "a barbell skull crusher with no cable or a bench press",
+    "upper arms flaring away or moving with the elbows",
+    "a missing bench contact, hand, foot, or cable connection"
+  ],
+  "confusion_set_en": [
+    "a barbell skull crusher",
+    "a cable incline triceps extension",
+    "a cable chest press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low-pulley cable connected to the narrow straight bar and stop the bar with a small clear contact at the forehead; preserve stationary upper arms, a supported flat bench, and a safe neck gap."
+}

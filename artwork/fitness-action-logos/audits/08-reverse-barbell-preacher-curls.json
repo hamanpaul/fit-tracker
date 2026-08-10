@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-barbell-preacher-curls.png",
+  "image_sha256": "9cbe129245fe197cc43291496cb8230773cf748092623c8a7562622d3fd67c8c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "9cbe129245fe197cc43291496cb8230773cf748092623c8a7562622d3fd67c8c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: both upper arms rest on the angled preacher pad, the wavy EZ bar is at the top, and the seat and feet are present."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "025a8046ac67503c14ab2213c294e65459d9f334d0e35323461a8eb83604dda2",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the preacher pad, seated body, raised EZ bar, and both supported arms remain distinguishable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The reverse curl at the top on a preacher bench reads as an EZ-bar preacher curl rather than a standing curl."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms and hands, both legs, knees, ankles, and planted feet are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are supported at the pad while both forearms flex upward to the bar with matched geometry."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The angled preacher pad, seat, base, wavy EZ bar, and balanced plates form coherent connected equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Pad, seat, body, bar, plates, and floor bases share one three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands carry the EZ bar, both upper arms press into the pad, and the seated body and feet are supported."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The supported arms remain visible above the pad and the EZ-bar bends, hands, plates, and feet stay readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The monochrome silhouette and white separation lines match the established fitness logo language."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the preacher pad, seated posture, wavy bar, and bent arms remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, floating body, broken pad, duplicated limbs, or malformed bar artifacts appear."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The angled pad and wavy EZ bar distinguish this from a standing reverse curl, regular preacher curl, and spider curl."
+    }
+  }
+}

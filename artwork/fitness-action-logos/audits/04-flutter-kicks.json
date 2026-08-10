@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-flutter-kicks.png",
+  "image_sha256": "e690311c9ab8327c2f161984d21b6315799c21e985dc557c97b85fbe1e98f3b4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one prone flat-bench flutter-kick phase: the hips rest at the bench edge, the right straight leg is raised, the left straight leg is lowered, and both feet extend beyond the bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two distinct arms and hands, two straight legs, two ankles, and two separate feet are present without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain extended, the right hip is in modest extension above the bench line, the left leg is lower, and both ankles remain pointed and unsupported."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One flat bench supports the prone torso and both hands visibly grip its front edge; no weight, cable, pool object, or second support is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side profile keeps the bench, hip edge, two hand grips, and alternating leg pair in one coherent view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bench and both hand contacts support the torso at the hip edge while the glute/hamstring path alternates the two straight unsupported legs; neither foot touches the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms and hands at the bench edge and divide the raised and lowered leg silhouettes with both feet exposed."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the owner-reference filled black silhouette, featureless head, restrained white separation, monochrome palette, and square white composition."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the prone bench, two hand grips, one high straight leg, one low straight leg, and two feet remain readable as flutter kicks."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The full-size pixels are clean black and white with no text, watermark, color, gradient, shadow, arrows, water, or malformed artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The alternating high/low straight-leg phase and bench-edge hand support distinguish this from a bilateral leg raise, reverse hyper, swim kick, or leg curl."
+    }
+  }
+}

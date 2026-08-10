@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-flat-bench-leg-pull-in.png",
+  "image_sha256": "3c592edcc752455a96a4db776c13c723a8671332d1e02c309428799ad5ed8529",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3c592edcc752455a96a4db776c13c723a8671332d1e02c309428799ad5ed8529",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Athlete sits/reclines on a flat bench with both hands visibly contacting separate bench edges behind the hips and both knees/feet lifted together toward the chest."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "922fa89ae361493b5593eb768e29b46621e4464b10b5edb4c87a434f724817fd",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Flat bench, two hand contacts, tucked paired knees, and both raised feet remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated flat-bench leg pull-in with torso supported on bench, both knees tucked, and both feet lifted toward chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show connected athlete has head, torso, two arms and separate hand contacts, two thighs, two lower legs, and two feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show pelvis supported, torso reclines slightly, both hips and knees flex together, and both ankles remain lifted in a coherent tuck."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show flat horizontal bench with padded top, two supports, and stable feet provides sole equipment support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show athlete, bench pad, both hand contacts, legs, feet, and supports share one consistent three-quarter side perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both hands grip bench edges behind hips while bench supports pelvis and raised legs move toward chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both hands remain separate on near/far bench edges, both knees and shoes are visible, and no limb passes through bench."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black human/bench silhouette, restrained white separators, plain square canvas, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bench, two hand contacts, seated/reclined torso, paired tucked knees, and raised feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, missing far hand, missing foot, extra limb, broken bench, or stray mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated pelvis with both hands gripping bench and both feet lifted together distinguishes this from reverse crunch, bench knee raise, and cable leg tuck."
+    }
+  }
+}

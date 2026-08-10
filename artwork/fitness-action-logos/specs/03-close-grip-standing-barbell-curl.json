@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-close-grip-standing-barbell-curl",
+  "source_exercise_id": "Close-Grip_Standing_Barbell_Curl",
+  "slug": "close-grip-standing-barbell-curl",
+  "display_name_zh": "槓鈴-彎舉(窄握站姿)",
+  "exercise_en": "close-grip standing barbell curl",
+  "variant_en": "standing narrow supinated straight-bar biceps curl",
+  "phase_en": "peak curl with the straight bar near the shoulders and the forearms touching the biceps",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that shows the straight bar, close palms-up grip, fixed elbows, and both feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays straight with the head up and no backward lean",
+    "both elbows remain close to the torso while only the forearms curl",
+    "both feet are planted about shoulder width"
+  ],
+  "equipment_cues_en": [
+    "both hands hold one straight barbell with palms up and only a few inches between them",
+    "the bar reaches shoulder height at the top of the semicircular curl",
+    "both bar ends remain on one coherent transverse axis"
+  ],
+  "load_path_en": "Both hands raise the straight bar through the forearms and biceps while the stationary upper arms, upright torso, and planted feet resist swing.",
+  "must_show_en": [
+    "a narrow palms-up grip on one straight barbell",
+    "the bar near the shoulders with both elbows fixed at the ribs",
+    "both hands, both feet, and the upright no-swing posture"
+  ],
+  "must_not_show_en": [
+    "a wide grip or an EZ-bar bend",
+    "a swinging torso, shoulder shrug, or drifting elbows",
+    "a bar passing through the face or neck"
+  ],
+  "confusion_set_en": [
+    "a standard-width barbell curl",
+    "a close-grip EZ-bar curl",
+    "a hammer curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use a visibly straight barbell and palms-up close grip, keep both elbows stationary against the torso, and avoid any EZ-bar or swinging silhouette."
+}

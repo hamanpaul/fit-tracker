@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bottoms-Up_Clean_From_The_Hang_Position",
+  "id": "02-bottoms-up-clean-from-the-hang-position",
+  "slug": "bottoms-up-clean-from-the-hang-position",
+  "display_name_zh": "壺鈴-壺底朝上上膊(懸垂)",
+  "exercise_en": "bottoms-up clean from the hang position",
+  "variant_en": "single-arm bottoms-up kettlebell clean from the hang",
+  "phase_en": "top rack position with the inverted kettlebell balanced at the shoulder",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows one working arm, the inverted kettlebell, and the upright stance",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright with both feet planted",
+    "the working elbow is flexed near the ribs at the rack position",
+    "the non-working arm hangs relaxed away from the kettlebell",
+    "the wrist stays stacked and controlled beneath the inverted kettlebell"
+  ],
+  "equipment_cues_en": [
+    "one kettlebell is held in one hand at shoulder height",
+    "the kettlebell body is inverted with its flat bottom above the handle",
+    "the hand grips the handle below the elevated kettlebell body",
+    "the kettlebell remains clear of the head and torso"
+  ],
+  "load_path_en": "The inverted kettlebell loads the working hand and wrist into the flexed elbow and shoulder, then through the upright torso and both planted feet to the floor.",
+  "must_show_en": [
+    "one inverted bottoms-up kettlebell balanced at the shoulder",
+    "the working hand under the handle with a flexed elbow",
+    "the upright stance with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a normal bottoms-down kettlebell rack position",
+    "an overhead press or a two-arm clean",
+    "the kettlebell body resting on the wrist or passing through the head",
+    "a swing with the kettlebell hanging between the legs"
+  ],
+  "confusion_set_en": [
+    "a standard kettlebell clean",
+    "a bottoms-up kettlebell press",
+    "a kettlebell waiter carry"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the kettlebell unmistakably inverted at shoulder height with its flat bottom above the handle; show a controlled rack position after a hang clean, not a swing or overhead press."
+}

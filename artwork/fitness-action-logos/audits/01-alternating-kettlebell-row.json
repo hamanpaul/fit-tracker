@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "01-alternating-kettlebell-row.png",
+  "image_sha256": "fb746e198db8315ce77bef62e076b729cd474e146a74eea2ae7c57959653484b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an unsupported bent-over hip hinge with one kettlebell pulled beside the lower ribs and the opposite kettlebell hanging below the shoulder."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head joins the hinged torso, both arms and hands are visible on separate bells, and both bent legs end in planted feet without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The rowing elbow travels behind the torso with a flexed arm, the opposite arm hangs straight, knees remain slightly bent, and the hips are pushed back in a stable hinge."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One kettlebell is connected to the contracted hand at rib height and a separate kettlebell is connected to the straight opposite hand below the shoulder; neither weight is a floor-supported prop."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The head, near-parallel torso, arms, kettlebell handles, legs, and feet share the same strong three-quarter bent-over perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet and the hip hinge brace the torso while one hand pulls its bell to the ribs and the other controls the lowered bell in a vertical hanging path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines reveal the rowing forearm and handle at the ribs, the straight-arm handle, and both bell bodies against the torso and legs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual pixels use the established black rounded featureless silhouette, white contour breaks, white square background, and generous centered margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the horizontal hip hinge, rib-level bell, and lower hanging bell remain distinct enough to identify the alternating row."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection finds no text, watermark, scenery, malformed glyphs, duplicated limbs, disconnected handles, or floating head artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one contracted bell and one hanging bell in an unsupported standing hinge distinguish this from a double row, a renegade row, a deadlift, or an upright shrug."
+    }
+  }
+}

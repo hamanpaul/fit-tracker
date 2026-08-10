@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-push-single-response.png",
+  "image_sha256": "93f9e22f50c38e11dc9b483b59586b6b83b72ac4e7cd38ae3b9c7fd2db7283f4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The kneeling setup for a two-hand medicine-ball chest push is clear, with the ball held tightly at the chest and a wall target ahead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands around the ball, two knees, and both lower legs are complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend around the chest-level ball, the torso is upright and loaded, and both knees brace the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round medicine ball is continuously held by both hands and one plain wall target sits separately ahead."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The kneeling body, ball, wall target, and floor supports share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact the ball at the chest, both knees meet the floor, and the open gap defines the forward pass path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both arms and hands around the ball while keeping the head, knees, and wall target distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, the kneeling base, chest-level ball, two hands, and wall target remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The chest-level two-hand ball hold and kneeling wall setup distinguish this from an overhead throw, standing pass, or push-up."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

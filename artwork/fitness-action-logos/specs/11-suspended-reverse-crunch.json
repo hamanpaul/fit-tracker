@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-suspended-reverse-crunch",
+  "source_exercise_id": "Suspended_Reverse_Crunch",
+  "slug": "suspended-reverse-crunch",
+  "display_name_zh": "捲腹(懸吊反向)",
+  "exercise_en": "suspended reverse crunch",
+  "variant_en": "suspension-strap reverse crunch",
+  "phase_en": "top tuck with both knees drawn beneath the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view showing planted hands, both feet in handles, the tucked hips, and the anchor behind the body",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands are planted shoulder-width on the floor with straight supporting arms",
+    "both knees flex and draw under the abdomen as the hips tuck upward",
+    "the torso remains supported in a plank-like line while both feet stay elevated"
+  ],
+  "equipment_cues_en": [
+    "two straps run continuously from an overhead or rear anchor to low handles",
+    "each foot is visibly seated in one suspension handle",
+    "the hands stay on the floor and never hold the straps or handles"
+  ],
+  "load_path_en": "The hands and shoulders brace against the floor while the feet pull through the two handles and straps to the anchor as the knees and hips flex beneath the torso.",
+  "must_show_en": [
+    "both feet clearly inside separate suspension handles",
+    "both hands planted on the floor with the knees tucked under the abdomen",
+    "two taut strap paths connecting the feet to the anchor"
+  ],
+  "must_not_show_en": [
+    "hands gripping the handles like a suspended push-up",
+    "feet touching the floor or a plain floor crunch without straps",
+    "a hanging body with no hand support or disconnected straps"
+  ],
+  "confusion_set_en": [
+    "a suspended knee tuck",
+    "a mountain climber",
+    "a floor reverse crunch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two foot-in-handle contacts and the hands-on-floor support unmistakable; the compact knee tuck must be the only flexed phase."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-looking-at-ceiling.png",
+  "image_sha256": "a807501f29a31ffce8494174b0c719d91b24397604124cbeb8bbf856f193d615",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示雙膝跪地、臀部向前、胸椎伸展、頭部向後上看且雙手向後握住雙腳跟；128px 仍可辨 kneeling heel-hold stretch。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、左右兩條手臂與兩個腳跟接觸、雙腿/雙膝和折疊雙腳，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙膝與脛骨承地、髖向前、脊柱受控伸展、頭頸後仰；雙手向後的肩肘鏈連到腳跟，未見不可能扭轉。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "地面連續支撐雙膝與脛骨，兩個折疊腳跟各提供一個手部接觸；沒有多餘器械或支撐穿過身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、地面與雙手/腳跟接觸使用同一側向略 3/4 投影，左右膝與腳跟深度關係可讀。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙膝脛骨把身體重量傳至地面，雙手握住腳跟並配合髖前推形成受控伸展；手跟接觸在原尺寸清楚。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出兩條後伸手臂與軀幹、雙腿和雙腳；原尺寸兩個 hand-to-heel contacts 可辨，128px 仍保留握腳跟動作。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸使用黑色圓角人體、白底與少量白色解剖分隔，沒有瑜伽場景裝飾，與徒手伸展 Logo 一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨跪姿、後仰胸椎、向後握腳跟和雙膝地面支撐。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、色彩、漸層或背景物；輪廓平滑，未見額外人物或破碎 glyph。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "雙手握腳跟、雙膝跪地且頭部上仰區別 kneeling quad stretch、camel pose 與 prone cobra；沒有手掌撐地。"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-deficit-deadlift.png",
+  "image_sha256": "5ca26a1b9ae5c33d91541663a700fcb123524ca6a76282102dc430b49bde57a4",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a conventional deadlift setup with both feet on a raised deficit platform and one low barbell below them."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, two arms reaching to the shaft, two bent legs, and both feet planted on the platform are visible with no duplicate limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed, shins approach the bar, the back stays long, and both arms hang straight to the grip."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one continuous shaft connects the two plate stacks; the hands grip that shaft and the thick platform supports both feet above it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, single barbell, plates, and platform share one front three-quarter projection with a clear vertical height gap."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The low bar loads both hands and straight arms while both feet transfer force through the raised platform; no second bar is present."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both hands, feet, shins, platform, shaft, and plate stacks."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the series black silhouette, smooth rounded forms, white background, restrained cuts, and generous margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the raised platform, low single barbell, bent setup, and two plate stacks remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The corrected PNG has no duplicate shaft, text, color, shadow, scenery, border, or malformed plates."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The visible platform-to-bar height gap distinguishes the deficit deadlift from a floor deadlift, RDL, or block pull."
+    }
+  }
+}

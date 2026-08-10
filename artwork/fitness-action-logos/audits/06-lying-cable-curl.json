@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lying-cable-curl.png",
+  "image_sha256": "e93f6bdb82d88439b5235e0201206409cd808695cce4af142c1ac3ce7fc6f177",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:20Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥直腿、雙腳抵住滑輪機架、低滑輪纜線連到胸前直槓與雙肘靠身彎舉；128px 仍保留低滑輪到槓的路徑。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂、雙腿與雙腳完整可辨，雙手各在同一槓上，未見多肢或融合手部。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "仰臥背部受地面支撐，雙腿伸直抵住機架；雙上臂靠近軀幹、肘固定、前臂朝胸口彎曲，關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "左側配重堆/低滑輪、連續斜向纜線、直槓與雙手接觸形成完整 cable→pulley→bar path；機架支撐雙腳。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、機架、低滑輪、槓與纜線同一三分之四側前投影，沒有把槓或滑輪拼成正面異視角。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙手透過肘與二頭肌拉動槓，槓連續回到低滑輪與配重；雙腳抵架、背部貼地形成穩定。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手、槓兩端、雙肘與兩腳均以輪廓和白線分開，纜線沒有穿過頭頸或軀幹。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色平面剪影、簡化配重/機架、白底與既有 cable logos 的線條重量一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 仍可辨仰臥直腿、低滑輪、長纜線與胸前直槓。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層或陰影；配重片、纜線與槓的邊緣連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "低滑輪在頭側、雙腳抵架且直槓靠胸的 topology 區別 standing barbell curl、lying triceps extension 與 cable pullover。"
+    }
+  }
+}

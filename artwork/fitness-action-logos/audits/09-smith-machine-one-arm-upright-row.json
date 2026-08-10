@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-one-arm-upright-row.png",
+  "image_sha256": "c7c4d51f994fdf0082ca75c96c738447b6a1233e244c6ccb3c409fb1afc08933",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show an upright one-arm pull: one hand raises the bar near one side, the working elbow is high and outward, and the free arm is separate."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, working upper arm/forearm/hand, opposite free arm, two legs, and both planted feet are distinct with no fused second bar hand."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The working elbow sits above its forearm with the upper arm near horizontal; the opposite shoulder and arm hang clearly away from the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single loaded Smith bar with both ends crosses between two vertical rails, and only the near-side hand grips it."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front projection keeps the upright body, bar, both rail columns, both plates, and planted feet mutually aligned."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The one gripping hand visibly transfers the guided bar load through the raised working arm and shoulder; the opposite arm has no bar contact and both feet anchor the stance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate the single gripping hand, free arm, raised elbow, bar, torso, and rails at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the series bold rounded black silhouette, featureless head, white separation, white background, and centered square layout."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the single-hand topology, high outward elbow, free opposite arm, upright stance, and Smith rails remain visible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean monochrome silhouette geometry with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "One hand on the bar plus the high working elbow and free opposite arm distinguish this from the two-arm upright row, one-arm lateral/front raise, and curl."
+    }
+  }
+}

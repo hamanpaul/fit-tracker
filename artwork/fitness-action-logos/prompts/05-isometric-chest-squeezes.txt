@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a isometric chest squeezes, specifically the standing palms-together isometric chest squeeze.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held contraction with open palms pressed together in front of the upper chest, elbows bent at ninety degrees from a front view that clearly shows the two open palms touching in front of the upper chest, bent elbows, upright torso, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with both feet planted and the shoulders relaxed, both elbows bend at roughly ninety degrees and point outward from the ribs, and the open palms press flat against each other in front of the upper chest with fingers pointing forward. Equipment geometry: no external equipment is present and the only resistance is palm-to-palm contact, both hands meet at the centerline with the fingers and palm shapes readable, and the floor supports both feet while the torso remains vertical. Load and contact path: Each palm pushes against the other at the upper-chest centerline, creating equal isometric force through both arms while the upright torso and planted feet stabilize the squeeze.
+
+Identity cues that must remain visible: two open palms visibly pressed together in front of the upper chest, both elbows bent near ninety degrees and held out from the ribs, and an upright body with both feet planted and no external equipment. The icon must be recognizable as a isometric chest squeezes within three seconds and must not be confused with a prayer stretch, a cable chest flye, and an incline dumbbell press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: clasped fingers, a prayer stretch with relaxed hands, or a cable flye, a push-up, dumbbell press, or one-handed contact, and shoulders shrugged, elbows straight, or palms separated; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Show open palms pressed flat together at the upper-chest centerline with fingers pointing forward and elbows at ninety degrees; the static palm-to-palm contact must be unmistakable.

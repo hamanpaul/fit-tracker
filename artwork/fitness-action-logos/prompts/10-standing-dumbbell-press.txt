@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing dumbbell press, specifically the strict two-dumbbell overhead press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top lockout of a strict two-dumbbell overhead press from three-quarter front view showing both dumbbells overhead, both straight elbows, the upright torso, and both planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso remains vertical with feet about shoulder-width apart, both arms reach straight overhead with the dumbbells stacked over the shoulders, both elbows are locked or nearly locked while the head stays between the arms, and the knees and hips remain extended without a dip, lean, or split stance. Equipment geometry: one dumbbell is held in each hand with both hand contacts visible, both dumbbells finish overhead at matching height and remain separate, and the two dumbbells follow parallel vertical press paths rather than moving sideways. Load and contact path: Both dumbbell loads travel through the hands, straight arms, shoulders, and braced trunk into the evenly grounded feet.
+
+Identity cues that must remain visible: two distinct dumbbells held overhead, both hands, both straight elbows, and both shoulders, an upright strict stance with both feet grounded, and parallel overhead lockout without leg drive. The icon must be recognizable as a standing dumbbell press within three seconds and must not be confused with a standing alternating dumbbell press, a standing dumbbell lateral raise, and a standing Arnold press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one dumbbell at the shoulder in an alternating press, a lateral raise, Arnold rotation, or front raise, a seated pose, torso lean, knee dip, or split stance, and a barbell or a missing dumbbell; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze a strict symmetrical lockout: both dumbbells are overhead at equal height, both elbows are straight, feet stay planted shoulder-width, and the torso remains vertical. Do not alternate arms, rotate into an Arnold press, or use leg drive.

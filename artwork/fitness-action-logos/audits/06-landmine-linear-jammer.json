@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-landmine-linear-jammer.png",
+  "image_sha256": "dc95d813b59802cbb979346fc4d81c77c702a678ede653f13daa737084fea080",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素呈現雙手共同握住斜向槓鈴自由端、下肢伸展並將槓推遠，線性地雷管爆發推舉可辨識。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂/雙手、左右腿與雙腳均有獨立輪廓，未見多肢或缺肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖、膝、踝處於全身驅動後伸展，雙肘沿槓軸伸直，沒有關節穿插。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "單一槓身由右下地面 pivot 連續連到配重片與雙手共同握把，拓撲完整。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "槓軸、配重片、pivot 與人體採同一三分之四前視角，斜向深度一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳接地→腿與軀幹→雙手握把→槓身→地面 pivot 的負重鏈在像素中連續可追。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙臂由白色分隔線與軀幹分離，雙腳站姿清楚，握把未遮住頭頸。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角單色剪影、簡化配重與大留白符合 owner style reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留長斜槓、地面 pivot、雙手上推與全身伸展等輪廓。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "畫面僅有黑白圖形，無文字、邊框、陰影、漸層、彩色雜訊或漂浮零件。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "可見地面 pivot 與雙手共同握持單槓，未讀成槓鈴推舉、抓舉或地雷管旋轉。"
+    }
+  }
+}

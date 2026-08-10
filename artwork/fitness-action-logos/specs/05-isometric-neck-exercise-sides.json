@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-isometric-neck-exercise-sides",
+  "source_exercise_id": "Isometric_Neck_Exercise_-_Sides",
+  "slug": "isometric-neck-exercise-sides",
+  "display_name_zh": "徒手-頸運動兩側(等長)",
+  "exercise_en": "isometric side neck exercise",
+  "variant_en": "left-side manual isometric neck press",
+  "phase_en": "held unilateral side-resistance phase with the head neutral and resisting the palm without visible head movement",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front standing view that clearly shows the left palm at the side of the head and the neutral neck line",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the upright head faces forward and stays level over a relaxed neck",
+    "the left elbow bends outward while the left palm presses the left temple and side of the head",
+    "the right arm hangs relaxed and both feet remain planted in a stable stance"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the left hand is the only resistance contact at the side of the head",
+    "the palm and head touch directly without a strap, pad, or machine"
+  ],
+  "load_path_en": "The left palm applies lateral pressure to the stationary head while the neck resists without tilting, with the upright trunk supported by both planted feet.",
+  "must_show_en": [
+    "a neutral forward-facing head",
+    "one clear left palm-to-side-of-head contact with an outward elbow",
+    "the relaxed opposite arm and both planted feet"
+  ],
+  "must_not_show_en": [
+    "head tilt or visible side-bending",
+    "both hands on the head or a split left-and-right scene",
+    "forehead, rear-head, shoulder, or external-equipment resistance"
+  ],
+  "confusion_set_en": [
+    "a side neck stretch",
+    "a front or rear isometric neck press",
+    "a one-arm shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one left-side resistance phase only; make the palm contact at the side of the head and the unchanged neutral head position unmistakable."
+}

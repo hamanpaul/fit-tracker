@@ -1,0 +1,43 @@
+{
+  "id": "04-goblet-squat",
+  "slug": "goblet-squat",
+  "display_name_zh": "壺鈴-高腳杯深蹲",
+  "exercise_en": "goblet squat",
+  "variant_en": "bottom goblet squat with one kettlebell held at the chest",
+  "phase_en": "bottom position with the kettlebell held against the center chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter-front view that shows the deep squat, upright torso, one kettlebell at the chest, both elbows, and both planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips sit low between both feet with both knees flexed and tracking over the toes",
+    "the torso stays tall with the head centered above the hips and the pelvis below the shoulders",
+    "both elbows point down beside the ribs while both hands hold the kettlebell handle close to the sternum",
+    "both feet stay flat and shoulder-width apart with the knees and ankles aligned"
+  ],
+  "equipment_cues_en": [
+    "one compact kettlebell has a continuous handle and rounded bell body centered in front of the chest",
+    "both hands grip the handle while the bell body touches or stays immediately in front of the sternum",
+    "no barbell, second weight, cable, or support is present"
+  ],
+  "load_path_en": "The kettlebell load travels through both hands and wrists into the shoulders and trunk while both planted feet carry the squat reaction through the ankles, knees, and hips.",
+  "must_show_en": [
+    "one kettlebell held at the chest by both hands",
+    "a deep bilateral squat with both knees bent and both feet flat",
+    "an upright torso and elbows pointing down"
+  ],
+  "must_not_show_en": [
+    "a barbell front squat, lunge, split stance, overhead kettlebell, or swing",
+    "one-handed loading, a second kettlebell, a cable, or floating feet",
+    "a shallow standing curl, collapsed torso, or knees detached from the feet"
+  ],
+  "confusion_set_en": [
+    "a barbell front squat",
+    "a kettlebell swing",
+    "a goblet lunge",
+    "a bodyweight squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the bottom goblet squat: keep one kettlebell centered against the chest in both hands, both elbows down, both knees deeply bent, both feet flat, and the torso upright. Do not add a barbell or split stance.",
+  "source_exercise_id": "Goblet_Squat"
+}

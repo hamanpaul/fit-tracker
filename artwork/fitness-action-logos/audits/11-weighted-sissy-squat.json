@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-sissy-squat.png",
+  "image_sha256": "947e87fc1d85d2ffad3bd562edd9eb014a17906fb9b78aa5c8df48d772e4b37a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At both reviewed sizes, the athlete leans back into a sissy-squat position with knees forward, heels lifted, one hand on a rack, and a plate at the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms, two legs, and both toe-planted feet are distinct; the support hand and weight hand are readable."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The knees travel forward over planted toes while the hips and torso lean back, with coherent ankle and knee flexion."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One hand contacts the vertical rack beam and the other hand supports a single plate against the chest; no unrelated equipment is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Rack, plate, body axis, toes, and contact points are drawn in one consistent side three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The support hand transfers balance to the rack, the plate loads the chest arm, and both forefeet visibly contact the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the rack hand, chest plate, forward knees, raised heels, and feet readable at original and 128px scales."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Rounded black pictogram shapes, featureless head, restrained white cuts, and a plain white field match the canonical series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The thumbnail preserves the rack-assisted lean, forward knees, toe support, and chest-held plate."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, gradient, shadow, watermark, malformed glyph, or duplicate body part appears in either review."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward-knee lean with raised heels and rack assistance distinguishes weighted sissy squat from a regular squat, lunge, or leg extension."
+    }
+  }
+}

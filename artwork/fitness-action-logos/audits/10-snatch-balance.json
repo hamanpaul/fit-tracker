@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch-balance.png",
+  "image_sha256": "32f5a9a88eb017f316c14e5c3c81f435b2251d4ff00df909ae86651c693eefdd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Pixels show one loaded bar resting across the upper back behind the neck, a very wide snatch grip, upright torso, and a short shallow bilateral dip before the drive; no overhead catch is present."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image contains one round head, one torso, two distinct arms reaching separate shaft contacts, and two separate legs ending in two planted feet; no duplicated or missing limb is visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows angle down and out from the wide grip, the torso stays upright, both knees show only shallow flexion, and continuous joint chains terminate at two planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bar runs behind the head from both hand contacts into matching plate stacks, resting across the upper-back line; collars and end caps are attached with no floating equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The behind-neck bar, paired plates, hands, and body are rendered in one consistent three-quarter-front projection; the transverse shaft does not switch to an incompatible side view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands meet the shaft behind the head, the bar visibly contacts the upper-back/shoulder line, the short dip loads both knees and hips, and both feet visibly brace the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White clearance keeps the bar behind the round head without crossing it, while arm, thigh, shin, knee, and foot separations preserve both sides of the shallow dip."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels match the owner style reference in bold rounded black silhouettes, round head, restrained white separation cuts, plain background, and safe whitespace while using the distinct back-rack pose."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the behind-neck shaft, very wide grip, upright torso, shallow knee dip, planted feet, and two plate stacks remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixel inspection shows a clean monochrome icon with white corners and no text, border, gradient, shadow, stray marks, or malformed glyph artifacts; the bar and plates are connected."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar remains on the upper back behind the neck with shallow knees and hips under the torso, clearly separating this dip from a back squat, behind-neck press, or full snatch catch; no overhead lockout appears."
+    }
+  }
+}

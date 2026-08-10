@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a treadmill running, specifically the mid-stride run on a powered treadmill.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the a mid-stride running phase with one foot on the belt and the opposite foot lifted behind from a three-quarter side view that separates the runner's upright torso, bent opposite arms, one belt contact, lifted trailing foot, treadmill deck, side rails, and front console. The body must be anatomically coherent and mechanically believable. Body mechanics: the head and torso remain upright with a slight natural forward lean, both elbows are bent in opposite running arm positions, and one foot contacts the moving belt while the other knee and foot lift behind. Equipment geometry: a continuous treadmill belt runs around a deck with two side rails, a front console and upright handrail are connected to the deck frame, and the runner stays centered over the belt without holding the rails. Load and contact path: The contacting foot transfers running force into the treadmill belt and deck while the opposite leg and bent arms counterbalance the moving stride.
+
+Identity cues that must remain visible: a clear treadmill belt, deck, side rails, and front console, one planted running foot and one lifted trailing foot, and opposite bent arm swing with an upright runner. The icon must be recognizable as a treadmill running within three seconds and must not be confused with outdoor running, stationary rowing, and treadmill walking.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: walking with both feet flat, cycling pedals, or a runner holding the rails, an outdoor scene, road, text on the console, or a disconnected belt, and a machine frame passing through the legs or torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the belt loop, deck, side rails, and front console visibly connected while the one-foot mid-stride silhouette stays readable at small size.

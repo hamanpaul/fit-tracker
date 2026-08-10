@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-snatch-deadlift.png",
+  "image_sha256": "1e4f72227602225870feed23ada1bde8c1857fbfb56af5150f193fcb63e3cf77",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The pixel silhouette shows the bar just below both knees at the upper shins, close to the legs, with a pronounced hip hinge, hips raised behind the shoulders, straight arms, and a very wide grip; the below-knee first pull reads within three seconds."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Both arms reach separate hand contacts, both legs continue through distinct knees and shins to two feet, and the head and torso are singular without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are flexed, the torso follows a continuous forward hinge, elbows remain straight, the bar sits below the knee line, and both ankles meet the visible feet without dislocation-like angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar passes continuously between the two hands and into matching plate stacks; both hand-to-shaft contacts and collars are visible."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The near-three-quarter body, horizontal bar, and paired plate stacks use one projection; no front-view bar is combined with a pure side-view body."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly carry the bar at the upper shins just below the knees and close to the legs, the straight arms connect into the hinged torso, and both feet are grounded below the hips."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes the torso-to-thigh and thigh-to-shin boundaries, while both forearms and both feet remain individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The rendered pixels use the same bold rounded black silhouette, round head, restrained white cuts, white background, and margin treatment as the owner reference."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At reduced icon scale the hinged torso, low close bar, wide hand spacing, two legs, and plate stacks remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The image is monochrome with clean white corners and contains no text, border, gradient, shadow, stray object, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The wide snatch grip, below-knee upper-shin bar position, and fixed first-pull back angle distinguish this phase; the image has no overhead catch, bent rowing elbows, shrug, or bar floating away from the body."
+    }
+  }
+}

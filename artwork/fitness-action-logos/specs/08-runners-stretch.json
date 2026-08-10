@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "08-runners-stretch",
+  "source_exercise_id": "Runners_Stretch",
+  "slug": "runners-stretch",
+  "display_name_zh": "跑者伸展",
+  "exercise_en": "runner's stretch",
+  "variant_en": "hands-supported front-leg hamstring and rear-hip-flexor stretch",
+  "phase_en": "the raised-hip hinge with the front heel planted and both hands on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that separates the forward leg with a planted heel, rear leg, raised hips, straightening torso, and both hands beside the front foot",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the front leg reaches forward with the heel grounded and the knee softly extended",
+    "the rear leg extends back with the knee lowered or softly bent",
+    "both hands press into the floor beside the front leg while the hips lift"
+  ],
+  "equipment_cues_en": [
+    "the plain floor is the only support surface beneath both hands, the front heel, and the rear foot or knee"
+  ],
+  "load_path_en": "The hands and front heel stabilize the raised-hip stretch while the front hamstring and rear hip flexor lengthen across the split stance.",
+  "must_show_en": [
+    "one front heel clearly planted with the front leg reaching forward",
+    "the opposite leg extended behind the hips",
+    "both hands on the floor beside the front leg"
+  ],
+  "must_not_show_en": [
+    "a standing toe-touch with both feet together",
+    "a lunge with both hands lifted, straight legs in a split, or a missing rear leg",
+    "a bench, block, bar, or floating hand contact"
+  ],
+  "confusion_set_en": [
+    "standing hamstring stretch",
+    "deep runner's lunge",
+    "downward-facing dog"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the front heel, rear leg, raised hips, and two floor hands as the unmistakable runner's-stretch geometry; keep the floor contacts clear."
+}

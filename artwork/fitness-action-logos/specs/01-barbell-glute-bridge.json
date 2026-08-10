@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "01-barbell-glute-bridge",
+  "source_exercise_id": "Barbell_Glute_Bridge",
+  "slug": "barbell-glute-bridge",
+  "display_name_zh": "槓鈴-臀橋",
+  "exercise_en": "barbell glute bridge",
+  "variant_en": "floor glute bridge with a padded barbell across the hips",
+  "phase_en": "the top hip-extension position with the upper back and heels grounded and the hips lifted through the bar",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side-biased view showing the floor-supported upper back, bent knees, planted heels, padded barbell across the hips, and elevated pelvis",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the upper back and shoulders remain on the floor while both knees stay bent",
+    "both heels are planted under the knees and drive the hips upward",
+    "the pelvis reaches a straight shoulder-to-knee bridge without hyperextending the lower back"
+  ],
+  "equipment_cues_en": [
+    "a loaded barbell with a thick pad rests horizontally across the front of the hips",
+    "both hands may steady the bar at the sides without lifting it from the pelvis",
+    "both plate ends remain clear of the legs and floor"
+  ],
+  "load_path_en": "The padded bar loads the hips while the planted heels drive hip extension and the upper back remains the floor contact point.",
+  "must_show_en": [
+    "a supine floor body with upper back grounded and knees bent",
+    "a padded barbell directly across the hips at the top of the bridge",
+    "both heels planted and the pelvis elevated into a controlled straight line"
+  ],
+  "must_not_show_en": [
+    "a bench-supported hip thrust, a bar on the chest, or a barbell bench press",
+    "flat hips resting on the floor or knees collapsing inward",
+    "a bar passing through the pelvis, abdomen, or thighs"
+  ],
+  "confusion_set_en": [
+    "a barbell hip thrust",
+    "a bodyweight glute bridge",
+    "a barbell bench press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep this floor glute bridge distinct from a bench hip thrust: upper back on the floor, heels planted, knees bent, padded bar directly on the hips, and pelvis fully elevated."
+}

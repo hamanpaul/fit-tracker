@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a supine chest throw, specifically the supine medicine-ball chest throw.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the release above the chest with both arms extended and the ball just leaving both hands from a side-biased three-quarter front view showing the supine torso, bent knees, both hands, and the vertical ball path over the chest. The body must be anatomically coherent and mechanically believable. Body mechanics: the head, back, and pelvis lie on the floor while both knees are bent, both arms drive straight upward from the chest with the elbows extending, and both feet stay planted and the torso remains supine during the throw. Equipment geometry: one round medicine ball is centered above the mid-chest between both hands, both palms release the same ball along a short vertical path, and the floor supports the upper back, pelvis, and both planted feet with no bench. Load and contact path: Grounded feet and the supine back stabilize the torso while both hands transfer force through extending arms to the medicine ball along a vertical path above the chest.
+
+Identity cues that must remain visible: both hands contacting or just releasing one ball above the chest, the supine body with both knees bent and feet grounded, and a clear vertical path directly over the mid-chest. The icon must be recognizable as a supine chest throw within three seconds and must not be confused with a supine two-arm overhead throw, a barbell bench press, and a supine medicine-ball pullover.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one hand throwing the ball or a ball behind the head, a seated or standing torso position, and a barbell, bench, or ball resting on the chest instead of being thrown; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the ball directly over the chest and just above both hands at release; the bent-knee supine base must remain visible so this is not an overhead-behind-head throw.

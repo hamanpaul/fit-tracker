@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dumbbell-bench-press-with-neutral-grip",
+  "source_exercise_id": "Dumbbell_Bench_Press_with_Neutral_Grip",
+  "slug": "dumbbell-bench-press-with-neutral-grip",
+  "display_name_zh": "啞鈴-臥推(對握)",
+  "exercise_en": "dumbbell bench press with neutral grip",
+  "variant_en": "a flat-bench press with two dumbbells held in a neutral palms-facing grip",
+  "phase_en": "the bottom pause with both dumbbells beside the torso, upper arms close to the ribs, and both upper arms contacting the flat bench",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing the flat bench, two parallel dumbbell handles beside the torso, tucked elbows, and both feet planted",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and shoulder blades stay supported by the flat bench while the spine remains stable",
+    "both elbows stay tucked near the ribs with the forearms vertical and the palms facing each other",
+    "both feet are flat on the floor and the knees remain bent while the hips stay on the bench"
+  ],
+  "equipment_cues_en": [
+    "one flat bench supports the upper back and both upper arms at the bottom position",
+    "two separate dumbbells are held beside the torso with their handles parallel and one hand on each handle",
+    "the dumbbell heads remain clear of the bench and there is no connecting bar"
+  ],
+  "load_path_en": "The feet and flat bench stabilize the body while both hands lower and press the two dumbbells through tucked elbows along the chest line.",
+  "must_show_en": [
+    "a flat bench and both feet on the floor",
+    "two dumbbells beside the torso with palms facing each other",
+    "tucked elbows and upper arms contacting the bench"
+  ],
+  "must_not_show_en": [
+    "palms facing forward with elbows flared like a standard dumbbell bench press",
+    "a floor press, incline bench, or barbell",
+    "wide fly arms or one missing dumbbell"
+  ],
+  "confusion_set_en": [
+    "a standard dumbbell bench press",
+    "a dumbbell floor press",
+    "dumbbell flyes"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two handles parallel and palms unmistakably facing each other; keep both elbows tucked and the upper arms on the flat bench so the neutral-grip variant survives 128px."
+}

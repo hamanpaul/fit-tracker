@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_And_Front_Of_Shoulder_Stretch",
+  "id": "02-chest-and-front-of-shoulder-stretch",
+  "slug": "chest-and-front-of-shoulder-stretch",
+  "display_name_zh": "胸前肩伸展",
+  "exercise_en": "chest and front of shoulder stretch",
+  "variant_en": "standing wide-grip bodybar shoulder dislocate",
+  "phase_en": "end-range pass-through with the straight pole held overhead and slightly behind the head",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the standing athlete, wide hand spacing, and one transverse pole visibly passing behind the head",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete stands upright with both feet together and the torso facing forward",
+    "both arms remain long while both hands use a wide pronated grip",
+    "the pole travels overhead and slightly behind the head to open the chest and front shoulders",
+    "the elbows stay extended without the neck or spine compensating"
+  ],
+  "equipment_cues_en": [
+    "one straight bodybar or broomstick spans both hands on the same transverse axis",
+    "both hands contact the pole at a wide symmetrical spacing",
+    "the pole is visible behind or just above the head without passing through the neck",
+    "no weight plates, cable, machine, or second pole is present"
+  ],
+  "load_path_en": "The wide hand contacts guide one rigid pole through the shoulder range while both feet stabilize the upright body and the chest and front shoulders lengthen.",
+  "must_show_en": [
+    "one straight pole held by both hands with a wide pronated grip",
+    "both arms extended overhead and the pole slightly behind the head",
+    "both feet together on the floor and an upright torso",
+    "clear neck clearance with no pole crossing the head or throat"
+  ],
+  "must_not_show_en": [
+    "a barbell press, front raise, curl, or pole held only in front of the chest",
+    "the pole passing through the head, neck, shoulders, or hands",
+    "bent elbows, a split stance, or a seated posture",
+    "plates, cables, resistance bands, or decorative scenery"
+  ],
+  "confusion_set_en": [
+    "an overhead press",
+    "a front raise",
+    "a standing chest fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the shoulder pass-through unmistakable: use a slight three-quarter side angle so the featureless head visibly overlaps in front of one straight pole; both elbows stay extended, the wide two-hand pronated grip stays connected, and the pole sits behind the head and neck rather than overhead like a press."
+}

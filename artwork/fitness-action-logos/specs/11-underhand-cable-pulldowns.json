@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-underhand-cable-pulldowns",
+  "source_exercise_id": "Underhand_Cable_Pulldowns",
+  "slug": "underhand-cable-pulldowns",
+  "display_name_zh": "纜繩-下拉(反握)",
+  "exercise_en": "underhand cable pulldowns",
+  "variant_en": "seated close-grip supinated cable lat pulldown",
+  "phase_en": "bottom contraction with the straight bar touching the upper chest, elbows drawn down and back, and the torso held in a small lean",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that exposes the seated support, thigh pad, high pulley, continuous cable, narrow underhand bar, and elbows descending beside the ribs",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the athlete sits behind the thigh pad with both feet planted and the torso slightly leaned back",
+    "both palms face the torso on a narrow grip while the elbows travel down and back close to the sides",
+    "the upper chest meets the bar at the contraction while the pelvis stays seated and the torso remains stable"
+  ],
+  "equipment_cues_en": [
+    "a high pulley sends one continuous cable down to a straight bar held with a close supinated grip",
+    "the bar has two readable hand contacts and compact ends without a behind-neck route",
+    "the seat and thigh pad hold the lower body beneath the cable assembly"
+  ],
+  "load_path_en": "The high pulley tensions the cable and bar into both supinated hands, both elbows pull down and back toward the ribs, and the seat, thigh pad, and feet brace the torso against the load.",
+  "must_show_en": [
+    "a seated body with both thighs secured by the pad",
+    "a continuous high-pulley-to-cable-to-straight-bar path with a close underhand grip",
+    "the bar at the upper chest with both elbows down and back"
+  ],
+  "must_not_show_en": [
+    "a bar behind the neck, a wide overhand grip, or a suspended pull-up body",
+    "a disconnected cable, missing thigh pad, or bar floating away from both hands",
+    "a straight-arm pulldown, seated shoulder press, or single-arm cable pull"
+  ],
+  "confusion_set_en": [
+    "a wide-grip lat pulldown",
+    "a pull-up",
+    "a straight-arm cable pulldown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the narrow supinated grip, upper-chest bar contact, thigh pad, and elbows-down path unmistakable; keep the high cable continuous and in front of the face rather than behind the neck."
+}

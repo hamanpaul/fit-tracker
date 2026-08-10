@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-heavy-bag-thrust",
+  "source_exercise_id": "Heavy_Bag_Thrust",
+  "slug": "heavy-bag-thrust",
+  "display_name_zh": "沙袋推挺(大重量)",
+  "exercise_en": "heavy bag thrust",
+  "variant_en": "staggered-stance one-hand heavy bag thrust",
+  "phase_en": "end of the fast thrust as the bag is pushed away from the chest",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view from the open side that shows the staggered stance, waist rotation, hand-to-bag contact, and the bag displaced forward",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete stands upright with a wide staggered stance",
+    "the torso rotates from the waist toward the forward push",
+    "the pushing arm is extended at chest height while the other arm stays clear"
+  ],
+  "equipment_cues_en": [
+    "a single dense hanging heavy bag stands beside the athlete at chest height",
+    "the palm visibly contacts the near side of the bag",
+    "the bag has moved forward along the thrust path without a floor or bench"
+  ],
+  "load_path_en": "The rear foot and forward foot brace the rotated torso while force travels from the trunk through the extended arm and palm into the heavy bag at chest height.",
+  "must_show_en": [
+    "one hand pressing the bag at chest height",
+    "a clear staggered wide stance with both feet planted",
+    "a rotated torso and forward displacement of the bag"
+  ],
+  "must_not_show_en": [
+    "a boxing punch with a clenched fist and no bag contact",
+    "both hands on the bag like a chest press",
+    "a seated press, a flying ball, or a disconnected floating bag"
+  ],
+  "confusion_set_en": [
+    "a standing chest press",
+    "a medicine-ball chest pass",
+    "a boxing punch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the bag as the only external object and keep the palm visibly driving it forward so the icon reads as a thrust rather than a punch."
+}

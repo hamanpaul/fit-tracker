@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-dumbbell-lying-one-arm-rear-lateral-raise.png",
+  "image_sha256": "1d0d55de068b5751af7a0a7634cacc98bd375f26da5bbe69c8eac97dbc794631",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The chest-down figure is supported on a shallow incline bench with exactly one dumbbell arm raised sideways to shoulder height and the other hand bracing the bench."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms with one raised hand and one support hand, two legs, and two feet without duplicated anatomy."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The chest and abdomen rest on the incline pad, the raised arm is nearly straight at shoulder height, and the support elbow and lower limbs remain coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One incline bench supports the torso and the support hand contacts its edge; exactly one dumbbell connects to the raised hand with no second weight."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front incline bench, prone body, raised arm, single dumbbell, support hand, legs, and floor use one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The incline pad and supporting hand stabilize the body while the working shoulder lifts one dumbbell laterally through the raised arm."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the single raised dumbbell, working hand, support hand, bench, legs, and feet distinct."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the rounded black silhouette, featureless head, restrained white cuts, plain background, centered square, and margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the incline support, one raised dumbbell, opposite bench hand, prone line, and lower body remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or extra dumbbell."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Exactly one weight raised perpendicular to the chest-down incline body and the opposite bench grip distinguish this from a two-arm rear raise, row, or side-lying raise."
+    }
+  }
+}

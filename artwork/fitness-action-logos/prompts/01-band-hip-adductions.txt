@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a band hip adductions, specifically the standing unilateral banded lateral leg raise away from the anchor.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the instruction-defined end position with the straight working leg lifted laterally away from the anchor from a three-quarter front view with a side angle showing the support post, straight working leg lifted sideways, and taut ankle band. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with one hand lightly holding the support post, the support leg remains planted while the opposite knee stays straight and the leg lifts to the side, and the pelvis stays level without leaning toward or away from the raised leg. Equipment geometry: a resistance band is anchored to a solid post beside the support side, the free end loops securely around the ankle of the straight working leg, and the band remains taut from the post to the ankle and does not cross the knee. Load and contact path: The planted support foot and post stabilize the body while band tension pulls the working ankle toward the anchor as the leg is held laterally away.
+
+Identity cues that must remain visible: one straight leg lifted laterally away from the anchor, a continuous post-to-ankle band path, and an upright support leg and a readable hand-to-post contact. The icon must be recognizable as a band hip adductions within three seconds and must not be confused with a standing hip abduction, a cable hip adduction, and a standing side leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a bent working knee or a forward leg swing, the band around the waist or thigh instead of the ankle, and both feet planted or the working leg crossing behind the body; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: The metadata name says adductions, but its instructions describe lifting the banded leg away from the anchor; use that instruction-defined, safer unilateral lateral phase and preserve the post-to-ankle path.

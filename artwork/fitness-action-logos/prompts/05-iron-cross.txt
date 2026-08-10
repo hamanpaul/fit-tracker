@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a iron cross, specifically the standing dumbbell iron cross shoulder raise.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top position with both arms extended horizontally at shoulder height and the dumbbells forming a cross with the upright body from a front view that shows the upright body, symmetric horizontal arms, both dumbbells, and both planted feet in a clear cross silhouette. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands upright with the head over the torso and both feet planted, both shoulders abduct the arms straight out to shoulder height with elbows extended, and the torso stays vertical without leaning or rotating as the arms form a cross. Equipment geometry: one separate dumbbell is held in each hand at the ends of the horizontal arms, the dumbbells align with the hands and remain level with the shoulders, and no bench, cable, barbell, or support touches the standing body. Load and contact path: Each dumbbell loads one hand through the straight arm and shoulder while the feet and upright torso stabilize the bilateral lateral raise.
+
+Identity cues that must remain visible: a clear cross silhouette with both arms horizontal and both dumbbells visible, both hands gripping separate dumbbells at shoulder height, and an upright torso and both planted feet. The icon must be recognizable as a iron cross within three seconds and must not be confused with a dumbbell lateral raise, a dumbbell front raise, and a standing dumbbell flye.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: arms raised overhead like a press or angled forward like a front raise, a seated flye, cable crossover, or barbell, and one missing dumbbell, bent elbows, or a leaning torso; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the iron-cross silhouette literal: both straight arms extend horizontally from an upright torso at shoulder height with one dumbbell in each hand; do not angle the arms overhead or forward.

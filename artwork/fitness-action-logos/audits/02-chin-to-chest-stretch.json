@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chin-to-chest-stretch.png",
+  "image_sha256": "e7b84a7fee76ef752628837f2b9a5e5935f997ce8baa2818c75ffb61532a0c2e",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The original pixels read as a seated self-assisted chin-to-chest stretch: the head bows toward the upper chest while both hands remain behind the head and the torso stays upright."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, neck, torso, both arms and hands, pelvis, and both crossed legs are complete with coherent white separation and no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The neck is visibly flexed forward toward the sternum, both elbows and forearms angle around the head, and the torso remains vertical over the seated pelvis."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The floor is the only external support and no bar, cable, chair, ball, bench, or other equipment appears; both hands provide the self-assisted head contact."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front seated body, head, arms, and crossed legs share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and legs visibly settle on the floor, and both hands remain connected behind the head to guide the neck into controlled flexion."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines distinguish the bowed head, both arms behind it, torso, and crossed legs without detached or penetrating anatomy."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold rounded black silhouette, restrained white separation, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed actual 128px raster, the seated torso, bowed head, hands behind the head, and crossed-leg floor support remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright seated torso, hands behind the head, and localized cervical flexion distinguish this from a seated forward fold, side neck stretch, and standing chin tuck."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:46:16Z"
+}

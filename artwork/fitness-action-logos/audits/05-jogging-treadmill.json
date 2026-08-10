@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-jogging-treadmill.png",
+  "image_sha256": "5b4d8bcfb163dfc84be0b792a4b2f37a58e0b20b0bd27cfef0078314fa11769a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px icon clearly shows an upright runner inside a treadmill with one foot on the belt, the opposite knee lifted, and opposing arm swing; the machine-plus-stride identity survives at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms/hands, both legs, and both feet are complete and separately readable in the original and reduced render."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "One leg extends to the belt while the opposite knee lifts, elbows are bent in opposing swing, and the torso remains upright over the machine."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous treadmill deck/belt, two side rails, front console, and supporting frame are coherent; neither hand grips the rails."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Runner, belt axis, rails, console, and feet use one coherent three-quarter side perspective at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The extended stride foot visibly contacts the belt while the lifted leg and opposing arms show the running cycle inside the frame; no floating runner occurs."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separators keep the runner's limbs distinct from the deck and rails, and the belt/console topology remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon retains the batch's bold black silhouette, smooth rounded machine geometry, restrained white separators, and white square background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the treadmill belt, raised console, rails, one lifted knee, and one belt-contact foot remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels show no text, color, gradient, shadow, malformed glyph, outdoor scenery, or unrelated machine."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The belt-and-console machine frame plus asymmetric jogging stride distinguish this from walking, outdoor running, cycling, and elliptical training."
+    }
+  }
+}

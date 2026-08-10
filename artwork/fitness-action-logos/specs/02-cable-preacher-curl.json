@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Cable_Preacher_Curl",
+  "id": "02-cable-preacher-curl",
+  "slug": "cable-preacher-curl",
+  "display_name_zh": "纜繩-牧師椅彎舉",
+  "exercise_en": "cable preacher curl",
+  "variant_en": "seated preacher-bench low-pulley straight-bar curl",
+  "phase_en": "top contraction with the straight bar raised toward the shoulders while both upper arms rest on the pad",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the seated preacher bench, angled pad, straight bar, and low-pulley cable",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "foreshortened",
+  "body_cues_en": [
+    "the athlete sits behind the angled preacher pad with both elbows and upper arms supported",
+    "both forearms flex upward from the pad toward the shoulders",
+    "both upper arms remain pressed into the pad while the biceps contract",
+    "both feet remain planted to stabilize the seated body"
+  ],
+  "equipment_cues_en": [
+    "a preacher bench sits in front of a low pulley station",
+    "one straight bar attaches to one taut low-pulley cable",
+    "both hands hold the same bar in a supinated curl grip",
+    "the pad supports both upper arms and the bar stays in front of the bench"
+  ],
+  "load_path_en": "The low pulley loads one taut cable and straight bar through both supinated hands and flexed elbows into the biceps, while the preacher pad and planted feet support the body.",
+  "must_show_en": [
+    "the angled preacher pad supporting both upper arms and elbows",
+    "both hands on one straight bar raised toward the shoulders",
+    "one connected low-pulley cable and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a standing cable curl without a preacher pad",
+    "a barbell replacing the cable connection",
+    "upper arms lifting off the pad or elbows flaring away",
+    "a disconnected cable, missing hand, or bar passing through the bench"
+  ],
+  "confusion_set_en": [
+    "a barbell preacher curl",
+    "a standing cable biceps curl",
+    "a cable triceps pushdown"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the preacher pad and both supported upper arms unmistakable; show one straight bar rising toward the shoulders on one low-pulley cable with a controlled supinated curl."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-weighted-bench-dip.png",
+  "image_sha256": "05a00f40aa0f836ec5fd4525eb54fc369bee60df6ef1d4f9cc7f3ef58dc1c7db",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the torso dips between two benches with elbows bent behind the hips, straight legs forward, and one lap weight."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image shows one head, torso, two arms and hands, two straight legs, both feet, and one centered weight without missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex behind the torso, shoulders remain supported by the rear hand position, hips stay between benches, and both knees stay extended."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Both hands contact the rear bench edge, both heels rest on a separate front bench, and one compact weight rests on the lap."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, rear bench, front bench, feet, hands, and lap weight share one three-quarter side-front projection at both sizes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The rear bench receives the hand force, the front bench supports both heels, and the lap weight adds load while the elbows dip."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts retain both bent arms, rear hand contacts, straight legs, front bench edge, feet, and lap weight in both views."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the canonical bold rounded silhouette, minimal white cuts, featureless head, and plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, two distinct benches, rear hand support, extended legs, front foot support, and the lap weight remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, watermark, color, gradient, shadow, broken bench, floating foot, malformed glyph, or extra limb is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The between-benches support topology and lap weight distinguish this from unweighted bench dip, parallel-bar dip, and cable pushdown."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-shoulder-raise.png",
+  "image_sha256": "780165bdf0dc10b91b3608f362641ba0b49d6ec87199ec58401a709842b532bb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both shoulders elevated toward the ears while both arms hang vertically down with hands low at the sides and no equipment."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms/hands, two legs, and two planted feet are visible without missing, duplicated, or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The shoulder girdle is high, but both elbows, wrists, and hands stay below the shoulders; the neck and torso remain centered."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external object or hand load appears; both feet contact the floor as the only support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front body and symmetric shoulder elevation share one clean frontal projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Bodyweight elevates the shoulders while the relaxed arms hang from them and the upright base transfers through both planted feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the round head, elevated shoulder caps, hanging arms, legs, and feet at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the owner reference's bold black rounded silhouette, featureless head, minimal white cuts, plain background, and centered spacing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the high shoulder line, low hands, upright torso, and planted feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The high shoulders paired with arms hanging straight down distinguish this from a shoulder circle, lateral raise, and front raise."
+    }
+  }
+}

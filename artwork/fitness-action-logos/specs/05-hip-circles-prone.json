@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hip-circles-prone",
+  "source_exercise_id": "Hip_Circles_prone",
+  "slug": "hip-circles-prone",
+  "display_name_zh": "徒手-髖繞環(俯臥)",
+  "exercise_en": "prone hip circles",
+  "variant_en": "quadruped bent-knee hip circle",
+  "phase_en": "middle of one controlled outward hip circle with the working knee lifted and bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that clearly separates both hands, the grounded knee, and the raised bent knee",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "both hands and one knee support the body on the ground",
+    "the working hip is abducted with the knee bent at roughly a right angle",
+    "the spine stays neutral while the raised knee traces a wide circle"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present; the floor is the only support"
+  ],
+  "load_path_en": "The two hands and the grounded knee carry the body against the floor while the opposite hip rotates the bent raised leg through the circular path.",
+  "must_show_en": [
+    "both hands planted under the shoulders",
+    "one grounded knee and one raised bent knee",
+    "a clearly abducted working thigh with the foot off the floor"
+  ],
+  "must_not_show_en": [
+    "a straight-leg rear kick or a kneeling leg extension",
+    "both knees on the floor with no raised working leg",
+    "a supine, standing, or equipment-assisted position"
+  ],
+  "confusion_set_en": [
+    "a quadruped donkey kick",
+    "a fire hydrant",
+    "a bird-dog reach"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the bent knee lifted laterally from a stable hands-and-knee base; do not replace the circular hip action with a straight kick."
+}

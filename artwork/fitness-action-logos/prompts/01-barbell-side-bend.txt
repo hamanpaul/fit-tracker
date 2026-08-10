@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a barbell side bend, specifically the standing lateral torso bend with a barbell across the upper back.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the end position with the torso bent laterally to one side while the hips and legs remain stationary from a three-quarter front view showing the bar across the upper shoulders, feet planted, straight legs, and torso visibly bent to one side. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet remain planted shoulder-width apart and the lower body stays still, the torso bends only sideways from the waist while the head follows the trunk, and both arms stabilize the bar across the upper shoulders without twisting or squatting. Equipment geometry: a loaded barbell rests across the back of the shoulders slightly below the neck, both hands hold the bar at each side while both plate ends remain level, and the bar stays supported by the upper back and does not slide toward the head. Load and contact path: The upper-back bar adds lateral load while the planted feet stabilize the hips and the obliques bend the torso to one side.
+
+Identity cues that must remain visible: a loaded barbell across the upper shoulders, a clear one-sided waist bend with the legs and hips stationary, and both feet planted and no forward or backward squat motion. The icon must be recognizable as a barbell side bend within three seconds and must not be confused with a barbell squat, a dumbbell side bend, and a barbell torso rotation.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell squat, good morning, rotation, or side lunge, the knees bending, hips shifting, or the torso twisting forward, and the bar passing through the neck, head, or shoulders; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the movement purely lateral: feet and hips fixed, torso bends at the waist to one side, head follows the trunk, and the bar remains across the upper shoulders.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-glute-ham-raise.png",
+  "image_sha256": "4e47464a0e86758f51e319f255840a884a9ba2e05cd94c8ebb27691c37503a2d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show an upright top glute-ham raise on a dedicated developer machine, with the pelvis on the hip pad and both lower legs secured at the rear."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, upright torso, crossed arms, pelvis and thighs, two knees, two lower-leg paths, and two feet are readable without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips are extended into the upright torso, both knees sit behind the hip pad, and both ankles and feet press backward into the rollers and footplate."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The dedicated machine has a padded hip platform, paired ankle rollers, a rear footplate, and a continuous supporting frame kept outside the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter side machine frame, pads, rollers, footplate, and upright body use one coherent perspective and scale."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and thighs contact the hip pad, both ankles meet the paired rollers, and both feet press the rear footplate while the torso rises through hip extension."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossed arms, torso, two leg paths, pad, paired rollers, and footplate; no frame member crosses a joint or torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the owner-reference monochrome silhouette language with rounded machine pads, clean white cuts, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the upright athlete, hip pad, rear roller/footplate assembly, and grounded machine frame remain distinguishable from a floor curl."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean black and white forms only, without text, watermark, color, gradient, shadow, malformed glyph, or unrelated equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The upright torso over a dedicated hip pad with paired ankle rollers and rear footplate distinguishes this from a Nordic curl, floor glute-ham raise, seated leg curl, or back extension."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-yoke-walk.png",
+  "image_sha256": "f65a8e13eda86b42be39692e77fe422f7a6e56ffa7f85c65d517671fef41fbdf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T17:00:37+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "At 1254px and 128px, the athlete carries a rectangular yoke on the upper back while gripping both side posts and taking a walking step."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two arms with both post grips, two legs, and both feet remain distinct and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The torso is braced under the crossbar, elbows bend toward the posts, one knee advances, and the trailing leg forms a coherent short stride."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One crossbar connects two continuous vertical posts, both hands contact the posts, and the post tips terminate above the floor without bases."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The yoke frame, shoulder contact, post grips, body, feet, and clear lower-tip gaps share one three-quarter front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The crossbar transfers the yoke load into both shoulders and hands while one planted foot carries the moving apparatus during the step."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the crossbar from the neck, both hands from posts, both legs, and the hovering post ends at both sizes."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The redraw uses rounded black silhouette forms, a featureless head, restrained white cuts, and a plain white background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The true 128px thumbnail retains the large yoke, shoulder crossbar, two grips, short stride, and no floor-mounted bases."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Neither reviewed size contains text, color, gradient, shadow, watermark, disconnected frame, or duplicate limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The carried crossbar-and-two-post frame distinguishes this from a squat rack, farmer's walk, barbell squat, or trap-bar carry."
+    }
+  }
+}

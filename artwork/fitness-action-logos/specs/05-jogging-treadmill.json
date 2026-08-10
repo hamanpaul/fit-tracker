@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-jogging-treadmill",
+  "source_exercise_id": "Jogging_Treadmill",
+  "slug": "jogging-treadmill",
+  "display_name_zh": "機械-跑步機慢跑",
+  "exercise_en": "treadmill jogging",
+  "variant_en": "upright running stride on a motorized treadmill",
+  "phase_en": "mid-stride with one knee lifted, the opposite foot contacting the moving belt, and the arms in an opposing running swing",
+  "view_family": "side",
+  "view_description_en": "a three-quarter side view that shows the treadmill belt, front console, side rails, upright runner, and alternating leg and arm positions",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright with the head facing forward and the hips centered over the belt",
+    "one knee lifts forward while the opposite leg extends back to contact the belt",
+    "the elbows bend and the arms swing opposite to the legs without holding the rails"
+  ],
+  "equipment_cues_en": [
+    "a continuous treadmill belt forms the floor under both stride positions",
+    "a raised front console and two side rails identify the motorized machine",
+    "the runner stands inside the treadmill frame with no outdoor scenery or track"
+  ],
+  "load_path_en": "The planted stride foot contacts the moving belt beneath the runner while the lifted leg and opposing arm swing show the alternating jogging cycle inside the treadmill frame.",
+  "must_show_en": [
+    "a treadmill deck with a front console and side rails",
+    "one lifted knee and one foot contacting the belt in a running stride",
+    "upright posture with opposing bent arm swing and no rail grip"
+  ],
+  "must_not_show_en": [
+    "both feet flat in a walk or both feet airborne in a jump",
+    "hands gripping the rails as the primary pose",
+    "an outdoor runner, bicycle, elliptical, or missing belt"
+  ],
+  "confusion_set_en": [
+    "walking on a treadmill",
+    "an outdoor running stride",
+    "an elliptical trainer"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the machine unmistakable but simple: the belt, front console, and side rails must frame an upright mid-stride runner without becoming a background scene."
+}

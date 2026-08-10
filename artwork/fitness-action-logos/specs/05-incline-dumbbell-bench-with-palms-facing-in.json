@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-incline-dumbbell-bench-with-palms-facing-in",
+  "source_exercise_id": "Incline_Dumbbell_Bench_With_Palms_Facing_In",
+  "slug": "incline-dumbbell-bench-with-palms-facing-in",
+  "display_name_zh": "啞鈴-臥推(上斜對握)",
+  "exercise_en": "incline dumbbell bench press with palms facing in",
+  "variant_en": "incline neutral-grip dumbbell bench press",
+  "phase_en": "controlled bottom position with both neutral-grip dumbbells beside the upper chest and elbows bent near ninety degrees",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the incline bench, both dumbbells, neutral palms, upper arms, elbows, and planted feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and hips rest on an inclined bench",
+    "both upper arms flare roughly perpendicular to the torso with elbows bent near ninety degrees",
+    "both feet remain planted on the floor while the wrists stay neutral"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand beside the upper chest",
+    "both palms face each other in a neutral grip",
+    "the incline bench supports the body at a coherent thirty-to-forty-five-degree angle"
+  ],
+  "load_path_en": "Each dumbbell loads one hand and neutral wrist through the bent elbow and shoulder into the chest, while the incline bench and planted feet stabilize the pressing body.",
+  "must_show_en": [
+    "two separate dumbbells beside the upper chest",
+    "both palms facing inward toward each other",
+    "both elbows near ninety degrees with the back supported on an incline bench"
+  ],
+  "must_not_show_en": [
+    "palms facing forward like a pronated press",
+    "a single dumbbell, locked elbows, or a flat bench",
+    "a flye with nearly straight elbows or an overhead shoulder press"
+  ],
+  "confusion_set_en": [
+    "a barbell incline bench press",
+    "an incline dumbbell flye",
+    "a neutral-grip shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The inward-facing palms are identity-critical; keep both dumbbells beside the upper chest with bent elbows and an unmistakable incline back support."
+}

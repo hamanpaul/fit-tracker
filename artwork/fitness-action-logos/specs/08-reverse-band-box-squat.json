@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-reverse-band-box-squat",
+  "source_exercise_id": "Reverse_Band_Box_Squat",
+  "slug": "reverse-band-box-squat",
+  "display_name_zh": "槓鈴-彈力帶箱式深蹲(反向)",
+  "exercise_en": "reverse-band barbell box squat",
+  "variant_en": "wide-stance low-bar box squat with assistance bands",
+  "phase_en": "the paused bottom position seated back on the box with the bar across the upper back",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the low-bar athlete seated on the box, the power rack, and both bands descending from the top frame to the bar",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the bar rests across the upper back behind the neck with the head and neck connected",
+    "both hips are seated back on the box while both knees stay flexed and shins near vertical",
+    "both feet remain wide and planted with the torso braced in a controlled forward lean"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell spans both hands across the upper back inside a power rack",
+    "a sturdy box supports the hips directly behind the athlete",
+    "two bands run continuously from high rack anchors to the bar while rack uprights frame the scene"
+  ],
+  "load_path_en": "The bar loads the upper back, the bands assist upward from the rack top, and force transfers through the seated hips, flexed knees, planted feet, and box support.",
+  "must_show_en": [
+    "the hips visibly contacting the box at the bottom",
+    "the bar behind the neck with two high-to-bar bands",
+    "both wide planted feet and both bent knees"
+  ],
+  "must_not_show_en": [
+    "a missing box or bouncing off the box",
+    "the bar passing through the head or neck or sitting in a front rack",
+    "bands ending in mid-air or a pure free-standing squat"
+  ],
+  "confusion_set_en": [
+    "a conventional box squat",
+    "a reverse-band back squat without a box",
+    "a front squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the box-to-hips contact explicit and keep both assistance bands continuous from the rack top to the bar."
+}

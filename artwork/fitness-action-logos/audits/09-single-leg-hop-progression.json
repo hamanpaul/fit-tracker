@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-single-leg-hop-progression.png",
+  "image_sha256": "6adf3048ba169a780487d3ceba0a15b5372e0c0b2bb6e9ce1c2777b14a058d24",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a forward-moving subject landing on one left foot beyond the nearest cone while the right knee is lifted and additional cones continue in a straight line ahead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both feet are present with the raised right foot distinct from the planted left foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The left ankle and softly bent knee form the landing chain, the right knee flexes in front, and both arms counterbalance without impossible limb crossings."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Three small cones form one straight floor line, each with a readable base and tapered body, and none intersects the athlete."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-view athlete, floor contacts, and receding cone line share one forward floor projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The left foot visibly receives the forward landing while the right foot stays airborne and the arms prepare the next cone-to-cone hop."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep the two arms, left landing leg, raised right knee, both feet, and each cone distinct at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon maintains the established bold rounded silhouette, featureless head, plain white background, and minimal white cuts."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the one-foot landing, raised knee, forward cone line, and arm counterbalance remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain clean monochrome body and cone geometry with no text, watermark, color, gradient, shadow, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The forward cone line and single-foot landing distinguish this from a lateral hop, side hop-sprint, or two-foot box jump."
+    }
+  }
+}

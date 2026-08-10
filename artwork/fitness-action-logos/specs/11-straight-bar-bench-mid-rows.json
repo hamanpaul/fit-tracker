@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-straight-bar-bench-mid-rows",
+  "source_exercise_id": "Straight_Bar_Bench_Mid_Rows",
+  "slug": "straight-bar-bench-mid-rows",
+  "display_name_zh": "槓鈴-直槓凳中位划船",
+  "exercise_en": "straight bar bench mid rows",
+  "variant_en": "standing-on-bench overhand barbell row",
+  "phase_en": "top contraction with the straight bar pulled to the mid-abdomen",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing both feet on the bench, the hip hinge, and the bar at the torso",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "both feet stand on the flat bench behind the bar with knees softly bent",
+    "the hips hinge back and the torso stays near horizontal with a neutral spine",
+    "both elbows flex and travel behind the torso at the top of the row"
+  ],
+  "equipment_cues_en": [
+    "both hands grip one loaded straight barbell at the mid-abdomen",
+    "the flat bench is directly beneath both planted feet and remains fixed",
+    "matching plate stacks stay aligned on the bar axis beyond the hands"
+  ],
+  "load_path_en": "The bench carries both feet while the hinged body braces; both hands pull the bar from the bench edge into the mid-abdomen, transferring force through the torso to the supported feet.",
+  "must_show_en": [
+    "both feet visibly planted on the bench surface",
+    "the bar close to the mid-abdomen with both elbows behind the torso",
+    "the bench, bar, and plate stacks in one perspective"
+  ],
+  "must_not_show_en": [
+    "feet on the floor beside an absent or floating bench",
+    "the bar resting on the bench during the top contraction",
+    "an upright curl, straight-arm hinge, or disconnected plate stack"
+  ],
+  "confusion_set_en": [
+    "a standard bent-over barbell row",
+    "a bench-supported dumbbell row",
+    "a barbell deadlift"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the two planted feet on the bench unmistakable while keeping the bar lifted at the mid-abdomen; this bench contact separates the movement from a normal floor row."
+}

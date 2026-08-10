@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-tate-press",
+  "source_exercise_id": "Tate_Press",
+  "slug": "tate-press",
+  "display_name_zh": "啞鈴-泰特推舉",
+  "exercise_en": "Tate press",
+  "variant_en": "flat-bench dumbbell Tate press",
+  "phase_en": "bottom contraction with both dumbbells touching the upper chest and the elbows flared",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a side-biased three-quarter front view showing the flat bench, both flared elbows, and the two dumbbells at the upper chest",
+  "equipment_axis": "vertical",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, upper back, and hips are supported by a flat bench while both feet are planted",
+    "the upper arms angle outward and remain relatively still as both elbows flex",
+    "both forearms angle inward so the dumbbells approach the upper chest together"
+  ],
+  "equipment_cues_en": [
+    "one compact dumbbell is held in each hand with both weight heads readable",
+    "the inner dumbbell heads touch the upper chest at the bottom of the arc",
+    "the flat bench supports the back and hips while the floor supports both feet"
+  ],
+  "load_path_en": "Both hands control the two dumbbells through inward elbow flexion while the bench supports the upper body and both planted feet stabilize the lower body.",
+  "must_show_en": [
+    "two separate dumbbells touching the upper chest",
+    "both elbows flared away from the torso",
+    "a flat bench carrying the back and both feet planted"
+  ],
+  "must_not_show_en": [
+    "a single barbell replacing the dumbbells",
+    "straight arms at a normal dumbbell bench-press lockout",
+    "tucked elbows, a fly with wide straight arms, or a disconnected bench"
+  ],
+  "confusion_set_en": [
+    "a dumbbell bench press",
+    "a dumbbell fly",
+    "a lying triceps extension"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the two dumbbell heads meeting the upper chest from inward-pointing forearms while the elbows stay visibly flared; preserve the flat-bench support."
+}

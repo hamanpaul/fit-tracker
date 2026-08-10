@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "04-face-pull",
+  "slug": "face-pull",
+  "display_name_zh": "纜繩-面拉",
+  "exercise_en": "face pull",
+  "variant_en": "standing high-pulley rope face pull",
+  "phase_en": "top contraction with the rope ends beside the face",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view facing the machine that shows the high pulley, continuous cable, split rope ends at the face, both raised elbows, both hands, and both planted feet",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright and braced with the head clear of the cable path",
+    "both upper arms are raised approximately parallel to the floor with both elbows pointing outward",
+    "both elbows are flexed as both hands pull the rope ends toward the cheeks and upper face",
+    "both feet are planted shoulder-width apart with the knees softly extended"
+  ],
+  "equipment_cues_en": [
+    "a high pulley is centered above and in front of the athlete",
+    "one continuous cable runs from the pulley to the center of a rope attachment without a gap",
+    "the rope splits into two ends that remain connected to both hands beside the face",
+    "the machine frame stays behind the pulley and never intersects the head, neck, or elbows"
+  ],
+  "load_path_en": "Cable tension travels from the high pulley through the continuous cable and rope into both hands, then through the flexed elbows and rear shoulder muscles into the upright torso while both feet brace the floor.",
+  "must_show_en": [
+    "the high-pulley to cable to rope-to-both-hands topology",
+    "both rope ends beside the face with both elbows high and wide",
+    "both feet planted and a clear cable gap around the head and neck"
+  ],
+  "must_not_show_en": [
+    "the rope behind the neck, cable through the face, or a disconnected pulley",
+    "straight arms like a pulldown, elbows tucked like a row, or a one-handed pull",
+    "a bar attachment, dumbbells, seated body, missing foot, or machine frame through the torso"
+  ],
+  "confusion_set_en": [
+    "a cable rear-delt fly",
+    "a seated cable row",
+    "a lat pulldown",
+    "a band face pull"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the rope ends beside the face, not behind the neck, and keep the high-pulley cable continuous. Both elbows must remain high and wide with the machine frame clear of the body.",
+  "source_exercise_id": "Face_Pull"
+}

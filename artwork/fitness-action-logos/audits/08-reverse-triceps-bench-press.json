@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-triceps-bench-press.png",
+  "image_sha256": "3b7325870d1f6e76ae66ad9d8bb6475f8bfe951a2a1a1c6269f1ac2907539cf1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3b7325870d1f6e76ae66ad9d8bb6475f8bfe951a2a1a1c6269f1ac2907539cf1",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the full bar and both close hand contacts are down at the middle chest/lower sternum, with the connected head and neck visibly above and behind the bar, flat bench, rack uprights, and planted feet."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "f14562f54964ae4344f709296eceb3bb7810f515172c44a37f35e83dce5b0289",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the head/neck separation above the low chest bar, close-grip arms, rack, balanced plates, bench, and bent-leg support remain legible."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bottom reverse-grip close bench-press phase: the bar touches the middle chest, elbows stay tucked, and hands are close."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head-neck-torso lies on the bench; two arms and hands hold the bar, two bent legs reach two distinct planted feet, and no limb is missing."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows track close to the ribs, wrists stack under the straight bar, knees are bent, and a visible upper-chest region keeps the connected head and neck above and behind the lower bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One balanced loaded barbell spans a close grip between two connected rack uprights and hooks; the flat bench and rack bases remain coherent."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter bench, bar, plate stacks, rack uprights, torso, and floor feet share one consistent support perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar load enters both supinated hands and tucked elbows, touches the middle chest, transfers through the supported upper back, and is stabilized by both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the bar at the middle chest with visible separation from the connected head and neck; both hands, elbows, plates, bench, hooks, and feet remain readable without bar-through-neck or bar-through-hand intersections."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the series monochrome silhouette, restrained white joint separations, simple rack geometry, white background, and centered square framing."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the low chest bar, close arms, rack, plates, flat bench, and bent-leg support remain recognizable as the reverse-grip triceps press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, bands, cable, bar-through-neck artifact, unbalanced plate, duplicated limb, or malformed rack."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Close palms-up hand spacing, tucked elbows, and the bar below the neck distinguish this from a wide overhand press, ordinary close-grip press, and band-assisted press."
+    }
+  }
+}

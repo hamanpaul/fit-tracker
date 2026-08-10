@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rhomboids-smr",
+  "source_exercise_id": "Rhomboids-SMR",
+  "slug": "rhomboids-smr",
+  "display_name_zh": "滾筒-菱形肌肌筋膜放鬆",
+  "exercise_en": "rhomboids self-myofascial release",
+  "variant_en": "supine foam-roller release under the upper back",
+  "phase_en": "a rolling position with the hips lifted, arms crossed, and the upper back supported on the foam roller",
+  "view_family": "side",
+  "view_description_en": "a clean side view that separates the supine back, crossed arms, bent knees, elevated hips, and cylindrical foam roller under the upper back",
+  "equipment_axis": "transverse",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head, neck, and upper back stay connected while the shoulder blades protract",
+    "both arms cross over the chest with the hands visible in front",
+    "both knees are bent, both feet are planted, and the hips lift off the floor"
+  ],
+  "equipment_cues_en": [
+    "one cylindrical foam roller lies perpendicular under the upper back",
+    "the roller has a clear rounded body and rests on the plain floor"
+  ],
+  "load_path_en": "The elevated hips shift body weight into the foam roller under the upper back while both feet and the floor control the rolling contact.",
+  "must_show_en": [
+    "the foam roller directly beneath the upper back",
+    "crossed arms protracting the shoulders",
+    "elevated hips, bent knees, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a roller under the lower back or neck",
+    "uncrossed arms, a flat resting bridge, or a machine support",
+    "a floating roller, straight legs, or the head separated from the torso"
+  ],
+  "confusion_set_en": [
+    "a glute bridge",
+    "a standard back extension",
+    "a foam-roller hamstring stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the side silhouette to show the cylindrical roller under the upper back, crossed arms, and hips lifted into the rolling contact."
+}

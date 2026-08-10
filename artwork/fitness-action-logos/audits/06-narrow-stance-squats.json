@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-narrow-stance-squats.png",
+  "image_sha256": "76d3e591266e3696e617dfec09fea08d2f6980222a7e438decc428927e5e6551",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現槓鈴置上背、雙手握槓、髖膝低於平行、雙腳窄距腳尖外轉的 narrow-stance back squat；128px仍可辨槓與深蹲。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，雙腳均落地且未有機械構件取代肢體。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖膝深屈曲、軀幹略前傾、腳跟著地且雙踝對齊，雙上臂/前臂握槓的關節鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一根直槓跨上背後頸，雙手在肩外側各接觸同一槓，兩端各有匹配 plate stack；槓不穿頭頸。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、上背槓、雙手與兩端片在同一三分之四前視角，槓軸平直且負重位置一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "槓負荷進上背，雙手穩定槓，力量經微前傾軀幹、屈曲髖膝到雙窄距腳底，路徑連續。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "槓與頭部保持白色間隙，雙手/前臂、雙膝與雙腳由白線或背景分開，沒有吞肢。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色槓鈴與人體平面剪影、白色片層分隔與白底符合 batch-06 自由重量系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨上背槓、雙端片、窄距深蹲與雙手握槓。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或斷裂槓片；槓保持在頭頸後方。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "上背後頸槓位、窄距雙腳與深度區別 front squat、寬站 back squat 及 hack squat。"
+    }
+  }
+}

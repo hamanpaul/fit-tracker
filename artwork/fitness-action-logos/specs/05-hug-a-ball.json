@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hug-a-ball",
+  "source_exercise_id": "Hug_A_Ball",
+  "slug": "hug-a-ball",
+  "display_name_zh": "抗力球-環抱球",
+  "exercise_en": "hug a ball",
+  "variant_en": "seated floor exercise-ball hug",
+  "phase_en": "supported low seated position with both arms wrapped around the ball",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a low three-quarter front view that shows the large ball between the thighs, the wrapped arms, knees over ankles, and both feet on the floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips are low in a seated floor position with both feet flat",
+    "both knees point forward and align over the ankles around the ball",
+    "the torso leans into the ball while both arms encircle it"
+  ],
+  "equipment_cues_en": [
+    "one large exercise ball is straddled between both thighs",
+    "both forearms and hands visibly wrap around the front of the ball",
+    "the ball contacts the inner thighs and supports the close torso position"
+  ],
+  "load_path_en": "The planted feet and low hips support the body while both arms and inner thighs maintain contact around the exercise ball to keep it from rolling away.",
+  "must_show_en": [
+    "a single exercise ball centered between both legs",
+    "both arms and hands hugging the ball",
+    "both feet flat with knees aligned over the ankles"
+  ],
+  "must_not_show_en": [
+    "a ball held overhead or away from the body",
+    "a lying crunch, standing squat, or ball absent from the silhouette",
+    "floating feet or arms that do not contact the ball"
+  ],
+  "confusion_set_en": [
+    "an exercise-ball crunch",
+    "a stability-ball squat",
+    "a seated knee hug"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Let the ball dominate the center and keep both forearms wrapped around it, with the feet flat and knees aligned as described."
+}

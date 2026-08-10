@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kneeling looking-at-ceiling stretch, specifically the kneeling heel-hold spinal extension stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the end-range kneeling stretch with the hips pushed forward and the head tilted back from a three-quarter front view that clearly shows both knees on the floor, both hands holding the heels, and the extended torso. The body must be anatomically coherent and mechanically believable. Body mechanics: both knees and shins contact the floor while both lower legs fold behind the hips, both hands reach back to hold the heels as the hips press forward, and the chest opens into spinal extension and the head tilts back to look upward. Equipment geometry: the floor supports both knees and shins while the folded heels provide the two hand contacts. Load and contact path: The floor carries the kneeling body through both knees and shins, while both hands hold the heels and the forward hip position creates the controlled spinal extension.
+
+Identity cues that must remain visible: both hands visibly holding the two heels, both knees and shins grounded in a kneeling position, and the forward hips, open chest, and head tilted upward. The icon must be recognizable as a kneeling looking-at-ceiling stretch within three seconds and must not be confused with a kneeling quad stretch, a camel pose, and a cobra stretch.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: hands planted on the floor instead of holding the heels, a seated kneeling posture with the hips on the heels, one knee, one hand, or one heel disappearing, and a collapsed neck or a prone cobra position; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make both hand-to-heel contacts explicit and keep the knees grounded; use a controlled modest back extension rather than a deep acrobatic backbend.

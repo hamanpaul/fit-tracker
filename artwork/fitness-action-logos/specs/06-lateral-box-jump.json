@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lateral-box-jump",
+  "slug": "lateral-box-jump",
+  "source_exercise_id": "Lateral_Box_Jump",
+  "display_name_zh": "側向跳箱",
+  "exercise_en": "lateral box jump",
+  "variant_en": "two-foot lateral box jump",
+  "phase_en": "mid-flight with both feet clearing the box before a two-foot landing",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front side angle with the box directly beside the athlete's lateral travel path",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays braced while traveling sideways toward the box",
+    "both knees are tucked and both feet descend together toward the box top",
+    "both arms balance the jump and remain clear of the box"
+  ],
+  "equipment_cues_en": [
+    "a solid rectangular plyometric box sits directly beside the lateral travel path",
+    "the box has one clear flat top landing surface and four stable sides",
+    "both feet pass over the box toward its center without intersecting its edges"
+  ],
+  "load_path_en": "The athlete pushes from the floor and will receive landing force through both feet into the stable box top; the box remains grounded beneath the landing.",
+  "must_show_en": [
+    "the rectangular box and its flat top surface",
+    "both feet visibly clearing the box in the same jump",
+    "a horizontal sideward trajectory toward the box"
+  ],
+  "must_not_show_en": [
+    "a vertical box jump with the box directly in front",
+    "a one-foot step-up or a seated pose",
+    "feet or knees drawn through the box",
+    "a box replaced by a cone or platform fragment"
+  ],
+  "confusion_set_en": [
+    "a vertical box jump",
+    "a lateral bound",
+    "a step-up"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the box a single solid obstacle beside the athlete, keep both feet above its top on the same lateral jump, and omit every extra prop."
+}

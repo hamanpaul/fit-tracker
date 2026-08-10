@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "08-romanian-deadlift",
+  "source_exercise_id": "Romanian_Deadlift",
+  "slug": "romanian-deadlift",
+  "display_name_zh": "槓鈴-羅馬尼亞硬舉(RDL)",
+  "exercise_en": "Romanian deadlift",
+  "variant_en": "barbell RDL bottom hinge with straight arms and soft knees",
+  "phase_en": "the controlled bottom hinge with the bar sliding close along the thighs toward the shins",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front hinged view that separates the flat back, hips pushed rearward, soft knees, straight arms, close bar path, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the hips hinge backward while the spine stays long and the head remains aligned",
+    "both knees are only slightly bent with vertical shins",
+    "both arms stay straight and both feet remain planted under the hips"
+  ],
+  "equipment_cues_en": [
+    "one straight loaded barbell spans both pronated hands",
+    "the bar tracks close to the thighs and shins without crossing the knees or torso",
+    "matching plates remain balanced at both bar ends in the same floor perspective"
+  ],
+  "load_path_en": "Both hands guide the bar close to the legs while the hinged hips, hamstrings, braced spine, and planted feet control the downward load.",
+  "must_show_en": [
+    "a pronounced hip hinge with hips behind the heels",
+    "straight arms and a barbell close to the legs",
+    "slightly bent knees, long spine, and both planted feet"
+  ],
+  "must_not_show_en": [
+    "a deep squat with knees far forward",
+    "a rounded back, bar floating away from the legs, or deadlift floor pull",
+    "a bar passing through the knees, torso, hands, or neck"
+  ],
+  "confusion_set_en": [
+    "conventional barbell deadlift",
+    "good morning",
+    "barbell squat"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the hamstring-loaded hip hinge and close straight-arm bar path dominant; keep the knees softly bent and the bar just in front of the legs."
+}

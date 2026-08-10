@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "09-side-to-side-box-shuffle",
+  "slug": "side-to-side-box-shuffle",
+  "source_exercise_id": "Side_to_Side_Box_Shuffle",
+  "source_index": 34,
+  "batch": 9,
+  "display_name_zh": "跳箱左右滑步",
+  "exercise_en": "side to side box shuffle",
+  "variant_en": "lateral box-shuffle crossing with one foot on the box",
+  "phase_en": "mid-crossing landing with the right foot on top of the box and the left foot on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows one low box between the feet, the right foot planted on its top, the left foot on the floor beside it, and the arms swinging across",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the subject crosses laterally over one low box with the torso leaning into the shuffle",
+    "the right foot lands on the top plane of the box while the left foot remains on the floor beside it",
+    "the knees and hips stay athletic and slightly bent to absorb the landing",
+    "both arms swing to aid the side-to-side transfer without gripping the box"
+  ],
+  "equipment_cues_en": [
+    "one low rectangular box has a readable top plane and side face between the two feet",
+    "the right shoe contacts the box top while the left shoe contacts the floor, with no second box"
+  ],
+  "load_path_en": "The crossing body transfers weight from the floor through the left leg toward the right foot on the box, while the arms counterbalance the lateral shuffle and the box receives the right-foot landing.",
+  "must_show_en": [
+    "one distinct low box",
+    "right foot planted on the box top and left foot on the floor",
+    "a lateral crossing stance with bent knees",
+    "arms swinging freely to support the shuffle"
+  ],
+  "must_not_show_en": [
+    "both feet on the box in a box jump",
+    "a step-up with the body facing straight forward",
+    "a floor-only side hop with no box contact",
+    "hands gripping the box or a barbell"
+  ],
+  "confusion_set_en": [
+    "a box jump",
+    "a lateral step-up",
+    "a side hop-sprint"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the box top and floor plane distinct: right foot must be visibly on the box while left foot remains on the floor during the lateral crossing, with both arms swinging and neither hand touching the box."
+}

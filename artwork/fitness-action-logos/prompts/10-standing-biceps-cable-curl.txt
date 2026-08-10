@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a standing biceps cable curl, specifically the low-pulley straight-bar cable curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with the cable curl bar at shoulder level from three-quarter front view showing the upright body, both hands on the curl bar, the low pulley, and one continuous taut cable path. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet planted shoulder-width apart, both elbows remain close to the torso and both upper arms stay still, both forearms are flexed upward with the bar held near shoulder height, and the wrists stay neutral and both hands remain visible on the bar. Equipment geometry: a straight curl bar is held with both hands in a shoulder-width underhand grip, one cable runs continuously from the low pulley to the center of the curl bar, and the low pulley and cable stay behind and below the hands with visible taut alignment. Load and contact path: Cable tension travels from the low pulley through the single line into the curl bar and both hands, then through the forearms and fixed upper arms while both feet brace the body.
+
+Identity cues that must remain visible: the curl bar at shoulder level with both hand contacts, both elbows close to the ribs and both upper arms fixed, a continuous taut cable from the low pulley to the bar, and both feet and the upright standing posture. The icon must be recognizable as a standing biceps cable curl within three seconds and must not be confused with a standing barbell curl, a cable triceps pushdown, and a cable lat pulldown.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a barbell floating without a cable or a missing low pulley, a triceps pushdown with elbows overhead, a lat pulldown, torso swing, or shoulder shrug, and one-handed curling or elbows drifting forward; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the low-pulley topology explicit: one taut cable must connect the low pulley to the center of the straight curl bar held by both hands. Freeze the top curl with elbows pinned close to the ribs; do not show a free barbell or triceps pushdown.

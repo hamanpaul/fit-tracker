@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a torso rotation, specifically the standing exercise-ball torso rotation.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the rotated hold with both arms extended and the exercise ball carried to one side from a three-quarter front view showing planted feet facing forward, the pelvis stable, and the extended arms and ball rotated away from the hips. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso and shoulders rotate to one side while the pelvis and both feet remain forward, both arms stay straight together at chest height and the head follows the ball, and both knees remain softly unlocked with a stable upright stance. Equipment geometry: both hands hold one round exercise ball at the end of the extended arms, the ball stays centered between the palms with no cable, plate, or handle, and the ball and arms rotate as one unit around the stable lower body. Load and contact path: Both hands support the ball while the shoulders and trunk rotate it around the stable pelvis; both feet transfer the resisting torque into the floor.
+
+Identity cues that must remain visible: one round ball held by both extended hands away from the forward-facing hips, a visible shoulder and ribcage rotation with the pelvis and feet remaining stable, and an upright standing body with a clear sideward reach. The icon must be recognizable as a torso rotation within three seconds and must not be confused with a standing medicine-ball press, a cable woodchop, and a lateral raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing press, lateral raise, or ball held overhead, feet and pelvis turning together with no torso rotation, and a second ball, cable, or seated machine rotation; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the lower body face forward while the shoulders, straight arms, and single ball visibly rotate to one side; the trunk twist is the identity cue.

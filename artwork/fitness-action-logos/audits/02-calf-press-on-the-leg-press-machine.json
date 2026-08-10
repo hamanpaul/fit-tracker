@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-calf-press-on-the-leg-press-machine.png",
+  "image_sha256": "c4987b5ccbf786bc5b2072077b21148f83be5a28e9453a12c7f05c31e43764c9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 45-degree leg-press calf press is clear from the reclined seat, large sled, nearly straight legs, and forefoot-driven raised heels."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, both arms, both nearly straight legs, and both feet are visible and connected."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees stay fixed against the reclined seat geometry while both ankles extend through the forefeet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The large sled platform, reclined seat, rails, pivot/base, and side weight plate identify a leg-press machine rather than a small calf machine."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side view consistently aligns the reclined body, sled plane, rails, lower platform edge, and machine base."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both forefeet meet the lower sled edge and the raised heel contours extend beyond it; the back and hips remain supported by the seat."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The two legs remain separated by white contours, and the foot-edge contacts and sled rails stay visible without body-through-machine overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render follows the monochrome black silhouette, restrained white separators, white background, and square crop."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px, the reclined seat, sled, rails, extended legs, lower foot edge, and heel-raised action remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels show no text, color, decorative scene, missing limb, floating body, or malformed generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The large angled sled and reclined seat distinguish this from the compact seated calf press, a full leg press, or a standing calf raise."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

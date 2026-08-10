@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-ups-close-triceps-position.png",
+  "image_sha256": "e1774706242283ce5bfe4a02f32e562e73f55397321988680d948973955929ee",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a low push-up with both palms close beneath the shoulders, elbows tucked near the ribs, and the chest near the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette contains one head, two close hand contacts with two arm paths, and two distinct rear legs and feet without duplication."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows bend beside the torso, the hips remain aligned with the shoulders, and the two legs extend in a plausible plank chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; both close palms and both toes contact the same floor plane with no bench or handle."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low side-biased three-quarter view keeps the body, floor contacts, and close hand placement in one projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The two close palms carry the upper-body load while both toes anchor the lower body on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The close hands remain separately visible under the chest, tucked elbows are readable, and the rear feet remain distinct through white separation."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset is a centered black rounded pictogram on white with a featureless round head and minimal white separation matching the batch."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The close hand base, tucked elbow silhouette, low chest, and two-foot plank remain readable when reduced."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, color, gradients, shadows, equipment, or malformed glyph artifacts are visible; corners remain clean white."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The narrow hand base and tucked elbows distinguish this from a wide-hand push-up, standard push-up, or bench dip."
+    }
+  }
+}

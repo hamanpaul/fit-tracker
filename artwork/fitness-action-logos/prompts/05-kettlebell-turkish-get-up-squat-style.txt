@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a kettlebell Turkish get-up squat style, specifically the single-kettlebell Turkish get-up at the deep squat transition.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the deep squat transition with one kettlebell locked overhead, both feet planted, and the free hand lifted from the floor from a three-quarter front low squat view that shows both planted feet, the upright trunk, one overhead kettlebell, and the free hand clear of the ground. The body must be anatomically coherent and mechanically believable. Body mechanics: both feet are planted in a deep squat with the knees bent and separated, the torso rises upright from the squat while the free hand is not supporting the body, and one working arm remains straight with the shoulder stacked under the overhead load. Equipment geometry: exactly one kettlebell is held overhead in the working hand with a clear handle-to-hand contact, the rounded bell body stays directly above the working shoulder, and no second weight, barbell, bench, or cable is present. Load and contact path: Both planted feet and the deep squat support the rising pelvis while the locked working arm carries one kettlebell vertically above the shoulder.
+
+Identity cues that must remain visible: a deep two-foot squat base with both knees bent, one kettlebell locked overhead with a straight arm, and a free hand lifted from the floor and an upright transition torso. The icon must be recognizable as a kettlebell Turkish get-up squat style within three seconds and must not be confused with a kettlebell Turkish get-up lunge style, an overhead kettlebell squat, and a standing kettlebell press.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: one knee down in a split lunge, a standing press, or both knees on the floor, a bent overhead elbow, a shoulder carry, or a second kettlebell, and a seated bench pose or a free hand still bearing bodyweight; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Make the squat-style transition distinct from the lunge variant: both feet and both bent knees must be visible in one deep squat beneath a single straight overhead arm, with no knee-down split.

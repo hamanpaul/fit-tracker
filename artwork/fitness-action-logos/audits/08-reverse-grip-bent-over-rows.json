@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-reverse-grip-bent-over-rows.png",
+  "image_sha256": "fea16436ff68623a00bb8d236e30c9ef8602916570e9eb179932b1d312123aeb",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "fea16436ff68623a00bb8d236e30c9ef8602916570e9eb179932b1d312123aeb",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a near-horizontal hinged torso pulls one balanced barbell toward the lower abdomen with both planted feet and both elbows close."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "fecdf4d72d6355ddb4bd8b3e4a32fa12d12aba017069ba2dbcd5c8e48533263f",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the horizontal torso hinge, barbell, close elbows, and two planted feet remain unmistakable as a bent-over row."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the top reverse-grip row: hips hinge, the bar sits below the abdomen, and both elbows travel behind the torso."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head-neck-torso has two arms and hands on the bar plus two separate bent legs ending in distinct planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The spine is braced near parallel to the floor, knees are slightly bent, elbows are pulled close, and wrists remain aligned under the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single straight bar spans both hands with balanced plate stacks at both ends and no support or cable intersects the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter barbell, plate faces, floor feet, hinged body, and load line share one coherent ground perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands pull the bar toward the lower abdomen while the hinged hips, slightly bent knees, and planted feet transmit the load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, elbows, bar shaft, plates, knees, and feet remain separated by white cuts; the bar stays in front of the abdomen rather than through it."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the same bold monochrome silhouette, economical white joint separation, plain background, and square framing as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the barbell, near-horizontal torso, hinged hips, and close pull remain legible as a row rather than a deadlift."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, shadow, malformed plates, disconnected shaft, duplicated limb, or bar-through-torso artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The lower-abdomen bar position, tucked elbows, and supinated hand-under-bar geometry distinguish this from an overhand row, deadlift, and curl."
+    }
+  }
+}

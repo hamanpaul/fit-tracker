@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-leg-lift",
+  "slug": "leg-lift",
+  "source_exercise_id": "Leg_Lift",
+  "display_name_zh": "徒手-腿上舉",
+  "exercise_en": "standing bent-leg lift",
+  "variant_en": "standing single-leg rear leg lift with hand support",
+  "phase_en": "top position with one knee flexed and the heel lifted behind the body",
+  "view_family": "side",
+  "view_description_en": "a side view that separates the planted support leg from the bent working leg behind the body",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the support leg is straight with its foot planted under the hip",
+    "the working knee bends behind the body with the heel lifted toward the glute",
+    "the torso stays upright while both shoulders and arms remain aligned with the support"
+  ],
+  "equipment_cues_en": [
+    "both hands hold a sturdy upright support such as a rack or chair edge",
+    "the support stands beside the torso and does not carry the raised leg",
+    "no external weight or cable is attached to the working ankle"
+  ],
+  "load_path_en": "The planted support foot carries body weight into the floor, while both hands steady the torso on the support and the raised leg moves freely behind.",
+  "must_show_en": [
+    "the planted support foot and straight support leg",
+    "the separate bent working leg with its heel behind the body",
+    "both hands gripping the stable support"
+  ],
+  "must_not_show_en": [
+    "a hip hinge with the torso leaning forward",
+    "a seated or prone leg curl",
+    "both feet planted at the same height",
+    "an ankle cable or other external resistance"
+  ],
+  "confusion_set_en": [
+    "a standing hip extension",
+    "a single-leg balance",
+    "a prone leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the torso vertical and the support leg planted, with the working knee visibly bent behind the body and both hands on one simple stable support."
+}

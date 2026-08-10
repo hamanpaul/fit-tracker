@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In",
+  "id": "02-bent-over-two-dumbbell-row-with-palms-in",
+  "slug": "bent-over-two-dumbbell-row-with-palms-in",
+  "display_name_zh": "啞鈴-雙划船(俯身對握)",
+  "exercise_en": "bent-over two-dumbbell row with palms in",
+  "variant_en": "neutral-grip two-dumbbell row",
+  "phase_en": "top contraction with both neutral-grip dumbbells beside the lower ribs",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view with a strong side-facing hip hinge",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is nearly parallel to the floor with a straight back",
+    "the knees are slightly bent and both feet are planted",
+    "both elbows pull close to the body and behind the torso",
+    "the shoulder blades squeeze together while the torso stays still"
+  ],
+  "equipment_cues_en": [
+    "one dumbbell is held in each hand with the palms facing each other",
+    "both neutral-grip dumbbells travel toward the lower ribs",
+    "both elbows stay close to the torso during the pull",
+    "the dumbbells remain separate and clear of the floor"
+  ],
+  "load_path_en": "Each neutral-grip dumbbell loads a hand and bent elbow into the upper back, while the hinged hips, slightly bent knees, and both planted feet stabilize the motion.",
+  "must_show_en": [
+    "both separate dumbbells at the lower ribs",
+    "both palms facing each other with elbows behind the torso",
+    "the straight-back hinge and both planted feet"
+  ],
+  "must_not_show_en": [
+    "palms turned outward or a barbell connecting the hands",
+    "a single dumbbell or a one-arm row",
+    "straight arms hanging like an RDL",
+    "a rounded back or dumbbells resting on the floor"
+  ],
+  "confusion_set_en": [
+    "a bent-over two-dumbbell row with pronated hands",
+    "a cable seated row",
+    "a bent-over reverse fly"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the neutral grip explicit by facing both dumbbell handles toward each other; keep both elbows close and behind the torso so the variant is not rendered as a reverse fly."
+}

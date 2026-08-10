@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-chest-push-from-3-point-stance.png",
+  "image_sha256": "0e0dbd9d4e5396763f5cf6c0a327753798e16effa4a6de5b712e5c5f2884510d",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The low three-quarter silhouette clearly shows the three-point medicine-ball chest-push setup before the step-in."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms, two legs, and both feet are complete; one hand reaches while the other is planted."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The back is flat, hips and knees are loaded, one shoulder and elbow reach toward the ball, and the planted arm supports the body."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One round medicine ball rests on the floor ahead of the athlete with no cable, bar, wall, or extra object."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low body, floor contacts, reaching arm, and medicine ball share one coherent three-quarter-front perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "One palm visibly contacts the floor, both feet brace the floor, and the ball sits on the forward step-and-push path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep the planted arm, reaching arm, two legs, and ball separated without an impossible third hand."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the approved bold black silhouette, restrained white separators, plain white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the reviewed 128px thumbnail, one floor hand, low stance, reaching arm, and forward ball remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original pixels contain no text, arrows, color, decorative scene, malformed glyph, duplicated limb, or visible generation artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball-ahead three-point setup distinguishes this from a standing chest pass, burpee, or ordinary bear crawl."
+    }
+  },
+  "reviewed_at": "2026-08-09T16:05:30Z"
+}

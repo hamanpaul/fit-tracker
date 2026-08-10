@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a intermediate groin stretch, specifically the supine strap-assisted unilateral groin stretch.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the held end range with one straight leg abducted wide and the strap pulling that foot outward from a three-quarter front floor-level view from the feet that separates the supine torso, centered leg, wide abducted leg, and strap path. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete lies supine on the floor with the pelvis and opposite leg grounded, one leg stays extended along the center line while the working leg opens wide to the side with the knee straight, and the upper body remains relaxed while the hands hold the strap and the neck stays neutral. Equipment geometry: a belt, rope, or band loops continuously around the wide foot, both hands hold the free strap near the torso and pull along the abducted leg path, and the floor supports the back, pelvis, and centered leg. Load and contact path: Strap tension travels from the hands through the loop around the abducted foot to the inner thigh, while the floor supports the supine pelvis and opposite leg.
+
+Identity cues that must remain visible: one straight leg opened wide to the side and one straight leg centered, the strap loop around the wide foot with a visible hand-held tension path, and the supine torso and grounded pelvis on the floor. The icon must be recognizable as a intermediate groin stretch within three seconds and must not be confused with a seated straddle groin stretch, a supine hamstring stretch, and a lateral leg raise.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated straddle, standing leg raise, or bent working knee, both legs together in a hamstring stretch, and a disconnected strap, pulley, or equipment-assisted machine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the working leg straight and clearly abducted to one side with the strap around its foot; preserve the supine floor contact and centered opposite leg.

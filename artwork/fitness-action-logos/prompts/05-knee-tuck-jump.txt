@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a knee tuck jump, specifically the airborne bodyweight knee tuck jump.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the airborne tuck with both knees driven toward the chest and both hands reaching forward near the knees from a three-quarter front airborne view that separates the tucked knees, flexed hips, forward hands, and feet clear of the floor. The body must be anatomically coherent and mechanically believable. Body mechanics: the entire body is airborne with both feet visibly clear of the floor, both hips and knees flex sharply so the knees rise toward the chest, and both hands reach forward near the tucked knees while the torso stays compact. Equipment geometry: no equipment or support is present, the hands are empty and reach toward the knees rather than holding a bar, and the white background has no floor line, platform, or jump box. Load and contact path: The jump is driven from the legs before takeoff and the airborne tuck brings both knees toward the chest while no body part contacts the floor.
+
+Identity cues that must remain visible: both knees tucked toward the chest, both hands reaching near the knees, and both feet airborne beneath the compact body. The icon must be recognizable as a knee tuck jump within three seconds and must not be confused with a squat jump, a jumping jack, and a seated tuck-up.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a standing squat, a seated tuck, or one knee left down, a jumping jack, split leap, box, bar, or motion arrow, and a foot touching the floor or a second person; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Freeze a true airborne tuck: both knees high toward the chest, both hands near the knees, and both feet clearly detached from the floor with no platform.

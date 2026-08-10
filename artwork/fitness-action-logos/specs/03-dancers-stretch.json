@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "03-dancers-stretch",
+  "source_exercise_id": "Dancers_Stretch",
+  "slug": "dancers-stretch",
+  "display_name_zh": "舞者伸展",
+  "exercise_en": "dancer's stretch",
+  "variant_en": "seated cross-leg spinal rotation with one hand braced on the floor",
+  "phase_en": "the held rightward twist with the right leg crossed over the straight left leg and the left forearm resting across the crossed thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front seated floor view from the twisting side that shows the straight lower leg, crossed bent knee, floor hand, and rotated shoulders",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the left leg stays extended along the floor while the right knee bends and crosses over it",
+    "the left arm contacts the outside of the crossed right leg to guide the rotation",
+    "the right hand braces on the floor behind the hip while the chest and head turn right"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is used and the floor supports the pelvis, straight leg, and bracing hand",
+    "the crossed leg and the bracing hand form two distinct contact points on the floor or thigh",
+    "both feet remain visible, with the crossed foot planted beyond the straight leg"
+  ],
+  "load_path_en": "The floor supports the seated pelvis, straight leg, and rear hand while the opposite forearm and crossed thigh create the leverage for a controlled spinal rotation.",
+  "must_show_en": [
+    "one straight leg and the opposite bent leg crossed over it",
+    "one arm resting across the crossed thigh and the other hand planted behind",
+    "a held torso rotation with both feet and the floor contacts visible"
+  ],
+  "must_not_show_en": [
+    "a standing dancer pose or a forward hamstring fold",
+    "both legs folded in a simple cross-legged seat",
+    "a prone stretch, external equipment, or a forced neck bend"
+  ],
+  "confusion_set_en": [
+    "a seated spinal twist",
+    "a figure-four stretch",
+    "a seated forward fold"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep one leg straight and the other bent across it; show the opposite forearm pressing against the crossed thigh and the rear hand planted so the held rotational stretch is unmistakable."
+}

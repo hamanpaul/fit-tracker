@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-leg-curls",
+  "slug": "lying-leg-curls",
+  "source_exercise_id": "Lying_Leg_Curls",
+  "display_name_zh": "機械-臥姿腿彎舉",
+  "exercise_en": "lying leg curl machine",
+  "variant_en": "prone lying leg curl with the lever pad behind both lower legs",
+  "phase_en": "top curl with both knees flexed and the lever pad pulled toward the glutes while the torso stays flat",
+  "view_family": "three-quarter-rear",
+  "view_description_en": "a three-quarter rear-side view that shows the prone torso on the machine bench, both bent knees, the lower-leg pad, side handles, and the machine base",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies face down with the torso and hips flat on the padded bench and both hands gripping the side handles",
+    "both knees flex so both heels move toward the glutes while the thighs remain on the bench",
+    "the feet and lower legs visibly contact the single padded lever rather than floating behind the machine"
+  ],
+  "equipment_cues_en": [
+    "a leg-curl machine has a padded roller behind both lower legs connected to a lever pivot at the foot end",
+    "the bench, side handles, lever arm, and machine base form one coherent support structure",
+    "the pad contacts both lower legs while the torso remains supported and the lever path stays outside the body"
+  ],
+  "load_path_en": "Both lower legs pull the padded lever toward the glutes through the knee flexion path, while the bench, handles, and machine base stabilize the torso",
+  "must_show_en": [
+    "a prone padded bench with both hands on side handles",
+    "both knees bent with both lower legs contacting one shared padded roller",
+    "a visible lever pivot and machine base connected to the pad"
+  ],
+  "must_not_show_en": [
+    "a seated leg extension with a pad in front of the shins",
+    "a glute-ham raise or a free-weight leg curl",
+    "the pad detached from the machine or passing through the legs",
+    "one missing leg or asymmetrical unsupported roller"
+  ],
+  "confusion_set_en": [
+    "a seated leg extension",
+    "a glute-ham raise",
+    "a standing leg curl"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show both heels curled toward the glutes against one shared rear leg-curl pad; keep the prone chest flat, both hands on side handles, and the pivoted machine lever visible."
+}

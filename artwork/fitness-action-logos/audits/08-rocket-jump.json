@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rocket-jump.png",
+  "image_sha256": "bd744fd3e05b525cd9866bcb673922da19e8e9aed6404b579a59e1aa3deadbab",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "bd744fd3e05b525cd9866bcb673922da19e8e9aed6404b579a59e1aa3deadbab",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: a single connected athlete is airborne with both arms reaching straight overhead and both legs extended below with both feet clearly off the ground."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "6ba40d02dc7d7edc03d48582c054f4f00416fe1394ebfad5301bb009c59a8e69",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the airborne body, paired overhead arms and hands, together legs, and separated feet remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rocket-jump airborne extension with both arms driven overhead and the body rising vertically off the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One connected head, torso, two full arms with hands, two legs, and two feet are present with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders and elbows extend overhead, hips and knees align under the torso, and both ankles/feet point downward in a coherent jump posture."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is required for this bodyweight movement; the clean silhouette has no stray bars, cables, or supports."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The centered frontal body uses one consistent upright view with symmetric arms, legs, and no mixed equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The athlete is visibly suspended with neither foot touching a floor or object; the extended body communicates the upward jump impulse."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both raised arms and both lower legs remain separated by white space, and no body part is hidden by equipment or another figure."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the same black silhouette, restrained white limb separators, white background, square canvas, and centered margins as the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the overhead arm extension, airborne torso, together legs, and off-floor feet remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, extra limbs, malformed fingers, stray marks, or accidental floor/contact artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight overhead reach, vertical airborne line, and feet-off-floor posture distinguish this from a standing reach, jumping jack, or squat jump landing."
+    }
+  }
+}

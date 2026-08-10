@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dynamic-chest-stretch.png",
+  "image_sha256": "24cbe20282d5b03f208db8be095837208705f097b0414d0dc675e798ae83e93f",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:20+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing end-range chest-opening phase from the front: both straight arms are opened wide at shoulder height, the chest is upright, and both feet are planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two continuous arms, two separate hands, two legs, and two feet are all present with no duplicated or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders are extended and abducted, both elbows and wrists remain straight, the head stays neutral over the trunk, and both hips, knees, and ankles are stable."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the two empty hands and open arms define the controlled chest-sweep end position."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front view is symmetric, with the torso, arm pair, hands, legs, and feet sharing one frontal projection and no depth-conflicting object."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet provide the visible floor support while the shoulders and upper back control the unloaded backward sweep; neither hand carries an external load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The white gaps at the neck and shoulder lines separate both arms from the torso, and the central leg gap keeps both legs and feet independently readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the owner-reference filled black silhouette, featureless round head, restrained white separation, monochrome treatment, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the wide straight-arm end range, upright chest, and planted stance remain immediately legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or decorative scenery."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The empty hands, straight arms, upright chest, and planted feet distinguish this from a standing cable fly, static crucifix, lateral raise, or jumping jack."
+    }
+  }
+}

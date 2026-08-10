@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "source_exercise_id": "Chest_Push_with_Run_Release",
+  "id": "02-chest-push-with-run-release",
+  "slug": "chest-push-with-run-release",
+  "display_name_zh": "藥球-胸推放球起跑",
+  "exercise_en": "chest push with run release",
+  "variant_en": "two-step running medicine-ball chest push with immediate sprint",
+  "phase_en": "second-step pre-release with the ball at the chest, one leg driving forward, and the torso leaning into the sprint direction",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a coherent three-quarter-front view of the athletic stride, chest-level medicine ball, forward lean, and open release direction",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete is in a dynamic two-step stance with one foot forward and the other pushing from behind",
+    "the knees are bent, hips are loaded, and the torso leans toward the running direction",
+    "both hands hold one medicine ball close to the chest before the forward push",
+    "the rear heel is beginning to lift so the sprint can follow immediately after release"
+  ],
+  "equipment_cues_en": [
+    "one round medicine ball is held by both hands at chest height",
+    "the ball has an unobstructed forward path and no cable, handle, or wall target is required",
+    "both feet contact the floor in a staggered running stance",
+    "no second ball, platform, machine, or partner is present"
+  ],
+  "load_path_en": "The staggered feet and loaded hips drive the torso forward while both hands transfer the medicine ball from the chest into the immediate running release.",
+  "must_show_en": [
+    "one medicine ball held at the chest by both hands",
+    "a clear staggered two-step stance with one forward foot and one driving rear foot",
+    "bent knees, hips back, and a forward sprint lean",
+    "an open forward direction for the release and run"
+  ],
+  "must_not_show_en": [
+    "a static upright chest pass, a kneeling throw, or a medicine-ball overhead throw",
+    "a released ball with no two-hand pre-release contact",
+    "a wall, cable, barbell, partner, or second medicine ball",
+    "feet together, a deep squat, or a backward running posture"
+  ],
+  "confusion_set_en": [
+    "a standing medicine-ball chest pass",
+    "a medicine-ball slam",
+    "a sprint start without a ball"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the run release readable in one frame: keep both hands on one chest-level ball, show one forward stride and one rear driving foot with the heel lifting, and leave clear space in the sprint direction."
+}

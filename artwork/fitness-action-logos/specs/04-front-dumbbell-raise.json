@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "04-front-dumbbell-raise",
+  "slug": "front-dumbbell-raise",
+  "display_name_zh": "啞鈴-前上抬",
+  "exercise_en": "front dumbbell raise",
+  "variant_en": "standing alternating dumbbell front raise with the left arm at the top",
+  "phase_en": "left-arm top raise while the right dumbbell hangs at the thigh",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view that shows the left dumbbell held slightly above horizontal in front of the shoulder, the right dumbbell down beside the thigh, and both feet",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays tall and still with the head over the hips and no backward lean",
+    "the left arm raises forward with a soft elbow and palm facing down while the left shoulder stays below the ear",
+    "the right arm remains extended toward the thigh holding the second dumbbell with the palm toward the body",
+    "both feet are planted shoulder-width apart and the hips remain level"
+  ],
+  "equipment_cues_en": [
+    "one compact dumbbell is continuously gripped in each hand with two distinct handles and weight blocks",
+    "the raised dumbbell stays in front of the left shoulder and the lowered dumbbell stays beside the right thigh"
+  ],
+  "load_path_en": "The raised dumbbell load travels through the left hand, wrist, slightly bent elbow, and shoulder while the right dumbbell hangs from the right hand and both feet stabilize the stationary torso.",
+  "must_show_en": [
+    "one left dumbbell raised slightly above shoulder height and one right dumbbell down",
+    "two separate dumbbells with continuous hand connections",
+    "a tall non-swinging torso and both feet planted"
+  ],
+  "must_not_show_en": [
+    "both dumbbells raised together, both arms down, or a lateral raise",
+    "a barbell, cable, kettlebell, bent torso, or swinging momentum",
+    "a missing dumbbell, merged hands, or a foot off the floor"
+  ],
+  "confusion_set_en": [
+    "a front two-dumbbell raise",
+    "an alternating lateral raise",
+    "a front cable raise",
+    "a dumbbell shoulder press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Freeze the alternating top phase: the left dumbbell is slightly above horizontal in front of the shoulder while the right dumbbell remains beside the thigh. Keep both weights and both planted feet visible and the torso still.",
+  "source_exercise_id": "Front_Dumbbell_Raise"
+}

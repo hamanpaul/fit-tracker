@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-hyperextensions-with-no-hyperextension-bench",
+  "source_exercise_id": "Hyperextensions_With_No_Hyperextension_Bench",
+  "slug": "hyperextensions-with-no-hyperextension-bench",
+  "display_name_zh": "徒手-無凳背屈伸",
+  "exercise_en": "hyperextensions without a hyperextension bench",
+  "variant_en": "flat-bench assisted back extension",
+  "phase_en": "bottom hinge with the upper body hanging below the edge of a flat bench while the back stays straight",
+  "view_family": "side",
+  "view_description_en": "a side view that clearly shows a flat bench edge at the hips, the hanging torso, straight supported legs, and the absence of a Roman-chair pad",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the hips rest at the edge of a flat bench while the torso hangs toward the floor",
+    "the back remains long and neutral during the hip hinge",
+    "both legs extend along the bench and are held down at the ankles"
+  ],
+  "equipment_cues_en": [
+    "a plain flat bench supports the thighs only up to the hip edge",
+    "the lower legs are secured by visible stabilizing hands at the ankles",
+    "there is no angled hyperextension thigh pad or footplate assembly"
+  ],
+  "load_path_en": "The flat bench supports the thighs at the hip edge while the secured ankles keep both legs down and the back extensors control the hanging torso through the hinge.",
+  "must_show_en": [
+    "the hips visibly overhanging the edge of a flat bench",
+    "the torso hanging below the bench with a neutral straight back",
+    "both lower legs restrained at the ankles without a hyperextension machine"
+  ],
+  "must_not_show_en": [
+    "an angled Roman-chair bench or built-in ankle footpads",
+    "feet on the floor or a torso supported by the bench",
+    "a rounded spine, standing good morning, or unsupported legs"
+  ],
+  "confusion_set_en": [
+    "a hyperextension bench back extension",
+    "a Romanian deadlift",
+    "a reverse plank"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "The flat bench edge and ankle restraint are identity-critical; keep the upper body below the edge and omit every Roman-chair pad or footplate."
+}

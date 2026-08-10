@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-clean-deadlift.png",
+  "image_sha256": "d1b05ac5b3d361b5d3b6d5a730b2f8d62bb84954f0b81695c33e5f9a70f54893",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px silhouette shows a bar just above the knees, straight arms, shoulders ahead of the shaft, an upright clean-deadlift back angle, and both feet planted."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The actual pixels show one head, two arms with two hand contacts, two legs with separate knee/shin contours, and two feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips and knees are partially extended, the torso remains braced and inclined, shoulders sit ahead of the bar, and the ankles finish at stable planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The straight bar runs continuously through both matching plate stacks and both hands; the shaft is close to the legs and not disconnected from either side."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bar, plates, hands, knees, and feet share one side-biased three-quarter projection without combining a pure side body with a front-view bar."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the shaft above the knees, the close bar path follows the legs, and the braced torso and extended legs transfer load to both feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both arms from the torso and legs from the hinge silhouette; both hands, knees, ankles, and feet remain individually readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The actual image uses the same black rounded pictogram language, white background, featureless head, restrained separation cuts, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the inspected 128px reduction the hinge, close bar above the knees, straight arms, plates, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The PNG contains only clean black-and-white silhouette geometry; no text, border, color, gradient, shadow, malformed glyph, or stray equipment is present."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar-above-knees phase with shoulders visibly ahead and a comparatively upright back distinguishes this from a floor-start conventional deadlift, Romanian hinge, or clean pull."
+    }
+  }
+}

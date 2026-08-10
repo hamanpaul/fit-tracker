@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a seated band hamstring curl, specifically the seated bilateral band-resisted knee curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the the curled-knee position with both feet pulled back toward the bench from a three-quarter front seated view that separates the bench, low band anchor, continuous band behind both ankles, bent knees, and planted feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete sits upright or leans back slightly with both thighs supported by the bench, both knees flex as the heels draw back without lifting the hips from the seat, and both ankles stay aligned and the feet remain separate behind the knees. Equipment geometry: a stable flat bench supports the seated pelvis and thighs, a low anchor sits behind the bench and sends one continuous elastic band toward both ankles, and the band passes behind both ankles and stays clear of the bench legs and torso. Load and contact path: Band tension pulls through both ankle contacts while the seated bench stabilizes the pelvis and the hamstrings flex both knees toward the seat.
+
+Identity cues that must remain visible: both ankles connected to one continuous low-anchored resistance band, a seated bench with both knees visibly curled, and both feet pulled toward the bench without hip lift. The icon must be recognizable as a seated band hamstring curl within three seconds and must not be confused with seated leg extension, prone leg curl, and seated cable row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a prone leg curl, seated leg extension, or cable row, a band disconnected from the anchor or passing through the ankles, and one leg missing, one-sided curling, or feet striking the bench; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the low anchor, continuous band behind both ankles, bench seat, and bilateral heel pull visible as one simple topology; do not turn the band into a cable machine.

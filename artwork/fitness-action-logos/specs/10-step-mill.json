@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-step-mill",
+  "source_exercise_id": "Step_Mill",
+  "slug": "step-mill",
+  "display_name_zh": "機械-階梯機",
+  "exercise_en": "step mill",
+  "variant_en": "stepmill climbing machine",
+  "phase_en": "mid-step with one foot contacting a moving stair and both hands on the machine handles",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the person climbing the stepped belt, both hands on the handles, one planted stair, and the connected machine frame",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso stays upright and faces forward along the stair machine",
+    "one foot contacts a visible stair while the other leg rises toward the next step",
+    "both hands hold the side handles for balance and both arms remain readable",
+    "the hips and knees flex in a climbing stride without a running leap"
+  ],
+  "equipment_cues_en": [
+    "one stepmill has a continuous stair belt with multiple visible step treads",
+    "both side handles connect to the grounded machine frame",
+    "the planted foot, rising foot, stair belt, handles, and base form one apparatus"
+  ],
+  "load_path_en": "Body weight transfers through the planted foot into one machine stair while both hands stabilize on the connected handles and the other leg advances to the next tread.",
+  "must_show_en": [
+    "multiple connected stairs or a stepped belt",
+    "one planted foot on a stair and the other leg advancing",
+    "both hand contacts on the side handles",
+    "the machine frame, handles, and floor base"
+  ],
+  "must_not_show_en": [
+    "a flat treadmill, outdoor staircase, or free-standing step box",
+    "a seated stair climber or both feet floating",
+    "a barbell, dumbbells, cable, or disconnected handles",
+    "a running jump, missing stair belt, or unsupported machine"
+  ],
+  "confusion_set_en": [
+    "a stairmaster machine",
+    "a treadmill",
+    "a step-up with knee raise"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the stepmill topology unmistakable: a continuous belt of multiple stairs, both hands on connected side handles, one foot on a tread and the other advancing, with a grounded machine frame."
+}

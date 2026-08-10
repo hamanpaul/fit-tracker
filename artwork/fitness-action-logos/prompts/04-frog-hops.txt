@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a frog hops, specifically the forward frog hop with the hands behind the head.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the low forward landing immediately before the next hop from a three-quarter side view that shows the deep squat landing, upright chest, hands behind the head, both feet on the floor, and a clear forward direction. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright over the hips while the head remains lifted and the spine is long, both hands rest behind the head with both elbows opened to the sides, both hips and knees are deeply flexed to absorb the landing and both shins angle forward over planted feet, and the two feet are separate on one floor plane with the forward foot slightly ahead of the other. Equipment geometry: no equipment, obstacle, or support is present, and the unobstructed floor extends in front of the athlete to communicate forward hopping. Load and contact path: The forward landing force enters both feet and is absorbed through the ankles, flexed knees, and hips while the upright trunk and hands-behind-head posture remain controlled for the next hop.
+
+Identity cues that must remain visible: a low frog-like landing squat with both feet contacting the floor, both hands visibly behind the head and both elbows out, and a staggered forward-facing stance and open floor ahead. The icon must be recognizable as a frog hops within three seconds and must not be confused with a freehand jump squat, a broad jump, a bear crawl, and a bodyweight lunge.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a box, cone, hurdle, barbell, or jump rope, hands on the floor, a quadruped crawl, or an upright walking stride, and one-foot landing, a high vertical tuck, or a seated pose; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use one compact forward landing phase: both feet are planted, knees are deeply bent, the chest is upright, and both hands stay behind the head. Do not draw hands on the floor or add a visible obstacle.

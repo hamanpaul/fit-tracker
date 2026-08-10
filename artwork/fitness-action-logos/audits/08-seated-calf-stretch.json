@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-seated-calf-stretch.png",
+  "image_sha256": "40d8a6d1b2dda2172e5e9d47f69dbc1f51f10868440d7fd63d94523f2efe6bc7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:42:00+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "40d8a6d1b2dda2172e5e9d47f69dbc1f51f10868440d7fd63d94523f2efe6bc7",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: Seated athlete has one straight leg extended with both hands contacting its toes/forefoot, while the opposite knee is bent and its foot is planted; the stretch body geometry is connected."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "d6a4b186a630e51e6a7df17c5b9e14ca48617c14e93df1e6e0f6b9e6b13c7769",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: Straight leg, paired hand-to-forefoot contact, opposite bent planted leg, and seated torso remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated one-leg calf stretch with the straight ankle dorsiflexed and both hands reaching the toes."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show connected seated figure has a head, torso, two arms and hands, one straight leg with a foot, and one bent leg with a planted foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Actual pixels show extended knee and ankle align toward the toes while the opposite knee bends naturally under the seated pelvis."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no gym equipment is present; the floor/seated base is unobstructed and no invented machine member appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show torso, extended leg, bent leg, feet, and hand reach share one coherent side/three-quarter perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Actual pixels show both hands contact the extended forefoot/toes while the opposite planted foot and seated pelvis stabilize the stretch."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two arms converge at the toe contact without merging, and both legs and feet stay visually separate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Actual pixels show bold black human silhouette, restrained white separators, plain square background, and centered margins match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "Actual pixels show seated base, straight leg, toe contact, and opposite planted foot remain recognizable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, watermark, extra limb, disconnected hand, equipment fragment, or stray generation mark."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Actual pixels show two-hand reach to a straight dorsiflexed foot with the other foot planted distinguishes this from standing calf stretch, hamstring fold, or forward lunge."
+    }
+  }
+}

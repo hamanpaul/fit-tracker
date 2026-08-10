@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-air-bike",
+  "source_exercise_id": "Air_Bike",
+  "slug": "air-bike",
+  "display_name_zh": "徒手-空中腳踏車",
+  "exercise_en": "air bike bicycle crunch",
+  "variant_en": "supine alternating bicycle crunch",
+  "phase_en": "the cross-body contraction with one elbow approaching the opposite knee while the other leg extends",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front floor view that keeps the shoulders lifted and shows the opposing bent knee and extended leg",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the lower back remains pressed to the floor while the shoulders lift into a crunch",
+    "one knee is drawn toward the chest and the opposite leg extends low and straight",
+    "the opposite elbow rotates toward the raised knee with both hands beside the head"
+  ],
+  "equipment_cues_en": [
+    "no external equipment is present",
+    "the floor supports the pelvis and lower back while the legs cycle in the air"
+  ],
+  "load_path_en": "The abdominal brace holds the pelvis against the floor while the torso rotates cross-body and the legs alternate through the air.",
+  "must_show_en": [
+    "one bent knee and one extended leg in a bicycle pattern",
+    "a clear opposite elbow-to-knee cross-body approach",
+    "both shoulders lifted with hands beside the head"
+  ],
+  "must_not_show_en": [
+    "both feet planted on the floor",
+    "same-side elbow and knee moving together",
+    "an actual stationary bicycle or exercise machine"
+  ],
+  "confusion_set_en": [
+    "a standard crunch",
+    "a lying leg raise",
+    "a mountain climber"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use one frozen alternating side of the cycle; the extended leg must be clearly airborne and the opposite elbow must approach the raised knee without neck pulling."
+}

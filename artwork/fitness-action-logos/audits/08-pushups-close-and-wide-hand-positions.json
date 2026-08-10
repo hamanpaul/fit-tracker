@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-pushups-close-and-wide-hand-positions.png",
+  "image_sha256": "b492db7815347322f397ba8facfd25e3d4062dedacf44242a5eac2d4dd327048",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one low close-hand push-up phase with the chest near the floor, both palms under the shoulder line, and the body in a straight plank."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has one connected head-neck-torso, two separate arms and hands, two legs with readable lower limbs, and two distinct grounded feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are flexed and tucked near the ribs, the shoulders and hips stay aligned, and the knees remain extended without kneeling or impossible bends."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both palms and both toes use the same unobstructed floor plane as bodyweight support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front body, palms, elbows, toes, and floor contacts share one coherent projection with no conflicting equipment axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms visibly press into the floor beneath the shoulders while both toes stabilize the rear of the straight plank and the chest remains just above the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both close-set hands, tucked elbows, legs, and feet remain distinguishable through restrained white separation lines without extra hands or merged limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white joint cuts, plain white square background, and no decorative scene."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the low chest position, pair of close palms, tucked elbows, straight plank, and two grounded feet remain recognizable as a close-hand push-up."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, duplicated pose, or external weight."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Only one close-hand phase is shown; the close palms and tucked elbows distinguish it from the standard moderate-width and wide-hand variants while the straight body avoids a bench dip or kneeling push-up."
+    }
+  }
+}

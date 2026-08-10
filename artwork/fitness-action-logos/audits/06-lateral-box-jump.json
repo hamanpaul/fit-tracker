@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lateral-box-jump.png",
+  "image_sha256": "e3f11a7aa9f79d414963489713e061983ff4945981795da15eebd008781b2b55",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:08+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素可見單一矩形箱位於身體側前方、雙腳同時越過箱頂、軀幹向側方移動，側向跳箱可辨識。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右手臂與手、雙腿與雙腳均有清楚輪廓，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙膝屈曲收起、雙髖屈曲，雙臂自然平衡；腳與箱頂保持合理距離。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "箱體是單一封閉矩形，頂面、兩側面與地面接觸清楚，沒有身體穿過箱體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "箱頂透視、箱側面與人體三分之四視角一致，箱體沒有錯拼方向。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳正越過穩定箱頂，起跳來自地面、預期落點為箱頂；支撐物拓撲合理。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙膝與雙腳由白色分隔線區分，手臂與箱體間留有空隙，遮擋仍可判讀。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角人體與簡化黑色箱體、白底留白符合 owner style reference。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留單一箱體、雙腳越箱與側向跳躍的主要輪廓。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "像素乾淨黑白，無文字、額外道具、陰影、漸層、彩色雜訊或碎裂箱邊。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "箱體位於身體側方且雙腳同時越過，未讀成單腳 step-up、側向跨跳無箱或正面垂直跳箱。"
+    }
+  }
+}

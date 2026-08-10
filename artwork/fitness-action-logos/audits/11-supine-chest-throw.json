@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "11-supine-chest-throw.png",
+  "image_sha256": "edcbcfdf8fa01692d8b7a08e75ed799bd9905c58e20535196741aa31e3b291db",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:45:35+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a supine torso with both arms extended upward, one solid ball just above both hands, and both knees bent."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms and hands, two bent legs, and two planted feet are separated and complete."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows extend vertically, both knees flex over planted feet, and the back and pelvis remain aligned on the floor."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one round medicine ball is centered above the two hands; no bar, bench, or second ball is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Supine body, vertical arm line, ball, bent legs, and floor support use one side-biased three-quarter projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet and the back contact the floor while both hands reach the same ball directly above the mid-chest release path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both vertical arms, both hands, the two knees, and both feet readable against the torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The final pixels use the owner-reference rounded black silhouette, featureless head, white cuts, and plain background."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px thumbnail retains the supine base, two bent legs, two raised arms, and the single ball above the chest."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, watermark, motion trails, speed lines, gradient, shadow, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The ball is directly over the mid-chest with bent-knee supine support, distinguishing chest throw from overhead-behind-head throw or bench press."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "08-push-press-behind-the-neck.png",
+  "image_sha256": "011e5f28182cd18345a0cbe45527f107dca88dbc7b2dbeaba16a237392fe84a7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a rear three-quarter barbell push press with a shallow knee dip, both hands gripping the bar behind the head, and the load carried across the upper traps."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The silhouette has one continuous head-neck-torso connection, two separate arms and hands, two legs with readable knees and ankles, and two distinct planted feet."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are visibly bent beneath the wide grip, the shoulders connect continuously to the torso, and both knees show a shallow athletic dip without a split stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous horizontal bar runs through both hand contacts and carries matching plate stacks, collars, and sleeves at both ends."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The rear three-quarter body, transverse bar, matching plates, hand placements, and planted feet share one coherent projection and bar axis."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both shoes visibly contact the floor; the shallow leg drive supports the upright torso and upper-trap rack while both hands transfer force into the barbell."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both hands, forearms, elbows, feet, plate stacks, and the neck contour remain readable, with a distinct white safety gap separating the bar from the head and neck."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold black silhouette, featureless head, restrained white joint cuts, plain white square background, and simplified barbell treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At icon scale the rear bar position below the neck, wide overhand grips, bent elbows, shallow dip, and matching plates remain identifiable as a behind-the-neck push press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, malformed glyphs, or disconnected equipment fragments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The rear view, bar resting behind the neck on the upper traps, visible clearance gap, and shallow leg dip distinguish this from a front-racked press, strict press, and back squat."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-decline-reverse-crunch.png",
+  "image_sha256": "b4dd6ef4713cd0356ad74ace9085e7f098e2eb0ae476fc260e2744f0946d5b22",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show a supine reverse crunch on a declined bench with the pelvis curled and both knees drawn toward the chest."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, both arms gripping the upper bench, paired thighs and lower legs, and both feet are readable with no extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The knees are flexed together, the hips roll upward, and the shoulders remain supported rather than rising into a sit-up."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "The decline pad, upper handhold, frame, and lower support are connected and the hands visibly anchor the body."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bench slope, handhold, and frame agree in one three-quarter side projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Hands and shoulders anchor on the bench while the abdominal contraction lifts the pelvis and legs toward the chest."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate the paired legs, hips, torso, and handhold at the head end."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image maintains the series silhouette weight, round head, monochrome treatment, white cuts, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the head-low bench, gripping hands, compact knees-to-chest curl, and frame remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, color, border, shadow, scenery, duplicate equipment, or malformed glyph appears."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The anchored hands and pelvis lift distinguish this reverse crunch from a decline crunch or a straight-leg raise."
+    }
+  }
+}

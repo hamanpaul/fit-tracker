@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-seated-hamstring.png",
+  "image_sha256": "34c2eaf78e239655000cd0372e2149f53541d1b50fda6168afc8d2c5e78a87c2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T09:38:09+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a bilateral seated forward fold with both legs straight side by side and both hands reaching toward the ankles."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The image contains one head, torso, two distinct arms, two straight legs, and two separate feet with no extra or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips flex while both knees remain straight; the ankles and feet point forward in a plausible supported seated chain."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A single continuous floor mat supports the seated pelvis and both heels; no strap, bar, cable, or machine is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The side-oriented body, parallel legs, arms, feet, and mat share one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The pelvis and both heels visibly contact the mat, and both reaching hands terminate at the ankle area without floating."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts keep both reaching arms and both parallel legs separate; the two-foot silhouette remains visible at thumbnail size."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render matches the owner reference's bold rounded black silhouette, circular featureless head, restrained white cuts, and square whitespace."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128 the seated pelvis, bilateral straight legs, ankle reach, and forward-fold angle remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black and white only, without text, watermark, gradient, shadow, color, or malformed glyph artifacts."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two parallel straight legs and two reaching arms distinguish this bilateral stretch from the unilateral bent-leg, strap-assisted, and standing variants."
+    }
+  }
+}

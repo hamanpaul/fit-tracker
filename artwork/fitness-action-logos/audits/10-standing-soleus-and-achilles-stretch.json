@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-soleus-and-achilles-stretch.png",
+  "image_sha256": "b5799309a59775b3cb99dabf98a4a353f4cb4a97c2e9cbe3e4dab83c76fe1696",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the static compact staggered calf stretch with both knees bent and the rear heel grounded; the 128px image retains the bent-knee stagger."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms, both legs, and two full feet are visible in the original; the 128px view retains both leg chains and floor contacts."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are flexed, the rear knee tracks forward while the rear ankle stays flat, and the torso remains upright without a kneeling or lunge collapse."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment or external support appears; both feet are the only visible floor contacts in both sizes."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, staggered legs, and paired feet share one coherent view in original and 128px pixels."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Body weight visibly travels through both flat feet, with the rear heel remaining down while the bent ankle and knee take the stretch load."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation distinguishes the two bent legs and feet from the torso; the rear heel/foot contact remains readable at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "Original and compact pixels use the approved black rounded silhouette, white background, and restrained white separation treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the short stagger, two bent knees, and rear flat foot remain visible as a bent-knee calf/Achilles stretch."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, color, scenery, malformed glyphs, external support, or unrelated implement."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent rear knee and down rear heel distinguish this from a straight-knee gastrocnemius stretch, hip-flexor stretch, and forward lunge."
+    }
+  }
+}

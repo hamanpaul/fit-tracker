@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-leg-extensions.png",
+  "image_sha256": "816ac927e27589b3c7096d080fd30cf2fd33cbb0042b8423a0daa4f62fdd8bd7",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "實際像素顯示坐在腿屈伸機上的人體，背靠靠墊、雙手握側把手，雙腿同時伸直並由共享脛墊抬起，三秒內可辨識機械腿屈伸。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右上臂與握把接觸、左右大腿、下腿與兩個腳部輪廓均可讀取，未見缺肢或多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "髖部坐在座椅、雙膝向前伸直，雙踝位於共享脛墊後方；肩肘手沿側把手排列，關節方向合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "共享長形脛墊橫跨兩側下腿，兩端連到外側圓形樞軸與機架；座椅、靠背、把手和配重機架均連續可見，沒有腳踏板替代。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "座椅、靠背、脛墊、樞軸與人體採一致三分之四正面投影，左右腳與脛墊接觸深度沒有視角衝突。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "像素顯示雙下腿接觸共享脛墊，脛墊經樞軸連到機架與配重；臀背靠座椅、雙手握把提供穩定接觸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色切線分出雙腿、脛墊與座椅邊界，左右握把和兩側手臂在器械前方仍可辨識。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色圓角實心人體與機械線條、白底、無陰影和留白比例符合 owner reference 的單色圖示語言。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "縮小後仍保留坐姿靠背、雙手把手、共享脛墊、雙腿伸直與機架樞軸等核心識別形狀。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "實際像素無文字、標籤、彩色像素、漸層、影子或不規則碎片；機架和配重輪廓保持乾淨。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "共享脛墊位於兩側下腿、人體坐靠背且無大型腳踏板，未讀成坐姿腿彎舉、腿推或徒手膝伸展。"
+    }
+  }
+}

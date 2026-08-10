@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-cable-iron-cross.png",
+  "image_sha256": "77900699629a1b4d151a59ba596e43550bab727dc695668d60647f6efb8a9601",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show an upright centered athlete holding one handle in each hand with both straight arms forming a horizontal T between two high pulleys; the 128px view remains unmistakable."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two straight arms and hands, two legs, and both feet are fully visible without missing or duplicated major segments."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended, shoulders are level at arm height, the torso is upright, and both knees and ankles support a stable standing stance."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two high pulleys each feed one continuous taut cable to the corresponding hand handle outside the body; the cables stay outside and do not cross the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "Both cable towers, pulleys, cables, handles, and the front-facing body share one symmetric perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each hand visibly contacts its handle, each cable is connected to its pulley, and both feet visibly transfer support to the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The horizontal arms, separate handles, cable lines, pulleys, and legs are isolated against white space and stay legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the approved black rounded pictogram style, white separation, white background, square canvas, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the T-shaped arms, two side pulleys, two cables, and planted stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, watermark, malformed equipment, or disconnected line."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two high pulleys, one handle per hand, and horizontal straight-arm T distinguish this from a cable crossover, lateral raise, and crucifix hold."
+    }
+  }
+}

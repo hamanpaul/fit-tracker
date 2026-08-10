@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "id": "06-lying-cable-curl",
+  "slug": "lying-cable-curl",
+  "source_exercise_id": "Lying_Cable_Curl",
+  "display_name_zh": "纜繩-彎舉(臥姿)",
+  "exercise_en": "lying cable curl",
+  "variant_en": "supine low-pulley straight-bar curl",
+  "phase_en": "top curl with the bar close to the chest and both elbows held beside the torso",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter side-front view that shows the supine athlete, straight legs braced against the pulley frame, low pulley, cable, and bar near the chest",
+  "equipment_axis": "cable-path",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete lies flat on the floor with both legs straight and both feet braced against the pulley frame",
+    "both upper arms remain close to the torso while both elbows stay fixed",
+    "both hands use an underhand shoulder-width grip and curl the bar toward the chest"
+  ],
+  "equipment_cues_en": [
+    "a low pulley and weight stack sit behind the head with one taut cable leading to the straight bar",
+    "both hands grip the same bar while the cable remains continuous to the low pulley",
+    "the pulley frame provides a visible brace for both feet without a bench or seat"
+  ],
+  "load_path_en": "Both hands curl the bar through the taut cable into the low pulley and weight stack, while both feet brace the frame and the floor supports the supine body.",
+  "must_show_en": [
+    "both hands on the underhand bar close to the chest",
+    "the continuous low-pulley-to-bar cable path",
+    "both straight feet braced against the frame with the body supine"
+  ],
+  "must_not_show_en": [
+    "a seated or standing cable curl",
+    "a high pulley above the feet",
+    "a free barbell with no cable",
+    "elbows flaring or the cable passing through the head"
+  ],
+  "confusion_set_en": [
+    "a barbell curl",
+    "a lying triceps extension",
+    "a cable pullover"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the low pulley behind the head and the legs straight against the frame; show the bar near the chest with both elbows close and the cable taut."
+}

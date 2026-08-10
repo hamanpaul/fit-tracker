@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rickshaw-deadlift.png",
+  "image_sha256": "66365a67118dd740789306d3939bdbdf837ade172fa22401995dc752ab9099a6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "66365a67118dd740789306d3939bdbdf837ade172fa22401995dc752ab9099a6",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: the figure stands at lockout with both hands on the rickshaw handles, and the full loaded wheeled frame is visibly raised at knee height with both feet planted."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "60f017190b323271a9bedd8e2e397098e8838f2829ad5e3381a38ffd7bbb417b",
+      "status": "PASS",
+      "evidence": "Viewed at 128px: the upright lockout, two handles, raised frame, wheels, and balanced load stacks remain readable."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the rickshaw deadlift lockout: both hands hold the upright handles while the loaded wheeled frame is lifted clear of the floor."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The connected head-neck-torso has two arms and hands, two legs, and two planted feet; no limb is missing or duplicated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Shoulders, elbows, wrists, hips, knees, and ankles align in a stable upright deadlift finish with both arms extended to the handles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous rickshaw frame has two vertical grips, matching loaded ends, and two wheels; both hand contacts and the lifted frame are explicit."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal three-quarter body, frame, wheels, handles, and plate stacks share a consistent horizontal and floor perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Load runs from both side stacks through the frame into both hands and arms, while both feet visibly stabilize the lockout on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "The lower frame sits in front of the legs without passing through them; both grips, hands, wheels, plates, and feet remain readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image matches the black-and-white rounded pictogram, white separation lines, square canvas, and restrained equipment geometry of the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the raised rickshaw frame, handles, upright body, wheels, plates, and planted feet remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, watermark, stray marks, malformed wheels, duplicated limbs, or broken frame segments."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The raised wheeled frame and vertical handles distinguish the deadlift lockout from the walking rickshaw carry and a conventional barbell deadlift."
+    }
+  }
+}

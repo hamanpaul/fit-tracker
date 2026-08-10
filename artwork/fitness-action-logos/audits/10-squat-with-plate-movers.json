@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-squat-with-plate-movers.png",
+  "image_sha256": "4e38f4e3dbf665c5e28e864729ef68ac2f475d0ebc046fe97b10ec9e5a86af88",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:36:21+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show the side-step transition under a loaded upper-back bar, with the outside foot planted and the inside foot contacting one separate floor plate; the identity remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head and torso connect to two arms with bar hand contacts, two distinct legs with readable knees, and two separate feet including the foot on the floor plate."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The outside leg is flexed and planted while the inside leg extends laterally to the plate, hips and knees remain mechanically connected, and the torso stays braced under the bar."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar joins both plate stacks and both hands; one separate flat floor plate sits directly beneath the inside shoe with a clear shoe-to-plate contact and no arrow or extra equipment."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The transverse bar, paired bar plates, floor plate ellipse, body, and two floor contacts share one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The loaded bar contacts the upper back and hands, the outside foot carries the grounded stance, and the inside shoe visibly transfers the side-step contact into the separate floor plate."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both arms and hands remain visible on the shaft, both legs are separated by white space, and the inside foot is clearly isolated on the floor plate."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px image uses the owner style's rounded black silhouette, featureless head, limited white separation, plain background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the barbell squat stance, asymmetrical side step, separate floor plate, and direct foot contact remain visible without any motion symbol."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, arrows, motion lines, border, shadow, gradient, color, stray marks, malformed glyphs, floating foot, or plate disconnected from the contact pose."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bar across the upper back plus one foot on a separate floor plate distinguishes this from a plain back squat, lateral lunge, or unweighted step-up."
+    }
+  }
+}

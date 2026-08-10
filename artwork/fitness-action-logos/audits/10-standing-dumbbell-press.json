@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-dumbbell-press.png",
+  "image_sha256": "16de153c2cd24602b84412c6eaaffcd1bf968c5113030513075c09a01bba68f5",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T13:15:21Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top lockout of a strict two-dumbbell standing press: both separate dumbbells are overhead with straight arms, upright torso, and planted feet; the identity remains clear at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original shows a round head, torso, two arms with both hands, two straight legs, and both feet; white separation keeps the full silhouette readable in the thumbnail."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows are extended overhead, shoulders are elevated symmetrically, hips and knees stay extended, and there is no dip, lean, or split stance in either size."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly two separate dumbbells, one per hand, are visible overhead with matching plate stacks and no connecting bar, cable, or third implement."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The front/three-quarter body, parallel dumbbells, arms, torso, and grounded feet are drawn in one consistent projection without impossible bar geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Each dumbbell visibly contacts one hand and loads a straight arm through the shoulder and braced trunk into the two grounded feet."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps keep both dumbbells, hands, arms, head, and feet separated; neither implement crosses the head, neck, torso, or joint spaces."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The original and 128px image use the approved bold rounded black silhouette, restrained white cuts, monochrome weights, white background, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two overhead dumbbells, straight arms, upright trunk, and planted feet remain immediately legible as a strict press lockout."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Both sizes contain no text, color, gradient, shadow, border, stray marks, missing limbs, malformed plates, or floating dumbbells."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two separate weights in a symmetric overhead lockout with no leg drive distinguish this from an alternating press, lateral raise, front raise, or Arnold press."
+    }
+  }
+}

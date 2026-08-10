@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-calf-raise.png",
+  "image_sha256": "f4dd705e729ba19a8674957e48b92c280e779aeed9f0d2845508feefc76f30a1",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px pixels show an upright double-leg heel raise: both heels are visibly high above one shared block while the Smith bar rests across the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The rear-view head, torso, two arms and hands, two separate legs, both feet, and distinct ankles are present without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees remain extended and both ankles show plantar-flexion with the forefeet contacting the block and heels elevated."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One bar with both plates is guided by two vertical Smith rails, rests across the upper back, and one raised block supports both forefeet."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter rear body, block, bar, plates, and rail pair share one coherent perspective with no conflicting axes."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands stabilize the bar, the bar contacts the upper back, both forefeet contact the block, and both heels lift through the ankle path."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation exposes both hands, bar, straight legs, ankle bends, heel gaps, and block edge at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The bold rounded black silhouette, featureless head, restrained white cuts, square layout, and white background match the series."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shared raised block, both high heels, straight legs, upper-back bar, and Smith rails remain distinguishable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Full-size and thumbnail pixels are clean monochrome shapes with no text, watermark, gradient, shadow, or malformed foot/equipment artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The two-foot block, elevated heels, upper-back Smith bar, and straight knees distinguish this from bodyweight squat, seated, single-leg, or floor calf raises."
+    }
+  }
+}

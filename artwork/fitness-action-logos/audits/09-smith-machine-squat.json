@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-smith-machine-squat.png",
+  "image_sha256": "02483026ee96fea82c0cd1b7331d557d21d5a9262d63879ce53b4e98f7eb40ce",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full-size and 128px actual pixels show the bottom bilateral Smith squat: both feet are planted shoulder-width, the hips sit below the knees, and the bar spans the upper back."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, straight-backed torso, both arms/hands, bilateral thighs and lower legs, and both grounded feet are visible without a missing hand or airborne limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both hips and knees are deeply flexed with knees tracking over the planted feet, while the torso stays upright rather than hinging like a deadlift."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One loaded bar with both ends rests across the upper back between two vertical Smith rails, and both hands hold the same bar."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear view preserves the bilateral stance, upper-back bar, twin rails, both plates, and floor contacts in one coherent geometry."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The bar contacts the upper back and both hands stabilize it; the bilateral planted feet carry the squat load through flexed knees and hips into the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both knees, feet, upper-back bar, hands, and bar/rail connections readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon matches the established bold rounded black silhouette, featureless head, white background, centered square, and Smith-machine line treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bilateral bottom squat, both planted feet, bar across the upper back, and twin rails remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show clean black-and-white body and equipment shapes with no text, watermark, color, gradient, shadow, malformed glyph, or stray object."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two planted feet, hips below knees, and the upper-back bar distinguish this from Smith leg press, pistol squat, split squat, behind-the-back shrug, or a free-bar squat."
+    }
+  }
+}

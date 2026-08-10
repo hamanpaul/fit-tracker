@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-mountain-climbers.png",
+  "image_sha256": "cff0a38afb3cd0cb19d74993f6fd6159d79f81f07c564e00c16b41662b296c45",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現高平板支撐、一膝向胸驅動、另一腿後伸的 mountain climber；兩手與雙腳接觸在128px仍清楚。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，屈曲膝與後伸腿可分辨。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "肩在雙腕上方、髖抬高、近側髖膝屈曲、遠側髖膝伸展，脊柱與四肢鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "此動作無器械；原尺寸與128px均無多餘道具或穿身構件。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體從同一略抬高側視角投影，雙手、雙腳與地面均在同一平面關係。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙掌承受上肢支撐，後伸腳趾與屈曲側腳趾構成兩個地面接觸，膝驅動路徑可讀。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙前臂/雙掌獨立可見，屈曲膝與後伸腿由白色間隙分離，未與軀幹融合。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色單人體平面剪影、白色關節分隔與白底符合 batch-06 地板動作系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨高平板、兩掌、單膝驅胸與一腿伸後。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或設備殘片；人體輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "單膝驅胸且另一腿伸後區別 push-up、bear crawl 與靜態高平板。"
+    }
+  }
+}

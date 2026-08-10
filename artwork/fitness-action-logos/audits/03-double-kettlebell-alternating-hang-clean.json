@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-double-kettlebell-alternating-hang-clean.png",
+  "image_sha256": "05e80575f2abd82f4030a1065081738d106cc9d75c879a17bdc10ed4b959b1a3",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The three-quarter figure is in a shallow hang-clean hinge with one kettlebell racked at the front shoulder and the other held low on the opposite side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one head, two arms with two hands, two legs, and two planted feet with no duplicated or missing limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The hips sit back, both knees are flexed, the rack-side elbow is bent under the shoulder, and the opposite arm reaches down without impossible angles."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two separate rounded kettlebell bodies and handles are visible; each handle is connected to one hand, with no bar or detached bell."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, two kettlebells, handles, feet, and floor use one coherent three-quarter-front projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet contact the floor; the low bell loads the hanging hand through the hinge while the other bell is supported at the shoulder rack."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps the rack hand and handle, hanging hand and handle, knees, feet, and torso readable despite overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon uses the rounded black silhouette, featureless head, restrained white separation, plain white background, square framing, and safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two kettlebells remain at clearly different heights, with the shoulder rack, hanging arm, bent legs, and feet still readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "The actual PNG has no text, border, color, gradient, shadow, scenery, watermark, malformed glyph, or floating equipment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The asymmetric one-racked/one-hanging kettlebell topology and hinge distinguish this from a double clean, alternating snatch, or dumbbell curl."
+    }
+  }
+}

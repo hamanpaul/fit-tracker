@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-muscle-up.png",
+  "image_sha256": "b90bca5c860b8f6a9a340f93dca810a753c8a4785437cd57ba68529cf4b1207a",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現胸肩高於雙環、雙肘近鎖定、雙腿懸空的 ring muscle-up top support；128px仍可辨雙帶與雙環。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，雙手各在一個環內，無多肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "肩高於腕、雙肘近伸直、胸位於環上方，雙腿自然向下懸垂，支撐姿勢合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "兩條獨立垂直 straps 各連一個 ring，雙手各接觸一環，兩環並未合併或穿過身體。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、雙帶、雙環與左右手在同一正面略三分之四投影，帶軸垂直且不穿肩頸。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "天花方向的兩條 straps 承載雙環，雙手把負荷傳入近伸直肘與肩，雙腳完全無地面接觸。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙環以白色內圈與雙帶分隔，雙手、前臂和髖側環位未被軀幹吞沒。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與環/帶平面剪影、白色輪廓線與白底符合 batch-06 懸掛器械系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨兩條獨立帶、兩個環、胸高於環與懸空雙腳。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或斷裂帶；環與手部輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "胸在環上方且兩環/兩帶獨立，區別 ring pull-up、parallel-bar dip 與 straight-bar muscle-up。"
+    }
+  }
+}

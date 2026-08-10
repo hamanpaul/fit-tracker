@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "05-kettlebell-turkish-get-up-lunge-style",
+  "source_exercise_id": "Kettlebell_Turkish_Get-Up_Lunge_style",
+  "slug": "kettlebell-turkish-get-up-lunge-style",
+  "display_name_zh": "壺鈴-土耳其起立(弓步式)",
+  "exercise_en": "kettlebell Turkish get-up lunge style",
+  "variant_en": "single-kettlebell Turkish get-up at the split-kneeling lunge transition",
+  "phase_en": "upright lunge transition with one kettlebell locked overhead, one forward foot planted, and the opposite knee resting on the floor",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front half-kneeling lunge view that clearly separates the forward foot, rear knee, upright torso, and single overhead kettlebell",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "one foot is planted forward with the shin vertical while the opposite knee is grounded behind",
+    "the torso is upright and the free hand is lifted away from the floor during the lunge transition",
+    "the working shoulder stays stacked beneath a straight overhead arm"
+  ],
+  "equipment_cues_en": [
+    "exactly one kettlebell is held overhead in the working hand with its handle and rounded body visible",
+    "the bell remains vertically aligned above the working shoulder throughout the transition",
+    "no second weight, barbell, bench, or cable is present"
+  ],
+  "load_path_en": "The forward foot and grounded rear knee support the rising trunk while the locked arm transfers the kettlebell load vertically through the working shoulder.",
+  "must_show_en": [
+    "one forward foot and one opposite knee on the floor",
+    "one kettlebell locked overhead with a straight arm",
+    "an upright torso with the free hand not bearing weight"
+  ],
+  "must_not_show_en": [
+    "both feet planted in a squat-style base or both knees kneeling",
+    "a bent overhead elbow, a shoulder carry, or a second kettlebell",
+    "a standing lunge with no grounded rear knee or a bench-supported pose"
+  ],
+  "confusion_set_en": [
+    "a kettlebell Turkish get-up squat style",
+    "an overhead kettlebell lunge",
+    "a half-kneeling kettlebell press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Make the lunge-style transition unmistakable: one forward foot and the opposite knee are visibly grounded beneath one straight overhead kettlebell arm; do not use a two-foot squat base."
+}

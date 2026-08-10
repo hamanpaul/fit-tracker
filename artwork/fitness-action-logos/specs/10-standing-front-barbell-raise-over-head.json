@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "10-standing-front-barbell-raise-over-head",
+  "source_exercise_id": "Standing_Front_Barbell_Raise_Over_Head",
+  "slug": "standing-front-barbell-raise-over-head",
+  "display_name_zh": "槓鈴-前平舉過頭(站姿)",
+  "exercise_en": "standing front barbell raise over head",
+  "variant_en": "close-grip straight-arm barbell front raise",
+  "phase_en": "top overhead endpoint with the barbell above the head and elbows only slightly bent",
+  "view_family": "three-quarter-front",
+  "view_description_en": "three-quarter front view showing the loaded barbell above the head, both hands in a close pronated grip, both slightly soft elbows, and both planted feet",
+  "equipment_axis": "transverse",
+  "bar_visibility": "both-ends",
+  "body_cues_en": [
+    "the torso stays upright with the feet shoulder-width apart",
+    "both arms raise forward in front of the body and finish overhead",
+    "both elbows remain only slightly bent and do not drive a press",
+    "the hips, knees, and ankles stay stacked without leaning or leg drive"
+  ],
+  "equipment_cues_en": [
+    "one loaded barbell is held by both hands in a close pronated grip",
+    "both end sleeves and symmetric plate stacks remain visible on one shaft",
+    "the bar travels from in front of the thighs to directly above the head"
+  ],
+  "load_path_en": "The barbell load travels through both hand contacts and nearly straight arms into the front shoulders and braced trunk, with both feet supporting the upright raise.",
+  "must_show_en": [
+    "one barbell with both visible plate stacks",
+    "both close hand contacts and slightly bent straight-raise arms",
+    "the bar above the head at the front-raise endpoint",
+    "both feet and a strict upright posture"
+  ],
+  "must_not_show_en": [
+    "a bent-elbow military press or push press",
+    "dumbbells, a cable, or a single missing barbell end",
+    "a behind-neck or Bradford bar path",
+    "a torso lean, split stance, knee dip, or swing"
+  ],
+  "confusion_set_en": [
+    "a standing military press",
+    "a standing dumbbell front raise",
+    "a standing Bradford press"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show a close pronated grip and a single barbell raised in front of the body to above the head; keep elbows only slightly bent and the torso strict. Do not turn the path into a military press or behind-neck transition."
+}

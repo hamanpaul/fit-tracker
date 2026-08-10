@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a alternating kettlebell press, specifically the standing alternating double-kettlebell overhead press.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the one-arm overhead lockout while the other kettlebell remains racked at the shoulder from a front standing view that clearly separates the overhead kettlebell from the shoulder-racked kettlebell. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays upright with both feet planted under the hips, one elbow is fully extended with the kettlebell directly over the shoulder, and the opposite elbow remains flexed with its kettlebell in the rack position. Equipment geometry: two kettlebells are held by separate hands, one bell is vertically stacked over the pressing shoulder while the other rests beside the opposite shoulder, and both wrists and handles remain connected to their bells without crossing the face. Load and contact path: The planted feet stabilize the upright torso while one hand transfers force through a locked arm to the overhead kettlebell and the other hand supports its rack load.
+
+Identity cues that must remain visible: one kettlebell locked out overhead, the second kettlebell visibly racked at shoulder height, and both feet planted and both hand-to-kettlebell contacts readable. The icon must be recognizable as a alternating kettlebell press within three seconds and must not be confused with a simultaneous double-kettlebell press, an alternating dumbbell press, and an alternating kettlebell hang clean.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: both kettlebells overhead at the same time, one kettlebell hanging at the thigh like a hang clean, and a barbell or a kettlebell crossing behind the neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a clean asymmetric overhead-versus-rack silhouette to show the alternating press; keep both bells close to their shoulder axes and clear of the head.

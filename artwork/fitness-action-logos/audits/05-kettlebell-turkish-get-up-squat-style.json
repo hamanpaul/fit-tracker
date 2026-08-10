@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "05-kettlebell-turkish-get-up-squat-style.png",
+  "image_sha256": "deeab4605577de944f948b390c9d8994421fe2db60ff6bf626d334d765ddeee9",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The 1254px render shows one overhead kettlebell over an upright deep squat with both feet flat and both knees bent; the squat-style base and lifted free hand survive at true 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The original and 128px pixels show a head, torso, two arms, two legs, and two separate planted feet without a missing knee or duplicate limb."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees flex outward over the two feet, the pelvis is low between the legs, the trunk is upright, and the loaded arm remains straight overhead."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Exactly one kettlebell has a visible handle, rounded body, and direct hand contact at the end of the overhead arm; no support or second weight is present."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The low three-quarter-front squat, two-foot floor base, free arm, and overhead kettlebell use one consistent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "The working hand connects directly to the overhead handle and the two planted feet visibly support the deep squat; the free hand is clear of the ground."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts separate both legs, the overhead arm, bell handle, free hand, and torso; the two-foot squat base remains legible at 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The render keeps the batch's heavy rounded black silhouette, minimal white separators, white square canvas, and simplified kettlebell."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the single overhead bell, deep two-foot squat, bent knees, and lifted free hand remain identifiable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Original and 128px pixels contain no text, color, gradient, shadow, second bell, bench, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Both feet and both bent knees on the floor distinguish the squat-style transition from the split-kneeling lunge style and a standing press."
+    }
+  }
+}

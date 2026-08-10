@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "id": "11-triceps-stretch",
+  "source_exercise_id": "Triceps_Stretch",
+  "slug": "triceps-stretch",
+  "display_name_zh": "三頭伸展",
+  "exercise_en": "triceps stretch",
+  "variant_en": "standing overhead single-arm triceps stretch",
+  "phase_en": "static hold with one elbow pointing upward, that hand behind the head, and the opposite hand gently pulling the elbow",
+  "view_family": "front",
+  "view_description_en": "a centered front view that clearly shows the raised elbow, hand behind the head, opposite hand contact, and both planted feet",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the torso is upright and relaxed with both feet planted shoulder-width apart",
+    "one upper arm is vertical beside the head with the elbow pointing upward",
+    "the opposite hand reaches across to hold and gently draw the raised elbow inward"
+  ],
+  "equipment_cues_en": [
+    "there is no external equipment or attachment",
+    "the only visible contact is one hand holding the opposite elbow",
+    "both shoes remain on the floor without a bench, cable, or weight"
+  ],
+  "load_path_en": "The supporting hand applies a gentle inward pull to the raised elbow while the upright body transfers the static stretch through both planted feet to the floor.",
+  "must_show_en": [
+    "one hand behind the head and one elbow visibly high",
+    "the opposite hand wrapped around that raised elbow",
+    "an upright, equipment-free stance with both feet planted"
+  ],
+  "must_not_show_en": [
+    "a dumbbell, cable, bar, or machine",
+    "both arms crossing horizontally in a side stretch",
+    "an overhead press, lat pulldown, or unstable one-foot pose"
+  ],
+  "confusion_set_en": [
+    "a cross-body triceps side stretch",
+    "a cable overhead triceps extension",
+    "an overhead lat stretch"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Keep the raised elbow above the crown and make the opposite hand visibly clasp that elbow; use calm static posture and no equipment."
+}

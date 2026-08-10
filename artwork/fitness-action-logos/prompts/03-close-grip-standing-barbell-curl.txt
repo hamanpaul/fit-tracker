@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a close-grip standing barbell curl, specifically the standing narrow supinated straight-bar biceps curl.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak curl with the straight bar near the shoulders and the forearms touching the biceps from a three-quarter front standing view that shows the straight bar, close palms-up grip, fixed elbows, and both feet. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso stays straight with the head up and no backward lean, both elbows remain close to the torso while only the forearms curl, and both feet are planted about shoulder width. Equipment geometry: both hands hold one straight barbell with palms up and only a few inches between them, the bar reaches shoulder height at the top of the semicircular curl, and both bar ends remain on one coherent transverse axis. Load and contact path: Both hands raise the straight bar through the forearms and biceps while the stationary upper arms, upright torso, and planted feet resist swing.
+
+Identity cues that must remain visible: a narrow palms-up grip on one straight barbell, the bar near the shoulders with both elbows fixed at the ribs, and both hands, both feet, and the upright no-swing posture. The icon must be recognizable as a close-grip standing barbell curl within three seconds and must not be confused with a standard-width barbell curl, a close-grip EZ-bar curl, and a hammer curl.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a wide grip or an EZ-bar bend, a swinging torso, shoulder shrug, or drifting elbows, and a bar passing through the face or neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use a visibly straight barbell and palms-up close grip, keep both elbows stationary against the torso, and avoid any EZ-bar or swinging silhouette.

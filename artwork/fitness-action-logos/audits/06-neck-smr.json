@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-neck-smr.png",
+  "image_sha256": "28c60be4040e051d652451326ca9378e8fb6baa0b0f8ab9b49c3e50df1cdcecf",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:55:49+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現仰臥、雙膝彎曲、雙臂外放、頭頸後方單一橫向 roller 的 neck SMR；128px仍保留 neck roller 與全身姿勢。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、左右獨立手臂與手、雙腿與雙腳完整，四肢對稱可辨。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙膝自然屈曲、雙踝/雙腳向下、雙肩與雙臂放鬆於地面，頭頸保持中立，沒有 bridge 反折。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "頭頸後方是同一支連續短圓柱 roller；左右端部由頭部遮住中段但共用同一橫向軸，沒有第二支器材。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "正面俯視人體、雙腿、雙臂與 roller 在同一地面投影，roller 軸與頸部橫向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "地面支撐背、骨盆、雙腳與雙臂，單一 roller 在頸後局部接觸；頭部與 roller 之間保持白色分隔。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙手、雙腳與膝部由白色背景分開，roller 的兩端與頸部接觸位置清楚，未被頭部吞成脊椎支點。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色人體與簡化 roller 平面剪影、白底與白色輪廓線符合 batch-06 地板/SMR 系列。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨仰臥、雙屈膝、雙臂、雙腳與頸後橫向 roller。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或額外器材；roller 與人體輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "局部頸後 roller、頭部清楚脫離且無 bridge 區別 neck bridge、supine cervical extension 與 upper-back foam rolling。"
+    }
+  }
+}

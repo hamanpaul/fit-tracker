@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "07-pallof-press.png",
+  "image_sha256": "e196b76623e54c4a6648724e22b8b196619f0712ed6861ce5cbe8bed12feba4b",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a two-hand Pallof press with both arms extended from the chest while the cable pulls laterally from one side."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The head, torso, two arms and hands, two legs, and two planted feet are complete and clearly separated."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows and wrists align in a straight forward press, knees remain slightly soft, and the hips and shoulders stay square."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "A continuous cable runs from the side tower pulley to one handle held by both hands without crossing the torso."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The frontal body, side tower, pulley, horizontal cable, handle, and planted stance share a coherent equipment perspective."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Cable tension visibly reaches the handle, both hands, extended arms, braced torso, and both feet resisting lateral pull."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, the handle, cable, torso, tower, and both legs readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The simplified black machine and rounded human silhouette on white match the established series treatment."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At true 128px the tower, side cable, two-hand handle, forward arms, and stable stance remain clear."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels show no text, color, gradient, shadow, watermark, disconnected cable, or malformed glyph-like artifact."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The side cable with one two-hand handle and square torso distinguishes this from a chest press, fly, wood chop, and rotation variant."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "id": "01-bench-sprint",
+  "source_exercise_id": "Bench_Sprint",
+  "slug": "bench-sprint",
+  "display_name_zh": "凳衝刺",
+  "exercise_en": "bench sprint",
+  "variant_en": "alternating rapid step sprint on a flat bench",
+  "phase_en": "one-foot drive with one foot planted near the bench edge and the opposite knee lifted high",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front view showing one foot planted on the flat bench near its edge, the opposite knee driving high, and both arms pumping",
+  "equipment_axis": "sagittal",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the athlete leans slightly forward in a running posture with one foot firmly planted on the bench",
+    "the opposite knee drives high while the opposite lower leg leaves the floor for the alternating step",
+    "both elbows are bent and the arms pump in opposition to the legs"
+  ],
+  "equipment_cues_en": [
+    "one low flat bench supports only the planted foot and remains stable on the floor",
+    "the planted foot is near the bench edge with its heel close to the edge as in a rapid step sprint"
+  ],
+  "load_path_en": "The planted foot drives through the bench to extend the hip and knee while the free knee rises and the arms counter-swing for a rapid alternating bench step.",
+  "must_show_en": [
+    "one clear foot contact on top of the bench",
+    "the other knee lifted high with the opposite foot off the floor",
+    "running-style opposite arm and leg action rather than a static step-up"
+  ],
+  "must_not_show_en": [
+    "both feet planted on the bench, a two-foot jump over the bench, or a standing rest",
+    "a barbell, a hand-supported dip, or a tall box jump",
+    "a straight upright torso with no knee drive or missing bench contact"
+  ],
+  "confusion_set_en": [
+    "a slow bench step-up",
+    "a bench jump",
+    "a stair sprint"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Show the rapid alternating sprint cue rather than a step-up: one foot is on the bench, the opposite knee is high and the arms pump in opposition; keep the bench low and flat."
+}

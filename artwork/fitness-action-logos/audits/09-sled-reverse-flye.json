@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "09-sled-reverse-flye.png",
+  "image_sha256": "1e556bf38fa667aba2e93b69369161b20cb635787f85fad0c93240ad3e691703",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The corrected full-size and 128px pixels show both straight arms raised outward to shoulder height, one handle per hand, and a sled ahead."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "One head, torso, two separate straight arms with hands, two legs, and both feet are visible without missing or extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows remain straight, shoulders abduct symmetrically, knees are slightly bent, and the planted lower-limb chains are coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Each hand holds a distinct handle and each handle connects through one taut cable to a separate sled attachment on a single loaded base."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter front body, shoulder-height handles, two cables, sled base, and floor contacts share one projection; the cables remain outside the body silhouette."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet stabilize the slight knee bend while cable tension runs from the sled through each handle and straight arm into both shoulders."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation keeps both arms, hands, cables, torso, legs, and sled connections readable at full size and 128px."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The redraw preserves the series thick rounded monochrome human and simplified sled treatment with generous white margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the shoulder-height bilateral flye, two handles, two cables, and sled remain distinct from an overhead pull."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, watermark, color, gradient, shadow, malformed glyph, or cable break; the corrected render has no body-crossing cable."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Straight shoulder-height arms and the sled-connected pair of cables distinguish this from a sled row, cable crossover, dumbbell reverse flye, or lateral raise."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a clean shrug, specifically the barbell clean shrug from the hang.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the peak shrug with the bar hanging at mid-thigh and the shoulders pulled toward the ears from a three-quarter front view that shows the slight forward torso angle, straight arms, bar at mid-thigh, and both plate stacks. The body must be anatomically coherent and mechanically believable. Body mechanics: the torso is straight and only slightly inclined forward from the hips, both shoulders visibly elevate toward the ears while both elbows stay straight, and both feet are planted in a shoulder-width stance. Equipment geometry: a straight barbell hangs at mid-thigh below the hands, both hands use a double-overhand or hook grip, and matching plate stacks share one transverse axis without a floor contact. Load and contact path: Both hands suspend the hanging bar while the shoulder shrug elevates the upper body over the planted feet without an elbow-driven pull.
+
+Identity cues that must remain visible: shoulders visibly raised toward the ears, the bar hanging at mid-thigh with both arms straight, and both hands, both feet, and the slight forward torso angle. The icon must be recognizable as a clean shrug within three seconds and must not be confused with a barbell shrug, a clean pull, and an upright row.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows or a high-pull catch, the bar starting on the floor, and an upright curl posture or a bar touching the neck; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep the bar at mid-thigh and the elbows fully straight; show the shoulder elevation as the only active pull so it cannot be mistaken for a high pull.

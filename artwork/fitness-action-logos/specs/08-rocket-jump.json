@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "id": "08-rocket-jump",
+  "source_exercise_id": "Rocket_Jump",
+  "slug": "rocket-jump",
+  "display_name_zh": "徒手-火箭跳",
+  "exercise_en": "rocket jump",
+  "variant_en": "airborne full-extension bodyweight jump",
+  "phase_en": "the airborne peak with the whole body extended and both arms reaching overhead",
+  "view_family": "three-quarter-front",
+  "view_description_en": "a three-quarter front airborne view that separates the extended torso, overhead arms, straight legs, and both feet clearly above the plain floor",
+  "equipment_axis": "none",
+  "bar_visibility": "not-applicable",
+  "body_cues_en": [
+    "the head and neck remain aligned with a long fully extended torso",
+    "both arms reach straight overhead with the hands separated",
+    "both hips, knees, and ankles extend while both feet leave the floor"
+  ],
+  "equipment_cues_en": [
+    "no equipment is used and the plain floor is only a distant landing reference"
+  ],
+  "load_path_en": "The jump drives from both feet through extended ankles, knees, hips, and trunk while both arms reach overhead during the airborne peak.",
+  "must_show_en": [
+    "a clearly airborne body with both feet off the floor",
+    "both arms reaching overhead in a straight rocket-like line",
+    "full hip, knee, and ankle extension"
+  ],
+  "must_not_show_en": [
+    "a half squat with feet still planted",
+    "tucked knees, a burpee, or a forward dive",
+    "a barbell, box, rope, or decorative motion effect"
+  ],
+  "confusion_set_en": [
+    "tuck jump",
+    "jump squat",
+    "burpee"
+  ],
+  "reference_role": "style-only",
+  "prompt_overrides_en": "Use the straight overhead reach and fully extended airborne silhouette as the primary rocket-jump identity cue; do not add equipment or motion lines."
+}

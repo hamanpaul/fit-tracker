@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a linear acceleration wall drill, specifically the wall-supported alternating high-knee acceleration drill.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the single-leg knee-drive hold with one foot planted and the body leaning into the wall from a three-quarter front view with a side bias that shows a vertical wall, both palms pressing it, and one knee lifted. The body must be anatomically coherent and mechanically believable. Body mechanics: the body forms one straight diagonal line from the planted ankle through the hips to the head at roughly a forty-five-degree lean, both palms press the wall at shoulder height with both arms extended, and one knee drives upward while the opposite foot stays planted and the second leg remains clearly separated. Equipment geometry: a single plain vertical wall provides the upper-body support for both hands. Load and contact path: Both hands press into the wall, the planted foot drives into the floor, and the lifted knee counterbalances the diagonal acceleration posture.
+
+Identity cues that must remain visible: the diagonal body lean into one vertical wall, both hand contacts on the wall, and one raised knee and one clearly planted foot. The icon must be recognizable as a linear acceleration wall drill within three seconds and must not be confused with a wall sit, a mountain climber, and standing high knees.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a seated wall squat with the back against the wall, both feet airborne or both knees on the floor, free-running high knees without wall contact, and a second wall or a background scene; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Use only one simple vertical wall as support; keep the hands separated, the torso diagonal, and the raised knee visibly opposite the planted foot.

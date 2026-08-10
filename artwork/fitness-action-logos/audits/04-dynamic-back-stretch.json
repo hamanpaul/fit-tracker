@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-dynamic-back-stretch.png",
+  "image_sha256": "1489a164a5b15ed2bf43b189c3c3b628eb5cc24115287a0729c7381c0da6f1d6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T10:05:42+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show one standing end-range phase with an upright trunk, both straight arms reaching overhead together, and both feet planted in a stable stance."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two continuous arms, two separate hands, two legs, and two feet are all visible with no extra or missing limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders are flexed symmetrically, elbows and wrists remain extended, the spine and head stay upright, and both relaxed legs descend to planted feet."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No equipment is present; the synchronized empty-hand reach is the only movement topology in the actual pixels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The direct front view is symmetric, with both arms, hands, legs, and feet sharing one frontal projection and no depth-conflicting object."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both feet provide the only ground contacts while the shoulders and upper back guide the unloaded straight-arm overhead range; no hand-held load is shown."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White gaps separate both raised arms from the head and torso, and the central leg gap keeps both legs and feet independently readable."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image uses the owner-reference filled black silhouette, featureless round head, restrained white separations, and generous square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At the 1254px square and reduced read, the overhead pair of straight arms, upright body, and planted wide stance remain unmistakable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels are clean black and white on white with no text, watermark, color, gradient, shadow, motion arrows, or malformed glyph."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The one upright end-range silhouette with two straight separated overhead arms and no equipment distinguishes this from a static arm stretch, arm circle, front raise, or jumping jack."
+    }
+  }
+}

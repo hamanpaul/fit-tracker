@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "02-butt-lift-bridge.png",
+  "image_sha256": "5962e602db6be4a59b3d50b16ea56ee7fd64b71dc733cef7f1392837fab76b72",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:05:30Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show a supine body with both hips lifted into the classic glute-bridge line, bent knees, and planted feet."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms/hands resting along the floor, two bent legs, and two distinct feet are visible without extra limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both knees are bent, the raised pelvis forms a controlled shoulders-to-hips-to-knees line, and both ankles remain planted and plausible."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; the floor supports the upper back, shoulders, both hands, and both heels."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front floor pose is drawn in one coherent perspective with no bench or load mixed into the scene."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both heels press into the floor while the upper back and shoulders remain supported; the pelvis is visibly elevated between those contacts."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separation lines keep the two arms, both knees, both feet, and the raised pelvis distinguishable despite the supine overlap."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The asset uses the approved bold black silhouette, restrained white separations, white background, square crop, and centered safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128x128, the lifted bridge, two bent knees, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "No text, labels, bench, barbell, color, shadow, arrow, malformed glyph, or floating foot is visible."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The floor-supported supine bridge separates this from a barbell hip thrust, reverse crunch, and forearm-pike body-up."
+    }
+  }
+}

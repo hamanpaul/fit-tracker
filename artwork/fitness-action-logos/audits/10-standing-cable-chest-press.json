@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "10-standing-cable-chest-press.png",
+  "image_sha256": "dcdf184bc42d321185038a314e113b466158351b52115ff732a3df6e88eaeed2",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Original pixels show the top of a standing dual-cable chest press: two handles meet in front of the chest, with two taut lines running back to separate pulleys; the paired topology remains legible at 128px."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The round head, torso, two arms with both hand contacts, two legs, and two feet are complete and separated without extra or fused limbs."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both arms press forward toward the converged handles, shoulders stay level, the torso remains upright, and the staggered hips, knees, ankles, and feet are mechanically coherent."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "Two distinct handles meet at the chest and each has its own continuous cable to a separate chest-height pulley/tower; no bar, dumbbell, seat, or single-cable substitution appears."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front body, staggered feet, paired towers, two cable lines, and handle endpoint share one consistent perspective and spacing."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands visibly contact separate handles, each cable remains taut to its pulley, and the staggered feet counter the forward press on the floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White separations keep both forearms and the two adjacent handles distinguishable at the convergence point; neither cable disappears into a hand or tower."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The 1254px render matches the owner series with a heavy rounded black figure, clean cable/tower geometry, restrained white separations, white background, and square margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the two towers, two cables, converged handles, forward arms, and staggered stance remain readable as a cable press."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, color, gradient, shadow, border, stray marks, malformed hardware, floating handles, or disconnected cables."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "Two separate pulley-to-handle paths and the compact elbows-forward endpoint distinguish this from a dumbbell press or row; the handles meet without the wide opening arc of a cable fly."
+    }
+  }
+}

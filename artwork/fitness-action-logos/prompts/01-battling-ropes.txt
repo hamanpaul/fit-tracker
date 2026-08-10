@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a battling ropes, specifically the standing alternating-arm battling ropes with staggered rope waves.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the an active alternating wave with one hand raised to shoulder height and the opposite hand lowered from a three-quarter front view showing an athletic stance, both separate hand grips, one high rope crest, one low rope trough, and the anchor on the floor ahead. The body must be anatomically coherent and mechanically believable. Body mechanics: the athlete stands in a stable shoulder-width stance with knees softly bent and torso upright, one arm lifts rapidly to about shoulder height while the opposite arm drops, and both elbows stay slightly flexed and both hands remain visibly separate. Equipment geometry: two thick rope strands are continuous from the two hand grips toward one distant floor anchor, the strands form clearly staggered alternating waves with one high crest and one low trough, and the rope anchor sits ahead on the floor and no strand crosses the torso or attaches to the body. Load and contact path: Each hand drives one continuous rope strand, transmitting alternating force through the visible waves to the shared floor anchor while both feet stay grounded.
+
+Identity cues that must remain visible: two distinct hands gripping two rope ends, one rope crest high and the other rope wave low at the same instant, and two continuous thick ropes leading to a floor anchor ahead. The icon must be recognizable as a battling ropes within three seconds and must not be confused with a jump rope exercise, a standing cable row, and a single-arm rope wave.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: a jump rope loop, a single rope, dumbbells, or a cable-row handle, disconnected rope segments, rope wrapped around the neck or torso, or a hidden anchor, and both arms frozen symmetrically or both feet leaving the floor; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Prioritize the topology: two separate rope ends in two hands, two thick continuous strands, a shared floor anchor, and visibly alternating high/low waves; do not draw a jump-rope loop.

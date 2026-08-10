@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-narrow-stance-leg-press.png",
+  "image_sha256": "182f6f37b44f36cc8b68f5caa219f18ecaed01461c44b5ccf252650a0582d7fd",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素呈現 reclined seat、頭墊、單一前平台、雙腳窄距與雙膝近九十度的 leg press 底位；128px仍保留平台/屈膝關係。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "圓頭、軀幹、雙臂雙手、雙腿與雙腳完整，背髖貼 seat、雙腳接觸平台，無缺肢。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "頭背骨盆沿 reclined seat，髖膝約九十度、雙踝貼平台且雙腳窄距，腿鏈合理。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一個 reclined head/back pad、一個前方 foot platform、左右 sled rails 與座架形成單一 leg-press 路徑，沒有肩墊。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、座墊、平台、雙 rails 與側架在同一三分之四前視角，平台位於軀幹前方且不穿膝身。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "雙腳同時壓前平台，力量經屈曲髖膝進 sled rails，背髖由 reclined seat 支撐，接觸點完整。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "雙腳與平台、雙膝與大腿以白色間隙分開，座墊頭墊、 rails 與平台未吞沒人體。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "黑色座墊/平台/rails 與人體剪影、白色結構分隔及白底符合 batch-06 器械風格。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際128x128仍可辨 reclined seat、頭墊、單平台、窄距雙腳與屈膝。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "無文字、假字、顏色、漸層、陰影或 malformed rails；機械與人體輪廓連續。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "無肩墊的 reclined seat 加前平台、窄距腳與約九十度膝區別 hack squat、寬距 leg press 與 seated machine squat。"
+    }
+  }
+}

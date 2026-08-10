@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "03-close-grip-ez-bar-press.png",
+  "image_sha256": "cab5b5d9d95d7cbe835e058f44f814d199eb48c430dc0ea20c0b75b5909cb0a6",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:24+00:00",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "The actual pixels show the bottom of a close-grip EZ-bar chest press: a lifter lies on a flat bench with the bent bar over the lower chest and elbows tucked."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "A round head, torso supported on the bench, two bent arms with two hands on the inner handles, two legs, and two separate planted feet are visible."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both elbows flex toward the torso, the forearms rise to the bar, the back follows the bench, both knees bend naturally, and the feet remain below the knees."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One continuous bent EZ-bar shaft connects both plate stacks and both inner hand contacts; the bar is separate from the flat bench, rack-free, face, and neck."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The body, bench plane, transverse EZ bar, plate stacks, and floor feet are presented in one side-biased three-quarter view."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands control the bar over the lower chest, the upper back contacts the bench, and both feet contact the floor to stabilize the press."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts expose both forearms, the close hand spacing, the bench edge, and both legs despite the bar crossing the upper torso."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The image retains the series bold rounded black silhouette, restrained white separation, plain background, and square safe margins."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At approximately 128 pixels the bench press, bent bar with plates, close hands, and two planted feet remain legible."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, arrows, color, gradient, shadow, bar-through-neck artifact, disconnected plate, or malformed bench fragment."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The bent EZ shaft and inner grip over the lower chest distinguish this from a straight-bar close-grip bench press, an EZ-bar skull crusher, and a seated chest-press machine."
+    }
+  }
+}

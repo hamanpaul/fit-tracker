@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "06-lower-back-smr.png",
+  "image_sha256": "37ec81224e85496a7f014c2872b49547d7c2d60dcad287347dba73e167c22205",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T12:07:39Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "原尺寸像素顯示仰臥屈膝、臀部抬高、雙臂交叉，短泡棉滾筒位於腰椎下方；128px 仍可辨下背 SMR 的 roller contact。"
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "原尺寸可分辨圓頭、軀幹、交叉雙臂、骨盆、雙腿和雙腳，未見缺肢、多肢或融合。"
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "雙膝屈曲、雙腳落地、髖部抬起，軀幹以腰背一側接觸滾筒，頭頸與腿部方向自然。"
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "一個短圓柱泡棉滾筒直接位於下背/腰椎區，與地面和身體接觸可分辨，沒有跑到腋下、上背或頸部。"
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "人體、泡棉滾筒與地面採同一側向略 3/4 投影，滾筒圓端和腰背接觸界面方向一致。"
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "腰背重量傳至滾筒，雙腳壓地維持髖抬高，地面承接雙足與剩餘支撐；接觸點完整。"
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "白色分隔線分開交叉雙臂、軀幹、雙腿與 roller；原尺寸滾筒未被身體吞沒，128px 仍可讀其腰背位置。"
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "原尺寸為黑色圓角人體、白底、單一簡化 roller，線條重量與既有 SMR/地面動作一致。"
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "實際 128x128 像素仍可辨屈膝抬髖、腰下圓筒與交叉雙臂。"
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "原尺寸與 128px 無文字、假字、彩色、漸層或陰影；roller 邊界乾淨，未見奇怪器材或多餘肢體。"
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "滾筒位於下背且髖部抬高，區別腋下/背闊肌滾筒、單純 glute bridge 和仰臥 crunch；雙臂未撐地。"
+    }
+  }
+}

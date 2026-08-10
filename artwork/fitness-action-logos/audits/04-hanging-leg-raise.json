@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "image": "04-hanging-leg-raise.png",
+  "image_sha256": "8589f1ca212afa4acf6824d646c7d7a68e1787aa2b5e0ee44409c3e24861bafc",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T16:46:16Z",
+  "overall": "PASS",
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Full pixels show a straight-leg hanging raise with a vertical torso and both legs lifted together to horizontal."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "Head, torso, both arms and hands, both straight legs, ankles, and two airborne feet are visible without extras."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "Both shoulders hang from the bar, elbows stay nearly straight, hips flex together, and both knees remain straight."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "One horizontal pull-up bar connects continuously to both hands with both ends visible and no leg support."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-front suspended body and bar use coherent scale, depth, and vertical orientation."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both hands contact the bar, the torso hangs vertically, and both raised feet remain clear of the bar and floor."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "White cuts preserve both grips, arms, torso, two straight legs, ankles, and separate foot contours."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The icon follows the monochrome silhouette language with a simple rounded bar and clean square field."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "At 128px the bar grip, vertical torso, paired horizontal straight legs, and airborne feet remain readable."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Pixels contain crisp black and white shapes only, with no text, watermark, color, gradient, or malformed limbs."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight knees and hip-height horizontal legs distinguish this from a knee raise, hanging pike, toes-to-bar, or seated raise."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "image": "08-rear-leg-raises.png",
+  "image_sha256": "e22632b33b4af43721850ae899997856fa1beaea61fbc416c5d70bb354fdf09c",
+  "evidence_source": "actual-pixels",
+  "reviewer": "Codex root",
+  "reviewer_type": "vision-audit",
+  "reviewed_at": "2026-08-09T11:03:25+00:00",
+  "overall": "PASS",
+  "pixel_reviews": {
+    "original_1254": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e22632b33b4af43721850ae899997856fa1beaea61fbc416c5d70bb354fdf09c",
+      "status": "PASS",
+      "evidence": "Viewed at original pixels: two palms support the shoulders, one knee is grounded, the opposite leg is straight and elevated from the hip, and the head connects to the torso."
+    },
+    "thumbnail_128": {
+      "width": 128,
+      "height": 128,
+      "sha256": "d87305f5563a1a195282f7b052ea5f10aaeef093d180fb301d831be939fa5910",
+      "status": "PASS",
+      "evidence": "Viewed as a 128px thumbnail: the quadruped base, grounded knee, and single long raised leg remain legible without a second raised arm."
+    }
+  },
+  "checks": {
+    "movement_identity": {
+      "status": "PASS",
+      "evidence": "Actual pixels show a quadruped rear leg raise at the top position: one leg extends straight backward and upward while both palms and the opposite knee support the body."
+    },
+    "anatomy_complete": {
+      "status": "PASS",
+      "evidence": "The pictogram has a connected head-neck-upper-back silhouette, two separate arms and palms, two distinct legs, a grounded knee, and a clearly raised foot."
+    },
+    "joint_geometry": {
+      "status": "PASS",
+      "evidence": "The raised leg stays straight from the hip, the support knee remains under the pelvis, the elbows and wrists support the trunk, and the pelvis stays level."
+    },
+    "equipment_topology": {
+      "status": "PASS",
+      "evidence": "No external equipment is present; both palms and the grounded knee contact one unobstructed floor plane while the raised foot remains free."
+    },
+    "perspective_consistency": {
+      "status": "PASS",
+      "evidence": "The three-quarter-rear floor-level body, both hand contacts, grounded knee, raised leg, and floor plane share one coherent projection."
+    },
+    "load_path_and_contact": {
+      "status": "PASS",
+      "evidence": "Both palms and the grounded knee brace the floor while hip extension lifts the free leg and the neutral trunk stabilizes the counterbalance."
+    },
+    "occlusion_readability": {
+      "status": "PASS",
+      "evidence": "Both palms, the grounded knee, the straight raised leg, the opposite lower limb, and the connected head/torso remain separately readable without duplicate limbs."
+    },
+    "series_style_consistency": {
+      "status": "PASS",
+      "evidence": "The PNG uses the established bold rounded black silhouette, featureless circular head, restrained white joint cuts, plain white square background, and no equipment detail."
+    },
+    "small_size_legibility": {
+      "status": "PASS",
+      "evidence": "The 128px actual-pixel review preserves the hands-and-knee base and one long raised leg as a rear leg raise."
+    },
+    "no_text_or_generation_artifacts": {
+      "status": "PASS",
+      "evidence": "Actual pixels contain no text, labels, color, gradients, shadows, scenery, equipment, malformed glyphs, or floating head after the connected-neck correction."
+    },
+    "confusion_test": {
+      "status": "PASS",
+      "evidence": "The straight raised leg, grounded opposite knee, level trunk, and both palms distinguish this from a bird-dog, fire hydrant, and bent-knee donkey kick."
+    }
+  }
+}

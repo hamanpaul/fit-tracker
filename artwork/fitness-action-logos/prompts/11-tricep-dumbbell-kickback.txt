@@ -1,0 +1,17 @@
+Create one standalone minimalist fitness action logo for a tricep dumbbell kickback, specifically the bent-over two-dumbbell triceps kickback.
+
+Use the supplied canonical back-squat reference for visual language only—silhouette weight, rounded geometry, spacing, and monochrome treatment. Do not copy its pose, anatomy, or equipment layout.
+
+Movement contract: depict the top contraction with both elbows fixed beside the torso and both dumbbells extended behind from a three-quarter front view showing the near-parallel hip hinge, tucked upper arms, straight rear forearms, and two dumbbells behind the hips. The body must be anatomically coherent and mechanically believable. Body mechanics: the knees are slightly bent and the torso hinges forward nearly parallel to the floor, both upper arms stay close to the ribs and level with the back, and both elbows extend so the forearms and dumbbells reach behind the body. Equipment geometry: one compact dumbbell is held in each hand behind the hips, both dumbbell handles align with the straight forearms and remain separate, and no bench, cable, or bar supports the bent-over body. Load and contact path: The fixed upper arms stabilize near the torso while both triceps extend the elbows to move the dumbbells backward; both feet brace the hinged body against the floor.
+
+Identity cues that must remain visible: a forward hip hinge with both upper arms tucked close to the torso, both elbows straight and two dumbbells visibly behind the hips, and both feet planted with a neutral back and lifted head. The icon must be recognizable as a tricep dumbbell kickback within three seconds and must not be confused with a bent-over dumbbell row, a dumbbell rear-delt fly, and a standing triceps extension.
+
+Perspective contract: keep the person's body, the equipment axis, the visible bar or cable path, and all contact points in one consistent perspective. Show both arms and both legs clearly enough to read the movement. Do not combine a side-view body with a front-view barbell. Do not let a bar, cable, handle, bench, pad, or machine frame pass through the head, neck, torso, hands, or joints.
+
+Visual contract: a single featureless human pictogram with a round head, bold smooth black silhouette shapes, restrained white separation lines only where needed for limb readability, plain white background, square 1:1 composition, centered with generous safe margins, no text, no labels, no numbers, no logo lettering, no color, no gradient, no shadow, no photorealism, no clothing detail, no facial features, no decorative objects, and no background scene.
+
+Hard exclusions: bent elbows with dumbbells hanging below the shoulders, a dumbbell row, rear-delt fly, or standing curl, and a bench, cable attachment, missing dumbbell, or rounded spine; no missing or duplicated limbs; no merged hands; no floating feet or equipment; no impossible joint angles; no asymmetrical plate geometry without perspective justification; no disconnected cable or pulley; no exercise substitution; no malformed glyph-like artifacts.
+
+Render only the finished black-and-white exercise icon, with no caption or border.
+
+Additional exercise-specific direction: Keep both upper arms pinned beside the ribs and show two straight forearms extending the dumbbells behind the hips; the hinge and kickback path must be simultaneous.
