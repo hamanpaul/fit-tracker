@@ -48,7 +48,7 @@ Examples:
   ./scripts/testpilot.sh --recent 1
   ./scripts/testpilot.sh --pr 58
   ./scripts/testpilot.sh --commit 8b2d8778f99359a417c0bc14556bfb00a8a1a150
-  ./scripts/testpilot.sh -C com.hamanpaul.healthintegrator.HealthPermissionsTest
+  ./scripts/testpilot.sh -C com.hamanpaul.healthintegrator.data.TrainingDaoTest
 USAGE_EOF
     exit 0
 }

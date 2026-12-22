@@ -1,39 +1,45 @@
-# health-integrator
+# fit-tracker
 
-Android-first 健康整合 App，`health-tracker` 生態的延伸。
+離線的 Android 重訓記錄 App，復刻 MOHOT 重訓核心。開啟就是重訓月曆；沒有網路權限，資料只存在手機上。原名 `health-integrator`。
 
-## 目標
+## 功能
 
-1. Google Health Connect 體重/體脂 → openclaw `health-tracker`（canonical Obsidian notes）。
-2. 復刻 MOHOT 重訓記錄核心（動作記錄、組數、休息計時、訓練量趨勢），加入體脂自動校正（from Health Connect）、把重訓重量/組數對齊寫回 Garmin Connect。
-
-## 里程碑
-
-- **M1** ✅ — 體重體脂 sync（Health Connect → SMB → notes）：見 [`docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md`](docs/superpowers/specs/2026-06-14-m1-bodycomp-sync-design.md)
-- **M2** ✅ — MOHOT 重訓核心（動作庫 / session 記錄 / 趨勢）：見 [`docs/superpowers/specs/2026-06-14-m2-training-core-design.md`](docs/superpowers/specs/2026-06-14-m2-training-core-design.md)
-- **M3**（進行中）— Garmin 校正：見 [`docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md`](docs/superpowers/specs/2026-06-15-m3-garmin-correction-design.md)。app 端為 producer（workout 結束匯出 `garmin-strength` → SMB）；實際 Garmin activity set 校正與體脂推送由 `homeclaw-builder` 的 `garmin-corrector` service（另案，需 Garmin 憑證 + feasibility spike）負責。
+- 月曆首頁：每日訓練標籤、切換月份、長按拖曳改期。
+- 訓練記錄：動作卡、組數（次數、重量、休息、疲勞度），加組時自動帶入上一組的數值。
+- 動作庫：873 個中英文動作，可依部位、動作型態、歷史瀏覽或搜尋。
+- 參數回顧：每個動作的歷次紀錄；kg／lb 切換。
 
 ## Install
 
-開發前置：Android Studio、JDK 17、Android SDK（`minSdk` 對齊 Health Connect 需求）。
+安裝 `test-apks` 分支上最新的 `fit-tracker-YYYY-MM-DD.apk`，或自行建置：
 
-完整 build / 安裝說明於 M1 app scaffold 落地後補。
+```bash
+./tools/android-gradle :app:assembleRelease
+adb install -r app/build/outputs/apk/release/fit-tracker-release.apk
+```
+
+需要 JDK 17 與 Android SDK 36；手機需 Android 8.0 以上。
+
+**由 health-integrator 升級**：直接覆蓋安裝即可保留所有訓練紀錄，但 APK 必須以同一把金鑰簽署。若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`，代表金鑰不同；**不要解除安裝舊版**，那會刪除紀錄，請改用原本那台機器的 `~/.android/debug.keystore` 重新簽署。
 
 ## Usage
 
-M1 目標行為：App 每日 21:30（連不上 Samba 時當天補送一次）讀 Health Connect 體重/體脂，經 SMB 寫入 NAS `/volume4`，由 `homeclaw-builder` 的 `health-bodycomp-ingest` service 寫進 canonical notes。
+1. 在月曆點日期，按「＋」建立訓練。
+2. 按「＋ 動作」加入動作，展開動作卡後按「＋ 加組」，點該組即可修改數值。
+3. 練完按「結束」。
 
-實際操作說明待 app 實作後補。
+測試：
+
+```bash
+./tools/android-gradle :app:testDebugUnitTest
+ANDROID_SERIAL=<測試裝置> ./tools/android-gradle :app:connectedDebugAndroidTest
+```
 
 ## Version
 
-`VERSION` 為版號 single source of truth；profile：`stage-driven`（policy v1.0.15）。
+`VERSION` 為版號 single source of truth，App 的 `versionName` 直接讀取它；profile：`stage-driven`（policy v1.0.15）。
 
-目前：`0.0.1`（骨架建立中）。
-
-## 相關 repo
-
-- `homeclaw-builder` — NAS OpenClaw 服務建置；M1 的 `health-bodycomp-ingest` ingester service 落點。
+目前：`0.0.1`。
 
 ## 資料來源
 

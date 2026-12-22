@@ -6,21 +6,29 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
+base.archivesName = "fit-tracker"
+
 android {
+    // namespace 與 applicationId 沿用改名前的值：applicationId 一換，手機會視為另一個 app，既有訓練紀錄讀不到。
     namespace = "com.hamanpaul.healthintegrator"
     compileSdk = 36
 
     defaultConfig {
         applicationId = "com.hamanpaul.healthintegrator"
         minSdk = 26
-        // compileSdk 36 為 health-connect 當前版要求；targetSdk 維持 34（compileSdk 與 targetSdk 可分離）。M3
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.0.0"
+        versionCode = 2
+        versionName = rootProject.file("VERSION").readText().trim()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
-        release { isMinifyEnabled = false }
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            // 個人側載用：與 debug 版同一把金鑰，才能直接覆蓋安裝。
+            signingConfig = signingConfigs.getByName("debug")
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -31,23 +39,14 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.ui)
     implementation(libs.androidx.material3)
-    implementation(libs.androidx.ui.tooling.preview)
-    implementation(libs.androidx.health.connect)
-    implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.androidx.datastore.preferences)
-    implementation(libs.androidx.security.crypto)
-    implementation(libs.smbj)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
-    implementation(libs.coil.compose)
     implementation(libs.androidx.room.runtime)
-    implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
 
     testImplementation(libs.junit)
@@ -55,7 +54,6 @@ dependencies {
     androidTestImplementation(libs.androidx.test.ext.junit)
     androidTestImplementation(libs.androidx.test.runner)
     androidTestImplementation(libs.androidx.test.core)
-    androidTestImplementation(libs.androidx.work.testing)
     androidTestImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
