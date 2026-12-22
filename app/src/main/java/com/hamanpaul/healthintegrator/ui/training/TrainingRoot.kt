@@ -28,6 +28,7 @@ import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.settings.deleteRemovedFeatureSettings
 import com.hamanpaul.healthintegrator.training.calendar.CalendarWorkout
 import com.hamanpaul.healthintegrator.training.calendar.localDate
 import com.hamanpaul.healthintegrator.training.library.ExerciseLibrary
@@ -96,13 +97,21 @@ fun TrainingRoot() {
     var editable by remember { mutableStateOf(true) }
     var expandedAction by remember { mutableStateOf<Long?>(null) }
 
+    /** 回到月曆就放掉開啟中的訓練，之後（例如拖曳改日期）才不會再顯示舊資料。 */
+    fun show(target: Screen) {
+        if (target == Screen.Calendar) workout = null
+        screen = target
+    }
+
     val navigateBack = {
-        screen = when (val current = screen) {
-            is Screen.Create -> Screen.Day(current.date)
-            Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
-            Screen.Settings -> if (workout != null) Screen.Detail else Screen.Calendar
-            else -> Screen.Calendar
-        }
+        show(
+            when (val current = screen) {
+                is Screen.Create -> Screen.Day(current.date)
+                Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
+                Screen.Settings -> if (workout != null) Screen.Detail else Screen.Calendar
+                else -> Screen.Calendar
+            },
+        )
     }
     BackHandler(screen != Screen.Calendar, navigateBack)
 
@@ -113,6 +122,7 @@ fun TrainingRoot() {
         unit = prefs.weightUnit()
         val reseed = ExerciseLibrary.shouldReseed(ExerciseLibrary.VERSION, prefs.exerciseLibraryVersion())
         withContext(Dispatchers.IO) {
+            deleteRemovedFeatureSettings(context)
             ExerciseSeeder(context, db.exerciseDao()).run { if (reseed) upsertAll() else seedIfEmpty() }
         }
         if (reseed) {
@@ -198,10 +208,7 @@ fun TrainingRoot() {
                 current == Screen.Detail && open != null -> SessionDetailScreen(
                     repo, unit, open, editable, refreshRevision, expandedAction,
                     onToggle = { expandedAction = if (expandedAction == it) null else it },
-                    onNavigate = {
-                        if (it == Screen.Calendar) workout = null
-                        screen = it
-                    },
+                    onNavigate = ::show,
                     onPrompt = { prompt = it },
                     onMutationResult = ::consume,
                 )

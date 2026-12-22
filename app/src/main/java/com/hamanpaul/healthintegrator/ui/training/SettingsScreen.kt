@@ -63,8 +63,8 @@ fun SettingsScreen(
         Arrangement.spacedBy(12.dp),
     ) {
         Text("手填摘要（算 KCAL 用）")
-        NumberField("體重(kg)", "training-settings-bodyweight", bodyweight, { bodyweight = it }, prefs::setBodyweightKg)
-        NumberField("MET", "training-settings-met", met, { met = it }, prefs::setMet)
+        NumberField("體重(kg)", "training-settings-bodyweight", bodyweight, 0.0, { bodyweight = it }, prefs::setBodyweightKg)
+        NumberField("MET", "training-settings-met", met, TrainingPrefs.DEFAULT_MET, { met = it }, prefs::setMet)
         Text("單位")
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             WeightUnit.entries.forEach { u ->
@@ -117,15 +117,18 @@ fun SettingsScreen(
     }
 }
 
-/** 每次輸入都更新文字，但只有能解析成數字時才存檔。 */
+/** 每次輸入都更新文字；能解析成數字才存檔，清空則存回預設值 [blank]。 */
 @Composable
 private fun NumberField(
-    label: String, tag: String, value: String, onText: (String) -> Unit, save: suspend (Double) -> Unit,
+    label: String, tag: String, value: String, blank: Double, onText: (String) -> Unit, save: suspend (Double) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
     OutlinedTextField(
         value,
-        { text -> onText(text); text.toDoubleOrNull()?.let { scope.launch { save(it) } } },
+        { text ->
+            onText(text)
+            (if (text.isBlank()) blank else text.toDoubleOrNull())?.let { scope.launch { save(it) } }
+        },
         Modifier.testTag(tag),
         label = { Text(label) },
     )

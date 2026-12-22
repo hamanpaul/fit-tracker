@@ -11,7 +11,7 @@ typealias Workout = WorkoutEntity
 fun unknownExercise(id: String) =
     Exercise(id, id, id, "", null, emptyList(), emptyList(), null, null, null, null, emptyList())
 
-val Workout.title: String get() = subject ?: name ?: "(未命名)"
+val Workout.title: String get() = listOf(subject, name).firstOrNull { !it.isNullOrBlank() } ?: "(未命名)"
 
 /** 訓練中的一張動作卡。 */
 data class WorkoutExercise(

@@ -61,4 +61,22 @@ if ! echo "$JVM_OUTPUT" | grep -q "Execution Mode: jvm"; then
 fi
 echo "PASS: Test 7 (--jvm-fallback)"
 
-echo "[TestPilot-Test] ALL 7 TESTS PASSED!"
+# Test 8: 只接了手機時不自動選用，指定 ANDROID_SERIAL 才會用；Gradle 只收到選到的那一台
+FAKE="$(mktemp -d)"
+trap 'rm -rf "$FAKE"' EXIT
+printf '#!/bin/sh\necho "List of devices attached"\nprintf "PHONE1\\tdevice\\nemulator-5556\\toffline\\n"\n' > "$FAKE/adb"
+chmod +x "$FAKE/adb"
+run_with_phone() {
+    ANDROID_HOME="$FAKE" ANDROID_SDK_ROOT="$FAKE" PATH="$FAKE:$PATH" "$TESTPILOT_BIN" --skip-emulator --jvm-fallback --dry-run
+}
+if ! run_with_phone | grep -q "Execution Mode: jvm"; then
+    echo "FAIL: a physical phone was picked automatically" >&2
+    exit 1
+fi
+if ! ANDROID_SERIAL=PHONE1 run_with_phone | grep -q "Target Device: PHONE1"; then
+    echo "FAIL: ANDROID_SERIAL was not honoured" >&2
+    exit 1
+fi
+echo "PASS: Test 8 (physical phone needs ANDROID_SERIAL)"
+
+echo "[TestPilot-Test] ALL 8 TESTS PASSED!"

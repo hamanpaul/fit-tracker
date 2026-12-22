@@ -190,6 +190,7 @@ fun DayView(date: LocalDate, workouts: List<CalendarWorkout>, onCreate: () -> Un
 fun CreateWorkout(date: LocalDate, onCreate: (subject: String, WorkoutColor, LocalDate) -> Unit) {
     var subject by remember { mutableStateOf("") }
     var color by remember { mutableStateOf(WorkoutColor.DEFAULT) }
+    var submitted by remember { mutableStateOf(false) }
     val shape = RoundedCornerShape(4.dp)
 
     Column(Modifier.fillMaxWidth().padding(16.dp)) {
@@ -207,6 +208,9 @@ fun CreateWorkout(date: LocalDate, onCreate: (subject: String, WorkoutColor, Loc
             }
         }
         Text("日期：$date", Modifier.padding(top = 12.dp, bottom = 16.dp))
-        Button({ onCreate(subject.ifBlank { date.toString() }, color, date) }, Modifier.fillMaxWidth()) { Text("建立") }
+        Button({
+            if (!submitted) onCreate(subject.ifBlank { date.toString() }, color, date)
+            submitted = true
+        }, Modifier.fillMaxWidth(), enabled = !submitted) { Text("建立") }
     }
 }
