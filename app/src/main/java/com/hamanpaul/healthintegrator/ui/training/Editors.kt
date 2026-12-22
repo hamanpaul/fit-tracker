@@ -125,14 +125,14 @@ private fun OnceDialog(
     onDismiss: () -> Unit,
     onConfirm: () -> Unit,
     valid: Boolean = true,
-    content: @Composable () -> Unit,
+    content: @Composable (editable: Boolean) -> Unit,
 ) {
     var submitting by remember { mutableStateOf(false) }
     AlertDialog(
         onDismissRequest = { if (!submitting) onDismiss() },
         modifier = Modifier.widthIn(max = 480.dp),
         title = { Text(title) },
-        text = content,
+        text = { content(!submitting) },
         confirmButton = {
             TextButton(
                 onClick = {
@@ -194,7 +194,7 @@ fun WorkoutMetadataDialog(
     OnceDialog(
         "編輯訓練", "workout-metadata", "儲存", onDismiss, { onConfirm(update) },
         valid = update.subject.isNotEmpty() && validDate,
-    ) {
+    ) { editable ->
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             DialogField(subject, { subject = it }, "主旨", "workout-metadata-subject")
             DialogField(
@@ -206,7 +206,7 @@ fun WorkoutMetadataDialog(
                     colors.forEach { choice ->
                         FilterChip(
                             color == choice, { color = choice }, { Text(choice.key) },
-                            Modifier.weight(1f).testTag("workout-metadata-color-${choice.key}"),
+                            Modifier.weight(1f).testTag("workout-metadata-color-${choice.key}"), editable,
                         )
                     }
                 }
