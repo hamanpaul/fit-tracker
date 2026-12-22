@@ -43,10 +43,7 @@ import java.time.LocalDate
 /** 單組數值編輯：直接輸入與 +/- 共用同一份文字草稿。重量以顯示單位編輯，[onConfirm] 收到 kg。 */
 @Composable
 fun EditValue(
-    initialReps: Int,
-    initialWeightKg: Double,
-    initialRest: Int?,
-    initialFatigue: Fatigue?,
+    initialReps: Int, initialWeightKg: Double, initialRest: Int?, initialFatigue: Fatigue?,
     unit: WeightUnit,
     onConfirm: (reps: Int, weightKg: Double, rest: Int?, fatigue: Fatigue?) -> Unit,
     onCancel: () -> Unit,
@@ -184,11 +181,8 @@ fun TrainingPreferencesResetDialog(onDismiss: () -> Unit, onConfirm: () -> Unit)
 
 @Composable
 fun WorkoutMetadataDialog(
-    initialSubject: String,
-    initialColor: WorkoutColor,
-    initialScheduledDate: String,
-    onDismiss: () -> Unit,
-    onConfirm: (WorkoutMetadataUpdate) -> Unit,
+    initialSubject: String, initialColor: WorkoutColor, initialScheduledDate: String,
+    onDismiss: () -> Unit, onConfirm: (WorkoutMetadataUpdate) -> Unit,
 ) {
     var subject by remember(initialSubject) { mutableStateOf(initialSubject) }
     var color by remember(initialColor) { mutableStateOf(initialColor) }
@@ -223,10 +217,7 @@ fun WorkoutMetadataDialog(
 
 @Composable
 fun LocationRenameDialog(
-    locations: List<String>,
-    location: String,
-    onDismiss: () -> Unit,
-    onConfirm: (List<String>) -> Unit,
+    locations: List<String>, location: String, onDismiss: () -> Unit, onConfirm: (List<String>) -> Unit,
 ) {
     var value by remember(location) { mutableStateOf(location) }
     val updated = Locations.rename(locations, location, value)

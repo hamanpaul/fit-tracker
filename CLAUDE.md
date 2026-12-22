@@ -68,7 +68,7 @@ policy_version: 1.0.15
 
 - **App**：Kotlin + Jetpack Compose。純邏輯（`training/`）可 JVM 單元測試；`data/`（Room）、`settings/`（DataStore）、`ui/training/`（Compose）以 instrumented tests 驗。
 - **畫面**：`MainActivity` → `TrainingRoot`（導覽、對話框、寫入結果）→ `CalendarScreens`／`WorkoutScreens`／`ExercisePicker`／`Editors`／`SettingsScreen`。
-- **資料**：`TrainingRepository` 是唯一入口。月曆、動作庫、歷史清單有記憶體快取，任何新的寫入路徑都要走 `workoutMutation` 或自行清快取（`RepositoryCacheTest`）。
+- **資料**：`TrainingRepository` 是唯一入口。讀取結果有記憶體快取，新的寫入一律走 `mutation`／`workoutMutation`，不要直接呼叫 DAO 寫入（`RepositoryCacheTest`）。
 - **離線**：沒有網路權限，不要加回來。
 
 ## 不可更動（改了會讓手機上的訓練紀錄消失）

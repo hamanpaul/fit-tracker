@@ -180,12 +180,9 @@ fun ExerciseThumb(exerciseId: String, size: Dp, modifier: Modifier = Modifier) {
     val key = exerciseId to with(LocalDensity.current) { size.roundToPx() }
     var image by remember(key) { mutableStateOf(thumbnails.get(key)) }
     var missing by remember(key) { mutableStateOf(false) }
-    LaunchedEffect(key) {
-        if (image == null) {
-            image = withContext(decoder) { decode(assets, key.first, key.second) }
-                ?.also { thumbnails.put(key, it) }
-            missing = image == null
-        }
+    if (image == null) LaunchedEffect(key) {
+        image = withContext(decoder) { decode(assets, key.first, key.second) }?.also { thumbnails.put(key, it) }
+        missing = image == null
     }
     Box(modifier.size(size).clip(RoundedCornerShape(6.dp))) {
         image?.let { Image(it, "動作圖示", Modifier.fillMaxSize()) }

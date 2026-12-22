@@ -58,6 +58,28 @@ class RepositoryCacheTest {
         assertTrue(repo.usedExercises(WeightUnit.LB).isEmpty())
     }
 
+    @Test fun actions_and_history_follow_every_set_change() {
+        val id = repo.createWorkout(1_000, "2026-12-22", "腿日")
+        assertTrue(repo.actionsForWorkout(id).isEmpty())
+        val action = (repo.addAction(id, "squat") as TrainingMutationResult.Applied).value
+        assertEquals(listOf(action), repo.actionsForWorkout(id).map { it.id })
+        assertTrue(repo.exerciseHistory("squat", WeightUnit.KG).isEmpty())
+
+        val set = WorkoutSet("squat", 0, 100.0, 5, completedAt = 2_000)
+        val setId = (repo.addSetToAction(id, action, set) as TrainingMutationResult.Applied).value
+        assertEquals("1 sets/ 100 kg/ 5 reps", repo.exerciseHistory("squat", WeightUnit.KG).single().summary)
+
+        repo.updateSet(id, action, setId, 8, 60.0, 90, null)
+        assertEquals(60.0, repo.actionsForWorkout(id).single().sets.single().weightKg, 0.0)
+        assertEquals("1 sets/ 60 kg/ 8 reps/r 90 sec", repo.exerciseHistory("squat", WeightUnit.KG).single().summary)
+
+        repo.deleteSet(id, action, setId)
+        assertTrue(repo.actionsForWorkout(id).single().sets.isEmpty())
+        assertTrue(repo.exerciseHistory("squat", WeightUnit.KG).isEmpty())
+        repo.deleteWorkout(id)
+        assertTrue(repo.actionsForWorkout(id).isEmpty())
+    }
+
     @Test fun empty_library_is_not_remembered_and_reseed_is_visible() {
         assertTrue(repo.allExercises().isEmpty())
         db.exerciseDao().insertAll(listOf(exercise("squat", "舊名")))
@@ -71,7 +93,7 @@ class RepositoryCacheTest {
     /** 記憶體搜尋要和原本的 SQL 搜尋回相同結果與順序。 */
     @Test fun search_matches_sql_search_on_bundled_library() {
         ExerciseSeeder(ApplicationProvider.getApplicationContext(), db.exerciseDao()).seedIfEmpty()
-        listOf("深蹲", " Bench ", "bench press", "PRESS", "槓鈴", "(", "不存在").forEach { query ->
+        listOf("深蹲", " Bench ", "bench press", "PRESS", "槓鈴", "e", "(", "不存在").forEach { query ->
             assertEquals(query, db.exerciseDao().searchZh(query).map { it.id }, repo.searchExercises(query).map { it.id })
         }
     }

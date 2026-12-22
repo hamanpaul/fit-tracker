@@ -206,19 +206,16 @@ fun TrainingRoot() {
                     onMutationResult = ::consume,
                 )
                 current == Screen.Picker && open != null -> ExercisePicker(
-                    repo, open.id, unit,
-                    onAdd = { mutate({ repo.addAction(open.id, it.id) }) },
-                    onDone = { screen = Screen.Detail },
-                    libraryRevision = libraryRevision,
+                    repo, open.id, unit, { mutate({ repo.addAction(open.id, it.id) }) },
+                    onDone = { screen = Screen.Detail }, libraryRevision,
                 )
                 current is Screen.Edit && open != null -> EditValue(
                     current.set.reps, current.set.weightKg, current.set.restSeconds, current.set.fatigue, unit,
-                    onConfirm = { reps, kg, rest, fatigue ->
+                    { reps, kg, rest, fatigue ->
                         mutate({ repo.updateSet(open.id, current.actionId, current.set.id, reps, kg, rest, fatigue) }) {
                             screen = Screen.Detail
                         }
-                    },
-                    onCancel = { screen = Screen.Detail },
+                    }, onCancel = { screen = Screen.Detail },
                 )
                 else -> CalendarHome(entries, month, { month = it }, { screen = Screen.Day(it) }, ::moveWorkout)
             }

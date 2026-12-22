@@ -31,7 +31,6 @@ import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
 import com.hamanpaul.healthintegrator.training.history.DayHistory
-import com.hamanpaul.healthintegrator.training.history.ExerciseHistoryAgg
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.Workout
@@ -43,7 +42,6 @@ import com.hamanpaul.healthintegrator.training.model.unknownExercise
 import com.hamanpaul.healthintegrator.ui.training.components.ExerciseCard
 import com.hamanpaul.healthintegrator.ui.training.components.Orange
 import com.hamanpaul.healthintegrator.ui.training.components.SetColumns
-import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -95,7 +93,10 @@ internal fun SessionDetailScreen(
         }
     }
 
-    LaunchedEffect(workout.id, refreshRevision) { reload() }
+    LaunchedEffect(workout.id, refreshRevision) {
+        reload()
+        withContext(Dispatchers.IO) { repo.usedExercises(unit) } // 先備好 picker 的歷史清單，下一步通常就是加動作
+    }
 
     Column(Modifier.fillMaxSize().padding(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -180,9 +181,7 @@ private fun StatCol(label: String, value: String) {
 @Composable
 fun ExerciseHistoryScreen(repo: TrainingRepository, unit: WeightUnit, exercise: Exercise) {
     val days by produceState(emptyList<DayHistory>(), exercise.id) {
-        value = withContext(Dispatchers.IO) {
-            ExerciseHistoryAgg.byDate(repo.exerciseHistory(exercise.id), unit, ZoneId.systemDefault())
-        }
+        value = withContext(Dispatchers.IO) { repo.exerciseHistory(exercise.id, unit) }
     }
     Column(Modifier.fillMaxSize().padding(16.dp)) {
         Text(exercise.nameZh, style = MaterialTheme.typography.titleLarge)

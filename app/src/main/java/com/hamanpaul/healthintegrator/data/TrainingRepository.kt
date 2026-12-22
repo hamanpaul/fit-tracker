@@ -1,6 +1,8 @@
 package com.hamanpaul.healthintegrator.data
 
+import android.content.Context
 import com.hamanpaul.healthintegrator.data.db.ExerciseDao
+import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
 import com.hamanpaul.healthintegrator.training.calc.NewSetDefaults
@@ -8,6 +10,9 @@ import com.hamanpaul.healthintegrator.training.calc.SetDraft
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMapping
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMonth
 import com.hamanpaul.healthintegrator.training.calendar.CalendarWorkout
+import com.hamanpaul.healthintegrator.training.data.ExerciseJson
+import com.hamanpaul.healthintegrator.training.history.DayHistory
+import com.hamanpaul.healthintegrator.training.history.ExerciseHistoryAgg
 import com.hamanpaul.healthintegrator.training.history.ExerciseUsageAgg
 import com.hamanpaul.healthintegrator.training.history.UsedExercise
 import com.hamanpaul.healthintegrator.training.model.Exercise
@@ -16,11 +21,11 @@ import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import java.time.LocalDate
+import java.time.ZoneId
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.time.LocalDate
-import java.time.ZoneId
 
 sealed interface TrainingMutationResult<out T> {
     data class Applied<T>(val value: T) : TrainingMutationResult<T>
@@ -30,6 +35,18 @@ sealed interface TrainingMutationResult<out T> {
 }
 
 data class WorkoutMetadataUpdate(val subject: String, val colorLabel: String, val scheduledDate: String)
+
+/** 把 assets/exercises.json 寫進動作表。訓練紀錄以 exerciseId 字串參照，re-seed 不影響既有紀錄。 */
+class ExerciseSeeder(private val context: Context, private val dao: ExerciseDao) {
+    fun seedIfEmpty() {
+        if (dao.count() == 0) dao.insertAll(loadEntities())
+    }
+
+    fun upsertAll() = dao.upsertAll(loadEntities())
+
+    private fun loadEntities(): List<ExerciseEntity> =
+        ExerciseJson.parse(context.assets.open("exercises.json").bufferedReader().use { it.readText() })
+}
 
 /** 記住最近一次查詢結果。讀取與 clear 互斥，因此寫入後呼叫 clear 就不會再回舊值。 */
 private class Memo<K : Any, V : Any>(private val keep: (V) -> Boolean = { true }, private val load: (K) -> V) {
@@ -43,13 +60,24 @@ private class Memo<K : Any, V : Any>(private val keep: (V) -> Boolean = { true }
 
 private class Catalog(val exercises: List<Exercise>) {
     val byId = exercises.associateBy { it.id }
-    private val searchKeys by lazy { exercises.map { "${it.nameZh}\u0000${it.name}".lowercase() } }
+    val byFamily = exercises.groupBy { it.family }
 
-    fun search(query: String): List<Exercise> =
-        exercises.asSequence().filterIndexed { i, _ -> query in searchKeys[i] }.take(200).toList()
+    // 全部名稱接成一個字串，一次掃描就能搜完；starts[i] 是第 i 個動作的起點。
+    private val names = exercises.map { "${it.nameZh}\u0000${it.name}\u0000".lowercase() }
+    private val text = names.joinToString("")
+    private val starts = names.runningFold(0) { at, name -> at + name.length }.toIntArray()
+
+    fun search(query: String): List<Exercise> = buildList {
+        var at = text.indexOf(query)
+        while (at in 0 until text.length && size < 200) {
+            val index = starts.binarySearch(at).let { if (it < 0) -it - 2 else it }
+            add(exercises[index])
+            at = text.indexOf(query, starts[index + 1])
+        }
+    }
 }
 
-/** DAO ↔ domain 轉接。動作庫、月曆與「歷史」清單讀多寫少，留在記憶體，寫入時清除。 */
+/** DAO ↔ domain 轉接。讀取結果留在記憶體，寫入時清除；新的寫入一律經過 mutation／workoutMutation。 */
 class TrainingRepository(private val exerciseDao: ExerciseDao, private val workoutDao: WorkoutDao) {
     // 空表代表 seed 還沒完成，不記住。
     private val catalog = Memo<Unit, Catalog>(keep = { it.exercises.isNotEmpty() }) {
@@ -57,6 +85,15 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
     }
     private val calendar = Memo<ZoneId, Map<LocalDate, List<CalendarWorkout>>> { zone ->
         CalendarMonth.entriesByDate(CalendarMapping.toCalendarWorkouts(recentWorkouts(), zone))
+    }
+    private val actions = Memo<Long, List<WorkoutExercise>> { workoutId ->
+        workoutDao.actionsWithSets(workoutId).map { (action, sets) ->
+            val ordered = sets.sortedBy { it.setIndex }.map { it.toDomain() }
+            WorkoutExercise(action.id, action.workoutId, action.exerciseId, action.actionIndex, ordered)
+        }
+    }
+    private val history = Memo<Triple<String, WeightUnit, ZoneId>, List<DayHistory>> { (exerciseId, unit, zone) ->
+        ExerciseHistoryAgg.byDate(workoutDao.historyFor(exerciseId).map { it.toDomain() }, unit, zone)
     }
     private val usage = Memo<Pair<WeightUnit, ZoneId>, List<UsedExercise>> { (unit, zone) ->
         ExerciseUsageAgg.recentFirst(workoutDao.setsFromFinishedWorkouts().map { it.toDomain() }, unit, zone)
@@ -67,6 +104,8 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
 
     fun allExercises(): List<Exercise> = catalog.get(Unit).exercises
 
+    fun exercisesByFamily(): Map<String, List<Exercise>> = catalog.get(Unit).byFamily
+
     fun searchExercises(query: String): List<Exercise> = catalog.get(Unit).search(query.trim().lowercase())
 
     fun exercisesById(): Map<String, Exercise> = catalog.get(Unit).byId
@@ -76,8 +115,8 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
         usage.get(unit to ZoneId.systemDefault())
             .mapNotNull { used -> exercisesById()[used.exerciseId]?.let { used to it } }
 
-    fun exerciseHistory(exerciseId: String): List<WorkoutSet> =
-        workoutDao.historyFor(exerciseId).map { it.toDomain() }
+    fun exerciseHistory(exerciseId: String, unit: WeightUnit): List<DayHistory> =
+        history.get(Triple(exerciseId, unit, ZoneId.systemDefault()))
 
     fun recentWorkouts(): List<Workout> = workoutDao.allWorkouts()
 
@@ -102,11 +141,7 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
     fun finishWorkout(workoutId: Long, startedAt: Long, finishedAt: Long, note: String? = null) =
         finishWorkout(workoutId, finishedAt, note)
 
-    fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> =
-        workoutDao.actionsWithSets(workoutId).map { (action, sets) ->
-            val ordered = sets.sortedBy { it.setIndex }.map { it.toDomain() }
-            WorkoutExercise(action.id, action.workoutId, action.exerciseId, action.actionIndex, ordered)
-        }
+    fun actionsForWorkout(workoutId: Long): List<WorkoutExercise> = actions.get(workoutId)
 
     fun addAction(workoutId: Long, exerciseId: String) =
         mutation { workoutDao.insertActionGuarded(workoutId, exerciseId) }
@@ -175,6 +210,9 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
         throw e
     } catch (e: Exception) {
         TrainingMutationResult.Failed(e)
+    } finally {
+        actions.clear()
+        history.clear()
     }
 }
 
