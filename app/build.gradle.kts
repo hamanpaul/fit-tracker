@@ -17,7 +17,8 @@ android {
         applicationId = "com.hamanpaul.healthintegrator"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
+        // 與改名前的版本相同：release 版不能降版安裝，號碼一樣才能用 adb install -r 裝回舊版並保留資料。
+        versionCode = 1
         versionName = rootProject.file("VERSION").readText().trim()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

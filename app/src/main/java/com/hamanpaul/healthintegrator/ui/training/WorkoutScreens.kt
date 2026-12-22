@@ -63,6 +63,7 @@ internal fun SessionDetailScreen(
     var actions by remember { mutableStateOf<List<WorkoutExercise>>(emptyList()) }
     var exercises by remember { mutableStateOf<Map<String, Exercise>>(emptyMap()) }
     var busy by remember { mutableStateOf(false) }
+    var savingOrder by remember { mutableStateOf(false) }
 
     suspend fun reload() {
         val loaded = withContext(Dispatchers.IO) { repo.exercisesById() to repo.actionsForWorkout(workout.id) }
@@ -83,12 +84,18 @@ internal fun SessionDetailScreen(
         }
     }
 
-    /** 上下移動一位，頭尾相接；畫面先動，寫入失敗再還原。 */
+    /** 上下移動一位，頭尾相接；畫面先動，寫入失敗再還原。連點時依序寫入，最後存的一定是畫面上的順序。 */
     fun move(from: Int, step: Int) {
-        val reordered = actions.toMutableList().apply { add((from + step).mod(size), removeAt(from)) }
-        actions = reordered
+        actions = actions.toMutableList().apply { add((from + step).mod(size), removeAt(from)) }
+        if (savingOrder) return
+        savingOrder = true
         scope.launch {
-            val result = withContext(Dispatchers.IO) { repo.reorderActions(workout.id, reordered.map { it.id }) }
+            var result: TrainingMutationResult<*>
+            do {
+                val order = actions.map { it.id }
+                result = withContext(Dispatchers.IO) { repo.reorderActions(workout.id, order) }
+            } while (actions.map { it.id } != order)
+            savingOrder = false
             if (!onMutationResult(result)) reload()
         }
     }
@@ -106,7 +113,7 @@ internal fun SessionDetailScreen(
         }
         Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), Arrangement.SpaceEvenly) {
             StatCol("動作數", "${actions.size}")
-            StatCol("訓練量KG", formatNumber(Tonnage.session(actions.flatMap { it.sets })))
+            StatCol("訓練量KG", formatNumber(WeightUnit.KG.displayFromKg(Tonnage.session(actions.flatMap { it.sets }))))
         }
         LazyColumn(Modifier.weight(1f)) {
             itemsIndexed(actions, key = { _, action -> action.id }) { index, action ->

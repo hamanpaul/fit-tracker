@@ -7,12 +7,19 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import androidx.datastore.preferences.preferencesDataStoreFile
 import com.hamanpaul.healthintegrator.data.db.Converters
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.session.Locations
 import kotlinx.coroutines.flow.first
 
 private val Context.trainingPrefs by preferencesDataStore(name = "training_prefs")
+
+/** 改名前的版本會存 SMB 帳密與同步設定；功能已移除，升級後一併刪掉。 */
+fun deleteRemovedFeatureSettings(context: Context) {
+    context.deleteSharedPreferences("smb_secure")
+    listOf("smb_settings", "sync_state").forEach { context.preferencesDataStoreFile(it).delete() }
+}
 
 /** 重訓設定：顯示單位（預設 KG）、體重／MET（手填）、地點清單。 */
 class TrainingPrefs(context: Context) {
@@ -30,7 +37,7 @@ class TrainingPrefs(context: Context) {
     suspend fun bodyweightKg(): Double = get(BODYWEIGHT) ?: 0.0
     suspend fun setBodyweightKg(v: Double) = set(BODYWEIGHT, v)
 
-    suspend fun met(): Double = get(MET) ?: 5.0
+    suspend fun met(): Double = get(MET) ?: DEFAULT_MET
     suspend fun setMet(v: Double) = set(MET, v)
 
     suspend fun locations(): List<String> =
@@ -46,11 +53,12 @@ class TrainingPrefs(context: Context) {
         store.edit { prefs -> listOf(UNIT, BODYWEIGHT, MET, LOCATIONS).forEach { prefs.remove(it) } }
     }
 
-    private companion object {
-        val UNIT = stringPreferencesKey("weight_unit")
-        val BODYWEIGHT = doublePreferencesKey("bodyweight_kg")
-        val MET = doublePreferencesKey("met")
-        val LOCATIONS = stringPreferencesKey("locations")
-        val LIBRARY_VERSION = intPreferencesKey("exercise_library_version")
+    companion object {
+        const val DEFAULT_MET = 5.0
+        private val UNIT = stringPreferencesKey("weight_unit")
+        private val BODYWEIGHT = doublePreferencesKey("bodyweight_kg")
+        private val MET = doublePreferencesKey("met")
+        private val LOCATIONS = stringPreferencesKey("locations")
+        private val LIBRARY_VERSION = intPreferencesKey("exercise_library_version")
     }
 }

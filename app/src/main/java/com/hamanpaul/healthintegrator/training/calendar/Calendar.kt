@@ -2,6 +2,7 @@ package com.hamanpaul.healthintegrator.training.calendar
 
 import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutColor
+import com.hamanpaul.healthintegrator.training.model.title
 import java.time.Instant
 import java.time.LocalDate
 import java.time.YearMonth
@@ -19,7 +20,7 @@ object CalendarMapping {
         CalendarWorkout(
             id = w.id,
             date = w.localDate(zone),
-            subject = listOf(w.subject, w.name).firstOrNull { !it.isNullOrBlank() } ?: "(未命名)",
+            subject = w.title,
             color = WorkoutColor.fromKey(w.colorLabel),
         )
     }

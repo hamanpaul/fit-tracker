@@ -43,6 +43,9 @@ Options:
   -j, --jvm-fallback        Fallback to JVM tests if no emulator/device is connected.
   -h, --help                Show this help message.
 
+Only emulators are picked automatically: the tests uninstall the app and its training records.
+Set ANDROID_SERIAL=<serial> to run on any other connected device.
+
 Examples:
   ./scripts/testpilot.sh --dry-run
   ./scripts/testpilot.sh --recent 1
@@ -174,6 +177,32 @@ resolve_target_commit() {
     COMMIT_INFO="$(git log -n 1 --format="Hash: %H%nSubject: %s%nAuthor: %an <%ae>%nDate: %ad" "$TARGET_COMMIT")"
 }
 
+# 測試結束會移除 app 與裡面的訓練紀錄，所以只自動選模擬器；手機等其他裝置必須用 ANDROID_SERIAL 指定。
+find_device() {
+    local serials
+    serials="$("$ADB_BIN" devices 2>/dev/null | awk '$2 == "device" {print $1}')"
+    if [[ -n "${ANDROID_SERIAL:-}" ]]; then
+        grep -xF -- "$ANDROID_SERIAL" <<<"$serials" || true
+    else
+        grep -m 1 '^emulator-' <<<"$serials" || true
+    fi
+}
+
+# 沒有模擬器可用：退回 JVM 測試；dry-run 只顯示計畫；否則結束。
+no_emulator() {
+    if [[ "$JVM_FALLBACK" == true ]]; then
+        echo "[TestPilot] Warning: $1 Falling back to JVM tests."
+        RUN_MODE="jvm"
+    elif [[ "$DRY_RUN" == true ]]; then
+        echo "[TestPilot] Warning: $1"
+        RUN_MODE="connected"
+        DEVICE_SERIAL="none"
+    else
+        echo "ERROR: $1" >&2
+        exit 1
+    fi
+}
+
 ensure_device_ready() {
     setup_android_env
 
@@ -187,14 +216,16 @@ ensure_device_ready() {
         exit 1
     fi
 
-    local devices
-    devices="$("$ADB_BIN" devices 2>/dev/null | grep -v "List of devices attached" | grep "device$" || true)"
-
-    if [[ -n "$devices" ]]; then
-        DEVICE_SERIAL="$(echo "$devices" | head -n 1 | awk '{print $1}')"
+    DEVICE_SERIAL="$(find_device)"
+    if [[ -n "$DEVICE_SERIAL" ]]; then
         echo "[TestPilot] Connected device/emulator found: $DEVICE_SERIAL"
         RUN_MODE="connected"
         return 0
+    fi
+
+    if [[ -n "${ANDROID_SERIAL:-}" ]]; then
+        echo "ERROR: ANDROID_SERIAL device '$ANDROID_SERIAL' is not connected." >&2
+        exit 1
     fi
 
     if [[ "$SKIP_EMULATOR" == true ]]; then
@@ -209,26 +240,15 @@ ensure_device_ready() {
     fi
 
     if [[ -z "$EMULATOR_BIN" ]]; then
-        if [[ "$JVM_FALLBACK" == true ]]; then
-            echo "[TestPilot] Warning: emulator binary not found. Falling back to JVM tests."
-            RUN_MODE="jvm"
-            return 0
-        fi
-        echo "ERROR: Android emulator binary not found." >&2
-        exit 1
+        no_emulator "Android emulator binary not found."
+        return 0
     fi
 
     local avd_list
     avd_list="$("$EMULATOR_BIN" -list-avds 2>/dev/null || true)"
     if [[ -z "$avd_list" ]]; then
-        if [[ "$JVM_FALLBACK" == true ]]; then
-            echo "[TestPilot] No AVDs available to boot. Falling back to JVM tests."
-            RUN_MODE="jvm"
-            return 0
-        else
-            echo "ERROR: No Android Virtual Devices (AVDs) found to auto-launch." >&2
-            exit 1
-        fi
+        no_emulator "No Android Virtual Devices (AVDs) found to auto-launch."
+        return 0
     fi
 
     if [[ -z "$AVD_NAME" ]]; then
@@ -246,8 +266,6 @@ ensure_device_ready() {
     "$EMULATOR_BIN" -avd "$AVD_NAME" -no-snapshot-load -no-boot-anim >/dev/null 2>&1 &
     
     echo "[TestPilot] Waiting for emulator device to attach (timeout ${TIMEOUT}s)..."
-    "$ADB_BIN" wait-for-device
-
     local start_time elapsed boot_completed
     start_time=$(date +%s)
 
@@ -258,7 +276,11 @@ ensure_device_ready() {
             exit 1
         fi
 
-        boot_completed="$("$ADB_BIN" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r\n' || true)"
+        DEVICE_SERIAL="$(find_device)"
+        boot_completed=""
+        if [[ -n "$DEVICE_SERIAL" ]]; then
+            boot_completed="$("$ADB_BIN" -s "$DEVICE_SERIAL" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r\n' || true)"
+        fi
         if [[ "$boot_completed" == "1" ]]; then
             echo "[TestPilot] Emulator ready after ${elapsed}s."
             break
@@ -266,8 +288,6 @@ ensure_device_ready() {
         sleep 2
     done
 
-    devices="$("$ADB_BIN" devices 2>/dev/null | grep -v "List of devices attached" | grep "device$" || true)"
-    DEVICE_SERIAL="$(echo "$devices" | head -n 1 | awk '{print $1}')"
     RUN_MODE="connected"
 }
 
@@ -302,6 +322,11 @@ run_verification() {
         echo "  ${gradle_cmd[*]} ${gradle_args[*]}"
         echo "[TestPilot] Dry-run complete."
         exit 0
+    fi
+
+    # Gradle 預設會在每一台連線裝置上跑測試，這裡限定只用選到的那一台。
+    if [[ "$RUN_MODE" == "connected" ]]; then
+        export ANDROID_SERIAL="$DEVICE_SERIAL"
     fi
 
     echo "[TestPilot] Running: ${gradle_cmd[*]} ${gradle_args[*]}"
