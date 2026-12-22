@@ -32,7 +32,7 @@ TestPilot (`scripts/testpilot.sh`) 是用於自動化取得已合併 PR 之 Comm
 ./scripts/testpilot.sh --recent 1
 
 # 4. 指定 AVD 模擬器名稱與單一測試類別
-./scripts/testpilot.sh --avd mohot_play --test-class com.hamanpaul.healthintegrator.HealthPermissionsTest
+./scripts/testpilot.sh --avd mohot_play --test-class com.hamanpaul.healthintegrator.data.TrainingDaoTest
 
 # 5. 透過 Gradle Task 執行 Dry-run
 ./tools/android-gradle testpilot

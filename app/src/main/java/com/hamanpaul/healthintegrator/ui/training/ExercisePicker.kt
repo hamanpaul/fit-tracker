@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.OutlinedTextField
@@ -16,11 +17,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.history.ExerciseUsageAgg
@@ -30,14 +31,21 @@ import com.hamanpaul.healthintegrator.training.library.FamilyClassifier
 import com.hamanpaul.healthintegrator.training.library.MovementPattern
 import com.hamanpaul.healthintegrator.training.library.SuggestedExercises
 import com.hamanpaul.healthintegrator.training.model.Exercise
-import com.hamanpaul.healthintegrator.ui.training.components.ExerciseThumb
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.ui.training.components.ExerciseThumb
+import com.hamanpaul.healthintegrator.ui.training.components.Orange
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.time.ZoneId
 
-private enum class BrowseMode { FAMILY, PATTERN, HISTORY }
+private enum class BrowseMode(val label: String) { FAMILY("系"), PATTERN("型態"), HISTORY("歷史") }
 
+private class PickerData(
+    val all: List<Exercise> = emptyList(),
+    val used: List<Pair<UsedExercise, Exercise>> = emptyList(),
+    val seedCounts: Map<String, Int> = emptyMap(),
+)
+
+/** [libraryRevision] 變動代表動作庫剛寫入完成，需重新載入。 */
 @Composable
 fun ExercisePicker(
     repo: TrainingRepository,
@@ -45,172 +53,73 @@ fun ExercisePicker(
     unit: WeightUnit,
     onAdd: (Exercise) -> Unit,
     onDone: () -> Unit,
+    libraryRevision: Int = 0,
 ) {
-    var browseMode by remember { mutableStateOf(BrowseMode.FAMILY) }
+    var mode by remember { mutableStateOf(BrowseMode.FAMILY) }
     var query by remember { mutableStateOf("") }
-    var expandedFamily by remember { mutableStateOf<String?>(null) }
-    var familyItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
-    var searchItems by remember { mutableStateOf<List<Exercise>>(emptyList()) }
-    var allExercises by remember { mutableStateOf<List<Exercise>>(emptyList()) }
-    var selectedPattern by remember { mutableStateOf<MovementPattern?>(null) }
-    var seedCounts by remember { mutableStateOf(mapOf<String, Int>()) }
+    var found by remember { mutableStateOf<List<Exercise>>(emptyList()) }
+    var family by remember { mutableStateOf<String?>(null) }
+    var pattern by remember { mutableStateOf<MovementPattern?>(null) }
     var localAdds by remember { mutableStateOf(mapOf<String, Int>()) }
-    // 顯示值 = seed + 本地增量；兩者分開存，遲到的 seed 不會覆寫使用者點擊。
-    val addedCount = ExerciseUsageAgg.mergedCounts(seedCounts, localAdds)
-    var usedItems by remember { mutableStateOf<List<Pair<UsedExercise, Exercise>>>(emptyList()) }
-
-    LaunchedEffect(query) {
-        val normalized = query.trim()
-        searchItems = if (normalized.isEmpty()) emptyList()
-        else withContext(Dispatchers.IO) { repo.searchExercises(normalized) }
-    }
-    LaunchedEffect(expandedFamily) {
-        val f = expandedFamily ?: return@LaunchedEffect
-        familyItems = emptyList()
-        familyItems = withContext(Dispatchers.IO) { repo.exercisesByFamily(f) }
-    }
-    LaunchedEffect(Unit) {
-        allExercises = withContext(Dispatchers.IO) { repo.allExercises() }
-    }
-    LaunchedEffect(workoutId) {
-        seedCounts = withContext(Dispatchers.IO) {
-            ExerciseUsageAgg.actionCountsByExercise(repo.actionsForWorkout(workoutId))
-        }
-        usedItems = withContext(Dispatchers.IO) {
-            val usages = ExerciseUsageAgg.recentFirst(repo.finishedSets(), unit, ZoneId.systemDefault())
-            val byId = repo.exercisesByIds(usages.map { it.exerciseId }).associateBy { it.id }
-            usages.mapNotNull { u -> byId[u.exerciseId]?.let { ex -> u to ex } }
+    val data by produceState(PickerData(), workoutId, libraryRevision) {
+        value = withContext(Dispatchers.IO) {
+            val counts = ExerciseUsageAgg.actionCountsByExercise(repo.actionsForWorkout(workoutId))
+            PickerData(repo.allExercises(), repo.usedExercises(unit), counts)
         }
     }
-
-    val familySections = remember(expandedFamily, familyItems, usedItems) {
-        val family = expandedFamily
-        if (family == null) {
-            emptyList()
-        } else {
-            ExercisePickerCatalog.sectionsForFamily(
-                family = family,
-                exercises = familyItems,
-                recentExerciseIds = usedItems.map { it.first.exerciseId },
-                suggestedExerciseIds = SuggestedExercises.BY_FAMILY.getValue(family),
-            )
-        }
+    LaunchedEffect(query, libraryRevision) {
+        found = if (query.isBlank()) emptyList() else withContext(Dispatchers.IO) { repo.searchExercises(query) }
+    }
+    val added = ExerciseUsageAgg.mergedCounts(data.seedCounts, localAdds)
+    val sections = remember(family, data) {
+        family?.let { f ->
+            val recent = data.used.map { it.first.exerciseId }
+            ExercisePickerCatalog.sectionsForFamily(f, data.all, recent, SuggestedExercises.BY_FAMILY.getValue(f))
+        }.orEmpty()
+    }
+    val inPattern = remember(pattern, data) {
+        pattern?.let { p -> data.all.filter { MovementPattern.classify(it) == p } }.orEmpty()
     }
 
-    Column(Modifier.fillMaxWidth()) {
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            BrowseMode.entries.forEach { mode ->
-                val label = when (mode) {
-                    BrowseMode.FAMILY -> "系"
-                    BrowseMode.PATTERN -> "型態"
-                    BrowseMode.HISTORY -> "歷史"
-                }
-                FilterChip(
-                    selected = browseMode == mode,
-                    onClick = { browseMode = mode },
-                    label = { Text(label) },
-                    modifier = Modifier.padding(end = 4.dp),
-                )
+    fun LazyListScope.rows(prefix: String, exercises: List<Exercise>, subtitle: (Int) -> String? = { null }) {
+        items(exercises.size, key = { "$prefix-${exercises[it].id}" }) { i ->
+            val exercise = exercises[i]
+            ExercisePickRow(exercise, added[exercise.id] ?: 0, subtitle(i)) {
+                onAdd(exercise)
+                localAdds = localAdds + (exercise.id to (localAdds[exercise.id] ?: 0) + 1)
             }
-            Spacer(Modifier.weight(1f))
-            TextButton(onClick = onDone) { Text("完成") }
         }
+    }
 
+    Column {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Chips(BrowseMode.entries, mode, { it.label }) { mode = it }
+            Spacer(Modifier.weight(1f))
+            TextButton(onDone, Modifier.padding(end = 8.dp)) { Text("完成") }
+        }
         OutlinedTextField(
-            query, { query = it },
-            label = { Text("搜尋動作") },
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp),
+            query, { query = it }, Modifier.fillMaxWidth().padding(horizontal = 8.dp), label = { Text("搜尋動作") },
         )
-
         LazyColumn {
-            if (query.isNotBlank()) {
-                items(searchItems, key = { "search-${it.id}" }) { ex ->
-                    ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
-                        onAdd(ex)
-                        localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
+            when {
+                query.isNotBlank() -> rows("search", found)
+                mode == BrowseMode.FAMILY -> FamilyClassifier.ALL.forEach { f ->
+                    item {
+                        Text("$f 系", Modifier.fillMaxWidth().clickable { family = f.takeIf { family != f } }.padding(12.dp))
+                    }
+                    if (family == f) sections.forEach { section ->
+                        item("family-$f-${section.kind.name}") {
+                            Text(section.kind.label, Modifier.padding(horizontal = 20.dp, vertical = 6.dp), Orange)
+                        }
+                        rows("family-$f", section.exercises)
                     }
                 }
-            } else {
-                when (browseMode) {
-                    BrowseMode.FAMILY -> {
-                        FamilyClassifier.ALL.forEach { family ->
-                            item {
-                                Text(
-                                    "$family 系",
-                                    modifier = Modifier.fillMaxWidth()
-                                        .clickable {
-                                            expandedFamily = if (expandedFamily == family) null else family
-                                        }
-                                        .padding(12.dp),
-                                )
-                            }
-                            if (expandedFamily == family) {
-                                familySections.forEach { section ->
-                                    item(key = "family-$family-${section.kind.name}") {
-                                        Text(
-                                            section.kind.label,
-                                            color = Color(0xFFFF9800),
-                                            modifier = Modifier.fillMaxWidth()
-                                                .padding(horizontal = 20.dp, vertical = 6.dp),
-                                        )
-                                    }
-                                    items(section.exercises, key = { "family-$family-${it.id}" }) { ex ->
-                                        ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
-                                            onAdd(ex)
-                                            localAdds = localAdds +
-                                                (ex.id to ((localAdds[ex.id] ?: 0) + 1))
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-
-                    BrowseMode.PATTERN -> {
-                        item {
-                            Row(
-                                modifier = Modifier.fillMaxWidth()
-                                    .padding(horizontal = 8.dp, vertical = 4.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                            ) {
-                                MovementPattern.ALL.forEach { pattern ->
-                                    FilterChip(
-                                        selected = selectedPattern == pattern,
-                                        onClick = {
-                                            selectedPattern = if (selectedPattern == pattern) null else pattern
-                                        },
-                                        label = { Text(pattern.label) },
-                                        modifier = Modifier.padding(end = 4.dp),
-                                    )
-                                }
-                            }
-                        }
-                        val filtered = selectedPattern?.let { p ->
-                            allExercises.filter { MovementPattern.classify(it) == p }
-                        } ?: emptyList()
-                        items(filtered, key = { "pattern-${it.id}" }) { ex ->
-                            ExercisePickRow(ex, addedCount[ex.id] ?: 0) {
-                                onAdd(ex)
-                                localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
-                            }
-                        }
-                    }
-
-                    BrowseMode.HISTORY -> {
-                        items(usedItems, key = { it.first.exerciseId }) { (usage, ex) ->
-                            ExercisePickRow(
-                                ex,
-                                addedCount[ex.id] ?: 0,
-                                subtitle = "${usage.lastUsedDate} · ${usage.lastSummary}",
-                            ) {
-                                onAdd(ex)
-                                localAdds = localAdds + (ex.id to ((localAdds[ex.id] ?: 0) + 1))
-                            }
-                        }
-                    }
+                mode == BrowseMode.PATTERN -> {
+                    item { Chips(MovementPattern.ALL, pattern, { it.label }) { pattern = it.takeIf { pattern != it } } }
+                    rows("pattern", inPattern)
+                }
+                else -> rows("used", data.used.map { it.second }) { i ->
+                    data.used[i].first.let { "${it.lastUsedDate} · ${it.lastSummary}" }
                 }
             }
         }
@@ -218,19 +127,21 @@ fun ExercisePicker(
 }
 
 @Composable
-private fun ExercisePickRow(ex: Exercise, count: Int, subtitle: String? = null, onAdd: () -> Unit) {
-    Row(
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        ExerciseThumb(ex.id, 48.dp)
+private fun <T> Chips(options: List<T>, selected: T?, label: (T) -> String, onSelect: (T) -> Unit) {
+    Row(Modifier.padding(horizontal = 8.dp, vertical = 4.dp)) {
+        options.forEach { FilterChip(selected == it, { onSelect(it) }, { Text(label(it)) }, Modifier.padding(end = 4.dp)) }
+    }
+}
+
+@Composable
+private fun ExercisePickRow(exercise: Exercise, count: Int, subtitle: String?, onAdd: () -> Unit) {
+    Row(Modifier.padding(horizontal = 12.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+        ExerciseThumb(exercise.id, 48.dp)
         Column(Modifier.weight(1f).padding(start = 8.dp)) {
-            Text(ex.nameZh)
-            Text(ex.name, color = Color(0xFFFF9800))
-            if (subtitle != null) Text(subtitle, color = Color(0xFFFF9800))
+            Text(exercise.nameZh)
+            Text(exercise.name, color = Orange)
+            subtitle?.let { Text(it, color = Orange) }
         }
-        TextButton(onClick = onAdd) {
-            Text(if (count == 0) "＋" else "+$count")
-        }
+        TextButton(onAdd) { Text(if (count == 0) "＋" else "+$count") }
     }
 }

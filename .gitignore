@@ -14,7 +14,7 @@ captures/
 # Kotlin / JVM
 *.hprof
 
-# Secrets — never commit SMB creds / signing keys
+# Secrets — never commit signing keys
 secrets.properties
 *.jks
 *.keystore

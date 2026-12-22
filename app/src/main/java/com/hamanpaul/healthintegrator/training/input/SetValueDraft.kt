@@ -3,86 +3,51 @@ package com.hamanpaul.healthintegrator.training.input
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import java.math.BigDecimal
 
-data class ConfirmedSetValue(
-    val reps: Int,
-    val weightKg: Double,
-    val restSeconds: Int?,
-)
+data class ConfirmedSetValue(val reps: Int, val weightKg: Double, val restSeconds: Int?)
 
-/** String-backed per-set input state so transient user drafts never require eager parsing. */
-data class SetValueDraft(
-    val repsText: String,
-    val weightText: String,
-    val restText: String,
-) {
-    private val parsedReps: Int? get() = parseNonNegativeInt(repsText)
-    private val parsedWeight: Double? get() = parseNonNegativeDecimal(weightText)
-    private val parsedRest: Int? get() = parseNonNegativeInt(restText)
+/** 編輯中的文字草稿；輸入到一半的無效內容只標示錯誤，不會寫入。休息可留空（null），與 0 秒不同。 */
+data class SetValueDraft(val repsText: String, val weightText: String, val restText: String) {
+    private val reps: Int? get() = parseInt(repsText)
+    private val weight: Double? get() = parseDecimal(weightText)
+    private val rest: Int? get() = parseInt(restText)
 
-    val repsError: Boolean get() = parsedReps == null
-    val weightError: Boolean get() = parsedWeight == null
-    val restError: Boolean get() = restText.isNotEmpty() && parsedRest == null
+    val repsError: Boolean get() = reps == null
+    val weightError: Boolean get() = weight == null
+    val restError: Boolean get() = restText.isNotEmpty() && rest == null
     val isValid: Boolean get() = !repsError && !weightError && !restError
 
-    fun confirmed(unit: WeightUnit): ConfirmedSetValue? {
-        val reps = parsedReps ?: return null
-        val displayWeight = parsedWeight ?: return null
-        val rest = if (restText.isEmpty()) null else parsedRest ?: return null
-        return ConfirmedSetValue(
-            reps = reps,
-            weightKg = unit.toKg(displayWeight),
-            restSeconds = rest,
-        )
-    }
+    fun confirmed(unit: WeightUnit): ConfirmedSetValue? =
+        if (isValid) ConfirmedSetValue(reps!!, unit.toKg(weight!!), rest) else null
 
-    fun stepReps(delta: Int): SetValueDraft =
-        copy(repsText = stepInt(repsText, delta).toString())
+    fun stepReps(delta: Int): SetValueDraft = copy(repsText = stepInt(reps, delta))
+    fun stepRest(delta: Int): SetValueDraft = copy(restText = stepInt(rest, delta))
 
     fun stepWeight(delta: Double): SetValueDraft {
-        val base = parsedWeight ?: 0.0
-        val stepped = (base + delta).coerceAtLeast(0.0).let { if (it.isFinite()) it else base }
-        return copy(weightText = formatDecimal(stepped))
+        val base = weight ?: 0.0
+        return copy(weightText = format((base + delta).coerceAtLeast(0.0).takeIf { it.isFinite() } ?: base))
     }
 
-    fun stepRest(delta: Int): SetValueDraft =
-        copy(restText = stepInt(restText, delta).toString())
-
-    /** Re-express a valid display weight without resetting unrelated or invalid draft text. */
+    /** 換單位時只換算有效的重量，其餘草稿原樣保留。 */
     fun reexpressWeight(from: WeightUnit, to: WeightUnit): SetValueDraft {
-        if (from == to) return this
-        val displayWeight = parsedWeight ?: return this
-        return copy(weightText = formatDecimal(to.displayFromKg(from.toKg(displayWeight))))
+        val shown = weight
+        return if (from == to || shown == null) this else copy(weightText = format(to.displayFromKg(from.toKg(shown))))
     }
 
     companion object {
-        private val DECIMAL = Regex("(?:\\d+(?:\\.\\d*)?|\\.\\d+)")
+        private val DECIMAL = Regex("""\d+(\.\d*)?|\.\d+""")
 
-        fun fromInitial(
-            initialReps: Int,
-            initialWeightKg: Double,
-            initialRest: Int?,
-            unit: WeightUnit,
-        ): SetValueDraft = SetValueDraft(
-            repsText = initialReps.toString(),
-            weightText = formatDecimal(unit.displayFromKg(initialWeightKg)),
-            restText = initialRest?.toString().orEmpty(),
+        fun fromInitial(initialReps: Int, initialWeightKg: Double, initialRest: Int?, unit: WeightUnit) = SetValueDraft(
+            initialReps.toString(), format(unit.displayFromKg(initialWeightKg)), initialRest?.toString().orEmpty(),
         )
 
-        private fun parseNonNegativeInt(text: String): Int? =
-            text.takeIf { it.isNotEmpty() && it.all(Char::isDigit) }?.toIntOrNull()
+        private fun parseInt(text: String): Int? = text.takeIf { it.all(Char::isDigit) }?.toIntOrNull()
 
-        private fun parseNonNegativeDecimal(text: String): Double? =
-            text.takeIf(DECIMAL::matches)
-                ?.toDoubleOrNull()
-                ?.takeIf { it >= 0.0 && it.isFinite() }
+        private fun parseDecimal(text: String): Double? =
+            text.takeIf(DECIMAL::matches)?.toDoubleOrNull()?.takeIf { it.isFinite() }
 
-        private fun stepInt(text: String, delta: Int): Int {
-            val base = parseNonNegativeInt(text) ?: 0
-            return (base.toLong() + delta).coerceIn(0L, Int.MAX_VALUE.toLong()).toInt()
-        }
+        private fun stepInt(value: Int?, delta: Int): String =
+            ((value ?: 0).toLong() + delta).coerceIn(0L, Int.MAX_VALUE.toLong()).toString()
 
-        private fun formatDecimal(value: Double): String =
-            if (value.isFinite()) BigDecimal.valueOf(value).stripTrailingZeros().toPlainString()
-            else value.toString()
+        private fun format(value: Double): String = BigDecimal.valueOf(value).stripTrailingZeros().toPlainString()
     }
 }

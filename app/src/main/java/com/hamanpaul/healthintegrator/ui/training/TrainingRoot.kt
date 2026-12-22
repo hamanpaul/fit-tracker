@@ -23,24 +23,28 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import com.hamanpaul.healthintegrator.data.ExerciseSeeder
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
+import com.hamanpaul.healthintegrator.data.TrainingMutationResult.Applied
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
+import com.hamanpaul.healthintegrator.training.calendar.CalendarWorkout
+import com.hamanpaul.healthintegrator.training.calendar.localDate
 import com.hamanpaul.healthintegrator.training.library.ExerciseLibrary
 import com.hamanpaul.healthintegrator.training.model.Exercise
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.training.model.Workout
 import com.hamanpaul.healthintegrator.training.model.WorkoutColor
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import com.hamanpaul.healthintegrator.training.model.title
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.time.Instant
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
 
-private sealed interface Screen {
+internal sealed interface Screen {
     data object Calendar : Screen
     data class Day(val date: LocalDate) : Screen
     data class Create(val date: LocalDate) : Screen
@@ -48,417 +52,208 @@ private sealed interface Screen {
     data object Picker : Screen
     data class History(val exercise: Exercise) : Screen
     data object Settings : Screen
-    data object Edit : Screen
+    data class Edit(val actionId: Long, val set: WorkoutSet) : Screen
 }
 
-private data class EditingSetState(
-    val actionId: Long,
-    val set: WorkoutSet,
-)
+internal sealed interface Prompt {
+    data object EditWorkout : Prompt
+    data object DeleteWorkout : Prompt
+    data class DeleteAction(val actionId: Long) : Prompt
+    data class DeleteSet(val actionId: Long, val setId: Long) : Prompt
+}
 
-private data class SetOwner(
-    val actionId: Long,
-    val setId: Long,
-)
+/** 寫入結果對應到畫面：只有成功才刷新；失敗一律給通用訊息，不外露例外內容。 */
+fun <T> handleTrainingMutationResult(
+    result: TrainingMutationResult<T>,
+    onApplied: (T) -> Unit,
+    onFeedback: (String) -> Unit,
+) = when (result) {
+    is Applied -> onApplied(result.value)
+    TrainingMutationResult.NotFound -> onFeedback("找不到項目，請重新開啟後再試。")
+    TrainingMutationResult.FinishedWorkout -> onFeedback("此訓練已結束，無法修改動作或組數。")
+    is TrainingMutationResult.Failed -> onFeedback("操作失敗，請稍後再試。")
+}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TrainingRoot() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    val snackbarHostState = remember { SnackbarHostState() }
-    val repo = remember {
-        val db = DatabaseProvider.get(context)
-        TrainingRepository(db.exerciseDao(), db.workoutDao())
-    }
+    val snackbar = remember { SnackbarHostState() }
+    val db = remember { DatabaseProvider.get(context) }
+    val repo = remember { TrainingRepository(db.exerciseDao(), db.workoutDao()) }
     val prefs = remember { TrainingPrefs(context) }
 
     var unit by remember { mutableStateOf(WeightUnit.KG) }
     var screen by remember { mutableStateOf<Screen>(Screen.Calendar) }
+    var prompt by remember { mutableStateOf<Prompt?>(null) }
     var month by remember { mutableStateOf(YearMonth.now()) }
+    var entries by remember { mutableStateOf<Map<LocalDate, List<CalendarWorkout>>>(emptyMap()) }
     var refreshRevision by remember { mutableIntStateOf(0) }
+    var libraryRevision by remember { mutableIntStateOf(0) }
 
-    var workoutId by remember { mutableStateOf<Long?>(null) }
-    var startedAt by remember { mutableStateOf(0L) }
-    var finishedAt by remember { mutableStateOf<Long?>(null) }
-    var sessionName by remember { mutableStateOf("") }
-    var workoutColor by remember { mutableStateOf(WorkoutColor.DEFAULT) }
-    var scheduledDate by remember { mutableStateOf(LocalDate.now().toString()) }
-    var workoutDay by remember { mutableStateOf(LocalDate.now()) }
+    var workout by remember { mutableStateOf<Workout?>(null) }
     var editable by remember { mutableStateOf(true) }
-    var editingSet by remember { mutableStateOf<EditingSetState?>(null) }
     var expandedAction by remember { mutableStateOf<Long?>(null) }
-
-    var showMetadataEdit by remember { mutableStateOf(false) }
-    var showWorkoutDelete by remember { mutableStateOf(false) }
-    var pendingActionDelete by remember { mutableStateOf<Long?>(null) }
-    var pendingSetDelete by remember { mutableStateOf<SetOwner?>(null) }
 
     val navigateBack = {
         screen = when (val current = screen) {
-            is Screen.Day -> Screen.Calendar
             is Screen.Create -> Screen.Day(current.date)
-            is Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
-            is Screen.Settings -> if (workoutId != null) Screen.Detail else Screen.Calendar
+            Screen.Picker, is Screen.History, is Screen.Edit -> Screen.Detail
+            Screen.Settings -> if (workout != null) Screen.Detail else Screen.Calendar
             else -> Screen.Calendar
         }
     }
+    BackHandler(screen != Screen.Calendar, navigateBack)
 
-    BackHandler(enabled = screen !is Screen.Calendar) {
-        navigateBack()
-    }
+    suspend fun reloadCalendar() { entries = withContext(Dispatchers.IO) { repo.workoutsByDate() } }
 
     LaunchedEffect(Unit) {
-        val stored = prefs.exerciseLibraryVersion()
-        val reseed = ExerciseLibrary.shouldReseed(current = ExerciseLibrary.VERSION, stored = stored)
-        withContext(Dispatchers.IO) {
-            val seeder = ExerciseSeeder(context, DatabaseProvider.get(context).exerciseDao())
-            if (reseed) seeder.upsertAll() else seeder.seedIfEmpty()
-        }
-        if (reseed) prefs.setExerciseLibraryVersion(ExerciseLibrary.VERSION)
+        reloadCalendar()
         unit = prefs.weightUnit()
+        val reseed = ExerciseLibrary.shouldReseed(ExerciseLibrary.VERSION, prefs.exerciseLibraryVersion())
+        withContext(Dispatchers.IO) {
+            ExerciseSeeder(context, db.exerciseDao()).run { if (reseed) upsertAll() else seedIfEmpty() }
+        }
+        if (reseed) {
+            prefs.setExerciseLibraryVersion(ExerciseLibrary.VERSION)
+            repo.onLibraryChanged()
+            libraryRevision++
+        }
     }
 
-    fun consumeMutationResult(result: TrainingMutationResult<*>): Boolean {
-        var applied = false
-        if (result === TrainingMutationResult.FinishedWorkout) {
+    fun consume(result: TrainingMutationResult<*>): Boolean {
+        if (result == TrainingMutationResult.FinishedWorkout) {
             editable = false
-            editingSet = null
-            if (screen is Screen.Edit || screen is Screen.Picker) screen = Screen.Detail
+            if (screen is Screen.Edit || screen == Screen.Picker) screen = Screen.Detail
         }
         handleTrainingMutationResult(
-            result = result,
-            onApplied = {
-                refreshRevision += 1
-                applied = true
-            },
-            onFeedback = { message ->
-                scope.launch { snackbarHostState.showSnackbar(message) }
-            },
+            result,
+            onApplied = { refreshRevision++ },
+            onFeedback = { scope.launch { snackbar.showSnackbar(it) } },
         )
-        return applied
+        return result is Applied
     }
 
-    fun clearWorkoutState() {
-        workoutId = null
-        editingSet = null
-        expandedAction = null
-        showMetadataEdit = false
-        showWorkoutDelete = false
-        pendingActionDelete = null
-        pendingSetDelete = null
+    fun mutate(write: () -> TrainingMutationResult<*>, onApplied: suspend () -> Unit = {}) {
+        scope.launch {
+            val result = withContext(Dispatchers.IO) { write() }
+            prompt = null
+            if (consume(result)) onApplied()
+        }
     }
 
     fun openWorkout(id: Long) {
         scope.launch {
-            val workout = withContext(Dispatchers.IO) { repo.workoutById(id) }
-            if (workout == null) {
-                consumeMutationResult(TrainingMutationResult.NotFound)
-                return@launch
-            }
-            workoutId = id
-            startedAt = workout.startedAt
-            finishedAt = workout.finishedAt
-            sessionName = workout.subject ?: workout.name ?: "(未命名)"
-            workoutColor = WorkoutColor.fromKey(workout.colorLabel)
-            val fallbackDay = Instant.ofEpochMilli(workout.startedAt)
-                .atZone(ZoneId.systemDefault())
-                .toLocalDate()
-            workoutDay = workout.scheduledDate
-                ?.let { runCatching { LocalDate.parse(it) }.getOrNull() }
-                ?: fallbackDay
-            scheduledDate = workoutDay.toString()
-            editable = workout.finishedAt == null
-            editingSet = null
+            workout = withContext(Dispatchers.IO) { repo.workoutById(id) }
+            editable = workout?.finishedAt == null
             expandedAction = null
-            screen = Screen.Detail
+            if (workout == null) consume(TrainingMutationResult.NotFound) else screen = Screen.Detail
         }
     }
 
+    fun createWorkout(subject: String, color: WorkoutColor, date: LocalDate) {
+        scope.launch {
+            val id = withContext(Dispatchers.IO) {
+                repo.createWorkout(System.currentTimeMillis(), date.toString(), subject, color.key)
+            }
+            reloadCalendar()
+            openWorkout(id)
+        }
+    }
+
+    fun moveWorkout(id: Long, date: LocalDate) = mutate({
+        repo.workoutById(id)?.let {
+            val subject = it.subject ?: it.name ?: ""
+            repo.updateWorkoutMetadata(id, WorkoutMetadataUpdate(subject, it.colorLabel ?: "", date.toString()))
+        } ?: TrainingMutationResult.NotFound
+    }, ::reloadCalendar)
+
+    val title = when (val current = screen) {
+        Screen.Calendar -> "重訓"
+        is Screen.Day -> current.date.toString()
+        is Screen.Create -> current.date.toString()
+        else -> workout?.title.orEmpty().ifEmpty { "重訓" }
+    }
     Scaffold(
-        snackbarHost = { SnackbarHost(snackbarHostState) },
+        snackbarHost = { SnackbarHost(snackbar) },
         topBar = {
             TopAppBar(
-                title = {
-                    Text(
-                        when (val current = screen) {
-                            is Screen.Calendar -> "重訓"
-                            is Screen.Day -> current.date.toString()
-                            is Screen.Create -> current.date.toString()
-                            else -> sessionName.ifEmpty { "重訓" }
-                        },
-                    )
-                },
-                navigationIcon = {
-                    if (screen !is Screen.Calendar) {
-                        TextButton(onClick = navigateBack) { Text("←") }
-                    }
-                },
-                actions = { TextButton(onClick = { screen = Screen.Settings }) { Text("⚙") } },
+                title = { Text(title) },
+                navigationIcon = { if (screen != Screen.Calendar) TextButton(navigateBack) { Text("←") } },
+                actions = { TextButton({ screen = Screen.Settings }) { Text("⚙") } },
             )
         },
     ) { padding ->
         Box(Modifier.fillMaxSize().padding(padding)) {
-            when (val current = screen) {
-                Screen.Calendar -> CalendarHome(
-                    repo = repo,
-                    month = month,
-                    refreshRevision = refreshRevision,
-                    onPrevMonth = { month = month.minusMonths(1) },
-                    onNextMonth = { month = month.plusMonths(1) },
-                    onDay = { date -> screen = Screen.Day(date) },
-                    onMoveWorkout = { workoutIdToMove, targetDate ->
-                        scope.launch {
-                            val result = withContext(Dispatchers.IO) {
-                                val workout = repo.workoutById(workoutIdToMove)
-                                if (workout != null) {
-                                    repo.updateWorkoutMetadata(
-                                        workoutId = workoutIdToMove,
-                                        update = WorkoutMetadataUpdate(
-                                            subject = workout.subject ?: workout.name ?: "",
-                                            colorLabel = workout.colorLabel ?: "",
-                                            scheduledDate = targetDate.toString(),
-                                        )
-                                    )
-                                } else {
-                                    TrainingMutationResult.NotFound
-                                }
-                            }
-                            consumeMutationResult(result)
-                        }
+            val open = workout
+            val current = screen
+            when {
+                current is Screen.Day -> DayView(
+                    current.date, entries[current.date].orEmpty(), { screen = Screen.Create(current.date) }, ::openWorkout,
+                )
+                current is Screen.Create -> CreateWorkout(current.date, ::createWorkout)
+                current is Screen.History -> ExerciseHistoryScreen(repo, unit, current.exercise)
+                current == Screen.Settings -> SettingsScreen(prefs, unit, { unit = it })
+                current == Screen.Detail && open != null -> SessionDetailScreen(
+                    repo, unit, open, editable, refreshRevision, expandedAction,
+                    onToggle = { expandedAction = if (expandedAction == it) null else it },
+                    onNavigate = {
+                        if (it == Screen.Calendar) workout = null
+                        screen = it
                     },
+                    onPrompt = { prompt = it },
+                    onMutationResult = ::consume,
                 )
-                is Screen.Day -> DayView(
-                    repo = repo,
-                    date = current.date,
-                    refreshRevision = refreshRevision,
-                    onCreate = { date -> screen = Screen.Create(date) },
-                    onOpen = { id -> openWorkout(id) },
+                current == Screen.Picker && open != null -> ExercisePicker(
+                    repo, open.id, unit,
+                    onAdd = { mutate({ repo.addAction(open.id, it.id) }) },
+                    onDone = { screen = Screen.Detail },
+                    libraryRevision = libraryRevision,
                 )
-                is Screen.Create -> CreateWorkout(current.date) { subject, color, date ->
-                    scope.launch {
-                        val now = System.currentTimeMillis()
-                        val id = withContext(Dispatchers.IO) {
-                            repo.createWorkout(
-                                startedAt = now,
-                                scheduledDate = date.toString(),
-                                subject = subject,
-                                colorLabel = color.key,
-                            )
-                        }
-                        workoutId = id
-                        startedAt = now
-                        finishedAt = null
-                        sessionName = subject
-                        workoutColor = color
-                        scheduledDate = date.toString()
-                        workoutDay = date
-                        editable = true
-                        consumeMutationResult(TrainingMutationResult.Applied(id))
-                        screen = Screen.Detail
-                    }
-                }
-                Screen.Detail -> {
-                    val id = workoutId
-                    if (id == null) {
-                        LaunchedEffect(Unit) { screen = Screen.Calendar }
-                    } else {
-                        SessionDetailScreen(
-                            repo = repo,
-                            unit = unit,
-                            workoutId = id,
-                            startedAt = startedAt,
-                            finishedAt = finishedAt,
-                            name = sessionName,
-                            editable = editable,
-                            refreshRevision = refreshRevision,
-                            expanded = expandedAction,
-                            onToggle = { actionId ->
-                                expandedAction = if (expandedAction == actionId) null else actionId
-                            },
-                            onPickExercise = { if (editable) screen = Screen.Picker },
-                            onHistory = { exercise -> screen = Screen.History(exercise) },
-                            onEditWorkout = { showMetadataEdit = true },
-                            onDeleteWorkout = { showWorkoutDelete = true },
-                            onDeleteAction = { actionId ->
-                                if (editable) pendingActionDelete = actionId
-                            },
-                            onDeleteSet = { actionId, setId ->
-                                if (editable) pendingSetDelete = SetOwner(actionId, setId)
-                            },
-                            onFinish = {
-                                clearWorkoutState()
-                                screen = Screen.Calendar
-                            },
-                            onEditSet = { action, set ->
-                                if (editable) {
-                                    editingSet = EditingSetState(action.id, set)
-                                    screen = Screen.Edit
-                                }
-                            },
-                            onMutationResult = ::consumeMutationResult,
-                        )
-                    }
-                }
-                Screen.Picker -> {
-                    val id = workoutId
-                    if (id == null || !editable) {
-                        LaunchedEffect(Unit) { screen = Screen.Calendar }
-                    } else {
-                        ExercisePicker(
-                            repo = repo,
-                            workoutId = id,
-                            unit = unit,
-                            onAdd = { exercise ->
-                                scope.launch {
-                                    val result = withContext(Dispatchers.IO) {
-                                        repo.addAction(id, exercise.id)
-                                    }
-                                    consumeMutationResult(result)
-                                }
-                            },
-                            onDone = { screen = Screen.Detail },
-                        )
-                    }
-                }
-                is Screen.History -> ExerciseHistoryScreen(repo, unit, current.exercise)
-                Screen.Settings -> SettingsScreen(
-                    prefs = prefs,
-                    unit = unit,
-                    onUnit = { unit = it },
-                )
-                Screen.Edit -> {
-                    val owner = editingSet
-                    val id = workoutId
-                    if (owner != null && id != null && editable) {
-                        EditValue(
-                            initialReps = owner.set.reps,
-                            initialWeightKg = owner.set.weightKg,
-                            initialRest = owner.set.restSeconds,
-                            initialFatigue = owner.set.fatigue,
-                            unit = unit,
-                            onConfirm = { reps, weightKg, rest, fatigue ->
-                                scope.launch {
-                                    val result = withContext(Dispatchers.IO) {
-                                        repo.updateSet(
-                                            workoutId = id,
-                                            actionId = owner.actionId,
-                                            setId = owner.set.id,
-                                            reps = reps,
-                                            weightKg = weightKg,
-                                            restSeconds = rest,
-                                            fatigue = fatigue,
-                                        )
-                                    }
-                                    if (consumeMutationResult(result)) {
-                                        editingSet = null
-                                        screen = Screen.Detail
-                                    }
-                                }
-                            },
-                            onCancel = {
-                                editingSet = null
-                                screen = Screen.Detail
-                            },
-                        )
-                    } else {
-                        LaunchedEffect(Unit) {
-                            editingSet = null
+                current is Screen.Edit && open != null -> EditValue(
+                    current.set.reps, current.set.weightKg, current.set.restSeconds, current.set.fatigue, unit,
+                    onConfirm = { reps, kg, rest, fatigue ->
+                        mutate({ repo.updateSet(open.id, current.actionId, current.set.id, reps, kg, rest, fatigue) }) {
                             screen = Screen.Detail
                         }
-                    }
-                }
+                    },
+                    onCancel = { screen = Screen.Detail },
+                )
+                else -> CalendarHome(entries, month, { month = it }, { screen = Screen.Day(it) }, ::moveWorkout)
             }
         }
     }
 
-    if (showMetadataEdit) {
-        val id = workoutId
-        if (id != null) {
-            WorkoutMetadataDialog(
-                initialSubject = sessionName,
-                initialColor = workoutColor,
-                initialScheduledDate = scheduledDate,
-                onDismiss = { showMetadataEdit = false },
-                onConfirm = { update: WorkoutMetadataUpdate ->
-                    scope.launch {
-                        val result = withContext(Dispatchers.IO) {
-                            repo.updateWorkoutMetadata(id, update)
-                        }
-                        showMetadataEdit = false
-                        if (consumeMutationResult(result)) {
-                            sessionName = update.subject
-                            workoutColor = WorkoutColor.fromKey(update.colorLabel)
-                            scheduledDate = update.scheduledDate
-                            workoutDay = LocalDate.parse(update.scheduledDate)
-                        }
-                    }
-                },
-            )
+    val open = workout ?: return
+    val dismiss = { prompt = null }
+    when (val asked = prompt) {
+        null -> Unit
+        Prompt.EditWorkout -> WorkoutMetadataDialog(
+            open.title, WorkoutColor.fromKey(open.colorLabel), open.localDate(ZoneId.systemDefault()).toString(), dismiss,
+        ) { update ->
+            mutate({ repo.updateWorkoutMetadata(open.id, update) }) {
+                workout = open.copy(
+                    name = update.subject, subject = update.subject,
+                    colorLabel = update.colorLabel, scheduledDate = update.scheduledDate,
+                )
+                reloadCalendar()
+            }
         }
-    }
-
-    if (showWorkoutDelete) {
-        val id = workoutId
-        if (id != null) {
-            WorkoutDeleteDialog(
-                onDismiss = { showWorkoutDelete = false },
-                onConfirm = {
-                    scope.launch {
-                        val returnDay = workoutDay
-                        val result = withContext(Dispatchers.IO) { repo.deleteWorkout(id) }
-                        showWorkoutDelete = false
-                        if (consumeMutationResult(result)) {
-                            clearWorkoutState()
-                            screen = Screen.Day(returnDay)
-                        }
-                    }
-                },
-            )
+        Prompt.DeleteWorkout -> WorkoutDeleteDialog(dismiss) {
+            mutate({ repo.deleteWorkout(open.id) }) {
+                reloadCalendar()
+                workout = null
+                screen = Screen.Day(open.localDate(ZoneId.systemDefault()))
+            }
         }
-    }
-
-    pendingActionDelete?.let { actionId ->
-        TrainingDeleteDialog(
-            target = TrainingDeleteTarget.ACTION,
-            onDismiss = { pendingActionDelete = null },
-            onConfirm = {
-                val id = workoutId
-                if (id == null) {
-                    pendingActionDelete = null
-                } else {
-                    scope.launch {
-                        val result = withContext(Dispatchers.IO) {
-                            repo.deleteAction(id, actionId)
-                        }
-                        pendingActionDelete = null
-                        if (consumeMutationResult(result) && expandedAction == actionId) {
-                            expandedAction = null
-                        }
-                    }
-                }
-            },
-        )
-    }
-
-    pendingSetDelete?.let { owner ->
-        TrainingDeleteDialog(
-            target = TrainingDeleteTarget.SET,
-            onDismiss = { pendingSetDelete = null },
-            onConfirm = {
-                val id = workoutId
-                if (id == null) {
-                    pendingSetDelete = null
-                } else {
-                    scope.launch {
-                        val result = withContext(Dispatchers.IO) {
-                            repo.deleteSet(id, owner.actionId, owner.setId)
-                        }
-                        pendingSetDelete = null
-                        consumeMutationResult(result)
-                    }
-                }
-            },
-        )
+        is Prompt.DeleteAction -> TrainingDeleteDialog(TrainingDeleteTarget.ACTION, dismiss) {
+            mutate({ repo.deleteAction(open.id, asked.actionId) }) {
+                if (expandedAction == asked.actionId) expandedAction = null
+            }
+        }
+        is Prompt.DeleteSet -> TrainingDeleteDialog(TrainingDeleteTarget.SET, dismiss) {
+            mutate({ repo.deleteSet(open.id, asked.actionId, asked.setId) })
+        }
     }
 }

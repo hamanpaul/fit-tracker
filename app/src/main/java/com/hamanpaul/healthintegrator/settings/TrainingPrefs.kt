@@ -1,71 +1,56 @@
 package com.hamanpaul.healthintegrator.settings
 
 import android.content.Context
+import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.doublePreferencesKey
-import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.hamanpaul.healthintegrator.data.db.Converters
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.session.Locations
 import kotlinx.coroutines.flow.first
-import kotlinx.serialization.builtins.ListSerializer
-import kotlinx.serialization.builtins.serializer
-import kotlinx.serialization.json.Json
 
 private val Context.trainingPrefs by preferencesDataStore(name = "training_prefs")
 
-/** 重訓設定：顯示單位（預設 KG）、體重/MET、地點清單。 */
-class TrainingPrefs(private val context: Context) {
-    private val kUnit = stringPreferencesKey("weight_unit")
-    private val kBodyweight = doublePreferencesKey("bodyweight_kg")
-    private val kMet = doublePreferencesKey("met")
-    private val kLocations = stringPreferencesKey("locations")
-    private val kLibraryVersion = intPreferencesKey("exercise_library_version")
-    private val locJson = Json
-    private val locSer = ListSerializer(String.serializer())
+/** 重訓設定：顯示單位（預設 KG）、體重／MET（手填）、地點清單。 */
+class TrainingPrefs(context: Context) {
+    private val store = context.applicationContext.trainingPrefs
+    private val lists = Converters()
+
+    private suspend fun <T> get(key: Preferences.Key<T>): T? = store.data.first()[key]
+    private suspend fun <T> set(key: Preferences.Key<T>, value: T) { store.edit { it[key] = value } }
 
     suspend fun weightUnit(): WeightUnit =
-        context.trainingPrefs.data.first()[kUnit]
-            ?.let { runCatching { WeightUnit.valueOf(it) }.getOrNull() } ?: WeightUnit.KG
+        get(UNIT).let { name -> WeightUnit.entries.firstOrNull { it.name == name } } ?: WeightUnit.KG
+    suspend fun setWeightUnit(u: WeightUnit) = set(UNIT, u.name)
 
-    suspend fun setWeightUnit(u: WeightUnit) {
-        context.trainingPrefs.edit { it[kUnit] = u.name }
-    }
+    /** 體重(kg)，未設定回 0.0。 */
+    suspend fun bodyweightKg(): Double = get(BODYWEIGHT) ?: 0.0
+    suspend fun setBodyweightKg(v: Double) = set(BODYWEIGHT, v)
 
-    /** 體重(kg)。未設定回 0.0（手填為主；日後可由 Health Connect 撈）。 */
-    suspend fun bodyweightKg(): Double = context.trainingPrefs.data.first()[kBodyweight] ?: 0.0
-    suspend fun setBodyweightKg(v: Double) { context.trainingPrefs.edit { it[kBodyweight] = v } }
+    suspend fun met(): Double = get(MET) ?: 5.0
+    suspend fun setMet(v: Double) = set(MET, v)
 
-    /** MET 值（算 KCAL 用），預設 5.0。 */
-    suspend fun met(): Double = context.trainingPrefs.data.first()[kMet] ?: 5.0
-    suspend fun setMet(v: Double) { context.trainingPrefs.edit { it[kMet] = v } }
-
-    /** 地點清單，未設定回 Locations.DEFAULTS。 */
     suspend fun locations(): List<String> =
-        context.trainingPrefs.data.first()[kLocations]
-            ?.let { runCatching { locJson.decodeFromString(locSer, it) }.getOrNull() }
-            ?: Locations.DEFAULTS
+        get(LOCATIONS)?.let { runCatching { lists.toList(it) }.getOrNull() } ?: Locations.DEFAULTS
+    suspend fun setLocations(list: List<String>) = set(LOCATIONS, lists.fromList(list))
 
-    suspend fun setLocations(list: List<String>) {
-        context.trainingPrefs.edit { it[kLocations] = locJson.encodeToString(locSer, list) }
-    }
+    /** 已 seed 進 Room 的動作庫版本；未設定回 0。 */
+    suspend fun exerciseLibraryVersion(): Int = get(LIBRARY_VERSION) ?: 0
+    suspend fun setExerciseLibraryVersion(v: Int) = set(LIBRARY_VERSION, v)
 
-    /** 重設使用者可調整的訓練設定，但保留動作庫版本，避免非預期 re-seed。 */
+    /** 重設使用者設定，但保留動作庫版本，避免非預期 re-seed。 */
     suspend fun resetUserPreferences() {
-        context.trainingPrefs.edit {
-            it.remove(kUnit)
-            it.remove(kBodyweight)
-            it.remove(kMet)
-            it.remove(kLocations)
-        }
+        store.edit { prefs -> listOf(UNIT, BODYWEIGHT, MET, LOCATIONS).forEach { prefs.remove(it) } }
     }
 
-    /** 已 seed 進 Room 的動作庫版本；未設定回 0（首次安裝或升級自無此機制的舊版）。 */
-    suspend fun exerciseLibraryVersion(): Int =
-        context.trainingPrefs.data.first()[kLibraryVersion] ?: 0
-
-    suspend fun setExerciseLibraryVersion(v: Int) {
-        context.trainingPrefs.edit { it[kLibraryVersion] = v }
+    private companion object {
+        val UNIT = stringPreferencesKey("weight_unit")
+        val BODYWEIGHT = doublePreferencesKey("bodyweight_kg")
+        val MET = doublePreferencesKey("met")
+        val LOCATIONS = stringPreferencesKey("locations")
+        val LIBRARY_VERSION = intPreferencesKey("exercise_library_version")
     }
 }

@@ -4,12 +4,10 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -20,18 +18,15 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
-import com.hamanpaul.healthintegrator.health.HealthPermissions
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import com.hamanpaul.healthintegrator.training.model.formatNumber
 import com.hamanpaul.healthintegrator.training.session.Locations
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
-
-private fun fmt(d: Double): String = if (d == d.toLong().toDouble()) d.toLong().toString() else d.toString()
 
 @Composable
 fun SettingsScreen(
@@ -41,117 +36,97 @@ fun SettingsScreen(
     resetPreferences: suspend () -> Unit = { prefs.resetUserPreferences() },
 ) {
     val scope = rememberCoroutineScope()
-    var bw by remember { mutableStateOf("") }
+    var bodyweight by remember { mutableStateOf("") }
     var met by remember { mutableStateOf("") }
     var locations by remember { mutableStateOf(listOf<String>()) }
-    var newLoc by remember { mutableStateOf("") }
-    var renamingLocation by remember { mutableStateOf<String?>(null) }
+    var newLocation by remember { mutableStateOf("") }
+    var renaming by remember { mutableStateOf<String?>(null) }
     var showReset by remember { mutableStateOf(false) }
     var feedback by remember { mutableStateOf<String?>(null) }
 
-    suspend fun reloadPreferences() {
-        bw = prefs.bodyweightKg().let { if (it == 0.0) "" else fmt(it) }
-        met = fmt(prefs.met())
+    suspend fun reload() {
+        bodyweight = prefs.bodyweightKg().let { if (it == 0.0) "" else formatNumber(it) }
+        met = formatNumber(prefs.met())
         locations = prefs.locations()
     }
 
-    LaunchedEffect(Unit) {
-        reloadPreferences()
+    fun updateLocations(updated: List<String>) {
+        if (updated == locations) return
+        locations = updated
+        scope.launch { prefs.setLocations(updated) }
     }
+
+    LaunchedEffect(Unit) { reload() }
 
     Column(
         Modifier.fillMaxSize().padding(16.dp).verticalScroll(rememberScrollState()),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        Arrangement.spacedBy(12.dp),
     ) {
-        Text(HealthPermissions.getBodyweightSummaryDescription())
-        OutlinedTextField(
-            bw,
-            { bw = it; it.toDoubleOrNull()?.let { v -> scope.launch { prefs.setBodyweightKg(v) } } },
-            label = { Text("體重(kg)") },
-            modifier = Modifier.testTag("training-settings-bodyweight"),
-        )
-        OutlinedTextField(
-            met,
-            { met = it; it.toDoubleOrNull()?.let { v -> scope.launch { prefs.setMet(v) } } },
-            label = { Text("MET") },
-            modifier = Modifier.testTag("training-settings-met"),
-        )
+        Text("手填摘要（算 KCAL 用）")
+        NumberField("體重(kg)", "training-settings-bodyweight", bodyweight, { bodyweight = it }, prefs::setBodyweightKg)
+        NumberField("MET", "training-settings-met", met, { met = it }, prefs::setMet)
         Text("單位")
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             WeightUnit.entries.forEach { u ->
-                Button(onClick = { scope.launch { prefs.setWeightUnit(u) }; onUnit(u) }, enabled = unit != u) {
-                    Text(u.label)
-                }
+                Button({ scope.launch { prefs.setWeightUnit(u) }; onUnit(u) }, enabled = unit != u) { Text(u.label) }
             }
         }
         Text("地點")
-        locations.forEach { loc ->
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                Text(loc)
-                Row {
-                    TextButton(onClick = { renamingLocation = loc }) { Text("改名") }
-                    TextButton(onClick = {
-                        val updated = Locations.remove(locations, loc)
-                        if (updated != locations) {
-                            locations = updated
-                            scope.launch { prefs.setLocations(updated) }
-                        }
-                    }) { Text("刪除") }
-                }
+        locations.forEach { location ->
+            Row {
+                Text(location, Modifier.weight(1f))
+                TextButton({ renaming = location }) { Text("改名") }
+                TextButton({ updateLocations(Locations.remove(locations, location)) }) { Text("刪除") }
             }
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedTextField(newLoc, { newLoc = it }, label = { Text("新增地點") }, modifier = Modifier.weight(1f))
-            Button(onClick = {
-                val updated = Locations.add(locations, newLoc)
-                if (updated != locations) {
-                    locations = updated
-                    newLoc = ""
-                    scope.launch { prefs.setLocations(updated) }
-                }
+            OutlinedTextField(newLocation, { newLocation = it }, Modifier.weight(1f), label = { Text("新增地點") })
+            Button({
+                val updated = Locations.add(locations, newLocation)
+                if (updated != locations) newLocation = ""
+                updateLocations(updated)
             }) { Text("加") }
         }
-        TextButton(
-            onClick = { showReset = true },
-            modifier = Modifier.testTag("training-prefs-reset"),
-        ) { Text("重設訓練偏好") }
-        feedback?.let {
-            Text(it, modifier = Modifier.testTag("training-settings-feedback"))
-        }
+        TextButton({ showReset = true }, Modifier.testTag("training-prefs-reset")) { Text("重設訓練偏好") }
+        feedback?.let { Text(it, Modifier.testTag("training-settings-feedback")) }
     }
 
-    renamingLocation?.let { location ->
-        LocationRenameDialog(
-            locations = locations,
-            location = location,
-            onDismiss = { renamingLocation = null },
-            onConfirm = { updated ->
-                renamingLocation = null
-                locations = updated
-                scope.launch { prefs.setLocations(updated) }
-            },
-        )
+    renaming?.let { location ->
+        LocationRenameDialog(locations, location, onDismiss = { renaming = null }) { updated ->
+            renaming = null
+            updateLocations(updated)
+        }
     }
 
     if (showReset) {
-        TrainingPreferencesResetDialog(
-            onDismiss = { showReset = false },
-            onConfirm = {
-                scope.launch {
-                    try {
-                        resetPreferences()
-                        reloadPreferences()
-                        onUnit(WeightUnit.KG)
-                        feedback = null
-                        showReset = false
-                    } catch (cause: CancellationException) {
-                        throw cause
-                    } catch (_: Exception) {
-                        feedback = "重設失敗，請稍後再試。"
-                        showReset = false
-                    }
+        TrainingPreferencesResetDialog(onDismiss = { showReset = false }) {
+            scope.launch {
+                feedback = try {
+                    resetPreferences()
+                    reload()
+                    onUnit(WeightUnit.KG)
+                    null
+                } catch (cause: CancellationException) {
+                    throw cause
+                } catch (_: Exception) {
+                    "重設失敗，請稍後再試。"
                 }
-            },
-        )
+                showReset = false
+            }
+        }
     }
+}
+
+/** 每次輸入都更新文字，但只有能解析成數字時才存檔。 */
+@Composable
+private fun NumberField(
+    label: String, tag: String, value: String, onText: (String) -> Unit, save: suspend (Double) -> Unit,
+) {
+    val scope = rememberCoroutineScope()
+    OutlinedTextField(
+        value,
+        { text -> onText(text); text.toDoubleOrNull()?.let { scope.launch { save(it) } } },
+        Modifier.testTag(tag),
+        label = { Text(label) },
+    )
 }
