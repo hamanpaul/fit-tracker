@@ -11,10 +11,10 @@ App 改名後 MUST 沿用原本的 applicationId `com.hamanpaul.healthintegrator
 - **AND** Room identity hash 與升級前相同，不觸發 destructive migration
 
 ### Requirement: Cached reads never serve stale data
-月曆、動作庫與「歷史」清單 MAY 快取於記憶體，但任何成功寫入後的下一次讀取 MUST 反映資料庫最新內容。
+月曆、動作庫、訓練詳情、參數回顧與「歷史」清單 MAY 快取於記憶體，但任何成功寫入後的下一次讀取 MUST 反映資料庫最新內容。
 
 #### Scenario: 寫入後讀取
-- **WHEN** 建立、改期、結束或刪除 workout 後再次讀取月曆或歷史清單
+- **WHEN** 任何 workout、動作或組數的寫入成功後，再次讀取月曆、訓練詳情、參數回顧或歷史清單
 - **THEN** 結果與直接查詢資料庫一致
 
 #### Scenario: 記憶體搜尋與 SQL 搜尋一致

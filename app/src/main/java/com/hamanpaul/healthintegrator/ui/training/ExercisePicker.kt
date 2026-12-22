@@ -41,6 +41,7 @@ private enum class BrowseMode(val label: String) { FAMILY("系"), PATTERN("型�
 
 private class PickerData(
     val all: List<Exercise> = emptyList(),
+    val byFamily: Map<String, List<Exercise>> = emptyMap(),
     val used: List<Pair<UsedExercise, Exercise>> = emptyList(),
     val seedCounts: Map<String, Int> = emptyMap(),
 )
@@ -48,12 +49,8 @@ private class PickerData(
 /** [libraryRevision] 變動代表動作庫剛寫入完成，需重新載入。 */
 @Composable
 fun ExercisePicker(
-    repo: TrainingRepository,
-    workoutId: Long,
-    unit: WeightUnit,
-    onAdd: (Exercise) -> Unit,
-    onDone: () -> Unit,
-    libraryRevision: Int = 0,
+    repo: TrainingRepository, workoutId: Long, unit: WeightUnit,
+    onAdd: (Exercise) -> Unit, onDone: () -> Unit, libraryRevision: Int = 0,
 ) {
     var mode by remember { mutableStateOf(BrowseMode.FAMILY) }
     var query by remember { mutableStateOf("") }
@@ -64,7 +61,7 @@ fun ExercisePicker(
     val data by produceState(PickerData(), workoutId, libraryRevision) {
         value = withContext(Dispatchers.IO) {
             val counts = ExerciseUsageAgg.actionCountsByExercise(repo.actionsForWorkout(workoutId))
-            PickerData(repo.allExercises(), repo.usedExercises(unit), counts)
+            PickerData(repo.allExercises(), repo.exercisesByFamily(), repo.usedExercises(unit), counts)
         }
     }
     LaunchedEffect(query, libraryRevision) {
@@ -74,7 +71,7 @@ fun ExercisePicker(
     val sections = remember(family, data) {
         family?.let { f ->
             val recent = data.used.map { it.first.exerciseId }
-            ExercisePickerCatalog.sectionsForFamily(f, data.all, recent, SuggestedExercises.BY_FAMILY.getValue(f))
+            ExercisePickerCatalog.sectionsForFamily(f, data.byFamily[f].orEmpty(), recent, SuggestedExercises.BY_FAMILY.getValue(f))
         }.orEmpty()
     }
     val inPattern = remember(pattern, data) {
