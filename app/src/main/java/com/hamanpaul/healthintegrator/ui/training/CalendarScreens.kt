@@ -39,10 +39,7 @@ class CalendarHome(
     private var dragEnabled = false
         set(value) { field = value; render() }
 
-    init {
-        orientation = VERTICAL
-        render()
-    }
+    init { orientation = VERTICAL; render() }
 
     private fun render() {
         removeAllViews()
@@ -89,8 +86,7 @@ class CalendarHome(
             background = rounded(fill, 2)
             gravity = Gravity.CENTER
             pad(2, 1)
-            maxLines = 1
-            ellipsize = TextUtils.TruncateAt.END
+            maxLines = 1; ellipsize = TextUtils.TruncateAt.END
             if (dragEnabled) {
                 setOnClickListener { onTap() }
                 setOnLongClickListener { startDragAndDrop(null, View.DragShadowBuilder(it), workout, 0) }
@@ -104,10 +100,7 @@ fun ViewGroup.dayView(date: LocalDate, workouts: List<CalendarWorkout>, onCreate
         pad(12, 12)
         text(date.toString(), Type.TITLE)
         if (workouts.isEmpty()) {
-            text("這天還沒有訓練，按 ＋ 新增").apply {
-                gravity = Gravity.CENTER
-                layoutParams = LinearLayout.LayoutParams(MATCH, MATCH)
-            }
+            text("這天還沒有訓練，按 ＋ 新增", width = MATCH, weight = 1f).gravity = Gravity.CENTER
         } else scroll {
             workouts.forEach { workout ->
                 row {
@@ -122,8 +115,7 @@ fun ViewGroup.dayView(date: LocalDate, workouts: List<CalendarWorkout>, onCreate
     text("＋", color = 0xFF21005D.toInt()).apply {
         layoutParams = FrameLayout.LayoutParams(56.dp, 56.dp, Gravity.BOTTOM or Gravity.END)
         margin(right = 16, bottom = 16)
-        gravity = Gravity.CENTER
-        elevation = 6.dp.toFloat()
+        gravity = Gravity.CENTER; elevation = 6.dp.toFloat()
         onTap(rounded(0xFFEADDFF.toInt(), 16), rounded(Color.WHITE, 16), onCreate)
     }
 }

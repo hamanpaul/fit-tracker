@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator.ui.training
 
 import android.content.Context
+import android.view.View
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.Applied
@@ -81,6 +82,19 @@ class TrainingFlowTest {
         waitForText("訓練已在其他流程結束")
         compose.onNodeWithText("＋ 動作").assertDoesNotExist()
         compose.onNodeWithTag("action-delete-header").assertDoesNotExist()
+    }
+
+    /** 詳情頁離開畫面時會釋放元件，回來要完整重建並保持展開。 */
+    @Test fun returning_from_the_picker_restores_the_expanded_card() = withOpenWorkout("來回切換") { _, _ ->
+        val header = compose.onNodeWithTag("action-delete-header").view.parent as View
+        compose.runOnIdle { header.performClick() }
+        compose.onNodeWithTag("training-action-add-set").performClick()
+        waitForText("Warm-Up")
+        compose.onNodeWithText("＋ 動作").performClick()
+        compose.onNodeWithText("完成").performClick()
+        compose.onNodeWithText("Warm-Up").assertExists()
+        compose.onNodeWithTag("training-action-add-set").assertExists()
+        compose.onNodeWithText("＋ 動作").assertExists()
     }
 
     @Test fun deleting_a_rescheduled_workout_returns_to_its_new_date() = withOpenWorkout("改期後刪除") { _, _ ->

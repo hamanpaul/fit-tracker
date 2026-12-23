@@ -21,8 +21,8 @@ import kotlinx.coroutines.launch
 
 private enum class BrowseMode(val label: String) { FAMILY("系"), PATTERN("型態"), HISTORY("歷史") }
 
-/** 清單的一列：回傳要顯示的 View，參數是可重用的舊列。 */
-private typealias Row = (old: View?) -> View
+/** 清單的一列；[view] 回傳要顯示的 View，參數是可重用的舊列。 */
+private class Row(val reusable: Boolean, val view: (old: View?) -> View)
 
 /** 挑選動作：依系、型態或歷史瀏覽，或直接搜尋全庫。動作庫剛寫入完成時呼叫 [load] 重新載入。 */
 class ExercisePicker(
@@ -50,7 +50,7 @@ class ExercisePicker(
             button("完成", onClick = onDone).margin(right = 8)
         }
         field("搜尋動作") { query = it; refresh() }.margin(left = 8, right = 8)
-        rows = list({ items.size }) { i, old -> items[i](old) }
+        rows = list({ items.size }, { items[it].reusable }) { i, old -> items[i].view(old) }
         refresh()
         scope.launch {
             val saved = io { repo.actionsForWorkout(workoutId) }
@@ -81,10 +81,10 @@ class ExercisePicker(
         rows.notifyDataSetChanged()
     }
 
-    private fun pick(exercise: Exercise, subtitle: String? = null): Row =
-        { old -> (old as? PickRow ?: PickRow()).apply { bind(exercise, subtitle) } }
+    private fun pick(exercise: Exercise, subtitle: String? = null) =
+        Row(true) { old -> (old as PickRow? ?: PickRow()).apply { bind(exercise, subtitle) } }
 
-    private fun header(build: FrameLayout.() -> Unit): Row = { FrameLayout(context).apply(build) }
+    private fun header(build: FrameLayout.() -> Unit) = Row(false) { FrameLayout(context).apply(build) }
 
     private fun browse(): List<Row> = when (mode) {
         BrowseMode.FAMILY -> FamilyClassifier.ALL.flatMap { f ->
@@ -115,10 +115,7 @@ class ExercisePicker(
 
     private inner class PickRow : LinearLayout(context) {
         private val thumb = put(ExerciseThumb(context, scope), 48.dp, 48.dp)
-        private val texts = column(weight = 1f) { margin(left = 8) }
-        private val nameZh = texts.text("")
-        private val name = texts.text("", color = ORANGE)
-        private val subtitle = texts.text("", color = ORANGE)
+        private val names = text("", color = ORANGE, weight = 1f).apply { margin(left = 8) }
         private lateinit var exercise: Exercise
         private val add = button("") {
             added.merge(exercise.id, 1, Int::plus)
@@ -126,18 +123,12 @@ class ExercisePicker(
             onAdd(exercise)
         }
 
-        init {
-            gravity = Gravity.CENTER_VERTICAL
-            pad(12, 4)
-        }
+        init { gravity = Gravity.CENTER_VERTICAL; pad(12, 4) }
 
         fun bind(exercise: Exercise, note: String?) {
             this.exercise = exercise
             thumb.load(exercise.id)
-            nameZh.text = exercise.nameZh
-            name.text = exercise.name
-            subtitle.text = note
-            subtitle.visibility = if (note == null) GONE else VISIBLE
+            names.titled(exercise.nameZh, exercise.name, note)
             count()
         }
 

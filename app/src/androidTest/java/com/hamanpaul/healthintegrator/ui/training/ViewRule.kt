@@ -1,6 +1,5 @@
 package com.hamanpaul.healthintegrator.ui.training
 
-import android.content.Context
 import android.graphics.Rect
 import android.os.Handler
 import android.os.Looper
@@ -80,7 +79,7 @@ class ViewRule : ExternalResource() {
     fun onNodeWithTag(tag: String) = Node("tag=$tag") { it.tag == tag }
     fun onAllNodesWithTag(tag: String) = onNodeWithTag(tag)
     fun onNodeWithText(text: String) = Node("text=$text") {
-        it is TextView && (it.text.toString() == text || it is EditText && it.hint?.toString() == text)
+        it is TextView && (it.text.toString() == text || text in it.text.lines() || it is EditText && it.hint?.toString() == text)
     }
     fun onAllNodesWithText(text: String) = onNodeWithText(text)
 
