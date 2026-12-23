@@ -2,9 +2,7 @@ package com.hamanpaul.healthintegrator.ui.training
 
 import android.content.Context
 import android.view.Gravity
-import android.view.View
 import android.view.ViewGroup
-import android.widget.BaseAdapter
 import android.widget.LinearLayout
 import android.widget.TextView
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
@@ -105,10 +103,17 @@ class SessionDetailScreen(
         }
     }
 
+    /** 離開畫面時放掉所有元件，只留資料；回來時由 [reload] 重建。 */
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        shown = null
+        listOf(header, cards, footer).forEach { it.removeAllViews() }
+    }
+
     /** 內容沒變就不重建，避免打斷正在按的按鈕。 */
     private fun render() {
         val state = listOf(actions, exercises, unit, workout, editable, expanded)
-        if (state == shown) return
+        if (parent == null || state == shown) return // 不在畫面上時，等回來再畫
         shown = state
         listOf(header, cards, footer).forEach { it.removeAllViews() }
         header.row {
@@ -166,15 +171,7 @@ fun ViewGroup.exerciseHistoryScreen(days: List<DayHistory>, exercise: Exercise) 
     text(exercise.name, color = ORANGE)
     text("參數回顧")
     list({ days.size }) { i, old ->
-        val row = old as LinearLayout? ?: LinearLayout(context).apply {
-            orientation = LinearLayout.VERTICAL
-            pad(vertical = 6)
-            text("")
-            text("", color = ORANGE)
-        }
-        row.apply {
-            (getChildAt(0) as TextView).text = days[i].date.toString()
-            (getChildAt(1) as TextView).text = days[i].summary
-        }
+        (old as TextView? ?: TextView(context).apply { style(Type.BODY, ORANGE); pad(vertical = 6) })
+            .apply { titled("${days[i].date}", days[i].summary) }
     }
 }

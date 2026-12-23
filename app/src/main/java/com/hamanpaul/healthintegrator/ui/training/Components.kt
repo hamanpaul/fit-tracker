@@ -31,11 +31,7 @@ fun ViewGroup.exerciseCard(
         onTap(mask = rounded(Color.WHITE, 12), action = onToggle)
         if (editable) setOnLongClickListener { onMoveDown?.invoke(); true }
         pad(12, 12)
-        column(weight = 1f) {
-            text(exercise.nameZh)
-            text(exercise.name, color = ORANGE)
-            text(SetSummary.line(sets, unit), color = ORANGE)
-        }
+        text("", color = ORANGE, weight = 1f).titled(exercise.nameZh, exercise.name, SetSummary.line(sets, unit))
         if (editable) {
             button("▲", "action-move-up-$actionId", enabled = onMoveUp != null) { onMoveUp?.invoke() }
             button("▼", "action-move-down-$actionId", enabled = onMoveDown != null) { onMoveDown?.invoke() }
@@ -81,8 +77,18 @@ fun ViewGroup.trainingSetRow(
     if (editable) button("刪除", "training-set-delete-${set.id}", onClick = onDelete)
 }
 
-private const val SOURCE_PX = 256
-private val thumbnails = LruCache<String, Bitmap>(32)
+/** 正拿著圖的縮圖元件。 */
+internal val showing = HashSet<ExerciseThumb>()
+
+/** 最近的縮圖。硬體點陣圖佔 GPU 記憶體，等 GC 太慢，所以沒人用時立刻回收。 */
+private val thumbnails = object : LruCache<String, Bitmap>(16) {
+    override fun entryRemoved(evicted: Boolean, key: String, old: Bitmap, new: Bitmap?) = recycleIfUnused(old)
+}
+
+/** 清單重排時兩列可能短暫共用一張圖，所以要看所有元件，不能只看換圖的那一個。 */
+private fun recycleIfUnused(bitmap: Bitmap) {
+    if (showing.none { it.bitmap === bitmap } && bitmap !in thumbnails.snapshot().values) bitmap.recycle()
+}
 
 /** 一次最多解兩張：快速捲動時，排隊中的圖會隨畫面離開而取消，不會全部解碼。 */
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -90,11 +96,8 @@ private val decoder = Dispatchers.IO.limitedParallelism(2)
 
 /** 直接解碼成顯示尺寸（圖示是單色，每像素 2 bytes 就夠），再移到 GPU，不留 CPU 端副本。 */
 private fun decode(assets: AssetManager, id: String, px: Int): Bitmap? = runCatching {
-    val options = BitmapFactory.Options().apply {
-        inDensity = SOURCE_PX
-        inTargetDensity = px
-        inPreferredConfig = Bitmap.Config.RGB_565
-    }
+    // 256 是原圖邊長
+    val options = BitmapFactory.Options().apply { inDensity = 256; inTargetDensity = px; inPreferredConfig = Bitmap.Config.RGB_565 }
     val decoded = assets.open(ExerciseImages.assetPath(id)).use { BitmapFactory.decodeStream(it, null, options) }!!
     decoded.copy(Bitmap.Config.HARDWARE, false)?.also { decoded.recycle() } ?: decoded
 }.getOrNull()
@@ -102,18 +105,36 @@ private fun decode(assets: AssetManager, id: String, px: Int): Bitmap? = runCatc
 /** 專案生成的離線動作圖示；動作庫的每個動作都有圖（ExerciseImageAssetsTest）。 */
 class ExerciseThumb(context: Context, private val scope: CoroutineScope) : ImageView(context) {
     private var loading: Job? = null
+    private var id = ""
+    var bitmap: Bitmap? = null
+        private set(value) {
+            val old = field
+            field = value
+            setImageBitmap(value)
+            if (value != null) showing += this else showing -= this
+            old?.let(::recycleIfUnused)
+        }
 
-    init {
-        contentDescription = "動作圖示"
-        background = rounded(0, 6)
-        clipToOutline = true
-    }
+    init { contentDescription = "動作圖示"; background = rounded(0, 6); clipToOutline = true }
 
     fun load(id: String) {
-        loading?.cancel()
-        setImageBitmap(thumbnails.get(id))
-        if (thumbnails.get(id) == null) loading = scope.launch {
-            withContext(decoder) { decode(context.assets, id, 48.dp) }?.let { thumbnails.put(id, it); setImageBitmap(it) }
+        release()
+        this.id = id
+        bitmap = thumbnails.get(id)
+        if (bitmap == null) loading = scope.launch {
+            withContext(decoder) { decode(context.assets, id, 48.dp).also { if (!isActive) it?.recycle() } }
+                ?.let { thumbnails.put(id, it); bitmap = it }
         }
+    }
+
+    // ListView 收回的列可能直接丟棄，不會再收到 onDetachedFromWindow，所以兩處都要放掉；重用前一定會再 load。
+    override fun onStartTemporaryDetach() { super.onStartTemporaryDetach(); release() }
+    override fun onDetachedFromWindow() { super.onDetachedFromWindow(); release() }
+
+    /** 圖放回快取最前面：清單更新時每一列都會先放手再重新綁定，留著才不會閃一下。 */
+    private fun release() {
+        loading?.cancel()
+        bitmap?.let { if (thumbnails.get(id) == null) thumbnails.put(id, it) }
+        bitmap = null
     }
 }
