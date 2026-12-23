@@ -71,10 +71,7 @@ object ExercisePickerCatalog {
     private val BY_NAME = compareBy<Exercise>({ it.nameZh }, { it.id })
 
     fun sectionsForFamily(
-        family: String,
-        exercises: List<Exercise>,
-        recentExerciseIds: List<String>,
-        suggestedExerciseIds: List<String>,
+        family: String, exercises: List<Exercise>, recentExerciseIds: List<String>, suggestedExerciseIds: List<String>,
     ): List<ExerciseSection> {
         val remaining = exercises.filter { it.family == family }.associateByTo(LinkedHashMap()) { it.id }
         return ExerciseSectionKind.entries.mapNotNull { kind ->

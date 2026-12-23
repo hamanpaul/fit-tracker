@@ -170,7 +170,11 @@ App SHALL 以月曆為首頁，呈現 Sunday-first 月格與每日彩色 workout
 
 #### Scenario: 拖曳改期
 - **WHEN** 使用者開啟拖曳後長按某個 workout 標籤並拖到另一天放開
-- **THEN** workout 的 `scheduledDate` 改為放開時標籤中心所在的日期；放在原日期或月格外則不變
+- **THEN** workout 的 `scheduledDate` 改為放開時手指所在的日期；放在原日期或月格外則不變
+
+#### Scenario: 第一個 frame 就是完整月曆
+- **WHEN** App 冷啟動
+- **THEN** 第一個繪製的 frame 即包含當月所有 workout 標記，不先顯示空月曆再補上
 
 ### Requirement: Tap-day day-view with empty-state and create entry
 App SHALL 讓使用者點日後進入該日 workout 清單；無 workout 時呈現 empty-state；可由 FAB 新建。

@@ -39,8 +39,6 @@ ANDROID_SERIAL=<測試裝置> ./tools/android-gradle :app:connectedDebugAndroidT
 
 `VERSION` 為版號 single source of truth，App 的 `versionName` 直接讀取它；profile：`stage-driven`（policy v1.0.19）。
 
-目前：`0.0.1`。
-
 ## 資料來源
 
 - 動作 metadata：[free-exercise-db](https://github.com/yuhonas/free-exercise-db) revision `b0eed061e1c832b3ed815fbaa4b45b3cdc14df49` 的 [dist/exercises.json](https://github.com/yuhonas/free-exercise-db/blob/b0eed061e1c832b3ed815fbaa4b45b3cdc14df49/dist/exercises.json)（The Unlicense），內建 873 筆於 `app/src/main/assets/exercises.json`。來源 bytes、revision、license 與 checksum 詳見 [`docs/exercise-asset-provenance.md`](docs/exercise-asset-provenance.md)；metadata 的 `images` 欄位不會觸發下載或顯示上游照片。
