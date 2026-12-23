@@ -37,7 +37,7 @@ ANDROID_SERIAL=<測試裝置> ./tools/android-gradle :app:connectedDebugAndroidT
 
 ## Version
 
-`VERSION` 為版號 single source of truth，App 的 `versionName` 直接讀取它；profile：`stage-driven`（policy v1.0.15）。
+`VERSION` 為版號 single source of truth，App 的 `versionName` 直接讀取它；profile：`stage-driven`（policy v1.0.19）。
 
 目前：`0.0.1`。
 
