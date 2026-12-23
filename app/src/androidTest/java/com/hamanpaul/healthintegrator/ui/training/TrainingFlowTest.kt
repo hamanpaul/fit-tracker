@@ -2,6 +2,10 @@ package com.hamanpaul.healthintegrator.ui.training
 
 import android.content.Context
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
@@ -35,10 +39,12 @@ class TrainingFlowTest {
         compose.waitUntil(10_000) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
 
     private fun setDetail(workoutId: Long) = compose.setContent {
+        var revision by remember { mutableIntStateOf(0) }
         MaterialTheme {
             SessionDetailScreen(
-                repo, WeightUnit.LB, repo.workoutById(workoutId)!!, editable = true, refreshRevision = 0, expanded = null,
-                onToggle = {}, onNavigate = {}, onPrompt = {}, onMutationResult = { it is Applied },
+                repo, WeightUnit.LB, repo.workoutById(workoutId)!!, editable = true, refreshRevision = revision,
+                expanded = null, onToggle = {}, onNavigate = {}, onPrompt = {},
+                onMutationResult = { revision++; it is Applied },
             )
         }
     }
@@ -80,7 +86,8 @@ class TrainingFlowTest {
         val ids = listOf("a", "b", "c").map { (repo.addAction(workoutId, it) as Applied).value }
         setDetail(workoutId)
         waitForText("a")
-        repeat(2) { compose.onNodeWithTag("action-move-down-${ids[0]}").performClick() }
+        // 三個動作下移 3n + 2 次等於下移 2 次；多按幾輪才碰得到「寫入完成、重讀未完成」的空檔。
+        repeat(20) { compose.onNodeWithTag("action-move-down-${ids[0]}").performClick() }
         compose.waitUntil(5_000) { repo.actionsForWorkout(workoutId).map { it.id } == listOf(ids[1], ids[2], ids[0]) }
     }
 

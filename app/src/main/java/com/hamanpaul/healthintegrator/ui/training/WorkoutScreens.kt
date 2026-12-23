@@ -68,7 +68,7 @@ internal fun SessionDetailScreen(
     suspend fun reload() {
         val loaded = withContext(Dispatchers.IO) { repo.exercisesById() to repo.actionsForWorkout(workout.id) }
         exercises = loaded.first
-        actions = loaded.second
+        if (!savingOrder) actions = loaded.second // 排序寫入中時，畫面上的順序才是最新的
     }
 
     /** 同一時間只執行一個寫入，避免連點重複加組或重複結束。 */
