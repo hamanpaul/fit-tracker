@@ -1,206 +1,180 @@
 package com.hamanpaul.healthintegrator.ui.training
 
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.unit.dp
+import android.content.Context
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.BaseAdapter
+import android.widget.LinearLayout
+import android.widget.TextView
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.training.calc.Tonnage
+import com.hamanpaul.healthintegrator.training.calendar.localDate
 import com.hamanpaul.healthintegrator.training.history.DayHistory
-import com.hamanpaul.healthintegrator.training.model.Exercise
-import com.hamanpaul.healthintegrator.training.model.WeightUnit
-import com.hamanpaul.healthintegrator.training.model.Workout
-import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
-import com.hamanpaul.healthintegrator.training.model.WorkoutSet
-import com.hamanpaul.healthintegrator.training.model.formatNumber
-import com.hamanpaul.healthintegrator.training.model.title
-import com.hamanpaul.healthintegrator.training.model.unknownExercise
-import com.hamanpaul.healthintegrator.ui.training.components.ExerciseCard
-import com.hamanpaul.healthintegrator.ui.training.components.Orange
-import com.hamanpaul.healthintegrator.ui.training.components.SetColumns
-import kotlinx.coroutines.Dispatchers
+import com.hamanpaul.healthintegrator.training.model.*
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
+import java.time.ZoneId
 
-@Composable
-internal fun SessionDetailScreen(
-    repo: TrainingRepository,
-    unit: WeightUnit,
-    workout: Workout,
-    editable: Boolean,
-    refreshRevision: Int,
-    expanded: Long?,
-    onToggle: (Long) -> Unit,
-    onNavigate: (Screen) -> Unit,
-    onPrompt: (Prompt) -> Unit,
-    onMutationResult: (TrainingMutationResult<*>) -> Boolean,
-) {
-    val scope = rememberCoroutineScope()
-    var actions by remember { mutableStateOf<List<WorkoutExercise>>(emptyList()) }
-    var exercises by remember { mutableStateOf<Map<String, Exercise>>(emptyMap()) }
-    var busy by remember { mutableStateOf(false) }
-    var savingOrder by remember { mutableStateOf(false) }
+/** 單筆訓練。改變 [unit]、[workout]、[editable] 後要呼叫 [reload]。 */
+class SessionDetailScreen(
+    context: Context, private val scope: CoroutineScope, private val repo: TrainingRepository,
+    var unit: WeightUnit, var workout: Workout, var editable: Boolean,
+    private val onMutationResult: (TrainingMutationResult<*>) -> Boolean,
+    private val onPicker: () -> Unit = {},
+    private val onHistory: (Exercise) -> Unit = {},
+    private val onEdit: (actionId: Long, WorkoutSet) -> Unit = { _, _ -> },
+    private val onFinished: () -> Unit = {},
+    private val onWorkoutChanged: suspend (deleted: Boolean) -> Unit = {},
+) : LinearLayout(context) {
+    init { orientation = VERTICAL; pad(12, 12) } // 要在加入子容器之前
 
-    suspend fun reload() {
-        val loaded = withContext(Dispatchers.IO) { repo.exercisesById() to repo.actionsForWorkout(workout.id) }
-        exercises = loaded.first
-        if (!savingOrder) actions = loaded.second // 排序寫入中時，畫面上的順序才是最新的
+    private var actions = emptyList<WorkoutExercise>()
+    private var exercises = emptyMap<String, Exercise>()
+    private var expanded: Long? = null
+    private var busy = false
+    private var savingOrder = false
+    private var shown: List<Any?>? = null
+    private val header = column()
+    private val cards = scroll()
+    private val footer = row()
+
+    fun reload() {
+        render()
+        scope.launch {
+            val saved = io { repo.actionsForWorkout(workout.id) }
+            val byId = io { repo.exercisesById() }
+            exercises = byId
+            if (!savingOrder) actions = saved // 排序寫入中時，畫面上的順序才是最新的
+            render()
+            io { repo.usedExercises(unit) } // 先備好 picker 的歷史清單，下一步通常就是加動作
+        }
     }
 
     /** 同一時間只執行一個寫入，避免連點重複加組或重複結束。 */
-    fun once(write: suspend () -> TrainingMutationResult<*>, onApplied: () -> Unit = {}) {
+    private fun once(write: suspend () -> TrainingMutationResult<*>, onApplied: suspend () -> Unit = {}) {
         if (busy) return
         busy = true
         scope.launch {
-            try {
-                if (onMutationResult(withContext(Dispatchers.IO) { write() })) onApplied()
-            } finally {
-                busy = false
-            }
+            val applied = onMutationResult(io(write))
+            busy = false
+            if (applied) onApplied()
         }
     }
 
     /** 上下移動一位，頭尾相接；畫面先動，寫入失敗再還原。連點時依序寫入，最後存的一定是畫面上的順序。 */
-    fun move(from: Int, step: Int) {
+    private fun move(from: Int, step: Int) {
         actions = actions.toMutableList().apply { add((from + step).mod(size), removeAt(from)) }
+            .mapIndexed { i, action -> action.copy(actionIndex = i) } // 與寫入後重讀的內容相同，就不必重建
+        render()
         if (savingOrder) return
         savingOrder = true
         scope.launch {
             var result: TrainingMutationResult<*>
             do {
                 val order = actions.map { it.id }
-                result = withContext(Dispatchers.IO) { repo.reorderActions(workout.id, order) }
+                result = io { repo.reorderActions(workout.id, order) }
             } while (actions.map { it.id } != order)
             savingOrder = false
             if (!onMutationResult(result)) reload()
         }
     }
 
-    LaunchedEffect(workout.id, refreshRevision) {
-        reload()
-        withContext(Dispatchers.IO) { repo.usedExercises(unit) } // 先備好 picker 的歷史清單，下一步通常就是加動作
+    /** 對話框確認後寫入，寫完才關閉。 */
+    private fun OnceDialog.submit(write: () -> TrainingMutationResult<*>, onApplied: suspend () -> Unit = {}) {
+        scope.launch {
+            val result = io { write() }
+            dismiss()
+            if (onMutationResult(result)) onApplied()
+        }
     }
 
-    Column(Modifier.fillMaxSize().padding(12.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(workout.title, Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-            TextButton({ onPrompt(Prompt.EditWorkout) }, Modifier.testTag("workout-edit")) { Text("編輯") }
-            TextButton({ onPrompt(Prompt.DeleteWorkout) }, Modifier.testTag("workout-delete")) { Text("刪除") }
+    private fun confirmDelete(target: TrainingDeleteTarget, write: () -> TrainingMutationResult<*>) {
+        context.trainingDeleteDialog(target, {}) { submit(write) }
+    }
+
+    private fun editWorkout() {
+        val date = workout.localDate(ZoneId.systemDefault()).toString()
+        context.workoutMetadataDialog(workout.title, WorkoutColor.fromKey(workout.colorLabel), date, {}) { update ->
+            submit({ repo.updateWorkoutMetadata(workout.id, update) }) {
+                val (subject, color, day) = update
+                workout = workout.copy(name = subject, subject = subject, colorLabel = color, scheduledDate = day)
+                onWorkoutChanged(false)
+            }
         }
-        Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), Arrangement.SpaceEvenly) {
-            StatCol("動作數", "${actions.size}")
-            StatCol("訓練量KG", formatNumber(WeightUnit.KG.displayFromKg(Tonnage.session(actions.flatMap { it.sets }))))
+    }
+
+    /** 內容沒變就不重建，避免打斷正在按的按鈕。 */
+    private fun render() {
+        val state = listOf(actions, exercises, unit, workout, editable, expanded)
+        if (state == shown) return
+        shown = state
+        listOf(header, cards, footer).forEach { it.removeAllViews() }
+        header.row {
+            text(workout.title, Type.TITLE, weight = 1f)
+            button("編輯", "workout-edit") { editWorkout() }
+            button("刪除", "workout-delete") {
+                context.workoutDeleteDialog({}) { submit({ repo.deleteWorkout(workout.id) }) { onWorkoutChanged(true) } }
+            }
         }
-        LazyColumn(Modifier.weight(1f)) {
-            itemsIndexed(actions, key = { _, action -> action.id }) { index, action ->
-                val exercise = exercises[action.exerciseId] ?: unknownExercise(action.exerciseId)
-                val movable = editable && actions.size > 1
-                ExerciseCard(
-                    exercise = exercise,
-                    sets = action.sets,
-                    unit = unit,
-                    expanded = expanded == action.id,
-                    onToggle = { onToggle(action.id) },
-                    editable = editable,
-                    onAddSet = { once({ repo.addNextSet(workout.id, action.id, action.exerciseId) }) },
-                    onDeleteAction = { onPrompt(Prompt.DeleteAction(action.id)) },
-                    onHistory = { onNavigate(Screen.History(exercise)) },
-                    actionId = action.id,
-                    onMoveUp = if (movable) ({ move(index, -1) }) else null,
-                    onMoveDown = if (movable) ({ move(index, 1) }) else null,
-                ) {
-                    action.sets.forEach { set ->
-                        TrainingSetRow(
-                            set, unit, editable,
-                            onEdit = { onNavigate(Screen.Edit(action.id, set)) },
-                            onDelete = { onPrompt(Prompt.DeleteSet(action.id, set.id)) },
-                        )
+        header.row {
+            margin(top = 8, bottom = 8)
+            stat("動作數", "${actions.size}")
+            stat("訓練量KG", formatNumber(WeightUnit.KG.displayFromKg(Tonnage.session(actions.flatMap { it.sets }))))
+        }
+        val movable = editable && actions.size > 1
+        actions.forEachIndexed { index, action ->
+            val exercise = exercises[action.exerciseId] ?: unknownExercise(action.exerciseId)
+            cards.exerciseCard(
+                exercise, action.sets, unit, expanded == action.id,
+                onToggle = { expanded = action.id.takeIf { expanded != it }; render() },
+                editable = editable,
+                onAddSet = { once({ repo.addNextSet(workout.id, action.id, action.exerciseId) }) },
+                onDeleteAction = { confirmDelete(TrainingDeleteTarget.ACTION) { repo.deleteAction(workout.id, action.id) } },
+                onHistory = { onHistory(exercise) },
+                actionId = action.id,
+                onMoveUp = { move(index, -1) }.takeIf { movable }, onMoveDown = { move(index, 1) }.takeIf { movable },
+            ) {
+                action.sets.forEach { set ->
+                    trainingSetRow(set, unit, editable, onEdit = { onEdit(action.id, set) }) {
+                        confirmDelete(TrainingDeleteTarget.SET) { repo.deleteSet(workout.id, action.id, set.id) }
                     }
                 }
             }
         }
-        if (editable) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Button({ onNavigate(Screen.Picker) }, Modifier.weight(1f)) { Text("＋ 動作") }
-                Button({
-                    once({ repo.finishWorkout(workout.id, System.currentTimeMillis()) }) { onNavigate(Screen.Calendar) }
-                }, Modifier.weight(1f)) { Text("結束") }
-            }
+        if (editable) footer.run {
+            button("＋ 動作", filled = true, weight = 1f) { onPicker() }
+            button("結束", filled = true, weight = 1f) {
+                once({ repo.finishWorkout(workout.id, System.currentTimeMillis()) }, onFinished)
+            }.margin(left = 8)
         } else {
-            Text(
-                if (workout.finishedAt != null) "訓練已結束" else "訓練已在其他流程結束",
-                style = MaterialTheme.typography.bodySmall,
-            )
+            footer.text(if (workout.finishedAt != null) "訓練已結束" else "訓練已在其他流程結束", Type.BODY_SMALL)
         }
     }
+
+    private fun ViewGroup.stat(label: String, value: String) = column(weight = 1f) {
+        gravity = Gravity.CENTER_HORIZONTAL
+        text(value, color = ORANGE)
+        text(label)
+    }
 }
 
-@Composable
-fun TrainingSetRow(set: WorkoutSet, unit: WeightUnit, editable: Boolean, onEdit: () -> Unit, onDelete: () -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            (if (editable) Modifier.clickable(onClick = onEdit) else Modifier)
-                .weight(1f)
-                .testTag("training-set-row-${set.id}"),
-        ) {
-            SetColumns(
-                "${set.setIndex}", "${set.reps}", formatNumber(unit.displayFromKg(set.weightKg)),
-                set.restSeconds?.toString() ?: "-", set.fatigue?.label ?: "-",
-                modifier = Modifier.padding(vertical = 4.dp),
-            )
+fun ViewGroup.exerciseHistoryScreen(days: List<DayHistory>, exercise: Exercise) = column(height = MATCH) {
+    pad(16, 16)
+    text(exercise.nameZh, Type.TITLE)
+    text(exercise.name, color = ORANGE)
+    text("參數回顧")
+    list({ days.size }) { i, old ->
+        val row = old as LinearLayout? ?: LinearLayout(context).apply {
+            orientation = LinearLayout.VERTICAL
+            pad(vertical = 6)
+            text("")
+            text("", color = ORANGE)
         }
-        if (editable) TextButton(onDelete, Modifier.testTag("training-set-delete-${set.id}")) { Text("刪除") }
-    }
-}
-
-@Composable
-private fun StatCol(label: String, value: String) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, color = Orange)
-        Text(label)
-    }
-}
-
-@Composable
-fun ExerciseHistoryScreen(repo: TrainingRepository, unit: WeightUnit, exercise: Exercise) {
-    val days by produceState(emptyList<DayHistory>(), exercise.id) {
-        value = withContext(Dispatchers.IO) { repo.exerciseHistory(exercise.id, unit) }
-    }
-    Column(Modifier.fillMaxSize().padding(16.dp)) {
-        Text(exercise.nameZh, style = MaterialTheme.typography.titleLarge)
-        Text(exercise.name, color = Orange)
-        Text("參數回顧")
-        LazyColumn {
-            items(days) { day ->
-                Column(Modifier.padding(vertical = 6.dp)) {
-                    Text(day.date.toString())
-                    Text(day.summary, color = Orange)
-                }
-            }
+        row.apply {
+            (getChildAt(0) as TextView).text = days[i].date.toString()
+            (getChildAt(1) as TextView).text = days[i].summary
         }
     }
 }

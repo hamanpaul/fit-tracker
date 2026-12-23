@@ -15,22 +15,13 @@ val Workout.title: String get() = listOf(subject, name).firstOrNull { !it.isNull
 
 /** 訓練中的一張動作卡。 */
 data class WorkoutExercise(
-    val id: Long = 0L,
-    val workoutId: Long,
-    val exerciseId: String,
-    val actionIndex: Int,
+    val id: Long = 0L, val workoutId: Long, val exerciseId: String, val actionIndex: Int,
     val sets: List<WorkoutSet> = emptyList(),
 )
 
 data class WorkoutSet(
-    val exerciseId: String,
-    val setIndex: Int,
-    val weightKg: Double,
-    val reps: Int,
-    val restSeconds: Int? = null,
-    val fatigue: Fatigue? = null,
-    val completedAt: Long = 0L,
-    val id: Long = 0L,
+    val exerciseId: String, val setIndex: Int, val weightKg: Double, val reps: Int, val restSeconds: Int? = null,
+    val fatigue: Fatigue? = null, val completedAt: Long = 0L, val id: Long = 0L,
 )
 
 /** MoHot RPE 強度量表（6 段）。rir 為粗略對應。 */
@@ -53,10 +44,12 @@ enum class WeightUnit(val label: String, private val perKg: Double) {
     fun displayFromKg(kg: Double): Double = (fromKg(kg) * 10).roundToLong() / 10.0
 }
 
-enum class WorkoutColor {
-    RED, ORANGE, AMBER, YELLOW, GREEN, TEAL, BLUE, INDIGO, PURPLE, PINK;
+enum class WorkoutColor(argb: Long) {
+    RED(0xFFE53935), ORANGE(0xFFF57C00), AMBER(0xFFFFB300), YELLOW(0xFFFDD835), GREEN(0xFF4CAF50),
+    TEAL(0xFF009688), BLUE(0xFF1E88E5), INDIGO(0xFF3F51B5), PURPLE(0xFF8E24AA), PINK(0xFFEC407A);
 
     val key: String get() = name
+    val argb: Int = argb.toInt()
 
     companion object {
         val DEFAULT = YELLOW

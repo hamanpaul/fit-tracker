@@ -1,6 +1,5 @@
 package com.hamanpaul.healthintegrator.training.model
 
-import com.hamanpaul.healthintegrator.ui.training.components.WorkoutColorUi
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
@@ -28,10 +27,10 @@ class WorkoutColorTest {
 
     @Test
     fun workoutColorUi_allColorsAreMappedAndUnique() {
-        val mappedColors = WorkoutColor.entries.map { WorkoutColorUi.color(it) }
+        val mappedColors = WorkoutColor.entries.map { it.argb }
         val uniqueColors = mappedColors.toSet()
         assertEquals(
-            "Each WorkoutColor should map to a unique Compose Color",
+            "Each WorkoutColor should map to a unique color",
             WorkoutColor.entries.size,
             uniqueColors.size
         )
@@ -39,16 +38,17 @@ class WorkoutColorTest {
 
     @Test
     fun workoutColorUi_colorsHaveHighContrastAndDistinctness() {
-        val colors = WorkoutColor.entries.map { it to WorkoutColorUi.color(it) }
+        val colors = WorkoutColor.entries.map { it to it.argb }
         // Verify distinctness: check pairwise color distance in RGB space
         for (i in colors.indices) {
             for (j in i + 1 until colors.indices.endInclusive + 1) {
                 val (colorA, uiColorA) = colors[i]
                 val (colorB, uiColorB) = colors[j]
                 
-                val rDiff = uiColorA.red - uiColorB.red
-                val gDiff = uiColorA.green - uiColorB.green
-                val bDiff = uiColorA.blue - uiColorB.blue
+                fun diff(shift: Int) = ((uiColorA shr shift and 0xFF) - (uiColorB shr shift and 0xFF)) / 255f
+                val rDiff = diff(16)
+                val gDiff = diff(8)
+                val bDiff = diff(0)
                 val distance = sqrt(rDiff * rDiff + gDiff * gDiff + bDiff * bDiff)
 
                 assertTrue(

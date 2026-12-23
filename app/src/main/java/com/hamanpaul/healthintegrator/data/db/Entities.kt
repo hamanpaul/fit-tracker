@@ -1,11 +1,6 @@
 package com.hamanpaul.healthintegrator.data.db
 
-import androidx.room.Embedded
-import androidx.room.Entity
-import androidx.room.ForeignKey
-import androidx.room.Index
-import androidx.room.PrimaryKey
-import androidx.room.Relation
+import androidx.room.*
 
 // 欄位、索引或外鍵一改，Room 的 identity hash 就會變，fallbackToDestructiveMigration 會清掉使用者的訓練紀錄。
 
