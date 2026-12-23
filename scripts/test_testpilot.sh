@@ -69,11 +69,13 @@ chmod +x "$FAKE/adb"
 run_with_phone() {
     ANDROID_HOME="$FAKE" ANDROID_SDK_ROOT="$FAKE" PATH="$FAKE:$PATH" "$TESTPILOT_BIN" --skip-emulator --jvm-fallback --dry-run
 }
-if ! run_with_phone | grep -q "Execution Mode: jvm"; then
+PHONE_OUTPUT="$(run_with_phone)"
+if ! echo "$PHONE_OUTPUT" | grep -q "Execution Mode: jvm"; then
     echo "FAIL: a physical phone was picked automatically" >&2
     exit 1
 fi
-if ! ANDROID_SERIAL=PHONE1 run_with_phone | grep -q "Target Device: PHONE1"; then
+SERIAL_OUTPUT="$(ANDROID_SERIAL=PHONE1 run_with_phone)"
+if ! echo "$SERIAL_OUTPUT" | grep -q "Target Device: PHONE1"; then
     echo "FAIL: ANDROID_SERIAL was not honoured" >&2
     exit 1
 fi

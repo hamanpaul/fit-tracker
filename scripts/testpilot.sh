@@ -198,7 +198,7 @@ no_emulator() {
         RUN_MODE="connected"
         DEVICE_SERIAL="none"
     else
-        echo "ERROR: $1" >&2
+        echo "ERROR: $1 Set ANDROID_SERIAL to use another connected device." >&2
         exit 1
     fi
 }
@@ -230,11 +230,11 @@ ensure_device_ready() {
 
     if [[ "$SKIP_EMULATOR" == true ]]; then
         if [[ "$JVM_FALLBACK" == true ]]; then
-            echo "[TestPilot] No connected device found (--skip-emulator active). Falling back to JVM tests."
+            echo "[TestPilot] No connected emulator found (--skip-emulator active; set ANDROID_SERIAL to use another device). Falling back to JVM tests."
             RUN_MODE="jvm"
             return 0
         else
-            echo "ERROR: No connected device found and --skip-emulator flag is active." >&2
+            echo "ERROR: No connected emulator found and --skip-emulator flag is active. Set ANDROID_SERIAL to use another device." >&2
             exit 1
         fi
     fi
