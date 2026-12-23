@@ -9,8 +9,8 @@ TestPilot (`scripts/testpilot.sh`) 是用於自動化取得已合併 PR 之 Comm
    - 可依 PR 編號指定特定 PR Commit (`--pr PR_NUM`)。
    - 可傳入特定 Git Commit Hash (`--commit HASH`)。
 2. **模擬器與裝置管理**:
-   - 自動檢測已連線之 Android 裝置 / 模擬器 (`adb devices`)。
-   - 若未連接裝置且具備 AVD 描述，自動背景啟動 AVD 模擬器 (`emulator -avd <name>`) 並等待 `sys.boot_completed`。
+   - 只自動選用已連線的模擬器。測試結束會移除 App 與其中的訓練紀錄，手機或其他裝置必須以 `ANDROID_SERIAL=<serial>` 指定。
+   - 若沒有已連線的模擬器且具備 AVD 描述，自動背景啟動 AVD 模擬器 (`emulator -avd <name>`) 並等待 `sys.boot_completed`。
    - 支援 `--skip-emulator` 與 `--jvm-fallback` 選項。
 3. **自動化測試與驗證**:
    - 呼叫 `./tools/android-gradle :app:connectedDebugAndroidTest` 執行模擬器整合測試。
@@ -28,11 +28,12 @@ TestPilot (`scripts/testpilot.sh`) 是用於自動化取得已合併 PR 之 Comm
 # 2. 指定 PR #58 Commit 並執行 Dry-run
 ./scripts/testpilot.sh --pr 58 --dry-run
 
-# 3. 指定最新 1 個已合併 Commit 執行實機 / 模擬器驗證
+# 3. 指定最新 1 個已合併 Commit 執行模擬器驗證；要用其他裝置時加上 ANDROID_SERIAL
 ./scripts/testpilot.sh --recent 1
+ANDROID_SERIAL=<serial> ./scripts/testpilot.sh --recent 1
 
 # 4. 指定 AVD 模擬器名稱與單一測試類別
-./scripts/testpilot.sh --avd mohot_play --test-class com.hamanpaul.healthintegrator.HealthPermissionsTest
+./scripts/testpilot.sh --avd mohot_play --test-class com.hamanpaul.healthintegrator.data.TrainingDaoTest
 
 # 5. 透過 Gradle Task 執行 Dry-run
 ./tools/android-gradle testpilot
@@ -50,7 +51,7 @@ TestPilot (`scripts/testpilot.sh`) 是用於自動化取得已合併 PR 之 Comm
 | `--timeout <SEC>` | `-t` | 等待模擬器開機之 Timeout 秒數（預設: 300 秒） |
 | `--test-class <FQCN>` | `-C` | 指定單一 Android connected 測試類別名稱 |
 | `--dry-run` | `-n` | 僅解析 Commit 與裝置狀態，不實際執行 Gradle 測試 |
-| `--skip-emulator` | `-s` | 若未連接實機/模擬器則不自動啟動 AVD |
+| `--skip-emulator` | `-s` | 若未連接模擬器則不自動啟動 AVD |
 | `--jvm-fallback` | `-j` | 無連線模擬器時降級為 JVM 單元測試與 Debug APK 編譯 |
 | `--help` | `-h` | 顯示命令說明與使用範例 |
 

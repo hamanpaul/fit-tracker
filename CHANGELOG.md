@@ -1,6 +1,6 @@
 # Changelog
 
-本專案版號依 hamanpaul project policy v1.0.15 `stage-driven` profile 管理。
+本專案版號依 hamanpaul project policy v1.0.19 `stage-driven` profile 管理。
 格式採 `Keep a Changelog` 精神，結合本 repo policy。
 
 ## [Unreleased]

@@ -1,15 +1,15 @@
-<!-- managed-by: hamanpaul/paulsha-conventions@v1.0.15 -->
+<!-- managed-by: hamanpaul/paulsha-conventions@v1.0.19 -->
 <!-- 若修改此檔，同步更新 CLAUDE.md / AGENTS.md / GEMINI.md / .github/copilot-instructions.md 四份 -->
-policy_version: 1.0.15
+policy_version: 1.0.19
 
 # Agent Policy Checklist
 
-本 repo 受 hamanpaul project policy v1.0.15 管轄。
+本 repo 受 hamanpaul project policy v1.0.19 管轄。
 所有 agent 進入 session 時，必須依下列 checklist 行動。
 
 ## 本 repo 的 profile
 - policy_profile: `stage-driven` （見 `.project-policy.yml`）
-- policy_version: `1.0.15`
+- policy_version: `1.0.19`
 
 ## 動工前
 - [ ] 確認當前分支不是 `main`
@@ -43,7 +43,7 @@ policy_version: 1.0.15
 - 建立不符合命名規則的分支（必須 `feature/<slug>` 或 `wt/<feature>/<subtask>`）
 - 發明新 `policy-exempt:*` label（**只能用 policy 列舉的白名單**）
 - 修改本檔而不同步其他三份 agent convention 檔
-- 測試 APK 嚴禁建立 GitHub Releases；必須放至 `test-apks` 分支（命名為 `health-integrator-debug-YYYY-MM-DD.apk`）
+- 測試 APK 嚴禁建立 GitHub Releases；必須放至 `test-apks` 分支（命名為 `fit-tracker-YYYY-MM-DD.apk`）
 
 ## Exemption Labels 白名單
 僅允許使用以下 labels 豁免對應規則（其他一律視同未豁免）：

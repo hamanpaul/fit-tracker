@@ -1,7 +1,7 @@
 # training-core Specification
 
 ## Purpose
-TBD - created by archiving change 2026-06-14-add-training-core. Update Purpose after archive.
+定義 fit-tracker 的全部功能：離線動作庫、月曆首頁、訓練與組數記錄、歷史回顧、單位與偏好設定。App 沒有網路權限，所有資料只存本機。
 ## Requirements
 ### Requirement: Offline exercise library seeded from bundled dataset
 App SHALL 內建 free-exercise-db 動作庫（保留全部動作，繁體中文名稱），於首次啟動 seed 進本地 DB，離線可瀏覽/搜尋；每動作歸入 7 大部位系之一。空 query 的 family catalog SHALL 讓全部 bundled 動作依固定 discovery sections 可達，且每動作在單一 family 內只出現一次。
@@ -32,7 +32,7 @@ App SHALL 內建 free-exercise-db 動作庫（保留全部動作，繁體中文�
 
 #### Scenario: 動作 id 穩定不因中譯改變
 - **WHEN** 動作被中譯與歸系
-- **THEN** 動作 `id`（slug）維持不變，作為 `garmin-strength/v1` 的 `exercise_id` 與下游映射 key
+- **THEN** 動作 `id`（slug）維持不變，既有訓練紀錄以它參照動作
 
 ### Requirement: Workout session logging persisted locally
 App SHALL 讓使用者記錄訓練 session：session 具 nullable 排程欄位（subject/colorLabel/scheduledDate），session 下多個 Action 卡（WorkoutExercise），每卡對應一動作（同動作可多卡），每卡下多組（含重量/次數/休息/疲勞度），所有資料持久化於本地。
@@ -98,7 +98,7 @@ App SHALL 支援 kg↔lb 的顯示與輸入換算，內部儲存與計算一律 
 - **AND** 趨勢與既有資料不因切換單位而改變底層 kg 值
 
 ### Requirement: Per-set fatigue rating mapped to RIR
-App SHALL 讓每組可選記強度，採 MoHot 6 段 RPE 量表（取代原 RIR 五級）；強度只存本地，不影響 garmin payload。
+App SHALL 讓每組可選記強度，採 MoHot 6 段 RPE 量表（取代原 RIR 五級）；強度只存本地。
 
 #### Scenario: 記錄 RPE 段
 - **WHEN** 使用者於一組選擇強度
@@ -107,10 +107,6 @@ App SHALL 讓每組可選記強度，採 MoHot 6 段 RPE 量表（取代原 RIR 
 #### Scenario: 強度可不填
 - **WHEN** 使用者未選強度
 - **THEN** 該組 `fatigue` 為空，不影響存檔
-
-#### Scenario: 強度不外送
-- **WHEN** session 結束匯出 `garmin-strength/v1`
-- **THEN** payload 不含強度（僅 `exercise_id`/`set_index`/`weight_kg`/`reps`）
 
 ### Requirement: Session naming from location, body parts, and date
 App SHALL 以 `{地點}-{部位}-{日期}` 組成 session 名稱，全部用選的，組後可手改。
@@ -154,7 +150,7 @@ App SHALL 提供單一動作的歷史檢視（參數回顧）：按日期列出�
 - **THEN** 依日期（新到舊）列出歷次 session 中該動作的 `N sets/ X~Y kg/ A~B reps/ r W~V sec` 摘要
 
 ### Requirement: Calendar-first training home with monthly grid
-App SHALL 以月曆為首頁，呈現 Sunday-first 月格與每日彩色 workout 標記，並支援上/下月導覽。
+App SHALL 以月曆為首頁，呈現 Sunday-first 月格與每日彩色 workout 標記，並支援上/下月導覽；啟動 App 後的第一個畫面 MUST 就是月曆。
 
 #### Scenario: Sunday-first 月格
 - **WHEN** 使用者開啟訓練首頁
@@ -167,6 +163,14 @@ App SHALL 以月曆為首頁，呈現 Sunday-first 月格與每日彩色 workout
 #### Scenario: 月份導覽
 - **WHEN** 使用者點上/下月箭頭
 - **THEN** 月格切換至前/後月，已有 workout 的日期標記隨之更新
+
+#### Scenario: 啟動直接進入重訓
+- **WHEN** 使用者從桌面開啟 App
+- **THEN** 第一個畫面是重訓月曆，不需先選擇分頁
+
+#### Scenario: 拖曳改期
+- **WHEN** 使用者開啟拖曳後長按某個 workout 標籤並拖到另一天放開
+- **THEN** workout 的 `scheduledDate` 改為放開時標籤中心所在的日期；放在原日期或月格外則不變
 
 ### Requirement: Tap-day day-view with empty-state and create entry
 App SHALL 讓使用者點日後進入該日 workout 清單；無 workout 時呈現 empty-state；可由 FAB 新建。
@@ -400,47 +404,40 @@ App SHALL 提供已確認的 user preferences reset，清除使用者可調整�
 
 #### Scenario: reset training preferences
 - **WHEN** 使用者確認 reset
-- **THEN** weight unit、bodyweight、MET、locations 與 online-full-images 的 stored values 被移除並讀回既有 defaults
+- **THEN** weight unit、bodyweight、MET 與 locations 的 stored values 被移除並讀回既有 defaults
 - **AND** 當前 `exercise_library_version` 保持原值，不觸發不必要的 exercise reseed
 
 #### Scenario: 取消 training preferences reset
 - **WHEN** 使用者取消或 dismiss reset confirmation
 - **THEN** DataStore 與目前 UI values 均不改變
 
-### Requirement: Resettable SMB configuration and scheduling
-App SHALL 提供 SMB reset，清除全部 SMB metadata 與 encrypted password、取消 daily/forced SMB work；settings 為 null 的 worker MUST success 結束且不得重排，儲存新設定才重新啟用排程。
-
-#### Scenario: reset SMB configuration
-- **WHEN** 使用者確認 SMB reset
-- **THEN** encrypted password 的 checked commit 與 DataStore metadata clear 都成功後，`SettingsStore.load()` 才回傳 null且 UI才顯示成功/清空欄位
-- **AND** daily unique work 與所有 tagged forced SMB work 被取消，設定 UI 欄位清空
-
-#### Scenario: encrypted password clear commit 失敗
-- **WHEN** encrypted password editor `commit()` 回傳 false或後續 metadata clear失敗
-- **THEN** reset回報 failure，UI不得清空欄位或宣告成功
-- **AND** 使用者可安全重試，任何 password value不得寫入 log/error UI
-
-#### Scenario: reset 後 running worker 不 re-arm
-- **WHEN** worker 起始讀到 null settings，或 non-forced worker完成 sync後在 re-arm前發現 settings已被 reset為 null
-- **THEN** worker回傳 success且不呼叫 `scheduleNext`；起始即 null時也不讀 Health Connect或寫 SMB
-- **AND** clear與cancellation settle後沒有 ENQUEUED daily/forced SMB successor work
-
-#### Scenario: 儲存新 SMB settings 才重新排程
-- **WHEN** 使用者 reset 後儲存一組完整 SMB settings
-- **THEN** settings 與 encrypted password 被保存並明確 enqueue 下一次 daily work
-
-#### Scenario: 取消 SMB reset
-- **WHEN** 使用者取消或 dismiss SMB reset confirmation
-- **THEN** settings、encrypted password 與既有 work requests 均不改變
-
 ### Requirement: Evidence-backed CRUD scope matrix
 App release evidence MUST 列出 user-owned resources 的 CRUD 結果與 intentionally N/A resources，不得以未測試推論宣稱 CRUD complete。
 
 #### Scenario: user-owned matrix complete
 - **WHEN** issues #26/#30 準備關閉
-- **THEN** evidence matrix 覆蓋 Workout create/read/update/delete、Action create/read/delete、Set create/read/update/delete、Locations create/read/update/delete、training prefs reset、SMB settings save/read/reset
+- **THEN** evidence matrix 覆蓋 Workout create/read/update/delete、Action create/read/delete、Set create/read/update/delete、Locations create/read/update/delete、training prefs reset
 - **AND** 每列連結自動測試或 manual smoke 結果
 
 #### Scenario: system-owned resources 標示 N/A
-- **WHEN** matrix 列出 exercise catalog、Health Connect readings/sync state
+- **WHEN** matrix 列出 exercise catalog
 - **THEN** user CRUD 標示 intentionally N/A 並說明其 system/external ownership
+
+### Requirement: In-place upgrade keeps existing records
+App 改名後 MUST 沿用原本的 applicationId `com.hamanpaul.healthintegrator`、資料庫檔名 `health-integrator.db` 與 Room schema，使既有安裝直接覆蓋升級後仍讀得到全部訓練紀錄。
+
+#### Scenario: 由 health-integrator 升級
+- **WHEN** 使用者在已有訓練紀錄的 health-integrator 上，覆蓋安裝同一金鑰簽署的 fit-tracker
+- **THEN** 所有 workouts、actions、sets 與重訓偏好保持不變
+- **AND** Room identity hash 與升級前相同，不觸發 destructive migration
+
+### Requirement: Cached reads never serve stale data
+月曆、動作庫、訓練詳情、參數回顧與「歷史」清單 MAY 快取於記憶體，但任何成功寫入後的下一次讀取 MUST 反映資料庫最新內容。
+
+#### Scenario: 寫入後讀取
+- **WHEN** 任何 workout、動作或組數的寫入成功後，再次讀取月曆、訓練詳情、參數回顧或歷史清單
+- **THEN** 結果與直接查詢資料庫一致
+
+#### Scenario: 記憶體搜尋與 SQL 搜尋一致
+- **WHEN** 使用者以中文或英文關鍵字搜尋動作
+- **THEN** 結果與順序同原本的 `searchZh` 查詢

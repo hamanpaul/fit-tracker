@@ -26,11 +26,10 @@ jobs:
       # gradle/actions/setup-gradle@v4 內建 Gradle 快取。ubuntu-latest runner 已內建
       # 授權完成的 Android SDK（/usr/local/lib/android/sdk），AGP 8.9.1 會自動補下載
       # android-36 platform/build-tools，因此不需要 android-actions/setup-android，
-      # 也不需要手動接受 licence。SMB 整合測試（SmbDropWriterIntegrationTest）以
-      # assumeTrue 偵測本地 Samba，CI 上無 Samba 會自動 skip、不會紅。
+      # 也不需要手動接受 licence。
       - uses: gradle/actions/setup-gradle@v4
-      - name: Run JVM unit tests and assemble debug APK
-        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug
+      - name: Run JVM unit tests and assemble APKs
+        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease
 
   instrumented-tests:
     runs-on: ubuntu-latest
