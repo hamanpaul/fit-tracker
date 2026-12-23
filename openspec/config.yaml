@@ -1,9 +1,9 @@
 schema: spec-driven
 
 context: |
-  Tech stack: Kotlin + Jetpack Compose (Android-only), Gradle, JDK 17.
+  Tech stack: Kotlin + Android 內建 View（不用 Compose）, Gradle, JDK 17.
   Storage: Room + DataStore，全部離線；App 沒有網路權限。
-  Conventions: hamanpaul project policy v1.0.14, stage-driven profile; conventional commits; changelog.d fragment and CHANGELOG [Unreleased] required for code changes; zh-TW for docs/specs.
+  Conventions: hamanpaul project policy v1.0.19, stage-driven profile; conventional commits; changelog.d fragment and CHANGELOG [Unreleased] required for code changes; zh-TW for docs/specs.
   Domain: 重訓記錄 App（復刻 MOHOT 重訓核心）。
 
 # Per-artifact rules (optional)

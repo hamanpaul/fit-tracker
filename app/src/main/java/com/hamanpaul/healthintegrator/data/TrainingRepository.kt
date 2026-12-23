@@ -15,12 +15,7 @@ import com.hamanpaul.healthintegrator.training.history.DayHistory
 import com.hamanpaul.healthintegrator.training.history.ExerciseHistoryAgg
 import com.hamanpaul.healthintegrator.training.history.ExerciseUsageAgg
 import com.hamanpaul.healthintegrator.training.history.UsedExercise
-import com.hamanpaul.healthintegrator.training.model.Exercise
-import com.hamanpaul.healthintegrator.training.model.Fatigue
-import com.hamanpaul.healthintegrator.training.model.WeightUnit
-import com.hamanpaul.healthintegrator.training.model.Workout
-import com.hamanpaul.healthintegrator.training.model.WorkoutExercise
-import com.hamanpaul.healthintegrator.training.model.WorkoutSet
+import com.hamanpaul.healthintegrator.training.model.*
 import java.time.LocalDate
 import java.time.ZoneId
 import kotlinx.coroutines.CancellationException
@@ -60,7 +55,6 @@ private class Memo<K : Any, V : Any>(private val keep: (V) -> Boolean = { true }
 
 private class Catalog(val exercises: List<Exercise>) {
     val byId = exercises.associateBy { it.id }
-    val byFamily = exercises.groupBy { it.family }
 
     // 全部名稱接成一個字串，一次掃描就能搜完；starts[i] 是第 i 個動作的起點。
     private val names = exercises.map { "${it.nameZh}\u0000${it.name}\u0000".lowercase() }
@@ -103,8 +97,6 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
     fun onLibraryChanged() = catalog.clear()
 
     fun allExercises(): List<Exercise> = catalog.get(Unit).exercises
-
-    fun exercisesByFamily(): Map<String, List<Exercise>> = catalog.get(Unit).byFamily
 
     fun searchExercises(query: String): List<Exercise> = catalog.get(Unit).search(query.trim().lowercase())
 

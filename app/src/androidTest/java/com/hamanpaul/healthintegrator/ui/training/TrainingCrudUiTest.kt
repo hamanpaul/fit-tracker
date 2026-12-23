@@ -1,20 +1,5 @@
 package com.hamanpaul.healthintegrator.ui.training
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.ui.semantics.SemanticsActions
-import androidx.compose.ui.semantics.SemanticsProperties
-import androidx.compose.ui.test.SemanticsMatcher
-import androidx.compose.ui.test.assert
-import androidx.compose.ui.test.assertIsEnabled
-import androidx.compose.ui.test.assertIsNotEnabled
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithTag
-import androidx.compose.ui.test.onNodeWithTag
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
-import androidx.compose.ui.test.performTextReplacement
 import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
@@ -24,9 +9,9 @@ import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutColor
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import com.hamanpaul.healthintegrator.training.session.Locations
-import com.hamanpaul.healthintegrator.ui.training.components.ExerciseActionControls
-import com.hamanpaul.healthintegrator.ui.training.components.ExerciseCard
 import kotlinx.coroutines.runBlocking
+
+
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -35,19 +20,17 @@ import org.junit.Rule
 import org.junit.Test
 
 class TrainingCrudUiTest {
-    @get:Rule val compose = createComposeRule()
+    @get:Rule val compose = ViewRule()
 
     @Test
     fun workout_delete_warning_is_unconditional_and_confirm_is_single_shot() {
         var confirmCalls = 0
         var dismissCalls = 0
         compose.setContent {
-            MaterialTheme {
-                WorkoutDeleteDialog(
-                    onDismiss = { dismissCalls += 1 },
-                    onConfirm = { confirmCalls += 1 },
-                )
-            }
+            context.workoutDeleteDialog(
+                onDismiss = { dismissCalls += 1 },
+                onConfirm = { confirmCalls += 1 },
+            )
         }
 
         compose.onNodeWithText("刪除只影響本機；先前已匯出的 SMB/Garmin 資料不會被召回。")
@@ -64,12 +47,10 @@ class TrainingCrudUiTest {
         var confirmed = false
         var dismissed = false
         compose.setContent {
-            MaterialTheme {
-                WorkoutDeleteDialog(
-                    onDismiss = { dismissed = true },
-                    onConfirm = { confirmed = true },
-                )
-            }
+            context.workoutDeleteDialog(
+                onDismiss = { dismissed = true },
+                onConfirm = { confirmed = true },
+            )
         }
 
         compose.onNodeWithTag("workout-delete-cancel").performClick()
@@ -91,13 +72,11 @@ class TrainingCrudUiTest {
     private fun assertDeleteConfirmOnce(target: TrainingDeleteTarget) {
         var confirmCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingDeleteDialog(
-                    target = target,
-                    onDismiss = {},
-                    onConfirm = { confirmCalls += 1 },
-                )
-            }
+            context.trainingDeleteDialog(
+                target = target,
+                onDismiss = {},
+                onConfirm = { confirmCalls += 1 },
+            )
         }
         compose.onNodeWithTag("training-delete-confirm").performClick()
         compose.onNodeWithTag("training-delete-confirm").assertIsNotEnabled()
@@ -118,13 +97,11 @@ class TrainingCrudUiTest {
         var confirmCalls = 0
         var dismissCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingDeleteDialog(
-                    target = target,
-                    onDismiss = { dismissCalls += 1 },
-                    onConfirm = { confirmCalls += 1 },
-                )
-            }
+            context.trainingDeleteDialog(
+                target = target,
+                onDismiss = { dismissCalls += 1 },
+                onConfirm = { confirmCalls += 1 },
+            )
         }
         compose.onNodeWithTag("training-delete-cancel").performClick()
         assertEquals(target.name, 0, confirmCalls)
@@ -136,21 +113,17 @@ class TrainingCrudUiTest {
         var editCalls = 0
         var deleteCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingSetRow(
-                    set = workoutSet(),
-                    unit = WeightUnit.KG,
-                    editable = false,
-                    onEdit = { editCalls += 1 },
-                    onDelete = { deleteCalls += 1 },
-                )
-            }
+            trainingSetRow(
+                set = workoutSet(),
+                unit = WeightUnit.KG,
+                editable = false,
+                onEdit = { editCalls += 1 },
+                onDelete = { deleteCalls += 1 },
+            )
         }
 
         compose.onNodeWithTag("training-set-row-41")
-            .assert(SemanticsMatcher("has no click action") {
-                !it.config.contains(SemanticsActions.OnClick)
-            })
+            .assertHasNoClickAction()
         compose.onNodeWithTag("training-set-delete-41").assertDoesNotExist()
         assertEquals(0, editCalls)
         assertEquals(0, deleteCalls)
@@ -161,15 +134,13 @@ class TrainingCrudUiTest {
         var editCalls = 0
         var deleteCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingSetRow(
-                    set = workoutSet(),
-                    unit = WeightUnit.KG,
-                    editable = true,
-                    onEdit = { editCalls += 1 },
-                    onDelete = { deleteCalls += 1 },
-                )
-            }
+            trainingSetRow(
+                set = workoutSet(),
+                unit = WeightUnit.KG,
+                editable = true,
+                onEdit = { editCalls += 1 },
+                onDelete = { deleteCalls += 1 },
+            )
         }
 
         compose.onNodeWithTag("training-set-row-41").performClick()
@@ -181,14 +152,12 @@ class TrainingCrudUiTest {
     @Test
     fun finished_action_controls_hide_add_and_delete_mutations() {
         compose.setContent {
-            MaterialTheme {
-                ExerciseActionControls(
-                    editable = false,
-                    onAddSet = { error("finished workout must not add") },
-                    onDeleteAction = { error("finished workout must not delete") },
-                    onHistory = {},
-                )
-            }
+            exerciseActionControls(
+                editable = false,
+                onAddSet = { error("finished workout must not add") },
+                onDeleteAction = { error("finished workout must not delete") },
+                onHistory = {},
+            )
         }
 
         compose.onNodeWithTag("training-action-add-set").assertDoesNotExist()
@@ -200,33 +169,31 @@ class TrainingCrudUiTest {
     fun exercise_card_header_exposes_delete_control_when_editable_and_collapsed() {
         var deleteCalls = 0
         compose.setContent {
-            MaterialTheme {
-                ExerciseCard(
-                    exercise = Exercise(
-                        id = "bench_press",
-                        name = "Bench Press",
-                        nameZh = "臥推",
-                        family = "Chest",
-                        category = null,
-                        primaryMuscles = emptyList(),
-                        secondaryMuscles = emptyList(),
-                        equipment = null,
-                        mechanic = null,
-                        level = null,
-                        force = null,
-                        instructions = emptyList(),
-                    ),
-                    sets = emptyList(),
-                    unit = WeightUnit.KG,
-                    expanded = false,
-                    onToggle = {},
-                    editable = true,
-                    onAddSet = {},
-                    onDeleteAction = { deleteCalls += 1 },
-                    onHistory = {},
-                    setRows = {},
-                )
-            }
+            exerciseCard(
+                exercise = Exercise(
+                    id = "bench_press",
+                    name = "Bench Press",
+                    nameZh = "臥推",
+                    family = "Chest",
+                    category = null,
+                    primaryMuscles = emptyList(),
+                    secondaryMuscles = emptyList(),
+                    equipment = null,
+                    mechanic = null,
+                    level = null,
+                    force = null,
+                    instructions = emptyList(),
+                ),
+                sets = emptyList(),
+                unit = WeightUnit.KG,
+                expanded = false,
+                onToggle = {},
+                editable = true,
+                onAddSet = {},
+                onDeleteAction = { deleteCalls += 1 },
+                onHistory = {},
+                setRows = {},
+            )
         }
 
         compose.onNodeWithTag("action-delete-header").performClick()
@@ -236,33 +203,31 @@ class TrainingCrudUiTest {
     @Test
     fun exercise_card_header_hides_delete_control_when_not_editable() {
         compose.setContent {
-            MaterialTheme {
-                ExerciseCard(
-                    exercise = Exercise(
-                        id = "bench_press",
-                        name = "Bench Press",
-                        nameZh = "臥推",
-                        family = "Chest",
-                        category = null,
-                        primaryMuscles = emptyList(),
-                        secondaryMuscles = emptyList(),
-                        equipment = null,
-                        mechanic = null,
-                        level = null,
-                        force = null,
-                        instructions = emptyList(),
-                    ),
-                    sets = emptyList(),
-                    unit = WeightUnit.KG,
-                    expanded = false,
-                    onToggle = {},
-                    editable = false,
-                    onAddSet = {},
-                    onDeleteAction = { error("non-editable card must not delete") },
-                    onHistory = {},
-                    setRows = {},
-                )
-            }
+            exerciseCard(
+                exercise = Exercise(
+                    id = "bench_press",
+                    name = "Bench Press",
+                    nameZh = "臥推",
+                    family = "Chest",
+                    category = null,
+                    primaryMuscles = emptyList(),
+                    secondaryMuscles = emptyList(),
+                    equipment = null,
+                    mechanic = null,
+                    level = null,
+                    force = null,
+                    instructions = emptyList(),
+                ),
+                sets = emptyList(),
+                unit = WeightUnit.KG,
+                expanded = false,
+                onToggle = {},
+                editable = false,
+                onAddSet = {},
+                onDeleteAction = { error("non-editable card must not delete") },
+                onHistory = {},
+                setRows = {},
+            )
         }
 
         compose.onNodeWithTag("action-delete-header").assertDoesNotExist()
@@ -273,36 +238,34 @@ class TrainingCrudUiTest {
         var upCalls = 0
         var downCalls = 0
         compose.setContent {
-            MaterialTheme {
-                ExerciseCard(
-                    exercise = Exercise(
-                        id = "bench_press",
-                        name = "Bench Press",
-                        nameZh = "臥推",
-                        family = "Chest",
-                        category = null,
-                        primaryMuscles = emptyList(),
-                        secondaryMuscles = emptyList(),
-                        equipment = null,
-                        mechanic = null,
-                        level = null,
-                        force = null,
-                        instructions = emptyList(),
-                    ),
-                    sets = emptyList(),
-                    unit = WeightUnit.KG,
-                    expanded = false,
-                    onToggle = {},
-                    editable = true,
-                    onAddSet = {},
-                    onDeleteAction = {},
-                    onHistory = {},
-                    actionId = 101L,
-                    onMoveUp = { upCalls += 1 },
-                    onMoveDown = { downCalls += 1 },
-                    setRows = {},
-                )
-            }
+            exerciseCard(
+                exercise = Exercise(
+                    id = "bench_press",
+                    name = "Bench Press",
+                    nameZh = "臥推",
+                    family = "Chest",
+                    category = null,
+                    primaryMuscles = emptyList(),
+                    secondaryMuscles = emptyList(),
+                    equipment = null,
+                    mechanic = null,
+                    level = null,
+                    force = null,
+                    instructions = emptyList(),
+                ),
+                sets = emptyList(),
+                unit = WeightUnit.KG,
+                expanded = false,
+                onToggle = {},
+                editable = true,
+                onAddSet = {},
+                onDeleteAction = {},
+                onHistory = {},
+                actionId = 101L,
+                onMoveUp = { upCalls += 1 },
+                onMoveDown = { downCalls += 1 },
+                setRows = {},
+            )
         }
 
         compose.onNodeWithTag("action-move-up-101").performClick()
@@ -314,34 +277,32 @@ class TrainingCrudUiTest {
     @Test
     fun exercise_card_header_disables_or_hides_move_controls_when_not_editable() {
         compose.setContent {
-            MaterialTheme {
-                ExerciseCard(
-                    exercise = Exercise(
-                        id = "bench_press",
-                        name = "Bench Press",
-                        nameZh = "臥推",
-                        family = "Chest",
-                        category = null,
-                        primaryMuscles = emptyList(),
-                        secondaryMuscles = emptyList(),
-                        equipment = null,
-                        mechanic = null,
-                        level = null,
-                        force = null,
-                        instructions = emptyList(),
-                    ),
-                    sets = emptyList(),
-                    unit = WeightUnit.KG,
-                    expanded = false,
-                    onToggle = {},
-                    editable = false,
-                    onAddSet = {},
-                    onDeleteAction = {},
-                    onHistory = {},
-                    actionId = 101L,
-                    setRows = {},
-                )
-            }
+            exerciseCard(
+                exercise = Exercise(
+                    id = "bench_press",
+                    name = "Bench Press",
+                    nameZh = "臥推",
+                    family = "Chest",
+                    category = null,
+                    primaryMuscles = emptyList(),
+                    secondaryMuscles = emptyList(),
+                    equipment = null,
+                    mechanic = null,
+                    level = null,
+                    force = null,
+                    instructions = emptyList(),
+                ),
+                sets = emptyList(),
+                unit = WeightUnit.KG,
+                expanded = false,
+                onToggle = {},
+                editable = false,
+                onAddSet = {},
+                onDeleteAction = {},
+                onHistory = {},
+                actionId = 101L,
+                setRows = {},
+            )
         }
 
         compose.onNodeWithTag("action-move-up-101").assertDoesNotExist()
@@ -377,15 +338,13 @@ class TrainingCrudUiTest {
     fun metadata_form_trims_subject_validates_iso_date_and_offers_six_colors() {
         var saved: WorkoutMetadataUpdate? = null
         compose.setContent {
-            MaterialTheme {
-                WorkoutMetadataDialog(
-                    initialSubject = "舊標題",
-                    initialColor = WorkoutColor.YELLOW,
-                    initialScheduledDate = "2026-07-15",
-                    onDismiss = {},
-                    onConfirm = { saved = it },
-                )
-            }
+            context.workoutMetadataDialog(
+                initialSubject = "舊標題",
+                initialColor = WorkoutColor.YELLOW,
+                initialScheduledDate = "2026-07-15",
+                onDismiss = {},
+                onConfirm = { saved = it },
+            )
         }
 
         WorkoutColor.entries.forEach { color ->
@@ -406,15 +365,13 @@ class TrainingCrudUiTest {
     @Test
     fun metadata_blank_subject_is_rejected() {
         compose.setContent {
-            MaterialTheme {
-                WorkoutMetadataDialog(
-                    initialSubject = "舊標題",
-                    initialColor = WorkoutColor.YELLOW,
-                    initialScheduledDate = "2026-07-15",
-                    onDismiss = {},
-                    onConfirm = { error("blank subject must not write") },
-                )
-            }
+            context.workoutMetadataDialog(
+                initialSubject = "舊標題",
+                initialColor = WorkoutColor.YELLOW,
+                initialScheduledDate = "2026-07-15",
+                onDismiss = {},
+                onConfirm = { error("blank subject must not write") },
+            )
         }
 
         compose.onNodeWithTag("workout-metadata-subject").performTextReplacement("   ")
@@ -426,15 +383,13 @@ class TrainingCrudUiTest {
         var writes = 0
         var dismisses = 0
         compose.setContent {
-            MaterialTheme {
-                WorkoutMetadataDialog(
-                    initialSubject = "舊標題",
-                    initialColor = WorkoutColor.YELLOW,
-                    initialScheduledDate = "2026-07-15",
-                    onDismiss = { dismisses += 1 },
-                    onConfirm = { writes += 1 },
-                )
-            }
+            context.workoutMetadataDialog(
+                initialSubject = "舊標題",
+                initialColor = WorkoutColor.YELLOW,
+                initialScheduledDate = "2026-07-15",
+                onDismiss = { dismisses += 1 },
+                onConfirm = { writes += 1 },
+            )
         }
 
         compose.onNodeWithTag("workout-metadata-subject").performTextReplacement("新標題")
@@ -447,14 +402,12 @@ class TrainingCrudUiTest {
     fun location_rename_trims_unique_value() {
         var renamed: List<String>? = null
         compose.setContent {
-            MaterialTheme {
-                LocationRenameDialog(
-                    locations = listOf("家", "公司"),
-                    location = "家",
-                    onDismiss = {},
-                    onConfirm = { renamed = it },
-                )
-            }
+            context.locationRenameDialog(
+                locations = listOf("家", "公司"),
+                location = "家",
+                onDismiss = {},
+                onConfirm = { renamed = it },
+            )
         }
         compose.onNodeWithTag("location-rename-value").performTextReplacement("  健身房  ")
         compose.onNodeWithTag("location-rename-confirm").performClick()
@@ -465,14 +418,12 @@ class TrainingCrudUiTest {
     fun location_rename_invalid_or_cancel_never_writes() {
         var invalidWrites = 0
         compose.setContent {
-            MaterialTheme {
-                LocationRenameDialog(
-                    locations = listOf("家", "公司"),
-                    location = "家",
-                    onDismiss = {},
-                    onConfirm = { invalidWrites += 1 },
-                )
-            }
+            context.locationRenameDialog(
+                locations = listOf("家", "公司"),
+                location = "家",
+                onDismiss = {},
+                onConfirm = { invalidWrites += 1 },
+            )
         }
         compose.onNodeWithTag("location-rename-value").performTextReplacement(" 公司 ")
         compose.onNodeWithTag("location-rename-confirm").assertIsNotEnabled()
@@ -487,12 +438,10 @@ class TrainingCrudUiTest {
         var resetCalls = 0
         var dismissCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingPreferencesResetDialog(
-                    onDismiss = { dismissCalls += 1 },
-                    onConfirm = { resetCalls += 1 },
-                )
-            }
+            context.trainingPreferencesResetDialog(
+                onDismiss = { dismissCalls += 1 },
+                onConfirm = { resetCalls += 1 },
+            )
         }
         compose.onNodeWithTag("training-prefs-reset-confirm").performClick()
         compose.onNodeWithTag("training-prefs-reset-confirm").assertIsNotEnabled()
@@ -506,12 +455,10 @@ class TrainingCrudUiTest {
         var resetCalls = 0
         var dismissCalls = 0
         compose.setContent {
-            MaterialTheme {
-                TrainingPreferencesResetDialog(
-                    onDismiss = { dismissCalls += 1 },
-                    onConfirm = { resetCalls += 1 },
-                )
-            }
+            context.trainingPreferencesResetDialog(
+                onDismiss = { dismissCalls += 1 },
+                onConfirm = { resetCalls += 1 },
+            )
         }
         compose.onNodeWithTag("training-prefs-reset-cancel").performClick()
         assertEquals(0, resetCalls)
@@ -528,17 +475,15 @@ class TrainingCrudUiTest {
             prefs.setMet(7.25)
             prefs.setLocations(listOf("自訂場地"))
         }
-        val currentUnit = mutableStateOf(WeightUnit.LB)
+        var currentUnit = WeightUnit.LB
 
         try {
             compose.setContent {
-                MaterialTheme {
-                    SettingsScreen(
-                        prefs = prefs,
-                        unit = currentUnit.value,
-                        onUnit = { currentUnit.value = it },
-                    )
-                }
+                put(SettingsScreen(context, compose.scope, 
+                    prefs = prefs,
+                    unit = currentUnit,
+                    onUnit = { currentUnit = it },
+                ), MATCH, MATCH)
             }
             compose.waitUntil(5_000) {
                 editableText("training-settings-bodyweight") == "81.5"
@@ -550,7 +495,7 @@ class TrainingCrudUiTest {
                     .fetchSemanticsNodes().isNotEmpty()
             }
             compose.onNodeWithTag("training-prefs-reset-confirm").performClick()
-            compose.waitUntil(5_000) { currentUnit.value == WeightUnit.KG }
+            compose.waitUntil(5_000) { currentUnit == WeightUnit.KG }
 
             assertEquals("", editableText("training-settings-bodyweight"))
             assertEquals("5", editableText("training-settings-met"))
@@ -573,14 +518,12 @@ class TrainingCrudUiTest {
         val prefs = TrainingPrefs(ApplicationProvider.getApplicationContext())
         var unitCalls = 0
         compose.setContent {
-            MaterialTheme {
-                SettingsScreen(
-                    prefs = prefs,
-                    unit = WeightUnit.LB,
-                    onUnit = { unitCalls += 1 },
-                    resetPreferences = { error("secret reset failure") },
-                )
-            }
+            put(SettingsScreen(context, compose.scope, 
+                prefs = prefs,
+                unit = WeightUnit.LB,
+                onUnit = { unitCalls += 1 },
+                resetPreferences = { error("secret reset failure") },
+            ), MATCH, MATCH)
         }
 
         compose.onNodeWithTag("training-prefs-reset").performScrollTo().performClick()
@@ -607,8 +550,5 @@ class TrainingCrudUiTest {
         completedAt = 1L,
     )
 
-    private fun editableText(tag: String): String = compose.onNodeWithTag(tag)
-        .fetchSemanticsNode()
-        .config[SemanticsProperties.EditableText]
-        .text
+    private fun editableText(tag: String): String = compose.onNodeWithTag(tag).text
 }

@@ -1,35 +1,28 @@
 package com.hamanpaul.healthintegrator.ui.training
 
 import android.content.Context
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.test.hasText
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithTag
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performTextReplacement
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.Applied
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.AppDatabase
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
+import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
 import com.hamanpaul.healthintegrator.training.model.WorkoutSet
 import kotlinx.coroutines.runBlocking
+
+
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import java.time.LocalDate
+import java.util.concurrent.CountDownLatch
 
 class TrainingFlowTest {
-    @get:Rule val compose = createComposeRule()
+    @get:Rule val compose = ViewRule()
 
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private val db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
@@ -38,58 +31,128 @@ class TrainingFlowTest {
     private fun waitForText(text: String) =
         compose.waitUntil(10_000) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
 
-    private fun setDetail(workoutId: Long) = compose.setContent {
-        var revision by remember { mutableIntStateOf(0) }
-        MaterialTheme {
-            SessionDetailScreen(
-                repo, WeightUnit.LB, repo.workoutById(workoutId)!!, editable = true, refreshRevision = revision,
-                expanded = null, onToggle = {}, onNavigate = {}, onPrompt = {},
-                onMutationResult = { revision++; it is Applied },
-            )
-        }
+    private lateinit var detail: SessionDetailScreen
+
+    private fun setDetail(workoutId: Long, repo: TrainingRepository = this.repo) = compose.setContent {
+        detail = SessionDetailScreen(
+            context, compose.scope, repo, WeightUnit.LB, repo.workoutById(workoutId)!!, editable = true,
+            onMutationResult = { detail.reload(); it is Applied },
+        )
+        put(detail, MATCH, MATCH)
+        detail.reload()
     }
 
-    /** 回到月曆後訓練就算關閉：從設定頁返回時要停在月曆，不能再打開可能過期的訓練。 */
-    @Test fun returning_to_the_calendar_closes_the_workout() {
-        val today = LocalDate.now()
-        val dao = DatabaseProvider.get(context).workoutDao()
-        val appRepo = TrainingRepository(DatabaseProvider.get(context).exerciseDao(), dao)
-        val id = appRepo.createWorkout(System.currentTimeMillis(), today.toString(), "回歸測試")
+    private val today = LocalDate.now()
+
+    /** 在正式資料庫建一筆今天的訓練並打開整個 App；結束後刪除。 */
+    private fun withOpenWorkout(subject: String, test: (repo: TrainingRepository, id: Long) -> Unit) {
+        val appRepo = DatabaseProvider.get(context).run { TrainingRepository(exerciseDao(), workoutDao()) }
+        val id = appRepo.createWorkout(System.currentTimeMillis(), today.toString(), subject)
+        appRepo.addAction(id, "Barbell_Squat")
+        appRepo.workoutsByDate()
         try {
-            compose.setContent { MaterialTheme { TrainingRoot() } }
-            waitForText("回歸測試")
+            compose.setContent { put(TrainingRoot(context, compose.scope, appRepo), MATCH, MATCH) }
             compose.onNodeWithText("${today.dayOfMonth}").performClick()
-            waitForText("＋")
-            compose.onNodeWithText("回歸測試").performClick()
-            waitForText("＋ 動作")
-            compose.onNodeWithText("←").performClick()
-            waitForText("🔒 鎖定中")
-            compose.onNodeWithText("⚙").performClick()
-            waitForText("單位")
-            compose.onNodeWithText("←").performClick()
-            waitForText("🔒 鎖定中")
-            compose.onNode(hasText("＋ 動作")).assertDoesNotExist()
+            compose.onNodeWithText(subject).performClick()
+            waitForText("▼")
+            test(appRepo, id)
         } finally {
             appRepo.deleteWorkout(id)
         }
     }
 
+    /** 回到月曆後訓練就算關閉：從設定頁返回時要停在月曆，不能再打開可能過期的訓練。 */
+    @Test fun returning_to_the_calendar_closes_the_workout() = withOpenWorkout("回歸測試") { _, _ ->
+        compose.onNodeWithText("←").performClick()
+        waitForText("🔒 鎖定中")
+        compose.onNodeWithText("⚙").performClick()
+        waitForText("單位")
+        compose.onNodeWithText("←").performClick()
+        waitForText("🔒 鎖定中")
+        compose.onNodeWithText("＋ 動作").assertDoesNotExist()
+    }
+
+    /** 訓練在別處結束後，下一次寫入會失敗：要顯示原因，並收起所有修改按鈕。 */
+    @Test fun workout_finished_elsewhere_becomes_read_only() = withOpenWorkout("別處結束") { _, id ->
+        DatabaseProvider.get(context).workoutDao().finishWorkoutGuarded(id, System.currentTimeMillis(), null)
+        compose.onNodeWithText("結束").performClick()
+        waitForText("此訓練已結束，無法修改動作或組數。")
+        assertTrue("訊息要攔住觸控", compose.onNodeWithText("此訓練已結束，無法修改動作或組數。").view.isClickable)
+        waitForText("訓練已在其他流程結束")
+        compose.onNodeWithText("＋ 動作").assertDoesNotExist()
+        compose.onNodeWithTag("action-delete-header").assertDoesNotExist()
+    }
+
+    @Test fun deleting_a_rescheduled_workout_returns_to_its_new_date() = withOpenWorkout("改期後刪除") { _, _ ->
+        val newDate = today.plusDays(40).toString()
+        compose.onNodeWithTag("workout-edit").performClick()
+        compose.onNodeWithTag("workout-metadata-date").performTextReplacement(newDate)
+        compose.onNodeWithTag("workout-metadata-confirm").performClick()
+        compose.waitUntil(5_000) { openDialog == null }
+        compose.onNodeWithTag("workout-delete").performClick()
+        compose.onNodeWithTag("workout-delete-confirm").performClick()
+        waitForText("這天還沒有訓練，按 ＋ 新增")
+        assertEquals(2, compose.onAllNodesWithText(newDate).fetchSemanticsNodes().size)
+    }
+
+    @Test fun only_one_dialog_opens_at_a_time() {
+        compose.setContent { repeat(2) { context.workoutDeleteDialog({}) {} } }
+        assertEquals(1, compose.onAllNodesWithTag("workout-delete-confirm").fetchSemanticsNodes().size)
+        compose.onNodeWithTag("workout-delete-cancel").performClick()
+        compose.setContent { context.workoutDeleteDialog({}) {} }
+        compose.onNodeWithTag("workout-delete-confirm").assertExists()
+    }
+
+    /** 程式填入的值（例如開啟設定時）不算輸入，否則會把預設值寫成使用者的設定。 */
+    @Test fun only_typing_counts_as_input() {
+        val typed = mutableListOf<String>()
+        lateinit var field: Field
+        compose.setContent { field = field("體重", "70", "field") { typed += it } }
+        compose.runOnIdle { field.value = "71" }
+        assertEquals(emptyList<String>(), typed)
+        compose.onNodeWithTag("field").performTextReplacement("72")
+        assertEquals(listOf("72"), typed)
+    }
+
     @Test fun create_button_submits_only_once() {
         var created = 0
-        compose.setContent { MaterialTheme { CreateWorkout(LocalDate.of(2026, 6, 17)) { _, _, _ -> created++ } } }
+        compose.setContent { createWorkout(LocalDate.of(2026, 6, 17)) { _, _, _ -> created++ } }
         repeat(2) { compose.onNodeWithText("建立").performClick() }
         assertEquals(1, created)
     }
 
-    @Test fun quick_moves_save_the_order_on_screen() {
+    /** 排序的寫入會停在這裡，直到測試放行。 */
+    private val reorderGate = CountDownLatch(1)
+    private val slowRepo = TrainingRepository(db.exerciseDao(), object : WorkoutDao by db.workoutDao() {
+        override fun reorderActionsGuarded(workoutId: Long, orderedActionIds: List<Long>) =
+            reorderGate.await().let { db.workoutDao().reorderActionsGuarded(workoutId, orderedActionIds) }
+    })
+
+    /** 建立 a、b、c 三個動作，執行 [test] 後才放行寫入；回傳最後存下來的順序（原本位置的編號）。 */
+    private fun orderAfter(test: (moveFirstDown: () -> Unit) -> Unit): List<Int> {
         val workoutId = repo.createWorkout(1L, "2026-06-17", "排序")
         val ids = listOf("a", "b", "c").map { (repo.addAction(workoutId, it) as Applied).value }
-        setDetail(workoutId)
+        setDetail(workoutId, slowRepo)
         waitForText("a")
-        // 三個動作下移 3n + 2 次等於下移 2 次；多按幾輪才碰得到「寫入完成、重讀未完成」的空檔。
-        repeat(20) { compose.onNodeWithTag("action-move-down-${ids[0]}").performClick() }
-        compose.waitUntil(5_000) { repo.actionsForWorkout(workoutId).map { it.id } == listOf(ids[1], ids[2], ids[0]) }
+        test { compose.onNodeWithTag("action-move-down-${ids[0]}").performClick() }
+        reorderGate.countDown()
+        Thread.sleep(500)
+        compose.waitForIdle()
+        return db.workoutDao().exercisesForWorkout(workoutId).map { ids.indexOf(it.id) }
     }
+
+    @Test fun quick_moves_save_the_order_on_screen() =
+        assertEquals(listOf(1, 2, 0), orderAfter { moveFirstDown -> repeat(2) { moveFirstDown() } })
+
+    /** 排序還沒寫完時，重讀到的舊順序不能蓋掉畫面，否則接著會被存回去。 */
+    @Test fun a_reload_during_a_move_does_not_undo_it() = assertEquals(
+        listOf(1, 0, 2),
+        orderAfter { moveFirstDown ->
+            moveFirstDown()
+            compose.runOnIdle { detail.reload() }
+            Thread.sleep(200)
+        },
+    )
 
     @Test fun tonnage_of_pound_weights_is_rounded() {
         val workoutId = repo.createWorkout(1L, "2026-06-17", "磅")
@@ -103,7 +166,7 @@ class TrainingFlowTest {
         val prefs = TrainingPrefs(context)
         try {
             runBlocking { prefs.setBodyweightKg(81.5); prefs.setMet(7.25) }
-            compose.setContent { MaterialTheme { SettingsScreen(prefs, WeightUnit.KG, {}) } }
+            compose.setContent { put(SettingsScreen(context, compose.scope, prefs, WeightUnit.KG, {}), MATCH, MATCH) }
             waitForText("81.5")
             compose.onNodeWithTag("training-settings-bodyweight").performTextReplacement("")
             compose.onNodeWithTag("training-settings-met").performTextReplacement("")

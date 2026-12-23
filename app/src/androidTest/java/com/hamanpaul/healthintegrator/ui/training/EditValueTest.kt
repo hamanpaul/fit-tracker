@@ -1,19 +1,9 @@
 package com.hamanpaul.healthintegrator.ui.training
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.ui.test.assert
-import androidx.compose.ui.test.assertIsEnabled
-import androidx.compose.ui.test.assertIsNotEnabled
-import androidx.compose.ui.test.assertTextEquals
-import androidx.compose.ui.test.hasScrollAction
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onNodeWithTag
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performTextReplacement
 import com.hamanpaul.healthintegrator.training.model.Fatigue
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+
+
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -22,7 +12,7 @@ import org.junit.Rule
 import org.junit.Test
 
 class EditValueTest {
-    @get:Rule val composeRule = createComposeRule()
+    @get:Rule val composeRule = ViewRule()
 
     private data class Saved(
         val reps: Int,
@@ -110,29 +100,27 @@ class EditValueTest {
     @Test fun editor_is_scrollable_for_ime_reachability() {
         setEditor(onConfirm = { _, _, _, _ -> })
 
-        composeRule.onNodeWithTag(EDITOR).assert(hasScrollAction())
+        composeRule.onNodeWithTag(EDITOR).assertIsScrollable()
     }
 
     @Test fun changing_unit_preserves_reps_and_rest_edits() {
-        val unit = mutableStateOf(WeightUnit.KG)
+        lateinit var editor: EditValue
         composeRule.setContent {
-            MaterialTheme {
-                EditValue(
-                    initialReps = 8,
-                    initialWeightKg = 20.0,
-                    initialRest = 30,
-                    initialFatigue = Fatigue.MODERATE,
-                    unit = unit.value,
-                    onConfirm = { _, _, _, _ -> },
-                    onCancel = {},
-                )
-            }
+            editor = put(EditValue(context, 
+                initialReps = 8,
+                initialWeightKg = 20.0,
+                initialRest = 30,
+                initialFatigue = Fatigue.MODERATE,
+                unit = WeightUnit.KG,
+                onConfirm = { _, _, _, _ -> },
+                onCancel = {},
+            ), MATCH, MATCH)
         }
         composeRule.onNodeWithTag(REPS).performTextReplacement("12")
         composeRule.onNodeWithTag(WEIGHT).performTextReplacement("22")
         composeRule.onNodeWithTag(REST).performTextReplacement("45")
 
-        composeRule.runOnIdle { unit.value = WeightUnit.LB }
+        composeRule.runOnIdle { editor.unit = WeightUnit.LB }
 
         composeRule.onNodeWithTag(REPS).assertTextEquals("12")
         composeRule.onNodeWithTag(WEIGHT).assertTextEquals("48.5")
@@ -145,17 +133,15 @@ class EditValueTest {
         onCancel: () -> Unit = {},
     ) {
         composeRule.setContent {
-            MaterialTheme {
-                EditValue(
-                    initialReps = 8,
-                    initialWeightKg = 20.0,
-                    initialRest = 30,
-                    initialFatigue = Fatigue.MODERATE,
-                    unit = unit,
-                    onConfirm = onConfirm,
-                    onCancel = onCancel,
-                )
-            }
+            put(EditValue(context, 
+                initialReps = 8,
+                initialWeightKg = 20.0,
+                initialRest = 30,
+                initialFatigue = Fatigue.MODERATE,
+                unit = unit,
+                onConfirm = onConfirm,
+                onCancel = onCancel,
+            ), MATCH, MATCH)
         }
     }
 
