@@ -74,11 +74,7 @@ class SettingsScreen(
         }
     }
 
-    private fun changeUnit(u: WeightUnit) {
-        unit = u
-        showUnits()
-        onUnit(u)
-    }
+    private fun changeUnit(u: WeightUnit) { unit = u; showUnits(); onUnit(u) }
 
     private fun showLocations() {
         places.removeAllViews()

@@ -13,8 +13,9 @@ import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.InsetDrawable
 import android.graphics.drawable.RippleDrawable
-import android.os.Build
 import android.text.InputType
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -55,8 +56,8 @@ fun TextView.style(type: Type, color: Int) {
     textSize = type.size
     letterSpacing = type.spacing / type.size
     if (type.medium) typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
-    if (Build.VERSION.SDK_INT >= 28) lineHeight = type.line.sp.roundToInt()
-    minHeight = type.line.sp.roundToInt() // lineHeight 不影響單行文字的高度
+    setLineSpacing(type.line.sp - paint.getFontMetricsInt(null), 1f)
+    minHeight = type.line.sp.roundToInt() // 行距不影響單行文字的高度
     gravity = Gravity.CENTER_VERTICAL
     setTextColor(color)
 }
@@ -124,21 +125,26 @@ fun ViewGroup.text(
     text: CharSequence, type: Type = Type.BODY, color: Int = ON_SURFACE, width: Int = WRAP, weight: Float = 0f, tag: String? = null,
 ) = put(TextView(context).apply { style(type, color); this.text = text; this.tag = tag }, width, WRAP, weight)
 
-/** 會回收列的清單；[row] 依序號回傳列，第二個參數是可重用的舊列。 */
-fun ViewGroup.list(count: () -> Int, row: (Int, View?) -> View): BaseAdapter {
+/** 會回收列的清單；[row] 依序號回傳列，第二個參數是可重用的舊列。不能重用舊列的列要讓 [reusable] 回 false。 */
+fun ViewGroup.list(count: () -> Int, reusable: (Int) -> Boolean = { true }, row: (Int, View?) -> View): BaseAdapter {
     val rows = object : BaseAdapter() {
         override fun getCount() = count()
         override fun getItem(position: Int) = position
         override fun getItemId(position: Int) = position.toLong()
+        override fun getItemViewType(position: Int) = if (reusable(position)) 0 else IGNORE_ITEM_VIEW_TYPE
         override fun getView(position: Int, old: View?, parent: ViewGroup) = row(position, old)
     }
     put(ListView(context), MATCH, 0, 1f).apply {
-        divider = null
-        setSelector(android.R.color.transparent)
-        isVerticalScrollBarEnabled = false
+        divider = null; setSelector(android.R.color.transparent); isVerticalScrollBarEnabled = false
         adapter = rows
     }
     return rows
+}
+
+/** 一個元件顯示多行：第一行用一般文字色，其餘沿用元件的顏色。比一行一個元件省記憶體。 */
+fun TextView.titled(title: String, vararg rest: String?) {
+    text = SpannableString(listOfNotNull(title, *rest).joinToString("\n"))
+        .apply { setSpan(ForegroundColorSpan(ON_SURFACE), 0, title.length, 0) }
 }
 
 /** 觸控範圍 48dp、外觀 40dp 的按鈕；[filled] 為主要動作。 */
