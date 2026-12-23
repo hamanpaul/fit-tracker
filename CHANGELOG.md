@@ -5,7 +5,10 @@
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-23
+
 ### Added
+- TestPilot 模擬器 PR 驗證工具（issue #57）：建立 `scripts/testpilot.sh` 工具腳本與 Gradle `testpilot` 驗證任務，支援自動檢索已合併 PR/Commit、模擬器 (AVD) 背景啟動與偵測、執行 Android connected 測試或實機驗證，並提供 `--dry-run` 模式與測試套件 `scripts/test_testpilot.sh`。
 - 首頁問題回報按鈕（issue #54）：於 StatusScreen 新增「問題回報」按鈕，點擊時匯集系統版本號、SMB 設定狀態、上次同步時間及 Health Connect 權限狀態，並開啟 GitHub Issue 開立頁面。
 - 月曆今日日期高亮顯示（issue #55）：於 `CalendarHome` 渲染月曆時判斷當前日期，並以淡黃色背景 (`#FFF9C4`) 高亮當日格子，方便使用者快速定位當天日期。
 - TestPilot 模擬器 PR 驗證工具（issue #57）：新增 `scripts/testpilot.sh` 工具腳本與 Gradle `testpilot` task，支援自動檢索已合併 PR/Commit、模擬器 (AVD) 啟動與偵測、執行 Android connected 測試或實機驗證，並附帶 `scripts/test_testpilot.sh` 測試與 `docs/testpilot.md` 文件。
@@ -15,7 +18,32 @@
 - 月曆訓練排程手勢編輯（issue #41）：支援在月曆層長按並拖動訓練課表至其他日期以直接修改其排程日期（scheduledDate），拖動時支援 graphicsLayer 平移與半透明化平滑視覺反饋。
 - CI instrumented test gate（issue #20）：`android-ci` 新增平行 `instrumented-tests` job，於 `ubuntu-latest` 啟用 KVM並使用釘住 `v2.38.0` 的 Android emulator action，在 API 29 x86_64 clean emulator 執行既有 25 個 `:app:connectedDebugAndroidTest`；job 以 25 分鐘 timeout 限制卡住成本，並在成功/失敗時保存 7 天 connected test reports。另新增由 `unit-tests` job 自動執行的 workflow contract check，防止 emulator gate 關鍵設定回歸。
 
+### Changed
+- 將 policy manifest 遷移為 `.project-policy.yml`、pin paulsha-conventions v1.0.14，並加入可攜的 Android preflight launcher。
+- Issue #63：將 873 張權利鏈未充分證實的第三方 exercise 照片替換成專案生成、逐張 actual-pixel audit 且 SHA 綁定的黑白動作圖示；runtime 改為全離線、移除照片 URL／設定，並加入 metadata／generated-image 分離的 provenance、manifest 與全量 pixel/hash gates。
+- 專案改名 `fit-tracker`，只保留重訓；開啟 App 直接進入重訓月曆。移除體脂同步、Health Connect、SMB、Garmin 匯出、問題回報與所有網路權限。改以 R8 release build 交付；月曆、動作庫、訓練詳情、參數回顧與歷史清單改用記憶體快取，搜尋改為單次掃描，縮圖改為內建解碼。修正月曆拖曳改期無法使用、回到月曆後仍可能開啟過期的訓練、連點「建立」重複建立、連點排序可能存成較早的順序、磅數訓練量顯示過長小數、清空體重／MET 不會存檔，以及 `versionName` 與 `VERSION` 不一致（issue #65）。升級時刪除舊的 SMB 帳密與同步設定。`testpilot.sh` 只自動選用模擬器，避免測試清掉手機上的訓練紀錄。applicationId、資料庫檔名與 Room schema 不變，覆蓋升級會保留既有訓練紀錄。（OpenSpec `focus-on-strength-training`）
+- 升級 paulsha-conventions policy 至 v1.0.15：同步 `.project-policy.yml`、四份 agent convention 檔（`CLAUDE.md`/`AGENTS.md`/`GEMINI.md`/`.github/copilot-instructions.md`，含 `managed-by` 標記）與 canonical `.github/workflows/policy-check.yml` 的 `policy_version`/`workflow_ref`/`policy_engine_ref` 至新版釘選 commit（`a764806046c410eb4f254ac0b6a8aec8b7559dab`）。
+- paulsha-conventions 由 v1.0.15 升至 v1.0.19：同步更新 `.project-policy.yml`、四份 agent convention 檔與 policy workflow 的 release commit pin。GitHub Actions 無法執行期間，以本機 `preflight-ci` 作為合併前的檢查。
+- 動作圖片權利鏈與全離線圖示切換（issue #63）：把 873 張 free-exercise-db 真人縮圖替換成一動作一張的專案生成黑白火柴人／pictogram；移除第三方全尺寸照片 URL、線上載入設定與未使用的照片 dialog。每張來源 PNG 均有 movement contract、deterministic English prompt、11 項 actual-pixel audit 與 SHA-256，建置成 256×256 lossless WebP 後再由 APK manifest 綁定 spec/prompt/audit/source/output hashes。另將 free-exercise-db 限縮為 immutable revision `b0eed061` 的 metadata 來源，加入 source／APK notice、全量 ID/hash gate 與 873 張解碼像素不變量；不改 exercise IDs、Room schema、workout data 或 Garmin payload。（OpenSpec `replace-exercise-photos-with-generated-logos`）
+- 調整動作組數歷史回顧與建議預設值（issue #56）：歷史組數回顧與建議預設值（NewSetDefaults、ExerciseHistoryAgg、ExerciseUsageAgg）統一依據「上次同動作最後一組」（completedAt / setIndex 最大者）的重量與組數，取代歷史最大值 (max/PR)；並擴充相關單元測試。
+- Google Health (Health Connect) 整合 replan 與 UI/設定文案同步（issue #42）：於 `docs/google_health_plan.md` 建立並補齊完整的 Google Health 整合架構與 API/SDK 遷移規劃文件；檢視並更新 `HealthPermissions`、`AppUi`、`SettingsScreen` 等 UI 介面與設定文案為「Google Health (Health Connect)」；新增 `HealthPermissionsTest` 單元測試驗證文案與權限輔助訊息符合規範。
+- Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.15，並啟用 `changelog.d` fragment gate。
+- 重訓 CRUD 與設定重置完整化（issues #26/#30）：新增 Workout metadata更新與整筆刪除、Action/Set交易式刪除與 owner/lifecycle檢查、刪後 index壓縮、明確 mutation results，並保持 coroutine cancellation 向上傳播；Compose UI加入 confirmed delete、finished child唯讀、success-only `refreshRevision`、Calendar/Day/Detail即時 reload、地點改名與訓練偏好 reset。SMB reset以 checked encrypted-password clear、metadata clear、tagged/awaited WorkManager cancellation及 worker re-arm鎖完成本機停用，並固定揭露已開始或既有遠端 export不會被召回。無 Room schema、`VERSION`、ExercisePicker、Health Connect或 export payload變更；OpenSpec change `complete-training-crud` 已封存。
+- 重訓動作 picker 探索改善（issues #28/#29）：搜尋框改為固定顯示，任何 family/pattern/history mode 輸入中英文 query 都切換至全庫結果，清空後恢復原 mode 與展開狀態；空 query 預設 7 大系，展開後依「最近 5 個 distinct → M3 §6 建議動作 → 槓鈴 → 啞鈴 → cable → 器械 → 徒手 → 其他」first-match 去重分段，873 筆 bundled 動作皆可達。無 DB schema、assets dataset 或 VERSION 變更；新增 pure catalog/curated-ID tests、Room whitespace search test 與 Compose mode-restore tests。OpenSpec change `2026-07-15-improve-exercise-picker-discovery` 已封存。
+- docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。
+
 ### Fixed
+- `changelog-guard` 改為接受 `changelog.d/*.md` fragment，解除與 fragment 模型的衝突。
+  
+  該 guard 原本只認 `CHANGELOG.md` 本身有變動，但 policy v1.0.9+ 的 fragment 模型明定
+  **不再直接編輯 `CHANGELOG.md [Unreleased]`**，改由 release 時
+  `policy-check-changelog collate` 將 `changelog.d/*.md` 併入。兩者衝突的結果是：任何
+  遵循現行 fragment 模型的 PR 都會被這個 repo-owned guard 擋下（本次 policy v1.0.15
+  升級 PR 即命中）。
+  
+  改為「改了 `CHANGELOG.md` **或** 新增 `changelog.d/*.md` fragment」皆通過。此為既有
+  衝突，非本次升級引入。
+- 修正 `changelog.d/48-project-policy-manifest.md` 的非法 `type: chore`（`chore` 不在 fragment 型別白名單內，導致 `collate` 直接以 `FragmentError` 擋下 release）為 `type: change`，內容不變。此缺陷早於本次 policy 1.0.15 升級即已存在（隨 #48 PR 併入 main），本次升級順手修正以讓 `collate` 乾跑通過。
 - 重新同步按鈕 UX 與 SMB 條件檢查（issue #52）：點擊「重新同步」按鈕時加入 `evaluateSyncTrigger` 判斷；若 SMB 尚未完成設定，跳出 Toast 提示「請先完成 SMB 設定」；若已設定則發送背景 Task 並跳出 Toast 提示「已觸發重新同步」，避免 UI 缺乏狀態反饋。
 - 單刪動作增強與 UI 可用性修正（issue #43）：於 `ExerciseCard` 標題列右側新增直接觸發動作刪除的按鈕（testTag `"action-delete-header"`），使使用者在動作卡片未展開狀態下亦能直接進行單刪動作，並新增 Compose UI 自動化測試驗證刪除流與權限控制。
 - 月曆與 UI 導航體驗優化（issues #35/#36/#37/#38/#39/#41）：
@@ -24,15 +52,6 @@
   - 移除訓練記錄組數卡片展開時的動作縮圖（ExerciseThumb），使其僅在挑選動作畫面顯示（issue #37）。
   - 整合多層返回鍵 BackHandler 處理，除子畫面返回上一頁外，重訓月曆層按返回鍵可回退至體脂同步頁，並在 Manifest 宣告 enableOnBackInvokedCallback 以使 Android 13+ 實機手勢返回與返回鍵正常攔截，避免退回桌面（issue #38）。
   - AndroidManifest.xml 加入 queries 區塊，賦予 Health Connect 套件（com.google.android.apps.healthdata）可見性，並宣告 ViewPermissionUsageActivity 的 activity-alias 註冊，解決 Android 14+ 實機點擊授權沒反應的問題（issue #39）。
-
-### Changed
-- 動作圖片權利鏈與全離線圖示切換（issue #63）：把 873 張 free-exercise-db 真人縮圖替換成一動作一張的專案生成黑白火柴人／pictogram；移除第三方全尺寸照片 URL、線上載入設定與未使用的照片 dialog。每張來源 PNG 均有 movement contract、deterministic English prompt、11 項 actual-pixel audit 與 SHA-256，建置成 256×256 lossless WebP 後再由 APK manifest 綁定 spec/prompt/audit/source/output hashes。另將 free-exercise-db 限縮為 immutable revision `b0eed061` 的 metadata 來源，加入 source／APK notice、全量 ID/hash gate 與 873 張解碼像素不變量；不改 exercise IDs、Room schema、workout data 或 Garmin payload。（OpenSpec `replace-exercise-photos-with-generated-logos`）
-- 調整動作組數歷史回顧與建議預設值（issue #56）：歷史組數回顧與建議預設值（NewSetDefaults、ExerciseHistoryAgg、ExerciseUsageAgg）統一依據「上次同動作最後一組」（completedAt / setIndex 最大者）的重量與組數，取代歷史最大值 (max/PR)；並擴充相關單元測試。
-- Google Health (Health Connect) 整合 replan 與 UI/設定文案同步（issue #42）：於 `docs/google_health_plan.md` 建立並補齊完整的 Google Health 整合架構與 API/SDK 遷移規劃文件；檢視並更新 `HealthPermissions`、`AppUi`、`SettingsScreen` 等 UI 介面與設定文案為「Google Health (Health Connect)」；新增 `HealthPermissionsTest` 單元測試驗證文案與權限輔助訊息符合規範。
-- Policy manifest 改用 canonical `.project-policy.yml`，workflow 與 agent marker 同步 pin v1.0.15，並啟用 `changelog.d` fragment gate。
-- 重訓 CRUD 與設定重置完整化（issues #26/#30）：新增 Workout metadata更新與整筆刪除、Action/Set交易式刪除與 owner/lifecycle檢查、刪後 index壓縮、明確 mutation results，並保持 coroutine cancellation 向上傳播；Compose UI加入 confirmed delete、finished child唯讀、success-only `refreshRevision`、Calendar/Day/Detail即時 reload、地點改名與訓練偏好 reset。SMB reset以 checked encrypted-password clear、metadata clear、tagged/awaited WorkManager cancellation及 worker re-arm鎖完成本機停用，並固定揭露已開始或既有遠端 export不會被召回。無 Room schema、`VERSION`、ExercisePicker、Health Connect或 export payload變更；OpenSpec change `complete-training-crud` 已封存。
-- 重訓動作 picker 探索改善（issues #28/#29）：搜尋框改為固定顯示，任何 family/pattern/history mode 輸入中英文 query 都切換至全庫結果，清空後恢復原 mode 與展開狀態；空 query 預設 7 大系，展開後依「最近 5 個 distinct → M3 §6 建議動作 → 槓鈴 → 啞鈴 → cable → 器械 → 徒手 → 其他」first-match 去重分段，873 筆 bundled 動作皆可達。無 DB schema、assets dataset 或 VERSION 變更；新增 pure catalog/curated-ID tests、Room whitespace search test 與 Compose mode-restore tests。OpenSpec change `2026-07-15-improve-exercise-picker-discovery` 已封存。
-- docs：`CLAUDE.md` Project Tracker 收尾同步（2026-07-07 實機回饋 wave 完結：issues #8/#14/#15/#16/#17 全數修復關閉、CI gates 上線、切出 first release v0.0.1；follow-up：#20 CI instrumented job）。
 
 ## [0.0.1] - 2026-07-07
 
