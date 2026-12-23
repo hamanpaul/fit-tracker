@@ -1,216 +1,158 @@
 package com.hamanpaul.healthintegrator.ui.training
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Button
-import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.luminance
-import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.layout.LayoutCoordinates
-import androidx.compose.ui.layout.boundsInWindow
-import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.center
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
-import androidx.compose.ui.unit.toOffset
+import android.content.Context
+import android.graphics.Color
+import android.text.TextUtils
+import android.view.DragEvent
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import android.widget.LinearLayout
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMonth
 import com.hamanpaul.healthintegrator.training.calendar.CalendarWorkout
 import com.hamanpaul.healthintegrator.training.model.WorkoutColor
-import com.hamanpaul.healthintegrator.ui.training.components.WorkoutColorUi
 import java.time.LocalDate
 import java.time.YearMonth
 
 /** 第 0 欄是週日（紅），第 6 欄是週六（藍）。 */
-private val WEEKEND = mapOf(0 to Color(0xFFD32F2F), 6 to Color(0xFF1976D2))
+private val WEEKEND = mapOf(0 to 0xFFD32F2F.toInt(), 6 to 0xFF1976D2.toInt())
 
-@Composable
-fun CalendarHome(
-    entries: Map<LocalDate, List<CalendarWorkout>>,
-    month: YearMonth,
-    onMonth: (YearMonth) -> Unit,
-    onDay: (LocalDate) -> Unit,
-    onMoveWorkout: (Long, LocalDate) -> Unit,
-) {
-    val cells = remember(month) { mutableMapOf<LocalDate, LayoutCoordinates>() }
-    var dragEnabled by remember { mutableStateOf(false) }
+/** 七等分的一週；每格高度為寬度 ÷ 0.85。 */
+private class Week(context: Context) : LinearLayout(context) {
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val height = (MeasureSpec.getSize(widthMeasureSpec) / 7 / 0.85f).toInt()
+        super.onMeasure(widthMeasureSpec, MeasureSpec.makeMeasureSpec(height, MeasureSpec.EXACTLY))
+    }
+}
 
-    Column(
-        if (dragEnabled) Modifier.background(Color(0xFFE8F5E9), RoundedCornerShape(8.dp)).padding(4.dp)
-        else Modifier.padding(12.dp),
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            TextButton({ onMonth(month.minusMonths(1)) }) { Text("<") }
-            Text(
-                "%04d/%02d".format(month.year, month.monthValue),
-                Modifier.weight(1f),
-                style = MaterialTheme.typography.titleLarge,
-                textAlign = TextAlign.Center,
-            )
-            TextButton({ dragEnabled = !dragEnabled }) { Text(if (dragEnabled) "🔓 拖曳開" else "🔒 鎖定中") }
-            TextButton({ onMonth(month.plusMonths(1)) }) { Text(">") }
+/** 月曆首頁；解鎖後長按訓練標籤可拖到別天。[month] 或 [entries] 改變時重畫。 */
+class CalendarHome(
+    context: Context, entries: Map<LocalDate, List<CalendarWorkout>>, month: YearMonth,
+    private val onMonth: (YearMonth) -> Unit, private val onDay: (LocalDate) -> Unit,
+    private val onMoveWorkout: (Long, LocalDate) -> Unit,
+) : LinearLayout(context) {
+    var entries = entries
+        set(value) { field = value; render() }
+    private var month = month
+        set(value) { field = value; onMonth(value); render() }
+    private var dragEnabled = false
+        set(value) { field = value; render() }
+
+    init {
+        orientation = VERTICAL
+        render()
+    }
+
+    private fun render() {
+        removeAllViews()
+        pad(if (dragEnabled) 4 else 12, if (dragEnabled) 4 else 12)
+        background = if (dragEnabled) rounded(0xFFE8F5E9.toInt(), 8) else null
+        row {
+            button("<") { this@CalendarHome.month = month.minusMonths(1) }
+            text("%04d/%02d".format(month.year, month.monthValue), Type.TITLE, weight = 1f).gravity = Gravity.CENTER
+            button(if (dragEnabled) "🔓 拖曳開" else "🔒 鎖定中") { dragEnabled = !dragEnabled }
+            button(">") { this@CalendarHome.month = month.plusMonths(1) }
         }
-        Row {
+        row {
             "日一二三四五六".forEachIndexed { i, label ->
-                Text("$label", Modifier.weight(1f), WEEKEND[i] ?: Color.Gray, textAlign = TextAlign.Center)
+                text("$label", color = WEEKEND[i] ?: Color.GRAY, weight = 1f).gravity = Gravity.CENTER
             }
         }
-        CalendarMonth.weeks(month).forEach { week ->
-            Row {
-                week.forEachIndexed { i, date ->
-                    Box(Modifier.weight(1f).aspectRatio(0.85f)) {
-                        if (date != null) DayCell(date, WEEKEND[i], cells, onDay) {
-                            entries[date].orEmpty().take(3).forEach { workout ->
-                                WorkoutChip(workout, dragEnabled) { point ->
-                                    cells.entries.firstOrNull { (_, c) -> c.isAttached && point in c.boundsInWindow() }
-                                        ?.key?.takeIf { it != date }?.let { onMoveWorkout(workout.id, it) }
-                                }
-                            }
-                        }
-                    }
+        CalendarMonth.weeks(month).forEach { days ->
+            val week = put(Week(context), MATCH)
+            days.forEachIndexed { i, date -> if (date == null) week.column(weight = 1f) else week.day(date, WEEKEND[i]) }
+        }
+    }
+
+    private fun ViewGroup.day(date: LocalDate, tint: Int?) = column(height = MATCH, weight = 1f) {
+        pad(2, 2)
+        clipToPadding = false
+        onTap { onDay(date) }
+        column(height = MATCH) {
+            if (date == LocalDate.now()) background = rounded(0xFFFFF9C4.toInt(), 4)
+            text("${date.dayOfMonth}", Type.LABEL_SMALL, tint ?: ON_SURFACE)
+            entries[date].orEmpty().take(3).forEach { workout -> label(workout) { onDay(date) } }
+        }
+        setOnDragListener { _, event ->
+            val dragged = event.localState as? CalendarWorkout
+            if (event.action == DragEvent.ACTION_DROP && dragged != null && dragged.date != date) onMoveWorkout(dragged.id, date)
+            dragged != null
+        }
+    }
+
+    private fun ViewGroup.label(workout: CalendarWorkout, onTap: () -> Unit) {
+        val fill = workout.color.argb
+        val color = if (Color.luminance(fill) > 0.5f) Color.BLACK else Color.WHITE
+        text(workout.subject, Type.CHIP, color, MATCH).apply {
+            margin(top = 2)
+            background = rounded(fill, 2)
+            gravity = Gravity.CENTER
+            pad(2, 1)
+            maxLines = 1
+            ellipsize = TextUtils.TruncateAt.END
+            if (dragEnabled) {
+                setOnClickListener { onTap() }
+                setOnLongClickListener { startDragAndDrop(null, View.DragShadowBuilder(it), workout, 0) }
+            }
+        }
+    }
+}
+
+fun ViewGroup.dayView(date: LocalDate, workouts: List<CalendarWorkout>, onCreate: () -> Unit, onOpen: (Long) -> Unit) {
+    column(height = MATCH) {
+        pad(12, 12)
+        text(date.toString(), Type.TITLE)
+        if (workouts.isEmpty()) {
+            text("這天還沒有訓練，按 ＋ 新增").apply {
+                gravity = Gravity.CENTER
+                layoutParams = LinearLayout.LayoutParams(MATCH, MATCH)
+            }
+        } else scroll {
+            workouts.forEach { workout ->
+                row {
+                    onTap { onOpen(workout.id) }
+                    pad(12, 12)
+                    put(View(context), 8.dp, 8.dp).background = rounded(workout.color.argb, 4)
+                    text(workout.subject).margin(left = 8)
                 }
             }
         }
     }
-}
-
-@Composable
-private fun DayCell(
-    date: LocalDate,
-    tint: Color?,
-    cells: MutableMap<LocalDate, LayoutCoordinates>,
-    onDay: (LocalDate) -> Unit,
-    workouts: @Composable () -> Unit,
-) {
-    val background = if (date == LocalDate.now()) Color(0xFFFFF9C4) else Color.Transparent
-    Column(
-        Modifier.fillMaxSize().clickable { onDay(date) }.padding(2.dp).background(background, RoundedCornerShape(4.dp))
-            .onGloballyPositioned { cells[date] = it },
-    ) {
-        Text("${date.dayOfMonth}", style = MaterialTheme.typography.labelSmall, color = tint ?: Color.Unspecified)
-        workouts()
+    text("＋", color = 0xFF21005D.toInt()).apply {
+        layoutParams = FrameLayout.LayoutParams(56.dp, 56.dp, Gravity.BOTTOM or Gravity.END)
+        margin(right = 16, bottom = 16)
+        gravity = Gravity.CENTER
+        elevation = 6.dp.toFloat()
+        onTap(rounded(0xFFEADDFF.toInt(), 16), rounded(Color.WHITE, 16), onCreate)
     }
 }
 
-/** 月曆格內的訓練標籤；開啟拖曳後長按可拖到別天，放開時回報標籤中心的視窗座標（已含拖曳位移）。 */
-@Composable
-private fun WorkoutChip(workout: CalendarWorkout, dragEnabled: Boolean, onDrop: (Offset) -> Unit) {
-    var coordinates by remember { mutableStateOf<LayoutCoordinates?>(null) }
-    var dragging by remember { mutableStateOf(false) }
-    var offset by remember { mutableStateOf(Offset.Zero) }
-    val background = WorkoutColorUi.color(workout.color)
-    val drag = if (!dragEnabled) Modifier else Modifier.pointerInput(workout) {
-        detectDragGesturesAfterLongPress(
-            onDragStart = { dragging = true; offset = Offset.Zero },
-            onDrag = { change, amount -> change.consume(); offset += amount },
-            onDragEnd = {
-                coordinates?.takeIf { it.isAttached }?.let { onDrop(it.localToWindow(it.size.center.toOffset())) }
-                dragging = false
-            },
-            onDragCancel = { dragging = false },
-        )
-    }
-    Text(
-        workout.subject,
-        Modifier
-            .fillMaxWidth()
-            .padding(top = 2.dp)
-            .then(if (!dragging) Modifier else Modifier.graphicsLayer {
-                translationX = offset.x
-                translationY = offset.y
-                alpha = 0.8f
-                shadowElevation = 4.dp.toPx()
-            })
-            .background(background, RoundedCornerShape(2.dp))
-            .onGloballyPositioned { coordinates = it }
-            .then(drag)
-            .padding(horizontal = 2.dp, vertical = 1.dp),
-        color = if (background.luminance() > 0.5f) Color.Black else Color.White,
-        style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp),
-        textAlign = TextAlign.Center,
-        maxLines = 1,
-        overflow = TextOverflow.Ellipsis,
-    )
-}
-
-@Composable
-fun DayView(date: LocalDate, workouts: List<CalendarWorkout>, onCreate: () -> Unit, onOpen: (Long) -> Unit) {
-    Scaffold(floatingActionButton = { FloatingActionButton(onCreate) { Text("＋") } }) { pad ->
-        Column(Modifier.fillMaxSize().padding(pad).padding(12.dp)) {
-            Text(date.toString(), style = MaterialTheme.typography.titleLarge)
-            if (workouts.isEmpty()) {
-                Box(Modifier.fillMaxSize(), Alignment.Center) { Text("這天還沒有訓練，按 ＋ 新增") }
-            }
-            LazyColumn {
-                items(workouts) { workout ->
-                    Row(
-                        Modifier.fillMaxWidth().clickable { onOpen(workout.id) }.padding(12.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Box(Modifier.size(8.dp).background(WorkoutColorUi.color(workout.color), CircleShape))
-                        Text(workout.subject, Modifier.padding(start = 8.dp))
-                    }
+fun ViewGroup.createWorkout(date: LocalDate, onCreate: (subject: String, WorkoutColor, LocalDate) -> Unit) = column {
+    var subject = ""
+    var color = WorkoutColor.DEFAULT
+    pad(16, 16)
+    field("名稱 (例: 腿/Squat)") { subject = it }
+    text("顏色").margin(top = 12)
+    val swatches = row { margin(top = 8) }
+    fun paint() {
+        swatches.removeAllViews()
+        WorkoutColor.entries.forEach { choice ->
+            swatches.put(FrameLayout(context), 28.dp, 28.dp).apply {
+                pad(2, 2)
+                contentDescription = choice.key
+                setOnClickListener { color = choice; paint() }
+                put(View(context), MATCH, MATCH).background = rounded(choice.argb, 4).apply {
+                    if (choice == color) setStroke(2.dp, Color.BLACK)
                 }
             }
         }
     }
-}
-
-@Composable
-fun CreateWorkout(date: LocalDate, onCreate: (subject: String, WorkoutColor, LocalDate) -> Unit) {
-    var subject by remember { mutableStateOf("") }
-    var color by remember { mutableStateOf(WorkoutColor.DEFAULT) }
-    var submitted by remember { mutableStateOf(false) }
-    val shape = RoundedCornerShape(4.dp)
-
-    Column(Modifier.fillMaxWidth().padding(16.dp)) {
-        OutlinedTextField(
-            subject, { subject = it }, Modifier.fillMaxWidth(), label = { Text("名稱 (例: 腿/Squat)") },
-        )
-        Text("顏色", Modifier.padding(top = 12.dp))
-        Row(Modifier.padding(top = 8.dp)) {
-            WorkoutColor.entries.forEach { choice ->
-                val border = if (choice == color) Color.Black else Color.Transparent
-                Box(
-                    Modifier.size(28.dp).padding(2.dp).background(WorkoutColorUi.color(choice), shape)
-                        .border(2.dp, border, shape).clickable { color = choice },
-                )
-            }
-        }
-        Text("日期：$date", Modifier.padding(top = 12.dp, bottom = 16.dp))
-        Button({
-            if (!submitted) onCreate(subject.ifBlank { date.toString() }, color, date)
-            submitted = true
-        }, Modifier.fillMaxWidth(), enabled = !submitted) { Text("建立") }
+    paint()
+    text("日期：$date").margin(top = 12, bottom = 16)
+    lateinit var create: View
+    create = button("建立", filled = true, width = MATCH) {
+        if (create.isEnabled) onCreate(subject.ifBlank { date.toString() }, color, date)
+        create.isEnabled = false
     }
 }

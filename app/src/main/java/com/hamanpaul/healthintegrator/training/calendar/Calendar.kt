@@ -17,12 +17,7 @@ fun Workout.localDate(zone: ZoneId): LocalDate =
 
 object CalendarMapping {
     fun toCalendarWorkouts(workouts: List<Workout>, zone: ZoneId): List<CalendarWorkout> = workouts.map { w ->
-        CalendarWorkout(
-            id = w.id,
-            date = w.localDate(zone),
-            subject = w.title,
-            color = WorkoutColor.fromKey(w.colorLabel),
-        )
+        CalendarWorkout(w.id, w.localDate(zone), w.title, WorkoutColor.fromKey(w.colorLabel))
     }
 }
 

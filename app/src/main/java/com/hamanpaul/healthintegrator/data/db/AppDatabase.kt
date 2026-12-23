@@ -1,11 +1,7 @@
 package com.hamanpaul.healthintegrator.data.db
 
 import android.content.Context
-import androidx.room.Database
-import androidx.room.Room
-import androidx.room.RoomDatabase
-import androidx.room.TypeConverter
-import androidx.room.TypeConverters
+import androidx.room.*
 import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
@@ -22,8 +18,7 @@ class Converters {
 
 @Database(
     entities = [ExerciseEntity::class, WorkoutEntity::class, WorkoutSetEntity::class, WorkoutExerciseEntity::class],
-    version = 3,
-    exportSchema = false,
+    version = 3, exportSchema = false,
 )
 @TypeConverters(Converters::class)
 abstract class AppDatabase : RoomDatabase() {

@@ -1,13 +1,6 @@
 package com.hamanpaul.healthintegrator.ui.training
 
 import android.content.Context
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performTextClearance
-import androidx.compose.ui.test.performTextInput
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -15,6 +8,8 @@ import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.AppDatabase
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+
+
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
@@ -23,7 +18,7 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ExercisePickerSearchTest {
-    @get:Rule val compose = createComposeRule()
+    @get:Rule val compose = ViewRule()
 
     private lateinit var db: AppDatabase
     private val context: Context get() = ApplicationProvider.getApplicationContext()
@@ -87,15 +82,13 @@ class ExercisePickerSearchTest {
     private fun setPicker() {
         val repo = TrainingRepository(db.exerciseDao(), db.workoutDao())
         compose.setContent {
-            MaterialTheme {
-                ExercisePicker(
-                    repo = repo,
-                    workoutId = 1L,
-                    unit = WeightUnit.KG,
-                    onAdd = {},
-                    onDone = {},
-                )
-            }
+            put(ExercisePicker(context, compose.scope, 
+                repo = repo,
+                workoutId = 1L,
+                unit = WeightUnit.KG,
+                onAdd = {},
+                onDone = {},
+            ), MATCH, MATCH)
         }
     }
 

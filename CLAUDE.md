@@ -66,9 +66,11 @@ policy_version: 1.0.19
 
 ## 架構
 
-- **App**：Kotlin + Jetpack Compose。純邏輯（`training/`）可 JVM 單元測試；`data/`（Room）、`settings/`（DataStore）、`ui/training/`（Compose）以 instrumented tests 驗。
-- **畫面**：`MainActivity` → `TrainingRoot`（導覽、對話框、寫入結果）→ `CalendarScreens`／`WorkoutScreens`／`ExercisePicker`／`Editors`／`SettingsScreen`。
+- **App**：Kotlin + Android 內建 View，沒有 UI 函式庫。純邏輯（`training/`）可 JVM 單元測試；`data/`（Room）、`settings/`（DataStore）、`ui/training/` 以 instrumented tests 驗。
+- **畫面**：`MainActivity` → `TrainingRoot`（導覽、寫入結果）→ `CalendarScreens`／`WorkoutScreens`／`ExercisePicker`／`Editors`／`SettingsScreen`。
 - **資料**：`TrainingRepository` 是唯一入口。讀取結果有記憶體快取，新的寫入一律走 `mutation`／`workoutMutation`，不要直接呼叫 DAO 寫入（`RepositoryCacheTest`）。
+- **畫面元件**：`Kit.kt` 是共用元件（按鈕、標籤、輸入欄、對話框、清單）；UI 測試一律透過 `ViewRule`。
+- **記憶體**：每多一個全螢幕緩衝區約 10 MB，冷啟動要維持只畫一個 frame（`adb shell dumpsys gfxinfo com.hamanpaul.healthintegrator` 的 `Total frames rendered`）。會在啟動後觸發重繪的東西都要避免，例如一開始就建立 `RippleDrawable`，或加入 EmojiCompat。
 - **離線**：沒有網路權限，不要加回來。
 
 ## 不可更動（改了會讓手機上的訓練紀錄消失）
