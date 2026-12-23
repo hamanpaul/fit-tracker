@@ -55,8 +55,7 @@ class TrainingRoot(
     private val content = layer.put(FrameLayout(context), MATCH, MATCH)
 
     init {
-        isFocusableInTouchMode = true // 進入畫面時不讓輸入欄自動取得焦點
-        defaultFocusHighlightEnabled = false
+        isFocusableInTouchMode = true; defaultFocusHighlightEnabled = false // 進入畫面時不讓輸入欄自動取得焦點
         showCalendar()
         scope.launch {
             unit = prefs.weightUnit()
@@ -140,8 +139,7 @@ class TrainingRoot(
     /** 訊息疊在內容之上，換頁也會留著；要能攔住觸控，否則會點到後面的「結束」。 */
     private fun showSnackbar(message: String) = layer.text(message, Type.BODY_MEDIUM, 0xFFF5EFF7.toInt()).run {
         isClickable = true
-        layoutParams = FrameLayout.LayoutParams(MATCH, WRAP, Gravity.BOTTOM)
-        margin(12, 12, 12, 12)
+        layoutParams = FrameLayout.LayoutParams(MATCH, WRAP, Gravity.BOTTOM).apply { setMargins(12.dp, 12.dp, 12.dp, 12.dp) }
         background = rounded(0xFF322F35.toInt(), 4)
         elevation = 6.dp.toFloat()
         pad(16, 14)
