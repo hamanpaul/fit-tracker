@@ -11,7 +11,7 @@
 
 ## Install
 
-安裝 `test-apks` 分支上最新的 `fit-tracker-YYYY-MM-DD.apk`，或自行建置：
+目前不提供現成的 APK，請自行建置：
 
 ```bash
 ./tools/android-gradle :app:assembleRelease
