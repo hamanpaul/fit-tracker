@@ -11,14 +11,14 @@
 
 ## Install
 
-安裝 `test-apks` 分支上最新的 `fit-tracker-YYYY-MM-DD.apk`，或自行建置：
+目前不提供現成的 APK，請自行建置：
 
 ```bash
 ./tools/android-gradle :app:assembleRelease
 adb install -r app/build/outputs/apk/release/fit-tracker-release.apk
 ```
 
-需要 JDK 17 與 Android SDK 36；手機需 Android 8.0 以上。
+需要 JDK 17 與 Android SDK 36；找不到 SDK 時請設定 `ANDROID_HOME`。手機需 Android 8.0 以上。
 
 **由 health-integrator 升級**：直接覆蓋安裝即可保留所有訓練紀錄，但 APK 必須以同一把金鑰簽署。若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`，代表金鑰不同；**不要解除安裝舊版**，那會刪除紀錄，請改用原本那台機器的 `~/.android/debug.keystore` 重新簽署。
 
@@ -34,6 +34,8 @@ adb install -r app/build/outputs/apk/release/fit-tracker-release.apk
 ./tools/android-gradle :app:testDebugUnitTest
 ANDROID_SERIAL=<測試裝置> ./tools/android-gradle :app:connectedDebugAndroidTest
 ```
+
+**裝置測試只能用模擬器或測試機**：`connectedDebugAndroidTest` 結束後會解除安裝 App，手機上的訓練紀錄會一併刪除。
 
 ## Version
 
