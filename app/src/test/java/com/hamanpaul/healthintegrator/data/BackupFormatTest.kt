@@ -5,6 +5,7 @@ import com.hamanpaul.healthintegrator.data.db.WorkoutExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
 import com.hamanpaul.healthintegrator.settings.SavedSettings
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertThrows
 import org.junit.Test
 import java.io.ByteArrayOutputStream
@@ -47,7 +48,12 @@ class BackupFormatTest {
             "空檔" to "", "不是 JSON" to "PK\u0003\u0004", "其他 JSON" to "{}", "少了組數" to v1.substringBefore(""","sets"""") + "}",
             "檔案不完整" to v1.dropLast(1), "其他 App" to v1.replace("fit-tracker", "other"),
             "較新的格式" to v1.replace("\"format\":1", "\"format\":2"), "後面多了內容" to "$v1{}",
+            "重複的訓練" to v1.replace("\"id\":9", "\"id\":7"), "重複的組數" to v1.replace("\"id\":5", "\"id\":4"),
+            "動作找不到訓練" to v1.replace("\"id\":3,\"workoutId\":7", "\"id\":3,\"workoutId\":8"),
+            "組數找不到訓練" to v1.replace("\"id\":5,\"workoutId\":7", "\"id\":5,\"workoutId\":8"),
+            "組數找不到動作" to v1.replace("\"workoutExerciseId\":3", "\"workoutExerciseId\":2"),
         )
+        invalid.forEach { (reason, text) -> assertNotEquals(reason, v1, text) }
         invalid.forEach { (reason, text) -> assertThrows(reason, Exception::class.java) { read(text) } }
     }
 }

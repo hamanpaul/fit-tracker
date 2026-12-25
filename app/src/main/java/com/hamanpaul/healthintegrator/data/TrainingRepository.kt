@@ -191,7 +191,7 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
 
     fun backup(settings: SavedSettings): Backup = workoutDao.backup(settings)
 
-    /** 以 [backup] 取代全部訓練；[saveSettings] 在同一交易內執行。 */
+    /** 以 [backup] 取代全部訓練；[saveSettings] 在交易提交前執行，它失敗時訓練也會還原。 */
     fun restore(backup: Backup, saveSettings: () -> Unit): TrainingMutationResult<Unit> =
         workoutMutation { TrainingMutationResult.Applied(workoutDao.restore(backup, saveSettings)) }
 

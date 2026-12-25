@@ -9,6 +9,7 @@ import androidx.test.core.app.ApplicationProvider
 import com.hamanpaul.healthintegrator.data.Backup
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.AppDatabase
+import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.settings.SavedSettings
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
@@ -194,14 +195,24 @@ class BackupUiTest {
         assertEquals(6.0, runBlocking { prefs.met() }, 0.0)
     }
 
-    @Test fun import_that_cannot_be_applied_keeps_records() {
-        val good = backup("匯入甲")
-        file.outputStream().use { Backup.write(good.copy(workouts = good.workouts + good.workouts), it) }
+    /** 設定已寫入、資料庫卻提交失敗：紀錄與設定都要回到原樣。 */
+    @Test fun import_that_cannot_be_applied_keeps_records_and_settings() {
+        val failing = object : WorkoutDao by db.workoutDao() {
+            override fun restore(backup: Backup, saveSettings: () -> Unit) { saveSettings(); error("提交失敗") }
+        }
+        val before = SavedSettings(met = 6.0, locations = listOf("公園"))
+        runBlocking { prefs.restore(before) }
+        compose.setContent {
+            root = TrainingRoot(context, compose.scope, TrainingRepository(db.exerciseDao(), failing).apply { workoutsByDate() })
+            put(root, MATCH, MATCH)
+        }
+        file.outputStream().use { Backup.write(backup("匯入甲"), it) }
         choose(FileRequest.IMPORT)
         waitForText("匯入紀錄？")
         compose.onNodeWithTag("backup-import-confirm").performClick()
         waitForText("匯入失敗，原有紀錄沒有變動。")
         compose.onNodeWithText("匯入紀錄？").assertDoesNotExist()
         assertEquals(listOf("原有訓練"), subjects())
+        assertEquals(before, runBlocking { prefs.saved() })
     }
 }

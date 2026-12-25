@@ -22,6 +22,15 @@ data class Backup(
     val actions: List<WorkoutExerciseEntity>,
     val sets: List<WorkoutSetEntity>,
 ) {
+    /** 沒有重複的 id，而且每個動作與組數都找得到所屬的訓練與動作。 */
+    private fun isConsistent(): Boolean {
+        val workoutIds = workouts.mapTo(HashSet()) { it.id }
+        val actionIds = actions.mapTo(HashSet()) { it.id }
+        return workoutIds.size == workouts.size && actionIds.size == actions.size && sets.distinctBy { it.id }.size == sets.size &&
+            actions.all { it.workoutId in workoutIds } &&
+            sets.all { it.workoutId in workoutIds && (it.workoutExerciseId == null || it.workoutExerciseId in actionIds) }
+    }
+
     @OptIn(ExperimentalSerializationApi::class)
     companion object {
         const val APP = "fit-tracker"
@@ -30,9 +39,10 @@ data class Backup(
 
         fun write(backup: Backup, out: OutputStream) = json.encodeToStream(serializer(), backup, out)
 
-        /** 不是匯出檔、檔案不完整，或由更新的版本匯出時丟出例外。 */
+        /** 不是匯出檔、內容不完整或互相矛盾，或由更新的版本匯出時丟出例外。 */
         fun read(input: InputStream): Backup = json.decodeFromStream(serializer(), input).also {
             require(it.app == APP && it.format in 1..FORMAT) { "不支援的匯出檔：${it.app} ${it.format}" }
+            require(it.isConsistent()) { "匯出檔內容互相矛盾" }
         }
     }
 }

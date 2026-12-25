@@ -13,12 +13,12 @@ App SHALL 讓使用者把全部 workouts、actions、sets 與重訓偏好匯出�
 - **AND** 使用者取消時，任何紀錄與設定都不改變
 
 #### Scenario: 檔案無效
-- **WHEN** 選到的檔案不是 fit-tracker 匯出檔、內容不完整，或由更新的格式匯出
+- **WHEN** 選到的檔案不是 fit-tracker 匯出檔、內容不完整或互相矛盾，或由更新的格式匯出
 - **THEN** App 顯示無法匯入，不出現確認對話框，也不改變任何紀錄
 
 #### Scenario: 匯入中途失敗
 - **WHEN** 寫入訓練或設定的任何一步失敗
-- **THEN** 原有的 workouts、actions 與 sets 全部保留，並顯示匯入失敗
+- **THEN** 原有的 workouts、actions、sets 與重訓偏好全部保留，並顯示匯入失敗
 
 #### Scenario: 匯出失敗
 - **WHEN** 無法寫入使用者選擇的位置

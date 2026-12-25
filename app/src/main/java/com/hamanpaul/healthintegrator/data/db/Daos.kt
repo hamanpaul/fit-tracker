@@ -134,7 +134,7 @@ interface WorkoutDao {
     fun backup(settings: SavedSettings): Backup =
         Backup(Backup.APP, Backup.FORMAT, settings, allWorkouts(), allActions(), allSets())
 
-    /** 以 [backup] 取代全部訓練，id 與順序原樣保留；任何一步失敗（含 [saveSettings]）都會還原成原本的紀錄。 */
+    /** 以 [backup] 取代全部訓練，id 與順序原樣保留；任何一步失敗（含 [saveSettings]）都會還原成原本的紀錄；設定不在資料庫裡，由呼叫端還原。 */
     @Transaction
     fun restore(backup: Backup, saveSettings: () -> Unit) {
         deleteAllWorkouts()

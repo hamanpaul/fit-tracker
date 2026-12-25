@@ -195,7 +195,10 @@ class TrainingRoot(
 
     /** 開始後就要做完並回報，即使畫面在途中重建。 */
     private suspend fun OnceDialog.import(backup: Backup) = withContext(NonCancellable) {
-        val result = withProgress("正在匯入…") { repo.restore(backup) { runBlocking { prefs.restore(backup.settings) } } }
+        val result = withProgress("正在匯入…") {
+            val oldSettings = prefs.saved()
+            repo.restore(backup) { runBlocking { prefs.restore(backup.settings) } }.also { if (it !is Applied) prefs.restore(oldSettings) }
+        }
         dismiss()
         visible?.run { if (result is Applied) showImported(backup.workouts.size) else showSnackbar("匯入失敗，原有紀錄沒有變動。") }
     }
