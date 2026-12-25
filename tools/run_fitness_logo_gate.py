@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""Run the pinned repository-owned snapshot of the fitness-logo gate."""
+"""Run the pinned repository-owned snapshot of the fitness-logo gate.
+
+Decoding the PNGs in pure Python takes about 25 minutes on one core, so the
+images are inspected in parallel first. The pinned gate itself is unchanged and
+still makes every decision.
+"""
 
 from __future__ import annotations
 
 import argparse
 import hashlib
-import subprocess
+import multiprocessing
+import os
 import sys
+import types
 from pathlib import Path
 
 
@@ -20,40 +27,54 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def verified_bundled_gate() -> Path:
+def load_verified_gate() -> types.ModuleType:
     try:
-        actual = hashlib.sha256(BUNDLED_GATE.read_bytes()).hexdigest()
+        source = BUNDLED_GATE.read_bytes()
     except OSError as exc:
         raise SystemExit(f"cannot read pinned fitness-logo gate: {exc}") from exc
+    actual = hashlib.sha256(source).hexdigest()
     if actual != BUNDLED_GATE_SHA256:
         raise SystemExit(
             "pinned fitness-logo gate hash mismatch: "
             f"expected {BUNDLED_GATE_SHA256}, got {actual}"
         )
-    return BUNDLED_GATE
+    # Execute the bytes that were just verified; a regular import could pick up a stale .pyc.
+    gate = types.ModuleType("fitness_logo_gate")
+    gate.__file__ = str(BUNDLED_GATE)
+    sys.modules[gate.__name__] = gate
+    exec(compile(source, str(BUNDLED_GATE), "exec"), gate.__dict__)
+    return gate
 
 
-def run(command: list[str]) -> None:
-    completed = subprocess.run(command, check=False)
-    if completed.returncode:
-        raise SystemExit(completed.returncode)
+def inspect(path: Path):
+    """Return the stats, or the exception for the gate to report as usual."""
+    try:
+        return sys.modules["fitness_logo_gate"].inspect_image(path)
+    except Exception as exc:
+        return exc
+
+
+def inspect_in_parallel(gate: types.ModuleType, project: Path) -> None:
+    images = sorted((project / "images").glob("*.png"))
+    workers = max(1, (os.cpu_count() or 1) // 2)
+    with multiprocessing.get_context("fork").Pool(workers) as pool:
+        inspected = dict(zip(images, pool.map(inspect, images, chunksize=4)))
+    inspect_one = gate.inspect_image
+
+    def lookup(path: Path):
+        result = inspected[path] if path in inspected else inspect_one(path)
+        if isinstance(result, Exception):
+            raise result
+        return result
+
+    gate.inspect_image = lookup
 
 
 def main() -> int:
-    args = parse_args()
-    gate = verified_bundled_gate()
-    run(
-        [
-            sys.executable,
-            str(gate),
-            "--project",
-            str(args.project.resolve()),
-            "--fail-on",
-            "major",
-            "--detail",
-        ]
-    )
-    return 0
+    project = parse_args().project.resolve()
+    gate = load_verified_gate()
+    inspect_in_parallel(gate, project)
+    return gate.main(["--project", str(project), "--fail-on", "major", "--detail"])
 
 
 if __name__ == "__main__":

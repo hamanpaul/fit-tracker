@@ -1,11 +1,13 @@
 package com.hamanpaul.healthintegrator.data.db
 
 import androidx.room.*
+import com.hamanpaul.healthintegrator.data.Backup
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.Applied
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.FinishedWorkout
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.NotFound
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
+import com.hamanpaul.healthintegrator.settings.SavedSettings
 
 @Dao
 interface ExerciseDao {
@@ -120,6 +122,27 @@ interface WorkoutDao {
 
     @Query("DELETE FROM workout_sets WHERE id = :setId AND workoutId = :workoutId AND workoutExerciseId = :actionId")
     fun deleteSetRow(workoutId: Long, actionId: Long, setId: Long): Int
+
+    @Query("SELECT * FROM workout_exercises ORDER BY id") fun allActions(): List<WorkoutExerciseEntity>
+    @Query("SELECT * FROM workout_sets ORDER BY id") fun allSets(): List<WorkoutSetEntity>
+    @Query("DELETE FROM workouts") fun deleteAllWorkouts()
+    @Insert fun insertWorkouts(rows: List<WorkoutEntity>)
+    @Insert fun insertActions(rows: List<WorkoutExerciseEntity>)
+    @Insert fun insertSets(rows: List<WorkoutSetEntity>)
+
+    @Transaction
+    fun backup(settings: SavedSettings): Backup =
+        Backup(Backup.APP, Backup.FORMAT, settings, allWorkouts(), allActions(), allSets())
+
+    /** 以 [backup] 取代全部訓練，id 與順序原樣保留；任何一步失敗（含 [saveSettings]）都會還原成原本的紀錄；設定不在資料庫裡，由呼叫端還原。 */
+    @Transaction
+    fun restore(backup: Backup, saveSettings: () -> Unit) {
+        deleteAllWorkouts()
+        insertWorkouts(backup.workouts)
+        insertActions(backup.actions)
+        insertSets(backup.sets)
+        saveSettings()
+    }
 
     // 以下 *Guarded 在同一交易內檢查歸屬與完課狀態後才寫入。
 

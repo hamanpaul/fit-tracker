@@ -15,6 +15,7 @@ class SettingsScreen(
     context: Context, private val scope: CoroutineScope, private val prefs: TrainingPrefs,
     private var unit: WeightUnit, private val onUnit: (WeightUnit) -> Unit,
     private val resetPreferences: suspend () -> Unit = { prefs.resetUserPreferences() },
+    private val onExport: () -> Unit = {}, private val onImport: () -> Unit = {},
 ) : LinearLayout(context) {
     private var locations = emptyList<String>()
     private lateinit var bodyweight: Field
@@ -43,6 +44,12 @@ class SettingsScreen(
                     updateLocations(updated)
                 }.margin(left = 8)
             }
+            text("備份")
+            row {
+                margin(bottom = 12)
+                button("匯出紀錄", "backup-export", filled = true, onClick = onExport).margin(right = 8)
+                button("匯入紀錄", "backup-import", onClick = onImport)
+            }
             button("重設訓練偏好", "training-prefs-reset", onClick = ::confirmReset)
             feedback = text("", tag = "training-settings-feedback")
         }
@@ -60,7 +67,7 @@ class SettingsScreen(
     /** 每次輸入都更新文字；能解析成數字才存檔，清空則存回預設值 [blank]。 */
     private fun LinearLayout.number(label: String, tag: String, blank: Double, save: suspend (Double) -> Unit): Field {
         return field(label, tag = tag, type = DECIMAL, width = 280.dp) { text ->
-            (if (text.isBlank()) blank else text.toDoubleOrNull())?.let { scope.launch { save(it) } }
+            (if (text.isBlank()) blank else text.toDoubleOrNull()?.takeIf(Double::isFinite))?.let { scope.launch { save(it) } }
         }.apply { margin(top = 12) }
     }
 

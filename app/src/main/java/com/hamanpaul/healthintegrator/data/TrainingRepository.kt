@@ -5,6 +5,7 @@ import com.hamanpaul.healthintegrator.data.db.ExerciseDao
 import com.hamanpaul.healthintegrator.data.db.ExerciseEntity
 import com.hamanpaul.healthintegrator.data.db.WorkoutDao
 import com.hamanpaul.healthintegrator.data.db.WorkoutSetEntity
+import com.hamanpaul.healthintegrator.settings.SavedSettings
 import com.hamanpaul.healthintegrator.training.calc.NewSetDefaults
 import com.hamanpaul.healthintegrator.training.calc.SetDraft
 import com.hamanpaul.healthintegrator.training.calendar.CalendarMapping
@@ -186,6 +187,19 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
             WorkoutSet(exerciseId, 0, weightKg, reps, restSeconds, fatigue, System.currentTimeMillis())
         }
         addSetToAction(workoutId, actionId, set)
+    }
+
+    fun backup(settings: SavedSettings): Backup = workoutDao.backup(settings)
+
+    /** 以 [backup] 取代全部訓練；[saveSettings] 在交易提交前執行，它失敗時訓練也會還原。 */
+    fun restore(backup: Backup, saveSettings: () -> Unit): TrainingMutationResult<Unit> =
+        workoutMutation { TrainingMutationResult.Applied(workoutDao.restore(backup, saveSettings)) }
+
+    /** 另一個 repository 取代了全部紀錄（匯入途中畫面重建）時呼叫。 */
+    fun onRecordsReplaced() {
+        actions.clear()
+        history.clear()
+        workoutsChanged()
     }
 
     private fun workoutsChanged() {

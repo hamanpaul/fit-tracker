@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator.data.db
 
 import androidx.room.*
+import kotlinx.serialization.Serializable
 
 // 欄位、索引或外鍵一改，Room 的 identity hash 就會變，fallbackToDestructiveMigration 會清掉使用者的訓練紀錄。
 
@@ -17,6 +18,7 @@ data class ExerciseEntity(
     val instructions: List<String>,
 )
 
+@Serializable
 @Entity(tableName = "workouts")
 data class WorkoutEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -29,6 +31,7 @@ data class WorkoutEntity(
     val scheduledDate: String? = null,
 )
 
+@Serializable
 @Entity(
     tableName = "workout_exercises",
     foreignKeys = [ForeignKey(WorkoutEntity::class, ["id"], ["workoutId"], onDelete = ForeignKey.CASCADE)],
@@ -41,6 +44,7 @@ data class WorkoutExerciseEntity(
     val actionIndex: Int,
 )
 
+@Serializable
 @Entity(
     tableName = "workout_sets",
     foreignKeys = [
