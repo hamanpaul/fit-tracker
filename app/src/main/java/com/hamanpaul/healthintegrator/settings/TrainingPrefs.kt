@@ -52,7 +52,8 @@ class TrainingPrefs(context: Context) {
     suspend fun setExerciseLibraryVersion(v: Int) = set(LIBRARY_VERSION, v)
 
     suspend fun saved() = SavedSettings(
-        get(UNIT), get(BODYWEIGHT), get(MET), get(LOCATIONS)?.let { runCatching { lists.toList(it) }.getOrNull() },
+        get(UNIT), get(BODYWEIGHT)?.takeIf(Double::isFinite), get(MET)?.takeIf(Double::isFinite), get(LOCATIONS)
+            ?.let { runCatching { lists.toList(it) }.getOrNull() },
     )
 
     /** 以 [saved] 取代使用者設定，一次寫完；動作庫版本不變。 */

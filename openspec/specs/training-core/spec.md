@@ -472,6 +472,14 @@ App SHALL 讓使用者把全部 workouts、actions、sets 與重訓偏好匯出�
 - **WHEN** 無法寫入使用者選擇的位置
 - **THEN** App 顯示匯出失敗，且不得顯示匯出成功
 
+#### Scenario: 匯出後讀回不符
+- **WHEN** 寫入沒有回報錯誤，但讀回的內容與匯出內容不同
+- **THEN** App 顯示匯出失敗
+
+#### Scenario: 途中畫面重建
+- **WHEN** 匯出或匯入寫入期間因旋轉螢幕等原因重建畫面
+- **THEN** 寫入仍會完成，新畫面顯示結果訊息與最新紀錄
+
 ### Requirement: Official releases share one signing identity
 正式版 APK MUST 以同一把指定金鑰簽署，且每版的 `versionCode` MUST 大於前一版。發行工具 MUST 在簽章、套件名稱或版號不符，或 APK 為 debug 版時拒絕產出。
 
@@ -482,3 +490,7 @@ App SHALL 讓使用者把全部 workouts、actions、sets 與重訓偏好匯出�
 #### Scenario: 建置機沒有指定金鑰
 - **WHEN** 在沒有指定金鑰的電腦上建置 release
 - **THEN** 只產出未簽章的 APK，發行工具回報失敗
+
+#### Scenario: 測試版不影響正式版
+- **WHEN** 在裝有正式版的裝置上安裝或移除 debug 版
+- **THEN** 正式版與其訓練紀錄不受影響

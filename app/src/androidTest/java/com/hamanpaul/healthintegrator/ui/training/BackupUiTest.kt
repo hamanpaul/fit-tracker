@@ -12,6 +12,8 @@ import com.hamanpaul.healthintegrator.data.db.AppDatabase
 import com.hamanpaul.healthintegrator.settings.SavedSettings
 import com.hamanpaul.healthintegrator.settings.TrainingPrefs
 import com.hamanpaul.healthintegrator.training.model.WeightUnit
+import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.cancel
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -20,6 +22,8 @@ import org.junit.Rule
 import org.junit.Test
 import java.io.File
 import java.time.LocalDate
+import java.util.concurrent.CountDownLatch
+import kotlin.concurrent.thread
 
 class BackupUiTest {
     @get:Rule val compose = ViewRule()
@@ -94,7 +98,13 @@ class BackupUiTest {
     @Test fun failed_export_is_reported() {
         file.delete(); file.mkdir()
         choose(FileRequest.EXPORT)
-        waitForText("匯出失敗，這個檔案不能當備份，請換個位置再試一次。")
+        waitForText("匯出失敗：無法確認檔案已存好，請換個位置再試一次。")
+    }
+
+    /** 寫入沒有錯誤、內容卻沒留下來（例如雲端硬碟空間不足），不能說匯出成功。 */
+    @Test fun export_that_cannot_be_read_back_is_a_failure() {
+        compose.runOnIdle { root.onFileChosen(FileRequest.EXPORT, Uri.parse("file:///dev/null")) }
+        waitForText("匯出失敗：無法確認檔案已存好，請換個位置再試一次。")
     }
 
     @Test fun invalid_file_changes_nothing() {
@@ -123,6 +133,65 @@ class BackupUiTest {
         compose.onNodeWithText("原有訓練").assertDoesNotExist()
         assertEquals(setOf("匯入甲", "匯入乙"), subjects().toSet())
         assertEquals(WeightUnit.LB, runBlocking { prefs.weightUnit() })
+    }
+
+    /** 寫入途中旋轉螢幕：舊畫面已關閉，結果要出現在新畫面，而且不能留著舊月曆。 */
+    @Test fun import_finishes_on_the_screen_that_replaced_the_original() {
+        file.outputStream().use { Backup.write(backup("匯入甲"), it) }
+        val oldScope = MainScope()
+        compose.setContent { root = TrainingRoot(context, oldScope, repo); put(root, MATCH, MATCH) }
+        val newRepo = TrainingRepository(db.exerciseDao(), db.workoutDao()).apply { workoutsByDate() }
+        choose(FileRequest.IMPORT)
+        waitForText("匯入紀錄？")
+
+        val locked = CountDownLatch(1)
+        val release = CountDownLatch(1)
+        val writer = thread { db.runInTransaction { locked.countDown(); release.await() } } // 讓匯入停在等待寫入
+        locked.await()
+        compose.onNodeWithTag("backup-import-confirm").performClick()
+        compose.setContent { oldScope.cancel(); put(TrainingRoot(context, compose.scope, newRepo), MATCH, MATCH) }
+        compose.onNodeWithText("原有訓練").assertExists()
+        release.countDown(); writer.join()
+
+        waitForText("已匯入 1 次訓練。")
+        compose.onNodeWithText("匯入甲").assertExists()
+        compose.onNodeWithText("原有訓練").assertDoesNotExist()
+    }
+
+    /** 同時開著兩個畫面、上層那個先關掉：下層的匯入仍要更新自己。 */
+    @Test fun import_updates_its_own_screen_after_a_newer_one_closed() {
+        file.outputStream().use { Backup.write(backup("匯入甲"), it) }
+        compose.runOnIdle {
+            val newer = TrainingRoot(context, compose.scope, repo)
+            compose.content.addView(newer)
+            compose.content.removeView(newer)
+        }
+        choose(FileRequest.IMPORT)
+        waitForText("匯入紀錄？")
+        compose.onNodeWithTag("backup-import-confirm").performClick()
+        waitForText("已匯入 1 次訓練。")
+        compose.onNodeWithText("匯入甲").assertExists()
+    }
+
+    @Test fun import_is_not_silently_dropped_behind_another_dialog() {
+        file.outputStream().use { Backup.write(backup("匯入甲"), it) }
+        compose.runOnIdle { context(root).trainingPreferencesResetDialog({}) {} }
+        choose(FileRequest.IMPORT)
+        waitForText("請先關閉對話框，再匯入一次。")
+        compose.onNodeWithTag("training-prefs-reset-cancel").performClick()
+        assertEquals(listOf("原有訓練"), subjects())
+    }
+
+    private fun context(root: TrainingRoot) = root.context
+
+    @Test fun numbers_that_cannot_be_exported_are_not_saved() {
+        compose.onNodeWithText("⚙").performClick()
+        listOf("NaN", "1e999").forEach { compose.onNodeWithTag("training-settings-met").performTextReplacement(it) }
+        compose.onNodeWithTag("training-settings-met").performTextReplacement("6")
+        compose.waitUntil(5_000) { runBlocking { prefs.met() == 6.0 } }
+        compose.onNodeWithTag("training-settings-met").performTextReplacement("NaN")
+        compose.waitForIdle()
+        assertEquals(6.0, runBlocking { prefs.met() }, 0.0)
     }
 
     @Test fun import_that_cannot_be_applied_keeps_records() {

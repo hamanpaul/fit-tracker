@@ -8,6 +8,7 @@
 - 匯入會先顯示筆數並要求確認，再於單一交易內整份取代；任何一步失敗都保留原有紀錄。
 - 正式版固定用一把放在 repo 外的金鑰；沒有金鑰時只產出未簽章的 APK。
 - `versionCode` 由 `VERSION` 換算，每版遞增。
+- debug 版改為獨立的 App（`.debug`），裝置測試不會碰到正式版。
 - 新增 `scripts/android-release.py`，檢查通過才產出要附在 GitHub Release 的 APK。
 
 ## Capabilities

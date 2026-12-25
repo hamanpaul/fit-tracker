@@ -22,8 +22,12 @@ import com.hamanpaul.healthintegrator.training.calendar.localDate
 import com.hamanpaul.healthintegrator.training.library.ExerciseLibrary
 import com.hamanpaul.healthintegrator.training.model.*
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
@@ -40,6 +44,9 @@ fun <T> handleTrainingMutationResult(
 
 /** 請系統檔案選擇器做的事；[ordinal] 當作 request code。 */
 enum class FileRequest { EXPORT, IMPORT }
+
+/** 目前的畫面。匯入途中若因旋轉螢幕而重建，結果要交給新的那一個。 */
+private var current: TrainingRoot? = null
 
 /** App 的唯一畫面：上方標題列加目前的內容。[repo] 的月曆要先載入好，第一次繪製就能用。 */
 class TrainingRoot(
@@ -64,6 +71,7 @@ class TrainingRoot(
     private val content = layer.put(FrameLayout(context), MATCH, MATCH)
 
     init {
+        current = this
         isFocusableInTouchMode = true; defaultFocusHighlightEnabled = false // 進入畫面時不讓輸入欄自動取得焦點
         showCalendar()
         scope.launch {
@@ -79,6 +87,11 @@ class TrainingRoot(
                 (content.getChildAt(0) as? ExercisePicker)?.load()
             }
         }
+    }
+
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        if (current === this) current = null
     }
 
     fun navigateBack(): Boolean = back?.invoke() != null
@@ -137,33 +150,63 @@ class TrainingRoot(
         scope.launch { if (request == FileRequest.EXPORT) export(file) else confirmImport(file) }
     }
 
-    private suspend fun export(file: Uri) {
-        val exported = io {
+    /** 這個畫面若已被旋轉螢幕換掉，結果改在接手的畫面顯示。 */
+    private val visible: TrainingRoot? get() = if (isAttachedToWindow) this else current
+
+    /** 在背景執行 [block]；超過 0.7 秒（例如雲端檔案）才顯示 [message]。 */
+    private suspend fun <T> withProgress(message: String, block: suspend () -> T): T {
+        val slow = scope.launch { delay(700); showSnackbar(message) }
+        return try { io(block) } finally { slow.cancel() }
+    }
+
+    /** 開始寫檔後就要做完並回報，即使畫面在途中重建。 */
+    private suspend fun export(file: Uri) = withContext(NonCancellable) {
+        val exported = withProgress("正在存檔…") {
             runCatching {
                 val backup = repo.backup(prefs.saved())
+                val bytes = ByteArrayOutputStream().also { Backup.write(backup, it) }.toByteArray() // 內容備妥才開檔，失敗時不會清掉舊檔
                 // "wt" 會先清空：覆寫較長的舊檔時，尾端不會留下舊內容。
-                context.contentResolver.openOutputStream(file, "wt")!!.use { Backup.write(backup, it) }
+                context.contentResolver.openOutputStream(file, "wt")!!.use { it.write(bytes) }
+                check(isSaved(file, bytes)) { "讀回的內容不同" }
                 backup.workouts.size
             }
         }
-        showSnackbar(exported.fold({ "已匯出 $it 次訓練。" }, { "匯出失敗，這個檔案不能當備份，請換個位置再試一次。" }))
+        visible?.showSnackbar(exported.fold({ "已匯出 $it 次訓練。" }, { "匯出失敗：無法確認檔案已存好，請換個位置再試一次。" }))
+    }
+
+    /** 讀回來比對：雲端硬碟在背景收檔，關檔成功不代表已存好，所以多等幾次。 */
+    private suspend fun isSaved(file: Uri, bytes: ByteArray): Boolean {
+        repeat(5) { attempt ->
+            delay(attempt * 500L)
+            val saved = runCatching { context.contentResolver.openInputStream(file)!!.use { it.readBytes() } }.getOrNull()
+            if (saved.contentEquals(bytes)) return true
+        }
+        return false
     }
 
     private suspend fun confirmImport(file: Uri) {
-        val (backup, current) = io {
+        val (backup, count) = withProgress("正在讀取檔案…") {
             runCatching { context.contentResolver.openInputStream(file)!!.use(Backup::read) }.getOrNull() to repo.recentWorkouts().size
         }
         if (backup == null) return showSnackbar("無法匯入：這不是 fit-tracker 的匯出檔，或是由更新版本的 App 匯出。")
-        context.importDialog(backup, current) {
-            scope.launch {
-                val result = io { repo.restore(backup) { runBlocking { prefs.restore(backup.settings) } } }
-                dismiss()
-                if (result !is Applied) return@launch showSnackbar("匯入失敗，原有紀錄沒有變動。")
-                unit = prefs.weightUnit()
-                reloadCalendar()
-                showCalendar()
-                showSnackbar("已匯入 ${backup.workouts.size} 次訓練。")
-            }
+        if (openDialog != null) return showSnackbar("請先關閉對話框，再匯入一次。")
+        context.importDialog(backup, count) { scope.launch { import(backup) } }
+    }
+
+    /** 開始後就要做完並回報，即使畫面在途中重建。 */
+    private suspend fun OnceDialog.import(backup: Backup) = withContext(NonCancellable) {
+        val result = withProgress("正在匯入…") { repo.restore(backup) { runBlocking { prefs.restore(backup.settings) } } }
+        dismiss()
+        visible?.run { if (result is Applied) showImported(backup.workouts.size) else showSnackbar("匯入失敗，原有紀錄沒有變動。") }
+    }
+
+    private fun showImported(count: Int) {
+        repo.onRecordsReplaced()
+        scope.launch {
+            unit = prefs.weightUnit()
+            reloadCalendar()
+            showCalendar()
+            showSnackbar("已匯入 $count 次訓練。")
         }
     }
 

@@ -195,6 +195,13 @@ class TrainingRepository(private val exerciseDao: ExerciseDao, private val worko
     fun restore(backup: Backup, saveSettings: () -> Unit): TrainingMutationResult<Unit> =
         workoutMutation { TrainingMutationResult.Applied(workoutDao.restore(backup, saveSettings)) }
 
+    /** 另一個 repository 取代了全部紀錄（匯入途中畫面重建）時呼叫。 */
+    fun onRecordsReplaced() {
+        actions.clear()
+        history.clear()
+        workoutsChanged()
+    }
+
     private fun workoutsChanged() {
         calendar.clear()
         usage.clear()

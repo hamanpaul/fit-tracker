@@ -67,7 +67,7 @@ class SettingsScreen(
     /** 每次輸入都更新文字；能解析成數字才存檔，清空則存回預設值 [blank]。 */
     private fun LinearLayout.number(label: String, tag: String, blank: Double, save: suspend (Double) -> Unit): Field {
         return field(label, tag = tag, type = DECIMAL, width = 280.dp) { text ->
-            (if (text.isBlank()) blank else text.toDoubleOrNull())?.let { scope.launch { save(it) } }
+            (if (text.isBlank()) blank else text.toDoubleOrNull()?.takeIf(Double::isFinite))?.let { scope.launch { save(it) } }
         }.apply { margin(top = 12) }
     }
 

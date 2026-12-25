@@ -24,8 +24,11 @@ android {
         applicationId = "com.hamanpaul.healthintegrator"
         minSdk = 26
         targetSdk = 34
-        versionCode = version.split(".").map(String::toInt).let { (major, minor, patch) -> major * 10_000 + minor * 100 + patch }
+        // 0.0.5 → 500、0.0.5-fix.1 → 501、0.1.0 → 10000；每段最多 99，超過會撞號。
+        versionCode = Regex("""(\d+)\.(\d\d?)\.(\d\d?)(?:-fix\.(\d\d?))?""").matchEntire(version)!!.groupValues.drop(1)
+            .fold(0) { code, part -> code * 100 + (part.toIntOrNull() ?: 0) }
         versionName = version
+        manifestPlaceholders["label"] = "fit-tracker"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     if (signing.exists()) {
@@ -38,6 +41,11 @@ android {
         }
     }
     buildTypes {
+        debug {
+            // 獨立的 App：裝置測試結束會解除安裝它，不能碰到正式版與裡面的訓練紀錄。
+            applicationIdSuffix = ".debug"
+            manifestPlaceholders["label"] = "fit-tracker 測試版"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true

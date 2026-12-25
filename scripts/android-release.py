@@ -10,8 +10,6 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-MAJOR, MINOR, PATCH = map(int, VERSION.split("."))
-VERSION_CODE = MAJOR * 10_000 + MINOR * 100 + PATCH
 PACKAGE = "com.hamanpaul.healthintegrator"
 # 已安裝的 App 只接受這把金鑰簽的更新；改掉它，使用者就得移除重裝。
 SIGNER_SHA256 = "e89b1d2bc3af6593fe404ff9f83fd631b0c577f4aca027d629c01722ff1a18ad"
@@ -20,6 +18,14 @@ SIGNER_SHA256 = "e89b1d2bc3af6593fe404ff9f83fd631b0c577f4aca027d629c01722ff1a18a
 def require(condition, message):
     if not condition:
         raise SystemExit(f"FAIL: {message}")
+
+
+def version_code(version):
+    """0.0.5 → 500、0.0.5-fix.1 → 501；算法必須和 app/build.gradle.kts 相同。"""
+    match = re.fullmatch(r"(\d+)\.(\d\d?)\.(\d\d?)(?:-fix\.(\d\d?))?", version)
+    require(match, f"版號格式不符：{version}")
+    major, minor, patch, fix = (int(part or 0) for part in match.groups())
+    return ((major * 100 + minor) * 100 + patch) * 100 + fix
 
 
 def output(*command):
@@ -45,15 +51,29 @@ def verify(apk):
                          output(build_tool("apksigner"), "verify", "--print-certs", apk), re.MULTILINE)
     require(signers == [("Signer #1", SIGNER_SHA256)], f"簽章金鑰不是指定的那一把：{signers}")
     badging = output(build_tool("aapt2"), "dump", "badging", apk)
-    expected = f"package: name='{PACKAGE}' versionCode='{VERSION_CODE}' versionName='{VERSION}' "
+    expected = f"package: name='{PACKAGE}' versionCode='{version_code(VERSION)}' versionName='{VERSION}' "
     require(badging.startswith(expected), f"套件或版號不符，應為 {expected.strip()}")
     require("application-debuggable" not in badging, "這是 debug 版")
     require("android.permission.INTERNET" not in badging, "正式版不得有網路權限")
     return sha256(apk.read_bytes()).hexdigest()
 
 
-def build(output_dir):
+def check_source():
+    """原始碼必須已提交，且這個版號還沒發行過、也比所有發行過的版本新。"""
     require(not output("git", "-C", ROOT, "status", "--porcelain").strip(), "工作目錄有未提交的變更")
+    head = output("git", "-C", ROOT, "rev-parse", "HEAD").strip()
+    output("git", "-C", ROOT, "fetch", "--quiet", "--tags", "origin")
+    for tag in output("git", "-C", ROOT, "tag", "--list", "v*").split():
+        if tag == f"v{VERSION}":
+            tagged = output("git", "-C", ROOT, "rev-parse", f"{tag}^{{commit}}").strip()
+            require(tagged == head, f"{tag} 已經發行，請先更新 VERSION")
+        else:
+            require(version_code(tag[1:]) < version_code(VERSION), f"版號必須比已發行的 {tag} 新")
+    return head
+
+
+def build(output_dir):
+    head = check_source()
     release_dir = ROOT / "app/build/outputs/apk/release"
     shutil.rmtree(release_dir, ignore_errors=True)
     subprocess.run([ROOT / "tools/android-gradle", ":app:assembleRelease"], cwd=ROOT, check=True)
@@ -65,8 +85,8 @@ def build(output_dir):
     shutil.copyfile(built, apk)
     (output_dir / "SHA256SUMS.txt").write_text(f"{digest}  {apk.name}\n", encoding="utf-8")
     (output_dir / "SOURCE.txt").write_text(
-        f"source_commit={output('git', '-C', ROOT, 'rev-parse', 'HEAD').strip()}\ntag=v{VERSION}\n"
-        f"package={PACKAGE}\nversion_name={VERSION}\nversion_code={VERSION_CODE}\nsigner_sha256={SIGNER_SHA256}\n",
+        f"source_commit={head}\ntag=v{VERSION}\n"
+        f"package={PACKAGE}\nversion_name={VERSION}\nversion_code={version_code(VERSION)}\nsigner_sha256={SIGNER_SHA256}\n",
         encoding="utf-8",
     )
     print(apk)

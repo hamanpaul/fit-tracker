@@ -76,7 +76,7 @@ policy_version: 1.0.19
 
 ## 不可更動（改了會讓手機上的訓練紀錄消失）
 
-- `applicationId`／`namespace` = `com.hamanpaul.healthintegrator`；改名只改顯示名稱、APK 檔名與 repo 名。
+- 正式版的 `applicationId` 與 `namespace` = `com.hamanpaul.healthintegrator`；debug 版加上 `.debug`，是獨立的 App，裝置測試才碰不到正式版的紀錄，不要拿掉。改名只改顯示名稱、APK 檔名與 repo 名。
 - 資料庫檔名 `health-integrator.db`、DataStore 名稱 `training_prefs`。
 - Room schema（version 3，identity hash `841232ff05ed8f812038ccaf1413c535`）：`DatabaseProvider` 使用 destructive fallback，欄位、索引或外鍵要改必須先寫 Migration。
 - 正式版的簽章金鑰：指紋寫在 `scripts/android-release.py` 的 `SIGNER_SHA256`，金鑰在 repo 外的 `~/.config/fit-tracker/`。不可更換，也不可提交；詳見 `docs/release.md`。
@@ -85,7 +85,7 @@ policy_version: 1.0.19
 
 - `./tools/android-gradle :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease`；JDK 17、Android SDK 36。沒有正式金鑰時，release 只會產出未簽章的 APK。
 - 發行：版號只改 `VERSION`（`versionCode` 由它換算，每版必須變大），成品一律由 `scripts/android-release.py` 產出，附在 GitHub Release。
-- 裝置測試：`:app:connectedDebugAndroidTest` 會在所有已連線裝置上執行，且結束後解除安裝 App；接著日常手機時務必以 `ANDROID_SERIAL` 指定測試裝置。
+- 裝置測試：`:app:connectedDebugAndroidTest` 會在所有已連線裝置上執行，結束後解除安裝測試版（`.debug`）；仍以 `ANDROID_SERIAL` 指定測試裝置，避免在日常手機上執行。v0.0.4 以前的 commit 沒有 `.debug`，在那些版本上跑測試會刪掉手機上的正式版與紀錄。
 - 版本基線：AGP 8.9.1 / Kotlin 2.0.20 / compileSdk 36 / targetSdk 34 / minSdk 26。
 
 ## 文件索引

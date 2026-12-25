@@ -14,7 +14,7 @@
 
 從 [Releases](https://github.com/hamanpaul/fit-tracker/releases/latest) 下載 `fit-tracker-<版本>.apk`，在手機上點開安裝；需要 Android 8.0 以上。之後的版本直接覆蓋安裝，訓練紀錄會保留。
 
-若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 或「與現有套件衝突」，代表手機上的版本是用別把金鑰簽的。**先不要解除安裝**，那會刪除紀錄；請先在「設定 → 匯出紀錄」存檔，再解除安裝、裝新版、匯入。v0.0.4 以前沒有匯出功能，只能改裝同一把金鑰簽的版本。
+若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 或「與現有套件衝突」，代表手機上的版本是用別把金鑰簽的。**先不要解除安裝**，那會刪除紀錄；請先在「設定 → 匯出紀錄」存檔，再解除安裝、裝新版、匯入。v0.0.4 以前沒有匯出功能，要先在原本建置的電腦上，用原本的金鑰建置本版的 release 覆蓋安裝（金鑰設定見 [`docs/release.md`](docs/release.md)），再匯出。
 
 自行建置（需要 JDK 17 與 Android SDK 36；找不到 SDK 時請設定 `ANDROID_HOME`）：
 
@@ -23,14 +23,14 @@
 adb install -r app/build/outputs/apk/debug/fit-tracker-debug.apk
 ```
 
-自行建置的版本用你電腦上的測試金鑰，不能覆蓋 Releases 的版本。正式版的簽章與發行步驟見 [`docs/release.md`](docs/release.md)。
+這樣裝的是「fit-tracker 測試版」，和正式版是兩個獨立的 App，紀錄不共用。正式版的簽章與發行步驟見 [`docs/release.md`](docs/release.md)。
 
 ## Usage
 
 1. 在月曆點日期，按「＋」建立訓練。
 2. 按「＋ 動作」加入動作，展開動作卡後按「＋ 加組」，點該組即可修改數值。
 3. 練完按「結束」。
-4. 在「⚙ → 備份」匯出或匯入紀錄。匯入會取代手機上現有的全部紀錄與設定，確認前會先顯示筆數。匯出檔沒有加密，請存放在自己信任的位置。
+4. 在「⚙ → 備份」匯出或匯入紀錄。匯入會取代手機上現有的全部紀錄與設定，確認前會先顯示筆數。匯出檔沒有加密，請存放在自己信任的位置；存到雲端硬碟時，請再確認檔案已上傳完成。
 
 測試：
 
@@ -39,7 +39,7 @@ adb install -r app/build/outputs/apk/debug/fit-tracker-debug.apk
 ANDROID_SERIAL=<測試裝置> ./tools/android-gradle :app:connectedDebugAndroidTest
 ```
 
-**裝置測試只能用模擬器或測試機**：`connectedDebugAndroidTest` 結束後會解除安裝 App，手機上的訓練紀錄會一併刪除。
+`connectedDebugAndroidTest` 結束後會解除安裝「fit-tracker 測試版」，測試版裡的紀錄會一併刪除；正式版不受影響。
 
 ## Version
 
