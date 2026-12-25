@@ -58,6 +58,13 @@ class TrainingRepositoryTest {
 
         override fun workoutById(id: Long): WorkoutEntity? = workouts[id]
 
+        override fun allActions(): List<WorkoutExerciseEntity> = actions.values.toList()
+        override fun allSets(): List<WorkoutSetEntity> = sets.values.toList()
+        override fun deleteAllWorkouts() { workouts.clear(); actions.clear(); sets.clear() }
+        override fun insertWorkouts(rows: List<WorkoutEntity>) = rows.forEach { workouts[it.id] = it }
+        override fun insertActions(rows: List<WorkoutExerciseEntity>) = rows.forEach { actions[it.id] = it }
+        override fun insertSets(rows: List<WorkoutSetEntity>) = rows.forEach { sets[it.id] = it }
+
         override fun insertWorkoutExercise(we: WorkoutExerciseEntity): Long {
             val id = nextActionId++
             val entity = we.copy(id = id)

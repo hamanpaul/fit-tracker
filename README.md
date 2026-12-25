@@ -8,25 +8,29 @@
 - 訓練記錄：動作卡、組數（次數、重量、休息、疲勞度），加組時自動帶入上一組的數值。
 - 動作庫：873 個中英文動作，可依部位、動作型態、歷史瀏覽或搜尋。
 - 參數回顧：每個動作的歷次紀錄；kg／lb 切換。
+- 備份：把全部訓練與設定匯出成一個 JSON 檔，換手機或重裝後再匯入。
 
 ## Install
 
-目前不提供現成的 APK，請自行建置：
+從 [Releases](https://github.com/hamanpaul/fit-tracker/releases/latest) 下載 `fit-tracker-<版本>.apk`，在手機上點開安裝；需要 Android 8.0 以上。之後的版本直接覆蓋安裝，訓練紀錄會保留。
+
+若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 或「與現有套件衝突」，代表手機上的版本是用別把金鑰簽的。**先不要解除安裝**，那會刪除紀錄；請先在「設定 → 匯出紀錄」存檔，再解除安裝、裝新版、匯入。v0.0.4 以前沒有匯出功能，只能改裝同一把金鑰簽的版本。
+
+自行建置（需要 JDK 17 與 Android SDK 36；找不到 SDK 時請設定 `ANDROID_HOME`）：
 
 ```bash
-./tools/android-gradle :app:assembleRelease
-adb install -r app/build/outputs/apk/release/fit-tracker-release.apk
+./tools/android-gradle :app:assembleDebug
+adb install -r app/build/outputs/apk/debug/fit-tracker-debug.apk
 ```
 
-需要 JDK 17 與 Android SDK 36；找不到 SDK 時請設定 `ANDROID_HOME`。手機需 Android 8.0 以上。
-
-**由 health-integrator 升級**：直接覆蓋安裝即可保留所有訓練紀錄，但 APK 必須以同一把金鑰簽署。若出現 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`，代表金鑰不同；**不要解除安裝舊版**，那會刪除紀錄，請改用原本那台機器的 `~/.android/debug.keystore` 重新簽署。
+自行建置的版本用你電腦上的測試金鑰，不能覆蓋 Releases 的版本。正式版的簽章與發行步驟見 [`docs/release.md`](docs/release.md)。
 
 ## Usage
 
 1. 在月曆點日期，按「＋」建立訓練。
 2. 按「＋ 動作」加入動作，展開動作卡後按「＋ 加組」，點該組即可修改數值。
 3. 練完按「結束」。
+4. 在「⚙ → 備份」匯出或匯入紀錄。匯入會取代手機上現有的全部紀錄與設定，確認前會先顯示筆數。匯出檔沒有加密，請存放在自己信任的位置。
 
 測試：
 

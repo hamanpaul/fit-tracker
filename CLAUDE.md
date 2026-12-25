@@ -62,7 +62,7 @@ policy_version: 1.0.19
 
 # 專案追蹤 (Project Tracker)
 
-> 更新：2026-12-23。只做重訓記錄的離線 Android App（復刻 MOHOT 重訓核心）；原名 health-integrator。
+> 更新：2026-12-25。只做重訓記錄的離線 Android App（復刻 MOHOT 重訓核心）；原名 health-integrator。
 
 ## 架構
 
@@ -71,6 +71,7 @@ policy_version: 1.0.19
 - **資料**：`TrainingRepository` 是唯一入口。讀取結果有記憶體快取，新的寫入一律走 `mutation`／`workoutMutation`，不要直接呼叫 DAO 寫入（`RepositoryCacheTest`）。
 - **畫面元件**：`Kit.kt` 是共用元件（按鈕、標籤、輸入欄、對話框、清單）；UI 測試一律透過 `ViewRule`。
 - **記憶體**：每多一個全螢幕緩衝區約 10 MB，冷啟動要維持只畫一個 frame（`adb shell dumpsys gfxinfo com.hamanpaul.healthintegrator` 的 `Total frames rendered`）。會在啟動後觸發重繪的東西都要避免，例如一開始就建立 `RippleDrawable`，或加入 EmojiCompat。縮圖是硬體點陣圖，GC 回收得慢，所以沒有任何列使用時由 `recycleIfUnused` 立刻回收；改動清單或快取時要跑 `ExerciseThumbTest`，回收到顯示中的圖會閃退。
+- **備份**：`Backup` 是匯出檔格式，直接序列化三個 Entity。舊檔必須一直讀得進來：`BackupFormatTest` 的第 1 版字串不可修改，欄位有不相容的更動時提高 `FORMAT` 並保留舊格式的讀取。匯入在單一交易內整份取代。
 - **離線**：沒有網路權限，不要加回來。
 
 ## 不可更動（改了會讓手機上的訓練紀錄消失）
@@ -78,11 +79,12 @@ policy_version: 1.0.19
 - `applicationId`／`namespace` = `com.hamanpaul.healthintegrator`；改名只改顯示名稱、APK 檔名與 repo 名。
 - 資料庫檔名 `health-integrator.db`、DataStore 名稱 `training_prefs`。
 - Room schema（version 3，identity hash `841232ff05ed8f812038ccaf1413c535`）：`DatabaseProvider` 使用 destructive fallback，欄位、索引或外鍵要改必須先寫 Migration。
-- 覆蓋安裝需要同一把簽章金鑰；release 與 debug 都用建置機的 `~/.android/debug.keystore`，換機器建置前先確認金鑰相同。
+- 正式版的簽章金鑰：指紋寫在 `scripts/android-release.py` 的 `SIGNER_SHA256`，金鑰在 repo 外的 `~/.config/fit-tracker/`。不可更換，也不可提交；詳見 `docs/release.md`。
 
 ## 建置與測試
 
-- `./tools/android-gradle :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease`；JDK 17、Android SDK 36。交付用 release（R8）。
+- `./tools/android-gradle :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease`；JDK 17、Android SDK 36。沒有正式金鑰時，release 只會產出未簽章的 APK。
+- 發行：版號只改 `VERSION`（`versionCode` 由它換算，每版必須變大），成品一律由 `scripts/android-release.py` 產出，附在 GitHub Release。
 - 裝置測試：`:app:connectedDebugAndroidTest` 會在所有已連線裝置上執行，且結束後解除安裝 App；接著日常手機時務必以 `ANDROID_SERIAL` 指定測試裝置。
 - 版本基線：AGP 8.9.1 / Kotlin 2.0.20 / compileSdk 36 / targetSdk 34 / minSdk 26。
 

@@ -1,6 +1,7 @@
 package com.hamanpaul.healthintegrator
 
 import android.app.Activity
+import android.content.Intent
 import android.database.sqlite.SQLiteDatabase
 import android.os.Build
 import android.os.Bundle
@@ -8,6 +9,7 @@ import android.view.MotionEvent
 import android.window.OnBackInvokedCallback
 import com.hamanpaul.healthintegrator.data.TrainingRepository
 import com.hamanpaul.healthintegrator.data.db.DatabaseProvider
+import com.hamanpaul.healthintegrator.ui.training.FileRequest
 import com.hamanpaul.healthintegrator.ui.training.TrainingRoot
 import com.hamanpaul.healthintegrator.ui.training.openDialog
 import kotlinx.coroutines.MainScope
@@ -28,7 +30,9 @@ class MainActivity : Activity() {
         val repo = FutureTask { TrainingRepository(db.exerciseDao(), db.workoutDao()).apply { workoutsByDate() } }
         thread(block = repo::run)
         window.decorView
-        root = TrainingRoot(this, scope, repo.get(), ::onScreenChanged)
+        root = TrainingRoot(this, scope, repo.get(), ::onScreenChanged) { intent, request ->
+            startActivityForResult(intent, request.ordinal)
+        }
         setContentView(root)
     }
 
@@ -42,6 +46,12 @@ class MainActivity : Activity() {
     @Suppress("DEPRECATION") @Deprecated("Android 12 以下的返回鍵")
     override fun onBackPressed() {
         if (!root.navigateBack()) super.onBackPressed()
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        val file = data?.data
+        if (resultCode == RESULT_OK && file != null) root.onFileChosen(FileRequest.entries[requestCode], file)
     }
 
     /** 手指離開 2 秒後（慣性捲動多半已停），在背景釋放 SQLite 頁面快取，並回收捲動與切頁留下的垃圾。 */

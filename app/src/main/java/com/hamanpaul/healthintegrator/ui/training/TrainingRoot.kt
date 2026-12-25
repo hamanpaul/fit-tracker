@@ -1,11 +1,15 @@
 package com.hamanpaul.healthintegrator.ui.training
 
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.view.Gravity
 import android.view.inputmethod.InputMethodManager
 import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import com.hamanpaul.healthintegrator.data.Backup
 import com.hamanpaul.healthintegrator.data.ExerciseSeeder
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult
 import com.hamanpaul.healthintegrator.data.TrainingMutationResult.Applied
@@ -19,6 +23,7 @@ import com.hamanpaul.healthintegrator.training.library.ExerciseLibrary
 import com.hamanpaul.healthintegrator.training.model.*
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 import java.time.LocalDate
 import java.time.YearMonth
 import java.time.ZoneId
@@ -33,10 +38,14 @@ fun <T> handleTrainingMutationResult(
     is TrainingMutationResult.Failed -> onFeedback("操作失敗，請稍後再試。")
 }
 
+/** 請系統檔案選擇器做的事；[ordinal] 當作 request code。 */
+enum class FileRequest { EXPORT, IMPORT }
+
 /** App 的唯一畫面：上方標題列加目前的內容。[repo] 的月曆要先載入好，第一次繪製就能用。 */
 class TrainingRoot(
     context: Context, private val scope: CoroutineScope, private val repo: TrainingRepository,
     private val onScreenChanged: (isHome: Boolean) -> Unit = {},
+    private val pickFile: (Intent, FileRequest) -> Unit = { _, _ -> },
 ) : LinearLayout(context) {
     init { orientation = VERTICAL } // 要在加入子容器之前
 
@@ -101,7 +110,60 @@ class TrainingRoot(
     private fun showSettings() {
         if (content.getChildAt(0) is SettingsScreen) return
         show(detail?.workout?.title ?: "重訓", if (detail != null) ::showDetail else ::showCalendar) {
-            put(SettingsScreen(context, scope, prefs, unit, { unit = it }), MATCH, MATCH)
+            val settings = SettingsScreen(
+                context, scope, prefs, unit, { unit = it }, onExport = { chooseFile(FileRequest.EXPORT) },
+                onImport = { chooseFile(FileRequest.IMPORT) },
+            )
+            put(settings, MATCH, MATCH)
+        }
+    }
+
+    /** 由系統檔案選擇器決定位置，App 不需要任何儲存權限。有些檔案來源不認得 JSON，匯入時不限制類型。 */
+    private fun chooseFile(request: FileRequest) {
+        val intent = when (request) {
+            FileRequest.EXPORT -> Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/json")
+                .putExtra(Intent.EXTRA_TITLE, "fit-tracker-${LocalDate.now()}.json")
+            FileRequest.IMPORT -> Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*")
+        }
+        try {
+            pickFile(intent.addCategory(Intent.CATEGORY_OPENABLE), request)
+        } catch (_: ActivityNotFoundException) {
+            showSnackbar("這台裝置沒有檔案管理程式，無法選擇檔案。")
+        }
+    }
+
+    /** 使用者選好檔案後呼叫。 */
+    fun onFileChosen(request: FileRequest, file: Uri) {
+        scope.launch { if (request == FileRequest.EXPORT) export(file) else confirmImport(file) }
+    }
+
+    private suspend fun export(file: Uri) {
+        val exported = io {
+            runCatching {
+                val backup = repo.backup(prefs.saved())
+                // "wt" 會先清空：覆寫較長的舊檔時，尾端不會留下舊內容。
+                context.contentResolver.openOutputStream(file, "wt")!!.use { Backup.write(backup, it) }
+                backup.workouts.size
+            }
+        }
+        showSnackbar(exported.fold({ "已匯出 $it 次訓練。" }, { "匯出失敗，這個檔案不能當備份，請換個位置再試一次。" }))
+    }
+
+    private suspend fun confirmImport(file: Uri) {
+        val (backup, current) = io {
+            runCatching { context.contentResolver.openInputStream(file)!!.use(Backup::read) }.getOrNull() to repo.recentWorkouts().size
+        }
+        if (backup == null) return showSnackbar("無法匯入：這不是 fit-tracker 的匯出檔，或是由更新版本的 App 匯出。")
+        context.importDialog(backup, current) {
+            scope.launch {
+                val result = io { repo.restore(backup) { runBlocking { prefs.restore(backup.settings) } } }
+                dismiss()
+                if (result !is Applied) return@launch showSnackbar("匯入失敗，原有紀錄沒有變動。")
+                unit = prefs.weightUnit()
+                reloadCalendar()
+                showCalendar()
+                showSnackbar("已匯入 ${backup.workouts.size} 次訓練。")
+            }
         }
     }
 

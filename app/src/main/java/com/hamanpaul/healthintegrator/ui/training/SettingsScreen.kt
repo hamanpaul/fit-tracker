@@ -15,6 +15,7 @@ class SettingsScreen(
     context: Context, private val scope: CoroutineScope, private val prefs: TrainingPrefs,
     private var unit: WeightUnit, private val onUnit: (WeightUnit) -> Unit,
     private val resetPreferences: suspend () -> Unit = { prefs.resetUserPreferences() },
+    private val onExport: () -> Unit = {}, private val onImport: () -> Unit = {},
 ) : LinearLayout(context) {
     private var locations = emptyList<String>()
     private lateinit var bodyweight: Field
@@ -42,6 +43,12 @@ class SettingsScreen(
                     if (updated != locations) name.value = ""
                     updateLocations(updated)
                 }.margin(left = 8)
+            }
+            text("備份")
+            row {
+                margin(bottom = 12)
+                button("匯出紀錄", "backup-export", filled = true, onClick = onExport).margin(right = 8)
+                button("匯入紀錄", "backup-import", onClick = onImport)
             }
             button("重設訓練偏好", "training-prefs-reset", onClick = ::confirmReset)
             feedback = text("", tag = "training-settings-feedback")

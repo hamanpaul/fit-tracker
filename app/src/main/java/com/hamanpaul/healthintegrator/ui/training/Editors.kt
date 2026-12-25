@@ -4,6 +4,7 @@ import android.content.Context
 import android.view.View
 import android.view.ViewGroup
 import android.widget.LinearLayout
+import com.hamanpaul.healthintegrator.data.Backup
 import com.hamanpaul.healthintegrator.data.WorkoutMetadataUpdate
 import com.hamanpaul.healthintegrator.training.input.SetValueDraft
 import com.hamanpaul.healthintegrator.training.model.Fatigue
@@ -101,6 +102,14 @@ fun Context.trainingDeleteDialog(target: TrainingDeleteTarget, onDismiss: () -> 
 fun Context.trainingPreferencesResetDialog(onDismiss: () -> Unit, onConfirm: OnceDialog.() -> Unit) =
     OnceDialog(this, "重設訓練偏好？", "training-prefs-reset", "確認重設", onDismiss, onConfirm) {
         message("單位、體重、MET 與地點會恢復預設值；動作資料庫版本不受影響。")
+    }
+
+fun Context.importDialog(backup: Backup, current: Int, onConfirm: OnceDialog.() -> Unit) =
+    OnceDialog(this, "匯入紀錄？", "backup-import", "取代並匯入", {}, onConfirm) {
+        message(
+            "檔案內有 ${backup.workouts.size} 次訓練、${backup.sets.size} 組。" +
+                "手機上現有的 $current 次訓練與設定會全部被取代，無法復原。",
+        )
     }
 
 fun Context.workoutMetadataDialog(
