@@ -86,7 +86,7 @@ policy_version: 1.0.19
 - `./tools/android-gradle :app:testDebugUnitTest :app:assembleDebug :app:assembleRelease`；JDK 17、Android SDK 36。沒有正式金鑰時，release 只會產出未簽章的 APK。
 - 發行：版號只改 `VERSION`（`versionCode` 由它換算，每版必須變大），成品一律由 `scripts/android-release.py` 產出，附在 GitHub Release。
 - 裝置測試：`:app:connectedDebugAndroidTest` 會在所有已連線裝置上執行，結束後解除安裝測試版（`.debug`）；仍以 `ANDROID_SERIAL` 指定測試裝置，避免在日常手機上執行。v0.0.4 以前的 commit 沒有 `.debug`，在那些版本上跑測試會刪掉手機上的正式版與紀錄。
-- 版本基線：AGP 8.9.1 / Kotlin 2.0.20 / compileSdk 36 / targetSdk 34 / minSdk 26。
+- 版本基線：AGP 9.5.3（內建 Kotlin 支援）/ Kotlin 2.4.21 / Gradle 9.9.4 / Room 2.8.5 / compileSdk 36 / targetSdk 34 / minSdk 26。
 
 ## 文件索引
 

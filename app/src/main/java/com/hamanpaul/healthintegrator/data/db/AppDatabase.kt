@@ -32,6 +32,6 @@ object DatabaseProvider {
     /** 檔名沿用改名前的 health-integrator.db：換名會讓既有訓練紀錄讀不到。 */
     fun get(context: Context): AppDatabase = instance ?: synchronized(this) {
         instance ?: Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "health-integrator.db")
-            .fallbackToDestructiveMigration().build().also { instance = it }
+            .fallbackToDestructiveMigration(dropAllTables = false).build().also { instance = it }
     }
 }
