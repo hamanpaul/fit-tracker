@@ -1,6 +1,6 @@
 [versions]
-agp = "8.9.1"
-kotlin = "2.0.20"
+agp = "9.5.3"
+kotlin = "2.4.21"
 datastore = "1.1.1"
 serialization = "1.7.1"
 coroutines = "1.8.1"
@@ -8,8 +8,8 @@ junit = "4.13.2"
 androidxTestCore = "1.6.1"
 androidxTestExtJunit = "1.2.1"
 androidxTestRunner = "1.6.2"
-room = "2.6.1"
-ksp = "2.0.20-1.0.25"
+room = "2.8.5"
+ksp = "2.3.16"
 
 [libraries]
 androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
