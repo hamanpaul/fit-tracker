@@ -1,0 +1,39 @@
+name: dependency-graph
+
+# GitHub 只能從檔案讀出 Actions 的相依，讀不到 Gradle 的，所以由 Gradle 實際解析後送出，
+# Dependabot 才能對 App 的套件發出漏洞通知。
+# 需要寫入權限，因此獨立成一支 workflow，只在 main 更新後執行，不在 PR 上執行。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: dependency-graph-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # Dependency submission API 要求的權限
+    # 有寫入權限，所以 action 一律釘 commit。
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/dependency-submission@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+        env:
+          # 會進到 APK 的套件標為 runtime，建置與測試工具標為 development，通知才分得出輕重。
+          DEPENDENCY_GRAPH_RUNTIME_INCLUDE_CONFIGURATIONS: releaseRuntimeClasspath
+        with:
+          dependency-graph: generate-and-submit
+          # v6 起預設的快取元件不是開源授權；這個工作很少執行，不需要快取。
+          cache-disabled: true
